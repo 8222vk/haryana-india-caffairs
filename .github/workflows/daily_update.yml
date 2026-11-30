@@ -1,0 +1,38 @@
+name: Daily Current Affairs Update (12 AM IST)
+
+on:
+  schedule:
+    # 18:30 UTC = 12:00 AM IST (Midnight)
+    - cron: '30 18 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-caffairs:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run AI Agent Script
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python fetch_current_affairs.py
+
+      - name: Commit and push updated JSON
+        run: |
+          git config --global user.name "C-Affairs Bot"
+          git config --global user.email "bot@users.noreply.github.com"
+          git add c_affairs.json
+          git diff --quiet && git diff --staged --quiet || git commit -m "Update C.Affairs $(date +'%Y-%m-%d')"
+          git push
