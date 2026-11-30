@@ -12,6 +12,7 @@ from google.genai import types
 
 IST = timezone(timedelta(hours=5, minutes=30))
 now_ist = datetime.now(IST)
+today_str = now_ist.strftime("%d %b %Y")
 end_date = (now_ist - timedelta(days=1)).strftime("%d %b %Y")
 start_date = (now_ist - timedelta(days=7)).strftime("%d %b %Y")
 
@@ -69,7 +70,6 @@ def scrape_pariksha_sarathi_candidates() -> list[dict]:
         except Exception as e:
             print(f"Warning scraping {page_url}: {e}")
 
-    # Also pull recent parikshasarathi.com items from Google News RSS as backup/supplement
     try:
         rss_url = "https://news.google.com/rss/search?q=site:parikshasarathi.com&hl=en-IN&gl=IN&ceid=IN:en"
         feed = feedparser.parse(rss_url)
@@ -100,7 +100,6 @@ def enrich_job_dates(job_candidates: list[dict]) -> list[dict]:
                 r.raise_for_status()
                 s = BeautifulSoup(r.text, "html.parser")
                 body_text = " ".join(s.get_text(" ", strip=True).split())
-                # Grab text around start/last date keywords
                 matches = re.findall(
                     r".{0,90}(?:start date|starting date|apply online|last date|closing date|end date|आवेदन शुरू|अंतिम तिथि).{0,90}",
                     body_text,
@@ -167,7 +166,7 @@ def call_gemini_json(prompt_text: str):
     return None
 
 
-# 1. Current Affairs JSON (all weekly events without category/scope filtering in UI)
+# 1. Current Affairs JSON (all weekly events)
 ca_prompt = f"""
 Role: Exam-Focused Current Affairs Extractor for Haryana & India (HSSC, HCS, SSC, UPSC, Railways).
 Date Window: Strictly between {start_date} and {end_date}.
@@ -209,16 +208,20 @@ ca_output = {
 with open("c_affairs.json", "w", encoding="utf-8") as f:
     json.dump(ca_output, f, ensure_ascii=False, indent=2)
 
-# 2. Government Jobs JSON from parikshasarathi.com
+# 2. Government Jobs JSON from parikshasarathi.com (Active Window & Standardized Dates)
 jobs_prompt = f"""
+Today's Date (IST): {today_str}
+
 Extract active/latest government job listings from the ParikshaSarathi data below.
 For each job, return:
 - "title": Clear job heading/name
-- "start_date": Start application date (e.g., "15 Nov 2026" or "Not specified")
-- "last_date": Last application date (e.g., "15 Dec 2026" or "Not specified")
-- "url": Exact URL from the candidate item (must point to the job page on parikshasarathi.com)
+- "start_date": Application start date strictly in "DD MMM YYYY" format (e.g., "15 Nov 2026"). If not explicitly found, use "{today_str}".
+- "last_date": Application last date strictly in "DD MMM YYYY" format (e.g., "15 Dec 2026"). If not specified, use "Not specified".
+- "url": Exact URL from the candidate item pointing to the job page on parikshasarathi.com
 
-Ignore non-job pages if any. Output ONLY a valid JSON array:
+Rules:
+- Exclude jobs whose "last_date" has already passed before {today_str}.
+- Output ONLY a valid JSON array:
 [
   {{
     "title": "Job heading",
