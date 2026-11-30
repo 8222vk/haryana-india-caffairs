@@ -1,5 +1,6 @@
 import os
 import json
+import time
 import urllib.parse
 from datetime import datetime, timedelta, timezone
 import feedparser
@@ -64,20 +65,34 @@ Output ONLY a valid JSON array matching this schema:
 ]
 """
 
-# 4. Call Gemini API (Google AI Studio)
+# 4. Call Gemini API with Automatic Free-Tier Fallback Models
 client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
+models_to_try = ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]
 
-response = client.models.generate_content(
-    model="gemini-3.8-flash",
-    contents=prompt,
-    config=types.GenerateContentConfig(
-        response_mime_type="application/json",
-        temperature=0.2,
-    ),
-)
+response_text = None
+for model_name in models_to_try:
+    try:
+        print(f"Trying model: {model_name}...")
+        response = client.models.generate_content(
+            model=model_name,
+            contents=prompt,
+            config=types.GenerateContentConfig(
+                response_mime_type="application/json",
+                temperature=0.2,
+            ),
+        )
+        response_text = response.text
+        print(f"Success with {model_name}!")
+        break
+    except Exception as e:
+        print(f"{model_name} failed ({e}), trying next fallback...")
+        time.sleep(3)
+
+if not response_text:
+    raise RuntimeError("All free Gemini models are temporarily busy.")
 
 # 5. Validate & Save to c_affairs.json
-data = json.loads(response.text)
+data = json.loads(response_text)
 
 output = {
     "last_updated_ist": now_ist.strftime("%d %b %Y, %I:%M %p IST"),
