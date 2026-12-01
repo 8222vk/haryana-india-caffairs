@@ -12,6 +12,7 @@ from google.genai import types
 
 IST = timezone(timedelta(hours=5, minutes=30))
 now_ist = datetime.now(IST)
+today_date = now_ist.date()
 today_str = now_ist.strftime("%d %b %Y")
 end_date = (now_ist - timedelta(days=1)).strftime("%d %b %Y")
 start_date = (now_ist - timedelta(days=7)).strftime("%d %b %Y")
@@ -21,7 +22,7 @@ HEADERS = {
 }
 
 
-def get_combined_rss(queries: list[str], max_per_query: int = 60) -> str:
+def get_combined_rss(queries: list[str], max_per_query: int = 50) -> str:
     seen_titles = set()
     items = []
     for q in queries:
@@ -36,6 +37,17 @@ def get_combined_rss(queries: list[str], max_per_query: int = 60) -> str:
                 pub_date = entry.get("published", "")
                 items.append(f"- [{pub_date}] {raw_title}")
     return "\n".join(items) if items else "- No headlines fetched."
+
+
+def parse_dd_mmm_yyyy(date_text: str):
+    if not date_text or date_text.strip().lower() == "not specified":
+        return None
+    for fmt in ("%d %b %Y", "%d %B %Y", "%Y-%m-%d", "%d-%m-%Y", "%d/%m/%Y"):
+        try:
+            return datetime.strptime(date_text.strip(), fmt).date()
+        except ValueError:
+            continue
+    return None
 
 
 def scrape_pariksha_sarathi_candidates() -> list[dict]:
@@ -91,7 +103,7 @@ def scrape_pariksha_sarathi_candidates() -> list[dict]:
 
 def enrich_job_dates(job_candidates: list[dict]) -> list[dict]:
     enriched = []
-    for item in job_candidates[:20]:
+    for item in job_candidates[:25]:
         url = item["url"]
         page_snippet = item["context"]
         if url.startswith("https://parikshasarathi.com/"):
@@ -105,10 +117,7 @@ def enrich_job_dates(job_candidates: list[dict]) -> list[dict]:
                     body_text,
                     flags=re.IGNORECASE,
                 )
-                if matches:
-                    page_snippet = " | ".join(matches[:6])[:900]
-                else:
-                    page_snippet = body_text[:700]
+                page_snippet = " | ".join(matches[:6])[:900] if matches else body_text[:700]
             except Exception:
                 pass
         enriched.append({
@@ -119,22 +128,28 @@ def enrich_job_dates(job_candidates: list[dict]) -> list[dict]:
     return enriched
 
 
+# Expanded Queries Covering 15 Exam Categories (Existing 5 + 10 Additional Categories)
 haryana_queries = [
     "Haryana government OR Haryana cabinet OR Haryana scheme OR Nayab Singh Saini",
     "Haryana appointment OR HSSC OR Haryana High Court OR Haryana award",
-    "Haryana sports OR Haryana medal OR Haryana infrastructure OR Haryana project",
-    "Haryana education OR Haryana health OR Haryana agriculture OR Haryana district",
+    "Haryana sports OR Haryana medal OR Haryana infrastructure OR Haryana festival",
+    "Haryana education OR Haryana health OR Haryana agriculture OR Haryana environment",
 ]
 
 india_queries = [
-    "India Union Cabinet OR government scheme OR India appointment OR Supreme Court",
-    "ISRO OR DRDO OR Indian Navy OR Indian Army OR military exercise",
-    "India summit OR PM Modi visit OR India MoU OR RBI OR India economy",
-    "India award OR India sports medal OR Ramsar OR India ranking index",
+    "India Union Cabinet OR government scheme OR India appointment OR Polity Parliament",
+    "Supreme Court judgment OR Constitutional amendment OR Election Commission India",
+    "RBI policy OR India GDP economy OR banking finance OR budget tax India",
+    "ISRO mission OR DRDO test OR Indian Navy OR Indian Army OR military exercise",
+    "India science technology OR AI mission OR biotechnology OR health discovery India",
+    "India environment OR Ramsar site OR tiger reserve OR UNESCO heritage India",
+    "India art culture OR GI tag OR festival OR book author India",
+    "India summit OR PM Modi visit OR bilateral MoU OR international organization",
+    "India award OR sports medal OR index ranking OR important day theme",
 ]
 
-haryana_news = get_combined_rss(haryana_queries, max_per_query=60)
-india_news = get_combined_rss(india_queries, max_per_query=60)
+haryana_news = get_combined_rss(haryana_queries, max_per_query=45)
+india_news = get_combined_rss(india_queries, max_per_query=45)
 raw_jobs = enrich_job_dates(scrape_pariksha_sarathi_candidates())
 
 api_key = os.environ.get("GEMINI_API_KEY")
@@ -166,13 +181,30 @@ def call_gemini_json(prompt_text: str):
     return None
 
 
-# 1. Current Affairs JSON (all weekly events)
+# 1. Current Affairs JSON (Covering Existing + 10 Additional Exam Categories)
 ca_prompt = f"""
 Role: Exam-Focused Current Affairs Extractor for Haryana & India (HSSC, HCS, SSC, UPSC, Railways).
 Date Window: Strictly between {start_date} and {end_date}.
 
-Extract ALL verified, exam-relevant updates for Haryana and India from the headlines below.
-- Do not cap at a fixed count; include every distinct important update from the 7-day window.
+Extract ALL verified, exam-relevant updates for Haryana and India across these 15 important categories:
+1. Government Schemes & Policies
+2. Appointments & Resignations
+3. Awards & Honours
+4. Sports & Championships
+5. Rankings & Indices
+6. Polity, Constitution & Governance (Bills, Acts, Supreme Court/High Court rulings)
+7. Economy, Banking & Finance (RBI, GDP, MoUs, Trade)
+8. Science, Space & Technology (ISRO, AI, Health/Medical breakthroughs)
+9. Defence & National Security (DRDO, Exercises, Inductions)
+10. Environment, Ecology & Wildlife (National Parks, Ramsar sites, Climate)
+11. Art, Culture & Heritage (GI Tags, Festivals, UNESCO sites)
+12. Geography & Infrastructure (Ports, Highways, Dams, Rivers, Disasters)
+13. International Relations & Summits (Bilateral visits, Global forums)
+14. Books, Authors & Persons in News (Obituaries, Key personalities)
+15. Important Days & Themes
+
+Rules:
+- Do not cap at a fixed count; include every distinct exam-relevant update from the 7-day window.
 - Keep Haryana and India event details accurate (names, places, figures, dates).
 - NO Q&A/MCQs, NO political speeches, NO crime/accidents.
 - Max 15-18 words per English "title", and a concise Hindi "lang_hi".
@@ -188,6 +220,7 @@ Output ONLY a valid JSON array:
 [
   {{
     "date": "DD MMM YYYY",
+    "category": "Polity & Governance",
     "title": "Short factual update in English.",
     "lang_hi": "हिंदी में संक्षिप्त तथ्यात्मक अपडेट।"
   }}
@@ -208,11 +241,11 @@ ca_output = {
 with open("c_affairs.json", "w", encoding="utf-8") as f:
     json.dump(ca_output, f, ensure_ascii=False, indent=2)
 
-# 2. Government Jobs JSON from parikshasarathi.com (Active Window & Standardized Dates)
+# 2. Government Jobs JSON (Strictly Active Window: start_date <= today <= last_date)
 jobs_prompt = f"""
 Today's Date (IST): {today_str}
 
-Extract active/latest government job listings from the ParikshaSarathi data below.
+Extract active government job & online application listings from the ParikshaSarathi data below.
 For each job, return:
 - "title": Clear job heading/name
 - "start_date": Application start date strictly in "DD MMM YYYY" format (e.g., "15 Nov 2026"). If not explicitly found, use "{today_str}".
@@ -220,7 +253,8 @@ For each job, return:
 - "url": Exact URL from the candidate item pointing to the job page on parikshasarathi.com
 
 Rules:
-- Exclude jobs whose "last_date" has already passed before {today_str}.
+- Include ONLY jobs whose application window is currently active on {today_str} (start_date <= {today_str} AND last_date >= {today_str}).
+- Exclude jobs that have not started yet or whose last_date has already passed.
 - Output ONLY a valid JSON array:
 [
   {{
@@ -235,16 +269,27 @@ CANDIDATE DATA:
 {json.dumps(raw_jobs, ensure_ascii=False)}
 """
 
-job_items = call_gemini_json(jobs_prompt) or []
+raw_extracted_jobs = call_gemini_json(jobs_prompt) or []
+
+# Hard Python verification so future start_date or expired last_date NEVER slips into jobs.json
+active_jobs = []
+for job in raw_extracted_jobs:
+    s_dt = parse_dd_mmm_yyyy(job.get("start_date", ""))
+    l_dt = parse_dd_mmm_yyyy(job.get("last_date", ""))
+    if s_dt and s_dt > today_date:
+        continue  # Not started yet
+    if l_dt and l_dt < today_date:
+        continue  # Expired
+    active_jobs.append(job)
 
 jobs_output = {
     "last_updated_ist": now_ist.strftime("%d %b %Y, %I:%M %p IST"),
     "source": "https://parikshasarathi.com/",
-    "total_count": len(job_items),
-    "jobs": job_items,
+    "total_count": len(active_jobs),
+    "jobs": active_jobs,
 }
 
 with open("jobs.json", "w", encoding="utf-8") as f:
     json.dump(jobs_output, f, ensure_ascii=False, indent=2)
 
-print(f"Saved {len(ca_items)} current affairs tiles and {len(job_items)} jobs.")
+print(f"Saved {len(ca_items)} current affairs tiles and {len(active_jobs)} active jobs.")
