@@ -40,7 +40,7 @@ def get_combined_rss(queries: list[str], max_per_query: int = 50) -> str:
 
 
 def parse_dd_mmm_yyyy(date_text: str):
-    if not date_text or date_text.strip().lower() == "not specified":
+    if not date_text or date_text.strip().lower() in ("not specified", "n/a", "none", ""):
         return None
     for fmt in ("%d %b %Y", "%d %B %Y", "%Y-%m-%d", "%d-%m-%Y", "%d/%m/%Y"):
         try:
@@ -113,7 +113,7 @@ def enrich_job_dates(job_candidates: list[dict]) -> list[dict]:
                 s = BeautifulSoup(r.text, "html.parser")
                 body_text = " ".join(s.get_text(" ", strip=True).split())
                 matches = re.findall(
-                    r".{0,90}(?:start date|starting date|apply online|last date|closing date|end date|आवेदन शुरू|अंतिम तिथि).{0,90}",
+                    r".{0,90}(?:start date|starting date|apply online|last date|closing date|end date|notification|आवेदन शुरू|अंतिम तिथि).{0,90}",
                     body_text,
                     flags=re.IGNORECASE,
                 )
@@ -128,7 +128,6 @@ def enrich_job_dates(job_candidates: list[dict]) -> list[dict]:
     return enriched
 
 
-# Expanded Queries Covering 15 Exam Categories (Existing 5 + 10 Additional Categories)
 haryana_queries = [
     "Haryana government OR Haryana cabinet OR Haryana scheme OR Nayab Singh Saini",
     "Haryana appointment OR HSSC OR Haryana High Court OR Haryana award",
@@ -181,27 +180,19 @@ def call_gemini_json(prompt_text: str):
     return None
 
 
-# 1. Current Affairs JSON (Covering Existing + 10 Additional Exam Categories)
+# 1. Current Affairs JSON aligned with exam GS subjects & current events
 ca_prompt = f"""
 Role: Exam-Focused Current Affairs Extractor for Haryana & India (HSSC, HCS, SSC, UPSC, Railways).
 Date Window: Strictly between {start_date} and {end_date}.
 
-Extract ALL verified, exam-relevant updates for Haryana and India across these 15 important categories:
-1. Government Schemes & Policies
-2. Appointments & Resignations
-3. Awards & Honours
-4. Sports & Championships
-5. Rankings & Indices
-6. Polity, Constitution & Governance (Bills, Acts, Supreme Court/High Court rulings)
-7. Economy, Banking & Finance (RBI, GDP, MoUs, Trade)
-8. Science, Space & Technology (ISRO, AI, Health/Medical breakthroughs)
-9. Defence & National Security (DRDO, Exercises, Inductions)
-10. Environment, Ecology & Wildlife (National Parks, Ramsar sites, Climate)
-11. Art, Culture & Heritage (GI Tags, Festivals, UNESCO sites)
-12. Geography & Infrastructure (Ports, Highways, Dams, Rivers, Disasters)
-13. International Relations & Summits (Bilateral visits, Global forums)
-14. Books, Authors & Persons in News (Obituaries, Key personalities)
-15. Important Days & Themes
+Extract ALL verified, exam-relevant updates for Haryana and India covering GS & Current Affairs topics:
+- Government Schemes & Policies
+- Polity, Constitution, Parliament & Judiciary
+- Economy, Banking, Trade & Indices
+- Geography, Rivers, Wildlife, National Parks & Ramsar Sites
+- Science, Space (ISRO), Defence (DRDO/Forces) & Technology
+- Art, Culture, Heritage, Festivals, Awards & Sports
+- Important Days, Summits, MoUs & Books/Authors
 
 Rules:
 - Do not cap at a fixed count; include every distinct exam-relevant update from the 7-day window.
@@ -241,11 +232,11 @@ ca_output = {
 with open("c_affairs.json", "w", encoding="utf-8") as f:
     json.dump(ca_output, f, ensure_ascii=False, indent=2)
 
-# 2. Government Jobs JSON (Strictly Active Window: start_date <= today <= last_date)
+# 2. Government Jobs JSON (Current Jobs + Upcoming Jobs; exclude already-expired jobs)
 jobs_prompt = f"""
 Today's Date (IST): {today_str}
 
-Extract active government job & online application listings from the ParikshaSarathi data below.
+Extract active ("current") and upcoming ("upcoming") government job & online application listings from the ParikshaSarathi data below.
 For each job, return:
 - "title": Clear job heading/name
 - "start_date": Application start date strictly in "DD MMM YYYY" format (e.g., "15 Nov 2026"). If not explicitly found, use "{today_str}".
@@ -253,8 +244,8 @@ For each job, return:
 - "url": Exact URL from the candidate item pointing to the job page on parikshasarathi.com
 
 Rules:
-- Include ONLY jobs whose application window is currently active on {today_str} (start_date <= {today_str} AND last_date >= {today_str}).
-- Exclude jobs that have not started yet or whose last_date has already passed.
+- Exclude jobs whose "last_date" has already passed before {today_str}.
+- Include both jobs currently open to apply and jobs whose application start date is on or after {today_str}.
 - Output ONLY a valid JSON array:
 [
   {{
@@ -271,25 +262,40 @@ CANDIDATE DATA:
 
 raw_extracted_jobs = call_gemini_json(jobs_prompt) or []
 
-# Hard Python verification so future start_date or expired last_date NEVER slips into jobs.json
-active_jobs = []
+current_jobs = []
+upcoming_jobs = []
+
 for job in raw_extracted_jobs:
     s_dt = parse_dd_mmm_yyyy(job.get("start_date", ""))
     l_dt = parse_dd_mmm_yyyy(job.get("last_date", ""))
-    if s_dt and s_dt > today_date:
-        continue  # Not started yet
     if l_dt and l_dt < today_date:
-        continue  # Expired
-    active_jobs.append(job)
+        continue  # Already closed/expired
+
+    job_copy = dict(job)
+    if s_dt and s_dt > today_date:
+        job_copy["status"] = "upcoming"
+        upcoming_jobs.append(job_copy)
+    else:
+        job_copy["status"] = "current"
+        current_jobs.append(job_copy)
+
+all_active_and_upcoming = current_jobs + upcoming_jobs
 
 jobs_output = {
     "last_updated_ist": now_ist.strftime("%d %b %Y, %I:%M %p IST"),
     "source": "https://parikshasarathi.com/",
-    "total_count": len(active_jobs),
-    "jobs": active_jobs,
+    "total_count": len(all_active_and_upcoming),
+    "current_count": len(current_jobs),
+    "upcoming_count": len(upcoming_jobs),
+    "jobs": all_active_and_upcoming,
+    "current_jobs": current_jobs,
+    "upcoming_jobs": upcoming_jobs,
 }
 
 with open("jobs.json", "w", encoding="utf-8") as f:
     json.dump(jobs_output, f, ensure_ascii=False, indent=2)
 
-print(f"Saved {len(ca_items)} current affairs tiles and {len(active_jobs)} active jobs.")
+print(
+    f"Saved {len(ca_items)} current affairs tiles, "
+    f"{len(current_jobs)} current jobs, and {len(upcoming_jobs)} upcoming jobs."
+)
