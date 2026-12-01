@@ -15,18 +15,19 @@ now_ist = datetime.now(IST)
 today_date = now_ist.date()
 today_str = now_ist.strftime("%d %b %Y")
 end_date = (now_ist - timedelta(days=1)).strftime("%d %b %Y")
-start_date = (now_ist - timedelta(days=7)).strftime("%d %b %Y")
+start_date_7d = (now_ist - timedelta(days=7)).strftime("%d %b %Y")
+start_date_14d = (now_ist - timedelta(days=14)).strftime("%d %b %Y")
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
 }
 
 
-def get_combined_rss(queries: list[str], max_per_query: int = 50) -> str:
+def get_combined_rss(queries: list[str], window_days: int = 7, max_per_query: int = 60) -> str:
     seen_titles = set()
     items = []
     for q in queries:
-        encoded_q = urllib.parse.quote(f"{q} when:7d")
+        encoded_q = urllib.parse.quote(f"{q} when:{window_days}d")
         url = f"https://news.google.com/rss/search?q={encoded_q}&hl=en-IN&gl=IN&ceid=IN:en"
         feed = feedparser.parse(url)
         for entry in feed.entries[:max_per_query]:
@@ -147,8 +148,8 @@ india_queries = [
     "India award OR sports medal OR index ranking OR important day theme",
 ]
 
-haryana_news = get_combined_rss(haryana_queries, max_per_query=45)
-india_news = get_combined_rss(india_queries, max_per_query=45)
+haryana_news = get_combined_rss(haryana_queries, window_days=7, max_per_query=60)
+india_news = get_combined_rss(india_queries, window_days=7, max_per_query=60)
 raw_jobs = enrich_job_dates(scrape_pariksha_sarathi_candidates())
 
 api_key = os.environ.get("GEMINI_API_KEY")
@@ -206,12 +207,12 @@ def call_gemini_json(prompt_text: str):
     return None
 
 
-# 1. Current Affairs JSON across 15 GS-aligned exam categories
-ca_prompt = f"""
+def build_ca_prompt(win_start: str, win_end: str, h_text: str, i_text: str) -> str:
+    return f"""
 Role: Exam-Focused Current Affairs Extractor for Haryana & India (HSSC, HCS, SSC, UPSC, Railways).
-Date Window: Strictly between {start_date} and {end_date}.
+Date Window: Strictly between {win_start} and {win_end}.
 
-Extract ALL verified, exam-relevant updates for Haryana and India across these 15 important categories:
+Target Count: Generate between 45 and 60 distinct, exam-relevant Current Affairs items total (roughly 10-15 Haryana updates and 35-45 India/National/International updates) across these categories:
 1. Government Schemes & Policies
 2. Appointments & Resignations
 3. Awards & Honours
@@ -229,19 +230,19 @@ Extract ALL verified, exam-relevant updates for Haryana and India across these 1
 15. Important Days & Themes
 
 Rules:
-- Do not cap at a fixed count; include every distinct exam-relevant update from the 7-day window.
+- Aim strictly for 45 to 60 items in the returned JSON array. If 7-day items are fewer than 45, draw additional verified exam-relevant items from the provided headlines within {win_start} to {win_end}.
 - Keep Haryana and India event details accurate (names, places, figures, dates).
 - NO Q&A/MCQs, NO political speeches, NO crime/accidents.
 - Max 15-18 words per English "title", and a concise Hindi "lang_hi".
 - Sort newest first by date (DD MMM YYYY).
 
 HARYANA HEADLINES:
-{haryana_news}
+{h_text}
 
 INDIA HEADLINES:
-{india_news}
+{i_text}
 
-Output ONLY a valid JSON array:
+Output ONLY a valid JSON array of 45 to 60 objects:
 [
   {{
     "date": "DD MMM YYYY",
@@ -252,13 +253,29 @@ Output ONLY a valid JSON array:
 ]
 """
 
-ca_items = call_gemini_json(ca_prompt)
+
+active_window_label = f"{start_date_7d} to {end_date}"
+ca_items = call_gemini_json(build_ca_prompt(start_date_7d, end_date, haryana_news, india_news))
+
+# If fewer than 40 items came back, expand to a 14-day window to reach 40-60 items
+if not ca_items or len(ca_items) < 40:
+    print(f"Got {len(ca_items) if ca_items else 0} items; expanding window to 14 days...")
+    haryana_14d = get_combined_rss(haryana_queries, window_days=14, max_per_query=60)
+    india_14d = get_combined_rss(india_queries, window_days=14, max_per_query=60)
+    expanded_items = call_gemini_json(build_ca_prompt(start_date_14d, end_date, haryana_14d, india_14d))
+    if expanded_items and len(expanded_items) > (len(ca_items) if ca_items else 0):
+        ca_items = expanded_items
+        active_window_label = f"{start_date_14d} to {end_date}"
+
 if not ca_items:
     raise RuntimeError("Failed to generate current affairs JSON.")
 
+# Cap cleanly at 60 items if model returns more than 60
+ca_items = ca_items[:60]
+
 ca_output = {
     "last_updated_ist": now_ist.strftime("%d %b %Y, %I:%M %p IST"),
-    "window": f"{start_date} to {end_date}",
+    "window": active_window_label,
     "total_count": len(ca_items),
     "items": ca_items,
 }
@@ -266,7 +283,6 @@ ca_output = {
 with open("c_affairs.json", "w", encoding="utf-8") as f:
     json.dump(ca_output, f, ensure_ascii=False, indent=2)
 
-# Small pause between back-to-back Gemini calls
 time.sleep(2)
 
 # 2. Government Jobs JSON (Current Jobs + Upcoming Jobs; exclude expired jobs)
