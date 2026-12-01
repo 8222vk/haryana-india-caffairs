@@ -156,43 +156,77 @@ if not api_key:
     raise RuntimeError("GEMINI_API_KEY environment variable is not set.")
 
 client = genai.Client(api_key=api_key)
-models_to_try = ["gemini-3.8-flash", "gemini-3.6-flash", "gemini-3.5-flash-lite"]
+
+models_to_try = [
+    "gemini-3.8-flash",
+    "gemini-3.6-flash",
+    "gemini-3.5-flash-lite",
+    "gemini-3.1-flash-lite",
+]
 
 
 def call_gemini_json(prompt_text: str):
+    backoff_seconds = [5, 10, 20]
     for model_name in models_to_try:
-        try:
-            print(f"Trying {model_name}...")
-            response = client.models.generate_content(
-                model=model_name,
-                contents=prompt_text,
-                config=types.GenerateContentConfig(
-                    response_mime_type="application/json",
-                    temperature=0.2,
-                ),
-            )
-            parsed = json.loads((response.text or "").strip())
-            if isinstance(parsed, list) and len(parsed) > 0:
-                return parsed
-        except Exception as e:
-            print(f"{model_name} error: {e}")
-            time.sleep(3)
+        for attempt in range(len(backoff_seconds) + 1):
+            try:
+                print(f"Trying {model_name} (attempt {attempt + 1})...")
+                response = client.models.generate_content(
+                    model=model_name,
+                    contents=prompt_text,
+                    config=types.GenerateContentConfig(
+                        response_mime_type="application/json",
+                        temperature=0.2,
+                    ),
+                )
+                raw_text = (response.text or "").strip()
+                if raw_text.startswith("```"):
+                    raw_text = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw_text, flags=re.IGNORECASE).strip()
+                parsed = json.loads(raw_text)
+                if isinstance(parsed, list) and len(parsed) > 0:
+                    return parsed
+                break
+            except Exception as e:
+                err_str = str(e)
+                print(f"{model_name} error: {err_str}")
+                is_transient = (
+                    ("503" in err_str)
+                    or ("429" in err_str)
+                    or ("500" in err_str)
+                    or ("504" in err_str)
+                    or ("UNAVAILABLE" in err_str)
+                    or ("RESOURCE_EXHAUSTED" in err_str)
+                )
+                if is_transient and attempt < len(backoff_seconds):
+                    wait_s = backoff_seconds[attempt]
+                    print(f"Transient error, waiting {wait_s}s before retry...")
+                    time.sleep(wait_s)
+                else:
+                    break
     return None
 
 
-# 1. Current Affairs JSON aligned with exam GS subjects & current events
+# 1. Current Affairs JSON across 15 GS-aligned exam categories
 ca_prompt = f"""
 Role: Exam-Focused Current Affairs Extractor for Haryana & India (HSSC, HCS, SSC, UPSC, Railways).
 Date Window: Strictly between {start_date} and {end_date}.
 
-Extract ALL verified, exam-relevant updates for Haryana and India covering GS & Current Affairs topics:
-- Government Schemes & Policies
-- Polity, Constitution, Parliament & Judiciary
-- Economy, Banking, Trade & Indices
-- Geography, Rivers, Wildlife, National Parks & Ramsar Sites
-- Science, Space (ISRO), Defence (DRDO/Forces) & Technology
-- Art, Culture, Heritage, Festivals, Awards & Sports
-- Important Days, Summits, MoUs & Books/Authors
+Extract ALL verified, exam-relevant updates for Haryana and India across these 15 important categories:
+1. Government Schemes & Policies
+2. Appointments & Resignations
+3. Awards & Honours
+4. Sports & Championships
+5. Rankings & Indices
+6. Polity, Constitution & Governance
+7. Economy, Banking & Finance
+8. Science, Space & Technology
+9. Defence & National Security
+10. Environment, Ecology & Wildlife
+11. Art, Culture & Heritage
+12. Geography & Infrastructure
+13. International Relations & Summits
+14. Books, Authors & Persons in News
+15. Important Days & Themes
 
 Rules:
 - Do not cap at a fixed count; include every distinct exam-relevant update from the 7-day window.
@@ -232,7 +266,10 @@ ca_output = {
 with open("c_affairs.json", "w", encoding="utf-8") as f:
     json.dump(ca_output, f, ensure_ascii=False, indent=2)
 
-# 2. Government Jobs JSON (Current Jobs + Upcoming Jobs; exclude already-expired jobs)
+# Small pause between back-to-back Gemini calls
+time.sleep(2)
+
+# 2. Government Jobs JSON (Current Jobs + Upcoming Jobs; exclude expired jobs)
 jobs_prompt = f"""
 Today's Date (IST): {today_str}
 
@@ -252,7 +289,7 @@ Rules:
     "title": "Job heading",
     "start_date": "DD MMM YYYY",
     "last_date": "DD MMM YYYY",
-    "url": "https://parikshasarathi.com/..."
+    "url": "[https://parikshasarathi.com/](https://parikshasarathi.com/)..."
   }}
 ]
 
@@ -269,7 +306,7 @@ for job in raw_extracted_jobs:
     s_dt = parse_dd_mmm_yyyy(job.get("start_date", ""))
     l_dt = parse_dd_mmm_yyyy(job.get("last_date", ""))
     if l_dt and l_dt < today_date:
-        continue  # Already closed/expired
+        continue
 
     job_copy = dict(job)
     if s_dt and s_dt > today_date:
@@ -283,7 +320,7 @@ all_active_and_upcoming = current_jobs + upcoming_jobs
 
 jobs_output = {
     "last_updated_ist": now_ist.strftime("%d %b %Y, %I:%M %p IST"),
-    "source": "https://parikshasarathi.com/",
+    "source": "[https://parikshasarathi.com/](https://parikshasarathi.com/)",
     "total_count": len(all_active_and_upcoming),
     "current_count": len(current_jobs),
     "upcoming_count": len(upcoming_jobs),
