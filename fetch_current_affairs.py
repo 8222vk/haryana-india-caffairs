@@ -17,13 +17,14 @@ today_str = now_ist.strftime("%d %b %Y")
 end_date = (now_ist - timedelta(days=1)).strftime("%d %b %Y")
 start_date_7d = (now_ist - timedelta(days=7)).strftime("%d %b %Y")
 start_date_14d = (now_ist - timedelta(days=14)).strftime("%d %b %Y")
+start_date_30d = (now_ist - timedelta(days=30)).strftime("%d %b %Y")
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
 }
 
 
-def get_combined_rss(queries: list[str], window_days: int = 7, max_per_query: int = 60) -> str:
+def get_combined_rss(queries: list[str], window_days: int = 7, max_per_query: int = 75) -> str:
     seen_titles = set()
     items = []
     for q in queries:
@@ -36,7 +37,7 @@ def get_combined_rss(queries: list[str], window_days: int = 7, max_per_query: in
             if raw_title and clean_key not in seen_titles:
                 seen_titles.add(clean_key)
                 pub_date = entry.get("published", "")
-                summary = BeautifulSoup(entry.get("summary", ""), "html.parser").get_text(" ", strip=True)[:220]
+                summary = BeautifulSoup(entry.get("summary", ""), "html.parser").get_text(" ", strip=True)[:240]
                 items.append(f"- [{pub_date}] {raw_title} | Context: {summary}")
     return "\n".join(items) if items else "- No headlines fetched."
 
@@ -130,7 +131,6 @@ def enrich_job_dates(job_candidates: list[dict]) -> list[dict]:
     return enriched
 
 
-# Queries aligned with all PDF subjects (Haryana Schemes, Polity, Economy, History/Heritage, Geography/Environment, Science/AI, Sports, Culture)
 haryana_queries = [
     "Haryana government scheme OR Haryana cabinet OR Nayab Singh Saini OR Haryana budget",
     "Haryana appointment OR HSSC OR Haryana High Court OR Right to Service Haryana",
@@ -151,8 +151,8 @@ india_queries = [
     "India international summit OR bilateral MoU OR global index ranking OR important day theme",
 ]
 
-haryana_news = get_combined_rss(haryana_queries, window_days=7, max_per_query=55)
-india_news = get_combined_rss(india_queries, window_days=7, max_per_query=55)
+haryana_news = get_combined_rss(haryana_queries, window_days=7, max_per_query=75)
+india_news = get_combined_rss(india_queries, window_days=7, max_per_query=75)
 raw_jobs = enrich_job_dates(scrape_pariksha_sarathi_candidates())
 
 api_key = os.environ.get("GEMINI_API_KEY")
@@ -215,11 +215,11 @@ def build_ca_prompt(win_start: str, win_end: str, h_text: str, i_text: str) -> s
 Role: Exam-Oriented General Studies & Current Affairs Compiler (RWA GS Sudha, Drishti IAS, HSSC, HCS, SSC, UPSC style).
 Date Window: Strictly between {win_start} and {win_end}.
 
-Generate 40 to 55 comprehensive, exam-focused Current Affairs cards (around 12-18 Haryana-specific cards and 28-37 National/International GS cards) covering all major exam subjects:
-- History, Archaeology & Heritage (e.g., IVC/Rakhigarhi, monuments, historical anniversaries)
+Count Requirement: Include AT LEAST 40 verified, exam-focused Current Affairs items (include every distinct exam-relevant update without cutting off at an upper cap—40 to 80+ items are all welcome). Cover both Haryana-specific and National/International GS topics:
+- History, Archaeology & Heritage
 - Geography, Rivers, Dams, Wildlife, National Parks, Ramsar Sites & Environment
 - Indian Polity, Constitution, Governance, Bills, Judiciary & Administrative Reforms
-- Economy, Budget, GST, Banking, Schemes & Welfare Initiatives (eligibility, outlay, objectives)
+- Economy, Budget, GST, Banking, Schemes & Welfare Initiatives
 - Science, Space, Defence, AI, Drones, Clean Energy & Digital Governance
 - Art, Culture, Festivals, GI Tags, Books/Authors, Awards, Appointments, Rankings & Sports
 
@@ -227,14 +227,13 @@ CRITICAL STRUCTURE & WORD COUNT RULES (MUST FOLLOW):
 1. Each item MUST contain:
    - "date": "DD MMM YYYY"
    - "region": "Haryana" (if the news/scheme/event is specifically related to Haryana or Chandigarh) OR "India" (for national/international news)
-   - "category": Subject/Topic name (e.g., "Polity & Governance", "Schemes & Welfare", "Geography & Environment", "Economy & Budget", "Science & Tech", "History & Heritage", "Sports & Awards")
+   - "category": Subject/Topic name
    - "title": Crisp, exam-style topic heading in English (6-12 words)
    - "title_hi": Crisp, exam-style topic heading in Hindi (6-12 words)
    - "details": Detailed 50 to 150 words explanation in English structured like RWA/Drishti exam notes (Why in News, Key Facts/Figures/Articles/Locations, Objectives/Significance, and Static GS Link).
    - "details_hi": Detailed 50 to 150 words explanation in Hindi structured like RWA/Drishti exam notes (चर्चा में क्यों, मुख्य बिंदु/आँकड़े/स्थान, उद्देश्य एवं परीक्षा उपयोगी तथ्य).
-2. Ensure BOTH "details" and "details_hi" are strictly between 50 and 150 words each—never 1-line summaries.
-3. Keep all facts, figures, dates, and names accurate. No MCQs/Q&A format, no political speeches, no crime/accidents.
-4. Sort newest first by date (DD MMM YYYY).
+2. Both "details" and "details_hi" must be 50 to 150 words each—never 1-line summaries.
+3. No MCQs/Q&A format, no political speeches, no crime/accidents. Sort newest first by date (DD MMM YYYY).
 
 HARYANA HEADLINES:
 {h_text}
@@ -242,7 +241,7 @@ HARYANA HEADLINES:
 INDIA HEADLINES:
 {i_text}
 
-Output ONLY a valid JSON array:
+Output ONLY a valid JSON array (at least 40 items, no upper limit):
 [
   {{
     "date": "DD MMM YYYY",
@@ -258,46 +257,58 @@ Output ONLY a valid JSON array:
 
 
 active_window_label = f"{start_date_7d} to {end_date}"
-ca_items = call_gemini_json(build_ca_prompt(start_date_7d, end_date, haryana_news, india_news))
+ca_items = call_gemini_json(build_ca_prompt(start_date_7d, end_date, haryana_news, india_news)) or []
 
-if not ca_items or len(ca_items) < 40:
-    print(f"Got {len(ca_items) if ca_items else 0} items; expanding window to 14 days...")
-    haryana_14d = get_combined_rss(haryana_queries, window_days=14, max_per_query=55)
-    india_14d = get_combined_rss(india_queries, window_days=14, max_per_query=55)
-    expanded_items = call_gemini_json(build_ca_prompt(start_date_14d, end_date, haryana_14d, india_14d))
-    if expanded_items and len(expanded_items) > (len(ca_items) if ca_items else 0):
-        ca_items = expanded_items
+if len(ca_items) < 40:
+    print(f"Got {len(ca_items)} items in 7d; expanding window to 14 days...")
+    haryana_14d = get_combined_rss(haryana_queries, window_days=14, max_per_query=75)
+    india_14d = get_combined_rss(india_queries, window_days=14, max_per_query=75)
+    expanded_14d = call_gemini_json(build_ca_prompt(start_date_14d, end_date, haryana_14d, india_14d)) or []
+    if len(expanded_14d) > len(ca_items):
+        ca_items = expanded_14d
         active_window_label = f"{start_date_14d} to {end_date}"
+
+if len(ca_items) < 40:
+    print(f"Got {len(ca_items)} items in 14d; expanding window to 30 days to meet minimum 40...")
+    haryana_30d = get_combined_rss(haryana_queries, window_days=30, max_per_query=75)
+    india_30d = get_combined_rss(india_queries, window_days=30, max_per_query=75)
+    expanded_30d = call_gemini_json(build_ca_prompt(start_date_30d, end_date, haryana_30d, india_30d)) or []
+    if len(expanded_30d) > len(ca_items):
+        ca_items = expanded_30d
+        active_window_label = f"{start_date_30d} to {end_date}"
 
 if not ca_items:
     raise RuntimeError("Failed to generate current affairs JSON.")
 
-ca_items = ca_items[:55]
-
-# Keep backward-compatible fields (`lang_hi`) alongside rich `title_hi`, `details`, `details_hi`, `region`
-normalized_items = []
+# Deduplicate by normalized English title while keeping ALL items (no upper cap)
+deduped_items = []
+seen_ca_keys = set()
 for item in ca_items:
-    region_val = "Haryana" if str(item.get("region", "")).strip().lower() == "haryana" else "India"
-    title_en = item.get("title", "").strip()
-    title_hi = item.get("title_hi", item.get("lang_hi", "")).strip()
-    details_en = item.get("details", "").strip()
-    details_hi = item.get("details_hi", "").strip()
-    normalized_items.append({
-        "date": item.get("date", today_str),
-        "region": region_val,
-        "category": item.get("category", "General Studies"),
-        "title": title_en,
-        "title_hi": title_hi,
-        "details": details_en,
-        "details_hi": details_hi,
-        "lang_hi": title_hi,
-    })
+    title_en = str(item.get("title", "")).strip()
+    dedupe_key = re.sub(r"\W+", "", title_en.lower())
+    if title_en and dedupe_key not in seen_ca_keys:
+        seen_ca_keys.add(dedupe_key)
+        region_val = "Haryana" if str(item.get("region", "")).strip().lower() == "haryana" else "India"
+        title_hi = str(item.get("title_hi", item.get("lang_hi", ""))).strip()
+        details_en = str(item.get("details", "")).strip()
+        details_hi = str(item.get("details_hi", "")).strip()
+        deduped_items.append({
+            "date": str(item.get("date", today_str)).strip(),
+            "region": region_val,
+            "category": str(item.get("category", "General Studies")).strip(),
+            "title": title_en,
+            "title_hi": title_hi,
+            "details": details_en,
+            "details_hi": details_hi,
+            "lang_hi": title_hi,
+        })
 
 ca_output = {
     "last_updated_ist": now_ist.strftime("%d %b %Y, %I:%M %p IST"),
     "window": active_window_label,
-    "total_count": len(normalized_items),
-    "items": normalized_items,
+    "minimum_count": 40,
+    "total_count": len(deduped_items),
+    "items": deduped_items,
 }
 
 with open("c_affairs.json", "w", encoding="utf-8") as f:
@@ -369,6 +380,6 @@ with open("jobs.json", "w", encoding="utf-8") as f:
     json.dump(jobs_output, f, ensure_ascii=False, indent=2)
 
 print(
-    f"Saved {len(normalized_items)} detailed current affairs cards, "
+    f"Saved {len(deduped_items)} current affairs tiles (no upper cap, min 40), "
     f"{len(current_jobs)} current jobs, and {len(upcoming_jobs)} upcoming jobs."
 )
