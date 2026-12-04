@@ -23,7 +23,7 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
 }
 
-# Clean headings (without dates in headings) + dates & details inside description/details
+# Clean headings (no dates in headings) + dates and point-wise facts inside description
 ANCHOR_MILESTONE_ITEMS = [
     {
         "date": "23 Sep 2018",
@@ -32,19 +32,16 @@ ANCHOR_MILESTONE_ITEMS = [
         "title": "Ayushman Bharat Yojana (PM-JAY)",
         "title_hi": "आयुष्मान भारत योजना",
         "details": (
-            "Ayushman Bharat Yojana (PM-JAY) was launched on 23 September 2018 in Ranchi, Jharkhand, to provide health "
-            "insurance coverage of up to ₹5 lakh per family per year for secondary and tertiary care hospitalization. "
-            "Implemented by the National Health Authority (NHA) under a 60:40 Centre-State cost-sharing ratio (90:10 for "
-            "Himalayan and North-Eastern states), the scheme targets economically vulnerable families and has been expanded "
-            "to cover senior citizens aged 70 years and above. Exam Point: Key health and welfare scheme for UPSC, SSC, "
-            "and HSSC/HCS exams."
+            "• Launch & Date: Launched on 23 September 2018 in Ranchi, Jharkhand.\n"
+            "• Core Benefit: Health insurance cover of up to ₹5 lakh per family per year for secondary and tertiary hospitalization.\n"
+            "• Funding & Nodal Body: Implemented by the National Health Authority (NHA) in a 60:40 Centre-State ratio (90:10 for Himalayan and North-Eastern states).\n"
+            "• Coverage & Exam Point: Targets bottom 50% vulnerable families and includes senior citizens aged 70+; key welfare scheme for UPSC, SSC, and HSSC/HCS."
         ),
         "details_hi": (
-            "आयुष्मान भारत योजना (PM-JAY) 23 सितंबर 2018 को रांची, झारखंड में लागू की गई। इस योजना के अंतर्गत पात्र "
-            "परिवारों को द्वितीयक और तृतीयक अस्पताल उपचार के लिए प्रति वर्ष ₹5 लाख तक का स्वास्थ्य बीमा कवर मिलता है। "
-            "राष्ट्रीय स्वास्थ्य प्राधिकरण (NHA) द्वारा संचालित इस योजना में केंद्र व राज्यों की हिस्सेदारी सामान्यतः 60:40 "
-            "(पूर्वोत्तर व हिमालयी राज्यों में 90:10) है, और इसका लाभ 70 वर्ष व उससे अधिक आयु के वरिष्ठ नागरिकों को भी "
-            "दिया गया है। परीक्षा बिंदु: स्वास्थ्य और सामाजिक सुरक्षा से जुड़ा महत्वपूर्ण विषय।"
+            "• लागू होने की तिथि व स्थान: 23 सितंबर 2018 को रांची, झारखंड से लागू की गई।\n"
+            "• मुख्य लाभ: माध्यमिक और तृतीयक अस्पताल उपचार के लिए प्रति परिवार प्रति वर्ष ₹5 लाख तक का स्वास्थ्य बीमा कवर।\n"
+            "• संचालन व हिस्सेदारी: राष्ट्रीय स्वास्थ्य प्राधिकरण (NHA) द्वारा संचालित; केंद्र-राज्य अनुपात सामान्यतः 60:40 (पूर्वोत्तर व हिमालयी राज्यों में 90:10)।\n"
+            "• विस्तार व परीक्षा बिंदु: पात्र कमजोर परिवारों के साथ 70 वर्ष व उससे अधिक आयु के वरिष्ठ नागरिकों तक विस्तारित; UPSC, SSC व HSSC/HCS के लिए महत्वपूर्ण।"
         ),
         "lang_hi": "आयुष्मान भारत योजना",
     },
@@ -55,17 +52,14 @@ ANCHOR_MILESTONE_ITEMS = [
         "title": "39th Surajkund International Crafts Mela",
         "title_hi": "39वां सूरजकुंड महोत्सव",
         "details": (
-            "The 39th Surajkund International Crafts Mela was organized from 31 January to 15 February 2026 at "
-            "Surajkund, Faridabad, Haryana. The fair showcased Indian handicrafts, handlooms, folk traditions, and "
-            "cultural performances alongside theme and partner highlights, reinforcing local artisans and cultural tourism. "
-            "Exam Point: Originally started in 1987, Surajkund Mela in Faridabad is an important Haryana art and "
-            "culture topic for HSSC and HCS exams."
+            "• Dates & Venue: Organized from 31 January to 15 February 2026 at Surajkund, Faridabad, Haryana.\n"
+            "• Highlights: Showcased Indian handicrafts, handlooms, folk arts, and cultural performances with partner and theme highlights.\n"
+            "• Static & Exam Point: Surajkund Mela began in 1987 in Faridabad; important Haryana art, culture, and tourism topic for HSSC and HCS exams."
         ),
         "details_hi": (
-            "39वें सूरजकुंड महोत्सव का आयोजन 31 जनवरी से 15 फरवरी 2026 तक सूरजकुंड, फरीदाबाद में किया गया। इस मेले में "
-            "हस्तशिल्प, हथकरघा, लोककला और सांस्कृतिक प्रस्तुतियों के माध्यम से कारीगरों तथा सांस्कृतिक विरासत को बढ़ावा "
-            "दिया गया। परीक्षा बिंदु: 1987 में शुरू हुए सूरजकुंड मेले का आयोजन फरीदाबाद में होता है और यह HSSC व HCS "
-            "परीक्षाओं के लिए महत्वपूर्ण है।"
+            "• तिथि व स्थान: 31 जनवरी से 15 फरवरी 2026 तक सूरजकुंड, फरीदाबाद (हरियाणा) में आयोजित।\n"
+            "• मुख्य आकर्षण: हस्तशिल्प, हथकरघा, लोककला और सांस्कृतिक प्रस्तुतियों के माध्यम से कारीगरों व सांस्कृतिक विरासत का प्रदर्शन।\n"
+            "• परीक्षा बिंदु: सूरजकुंड मेले की शुरुआत 1987 में हुई थी; फरीदाबाद का यह आयोजन HSSC व HCS परीक्षाओं के लिए महत्वपूर्ण है।"
         ),
         "lang_hi": "39वां सूरजकुंड महोत्सव",
     },
@@ -263,7 +257,7 @@ def build_ca_prompt(win_start: str, win_end: str, h_text: str, i_text: str) -> s
 Role: Exam-Oriented General Studies & Current Affairs Compiler (RWA GS Sudha, Drishti IAS, HSSC, HCS, SSC, UPSC style).
 Date Window: Strictly between {win_start} and {win_end}.
 
-Count Requirement: Include AT LEAST 40 verified, exam-focused Current Affairs items (no upper limit—include all distinct exam-relevant updates). Cover both Haryana-specific and National/International GS topics:
+Count Requirement: Include AT LEAST 40 verified, exam-focused Current Affairs items with NO upper limit (include every distinct exam-relevant update). Cover both Haryana-specific and National/International GS topics:
 - History, Archaeology & Heritage
 - Geography, Rivers, Dams, Wildlife, National Parks, Ramsar Sites & Environment
 - Indian Polity, Constitution, Governance, Bills, Judiciary & Administrative Reforms
@@ -273,14 +267,14 @@ Count Requirement: Include AT LEAST 40 verified, exam-focused Current Affairs it
 
 CRITICAL STRUCTURE & WORD COUNT RULES (MUST FOLLOW):
 1. Each item MUST contain:
-   - "date": Relevant date in "DD MMM YYYY" format (for sorting/reference)
+   - "date": Relevant date in "DD MMM YYYY" format
    - "region": "Haryana" (if specifically related to Haryana or Chandigarh) OR "India" (for national/international news)
    - "category": Subject/Topic name
-   - "title": Clean, concise topic heading in English WITHOUT dates or date ranges inside the heading (e.g., "Ayushman Bharat Yojana (PM-JAY)")
-   - "title_hi": हिंदी में संक्षिप्त व स्पष्ट शीर्षक बिना किसी तिथि/अवधि के (जैसे: "आयुष्मान भारत योजना")
-   - "details": Concise exam explanation in English (typically 50-120 words, and up to 200+ words if needed for multi-point updates) that explicitly includes key dates, locations/figures, and exam points inside the description text.
-   - "details_hi": हिंदी में संक्षिप्त व स्पष्ट परीक्षा व्याख्या (आमतौर पर 50-120 शब्द, और आवश्यकतानुसार 200+ शब्द तक) जिसमें महत्वपूर्ण तिथियां, स्थान, आँकड़े और मुख्य बिंदु विवरण के भीतर शामिल हों।
-2. Put dates in "details" and "details_hi" (and "date"), NOT in "title" or "title_hi".
+   - "title": Clean, concise topic heading in English WITHOUT dates or date ranges inside the heading
+   - "title_hi": हिंदी में संक्षिप्त व स्पष्ट शीर्षक बिना किसी तिथि/अवधि के
+   - "details": Concise point-wise exam notes in English (typically 50-120 words, and up to 200+ words when needed for multi-point updates) using "• " bullet lines that include exact dates, places, figures, and exam relevance inside the description.
+   - "details_hi": हिंदी में संक्षिप्त व बिंदुवार परीक्षा नोट्स (आमतौर पर 50-120 शब्द, और आवश्यकतानुसार 200+ शब्द तक) "• " बुलेट बिंदुओं के साथ जिनमें तिथियां, स्थान, आँकड़े और परीक्षा बिंदु विवरण के भीतर शामिल हों।
+2. Never put dates in "title" or "title_hi"—always show dates inside "details" and "details_hi".
 3. No MCQs/Q&A format, no political speeches, no crime/accidents. Sort newest first by date.
 
 HARYANA HEADLINES:
@@ -297,8 +291,8 @@ Output ONLY a valid JSON array (minimum 40 items, no upper limit):
     "category": "Schemes & Welfare",
     "title": "Clean Topic Heading Without Date",
     "title_hi": "बिना तिथि का स्पष्ट हिंदी शीर्षक",
-    "details": "Concise exam explanation (50-120 words default; up to 200+ words if needed) containing key dates, places, figures, and GS relevance.",
-    "details_hi": "संक्षिप्त व स्पष्ट हिंदी व्याख्या (आमतौर पर 50-120 शब्द; आवश्यकतानुसार 200+ शब्द तक) जिसमें तिथियां, स्थान, आँकड़े और मुख्य बिंदु शामिल हों।"
+    "details": "• Key Point 1 (with date/place/figure): Concise detail.\\n• Key Point 2: Exam relevance.",
+    "details_hi": "• मुख्य बिंदु 1 (तिथि/स्थान/आँकड़े सहित): संक्षिप्त विवरण।\\n• मुख्य बिंदु 2: परीक्षा उपयोगी तथ्य।"
   }}
 ]
 """
