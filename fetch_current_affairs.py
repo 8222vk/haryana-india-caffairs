@@ -14,7 +14,7 @@ IST = timezone(timedelta(hours=5, minutes=30))
 now_ist = datetime.now(IST)
 today_date = now_ist.date()
 today_str = now_ist.strftime("%d %b %Y")
-end_date = now_ist.strftime("%d %b %Y")
+end_date = today_str
 start_date_7d = (now_ist - timedelta(days=7)).strftime("%d %b %Y")
 start_date_14d = (now_ist - timedelta(days=14)).strftime("%d %b %Y")
 start_date_30d = (now_ist - timedelta(days=30)).strftime("%d %b %Y")
@@ -23,49 +23,8 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
 }
 
-# Milestone & key-date exam reference cards (clean headings without dates; exact dates & facts inside bullet points)
-ANCHOR_MILESTONE_ITEMS = [
-    {
-        "date": "23 Sep 2018",
-        "region": "India",
-        "category": "Schemes & Welfare",
-        "title": "Ayushman Bharat Yojana (PM-JAY)",
-        "title_hi": "आयुष्मान भारत योजना (PM-JAY)",
-        "details": (
-            "• Launch Date & Venue: Launched on 23 September 2018 in Ranchi, Jharkhand, by Prime Minister Narendra Modi.\n"
-            "• Health Cover: Provides cashless health insurance coverage of up to ₹5 lakh per family per year for secondary and tertiary care hospitalization.\n"
-            "• Implementation & Ratio: Managed by the National Health Authority (NHA) in a 60:40 Centre-State funding ratio (90:10 for North-Eastern and Himalayan states).\n"
-            "• Expansion & Exam Point: Expanded to cover all senior citizens aged 70 years and above regardless of income; a key welfare scheme for UPSC, SSC, and HSSC/HCS."
-        ),
-        "details_hi": (
-            "• लागू होने की तिथि व स्थान: आयुष्मान भारत प्रधानमंत्री जन आरोग्य योजना (AB-PMJAY) 23 सितंबर 2018 को रांची (झारखंड) में प्रधानमंत्री नरेंद्र मोदी द्वारा शुरू की गई।\n"
-            "• स्वास्थ्य बीमा लाभ: इसके तहत द्वितीयक और तृतीयक अस्पताल में भर्ती के लिए प्रति परिवार प्रति वर्ष ₹5 लाख तक का स्वास्थ्य बीमा कवर मिलता है।\n"
-            "• संचालन व विस्तार: इसे राष्ट्रीय स्वास्थ्य प्राधिकरण (NHA) द्वारा संचालित किया जाता है; यह लगभग 50 करोड़ लोगों को लक्षित करती है और इसका विस्तार 70 वर्ष व उससे अधिक आयु के वरिष्ठ नागरिकों तक किया गया है।"
-        ),
-        "lang_hi": "आयुष्मान भारत योजना (PM-JAY)",
-    },
-    {
-        "date": "31 Jan 2026",
-        "region": "Haryana",
-        "category": "Art, Culture & Heritage",
-        "title": "39th Surajkund International Crafts Mela",
-        "title_hi": "39वां सूरजकुंड अंतरराष्ट्रीय शिल्प मेला",
-        "details": (
-            "• Event Dates & Venue: Organized from 31 January to 15 February 2026 at Surajkund, Faridabad, Haryana.\n"
-            "• Key Highlights: Showcased Indian handicrafts, handlooms, folk traditions, and cultural performances, with Uttar Pradesh and Meghalaya featured as Theme States for 2026.\n"
-            "• Static & Exam Point: Started in 1987 and upgraded to international status in 2013; jointly organized by Haryana Tourism and Union Ministries—a high-priority topic for HSSC and HCS."
-        ),
-        "details_hi": (
-            "• आयोजन तिथि व स्थान: 39वें सूरजकुंड अंतरराष्ट्रीय शिल्प मेले का आयोजन 31 जनवरी से 15 फरवरी 2026 तक सूरजकुंड, फरीदाबाद (हरियाणा) में किया गया।\n"
-            "• मुख्य विशेषताएँ: मेले में भारतीय हस्तशिल्प, हथकरघा, लोक परंपराओं और सांस्कृतिक प्रस्तुतियों को प्रदर्शित किया गया, जिसमें 2026 के लिए उत्तर प्रदेश और मेघालय थीम राज्य रहे।\n"
-            "• परीक्षा बिंदु: सूरजकुंड मेला 1987 से आयोजित हो रहा है और इसे हरियाणा पर्यटन तथा केंद्रीय मंत्रालयों के सहयोग से संचालित किया जाता है।"
-        ),
-        "lang_hi": "39वां सूरजकुंड अंतरराष्ट्रीय शिल्प मेला",
-    },
-]
 
-
-def get_combined_rss(queries: list[str], window_days: int = 7, max_per_query: int = 75) -> str:
+def get_combined_rss(queries: list[str], window_days: int = 7, max_per_query: int = 80) -> str:
     seen_titles = set()
     items = []
     for q in queries:
@@ -175,7 +134,7 @@ def enrich_job_dates(job_candidates: list[dict]) -> list[dict]:
 haryana_queries = [
     "Haryana government scheme OR Haryana cabinet OR Nayab Singh Saini OR Haryana budget",
     "Haryana appointment OR HSSC OR Haryana High Court OR Right to Service Haryana",
-    "Haryana sports medal OR Haryana athlete OR Surajkund OR Gita Mahotsav OR Rakhigarhi",
+    "Haryana sports medal OR Haryana athlete OR Kurukshetra OR Gita Mahotsav OR Gurugram",
     "Haryana AI mission OR Haryana drone OR hydrogen train OR Haryana infrastructure IMT",
     "Haryana agriculture MSP OR Bhavantar Bharpai OR Aravalli Haryana OR wetland Haryana",
 ]
@@ -192,8 +151,8 @@ india_queries = [
     "India international summit OR bilateral MoU OR global index ranking OR important day theme",
 ]
 
-haryana_news = get_combined_rss(haryana_queries, window_days=7, max_per_query=75)
-india_news = get_combined_rss(india_queries, window_days=7, max_per_query=75)
+haryana_news = get_combined_rss(haryana_queries, window_days=7, max_per_query=80)
+india_news = get_combined_rss(india_queries, window_days=7, max_per_query=80)
 raw_jobs = enrich_job_dates(scrape_pariksha_sarathi_candidates())
 
 api_key = os.environ.get("GEMINI_API_KEY")
@@ -254,10 +213,10 @@ def call_gemini_json(prompt_text: str):
 def build_ca_prompt(win_start: str, win_end: str, h_text: str, i_text: str) -> str:
     return f"""
 Role: Exam-Oriented General Studies & Current Affairs Compiler (RWA GS Sudha, Drishti IAS, HSSC, HCS, SSC, UPSC style).
-Date Window: Strictly between {win_start} and {win_end} (including today's events on {win_end}).
+Strict Recency Window: Include ONLY current events from {win_start} to {win_end} (including today's events on {win_end}). DO NOT include old/historical/past-year events unless they are actively in the news during {win_start} to {win_end}.
 
-Count Requirement: Include AT LEAST 40 verified, exam-focused Current Affairs items with NO upper limit (include every distinct exam-relevant update). Cover both Haryana-specific and National/International GS topics:
-- Schemes & Welfare Initiatives (eligibility, launch date, outlay, beneficiaries)
+Count Requirement: Include AT LEAST 40 distinct, verified current events from {win_start} to {win_end} with NO upper limit (include every distinct recent event without cutting off at an upper cap). Cover both Haryana-specific and National/International GS topics:
+- Schemes & Welfare Initiatives
 - Polity, Constitution, Governance, Bills, Judiciary & Administrative Reforms
 - Economy, Budget, GST, Banking, Trade & Infrastructure
 - Agriculture, MSP, Irrigation & Rural Development
@@ -268,14 +227,14 @@ Count Requirement: Include AT LEAST 40 verified, exam-focused Current Affairs it
 
 CRITICAL STRUCTURE & WORD COUNT RULES (MUST FOLLOW):
 1. Each item MUST contain:
-   - "date": Relevant date in "DD MMM YYYY" format
+   - "date": Exact event date in "DD MMM YYYY" format within {win_start} to {win_end} (e.g., "04 Dec 2026")
    - "region": "Haryana" (if specifically related to Haryana or Chandigarh) OR "India" (for national/international news)
    - "category": Subject/Topic name
    - "title": Clean, concise topic heading in English WITHOUT dates or date ranges inside the heading
    - "title_hi": हिंदी में संक्षिप्त व स्पष्ट शीर्षक बिना किसी तिथि/अवधि के
    - "details": Concise point-wise exam notes in English (typically 50-120 words, and up to 200+ words when needed for multi-point updates) formatted as 3 to 4 "• " bullet points embedding exact event dates, date ranges, locations, figures, and static GS/exam facts inside the description.
-   - "details_hi": हिंदी में संक्षिप्त व बिंदुवार परीक्षा नोट्स (आमतौर पर 50-120 शब्द, और आवश्यकतानुसार 200+ शब्द तक) 3 से 4 "• " बुलेट बिंदुओं के रूप में (जैसे: "• तिथि व स्थान: ...", "• मुख्य बिंदु: ...", "• परीक्षा बिंदु: ...") जिनमें सभी तिथियां, स्थान, आँकड़े और परीक्षा तथ्य विवरण के भीतर शामिल हों।
-2. NEVER put dates in "title" or "title_hi" — always show event dates inside "details" and "details_hi".
+   - "details_hi": हिंदी में संक्षिप्त व बिंदुवार परीक्षा नोट्स (आमतौर पर 50-120 शब्द, और आवश्यकतानुसार 200+ शब्द तक) 3 से 4 "• " बुलेट बिंदुओं के रूप में जिनमें तिथियां, स्थान, आँकड़े और परीक्षा तथ्य विवरण के भीतर शामिल हों।
+2. NEVER put dates in "title" or "title_hi" — always show dates inside "details" and "details_hi".
 3. No MCQs/Q&A format, no political speeches, no crime/accidents. Sort newest first by date.
 
 HARYANA HEADLINES:
@@ -284,7 +243,7 @@ HARYANA HEADLINES:
 INDIA HEADLINES:
 {i_text}
 
-Output ONLY a valid JSON array (minimum 40 items, no upper limit):
+Output ONLY a valid JSON array (minimum 40 items from {win_start} to {win_end}, no upper limit):
 [
   {{
     "date": "DD MMM YYYY",
@@ -304,8 +263,8 @@ ca_items = call_gemini_json(build_ca_prompt(start_date_7d, end_date, haryana_new
 
 if len(ca_items) < 40:
     print(f"Got {len(ca_items)} items in 7d; expanding window to 14 days...")
-    haryana_14d = get_combined_rss(haryana_queries, window_days=14, max_per_query=75)
-    india_14d = get_combined_rss(india_queries, window_days=14, max_per_query=75)
+    haryana_14d = get_combined_rss(haryana_queries, window_days=14, max_per_query=80)
+    india_14d = get_combined_rss(india_queries, window_days=14, max_per_query=80)
     expanded_14d = call_gemini_json(build_ca_prompt(start_date_14d, end_date, haryana_14d, india_14d)) or []
     if len(expanded_14d) > len(ca_items):
         ca_items = expanded_14d
@@ -313,21 +272,19 @@ if len(ca_items) < 40:
 
 if len(ca_items) < 40:
     print(f"Got {len(ca_items)} items in 14d; expanding window to 30 days to meet minimum 40...")
-    haryana_30d = get_combined_rss(haryana_queries, window_days=30, max_per_query=75)
-    india_30d = get_combined_rss(india_queries, window_days=30, max_per_query=75)
+    haryana_30d = get_combined_rss(haryana_queries, window_days=30, max_per_query=80)
+    india_30d = get_combined_rss(india_queries, window_days=30, max_per_query=80)
     expanded_30d = call_gemini_json(build_ca_prompt(start_date_30d, end_date, haryana_30d, india_30d)) or []
     if len(expanded_30d) > len(ca_items):
         ca_items = expanded_30d
         active_window_label = f"{start_date_30d} to {end_date}"
 
-if not ca_items and not ANCHOR_MILESTONE_ITEMS:
+if not ca_items:
     raise RuntimeError("Failed to generate current affairs JSON.")
-
-combined_raw_items = list(ca_items) + ANCHOR_MILESTONE_ITEMS
 
 deduped_items = []
 seen_ca_keys = set()
-for item in combined_raw_items:
+for item in ca_items:
     title_en = str(item.get("title", "")).strip()
     dedupe_key = re.sub(r"\W+", "", title_en.lower())
     if title_en and dedupe_key not in seen_ca_keys:
@@ -424,6 +381,6 @@ with open("jobs.json", "w", encoding="utf-8") as f:
     json.dump(jobs_output, f, ensure_ascii=False, indent=2)
 
 print(
-    f"Saved {len(deduped_items)} current affairs tiles (no upper cap, min 40), "
+    f"Saved {len(deduped_items)} recent current affairs tiles ({active_window_label}, min 40, no upper cap), "
     f"{len(current_jobs)} current jobs, and {len(upcoming_jobs)} upcoming jobs."
 )
