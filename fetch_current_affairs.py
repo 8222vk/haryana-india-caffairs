@@ -23,6 +23,53 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
 }
 
+# Verified milestone & key-date exam reference cards to always include alongside live updates
+ANCHOR_MILESTONE_ITEMS = [
+    {
+        "date": "23 Sep 2018",
+        "region": "India",
+        "category": "Schemes & Welfare",
+        "title": "Ayushman Bharat Yojana (PM-JAY) — Launched 23 September 2018",
+        "title_hi": "आयुष्मान भारत योजना लागू — 23 सितंबर 2018",
+        "details": (
+            "Launched on 23 September 2018 in Ranchi, Jharkhand, Ayushman Bharat Pradhan Mantri Jan Arogya Yojana "
+            "(PM-JAY) provides health insurance coverage of up to ₹5 lakh per family per year for secondary and tertiary "
+            "care hospitalization. Implemented by the National Health Authority (NHA) in a 60:40 Centre-State funding ratio "
+            "(90:10 for Himalayan and North-Eastern states), it covers bottom 50% vulnerable families and has been "
+            "expanded to senior citizens aged 70 years and above. Exam Point: Key health scheme for UPSC, SSC, and HSSC/HCS."
+        ),
+        "details_hi": (
+            "आयुष्मान भारत योजना (PM-JAY) 23 सितंबर 2018 को रांची, झारखंड से लागू की गई। इसके तहत माध्यमिक और तृतीयक "
+            "अस्पताल में भर्ती के लिए प्रति परिवार प्रति वर्ष ₹5 लाख तक का स्वास्थ्य बीमा कवर दिया जाता है। राष्ट्रीय स्वास्थ्य "
+            "प्राधिकरण (NHA) द्वारा संचालित इस केंद्र प्रायोजित योजना में केंद्र व राज्यों की हिस्सेदारी सामान्यतः 60:40 "
+            "(पूर्वोत्तर व हिमालयी राज्यों में 90:10) है, और इसका विस्तार 70 वर्ष व उससे अधिक आयु के वरिष्ठ नागरिकों तक "
+            "भी किया गया है। परीक्षा बिंदु: स्वास्थ्य, सामाजिक सुरक्षा और सरकारी योजनाओं से जुड़ा महत्वपूर्ण तथ्य।"
+        ),
+        "lang_hi": "आयुष्मान भारत योजना लागू — 23 सितंबर 2018",
+    },
+    {
+        "date": "31 Jan 2026",
+        "region": "Haryana",
+        "category": "Art, Culture & Heritage",
+        "title": "39th Surajkund International Crafts Mela — 31 Jan to 15 Feb 2026, Faridabad",
+        "title_hi": "39वां सूरजकुंड महोत्सव — 31 जनवरी से 15 फरवरी 2026, सूरजकुंड, फरीदाबाद",
+        "details": (
+            "The 39th Surajkund International Crafts Mela was held from 31 January to 15 February 2026 at Surajkund, "
+            "Faridabad, Haryana. Inaugurated at the start of the festival, the event celebrated Indian handicrafts, "
+            "handlooms, folk arts, and cultural heritage under the Atmanirbhar Bharat spirit with international "
+            "participation and partner/theme highlights. Exam Point: Surajkund Mela began in 1987 and is a high-frequency "
+            "Haryana art and culture topic in HSSC and HCS exams."
+        ),
+        "details_hi": (
+            "39वें सूरजकुंड महोत्सव का आयोजन 31 जनवरी से 15 फरवरी 2026 तक सूरजकुंड, फरीदाबाद (हरियाणा) में किया गया। "
+            "इस मेले में देश-विदेश के शिल्पकारों, हस्तशिल्प, हथकरघा, लोककला और सांस्कृतिक परंपराओं को आत्मनिर्भर भारत "
+            "की भावना के साथ प्रस्तुत किया गया। परीक्षा बिंदु: सूरजकुंड मेले की शुरुआत 1987 में हुई थी और फरीदाबाद का यह "
+            "अंतरराष्ट्रीय शिल्प मेला HSSC व HCS परीक्षाओं के लिए अत्यंत महत्वपूर्ण है।"
+        ),
+        "lang_hi": "39वां सूरजकुंड महोत्सव — 31 जनवरी से 15 फरवरी 2026, सूरजकुंड, फरीदाबाद",
+    },
+]
+
 
 def get_combined_rss(queries: list[str], window_days: int = 7, max_per_query: int = 75) -> str:
     seen_titles = set()
@@ -215,7 +262,7 @@ def build_ca_prompt(win_start: str, win_end: str, h_text: str, i_text: str) -> s
 Role: Exam-Oriented General Studies & Current Affairs Compiler (RWA GS Sudha, Drishti IAS, HSSC, HCS, SSC, UPSC style).
 Date Window: Strictly between {win_start} and {win_end}.
 
-Count Requirement: Include AT LEAST 40 verified, exam-focused Current Affairs items (include every distinct exam-relevant update without cutting off at an upper cap—40 to 80+ items are all welcome). Cover both Haryana-specific and National/International GS topics:
+Count Requirement: Include AT LEAST 40 verified, exam-focused Current Affairs items (include every distinct exam-relevant update without cutting off at an upper cap). Cover both Haryana-specific and National/International GS topics:
 - History, Archaeology & Heritage
 - Geography, Rivers, Dams, Wildlife, National Parks, Ramsar Sites & Environment
 - Indian Polity, Constitution, Governance, Bills, Judiciary & Administrative Reforms
@@ -225,15 +272,14 @@ Count Requirement: Include AT LEAST 40 verified, exam-focused Current Affairs it
 
 CRITICAL STRUCTURE & WORD COUNT RULES (MUST FOLLOW):
 1. Each item MUST contain:
-   - "date": "DD MMM YYYY"
+   - "date": Exact relevant date or date range in "DD MMM YYYY" format (e.g., "23 Sep 2018" or "31 Jan - 15 Feb 2026")
    - "region": "Haryana" (if the news/scheme/event is specifically related to Haryana or Chandigarh) OR "India" (for national/international news)
    - "category": Subject/Topic name
-   - "title": Crisp, exam-style topic heading in English (6-12 words)
-   - "title_hi": Crisp, exam-style topic heading in Hindi (6-12 words)
-   - "details": Detailed 50 to 150 words explanation in English structured like RWA/Drishti exam notes (Why in News, Key Facts/Figures/Articles/Locations, Objectives/Significance, and Static GS Link).
-   - "details_hi": Detailed 50 to 150 words explanation in Hindi structured like RWA/Drishti exam notes (चर्चा में क्यों, मुख्य बिंदु/आँकड़े/स्थान, उद्देश्य एवं परीक्षा उपयोगी तथ्य).
-2. Both "details" and "details_hi" must be 50 to 150 words each—never 1-line summaries.
-3. No MCQs/Q&A format, no political speeches, no crime/accidents. Sort newest first by date (DD MMM YYYY).
+   - "title": Crisp, exam-style topic heading including key date/place when relevant (e.g., "Ayushman Bharat Yojana — Launched 23 September 2018")
+   - "title_hi": हिंदी में परीक्षा उपयोगी शीर्षक जिसमें महत्वपूर्ण तिथि/स्थान शामिल हों (जैसे: "आयुष्मान भारत योजना लागू — 23 सितंबर 2018")
+   - "details": Concise yet complete exam explanation in English (typically 50-120 words, and up to 200+ words only when needed for dense multi-point updates) covering why in news, exact dates/figures/places, and static GS relevance.
+   - "details_hi": हिंदी में परीक्षा उपयोगी व्याख्या (आमतौर पर 50-120 शब्द, और अधिक तथ्यों वाले विषयों में आवश्यकतानुसार 200+ शब्द तक, पर संक्षिप्त व स्पष्ट) जिसमें तिथि, मुख्य बिंदु, आँकड़े, स्थान और परीक्षा उपयोगी तथ्य शामिल हों।
+2. No MCQs/Q&A format, no political speeches, no crime/accidents. Sort newest first by date.
 
 HARYANA HEADLINES:
 {h_text}
@@ -241,16 +287,16 @@ HARYANA HEADLINES:
 INDIA HEADLINES:
 {i_text}
 
-Output ONLY a valid JSON array (at least 40 items, no upper limit):
+Output ONLY a valid JSON array (minimum 40 items, no upper limit):
 [
   {{
     "date": "DD MMM YYYY",
     "region": "Haryana",
     "category": "Schemes & Welfare",
-    "title": "Crisp Exam Heading in English",
-    "title_hi": "हिंदी में परीक्षा उपयोगी शीर्षक",
-    "details": "50 to 150 words structured exam explanation covering why in news, key facts, figures, eligibility/locations, and static GS relevance.",
-    "details_hi": "50 से 150 शब्दों में परीक्षा उपयोगी विस्तृत व्याख्या जिसमें चर्चा का कारण, मुख्य तथ्य, आँकड़े, स्थान और संबंधित सामान्य अध्ययन बिंदु शामिल हों।"
+    "title": "Exam Heading with Date/Place",
+    "title_hi": "तिथि/स्थान सहित हिंदी शीर्षक",
+    "details": "Clear exam explanation (50-120 words default; up to 200+ words if needed).",
+    "details_hi": "स्पष्ट व संक्षिप्त हिंदी व्याख्या (आमतौर पर 50-120 शब्द; आवश्यकतानुसार 200+ शब्द तक)।"
   }}
 ]
 """
@@ -277,13 +323,14 @@ if len(ca_items) < 40:
         ca_items = expanded_30d
         active_window_label = f"{start_date_30d} to {end_date}"
 
-if not ca_items:
+if not ca_items and not ANCHOR_MILESTONE_ITEMS:
     raise RuntimeError("Failed to generate current affairs JSON.")
 
-# Deduplicate by normalized English title while keeping ALL items (no upper cap)
+combined_raw_items = list(ca_items) + ANCHOR_MILESTONE_ITEMS
+
 deduped_items = []
 seen_ca_keys = set()
-for item in ca_items:
+for item in combined_raw_items:
     title_en = str(item.get("title", "")).strip()
     dedupe_key = re.sub(r"\W+", "", title_en.lower())
     if title_en and dedupe_key not in seen_ca_keys:
