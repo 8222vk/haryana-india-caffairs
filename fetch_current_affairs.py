@@ -14,7 +14,7 @@ IST = timezone(timedelta(hours=5, minutes=30))
 now_ist = datetime.now(IST)
 today_date = now_ist.date()
 today_str = now_ist.strftime("%d %b %Y")
-end_date = (now_ist - timedelta(days=1)).strftime("%d %b %Y")
+end_date = now_ist.strftime("%d %b %Y")
 start_date_7d = (now_ist - timedelta(days=7)).strftime("%d %b %Y")
 start_date_14d = (now_ist - timedelta(days=14)).strftime("%d %b %Y")
 start_date_30d = (now_ist - timedelta(days=30)).strftime("%d %b %Y")
@@ -23,45 +23,44 @@ HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Safari/537.36"
 }
 
-# Clean headings (no dates in headings) + dates and point-wise facts inside description
+# Milestone & key-date exam reference cards (clean headings without dates; exact dates & facts inside bullet points)
 ANCHOR_MILESTONE_ITEMS = [
     {
         "date": "23 Sep 2018",
         "region": "India",
         "category": "Schemes & Welfare",
         "title": "Ayushman Bharat Yojana (PM-JAY)",
-        "title_hi": "आयुष्मान भारत योजना",
+        "title_hi": "आयुष्मान भारत योजना (PM-JAY)",
         "details": (
-            "• Launch & Date: Launched on 23 September 2018 in Ranchi, Jharkhand.\n"
-            "• Core Benefit: Health insurance cover of up to ₹5 lakh per family per year for secondary and tertiary hospitalization.\n"
-            "• Funding & Nodal Body: Implemented by the National Health Authority (NHA) in a 60:40 Centre-State ratio (90:10 for Himalayan and North-Eastern states).\n"
-            "• Coverage & Exam Point: Targets bottom 50% vulnerable families and includes senior citizens aged 70+; key welfare scheme for UPSC, SSC, and HSSC/HCS."
+            "• Launch Date & Venue: Launched on 23 September 2018 in Ranchi, Jharkhand, by Prime Minister Narendra Modi.\n"
+            "• Health Cover: Provides cashless health insurance coverage of up to ₹5 lakh per family per year for secondary and tertiary care hospitalization.\n"
+            "• Implementation & Ratio: Managed by the National Health Authority (NHA) in a 60:40 Centre-State funding ratio (90:10 for North-Eastern and Himalayan states).\n"
+            "• Expansion & Exam Point: Expanded to cover all senior citizens aged 70 years and above regardless of income; a key welfare scheme for UPSC, SSC, and HSSC/HCS."
         ),
         "details_hi": (
-            "• लागू होने की तिथि व स्थान: 23 सितंबर 2018 को रांची, झारखंड से लागू की गई।\n"
-            "• मुख्य लाभ: माध्यमिक और तृतीयक अस्पताल उपचार के लिए प्रति परिवार प्रति वर्ष ₹5 लाख तक का स्वास्थ्य बीमा कवर।\n"
-            "• संचालन व हिस्सेदारी: राष्ट्रीय स्वास्थ्य प्राधिकरण (NHA) द्वारा संचालित; केंद्र-राज्य अनुपात सामान्यतः 60:40 (पूर्वोत्तर व हिमालयी राज्यों में 90:10)।\n"
-            "• विस्तार व परीक्षा बिंदु: पात्र कमजोर परिवारों के साथ 70 वर्ष व उससे अधिक आयु के वरिष्ठ नागरिकों तक विस्तारित; UPSC, SSC व HSSC/HCS के लिए महत्वपूर्ण।"
+            "• लागू होने की तिथि व स्थान: आयुष्मान भारत प्रधानमंत्री जन आरोग्य योजना (AB-PMJAY) 23 सितंबर 2018 को रांची (झारखंड) में प्रधानमंत्री नरेंद्र मोदी द्वारा शुरू की गई।\n"
+            "• स्वास्थ्य बीमा लाभ: इसके तहत द्वितीयक और तृतीयक अस्पताल में भर्ती के लिए प्रति परिवार प्रति वर्ष ₹5 लाख तक का स्वास्थ्य बीमा कवर मिलता है।\n"
+            "• संचालन व विस्तार: इसे राष्ट्रीय स्वास्थ्य प्राधिकरण (NHA) द्वारा संचालित किया जाता है; यह लगभग 50 करोड़ लोगों को लक्षित करती है और इसका विस्तार 70 वर्ष व उससे अधिक आयु के वरिष्ठ नागरिकों तक किया गया है।"
         ),
-        "lang_hi": "आयुष्मान भारत योजना",
+        "lang_hi": "आयुष्मान भारत योजना (PM-JAY)",
     },
     {
         "date": "31 Jan 2026",
         "region": "Haryana",
         "category": "Art, Culture & Heritage",
         "title": "39th Surajkund International Crafts Mela",
-        "title_hi": "39वां सूरजकुंड महोत्सव",
+        "title_hi": "39वां सूरजकुंड अंतरराष्ट्रीय शिल्प मेला",
         "details": (
-            "• Dates & Venue: Organized from 31 January to 15 February 2026 at Surajkund, Faridabad, Haryana.\n"
-            "• Highlights: Showcased Indian handicrafts, handlooms, folk arts, and cultural performances with partner and theme highlights.\n"
-            "• Static & Exam Point: Surajkund Mela began in 1987 in Faridabad; important Haryana art, culture, and tourism topic for HSSC and HCS exams."
+            "• Event Dates & Venue: Organized from 31 January to 15 February 2026 at Surajkund, Faridabad, Haryana.\n"
+            "• Key Highlights: Showcased Indian handicrafts, handlooms, folk traditions, and cultural performances, with Uttar Pradesh and Meghalaya featured as Theme States for 2026.\n"
+            "• Static & Exam Point: Started in 1987 and upgraded to international status in 2013; jointly organized by Haryana Tourism and Union Ministries—a high-priority topic for HSSC and HCS."
         ),
         "details_hi": (
-            "• तिथि व स्थान: 31 जनवरी से 15 फरवरी 2026 तक सूरजकुंड, फरीदाबाद (हरियाणा) में आयोजित।\n"
-            "• मुख्य आकर्षण: हस्तशिल्प, हथकरघा, लोककला और सांस्कृतिक प्रस्तुतियों के माध्यम से कारीगरों व सांस्कृतिक विरासत का प्रदर्शन।\n"
-            "• परीक्षा बिंदु: सूरजकुंड मेले की शुरुआत 1987 में हुई थी; फरीदाबाद का यह आयोजन HSSC व HCS परीक्षाओं के लिए महत्वपूर्ण है।"
+            "• आयोजन तिथि व स्थान: 39वें सूरजकुंड अंतरराष्ट्रीय शिल्प मेले का आयोजन 31 जनवरी से 15 फरवरी 2026 तक सूरजकुंड, फरीदाबाद (हरियाणा) में किया गया।\n"
+            "• मुख्य विशेषताएँ: मेले में भारतीय हस्तशिल्प, हथकरघा, लोक परंपराओं और सांस्कृतिक प्रस्तुतियों को प्रदर्शित किया गया, जिसमें 2026 के लिए उत्तर प्रदेश और मेघालय थीम राज्य रहे।\n"
+            "• परीक्षा बिंदु: सूरजकुंड मेला 1987 से आयोजित हो रहा है और इसे हरियाणा पर्यटन तथा केंद्रीय मंत्रालयों के सहयोग से संचालित किया जाता है।"
         ),
-        "lang_hi": "39वां सूरजकुंड महोत्सव",
+        "lang_hi": "39वां सूरजकुंड अंतरराष्ट्रीय शिल्प मेला",
     },
 ]
 
@@ -79,7 +78,7 @@ def get_combined_rss(queries: list[str], window_days: int = 7, max_per_query: in
             if raw_title and clean_key not in seen_titles:
                 seen_titles.add(clean_key)
                 pub_date = entry.get("published", "")
-                summary = BeautifulSoup(entry.get("summary", ""), "html.parser").get_text(" ", strip=True)[:240]
+                summary = BeautifulSoup(entry.get("summary", ""), "html.parser").get_text(" ", strip=True)[:260]
                 items.append(f"- [{pub_date}] {raw_title} | Context: {summary}")
     return "\n".join(items) if items else "- No headlines fetched."
 
@@ -255,13 +254,15 @@ def call_gemini_json(prompt_text: str):
 def build_ca_prompt(win_start: str, win_end: str, h_text: str, i_text: str) -> str:
     return f"""
 Role: Exam-Oriented General Studies & Current Affairs Compiler (RWA GS Sudha, Drishti IAS, HSSC, HCS, SSC, UPSC style).
-Date Window: Strictly between {win_start} and {win_end}.
+Date Window: Strictly between {win_start} and {win_end} (including today's events on {win_end}).
 
 Count Requirement: Include AT LEAST 40 verified, exam-focused Current Affairs items with NO upper limit (include every distinct exam-relevant update). Cover both Haryana-specific and National/International GS topics:
+- Schemes & Welfare Initiatives (eligibility, launch date, outlay, beneficiaries)
+- Polity, Constitution, Governance, Bills, Judiciary & Administrative Reforms
+- Economy, Budget, GST, Banking, Trade & Infrastructure
+- Agriculture, MSP, Irrigation & Rural Development
 - History, Archaeology & Heritage
 - Geography, Rivers, Dams, Wildlife, National Parks, Ramsar Sites & Environment
-- Indian Polity, Constitution, Governance, Bills, Judiciary & Administrative Reforms
-- Economy, Budget, GST, Banking, Schemes & Welfare Initiatives
 - Science, Space, Defence, AI, Drones, Clean Energy & Digital Governance
 - Art, Culture, Festivals, GI Tags, Books/Authors, Awards, Appointments, Rankings & Sports
 
@@ -272,9 +273,9 @@ CRITICAL STRUCTURE & WORD COUNT RULES (MUST FOLLOW):
    - "category": Subject/Topic name
    - "title": Clean, concise topic heading in English WITHOUT dates or date ranges inside the heading
    - "title_hi": हिंदी में संक्षिप्त व स्पष्ट शीर्षक बिना किसी तिथि/अवधि के
-   - "details": Concise point-wise exam notes in English (typically 50-120 words, and up to 200+ words when needed for multi-point updates) using "• " bullet lines that include exact dates, places, figures, and exam relevance inside the description.
-   - "details_hi": हिंदी में संक्षिप्त व बिंदुवार परीक्षा नोट्स (आमतौर पर 50-120 शब्द, और आवश्यकतानुसार 200+ शब्द तक) "• " बुलेट बिंदुओं के साथ जिनमें तिथियां, स्थान, आँकड़े और परीक्षा बिंदु विवरण के भीतर शामिल हों।
-2. Never put dates in "title" or "title_hi"—always show dates inside "details" and "details_hi".
+   - "details": Concise point-wise exam notes in English (typically 50-120 words, and up to 200+ words when needed for multi-point updates) formatted as 3 to 4 "• " bullet points embedding exact event dates, date ranges, locations, figures, and static GS/exam facts inside the description.
+   - "details_hi": हिंदी में संक्षिप्त व बिंदुवार परीक्षा नोट्स (आमतौर पर 50-120 शब्द, और आवश्यकतानुसार 200+ शब्द तक) 3 से 4 "• " बुलेट बिंदुओं के रूप में (जैसे: "• तिथि व स्थान: ...", "• मुख्य बिंदु: ...", "• परीक्षा बिंदु: ...") जिनमें सभी तिथियां, स्थान, आँकड़े और परीक्षा तथ्य विवरण के भीतर शामिल हों।
+2. NEVER put dates in "title" or "title_hi" — always show event dates inside "details" and "details_hi".
 3. No MCQs/Q&A format, no political speeches, no crime/accidents. Sort newest first by date.
 
 HARYANA HEADLINES:
@@ -291,8 +292,8 @@ Output ONLY a valid JSON array (minimum 40 items, no upper limit):
     "category": "Schemes & Welfare",
     "title": "Clean Topic Heading Without Date",
     "title_hi": "बिना तिथि का स्पष्ट हिंदी शीर्षक",
-    "details": "• Key Point 1 (with date/place/figure): Concise detail.\\n• Key Point 2: Exam relevance.",
-    "details_hi": "• मुख्य बिंदु 1 (तिथि/स्थान/आँकड़े सहित): संक्षिप्त विवरण।\\n• मुख्य बिंदु 2: परीक्षा उपयोगी तथ्य।"
+    "details": "• Date & Venue: ...\\n• Key Highlights: ...\\n• Exam Point: ...",
+    "details_hi": "• तिथि व स्थान: ...\\n• मुख्य बिंदु: ...\\n• परीक्षा बिंदु: ..."
   }}
 ]
 """
