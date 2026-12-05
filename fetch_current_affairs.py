@@ -17,7 +17,7 @@ HEADERS = {
 }
 
 
-def get_combined_rss(queries: list[str], window_days: int = 7, max_per_query: int = 80) -> str:
+def get_combined_rss(queries: list[str], window_days: int = 8, max_per_query: int = 85) -> str:
     seen_titles = set()
     items = []
     for q in queries:
@@ -46,17 +46,22 @@ def parse_dd_mmm_yyyy(date_text: str):
     return None
 
 
-def is_within_last_7_days_including_today(item_date_str: str, start_dt, end_dt) -> bool:
+def is_within_window(item_date_str: str, start_dt, end_dt) -> bool:
     parsed = parse_dd_mmm_yyyy(item_date_str)
     if not parsed:
         return True
     return start_dt <= parsed <= end_dt
 
 
-def scrape_pariksha_sarathi_candidates() -> list[dict]:
+def scrape_sarkari_job_city_candidates() -> list[dict]:
+    base_url = "https://sarkarijobcity.com/"
     urls_to_check = [
-        "https://parikshasarathi.com/",
-        "https://parikshasarathi.com/category/latest-jobs/",
+        "https://sarkarijobcity.com/",
+        "https://sarkarijobcity.com/latest-jobs/",
+        "https://sarkarijobcity.com/admit-card/",
+        "https://sarkarijobcity.com/result/",
+        "https://sarkarijobcity.com/answer-key/",
+        "https://sarkarijobcity.com/admission/",
     ]
     candidates = []
     seen_links = set()
@@ -68,27 +73,28 @@ def scrape_pariksha_sarathi_candidates() -> list[dict]:
             soup = BeautifulSoup(resp.text, "html.parser")
             for a in soup.find_all("a", href=True):
                 title = " ".join(a.get_text(" ", strip=True).split())
-                href = a["href"].strip()
-                if not href.startswith("https://parikshasarathi.com/"):
+                href = urllib.parse.urljoin(base_url, a["href"].strip())
+                if not href.startswith("https://sarkarijobcity.com/"):
                     continue
                 if any(skip in href for skip in ["/category/", "/tag/", "/page/", "/author/", "#"]):
                     continue
-                if len(title) < 12 or href in seen_links:
+                if len(title) < 10 or href in seen_links:
                     continue
                 parent_text = " ".join(a.parent.get_text(" ", strip=True).split()) if a.parent else title
                 seen_links.add(href)
                 candidates.append({
                     "title": title,
                     "url": href,
-                    "context": parent_text[:400],
+                    "section_hint": page_url,
+                    "context": parent_text[:450],
                 })
         except Exception as e:
             print(f"Warning scraping {page_url}: {e}")
 
     try:
-        rss_url = "https://news.google.com/rss/search?q=site:parikshasarathi.com&hl=en-IN&gl=IN&ceid=IN:en"
+        rss_url = "https://news.google.com/rss/search?q=site:sarkarijobcity.com&hl=en-IN&gl=IN&ceid=IN:en"
         feed = feedparser.parse(rss_url)
-        for entry in feed.entries[:25]:
+        for entry in feed.entries[:30]:
             link = entry.get("link", "").strip()
             title = entry.get("title", "").rsplit(" - ", 1)[0].strip()
             if title and link and link not in seen_links:
@@ -96,47 +102,65 @@ def scrape_pariksha_sarathi_candidates() -> list[dict]:
                 candidates.append({
                     "title": title,
                     "url": link,
-                    "context": entry.get("summary", "")[:300],
+                    "section_hint": "rss",
+                    "context": entry.get("summary", "")[:350],
                 })
     except Exception as e:
-        print(f"Warning fetching ParikshaSarathi RSS: {e}")
+        print(f"Warning fetching SarkariJobCity RSS: {e}")
 
-    return candidates[:45]
+    return candidates[:60]
 
 
-def enrich_job_dates(job_candidates: list[dict]) -> list[dict]:
+def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
     enriched = []
-    for item in job_candidates[:25]:
+    date_keywords = (
+        r"(?:start date|starting date|apply online|last date|closing date|end date|"
+        r"exam date|examination date|admit card|result date|answer key|admission|"
+        r"आवेदन शुरू|अंतिम तिथि|परीक्षा तिथि|एडमिट कार्ड|रिजल्ट|आंसर की)"
+    )
+    for item in job_candidates[:35]:
         url = item["url"]
         page_snippet = item["context"]
-        if url.startswith("https://parikshasarathi.com/"):
+        extracted_links = [url]
+        if url.startswith("https://sarkarijobcity.com/"):
             try:
                 r = requests.get(url, headers=HEADERS, timeout=15)
                 r.raise_for_status()
                 s = BeautifulSoup(r.text, "html.parser")
                 body_text = " ".join(s.get_text(" ", strip=True).split())
                 matches = re.findall(
-                    r".{0,90}(?:start date|starting date|apply online|last date|closing date|end date|notification|आवेदन शुरू|अंतिम तिथि).{0,90}",
+                    rf".{{0,100}}{date_keywords}.{{0,100}}",
                     body_text,
                     flags=re.IGNORECASE,
                 )
-                page_snippet = " | ".join(matches[:6])[:900] if matches else body_text[:700]
+                for a in s.find_all("a", href=True):
+                    full_href = urllib.parse.urljoin(url, a["href"].strip())
+                    link_label = " ".join(a.get_text(" ", strip=True).split()).lower()
+                    if full_href.startswith("http") and any(
+                        k in link_label or k in full_href.lower()
+                        for k in ["admit", "result", "answer", "key", "apply", "admission", "notification"]
+                    ):
+                        if full_href not in extracted_links:
+                            extracted_links.append(full_href)
+                page_snippet = " | ".join(matches[:8])[:1100] if matches else body_text[:800]
             except Exception:
                 pass
         enriched.append({
             "title": item["title"],
             "url": url,
+            "related_links": extracted_links[:8],
+            "section_hint": item.get("section_hint", ""),
             "snippet": page_snippet,
         })
     return enriched
 
 
-def build_ca_prompt(win_start: str, win_end: str, h_text: str, i_text: str) -> str:
+def build_ca_prompt(win_start: str, win_end: str, h_text: str, i_text: str, min_items: int = 50) -> str:
     return f"""
 Role: Exam-Oriented General Studies & Current Affairs Compiler (RWA GS Sudha, Drishti IAS, HSSC, HCS, SSC, UPSC style).
-Strict Recency Window: Include ONLY current events from {win_start} to {win_end} (including today's events on {win_end}). DO NOT include old/historical/past-year events unless they are actively in the news during {win_start} to {win_end}.
+Date Window: Strictly the 8 days including today: {win_start} to {win_end}.
 
-Count Requirement: Include AT LEAST 40 distinct, verified current events from {win_start} to {win_end} with NO upper limit (include every distinct recent event without cutting off at an upper cap). Cover both Haryana-specific and National/International GS topics:
+Count Requirement: Include AT LEAST {min_items} distinct, verified current events from {win_start} to {win_end} with NO upper limit (include every distinct exam-relevant update without cutting off at an upper cap). Cover both Haryana-specific and National/International GS topics:
 - Schemes & Welfare Initiatives
 - Polity, Constitution, Governance, Bills, Judiciary & Administrative Reforms
 - Economy, Budget, GST, Banking, Trade & Infrastructure
@@ -164,7 +188,7 @@ HARYANA HEADLINES:
 INDIA HEADLINES:
 {i_text}
 
-Output ONLY a valid JSON array (minimum 40 items from {win_start} to {win_end}, no upper limit):
+Output ONLY a valid JSON array (minimum {min_items} items from {win_start} to {win_end}, no upper limit):
 [
   {{
     "date": "DD MMM YYYY",
@@ -182,7 +206,7 @@ Output ONLY a valid JSON array (minimum 40 items from {win_start} to {win_end}, 
 def build_pib_prompt(win_start: str, win_end: str, p_text: str) -> str:
     return f"""
 Role: Official PIB (Press Information Bureau) Exam Notes Compiler for UPSC, SSC, Railways, and State PCS/HSSC.
-Strict Recency Window: Include ONLY official PIB releases/updates from the last 7 days including today ({win_start} to {win_end}). Exclude any event or release older than {win_start} or after {win_end}.
+Date Window: Strictly the 8 days including today: {win_start} to {win_end}.
 
 Generate exam-focused PIB tiles in the exact same structure as Current Affairs tiles, with a clear "PIB" badge alongside the category:
 1. Each item MUST contain:
@@ -190,13 +214,13 @@ Generate exam-focused PIB tiles in the exact same structure as Current Affairs t
    - "region": "Haryana" (if specifically related to Haryana or Chandigarh) OR "India" (for national/international PIB releases)
    - "source_badge": "PIB"
    - "is_pib": true
-   - "category": Subject/Topic name (e.g., "Wildlife, Environment & Ecology", "Art, Culture & Heritage", "Governance & Rural Development", "Science, Technology & Agriculture", "Economy, Trade & Commerce")
+   - "category": Subject/Topic name
    - "title": Clean, concise topic heading in English WITHOUT dates inside the heading
-   - "title_hi": हिंदी में संक्षिप्त व स्पष्ट शीर्षक बिना तिथि के
-   - "details": Concise point-wise exam notes in English (50-150 words) formatted as 3 to 4 "• " bullet points (Date & Ministry/Institution, Key Points, Significance/Exam Facts) with dates inside the points.
-   - "details_hi": हिंदी में संक्षिप्त व बिंदुवार परीक्षा नोट्स (50-150 शब्द) 3 से 4 "• " बुलेट बिंदुओं ("• तिथि व संस्था: ...", "• मुख्य बिंदु: ...", "• परीक्षा तथ्य: ...") के रूप में जिनमें तिथियां, आँकड़े व तथ्य शामिल हों।
+   - "title_hi": हिंदी में संक्षिप्त व स्पष्ट शीर्षक बिना किसी तिथि/अवधि के
+   - "details": Concise point-wise exam notes in English (50-150 words) formatted as 3 to 4 "• " bullet points with dates inside the points.
+   - "details_hi": हिंदी में संक्षिप्त व बिंदुवार परीक्षा नोट्स (50-150 शब्द) 3 से 4 "• " बुलेट बिंदुओं के रूप में जिनमें तिथियां, स्थान, आँकड़े व तथ्य शामिल हों।
 
-PIB HEADLINES (STRICTLY {win_start} TO {win_end}):
+PIB HEADLINES ({win_start} TO {win_end}):
 {p_text}
 
 Output ONLY a valid JSON array:
@@ -216,15 +240,32 @@ Output ONLY a valid JSON array:
 """
 
 
+def format_exam_date_display(start_dt, end_dt, raw_str: str) -> str:
+    if start_dt and end_dt:
+        if start_dt == end_dt:
+            return start_dt.strftime("%d %b %Y")
+        return f"{start_dt.strftime('%d %b %Y')} to {end_dt.strftime('%d %b %Y')}"
+    if start_dt:
+        return start_dt.strftime("%d %b %Y")
+    if end_dt:
+        return end_dt.strftime("%d %b %Y")
+    return raw_str.strip() if raw_str else "Not specified"
+
+
 def main():
     now_ist = datetime.now(IST)
     today_date = now_ist.date()
     today_str = now_ist.strftime("%d %b %Y")
     end_date = today_str
-    start_7d_date = today_date - timedelta(days=6)
-    start_date_7d = start_7d_date.strftime("%d %b %Y")
-    start_date_14d = (now_ist - timedelta(days=13)).strftime("%d %b %Y")
-    start_date_30d = (now_ist - timedelta(days=29)).strftime("%d %b %Y")
+    # 8 days including today: today minus 7 days through today
+    start_8d_date = today_date - timedelta(days=7)
+    start_date_8d = start_8d_date.strftime("%d %b %Y")
+    start_14d_date = today_date - timedelta(days=13)
+    start_date_14d = start_14d_date.strftime("%d %b %Y")
+    start_30d_date = today_date - timedelta(days=29)
+    start_date_30d = start_30d_date.strftime("%d %b %Y")
+
+    min_tiles = 50
 
     haryana_queries = [
         "Haryana government scheme OR Haryana cabinet OR Nayab Singh Saini OR Haryana budget",
@@ -252,10 +293,10 @@ def main():
         "PIB Press Information Bureau environment science economy agriculture culture",
     ]
 
-    haryana_news = get_combined_rss(haryana_queries, window_days=7, max_per_query=80)
-    india_news = get_combined_rss(india_queries, window_days=7, max_per_query=80)
-    pib_news = get_combined_rss(pib_queries, window_days=7, max_per_query=80)
-    raw_jobs = enrich_job_dates(scrape_pariksha_sarathi_candidates())
+    haryana_news = get_combined_rss(haryana_queries, window_days=8, max_per_query=85)
+    india_news = get_combined_rss(india_queries, window_days=8, max_per_query=85)
+    pib_news = get_combined_rss(pib_queries, window_days=8, max_per_query=85)
+    raw_sarkari_items = enrich_sarkari_job_city_details(scrape_sarkari_job_city_candidates())
 
     api_key = os.environ.get("GEMINI_API_KEY")
     if not api_key:
@@ -310,26 +351,29 @@ def main():
                         break
         return None
 
-    active_window_label = f"{start_date_7d} to {end_date}"
-    ca_items = call_gemini_json(build_ca_prompt(start_date_7d, end_date, haryana_news, india_news)) or []
+    active_window_label = f"{start_date_8d} to {end_date}"
+    active_start_dt = start_8d_date
+    ca_items = call_gemini_json(build_ca_prompt(start_date_8d, end_date, haryana_news, india_news, min_tiles)) or []
 
-    if len(ca_items) < 40:
-        print(f"Got {len(ca_items)} items in 7d; expanding window to 14 days...")
-        haryana_14d = get_combined_rss(haryana_queries, window_days=14, max_per_query=80)
-        india_14d = get_combined_rss(india_queries, window_days=14, max_per_query=80)
-        expanded_14d = call_gemini_json(build_ca_prompt(start_date_14d, end_date, haryana_14d, india_14d)) or []
+    if len(ca_items) < min_tiles:
+        print(f"Got {len(ca_items)} items in 8d; expanding window to 14 days to reach minimum {min_tiles}...")
+        haryana_14d = get_combined_rss(haryana_queries, window_days=14, max_per_query=85)
+        india_14d = get_combined_rss(india_queries, window_days=14, max_per_query=85)
+        expanded_14d = call_gemini_json(build_ca_prompt(start_date_14d, end_date, haryana_14d, india_14d, min_tiles)) or []
         if len(expanded_14d) > len(ca_items):
             ca_items = expanded_14d
             active_window_label = f"{start_date_14d} to {end_date}"
+            active_start_dt = start_14d_date
 
-    if len(ca_items) < 40:
-        print(f"Got {len(ca_items)} items in 14d; expanding window to 30 days to meet minimum 40...")
-        haryana_30d = get_combined_rss(haryana_queries, window_days=30, max_per_query=80)
-        india_30d = get_combined_rss(india_queries, window_days=30, max_per_query=80)
-        expanded_30d = call_gemini_json(build_ca_prompt(start_date_30d, end_date, haryana_30d, india_30d)) or []
+    if len(ca_items) < min_tiles:
+        print(f"Got {len(ca_items)} items in 14d; expanding window to 30 days to reach minimum {min_tiles}...")
+        haryana_30d = get_combined_rss(haryana_queries, window_days=30, max_per_query=85)
+        india_30d = get_combined_rss(india_queries, window_days=30, max_per_query=85)
+        expanded_30d = call_gemini_json(build_ca_prompt(start_date_30d, end_date, haryana_30d, india_30d, min_tiles)) or []
         if len(expanded_30d) > len(ca_items):
             ca_items = expanded_30d
             active_window_label = f"{start_date_30d} to {end_date}"
+            active_start_dt = start_30d_date
 
     if not ca_items:
         raise RuntimeError("Failed to generate current affairs JSON.")
@@ -360,13 +404,13 @@ def main():
 
     time.sleep(2)
 
-    # Fetch & strictly filter PIB items to last 7 days including today
-    raw_pib_items = call_gemini_json(build_pib_prompt(start_date_7d, end_date, pib_news)) or []
+    # Fetch & filter PIB items to 8 days including today
+    raw_pib_items = call_gemini_json(build_pib_prompt(start_date_8d, end_date, pib_news)) or []
     normalized_pib_items = []
     seen_pib_keys = set()
     for p_item in raw_pib_items:
         p_date_str = str(p_item.get("date", today_str)).strip()
-        if not is_within_last_7_days_including_today(p_date_str, start_7d_date, today_date):
+        if not is_within_window(p_date_str, start_8d_date, today_date):
             continue
         p_title = str(p_item.get("title", "")).strip()
         p_key = re.sub(r"\W+", "", p_title.lower())
@@ -389,13 +433,13 @@ def main():
                 "lang_hi": p_title_hi,
             })
 
-    pib_window_label = f"{start_date_7d} to {end_date}"
+    pib_window_label = f"{start_date_8d} to {end_date}"
 
     ca_output = {
         "last_updated_ist": now_ist.strftime("%d %b %Y, %I:%M %p IST"),
         "window": active_window_label,
         "pib_window": pib_window_label,
-        "minimum_count": 40,
+        "minimum_count": min_tiles,
         "total_count": len(deduped_items),
         "pib_count": len(normalized_pib_items),
         "items": deduped_items,
@@ -415,64 +459,154 @@ def main():
 
     time.sleep(2)
 
-    # 2. Government Jobs JSON (Current Jobs + Upcoming Jobs; exclude expired jobs) - unchanged
+    # 2. SarkariJobCity Jobs, Admit Cards, Results, Answer Keys & Admission Exams
     jobs_prompt = f"""
 Today's Date (IST): {today_str}
 
-Extract active ("current") and upcoming ("upcoming") government job & online application listings from the ParikshaSarathi data below.
-For each job, return:
-- "title": Clear job heading/name
-- "start_date": Application start date strictly in "DD MMM YYYY" format (e.g., "15 Nov 2026"). If not explicitly found, use "{today_str}".
-- "last_date": Application last date strictly in "DD MMM YYYY" format (e.g., "15 Dec 2026"). If not specified, use "Not specified".
-- "url": Exact URL from the candidate item pointing to the job page on parikshasarathi.com
+Extract structured entries from the [https://sarkarijobcity.com/](https://sarkarijobcity.com/) candidate data below.
+Classify each entry into one of:
+- "job": Government job / recruitment notice
+- "admission": Admission exam (such as MBBS, NEET, JRF, CSIR NET, CUET, JEE, B.Ed, university/college entrance, etc.)
+- "admit_card": Admit card announcement
+- "result": Exam result announcement
+- "answer_key": Exam answer key announcement
+
+For each entry, return:
+- "entry_type": "job" | "admission" | "admit_card" | "result" | "answer_key"
+- "title": Clear exam / job / admission heading
+- "start_date": Application start date strictly in "DD MMM YYYY" format (or "Not specified")
+- "last_date": Application last date strictly in "DD MMM YYYY" format (or "Not specified")
+- "exam_start_date": Single exam date or first day of exam strictly in "DD MMM YYYY" format (or "Not specified")
+- "exam_end_date": Last day of exam strictly in "DD MMM YYYY" format (same as exam_start_date if single day, or "Not specified")
+- "release_date": Date result or answer key was declared/released strictly in "DD MMM YYYY" format (default to "{today_str}" if newly released today and exact date not stated)
+- "url": Primary direct URL from sarkarijobcity.com for this specific item
+- "admit_card_url": Specific URL for admit card if available (else empty string or same specific item URL)
+- "result_url": Specific URL for result if available (else empty string or same specific item URL)
+- "answer_key_url": Specific URL for answer key if available (else empty string or same specific item URL)
 
 Rules:
-- Exclude jobs whose "last_date" has already passed before {today_str}.
-- Include both jobs currently open to apply and jobs whose application start date is on or after {today_str}.
-- Output ONLY a valid JSON array:
-[
-  {{
-    "title": "Job heading",
-    "start_date": "DD MMM YYYY",
-    "last_date": "DD MMM YYYY",
-    "url": "[https://parikshasarathi.com/](https://parikshasarathi.com/)..."
-  }}
-]
+- Use ONLY exact URLs from the candidate data below—never invent or guess URLs.
+- Output ONLY a valid JSON array.
 
 CANDIDATE DATA:
-{json.dumps(raw_jobs, ensure_ascii=False)}
+{json.dumps(raw_sarkari_items, ensure_ascii=False)}
 """
 
-    raw_extracted_jobs = call_gemini_json(jobs_prompt) or []
+    raw_extracted = call_gemini_json(jobs_prompt) or []
 
     current_jobs = []
     upcoming_jobs = []
+    admit_cards = []
+    results = []
+    answer_keys = []
+    admissions = []
 
-    for job in raw_extracted_jobs:
-        s_dt = parse_dd_mmm_yyyy(job.get("start_date", ""))
-        l_dt = parse_dd_mmm_yyyy(job.get("last_date", ""))
+    for entry in raw_extracted:
+        etype = str(entry.get("entry_type", "job")).strip().lower()
+        title = str(entry.get("title", "")).strip()
+        item_url = str(entry.get("url", "")).strip()
+        if not title or not item_url:
+            continue
+
+        s_dt = parse_dd_mmm_yyyy(entry.get("start_date", ""))
+        l_dt = parse_dd_mmm_yyyy(entry.get("last_date", ""))
+        ex_start_dt = parse_dd_mmm_yyyy(entry.get("exam_start_date", ""))
+        ex_end_dt = parse_dd_mmm_yyyy(entry.get("exam_end_date", "")) or ex_start_dt
+        rel_dt = parse_dd_mmm_yyyy(entry.get("release_date", "")) or today_date
+
+        admit_url = str(entry.get("admit_card_url", "")).strip() or item_url
+        res_url = str(entry.get("result_url", "")).strip() or item_url
+        ans_url = str(entry.get("answer_key_url", "")).strip() or item_url
+
+        exam_date_label = format_exam_date_display(
+            ex_start_dt,
+            ex_end_dt,
+            str(entry.get("exam_start_date", "")),
+        )
+
+        # Admit card link: shown until exam date passes (if exam_end_date is known, hide once exam_end_date < today_date)
+        admit_card_active = True
+        if ex_end_dt and ex_end_dt < today_date:
+            admit_card_active = False
+
+        # Result & Answer Key links: shown for 10 days from release_date (visible while (today_date - rel_dt).days <= 10 and rel_dt <= today_date)
+        age_days = (today_date - rel_dt).days
+        result_or_key_active = (rel_dt <= today_date) and (0 <= age_days <= 10)
+
+        base_record = {
+            "title": title,
+            "entry_type": etype,
+            "start_date": s_dt.strftime("%d %b %Y") if s_dt else "Not specified",
+            "last_date": l_dt.strftime("%d %b %Y") if l_dt else "Not specified",
+            "exam_date": exam_date_label,
+            "exam_start_date": ex_start_dt.strftime("%d %b %Y") if ex_start_dt else "Not specified",
+            "exam_end_date": ex_end_dt.strftime("%d %b %Y") if ex_end_dt else "Not specified",
+            "release_date": rel_dt.strftime("%d %b %Y"),
+            "url": item_url,
+            "admit_card_url": admit_url if admit_card_active else "",
+            "admit_card_active": admit_card_active,
+            "result_url": res_url if result_or_key_active else "",
+            "result_active": result_or_key_active,
+            "answer_key_url": ans_url if result_or_key_active else "",
+            "answer_key_active": result_or_key_active,
+        }
+
+        if etype == "admission":
+            # Hide expired admission forms if last_date is known and passed; otherwise keep active admission exam
+            if l_dt and l_dt < today_date:
+                continue
+            admissions.append(base_record)
+            continue
+
+        if etype == "admit_card":
+            if admit_card_active:
+                admit_cards.append(base_record)
+            continue
+
+        if etype == "result":
+            if result_or_key_active:
+                results.append(base_record)
+            continue
+
+        if etype == "answer_key":
+            if result_or_key_active:
+                answer_keys.append(base_record)
+            continue
+
+        # Default: job entry
+        # If last_date has already passed before today_date, do not show this job
         if l_dt and l_dt < today_date:
             continue
 
-        job_copy = dict(job)
+        job_record = dict(base_record)
+        # If application start date has not arrived yet (s_dt > today_date) -> upcoming
         if s_dt and s_dt > today_date:
-            job_copy["status"] = "upcoming"
-            upcoming_jobs.append(job_copy)
+            job_record["status"] = "upcoming"
+            upcoming_jobs.append(job_record)
         else:
-            job_copy["status"] = "current"
-            current_jobs.append(job_copy)
+            # Application started (on or before today_date) and last_date has not passed -> current active job
+            job_record["status"] = "current"
+            current_jobs.append(job_record)
 
     all_active_and_upcoming = current_jobs + upcoming_jobs
 
     jobs_output = {
         "last_updated_ist": now_ist.strftime("%d %b %Y, %I:%M %p IST"),
-        "source": "[https://parikshasarathi.com/](https://parikshasarathi.com/)",
+        "source": "[https://sarkarijobcity.com/](https://sarkarijobcity.com/)",
         "total_count": len(all_active_and_upcoming),
         "current_count": len(current_jobs),
         "upcoming_count": len(upcoming_jobs),
+        "admit_card_count": len(admit_cards),
+        "result_count": len(results),
+        "answer_key_count": len(answer_keys),
+        "admission_count": len(admissions),
         "jobs": all_active_and_upcoming,
         "current_jobs": current_jobs,
         "upcoming_jobs": upcoming_jobs,
+        "admit_cards": admit_cards,
+        "results": results,
+        "answer_keys": answer_keys,
+        "admissions": admissions,
     }
 
     with open("jobs.json", "w", encoding="utf-8") as f:
@@ -480,7 +614,9 @@ CANDIDATE DATA:
 
     print(
         f"Saved {len(deduped_items)} current affairs tiles, {len(normalized_pib_items)} PIB tiles ({pib_window_label}), "
-        f"{len(current_jobs)} current jobs, and {len(upcoming_jobs)} upcoming jobs."
+        f"{len(current_jobs)} current jobs, {len(upcoming_jobs)} upcoming jobs, "
+        f"{len(admit_cards)} admit cards, {len(results)} results, {len(answer_keys)} answer keys, "
+        f"and {len(admissions)} admissions."
     )
 
 
