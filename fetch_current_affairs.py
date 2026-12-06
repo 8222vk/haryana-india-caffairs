@@ -53,6 +53,25 @@ def is_within_window(item_date_str: str, start_dt, end_dt) -> bool:
     return start_dt <= parsed <= end_dt
 
 
+def normalize_additional_facts(raw_facts) -> list[str]:
+    if not isinstance(raw_facts, list):
+        return []
+    cleaned = []
+    seen = set()
+    for fact in raw_facts:
+        text = str(fact).strip()
+        if not text:
+            continue
+        text = re.sub(r"^(?:Additional\s*Facts?|अतिरिक्त\s*तथ्य)\s*:\s*", "", text, flags=re.IGNORECASE).strip()
+        key = re.sub(r"\W+", "", text.lower())
+        if text and key not in seen:
+            seen.add(key)
+            cleaned.append(text)
+        if len(cleaned) >= 3:
+            break
+    return cleaned
+
+
 def scrape_sarkari_job_city_candidates() -> list[dict]:
     base_url = "https://sarkarijobcity.com/"
     urls_to_check = [
@@ -179,6 +198,8 @@ CRITICAL STRUCTURE & WORD COUNT RULES (MUST FOLLOW):
    - "title_hi": हिंदी में संक्षिप्त व स्पष्ट शीर्षक बिना किसी तिथि/अवधि के
    - "details": Concise point-wise exam notes in English (typically 50-120 words, and up to 200+ words when needed for multi-point updates) formatted as 3 to 4 "• " bullet points embedding exact event dates, date ranges, locations, figures, and static GS/exam facts inside the description.
    - "details_hi": हिंदी में संक्षिप्त व बिंदुवार परीक्षा नोट्स (आमतौर पर 50-120 शब्द, और आवश्यकतानुसार 200+ शब्द तक) 3 से 4 "• " बुलेट बिंदुओं के रूप में जिनमें तिथियां, स्थान, आँकड़े और परीक्षा तथ्य विवरण के भीतर शामिल हों।
+   - "additional_facts": Array of UP TO 3 concise, high-yield static GS/institutional/constitutional reference facts in English directly connected to entities, organizations, constitutional articles, or acts mentioned in that specific news item (return [] if none apply; strictly maximum 3 items).
+   - "additional_facts_hi": उस समाचार में उल्लिखित प्रमुख संस्था, संवैधानिक अनुच्छेद या अधिनियम से जुड़े अधिकतम 3 संक्षिप्त व सटीक अतिरिक्त तथ्य हिंदी में (यदि लागू न हो तो [] दें; अधिकतम 3 ही दें)।
 2. NEVER put dates in "title" or "title_hi" — always show dates inside "details" and "details_hi".
 3. No MCQs/Q&A format, no political speeches, no crime/accidents. Sort newest first by date.
 
@@ -197,7 +218,9 @@ Output ONLY a valid JSON array (minimum {min_items} items from {win_start} to {w
     "title": "Clean Topic Heading Without Date",
     "title_hi": "बिना तिथि का स्पष्ट हिंदी शीर्षक",
     "details": "• Date & Venue: ...\\n• Key Highlights: ...\\n• Exam Point: ...",
-    "details_hi": "• तिथि व स्थान: ...\\n• मुख्य बिंदु: ...\\n• परीक्षा बिंदु: ..."
+    "details_hi": "• तिथि व स्थान: ...\\n• मुख्य बिंदु: ...\\n• परीक्षा बिंदु: ...",
+    "additional_facts": [],
+    "additional_facts_hi": []
   }}
 ]
 """
@@ -219,6 +242,8 @@ Generate exam-focused PIB tiles in the exact same structure as Current Affairs t
    - "title_hi": हिंदी में संक्षिप्त व स्पष्ट शीर्षक बिना किसी तिथि/अवधि के
    - "details": Concise point-wise exam notes in English (50-150 words) formatted as 3 to 4 "• " bullet points with dates inside the points.
    - "details_hi": हिंदी में संक्षिप्त व बिंदुवार परीक्षा नोट्स (50-150 शब्द) 3 से 4 "• " बुलेट बिंदुओं के रूप में जिनमें तिथियां, स्थान, आँकड़े व तथ्य शामिल हों।
+   - "additional_facts": Array of UP TO 3 concise static GS/institutional/constitutional reference facts in English connected to entities, organizations, constitutional articles, or acts mentioned in that release (return [] if none apply; strictly maximum 3 items).
+   - "additional_facts_hi": उस विज्ञप्ति में उल्लिखित प्रमुख संस्था, संवैधानिक अनुच्छेद या अधिनियम से जुड़े अधिकतम 3 संक्षिप्त व सटीक अतिरिक्त तथ्य हिंदी में (यदि लागू न हो तो [] दें; अधिकतम 3 ही दें)।
 
 PIB HEADLINES ({win_start} TO {win_end}):
 {p_text}
@@ -234,7 +259,9 @@ Output ONLY a valid JSON array:
     "title": "Clean PIB Topic Heading Without Date",
     "title_hi": "बिना तिथि का स्पष्ट PIB शीर्षक",
     "details": "• Date & Ministry: ...\\n• Key Points: ...\\n• Exam Facts: ...",
-    "details_hi": "• तिथि व संस्था: ...\\n• मुख्य बिंदु: ...\\n• परीक्षा तथ्य: ..."
+    "details_hi": "• तिथि व संस्था: ...\\n• मुख्य बिंदु: ...\\n• परीक्षा तथ्य: ...",
+    "additional_facts": [],
+    "additional_facts_hi": []
   }}
 ]
 """
@@ -352,7 +379,6 @@ def main():
         return None
 
     active_window_label = f"{start_date_8d} to {end_date}"
-    active_start_dt = start_8d_date
     ca_items = call_gemini_json(build_ca_prompt(start_date_8d, end_date, haryana_news, india_news, min_tiles)) or []
 
     if len(ca_items) < min_tiles:
@@ -363,7 +389,6 @@ def main():
         if len(expanded_14d) > len(ca_items):
             ca_items = expanded_14d
             active_window_label = f"{start_date_14d} to {end_date}"
-            active_start_dt = start_14d_date
 
     if len(ca_items) < min_tiles:
         print(f"Got {len(ca_items)} items in 14d; expanding window to 30 days to reach minimum {min_tiles}...")
@@ -373,7 +398,6 @@ def main():
         if len(expanded_30d) > len(ca_items):
             ca_items = expanded_30d
             active_window_label = f"{start_date_30d} to {end_date}"
-            active_start_dt = start_30d_date
 
     if not ca_items:
         raise RuntimeError("Failed to generate current affairs JSON.")
@@ -389,6 +413,8 @@ def main():
             title_hi = str(item.get("title_hi", item.get("lang_hi", ""))).strip()
             details_en = str(item.get("details", "")).strip()
             details_hi = str(item.get("details_hi", "")).strip()
+            add_facts_en = normalize_additional_facts(item.get("additional_facts", []))
+            add_facts_hi = normalize_additional_facts(item.get("additional_facts_hi", []))
             deduped_items.append({
                 "date": str(item.get("date", today_str)).strip(),
                 "region": region_val,
@@ -399,6 +425,8 @@ def main():
                 "title_hi": title_hi,
                 "details": details_en,
                 "details_hi": details_hi,
+                "additional_facts": add_facts_en,
+                "additional_facts_hi": add_facts_hi,
                 "lang_hi": title_hi,
             })
 
@@ -420,6 +448,8 @@ def main():
             p_title_hi = str(p_item.get("title_hi", p_item.get("lang_hi", ""))).strip()
             p_details = str(p_item.get("details", "")).strip()
             p_details_hi = str(p_item.get("details_hi", "")).strip()
+            p_add_facts_en = normalize_additional_facts(p_item.get("additional_facts", []))
+            p_add_facts_hi = normalize_additional_facts(p_item.get("additional_facts_hi", []))
             normalized_pib_items.append({
                 "date": p_date_str,
                 "region": p_region,
@@ -430,6 +460,8 @@ def main():
                 "title_hi": p_title_hi,
                 "details": p_details,
                 "details_hi": p_details_hi,
+                "additional_facts": p_add_facts_en,
+                "additional_facts_hi": p_add_facts_hi,
                 "lang_hi": p_title_hi,
             })
 
@@ -459,7 +491,7 @@ def main():
 
     time.sleep(2)
 
-    # 2. SarkariJobCity Jobs, Admit Cards, Results, Answer Keys & Admission Exams
+    # SarkariJobCity Jobs, Admit Cards, Results, Answer Keys & Admission Exams
     jobs_prompt = f"""
 Today's Date (IST): {today_str}
 
@@ -524,12 +556,10 @@ CANDIDATE DATA:
             str(entry.get("exam_start_date", "")),
         )
 
-        # Admit card link: shown until exam date passes (if exam_end_date is known, hide once exam_end_date < today_date)
         admit_card_active = True
         if ex_end_dt and ex_end_dt < today_date:
             admit_card_active = False
 
-        # Result & Answer Key links: shown for 10 days from release_date (visible while (today_date - rel_dt).days <= 10 and rel_dt <= today_date)
         age_days = (today_date - rel_dt).days
         result_or_key_active = (rel_dt <= today_date) and (0 <= age_days <= 10)
 
@@ -552,7 +582,6 @@ CANDIDATE DATA:
         }
 
         if etype == "admission":
-            # Hide expired admission forms if last_date is known and passed; otherwise keep active admission exam
             if l_dt and l_dt < today_date:
                 continue
             admissions.append(base_record)
@@ -573,18 +602,14 @@ CANDIDATE DATA:
                 answer_keys.append(base_record)
             continue
 
-        # Default: job entry
-        # If last_date has already passed before today_date, do not show this job
         if l_dt and l_dt < today_date:
             continue
 
         job_record = dict(base_record)
-        # If application start date has not arrived yet (s_dt > today_date) -> upcoming
         if s_dt and s_dt > today_date:
             job_record["status"] = "upcoming"
             upcoming_jobs.append(job_record)
         else:
-            # Application started (on or before today_date) and last_date has not passed -> current active job
             job_record["status"] = "current"
             current_jobs.append(job_record)
 
