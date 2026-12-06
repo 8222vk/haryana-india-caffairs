@@ -62,7 +62,7 @@ def normalize_additional_facts(raw_facts) -> list[str]:
         text = str(fact).strip()
         if not text:
             continue
-        text = re.sub(r"^(?:Additional\s*Facts?|अतिरिक्त\s*तथ्य)\s*:\s*", "", text, flags=re.IGNORECASE).strip()
+        text = re.sub(r"^(?:•\s*)?(?:Additional\s*Facts?|अतिरिक्त\s*तथ्य)\s*:\s*", "", text, flags=re.IGNORECASE).strip()
         key = re.sub(r"\W+", "", text.lower())
         if text and key not in seen:
             seen.add(key)
@@ -70,6 +70,89 @@ def normalize_additional_facts(raw_facts) -> list[str]:
         if len(cleaned) >= 3:
             break
     return cleaned
+
+
+def append_additional_facts_to_details(details_text: str, facts_list: list[str], prefix_label: str) -> str:
+    base = (details_text or "").strip()
+    if not facts_list:
+        return base
+    extra_lines = [f"• {prefix_label}: {fact}" for fact in facts_list[:3]]
+    return f"{base}\n" + "\n".join(extra_lines) if base else "\n".join(extra_lines)
+
+
+def enrich_tiles_with_additional_facts(tiles: list[dict], call_gemini_fn) -> list[dict]:
+    if not tiles:
+        return tiles
+
+    batch_size = 20
+    facts_by_idx = {}
+
+    for start_idx in range(0, len(tiles), batch_size):
+        chunk = tiles[start_idx:start_idx + batch_size]
+        payload = [
+            {
+                "idx": start_idx + i,
+                "title": t.get("title", ""),
+                "title_hi": t.get("title_hi", ""),
+                "details": t.get("details", ""),
+                "details_hi": t.get("details_hi", ""),
+            }
+            for i, t in enumerate(chunk)
+        ]
+
+        enrich_prompt = f"""
+Analyze ONLY the generated Current Affairs tile texts below (title, title_hi, details, details_hi).
+For each tile, check if specific exam-relevant keywords, organizations, constitutional articles, commissions, or acts are mentioned inside THAT tile's text.
+If mentioned inside that tile's text, return UP TO 3 concise, static GS reference facts in English ("additional_facts") and Hindi ("additional_facts_hi") that are NOT already repeated verbatim in that tile's details.
+If no such keyword/entity/article is mentioned in that tile's text, return empty arrays [] for both.
+
+Rules:
+- Base your check strictly on the words present in each tile's own text below.
+- Return AT MOST 3 facts per tile (0 to 3 items only).
+- Do NOT include the label "Additional Facts:" or "अतिरिक्त तथ्य:" inside the array strings (the script adds that label automatically).
+- Output ONLY a valid JSON array:
+[
+  {{
+    "idx": 0,
+    "additional_facts": [],
+    "additional_facts_hi": []
+  }}
+]
+
+TILES TO CHECK:
+{json.dumps(payload, ensure_ascii=False)}
+"""
+        res = call_gemini_fn(enrich_prompt) or []
+        for entry in res:
+            if isinstance(entry, dict) and "idx" in entry:
+                facts_by_idx[entry["idx"]] = {
+                    "en": normalize_additional_facts(entry.get("additional_facts", [])),
+                    "hi": normalize_additional_facts(entry.get("additional_facts_hi", [])),
+                }
+        time.sleep(1)
+
+    updated_tiles = []
+    for idx, tile in enumerate(tiles):
+        tile_copy = dict(tile)
+        found = facts_by_idx.get(idx, {"en": [], "hi": []})
+        facts_en = found["en"][:3]
+        facts_hi = found["hi"][:3]
+
+        tile_copy["additional_facts"] = facts_en
+        tile_copy["additional_facts_hi"] = facts_hi
+        tile_copy["details"] = append_additional_facts_to_details(
+            tile_copy.get("details", ""),
+            facts_en,
+            "Additional Facts",
+        )
+        tile_copy["details_hi"] = append_additional_facts_to_details(
+            tile_copy.get("details_hi", ""),
+            facts_hi,
+            "अतिरिक्त तथ्य",
+        )
+        updated_tiles.append(tile_copy)
+
+    return updated_tiles
 
 
 def scrape_sarkari_job_city_candidates() -> list[dict]:
@@ -198,8 +281,6 @@ CRITICAL STRUCTURE & WORD COUNT RULES (MUST FOLLOW):
    - "title_hi": हिंदी में संक्षिप्त व स्पष्ट शीर्षक बिना किसी तिथि/अवधि के
    - "details": Concise point-wise exam notes in English (typically 50-120 words, and up to 200+ words when needed for multi-point updates) formatted as 3 to 4 "• " bullet points embedding exact event dates, date ranges, locations, figures, and static GS/exam facts inside the description.
    - "details_hi": हिंदी में संक्षिप्त व बिंदुवार परीक्षा नोट्स (आमतौर पर 50-120 शब्द, और आवश्यकतानुसार 200+ शब्द तक) 3 से 4 "• " बुलेट बिंदुओं के रूप में जिनमें तिथियां, स्थान, आँकड़े और परीक्षा तथ्य विवरण के भीतर शामिल हों।
-   - "additional_facts": Array of UP TO 3 concise, high-yield static GS/institutional/constitutional reference facts in English directly connected to entities, organizations, constitutional articles, or acts mentioned in that specific news item (return [] if none apply; strictly maximum 3 items).
-   - "additional_facts_hi": उस समाचार में उल्लिखित प्रमुख संस्था, संवैधानिक अनुच्छेद या अधिनियम से जुड़े अधिकतम 3 संक्षिप्त व सटीक अतिरिक्त तथ्य हिंदी में (यदि लागू न हो तो [] दें; अधिकतम 3 ही दें)।
 2. NEVER put dates in "title" or "title_hi" — always show dates inside "details" and "details_hi".
 3. No MCQs/Q&A format, no political speeches, no crime/accidents. Sort newest first by date.
 
@@ -218,9 +299,7 @@ Output ONLY a valid JSON array (minimum {min_items} items from {win_start} to {w
     "title": "Clean Topic Heading Without Date",
     "title_hi": "बिना तिथि का स्पष्ट हिंदी शीर्षक",
     "details": "• Date & Venue: ...\\n• Key Highlights: ...\\n• Exam Point: ...",
-    "details_hi": "• तिथि व स्थान: ...\\n• मुख्य बिंदु: ...\\n• परीक्षा बिंदु: ...",
-    "additional_facts": [],
-    "additional_facts_hi": []
+    "details_hi": "• तिथि व स्थान: ...\\n• मुख्य बिंदु: ...\\n• परीक्षा बिंदु: ..."
   }}
 ]
 """
@@ -242,8 +321,6 @@ Generate exam-focused PIB tiles in the exact same structure as Current Affairs t
    - "title_hi": हिंदी में संक्षिप्त व स्पष्ट शीर्षक बिना किसी तिथि/अवधि के
    - "details": Concise point-wise exam notes in English (50-150 words) formatted as 3 to 4 "• " bullet points with dates inside the points.
    - "details_hi": हिंदी में संक्षिप्त व बिंदुवार परीक्षा नोट्स (50-150 शब्द) 3 से 4 "• " बुलेट बिंदुओं के रूप में जिनमें तिथियां, स्थान, आँकड़े व तथ्य शामिल हों।
-   - "additional_facts": Array of UP TO 3 concise static GS/institutional/constitutional reference facts in English connected to entities, organizations, constitutional articles, or acts mentioned in that release (return [] if none apply; strictly maximum 3 items).
-   - "additional_facts_hi": उस विज्ञप्ति में उल्लिखित प्रमुख संस्था, संवैधानिक अनुच्छेद या अधिनियम से जुड़े अधिकतम 3 संक्षिप्त व सटीक अतिरिक्त तथ्य हिंदी में (यदि लागू न हो तो [] दें; अधिकतम 3 ही दें)।
 
 PIB HEADLINES ({win_start} TO {win_end}):
 {p_text}
@@ -259,9 +336,7 @@ Output ONLY a valid JSON array:
     "title": "Clean PIB Topic Heading Without Date",
     "title_hi": "बिना तिथि का स्पष्ट PIB शीर्षक",
     "details": "• Date & Ministry: ...\\n• Key Points: ...\\n• Exam Facts: ...",
-    "details_hi": "• तिथि व संस्था: ...\\n• मुख्य बिंदु: ...\\n• परीक्षा तथ्य: ...",
-    "additional_facts": [],
-    "additional_facts_hi": []
+    "details_hi": "• तिथि व संस्था: ...\\n• मुख्य बिंदु: ...\\n• परीक्षा तथ्य: ..."
   }}
 ]
 """
@@ -413,8 +488,6 @@ def main():
             title_hi = str(item.get("title_hi", item.get("lang_hi", ""))).strip()
             details_en = str(item.get("details", "")).strip()
             details_hi = str(item.get("details_hi", "")).strip()
-            add_facts_en = normalize_additional_facts(item.get("additional_facts", []))
-            add_facts_hi = normalize_additional_facts(item.get("additional_facts_hi", []))
             deduped_items.append({
                 "date": str(item.get("date", today_str)).strip(),
                 "region": region_val,
@@ -425,10 +498,11 @@ def main():
                 "title_hi": title_hi,
                 "details": details_en,
                 "details_hi": details_hi,
-                "additional_facts": add_facts_en,
-                "additional_facts_hi": add_facts_hi,
                 "lang_hi": title_hi,
             })
+
+    # Inspect generated Current Affairs tiles and append up to 3 Additional Facts as next bullet points
+    deduped_items = enrich_tiles_with_additional_facts(deduped_items, call_gemini_json)
 
     time.sleep(2)
 
@@ -448,8 +522,6 @@ def main():
             p_title_hi = str(p_item.get("title_hi", p_item.get("lang_hi", ""))).strip()
             p_details = str(p_item.get("details", "")).strip()
             p_details_hi = str(p_item.get("details_hi", "")).strip()
-            p_add_facts_en = normalize_additional_facts(p_item.get("additional_facts", []))
-            p_add_facts_hi = normalize_additional_facts(p_item.get("additional_facts_hi", []))
             normalized_pib_items.append({
                 "date": p_date_str,
                 "region": p_region,
@@ -460,10 +532,11 @@ def main():
                 "title_hi": p_title_hi,
                 "details": p_details,
                 "details_hi": p_details_hi,
-                "additional_facts": p_add_facts_en,
-                "additional_facts_hi": p_add_facts_hi,
                 "lang_hi": p_title_hi,
             })
+
+    # Inspect generated PIB tiles and append up to 3 Additional Facts as next bullet points
+    normalized_pib_items = enrich_tiles_with_additional_facts(normalized_pib_items, call_gemini_json)
 
     pib_window_label = f"{start_date_8d} to {end_date}"
 
