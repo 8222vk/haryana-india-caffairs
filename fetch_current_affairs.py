@@ -63,12 +63,12 @@ def normalize_additional_facts(raw_facts) -> list[str]:
         if not text:
             continue
         text = re.sub(
-            r"^(?:[•\s]+)?(?:Additional\s*Facts?|अतिरिक्त\s*तथ्य)\s*:?\s*",
+            r"^(?:[•➤\s]+)?(?:Additional\s*Facts?|अतिरिक्त\s*तथ्य)\s*:?\s*",
             "",
             text,
             flags=re.IGNORECASE,
         ).strip()
-        text = re.sub(r"^[•\-\*]+\s*", "", text).strip()
+        text = re.sub(r"^[•➤\-\*]+\s*", "", text).strip()
         key = re.sub(r"\W+", "", text.lower())
         if text and key not in seen:
             seen.add(key)
@@ -83,7 +83,7 @@ def append_additional_facts_to_details(details_text: str, facts_list: list[str],
     trimmed = (facts_list or [])[:3]
     if not trimmed:
         return base
-    lines = [f"• {heading_label}:"] + [f"    • {fact}" for fact in trimmed]
+    lines = [f"• {heading_label}:"] + [f"➤ {fact}" for fact in trimmed]
     block = "\n".join(lines)
     return f"{base}\n{block}" if base else block
 
@@ -117,7 +117,7 @@ If no such keyword/entity/article is mentioned in that tile's text, return empty
 Rules:
 - Base your check strictly on the words present in each tile's own text below.
 - Return AT MOST 3 facts per tile (0 to 3 items only).
-- Do NOT include the label "Additional Facts" or "अतिरिक्त तथ्य" or leading bullets inside the array strings (the script adds them automatically).
+- Do NOT include the label "Additional Facts" or "अतिरिक्त तथ्य" or leading bullets/arrows inside the array strings (the script adds them automatically).
 - Output ONLY a valid JSON array:
 [
   {{
