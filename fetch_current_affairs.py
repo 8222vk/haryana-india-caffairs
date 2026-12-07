@@ -62,7 +62,13 @@ def normalize_additional_facts(raw_facts) -> list[str]:
         text = str(fact).strip()
         if not text:
             continue
-        text = re.sub(r"^(?:•\s*)?(?:Additional\s*Facts?|अतिरिक्त\s*तथ्य)\s*:?\s*", "", text, flags=re.IGNORECASE).strip()
+        text = re.sub(
+            r"^(?:[•➤\s]+)?(?:Additional\s*Facts?|अतिरिक्त\s*तथ्य)\s*:?\s*",
+            "",
+            text,
+            flags=re.IGNORECASE,
+        ).strip()
+        text = re.sub(r"^[•➤\-\*]+\s*", "", text).strip()
         key = re.sub(r"\W+", "", text.lower())
         if text and key not in seen:
             seen.add(key)
@@ -77,7 +83,7 @@ def append_additional_facts_to_details(details_text: str, facts_list: list[str],
     trimmed = (facts_list or [])[:3]
     if not trimmed:
         return base
-    lines = [f"• {heading_label}"] + [f"• {fact}" for fact in trimmed]
+    lines = [f"• {heading_label}:"] + [f"➤ {fact}" for fact in trimmed]
     block = "\n".join(lines)
     return f"{base}\n{block}" if base else block
 
@@ -111,7 +117,7 @@ If no such keyword/entity/article is mentioned in that tile's text, return empty
 Rules:
 - Base your check strictly on the words present in each tile's own text below.
 - Return AT MOST 3 facts per tile (0 to 3 items only).
-- Do NOT include the label "Additional Facts" or "अतिरिक्त तथ्य" or leading bullets inside the array strings (the script adds them automatically).
+- Do NOT include the label "Additional Facts" or "अतिरिक्त तथ्य" or leading bullets/arrows inside the array strings (the script adds them automatically).
 - Output ONLY a valid JSON array:
 [
   {{
@@ -361,7 +367,6 @@ def main():
     today_date = now_ist.date()
     today_str = now_ist.strftime("%d %b %Y")
     end_date = today_str
-    # 8 days including today: today minus 7 days through today
     start_8d_date = today_date - timedelta(days=7)
     start_date_8d = start_8d_date.strftime("%d %b %Y")
     start_14d_date = today_date - timedelta(days=13)
@@ -503,12 +508,10 @@ def main():
                 "lang_hi": title_hi,
             })
 
-    # Inspect generated Current Affairs tiles and append up to 3 Additional Facts as next bullet points
     deduped_items = enrich_tiles_with_additional_facts(deduped_items, call_gemini_json)
 
     time.sleep(2)
 
-    # Fetch & filter PIB items to 8 days including today
     raw_pib_items = call_gemini_json(build_pib_prompt(start_date_8d, end_date, pib_news)) or []
     normalized_pib_items = []
     seen_pib_keys = set()
@@ -537,7 +540,6 @@ def main():
                 "lang_hi": p_title_hi,
             })
 
-    # Inspect generated PIB tiles and append up to 3 Additional Facts as next bullet points
     normalized_pib_items = enrich_tiles_with_additional_facts(normalized_pib_items, call_gemini_json)
 
     pib_window_label = f"{start_date_8d} to {end_date}"
@@ -566,7 +568,6 @@ def main():
 
     time.sleep(2)
 
-    # SarkariJobCity Jobs, Admit Cards, Results, Answer Keys & Admission Exams
     jobs_prompt = f"""
 Today's Date (IST): {today_str}
 
