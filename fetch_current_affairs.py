@@ -62,7 +62,7 @@ def normalize_additional_facts(raw_facts) -> list[str]:
         text = str(fact).strip()
         if not text:
             continue
-        text = re.sub(r"^(?:•\s*)?(?:Additional\s*Facts?|अतिरिक्त\s*तथ्य)\s*:\s*", "", text, flags=re.IGNORECASE).strip()
+        text = re.sub(r"^(?:•\s*)?(?:Additional\s*Facts?|अतिरिक्त\s*तथ्य)\s*:?\s*", "", text, flags=re.IGNORECASE).strip()
         key = re.sub(r"\W+", "", text.lower())
         if text and key not in seen:
             seen.add(key)
@@ -72,12 +72,14 @@ def normalize_additional_facts(raw_facts) -> list[str]:
     return cleaned
 
 
-def append_additional_facts_to_details(details_text: str, facts_list: list[str], prefix_label: str) -> str:
+def append_additional_facts_to_details(details_text: str, facts_list: list[str], heading_label: str) -> str:
     base = (details_text or "").strip()
-    if not facts_list:
+    trimmed = (facts_list or [])[:3]
+    if not trimmed:
         return base
-    extra_lines = [f"• {prefix_label}: {fact}" for fact in facts_list[:3]]
-    return f"{base}\n" + "\n".join(extra_lines) if base else "\n".join(extra_lines)
+    lines = [f"• {heading_label}"] + [f"• {fact}" for fact in trimmed]
+    block = "\n".join(lines)
+    return f"{base}\n{block}" if base else block
 
 
 def enrich_tiles_with_additional_facts(tiles: list[dict], call_gemini_fn) -> list[dict]:
@@ -109,7 +111,7 @@ If no such keyword/entity/article is mentioned in that tile's text, return empty
 Rules:
 - Base your check strictly on the words present in each tile's own text below.
 - Return AT MOST 3 facts per tile (0 to 3 items only).
-- Do NOT include the label "Additional Facts:" or "अतिरिक्त तथ्य:" inside the array strings (the script adds that label automatically).
+- Do NOT include the label "Additional Facts" or "अतिरिक्त तथ्य" or leading bullets inside the array strings (the script adds them automatically).
 - Output ONLY a valid JSON array:
 [
   {{
