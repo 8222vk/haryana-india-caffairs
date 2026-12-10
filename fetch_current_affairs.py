@@ -35,6 +35,36 @@ def get_combined_rss(queries: list[str], window_days: int = 8, max_per_query: in
     return "\n".join(items) if items else "- No headlines fetched."
 
 
+def search_google_for_exam_date(title: str) -> str:
+    clean_title = re.sub(r"\s+", " ", (title or "")).strip()
+    if not clean_title:
+        return ""
+    queries = [
+        f'"{clean_title[:75]}" exam date',
+        f"{clean_title[:65]} exam date admit card",
+    ]
+    snippets = []
+    seen = set()
+    for q in queries:
+        try:
+            encoded_q = urllib.parse.quote(q)
+            url = f"https://news.google.com/rss/search?q={encoded_q}&hl=en-IN&gl=IN&ceid=IN:en"
+            feed = feedparser.parse(url)
+            for entry in feed.entries[:6]:
+                pub = entry.get("published", "").strip()
+                t = entry.get("title", "").strip()
+                desc = BeautifulSoup(entry.get("summary", ""), "html.parser").get_text(" ", strip=True)[:220]
+                line = f"[{pub}] {t} - {desc}"
+                if line not in seen:
+                    seen.add(line)
+                    snippets.append(line)
+        except Exception:
+            continue
+        if len(snippets) >= 6:
+            break
+    return " | ".join(snippets[:6])
+
+
 def parse_dd_mmm_yyyy(date_text: str):
     if not date_text or date_text.strip().lower() in ("not specified", "n/a", "none", ""):
         return None
@@ -225,21 +255,21 @@ def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
     enriched = []
     date_keywords = (
         r"(?:start date|starting date|apply online|last date|closing date|end date|"
-        r"exam date|examination date|admit card|result date|answer key|admission|"
+        r"exam date|examination date|admit card|result date|answer key|admission|post date|published|"
         r"आवेदन शुरू|अंतिम तिथि|परीक्षा तिथि|एडमिट कार्ड|रिजल्ट|आंसर की)"
     )
     for item in job_candidates[:35]:
         url = item["url"]
         page_snippet = item["context"]
         extracted_links = [url]
-        if url.startswith("https://sarkarijobcity.com/"):
+        if url.startswith("http"):
             try:
                 r = requests.get(url, headers=HEADERS, timeout=15)
                 r.raise_for_status()
                 s = BeautifulSoup(r.text, "html.parser")
                 body_text = " ".join(s.get_text(" ", strip=True).split())
                 matches = re.findall(
-                    rf".{{0,100}}{date_keywords}.{{0,100}}",
+                    rf".{{0,120}}{date_keywords}.{{0,120}}",
                     body_text,
                     flags=re.IGNORECASE,
                 )
@@ -252,7 +282,7 @@ def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
                     ):
                         if full_href not in extracted_links:
                             extracted_links.append(full_href)
-                page_snippet = " | ".join(matches[:8])[:1100] if matches else body_text[:800]
+                page_snippet = " | ".join(matches[:10])[:1300] if matches else body_text[:900]
             except Exception:
                 pass
         enriched.append({
@@ -571,7 +601,7 @@ def main():
     jobs_prompt = f"""
 Today's Date (IST): {today_str}
 
-Extract structured entries from the [https://sarkarijobcity.com/](https://sarkarijobcity.com/) candidate data below.
+Extract structured entries from the [https://sarkarijobcity.com/](https://sarkarijobcity.com/) candidate data below (which includes text scraped from each job/exam page).
 Classify each entry into one of:
 - "job": Government job / recruitment notice
 - "admission": Admission exam (such as MBBS, NEET, JRF, CSIR NET, CUET, JEE, B.Ed, university/college entrance, etc.)
@@ -584,8 +614,9 @@ For each entry, return:
 - "title": Clear exam / job / admission heading
 - "start_date": Application start date strictly in "DD MMM YYYY" format (or "Not specified")
 - "last_date": Application last date strictly in "DD MMM YYYY" format (or "Not specified")
-- "exam_start_date": Single exam date or first day of exam strictly in "DD MMM YYYY" format (or "Not specified")
-- "exam_end_date": Last day of exam strictly in "DD MMM YYYY" format (same as exam_start_date if single day, or "Not specified")
+- "exam_start_date": Single exam date or first day of exam strictly in "DD MMM YYYY" format found in the candidate data (or "Not specified")
+- "exam_end_date": Last day of exam strictly in "DD MMM YYYY" format found in the candidate data (same as exam_start_date if single day, or "Not specified")
+- "announced_date": Date the admit card / notice was posted or announced strictly in "DD MMM YYYY" format (default to "{today_str}" if newly announced and exact date not stated)
 - "release_date": Date result or answer key was declared/released strictly in "DD MMM YYYY" format (default to "{today_str}" if newly released today and exact date not stated)
 - "url": Primary direct URL from sarkarijobcity.com for this specific item
 - "admit_card_url": Specific URL for admit card if available (else empty string or same specific item URL)
@@ -601,6 +632,53 @@ CANDIDATE DATA:
 """
 
     raw_extracted = call_gemini_json(jobs_prompt) or []
+
+    # Fallback Google search for any item whose exam date was not found on the job page
+    missing_exam_indices = []
+    for idx, entry in enumerate(raw_extracted):
+        if not parse_dd_mmm_yyyy(entry.get("exam_start_date", "")):
+            title = str(entry.get("title", "")).strip()
+            if title:
+                missing_exam_indices.append(idx)
+
+    if missing_exam_indices:
+        search_payload = []
+        for idx in missing_exam_indices[:25]:
+            t = str(raw_extracted[idx].get("title", "")).strip()
+            search_payload.append({
+                "idx": idx,
+                "title": t,
+                "google_search_results": search_google_for_exam_date(t),
+            })
+            time.sleep(0.5)
+
+        fallback_prompt = f"""
+Today's Date (IST): {today_str}
+
+For each item below, the exam date was not found on the job page. Inspect the google_search_results snippets and extract the exam date if clearly stated.
+Return ONLY a valid JSON array:
+[
+  {{
+    "idx": 0,
+    "exam_start_date": "DD MMM YYYY or Not specified",
+    "exam_end_date": "DD MMM YYYY or Not specified"
+  }}
+]
+
+ITEMS:
+{json.dumps(search_payload, ensure_ascii=False)}
+"""
+        fallback_dates = call_gemini_json(fallback_prompt) or []
+        for fb in fallback_dates:
+            if isinstance(fb, dict) and "idx" in fb:
+                f_idx = fb["idx"]
+                if 0 <= f_idx < len(raw_extracted):
+                    ex_s = str(fb.get("exam_start_date", "")).strip()
+                    ex_e = str(fb.get("exam_end_date", "")).strip()
+                    if parse_dd_mmm_yyyy(ex_s):
+                        raw_extracted[f_idx]["exam_start_date"] = ex_s
+                    if parse_dd_mmm_yyyy(ex_e):
+                        raw_extracted[f_idx]["exam_end_date"] = ex_e
 
     current_jobs = []
     upcoming_jobs = []
@@ -620,6 +698,7 @@ CANDIDATE DATA:
         l_dt = parse_dd_mmm_yyyy(entry.get("last_date", ""))
         ex_start_dt = parse_dd_mmm_yyyy(entry.get("exam_start_date", ""))
         ex_end_dt = parse_dd_mmm_yyyy(entry.get("exam_end_date", "")) or ex_start_dt
+        ann_dt = parse_dd_mmm_yyyy(entry.get("announced_date", "")) or today_date
         rel_dt = parse_dd_mmm_yyyy(entry.get("release_date", "")) or today_date
 
         admit_url = str(entry.get("admit_card_url", "")).strip() or item_url
@@ -632,9 +711,12 @@ CANDIDATE DATA:
             str(entry.get("exam_start_date", "")),
         )
 
-        admit_card_active = True
-        if ex_end_dt and ex_end_dt < today_date:
-            admit_card_active = False
+        # Do not show admit card after exam date; if no exam date found, show for 10 days only
+        if ex_end_dt:
+            admit_card_active = today_date <= ex_end_dt
+        else:
+            admit_age_days = (today_date - ann_dt).days
+            admit_card_active = (ann_dt <= today_date) and (0 <= admit_age_days <= 10)
 
         age_days = (today_date - rel_dt).days
         result_or_key_active = (rel_dt <= today_date) and (0 <= age_days <= 10)
@@ -647,6 +729,7 @@ CANDIDATE DATA:
             "exam_date": exam_date_label,
             "exam_start_date": ex_start_dt.strftime("%d %b %Y") if ex_start_dt else "Not specified",
             "exam_end_date": ex_end_dt.strftime("%d %b %Y") if ex_end_dt else "Not specified",
+            "announced_date": ann_dt.strftime("%d %b %Y"),
             "release_date": rel_dt.strftime("%d %b %Y"),
             "url": item_url,
             "admit_card_url": admit_url if admit_card_active else "",
