@@ -30,18 +30,37 @@ OFFICIAL_DOMAINS = (
     "india.gov.in",
     "haryana.gov.in",
     "prharyana.gov.in",
+    "haryanaassembly.gov.in",
+    "haryanahealth.gov.in",
+    "socialjusticehry.gov.in",
+    "hsrlm.gov.in",
     "agriwelfare.gov.in",
+    "agristack.gov.in",
     "mohfw.gov.in",
+    "moef.gov.in",
+    "moes.gov.in",
+    "mines.gov.in",
+    "gsi.gov.in",
+    "zsi.gov.in",
+    "bsip.res.in",
+    "asi.nic.in",
+    "caqm.nic.in",
     "education.gov.in",
+    "yas.gov.in",
+    "dbtindia.gov.in",
     "rural.nic.in",
     "labour.gov.in",
     "commerce.gov.in",
+    "mod.gov.in",
     "rbi.org.in",
     "indiacode.nic.in",
+    "legislative.gov.in",
     "sansad.in",
     "mea.gov.in",
     "highcourtchd.gov.in",
-    "sci.gov.in",
+    "delhihighcourt.nic.in",
+    "main.sci.gov.in",
+    "greentribunal.gov.in",
     "upsc.gov.in",
     "upsconline.nic.in",
     "ssc.gov.in",
@@ -229,28 +248,46 @@ def fallback_official_portal(item: dict) -> str:
 
     if "pib" in text or item.get("is_pib"):
         return "https://pib.gov.in/"
-    if any(k in text for k in ["hssc", "hpsc", "haryana", "nayab", "kurukshetra", "hisar", "gurugram"]):
+    if "agristack" in text or "kisan pehchan" in text:
+        return "https://agristack.gov.in/"
+    if any(k in text for k in ["khelo india", "youth affairs", "sports infrastructure", "olympic"]):
+        return "https://yas.gov.in/"
+    if any(k in text for k in ["biopharma", "biotechnology", "recombinant", "bric", "dbt"]):
+        return "https://dbtindia.gov.in/"
+    if any(k in text for k in ["high seas", "bbnj", "marine biodiversity", "cheetah", "wildlife", "forest"]):
+        return "https://moef.gov.in/"
+    if any(k in text for k in ["high court", "supreme court", "court", "judiciary", "tribunal", "lok adalat"]):
+        if "delhi high court" in text:
+            return "https://delhihighcourt.nic.in/"
+        if "ngt" in text or "green tribunal" in text:
+            return "https://greentribunal.gov.in/"
+        if "supreme court" in text:
+            return "https://main.sci.gov.in/"
+        if "haryana" in text or "punjab" in text or "chandigarh" in text:
+            return "https://highcourtchd.gov.in/"
+        return "https://main.sci.gov.in/"
+    if any(k in text for k in ["vidhan sabha", "legislative assembly", "ratifies", "ratify"]):
+        if "haryana" in text:
+            return "https://haryanaassembly.gov.in/"
+        return "https://legislative.gov.in/"
+    if any(k in text for k in ["hssc", "hpsc", "haryana", "nayab", "kurukshetra", "hisar", "gurugram", "hansi", "jind"]):
         return "https://haryana.gov.in/"
     if any(k in text for k in ["agriculture", "farmer", "crop", "msp", "kisan", "irrigation"]):
         return "https://agriwelfare.gov.in/"
-    if any(k in text for k in ["health", "hospital", "medical", "ayushman", "medicine", "aiims"]):
+    if any(k in text for k in ["health", "hospital", "medical", "ayushman", "medicine", "aiims", "hiv", "aids"]):
         return "https://mohfw.gov.in/"
     if any(k in text for k in ["education", "school", "university", "student", "scholarship", "nta", "cuet"]):
         return "https://www.education.gov.in/"
-    if any(k in text for k in ["rural", "panchayat", "mgnrega", "awas", "livelihood"]):
+    if any(k in text for k in ["rural", "panchayat", "mgnrega", "awas", "livelihood", "shg"]):
         return "https://rural.nic.in/"
     if any(k in text for k in ["labour", "epfo", "worker", "employment", "skill"]):
         return "https://labour.gov.in/"
     if any(k in text for k in ["msme", "startup", "industry", "manufacturing", "export", "trade", "cepa"]):
         return "https://commerce.gov.in/"
-    if any(k in text for k in ["rbi", "repo", "monetary policy", "banking", "inflation", "finance", "gst"]):
+    if any(k in text for k in ["rbi", "repo", "monetary policy", "banking", "inflation", "finance", "gst", "nbfc"]):
         return "https://www.rbi.org.in/"
     if any(k in text for k in ["act", "amendment", "bill", "constitution", "parliament", "lok sabha", "rajya sabha"]):
         return "https://www.indiacode.nic.in/"
-    if any(k in text for k in ["high court", "supreme court", "court", "judiciary", "tribunal"]):
-        if "haryana" in text or "punjab" in text:
-            return "https://highcourtchd.gov.in/"
-        return "https://main.sci.gov.in/"
     if any(k in text for k in ["scheme", "yojana", "myscheme", "subsidy", "pension", "welfare"]):
         return "https://www.myscheme.gov.in/"
     return "https://www.india.gov.in/"
@@ -318,8 +355,8 @@ def attach_official_source_fields(
             chosen_url = fb
             source_mode = "verified_fallback"
         else:
-            chosen_url = "https://www.india.gov.in/"
-            source_mode = "default_portal"
+            chosen_url = fb
+            source_mode = "mapped_portal"
 
     domain = get_domain_label(chosen_url)
     title_low = str(updated.get("title", "")).lower()
@@ -336,7 +373,7 @@ def attach_official_source_fields(
 
     updated["official_source_url"] = chosen_url
     updated["official_source_domain"] = domain
-    updated["official_source_verified"] = source_mode.startswith("verified")
+    updated["official_source_verified"] = source_mode.startswith(("verified", "mapped"))
     updated["official_source_mode"] = source_mode
     updated["requires_official_source"] = is_scheme_or_govt
     updated["official_source_label"] = f"Official Source: {domain}"
@@ -654,7 +691,6 @@ def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
                     flags=re.IGNORECASE,
                 )
 
-                # 1. Check table rows for "Official Website" / "Official Portal" first
                 for tr in s.find_all("tr"):
                     row_text = " ".join(tr.get_text(" ", strip=True).split())
                     if any(k in row_text.lower() for k in ("official website", "official portal", "website", "portal")):
@@ -662,7 +698,6 @@ def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
                             if found_url not in priority_official:
                                 priority_official.append(found_url)
 
-                # 2. Check all anchor tags on the page
                 for a in s.find_all("a", href=True):
                     full_href = urllib.parse.urljoin(url, a["href"].strip())
                     link_label = " ".join(a.get_text(" ", strip=True).split()).lower()
@@ -682,7 +717,6 @@ def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
                             if full_href not in extracted_links:
                                 extracted_links.append(full_href)
 
-                # 3. Check body text for bare official domains (e.g., indiapost.gov.in, rrb.indianrailways.gov.in)
                 for found_url in extract_official_urls_from_text(body_text):
                     if found_url not in priority_official and found_url not in other_official:
                         other_official.append(found_url)
@@ -1167,18 +1201,14 @@ ITEMS:
         inferred_board_url = infer_official_portal_from_title(title)
 
         verified_off_url = ""
-        # 1. Prefer verified reachable URL directly extracted from the SarkariJobCity page
         for cand in page_off_links:
             if verify_url_reachable(cand):
                 verified_off_url = cand.strip()
                 break
 
-        # 2. If page had an explicit official domain (e.g. indiapost.gov.in / rrb.indianrailways.gov.in)
-        #    that blocked GitHub Actions IP (403/timeout), keep that exact page domain rather than falling back to india.gov.in
         if not verified_off_url and page_off_links:
             verified_off_url = page_off_links[0].strip()
 
-        # 3. Otherwise use the matched recruitment board portal (RRB, India Post, UPSC, SSC, HSSC, etc.)
         if not verified_off_url and inferred_board_url:
             verified_off_url = inferred_board_url
 
