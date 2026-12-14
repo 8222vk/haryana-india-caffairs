@@ -155,6 +155,28 @@ def verify_url_reachable(url: str, timeout: int = 8, retries: int = 2) -> bool:
     return False
 
 
+def extract_official_urls_from_text(text: str) -> list[str]:
+    if not text:
+        return []
+    found = []
+    # Match full http(s) URLs first
+    for m in re.findall(r"https?://[^\s<>\"')\]}]+", text, flags=re.IGNORECASE):
+        cleaned = m.rstrip(".,;:")
+        if is_official_url(cleaned) and cleaned not in found:
+            found.append(cleaned)
+    # Match bare official domains/paths like indiapost.gov.in or rrb.indianrailways.gov.in
+    for m in re.findall(
+        r"\b(?:[a-z0-9-]+\.)+(?:gov\.in|nic\.in|ac\.in|org\.in|res\.in)(?:/[^\s<>\"')\]}]*)?\b",
+        text,
+        flags=re.IGNORECASE,
+    ):
+        cleaned = m.strip().rstrip(".,;:")
+        candidate_url = f"https://{cleaned}"
+        if is_official_url(candidate_url) and candidate_url not in found:
+            found.append(candidate_url)
+    return found
+
+
 def fallback_official_portal(item: dict) -> str:
     text = " ".join([
         str(item.get("title", "")),
@@ -593,6 +615,16 @@ def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
                     body_text,
                     flags=re.IGNORECASE,
                 )
+
+                # 1. Check table rows for "Official Website" / "Official Portal" first
+                for tr in s.find_all("tr"):
+                    row_text = " ".join(tr.get_text(" ", strip=True).split())
+                    if any(k in row_text.lower() for k in ("official website", "official portal", "website", "portal")):
+                        for found_url in extract_official_urls_from_text(row_text):
+                            if found_url not in priority_official:
+                                priority_official.append(found_url)
+
+                # 2. Check all anchor tags on the page
                 for a in s.find_all("a", href=True):
                     full_href = urllib.parse.urljoin(url, a["href"].strip())
                     link_label = " ".join(a.get_text(" ", strip=True).split()).lower()
@@ -611,6 +643,12 @@ def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
                         ):
                             if full_href not in extracted_links:
                                 extracted_links.append(full_href)
+
+                # 3. Fallback to any official domains/URLs mentioned anywhere in the page text
+                for found_url in extract_official_urls_from_text(body_text):
+                    if found_url not in priority_official and found_url not in other_official:
+                        other_official.append(found_url)
+
                 page_snippet = " | ".join(matches[:10])[:1300] if matches else body_text[:900]
             except Exception:
                 pass
@@ -789,6 +827,11 @@ def main():
     sarkari_official_by_title = {
         re.sub(r"\W+", "", str(it.get("title", "")).lower()): it.get("official_links", [])
         for it in raw_sarkari_items
+    }
+    sarkari_official_by_url = {
+        str(it.get("url", "")).strip(): it.get("official_links", [])
+        for it in raw_sarkari_items
+        if it.get("url")
     }
 
     api_key = os.environ.get("GEMINI_API_KEY")
@@ -1072,10 +1115,16 @@ ITEMS:
             continue
 
         title_key = re.sub(r"\W+", "", title.lower())
-        page_off_links = list(sarkari_official_by_title.get(title_key, []))
+        page_off_links = []
         llm_off_url = str(entry.get("official_source_url", "")).strip()
-        if llm_off_url and llm_off_url not in page_off_links:
-            page_off_links.insert(0, llm_off_url)
+        if llm_off_url:
+            page_off_links.append(llm_off_url)
+        for u in sarkari_official_by_url.get(item_url, []):
+            if u not in page_off_links:
+                page_off_links.append(u)
+        for u in sarkari_official_by_title.get(title_key, []):
+            if u not in page_off_links:
+                page_off_links.append(u)
 
         verified_off_url = ""
         for cand in page_off_links:
