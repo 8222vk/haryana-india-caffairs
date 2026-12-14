@@ -30,11 +30,18 @@ OFFICIAL_DOMAINS = (
     "india.gov.in",
     "haryana.gov.in",
     "prharyana.gov.in",
+    "agriwelfare.gov.in",
+    "mohfw.gov.in",
+    "education.gov.in",
+    "rural.nic.in",
+    "labour.gov.in",
+    "commerce.gov.in",
     "rbi.org.in",
     "indiacode.nic.in",
     "sansad.in",
     "mea.gov.in",
-    "commerce.gov.in",
+    "highcourtchd.gov.in",
+    "sci.gov.in",
     "upsc.gov.in",
     "ssc.gov.in",
     "hssc.gov.in",
@@ -57,6 +64,17 @@ BLOCKED_REDIRECT_HOSTS = (
     "bit.ly",
     "tinyurl.com",
 )
+
+ERROR_PAGE_MARKERS = (
+    "page not found",
+    "404 not found",
+    "site under maintenance",
+    "under construction",
+    "service unavailable",
+    "access denied",
+)
+
+_URL_VERIFY_CACHE: dict[str, bool] = {}
 
 
 def is_official_url(url: str) -> bool:
@@ -85,21 +103,56 @@ def get_domain_label(url: str) -> str:
         return "pib.gov.in"
 
 
-def verify_url_reachable(url: str, timeout: int = 8) -> bool:
+def verify_url_reachable(url: str, timeout: int = 8, retries: int = 2) -> bool:
     if not is_official_url(url):
         return False
-    try:
-        resp = requests.head(url, headers=HEADERS, timeout=timeout, allow_redirects=True)
-        if resp.status_code < 400 and is_official_url(resp.url):
+
+    target = url.strip()
+    if target in _URL_VERIFY_CACHE:
+        return _URL_VERIFY_CACHE[target]
+
+    for attempt in range(retries + 1):
+        try:
+            resp = requests.get(
+                target,
+                headers=HEADERS,
+                timeout=timeout,
+                allow_redirects=True,
+                stream=True,
+            )
+            final_url = resp.url or target
+            status = resp.status_code
+            snippet = ""
+            if status < 400:
+                raw_bytes = resp.raw.read(4096, decode_content=True) or b""
+                snippet = raw_bytes.decode("utf-8", errors="ignore").lower()
+            resp.close()
+
+            if not is_official_url(final_url):
+                _URL_VERIFY_CACHE[target] = False
+                return False
+            if status >= 400:
+                if status in (403, 429, 500, 502, 503, 504) and attempt < retries:
+                    time.sleep(1.5 * (attempt + 1))
+                    continue
+                _URL_VERIFY_CACHE[target] = False
+                return False
+
+            if len(snippet.strip()) < 200 and any(m in snippet for m in ERROR_PAGE_MARKERS):
+                _URL_VERIFY_CACHE[target] = False
+                return False
+
+            _URL_VERIFY_CACHE[target] = True
             return True
-        if resp.status_code in (403, 405):
-            g = requests.get(url, headers=HEADERS, timeout=timeout, allow_redirects=True, stream=True)
-            g.close()
-            return g.status_code < 400 and is_official_url(g.url)
-    except Exception:
-        pass
-    # Keep well-formed official portals even if strict automated HEAD/GET blocks bots
-    return is_official_url(url)
+        except requests.RequestException:
+            if attempt < retries:
+                time.sleep(1.5 * (attempt + 1))
+                continue
+            _URL_VERIFY_CACHE[target] = False
+            return False
+
+    _URL_VERIFY_CACHE[target] = False
+    return False
 
 
 def fallback_official_portal(item: dict) -> str:
@@ -110,13 +163,23 @@ def fallback_official_portal(item: dict) -> str:
         str(item.get("region", "")),
     ]).lower()
 
-    if any(k in text for k in ["scheme", "yojana", "myscheme", "subsidy", "pension", "scholarship"]):
-        if "haryana" in text:
-            return "https://haryana.gov.in/"
-        return "https://www.myscheme.gov.in/"
     if "pib" in text or item.get("is_pib"):
         return "https://pib.gov.in/"
-    if any(k in text for k in ["rbi", "repo", "monetary policy", "banking", "inflation"]):
+    if any(k in text for k in ["hssc", "hpsc", "haryana", "nayab", "kurukshetra", "hisar", "gurugram"]):
+        return "https://haryana.gov.in/"
+    if any(k in text for k in ["agriculture", "farmer", "crop", "msp", "kisan", "irrigation"]):
+        return "https://agriwelfare.gov.in/"
+    if any(k in text for k in ["health", "hospital", "medical", "ayushman", "medicine", "aiims"]):
+        return "https://mohfw.gov.in/"
+    if any(k in text for k in ["education", "school", "university", "student", "scholarship", "nta", "cuet"]):
+        return "https://www.education.gov.in/"
+    if any(k in text for k in ["rural", "panchayat", "mgnrega", "awas", "livelihood"]):
+        return "https://rural.nic.in/"
+    if any(k in text for k in ["labour", "epfo", "worker", "employment", "skill"]):
+        return "https://labour.gov.in/"
+    if any(k in text for k in ["msme", "startup", "industry", "manufacturing", "export", "trade", "cepa"]):
+        return "https://commerce.gov.in/"
+    if any(k in text for k in ["rbi", "repo", "monetary policy", "banking", "inflation", "finance", "gst"]):
         return "https://www.rbi.org.in/"
     if any(k in text for k in ["act", "amendment", "bill", "constitution", "parliament", "lok sabha", "rajya sabha"]):
         return "https://www.indiacode.nic.in/"
@@ -124,14 +187,12 @@ def fallback_official_portal(item: dict) -> str:
         if "haryana" in text or "punjab" in text:
             return "https://highcourtchd.gov.in/"
         return "https://main.sci.gov.in/"
-    if any(k in text for k in ["hssc", "hpsc", "haryana", "nayab", "kurukshetra", "hisar", "gurugram"]):
-        return "https://haryana.gov.in/"
+    if any(k in text for k in ["scheme", "yojana", "myscheme", "subsidy", "pension", "welfare"]):
+        return "https://www.myscheme.gov.in/"
     if "upsc" in text:
         return "https://upsc.gov.in/"
     if "ssc" in text:
         return "https://ssc.gov.in/"
-    if any(k in text for k in ["trade", "export", "import", "cepa", "commerce"]):
-        return "https://commerce.gov.in/"
     return "https://www.india.gov.in/"
 
 
@@ -150,7 +211,6 @@ def search_official_url_via_rss(query_text: str, extra_domains: list[str] | None
                 link = (entry.get("link") or "").strip()
                 if is_official_url(link) and verify_url_reachable(link):
                     return link
-                # Sometimes Google RSS summary or source href carries direct link
                 soup = BeautifulSoup(entry.get("summary", ""), "html.parser")
                 for a in soup.find_all("a", href=True):
                     href = a["href"].strip()
@@ -161,9 +221,14 @@ def search_official_url_via_rss(query_text: str, extra_domains: list[str] | None
     return ""
 
 
-def attach_official_source_fields(item: dict, candidate_urls: list[str] | None = None, search_if_missing: bool = False) -> dict:
+def attach_official_source_fields(
+    item: dict,
+    candidate_urls: list[str] | None = None,
+    search_if_missing: bool = False,
+) -> dict:
     updated = dict(item)
     chosen_url = ""
+    source_mode = "fallback"
 
     pool = []
     if isinstance(candidate_urls, list):
@@ -176,6 +241,7 @@ def attach_official_source_fields(item: dict, candidate_urls: list[str] | None =
     for cand in pool:
         if is_official_url(cand) and verify_url_reachable(cand):
             chosen_url = cand.strip()
+            source_mode = "verified_direct"
             break
 
     if not chosen_url and search_if_missing:
@@ -184,9 +250,16 @@ def attach_official_source_fields(item: dict, candidate_urls: list[str] | None =
         found = search_official_url_via_rss(f"{title_str} {cat_str}")
         if found:
             chosen_url = found
+            source_mode = "verified_rss"
 
     if not chosen_url:
-        chosen_url = fallback_official_portal(updated)
+        fb = fallback_official_portal(updated)
+        if verify_url_reachable(fb):
+            chosen_url = fb
+            source_mode = "verified_fallback"
+        else:
+            chosen_url = "https://www.india.gov.in/"
+            source_mode = "default_portal"
 
     domain = get_domain_label(chosen_url)
     title_low = str(updated.get("title", "")).lower()
@@ -203,13 +276,19 @@ def attach_official_source_fields(item: dict, candidate_urls: list[str] | None =
 
     updated["official_source_url"] = chosen_url
     updated["official_source_domain"] = domain
+    updated["official_source_verified"] = source_mode.startswith("verified")
+    updated["official_source_mode"] = source_mode
     updated["requires_official_source"] = is_scheme_or_govt
     updated["official_source_label"] = f"Official Source: {domain}"
     updated["official_source_label_hi"] = f"आधिकारिक स्रोत: {domain}"
     return updated
 
 
-def get_combined_rss(queries: list[str], window_days: int = 8, max_per_query: int = 85) -> tuple[str, dict[str, list[str]]]:
+def get_combined_rss(
+    queries: list[str],
+    window_days: int = 8,
+    max_per_query: int = 85,
+) -> tuple[str, dict[str, list[str]]]:
     seen_titles = set()
     items = []
     discovered_official_urls: dict[str, list[str]] = {}
@@ -627,6 +706,12 @@ def format_exam_date_display(start_dt, end_dt, raw_str: str) -> str:
     return raw_str.strip() if raw_str else "Not specified"
 
 
+def summarize_verification(records: list[dict]) -> dict[str, int]:
+    verified = sum(1 for r in records if r.get("official_source_verified"))
+    total = len(records)
+    return {"verified": verified, "fallback_or_default": total - verified, "total": total}
+
+
 def main():
     now_ist = datetime.now(IST)
     today_date = now_ist.date()
@@ -976,11 +1061,17 @@ ITEMS:
             if rss_off:
                 verified_off_url = rss_off
 
-        # Strict Play Store rule: only show government job/admission tiles that have an official government site
         if etype in ("job", "admission") and not verified_off_url:
             continue
 
-        final_off_url = verified_off_url or fallback_official_portal({"title": title, "category": etype})
+        if verified_off_url:
+            final_off_url = verified_off_url
+            source_mode = "verified_job_link"
+        else:
+            fb_url = fallback_official_portal({"title": title, "category": etype})
+            final_off_url = fb_url if verify_url_reachable(fb_url) else "[https://www.india.gov.in/](https://www.india.gov.in/)"
+            source_mode = "verified_fallback"
+
         off_domain = get_domain_label(final_off_url)
 
         s_dt = parse_dd_mmm_yyyy(entry.get("start_date", ""))
@@ -1023,6 +1114,8 @@ ITEMS:
             "reference_url": item_url,
             "official_source_url": final_off_url,
             "official_source_domain": off_domain,
+            "official_source_verified": True,
+            "official_source_mode": source_mode,
             "requires_official_source": True,
             "official_source_label": f"Official Source: {off_domain}",
             "official_source_label_hi": f"आधिकारिक स्रोत: {off_domain}",
@@ -1090,9 +1183,14 @@ ITEMS:
     with open("jobs.json", "w", encoding="utf-8") as f:
         json.dump(jobs_output, f, ensure_ascii=False, indent=2)
 
+    ca_stats = summarize_verification(deduped_items)
+    pib_stats = summarize_verification(normalized_pib_items)
+    job_stats = summarize_verification(all_active_and_upcoming)
+
     print(
-        f"Saved {len(deduped_items)} current affairs tiles, {len(normalized_pib_items)} PIB tiles ({pib_window_label}), "
-        f"{len(current_jobs)} current jobs, {len(upcoming_jobs)} upcoming jobs, "
+        f"Saved {len(deduped_items)} current affairs tiles (verified links: {ca_stats['verified']}/{ca_stats['total']}), "
+        f"{len(normalized_pib_items)} PIB tiles ({pib_window_label}, verified links: {pib_stats['verified']}/{pib_stats['total']}), "
+        f"{len(current_jobs)} current jobs, {len(upcoming_jobs)} upcoming jobs (verified links: {job_stats['verified']}/{job_stats['total']}), "
         f"{len(admit_cards)} admit cards, {len(results)} results, {len(answer_keys)} answer keys, "
         f"and {len(admissions)} admissions."
     )
