@@ -561,11 +561,26 @@ def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
         r"exam date|examination date|admit card|result date|answer key|admission|post date|published|"
         r"आवेदन शुरू|अंतिम तिथि|परीक्षा तिथि|एडमिट कार्ड|रिजल्ट|आंसर की)"
     )
+    priority_terms = (
+        "official",
+        "notification",
+        "apply",
+        "admit",
+        "result",
+        "answer",
+        "key",
+        "admission",
+        "website",
+        "portal",
+        "recruitment",
+    )
+
     for item in job_candidates[:35]:
         url = item["url"]
         page_snippet = item["context"]
         extracted_links = [url]
-        official_links = []
+        priority_official = []
+        other_official = []
 
         if url.startswith("http"):
             try:
@@ -581,9 +596,15 @@ def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
                 for a in s.find_all("a", href=True):
                     full_href = urllib.parse.urljoin(url, a["href"].strip())
                     link_label = " ".join(a.get_text(" ", strip=True).split()).lower()
+                    parent_low = " ".join(a.parent.get_text(" ", strip=True).split()).lower() if a.parent else ""
                     if full_href.startswith("http"):
-                        if is_official_url(full_href) and full_href not in official_links:
-                            official_links.append(full_href)
+                        if is_official_url(full_href):
+                            combined_ctx = f"{link_label} {parent_low} {full_href.lower()}"
+                            if any(t in combined_ctx for t in priority_terms):
+                                if full_href not in priority_official:
+                                    priority_official.append(full_href)
+                            elif full_href not in other_official:
+                                other_official.append(full_href)
                         if any(
                             k in link_label or k in full_href.lower()
                             for k in ["admit", "result", "answer", "key", "apply", "admission", "notification", "official"]
@@ -593,6 +614,11 @@ def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
                 page_snippet = " | ".join(matches[:10])[:1300] if matches else body_text[:900]
             except Exception:
                 pass
+
+        official_links = []
+        for link in priority_official + other_official:
+            if link not in official_links:
+                official_links.append(link)
 
         enriched.append({
             "title": item["title"],
