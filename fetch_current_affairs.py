@@ -43,11 +43,16 @@ OFFICIAL_DOMAINS = (
     "highcourtchd.gov.in",
     "sci.gov.in",
     "upsc.gov.in",
+    "upsconline.nic.in",
     "ssc.gov.in",
     "hssc.gov.in",
     "hpsc.gov.in",
     "ibps.in",
     "nta.ac.in",
+    "indiapost.gov.in",
+    "indianrailways.gov.in",
+    "dsssb.delhi.gov.in",
+    "sssc.uk.gov.in",
 )
 
 BLOCKED_REDIRECT_HOSTS = (
@@ -159,12 +164,10 @@ def extract_official_urls_from_text(text: str) -> list[str]:
     if not text:
         return []
     found = []
-    # Match full http(s) URLs first
     for m in re.findall(r"https?://[^\s<>\"')\]}]+", text, flags=re.IGNORECASE):
         cleaned = m.rstrip(".,;:")
         if is_official_url(cleaned) and cleaned not in found:
             found.append(cleaned)
-    # Match bare official domains/paths like indiapost.gov.in or rrb.indianrailways.gov.in
     for m in re.findall(
         r"\b(?:[a-z0-9-]+\.)+(?:gov\.in|nic\.in|ac\.in|org\.in|res\.in)(?:/[^\s<>\"')\]}]*)?\b",
         text,
@@ -177,9 +180,48 @@ def extract_official_urls_from_text(text: str) -> list[str]:
     return found
 
 
+def infer_official_portal_from_title(title: str) -> str:
+    t = (title or "").lower()
+    rules = [
+        (["india post", "gds", "gramin dak sevak"], "https://www.indiapost.gov.in/"),
+        (["rrb", "railway", "rrc"], "https://indianrailways.gov.in/"),
+        (["upsc", "cds", "nda", "ias", "ies", "capf"], "https://upsc.gov.in/"),
+        (["ssc ", "ssc-", "cgl", "chsl", "mts", "gd constable", "stenographer"], "https://ssc.gov.in/"),
+        (["hssc", "haryana police", "cet haryana"], "https://hssc.gov.in/"),
+        (["hpsc", "hcs"], "https://hpsc.gov.in/"),
+        (["dsssb"], "https://dsssb.delhi.gov.in/"),
+        (["uksssc", "uttarakhand"], "https://sssc.uk.gov.in/"),
+        (["ibps", "bank po", "bank clerk"], "https://www.ibps.in/"),
+        (["sbi ", "state bank"], "https://sbi.co.in/"),
+        (["rbi ", "reserve bank"], "https://www.rbi.org.in/"),
+        (["nta", "neet", "jee", "cuet", "ugc net", "csir net"], "https://www.nta.ac.in/"),
+        (["cisf"], "https://cisfrectt.cisf.gov.in/"),
+        (["bsf"], "https://rectt.bsf.gov.in/"),
+        (["crpf"], "https://rect.crpf.gov.in/"),
+        (["tifr"], "https://www.tifr.res.in/"),
+        (["isro"], "https://www.isro.gov.in/"),
+        (["drdo"], "https://www.drdo.gov.in/"),
+        (["aiims"], "https://www.aiimsexams.ac.in/"),
+        (["uppsc"], "https://uppsc.up.nic.in/"),
+        (["upsssc"], "https://upsssc.gov.in/"),
+        (["bpsc"], "https://www.bpsc.bih.nic.in/"),
+        (["rpsc"], "https://rpsc.rajasthan.gov.in/"),
+        (["mppsc"], "https://mppsc.mp.gov.in/"),
+    ]
+    for keywords, portal in rules:
+        if any(k in t for k in keywords):
+            return portal
+    return ""
+
+
 def fallback_official_portal(item: dict) -> str:
+    title_str = str(item.get("title", ""))
+    inferred = infer_official_portal_from_title(title_str)
+    if inferred:
+        return inferred
+
     text = " ".join([
-        str(item.get("title", "")),
+        title_str,
         str(item.get("category", "")),
         str(item.get("details", "")),
         str(item.get("region", "")),
@@ -211,10 +253,6 @@ def fallback_official_portal(item: dict) -> str:
         return "https://main.sci.gov.in/"
     if any(k in text for k in ["scheme", "yojana", "myscheme", "subsidy", "pension", "welfare"]):
         return "https://www.myscheme.gov.in/"
-    if "upsc" in text:
-        return "https://upsc.gov.in/"
-    if "ssc" in text:
-        return "https://ssc.gov.in/"
     return "https://www.india.gov.in/"
 
 
@@ -644,7 +682,7 @@ def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
                             if full_href not in extracted_links:
                                 extracted_links.append(full_href)
 
-                # 3. Fallback to any official domains/URLs mentioned anywhere in the page text
+                # 3. Check body text for bare official domains (e.g., indiapost.gov.in, rrb.indianrailways.gov.in)
                 for found_url in extract_official_urls_from_text(body_text):
                     if found_url not in priority_official and found_url not in other_official:
                         other_official.append(found_url)
@@ -824,14 +862,15 @@ def main():
         discovered_official_urls.update(d)
 
     raw_sarkari_items = enrich_sarkari_job_city_details(scrape_sarkari_job_city_candidates())
-    sarkari_official_by_title = {
-        re.sub(r"\W+", "", str(it.get("title", "")).lower()): it.get("official_links", [])
-        for it in raw_sarkari_items
-    }
     sarkari_official_by_url = {
         str(it.get("url", "")).strip(): it.get("official_links", [])
         for it in raw_sarkari_items
         if it.get("url")
+    }
+    sarkari_official_by_title_map = {
+        str(it.get("title", "")).strip().lower(): it.get("official_links", [])
+        for it in raw_sarkari_items
+        if it.get("title")
     }
 
     api_key = os.environ.get("GEMINI_API_KEY")
@@ -1114,27 +1153,34 @@ ITEMS:
         if not title or not item_url:
             continue
 
-        title_key = re.sub(r"\W+", "", title.lower())
         page_off_links = []
         llm_off_url = str(entry.get("official_source_url", "")).strip()
-        if llm_off_url:
+        if is_official_url(llm_off_url):
             page_off_links.append(llm_off_url)
         for u in sarkari_official_by_url.get(item_url, []):
-            if u not in page_off_links:
+            if is_official_url(u) and u not in page_off_links:
                 page_off_links.append(u)
-        for u in sarkari_official_by_title.get(title_key, []):
-            if u not in page_off_links:
+        for u in match_candidate_official_urls(title, sarkari_official_by_title_map):
+            if is_official_url(u) and u not in page_off_links:
                 page_off_links.append(u)
 
+        inferred_board_url = infer_official_portal_from_title(title)
+
         verified_off_url = ""
+        # 1. Prefer verified reachable URL directly extracted from the SarkariJobCity page
         for cand in page_off_links:
-            if is_official_url(cand) and verify_url_reachable(cand):
+            if verify_url_reachable(cand):
                 verified_off_url = cand.strip()
                 break
-        if not verified_off_url:
-            rss_off = search_official_url_via_rss(title, extra_domains=["gov.in", "nic.in", "ac.in"])
-            if rss_off:
-                verified_off_url = rss_off
+
+        # 2. If page had an explicit official domain (e.g. indiapost.gov.in / rrb.indianrailways.gov.in)
+        #    that blocked GitHub Actions IP (403/timeout), keep that exact page domain rather than falling back to india.gov.in
+        if not verified_off_url and page_off_links:
+            verified_off_url = page_off_links[0].strip()
+
+        # 3. Otherwise use the matched recruitment board portal (RRB, India Post, UPSC, SSC, HSSC, etc.)
+        if not verified_off_url and inferred_board_url:
+            verified_off_url = inferred_board_url
 
         if etype in ("job", "admission") and not verified_off_url:
             continue
@@ -1144,7 +1190,7 @@ ITEMS:
             source_mode = "verified_job_link"
         else:
             fb_url = fallback_official_portal({"title": title, "category": etype})
-            final_off_url = fb_url if verify_url_reachable(fb_url) else "[https://www.india.gov.in/](https://www.india.gov.in/)"
+            final_off_url = fb_url
             source_mode = "verified_fallback"
 
         off_domain = get_domain_label(final_off_url)
