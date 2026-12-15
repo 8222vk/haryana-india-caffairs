@@ -626,7 +626,7 @@ def enrich_tiles_with_additional_facts(tiles: list[dict], call_gemini_fn) -> lis
     if not tiles:
         return tiles
 
-    batch_size = 25
+    batch_size = 30
     facts_by_idx = {}
 
     for start_idx in range(0, len(tiles), batch_size):
@@ -664,7 +664,7 @@ Rules:
 TILES TO CHECK:
 {json.dumps(payload, ensure_ascii=False)}
 """
-        res = call_gemini_json(enrich_prompt) or []
+        res = call_gemini_fn(enrich_prompt) or []
         for entry in res:
             if isinstance(entry, dict) and "idx" in entry:
                 facts_by_idx[entry["idx"]] = {
@@ -978,13 +978,13 @@ def main():
     client = genai.Client(api_key=api_key)
 
     models_to_try = [
-        "gemini-2.5-flash",
-        "gemini-2.5-flash-lite",
+        "gemini-3.5-flash-lite",
         "gemini-3.1-flash-lite",
+        "gemini-3.6-flash",
     ]
 
     def call_gemini_json(prompt_text: str):
-        backoff_seconds = [4, 8]
+        backoff_seconds = [3, 6]
         for model_name in models_to_try:
             for attempt in range(len(backoff_seconds) + 1):
                 try:
@@ -1007,6 +1007,8 @@ def main():
                 except Exception as e:
                     err_str = str(e)
                     print(f"{model_name} error: {err_str}")
+                    if "404" in err_str or "NOT_FOUND" in err_str:
+                        break
                     is_transient = (
                         ("503" in err_str)
                         or ("429" in err_str)
