@@ -1,12 +1,13 @@
+import json
 import os
 import re
-import json
 import time
 import urllib.parse
 from datetime import datetime, timedelta, timezone
+
+import feedparser
 import requests
 from bs4 import BeautifulSoup
-import feedparser
 from google import genai
 from google.genai import types
 
@@ -164,7 +165,7 @@ def is_official_url(url: str) -> bool:
 def get_domain_label(url: str) -> str:
     try:
         host = (urllib.parse.urlparse(normalize_url(url)).netloc or "").lower().split(":")[0]
-        return host.removeprefix("www.")
+        return host.removeprefix("www.") or "india.gov.in"
     except Exception:
         return "india.gov.in"
 
@@ -183,11 +184,11 @@ def resolve_working_official_url(
     if cache_key in _URL_VERIFY_CACHE:
         return _URL_VERIFY_CACHE[cache_key]
 
-    candidates_to_probe = [norm]
+    candidates = [norm]
     if norm.startswith("https://"):
-        candidates_to_probe.append("http://" + norm[len("https://"):])
+        candidates.append("http://" + norm[len("https://"):])
 
-    for probe_url in candidates_to_probe:
+    for probe_url in candidates:
         for attempt in range(retries + 1):
             try:
                 resp = requests.get(
@@ -197,7 +198,7 @@ def resolve_working_official_url(
                     allow_redirects=True,
                     stream=True,
                 )
-                final_url = resp.url or probe_url
+                final_url = normalize_url(resp.url or probe_url)
                 status = resp.status_code
                 snippet = ""
                 if status < 400:
@@ -214,7 +215,7 @@ def resolve_working_official_url(
 
                 if status >= 400:
                     if status in (403, 429, 500, 502, 503, 504) and attempt < retries:
-                        time.sleep(0.8 * (attempt + 1))
+                        time.sleep(0.6 * (attempt + 1))
                         continue
                     break
 
@@ -225,7 +226,7 @@ def resolve_working_official_url(
                 return final_url
             except requests.RequestException:
                 if attempt < retries:
-                    time.sleep(0.8 * (attempt + 1))
+                    time.sleep(0.6 * (attempt + 1))
                     continue
 
     _URL_VERIFY_CACHE[cache_key] = ""
@@ -354,7 +355,7 @@ def search_official_urls_via_rss(query_text: str, max_links: int = 3) -> list[st
             q = urllib.parse.quote(f"{short_q} site:{dom}")
             rss_url = f"https://news.google.com/rss/search?q={q}&hl=en-IN&gl=IN&ceid=IN:en"
             feed = feedparser.parse(rss_url)
-            for entry in feed.entries[:4]:
+            for entry in feed.entries[:3]:
                 raw_links = [(entry.get("link") or "").strip()]
                 soup = BeautifulSoup(entry.get("summary", ""), "html.parser")
                 raw_links.extend(a["href"].strip() for a in soup.find_all("a", href=True))
@@ -380,8 +381,10 @@ def append_official_websites_to_details(
     base = (details_text or "").strip()
     if not urls:
         return base
-    formatted_links = ", ".join(u for u in urls[:3])
-    line = f"• {heading_label}: {formatted_links}"
+    clean_urls = [u for u in (normalize_url(x) for x in urls[:3]) if u]
+    if not clean_urls:
+        return base
+    line = f"• {heading_label}: {', '.join(clean_urls)}"
     return f"{base}\n{line}" if base else line
 
 
@@ -482,7 +485,7 @@ def attach_official_source_fields(
 def get_combined_rss(
     queries: list[str],
     window_days: int = 8,
-    max_per_query: int = 85,
+    max_per_query: int = 60,
 ) -> tuple[str, dict[str, list[str]]]:
     seen_titles = set()
     items = []
@@ -491,14 +494,17 @@ def get_combined_rss(
     for q in queries:
         encoded_q = urllib.parse.quote(f"{q} when:{window_days}d")
         url = f"https://news.google.com/rss/search?q={encoded_q}&hl=en-IN&gl=IN&ceid=IN:en"
-        feed = feedparser.parse(url)
+        try:
+            feed = feedparser.parse(url)
+        except Exception:
+            continue
         for entry in feed.entries[:max_per_query]:
-            raw_title = entry.get("title", "").strip()
+            raw_title = (entry.get("title") or "").strip()
             clean_key = raw_title.rsplit(" - ", 1)[0].lower().strip()
             if raw_title and clean_key not in seen_titles:
                 seen_titles.add(clean_key)
-                pub_date = entry.get("published", "")
-                raw_summary = entry.get("summary", "")
+                pub_date = (entry.get("published") or "").strip()
+                raw_summary = entry.get("summary") or ""
                 summary = BeautifulSoup(raw_summary, "html.parser").get_text(" ", strip=True)[:260]
                 items.append(f"- [{pub_date}] {raw_title} | Context: {summary}")
 
@@ -548,27 +554,27 @@ def search_google_for_exam_date(title: str) -> str:
             encoded_q = urllib.parse.quote(q)
             url = f"https://news.google.com/rss/search?q={encoded_q}&hl=en-IN&gl=IN&ceid=IN:en"
             feed = feedparser.parse(url)
-            for entry in feed.entries[:5]:
-                pub = entry.get("published", "").strip()
-                t = entry.get("title", "").strip()
-                desc = BeautifulSoup(entry.get("summary", ""), "html.parser").get_text(" ", strip=True)[:220]
+            for entry in feed.entries[:4]:
+                pub = (entry.get("published") or "").strip()
+                t = (entry.get("title") or "").strip()
+                desc = BeautifulSoup(entry.get("summary") or "", "html.parser").get_text(" ", strip=True)[:220]
                 line = f"[{pub}] {t} - {desc}"
                 if line not in seen:
                     seen.add(line)
                     snippets.append(line)
         except Exception:
             continue
-        if len(snippets) >= 5:
+        if len(snippets) >= 4:
             break
-    return " | ".join(snippets[:5])
+    return " | ".join(snippets[:4])
 
 
 def parse_dd_mmm_yyyy(date_text: str):
-    if not date_text or date_text.strip().lower() in ("not specified", "n/a", "none", ""):
+    if not date_text or str(date_text).strip().lower() in ("not specified", "n/a", "none", ""):
         return None
     for fmt in ("%d %b %Y", "%d %B %Y", "%Y-%m-%d", "%d-%m-%Y", "%d/%m/%Y"):
         try:
-            return datetime.strptime(date_text.strip(), fmt).date()
+            return datetime.strptime(str(date_text).strip(), fmt).date()
         except ValueError:
             continue
     return None
@@ -620,7 +626,7 @@ def enrich_tiles_with_additional_facts(tiles: list[dict], call_gemini_fn) -> lis
     if not tiles:
         return tiles
 
-    batch_size = 20
+    batch_size = 25
     facts_by_idx = {}
 
     for start_idx in range(0, len(tiles), batch_size):
@@ -665,7 +671,6 @@ TILES TO CHECK:
                     "en": normalize_additional_facts(entry.get("additional_facts", [])),
                     "hi": normalize_additional_facts(entry.get("additional_facts_hi", [])),
                 }
-        time.sleep(1)
 
     updated_tiles = []
     for idx, tile in enumerate(tiles):
@@ -706,7 +711,7 @@ def scrape_sarkari_job_city_candidates() -> list[dict]:
 
     for page_url in urls_to_check:
         try:
-            resp = requests.get(page_url, headers=HEADERS, timeout=15)
+            resp = requests.get(page_url, headers=HEADERS, timeout=12)
             resp.raise_for_status()
             soup = BeautifulSoup(resp.text, "html.parser")
             for a in soup.find_all("a", href=True):
@@ -731,7 +736,7 @@ def scrape_sarkari_job_city_candidates() -> list[dict]:
         except Exception as e:
             print(f"Warning scraping {page_url}: {e}")
 
-    return candidates[:45]
+    return candidates[:30]
 
 
 def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
@@ -746,7 +751,7 @@ def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
         r"आवेदन शुरू|अंतिम तिथि|परीक्षा तिथि|एडमिट कार्ड|रिजल्ट|आंसर की)"
     )
 
-    for item in job_candidates[:30]:
+    for item in job_candidates[:20]:
         url = item["url"]
         page_snippet = item["context"]
         extracted_links = [url]
@@ -754,7 +759,7 @@ def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
 
         if url.startswith("http"):
             try:
-                r = requests.get(url, headers=HEADERS, timeout=12)
+                r = requests.get(url, headers=HEADERS, timeout=10)
                 r.raise_for_status()
                 s = BeautifulSoup(r.text, "html.parser")
                 post_container = get_specific_post_container(s)
@@ -783,7 +788,7 @@ def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
                             if full_href not in extracted_links:
                                 extracted_links.append(full_href)
 
-                page_snippet = " | ".join(matches[:10])[:1300] if matches else post_text[:900]
+                page_snippet = " | ".join(matches[:8])[:1200] if matches else post_text[:800]
             except Exception:
                 pass
 
@@ -923,8 +928,6 @@ def main():
     start_date_8d = start_8d_date.strftime("%d %b %Y")
     start_14d_date = today_date - timedelta(days=13)
     start_date_14d = start_14d_date.strftime("%d %b %Y")
-    start_30d_date = today_date - timedelta(days=29)
-    start_date_30d = start_30d_date.strftime("%d %b %Y")
 
     min_tiles = 50
 
@@ -955,9 +958,9 @@ def main():
     ]
 
     discovered_official_urls: dict[str, list[str]] = {}
-    haryana_news, h_urls = get_combined_rss(haryana_queries, window_days=8, max_per_query=85)
-    india_news, i_urls = get_combined_rss(india_queries, window_days=8, max_per_query=85)
-    pib_news, p_urls = get_combined_rss(pib_queries, window_days=8, max_per_query=85)
+    haryana_news, h_urls = get_combined_rss(haryana_queries, window_days=8, max_per_query=65)
+    india_news, i_urls = get_combined_rss(india_queries, window_days=8, max_per_query=65)
+    pib_news, p_urls = get_combined_rss(pib_queries, window_days=8, max_per_query=50)
     for d in (h_urls, i_urls, p_urls):
         discovered_official_urls.update(d)
 
@@ -975,14 +978,13 @@ def main():
     client = genai.Client(api_key=api_key)
 
     models_to_try = [
-        "gemini-3.8-flash",
-        "gemini-3.6-flash",
-        "gemini-3.5-flash-lite",
+        "gemini-2.5-flash",
+        "gemini-2.5-flash-lite",
         "gemini-3.1-flash-lite",
     ]
 
     def call_gemini_json(prompt_text: str):
-        backoff_seconds = [5, 10, 20]
+        backoff_seconds = [4, 8]
         for model_name in models_to_try:
             for attempt in range(len(backoff_seconds) + 1):
                 try:
@@ -1026,25 +1028,14 @@ def main():
 
     if len(ca_items) < min_tiles:
         print(f"Got {len(ca_items)} items in 8d; expanding window to 14 days to reach minimum {min_tiles}...")
-        haryana_14d, h14_urls = get_combined_rss(haryana_queries, window_days=14, max_per_query=85)
-        india_14d, i14_urls = get_combined_rss(india_queries, window_days=14, max_per_query=85)
+        haryana_14d, h14_urls = get_combined_rss(haryana_queries, window_days=14, max_per_query=65)
+        india_14d, i14_urls = get_combined_rss(india_queries, window_days=14, max_per_query=65)
         discovered_official_urls.update(h14_urls)
         discovered_official_urls.update(i14_urls)
         expanded_14d = call_gemini_json(build_ca_prompt(start_date_14d, end_date, haryana_14d, india_14d, min_tiles)) or []
         if len(expanded_14d) > len(ca_items):
             ca_items = expanded_14d
             active_window_label = f"{start_date_14d} to {end_date}"
-
-    if len(ca_items) < min_tiles:
-        print(f"Got {len(ca_items)} items in 14d; expanding window to 30 days to reach minimum {min_tiles}...")
-        haryana_30d, h30_urls = get_combined_rss(haryana_queries, window_days=30, max_per_query=85)
-        india_30d, i30_urls = get_combined_rss(india_queries, window_days=30, max_per_query=85)
-        discovered_official_urls.update(h30_urls)
-        discovered_official_urls.update(i30_urls)
-        expanded_30d = call_gemini_json(build_ca_prompt(start_date_30d, end_date, haryana_30d, india_30d, min_tiles)) or []
-        if len(expanded_30d) > len(ca_items):
-            ca_items = expanded_30d
-            active_window_label = f"{start_date_30d} to {end_date}"
 
     if not ca_items:
         raise RuntimeError("Failed to generate current affairs JSON.")
@@ -1093,8 +1084,6 @@ def main():
                 search_if_missing=is_scheme_item,
             )
         )
-
-    time.sleep(2)
 
     raw_pib_items = call_gemini_json(build_pib_prompt(start_date_8d, end_date, pib_news)) or []
     normalized_pib_items = []
@@ -1164,8 +1153,6 @@ def main():
             "items": final_pib_items,
         }, f, ensure_ascii=False, indent=2)
 
-    time.sleep(2)
-
     jobs_prompt = f"""
 Today's Date (IST): {today_str}
 
@@ -1204,23 +1191,20 @@ CANDIDATE DATA:
 
     raw_extracted = call_gemini_json(jobs_prompt) or []
 
-    missing_exam_indices = []
-    for idx, entry in enumerate(raw_extracted):
-        if not parse_dd_mmm_yyyy(entry.get("exam_start_date", "")):
-            title = str(entry.get("title", "")).strip()
-            if title:
-                missing_exam_indices.append(idx)
+    missing_exam_indices = [
+        idx for idx, entry in enumerate(raw_extracted)
+        if not parse_dd_mmm_yyyy(entry.get("exam_start_date", "")) and str(entry.get("title", "")).strip()
+    ]
 
     if missing_exam_indices:
-        search_payload = []
-        for idx in missing_exam_indices[:20]:
-            t = str(raw_extracted[idx].get("title", "")).strip()
-            search_payload.append({
+        search_payload = [
+            {
                 "idx": idx,
-                "title": t,
-                "google_search_results": search_google_for_exam_date(t),
-            })
-            time.sleep(0.3)
+                "title": str(raw_extracted[idx].get("title", "")).strip(),
+                "google_search_results": search_google_for_exam_date(str(raw_extracted[idx].get("title", "")).strip()),
+            }
+            for idx in missing_exam_indices[:15]
+        ]
 
         fallback_prompt = f"""
 Today's Date (IST): {today_str}
