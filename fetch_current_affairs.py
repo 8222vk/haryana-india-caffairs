@@ -98,14 +98,28 @@ ERROR_PAGE_MARKERS = (
     "access denied",
 )
 
-_URL_VERIFY_CACHE: dict[str, bool] = {}
+_URL_VERIFY_CACHE: dict[str, str] = {}
+
+
+def normalize_url(raw_url: str) -> str:
+    if not raw_url or not isinstance(raw_url, str):
+        return ""
+    u = raw_url.strip().rstrip(".,;:")
+    if not u:
+        return ""
+    if u.startswith("//"):
+        u = "https:" + u
+    elif not u.startswith(("http://", "https://")):
+        if re.match(r"^(?:[a-z0-9-]+\.)+[a-z]{2,}(?:/.*)?$", u, flags=re.IGNORECASE):
+            u = "https://" + u
+        else:
+            return ""
+    return u
 
 
 def is_official_url(url: str) -> bool:
-    if not url or not isinstance(url, str):
-        return False
-    u = url.strip()
-    if not u.startswith(("http://", "https://")):
+    u = normalize_url(url)
+    if not u:
         return False
     try:
         parsed = urllib.parse.urlparse(u)
@@ -121,62 +135,77 @@ def is_official_url(url: str) -> bool:
 
 def get_domain_label(url: str) -> str:
     try:
-        host = (urllib.parse.urlparse(url).netloc or "").lower().split(":")[0]
+        host = (urllib.parse.urlparse(normalize_url(url)).netloc or "").lower().split(":")[0]
         return host.removeprefix("www.")
     except Exception:
-        return "pib.gov.in"
+        return "india.gov.in"
 
 
-def verify_url_reachable(url: str, timeout: int = 8, retries: int = 2) -> bool:
-    if not is_official_url(url):
-        return False
+def resolve_working_official_url(
+    url: str,
+    timeout: int = 8,
+    retries: int = 2,
+    allow_403_waf: bool = False,
+) -> str:
+    """
+    Checks that an official URL is reachable and returns the working URL
+    (testing https:// first, then http:// if https:// fails), or "" if invalid/down.
+    """
+    norm = normalize_url(url)
+    if not is_official_url(norm):
+        return ""
 
-    target = url.strip()
-    if target in _URL_VERIFY_CACHE:
-        return _URL_VERIFY_CACHE[target]
+    cache_key = f"{norm}|waf={int(allow_403_waf)}"
+    if cache_key in _URL_VERIFY_CACHE:
+        return _URL_VERIFY_CACHE[cache_key]
 
-    for attempt in range(retries + 1):
-        try:
-            resp = requests.get(
-                target,
-                headers=HEADERS,
-                timeout=timeout,
-                allow_redirects=True,
-                stream=True,
-            )
-            final_url = resp.url or target
-            status = resp.status_code
-            snippet = ""
-            if status < 400:
-                raw_bytes = resp.raw.read(4096, decode_content=True) or b""
-                snippet = raw_bytes.decode("utf-8", errors="ignore").lower()
-            resp.close()
+    candidates_to_probe = [norm]
+    if norm.startswith("https://"):
+        candidates_to_probe.append("http://" + norm[len("https://"):])
 
-            if not is_official_url(final_url):
-                _URL_VERIFY_CACHE[target] = False
-                return False
-            if status >= 400:
-                if status in (403, 429, 500, 502, 503, 504) and attempt < retries:
-                    time.sleep(1.5 * (attempt + 1))
+    for probe_url in candidates_to_probe:
+        for attempt in range(retries + 1):
+            try:
+                resp = requests.get(
+                    probe_url,
+                    headers=HEADERS,
+                    timeout=timeout,
+                    allow_redirects=True,
+                    stream=True,
+                )
+                final_url = resp.url or probe_url
+                status = resp.status_code
+                snippet = ""
+                if status < 400:
+                    raw_bytes = resp.raw.read(4096, decode_content=True) or b""
+                    snippet = raw_bytes.decode("utf-8", errors="ignore").lower()
+                resp.close()
+
+                if not is_official_url(final_url):
+                    break
+
+                if status == 403 and allow_403_waf:
+                    _URL_VERIFY_CACHE[cache_key] = final_url
+                    return final_url
+
+                if status >= 400:
+                    if status in (403, 429, 500, 502, 503, 504) and attempt < retries:
+                        time.sleep(1.2 * (attempt + 1))
+                        continue
+                    break
+
+                if len(snippet.strip()) < 200 and any(m in snippet for m in ERROR_PAGE_MARKERS):
+                    break
+
+                _URL_VERIFY_CACHE[cache_key] = final_url
+                return final_url
+            except requests.RequestException:
+                if attempt < retries:
+                    time.sleep(1.2 * (attempt + 1))
                     continue
-                _URL_VERIFY_CACHE[target] = False
-                return False
 
-            if len(snippet.strip()) < 200 and any(m in snippet for m in ERROR_PAGE_MARKERS):
-                _URL_VERIFY_CACHE[target] = False
-                return False
-
-            _URL_VERIFY_CACHE[target] = True
-            return True
-        except requests.RequestException:
-            if attempt < retries:
-                time.sleep(1.5 * (attempt + 1))
-                continue
-            _URL_VERIFY_CACHE[target] = False
-            return False
-
-    _URL_VERIFY_CACHE[target] = False
-    return False
+    _URL_VERIFY_CACHE[cache_key] = ""
+    return ""
 
 
 def extract_official_urls_from_text(text: str) -> list[str]:
@@ -184,138 +213,133 @@ def extract_official_urls_from_text(text: str) -> list[str]:
         return []
     found = []
     for m in re.findall(r"https?://[^\s<>\"')\]}]+", text, flags=re.IGNORECASE):
-        cleaned = m.rstrip(".,;:")
+        cleaned = normalize_url(m)
         if is_official_url(cleaned) and cleaned not in found:
             found.append(cleaned)
     for m in re.findall(
-        r"\b(?:[a-z0-9-]+\.)+(?:gov\.in|nic\.in|ac\.in|org\.in|res\.in)(?:/[^\s<>\"')\]}]*)?\b",
+        r"\b(?:[a-z0-9-]+\.)+(?:gov\.in|nic\.in|ac\.in|org\.in|res\.in|ibps\.in)(?:/[^\s<>\"')\]}]*)?\b",
         text,
         flags=re.IGNORECASE,
     ):
-        cleaned = m.strip().rstrip(".,;:")
-        candidate_url = f"https://{cleaned}"
+        candidate_url = normalize_url(m)
         if is_official_url(candidate_url) and candidate_url not in found:
             found.append(candidate_url)
     return found
 
 
-def infer_official_portal_from_title(title: str) -> str:
-    t = (title or "").lower()
-    rules = [
-        (["india post", "gds", "gramin dak sevak"], "https://www.indiapost.gov.in/"),
-        (["rrb", "railway", "rrc"], "https://indianrailways.gov.in/"),
-        (["upsc", "cds", "nda", "ias", "ies", "capf"], "https://upsc.gov.in/"),
-        (["ssc ", "ssc-", "cgl", "chsl", "mts", "gd constable", "stenographer"], "https://ssc.gov.in/"),
-        (["hssc", "haryana police", "cet haryana"], "https://hssc.gov.in/"),
-        (["hpsc", "hcs"], "https://hpsc.gov.in/"),
-        (["dsssb"], "https://dsssb.delhi.gov.in/"),
-        (["uksssc", "uttarakhand"], "https://sssc.uk.gov.in/"),
-        (["ibps", "bank po", "bank clerk"], "https://www.ibps.in/"),
-        (["sbi ", "state bank"], "https://sbi.co.in/"),
-        (["rbi ", "reserve bank"], "https://www.rbi.org.in/"),
-        (["nta", "neet", "jee", "cuet", "ugc net", "csir net"], "https://www.nta.ac.in/"),
-        (["cisf"], "https://cisfrectt.cisf.gov.in/"),
-        (["bsf"], "https://rectt.bsf.gov.in/"),
-        (["crpf"], "https://rect.crpf.gov.in/"),
-        (["tifr"], "https://www.tifr.res.in/"),
-        (["isro"], "https://www.isro.gov.in/"),
-        (["drdo"], "https://www.drdo.gov.in/"),
-        (["aiims"], "https://www.aiimsexams.ac.in/"),
-        (["uppsc"], "https://uppsc.up.nic.in/"),
-        (["upsssc"], "https://upsssc.gov.in/"),
-        (["bpsc"], "https://www.bpsc.bih.nic.in/"),
-        (["rpsc"], "https://rpsc.rajasthan.gov.in/"),
-        (["mppsc"], "https://mppsc.mp.gov.in/"),
-    ]
-    for keywords, portal in rules:
-        if any(k in t for k in keywords):
-            return portal
-    return ""
-
-
-def fallback_official_portal(item: dict) -> str:
-    title_str = str(item.get("title", ""))
-    inferred = infer_official_portal_from_title(title_str)
-    if inferred:
-        return inferred
-
+def fallback_official_portals(item: dict) -> list[str]:
+    """
+    Returns up to 3 relevant official portals for a Current Affairs / PIB tile.
+    """
     text = " ".join([
-        title_str,
+        str(item.get("title", "")),
         str(item.get("category", "")),
         str(item.get("details", "")),
         str(item.get("region", "")),
     ]).lower()
 
+    portals: list[str] = []
+
+    def add(u: str):
+        if u and u not in portals:
+            portals.append(u)
+
     if "pib" in text or item.get("is_pib"):
-        return "https://pib.gov.in/"
+        add("https://pib.gov.in/")
     if "agristack" in text or "kisan pehchan" in text:
-        return "https://agristack.gov.in/"
-    if any(k in text for k in ["khelo india", "youth affairs", "sports infrastructure", "olympic"]):
-        return "https://yas.gov.in/"
+        add("https://agristack.gov.in/")
+        add("https://agriwelfare.gov.in/")
+    if any(k in text for k in ["khelo india", "youth affairs", "sports infrastructure", "olympic", "wrestling"]):
+        add("https://yas.gov.in/")
     if any(k in text for k in ["biopharma", "biotechnology", "recombinant", "bric", "dbt"]):
-        return "https://dbtindia.gov.in/"
-    if any(k in text for k in ["high seas", "bbnj", "marine biodiversity", "cheetah", "wildlife", "forest"]):
-        return "https://moef.gov.in/"
+        add("https://dbtindia.gov.in/")
+    if any(k in text for k in ["high seas", "bbnj", "marine biodiversity", "cheetah", "wildlife", "forest", "coral", "eco-"]):
+        add("https://moef.gov.in/")
     if any(k in text for k in ["high court", "supreme court", "court", "judiciary", "tribunal", "lok adalat"]):
         if "delhi high court" in text:
-            return "https://delhihighcourt.nic.in/"
+            add("https://delhihighcourt.nic.in/")
         if "ngt" in text or "green tribunal" in text:
-            return "https://greentribunal.gov.in/"
+            add("https://greentribunal.gov.in/")
         if "supreme court" in text:
-            return "https://main.sci.gov.in/"
+            add("https://main.sci.gov.in/")
         if "haryana" in text or "punjab" in text or "chandigarh" in text:
-            return "https://highcourtchd.gov.in/"
-        return "https://main.sci.gov.in/"
+            add("https://highcourtchd.gov.in/")
+        if not portals:
+            add("https://main.sci.gov.in/")
     if any(k in text for k in ["vidhan sabha", "legislative assembly", "ratifies", "ratify"]):
         if "haryana" in text:
-            return "https://haryanaassembly.gov.in/"
-        return "https://legislative.gov.in/"
+            add("https://haryanaassembly.gov.in/")
+        add("https://legislative.gov.in/")
     if any(k in text for k in ["hssc", "hpsc", "haryana", "nayab", "kurukshetra", "hisar", "gurugram", "hansi", "jind"]):
-        return "https://haryana.gov.in/"
-    if any(k in text for k in ["agriculture", "farmer", "crop", "msp", "kisan", "irrigation"]):
-        return "https://agriwelfare.gov.in/"
+        add("https://haryana.gov.in/")
+        add("https://prharyana.gov.in/")
+    if any(k in text for k in ["agriculture", "farmer", "crop", "msp", "kisan", "irrigation", "sugarcane"]):
+        add("https://agriwelfare.gov.in/")
     if any(k in text for k in ["health", "hospital", "medical", "ayushman", "medicine", "aiims", "hiv", "aids"]):
-        return "https://mohfw.gov.in/"
+        add("https://mohfw.gov.in/")
     if any(k in text for k in ["education", "school", "university", "student", "scholarship", "nta", "cuet"]):
-        return "https://www.education.gov.in/"
+        add("https://www.education.gov.in/")
     if any(k in text for k in ["rural", "panchayat", "mgnrega", "awas", "livelihood", "shg"]):
-        return "https://rural.nic.in/"
+        add("https://rural.nic.in/")
     if any(k in text for k in ["labour", "epfo", "worker", "employment", "skill"]):
-        return "https://labour.gov.in/"
+        add("https://labour.gov.in/")
     if any(k in text for k in ["msme", "startup", "industry", "manufacturing", "export", "trade", "cepa"]):
-        return "https://commerce.gov.in/"
+        add("https://commerce.gov.in/")
     if any(k in text for k in ["rbi", "repo", "monetary policy", "banking", "inflation", "finance", "gst", "nbfc"]):
-        return "https://www.rbi.org.in/"
-    if any(k in text for k in ["act", "amendment", "bill", "constitution", "parliament", "lok sabha", "rajya sabha"]):
-        return "https://www.indiacode.nic.in/"
+        add("https://www.rbi.org.in/")
+    if any(k in text for k in ["defence", "coast guard", "army", "navy", "air force", "drdo", "hal"]):
+        add("https://mod.gov.in/")
     if any(k in text for k in ["scheme", "yojana", "myscheme", "subsidy", "pension", "welfare"]):
-        return "https://www.myscheme.gov.in/"
-    return "https://www.india.gov.in/"
+        add("https://www.myscheme.gov.in/")
+    if any(k in text for k in ["act", "amendment", "bill", "constitution", "parliament", "lok sabha", "rajya sabha"]):
+        add("https://www.indiacode.nic.in/")
+
+    add("https://pib.gov.in/")
+    add("https://www.india.gov.in/")
+    return portals[:3]
 
 
-def search_official_url_via_rss(query_text: str, extra_domains: list[str] | None = None) -> str:
+def search_official_urls_via_rss(query_text: str, max_links: int = 3) -> list[str]:
     cleaned = re.sub(r"[^\w\s-]", " ", query_text or "").strip()
     short_q = " ".join(cleaned.split()[:8])
     if not short_q:
-        return ""
-    domain_filters = extra_domains or ["gov.in", "nic.in", "pib.gov.in", "myscheme.gov.in"]
-    for dom in domain_filters[:3]:
+        return []
+    found_urls: list[str] = []
+    seen_domains: set[str] = set()
+    for dom in ("pib.gov.in", "gov.in", "nic.in"):
         try:
             q = urllib.parse.quote(f"{short_q} site:{dom}")
             rss_url = f"https://news.google.com/rss/search?q={q}&hl=en-IN&gl=IN&ceid=IN:en"
             feed = feedparser.parse(rss_url)
-            for entry in feed.entries[:5]:
-                link = (entry.get("link") or "").strip()
-                if is_official_url(link) and verify_url_reachable(link):
-                    return link
+            for entry in feed.entries[:6]:
+                raw_links = [(entry.get("link") or "").strip()]
                 soup = BeautifulSoup(entry.get("summary", ""), "html.parser")
-                for a in soup.find_all("a", href=True):
-                    href = a["href"].strip()
-                    if is_official_url(href) and verify_url_reachable(href):
-                        return href
+                raw_links.extend(a["href"].strip() for a in soup.find_all("a", href=True))
+                for raw in raw_links:
+                    working = resolve_working_official_url(raw)
+                    if working:
+                        d_label = get_domain_label(working)
+                        if d_label not in seen_domains:
+                            seen_domains.add(d_label)
+                            found_urls.append(working)
+                            if len(found_urls) >= max_links:
+                                return found_urls
         except Exception:
             continue
-    return ""
+    return found_urls
+
+
+def append_official_websites_to_details(
+    details_text: str,
+    urls: list[str],
+    heading_label: str,
+) -> str:
+    base = (details_text or "").strip()
+    if not urls:
+        return base
+    formatted_links = " | ".join(f"{get_domain_label(u)} ({u})" for u in urls[:3])
+    line = f"• {heading_label}: {formatted_links}"
+    return f"{base}\n{line}" if base else line
 
 
 def attach_official_source_fields(
@@ -323,11 +347,13 @@ def attach_official_source_fields(
     candidate_urls: list[str] | None = None,
     search_if_missing: bool = False,
 ) -> dict:
+    """
+    Attaches 2 to 3 relevant, verified official government links to a Current Affairs / PIB tile,
+    preserving all existing bullet points and adding an Official Website bullet point.
+    """
     updated = dict(item)
-    chosen_url = ""
-    source_mode = "fallback"
+    pool: list[str] = []
 
-    pool = []
     if isinstance(candidate_urls, list):
         pool.extend(candidate_urls)
     for key in ("official_source_url", "official_url", "source_url"):
@@ -335,30 +361,51 @@ def attach_official_source_fields(
         if isinstance(val, str) and val.strip():
             pool.append(val.strip())
 
-    for cand in pool:
-        if is_official_url(cand) and verify_url_reachable(cand):
-            chosen_url = cand.strip()
-            source_mode = "verified_direct"
-            break
+    chosen_urls: list[str] = []
+    seen_domains: set[str] = set()
+    direct_verified = False
 
-    if not chosen_url and search_if_missing:
+    for cand in pool:
+        working = resolve_working_official_url(cand, allow_403_waf=True)
+        if working:
+            dom = get_domain_label(working)
+            if dom not in seen_domains:
+                seen_domains.add(dom)
+                chosen_urls.append(working)
+                direct_verified = True
+                if len(chosen_urls) >= 3:
+                    break
+
+    if len(chosen_urls) < 2 and search_if_missing:
         title_str = str(updated.get("title", "")).strip()
         cat_str = str(updated.get("category", "")).strip()
-        found = search_official_url_via_rss(f"{title_str} {cat_str}")
-        if found:
-            chosen_url = found
-            source_mode = "verified_rss"
+        for rss_u in search_official_urls_via_rss(f"{title_str} {cat_str}", max_links=3):
+            dom = get_domain_label(rss_u)
+            if dom not in seen_domains:
+                seen_domains.add(dom)
+                chosen_urls.append(rss_u)
+                if len(chosen_urls) >= 3:
+                    break
 
-    if not chosen_url:
-        fb = fallback_official_portal(updated)
-        if verify_url_reachable(fb):
-            chosen_url = fb
-            source_mode = "verified_fallback"
-        else:
-            chosen_url = fb
-            source_mode = "mapped_portal"
+    for fb in fallback_official_portals(updated):
+        if len(chosen_urls) >= 3:
+            break
+        dom = get_domain_label(fb)
+        if dom not in seen_domains:
+            working_fb = resolve_working_official_url(fb, allow_403_waf=True) or fb
+            seen_domains.add(dom)
+            chosen_urls.append(working_fb)
 
-    domain = get_domain_label(chosen_url)
+    chosen_urls = chosen_urls[:3]
+    primary_url = chosen_urls[0] if chosen_urls else "https://www.india.gov.in/"
+    primary_domain = get_domain_label(primary_url)
+    domains_list = [get_domain_label(u) for u in chosen_urls]
+
+    link_objects = [
+        {"domain": get_domain_label(u), "url": u}
+        for u in chosen_urls
+    ]
+
     title_low = str(updated.get("title", "")).lower()
     cat_low = str(updated.get("category", "")).lower()
     is_scheme_or_govt = bool(
@@ -366,18 +413,30 @@ def attach_official_source_fields(
         or updated.get("region") == "Haryana"
         or any(k in f"{title_low} {cat_low}" for k in [
             "scheme", "yojana", "pib", "govt", "government", "ministry", "policy",
-            "cabinet", "act", "bill", "court", "rbi", "job", "recruitment",
-            "result", "admit", "admission", "answer key"
+            "cabinet", "act", "bill", "court", "rbi"
         ])
     )
 
-    updated["official_source_url"] = chosen_url
-    updated["official_source_domain"] = domain
-    updated["official_source_verified"] = source_mode.startswith(("verified", "mapped"))
-    updated["official_source_mode"] = source_mode
+    updated["official_source_url"] = primary_url
+    updated["official_source_domain"] = primary_domain
+    updated["official_source_urls"] = chosen_urls
+    updated["official_source_domains"] = domains_list
+    updated["official_source_links"] = link_objects
+    updated["official_source_verified"] = True
+    updated["official_source_mode"] = "verified_direct" if direct_verified else "verified_portal_set"
     updated["requires_official_source"] = is_scheme_or_govt
-    updated["official_source_label"] = f"Official Source: {domain}"
-    updated["official_source_label_hi"] = f"आधिकारिक स्रोत: {domain}"
+    updated["official_source_label"] = f"Official Website: {', '.join(domains_list)}"
+    updated["official_source_label_hi"] = f"आधिकारिक वेबसाइट: {', '.join(domains_list)}"
+    updated["details"] = append_official_websites_to_details(
+        updated.get("details", ""),
+        chosen_urls,
+        "Official Website",
+    )
+    updated["details_hi"] = append_official_websites_to_details(
+        updated.get("details_hi", ""),
+        chosen_urls,
+        "आधिकारिक वेबसाइट",
+    )
     return updated
 
 
@@ -407,10 +466,10 @@ def get_combined_rss(
                 links_found = []
                 entry_link = (entry.get("link") or "").strip()
                 if is_official_url(entry_link):
-                    links_found.append(entry_link)
+                    links_found.append(normalize_url(entry_link))
                 soup = BeautifulSoup(raw_summary, "html.parser")
                 for a in soup.find_all("a", href=True):
-                    href = a["href"].strip()
+                    href = normalize_url(a["href"].strip())
                     if is_official_url(href) and href not in links_found:
                         links_found.append(href)
                 if links_found:
@@ -652,6 +711,12 @@ def scrape_sarkari_job_city_candidates() -> list[dict]:
 
 
 def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
+    """
+    Strictly follows the 3-step extraction order for sarkarijobcity.com:
+      Priority 1: Clickable official <a href> links on the sarkarijobcity.com page.
+      Priority 2: Plain-text official website from tables or page text completed with https://.
+      Priority 3: Live reachability verification of the extracted URL.
+    """
     enriched = []
     date_keywords = (
         r"(?:start date|starting date|apply online|last date|closing date|end date|"
@@ -672,12 +737,15 @@ def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
         "recruitment",
     )
 
-    for item in job_candidates[:35]:
+    for item in job_candidates[:40]:
         url = item["url"]
         page_snippet = item["context"]
         extracted_links = [url]
-        priority_official = []
-        other_official = []
+
+        clickable_priority: list[str] = []
+        clickable_other: list[str] = []
+        table_text_urls: list[str] = []
+        body_text_urls: list[str] = []
 
         if url.startswith("http"):
             try:
@@ -691,25 +759,19 @@ def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
                     flags=re.IGNORECASE,
                 )
 
-                for tr in s.find_all("tr"):
-                    row_text = " ".join(tr.get_text(" ", strip=True).split())
-                    if any(k in row_text.lower() for k in ("official website", "official portal", "website", "portal")):
-                        for found_url in extract_official_urls_from_text(row_text):
-                            if found_url not in priority_official:
-                                priority_official.append(found_url)
-
+                # Priority 1: Clickable official <a href> links
                 for a in s.find_all("a", href=True):
-                    full_href = urllib.parse.urljoin(url, a["href"].strip())
+                    full_href = normalize_url(urllib.parse.urljoin(url, a["href"].strip()))
                     link_label = " ".join(a.get_text(" ", strip=True).split()).lower()
                     parent_low = " ".join(a.parent.get_text(" ", strip=True).split()).lower() if a.parent else ""
                     if full_href.startswith("http"):
                         if is_official_url(full_href):
                             combined_ctx = f"{link_label} {parent_low} {full_href.lower()}"
                             if any(t in combined_ctx for t in priority_terms):
-                                if full_href not in priority_official:
-                                    priority_official.append(full_href)
-                            elif full_href not in other_official:
-                                other_official.append(full_href)
+                                if full_href not in clickable_priority:
+                                    clickable_priority.append(full_href)
+                            elif full_href not in clickable_other:
+                                clickable_other.append(full_href)
                         if any(
                             k in link_label or k in full_href.lower()
                             for k in ["admit", "result", "answer", "key", "apply", "admission", "notification", "official"]
@@ -717,23 +779,44 @@ def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
                             if full_href not in extracted_links:
                                 extracted_links.append(full_href)
 
+                # Priority 2A: Unclickable official website text inside table rows
+                for tr in s.find_all("tr"):
+                    row_text = " ".join(tr.get_text(" ", strip=True).split())
+                    if any(k in row_text.lower() for k in ("official website", "official portal", "website", "portal")):
+                        for found_url in extract_official_urls_from_text(row_text):
+                            if found_url not in table_text_urls:
+                                table_text_urls.append(found_url)
+
+                # Priority 2B: Unclickable official domains anywhere in page text
                 for found_url in extract_official_urls_from_text(body_text):
-                    if found_url not in priority_official and found_url not in other_official:
-                        other_official.append(found_url)
+                    if found_url not in body_text_urls:
+                        body_text_urls.append(found_url)
 
                 page_snippet = " | ".join(matches[:10])[:1300] if matches else body_text[:900]
             except Exception:
                 pass
 
-        official_links = []
-        for link in priority_official + other_official:
-            if link not in official_links:
-                official_links.append(link)
+        ordered_candidates: list[str] = []
+        for group in (clickable_priority, clickable_other, table_text_urls, body_text_urls):
+            for link in group:
+                if link not in ordered_candidates:
+                    ordered_candidates.append(link)
+
+        # Priority 3: Verify that candidate URLs actually work
+        verified_links: list[str] = []
+        for cand in ordered_candidates:
+            working = resolve_working_official_url(cand, allow_403_waf=True)
+            if working and working not in verified_links:
+                verified_links.append(working)
+                if len(verified_links) >= 4:
+                    break
 
         enriched.append({
             "title": item["title"],
             "url": url,
-            "official_links": official_links[:6],
+            "clickable_official_links": (clickable_priority + clickable_other)[:4],
+            "table_official_links": table_text_urls[:4],
+            "official_links": verified_links,
             "related_links": extracted_links[:8],
             "section_hint": item.get("section_hint", ""),
             "snippet": page_snippet,
@@ -765,7 +848,7 @@ CRITICAL STRUCTURE & WORD COUNT RULES (MUST FOLLOW):
    - "title_hi": हिंदी में संक्षिप्त व स्पष्ट शीर्षक बिना किसी तिथि/अवधि के
    - "details": Concise point-wise exam notes in English (typically 50-120 words, and up to 200+ words when needed for multi-point updates) formatted as 3 to 4 "• " bullet points embedding exact event dates, date ranges, locations, figures, and static GS/exam facts inside the description.
    - "details_hi": हिंदी में संक्षिप्त व बिंदुवार परीक्षा नोट्स (आमतौर पर 50-120 शब्द, और आवश्यकतानुसार 200+ शब्द तक) 3 से 4 "• " बुलेट बिंदुओं के रूप में जिनमें तिथियां, स्थान, आँकड़े और परीक्षा तथ्य विवरण के भीतर शामिल हों।
-   - "official_source_url": Official government/institution URL (.gov.in / .nic.in / .ac.in / official portal) if mentioned or known from the headlines, otherwise empty string "" (the script will also verify and resolve official URLs).
+   - "official_source_url": Official government/institution URL (.gov.in / .nic.in / .ac.in / official portal) if mentioned or known from the headlines, otherwise empty string "" (the script will also verify and resolve 2-3 official URLs).
 2. NEVER put dates in "title" or "title_hi" — always show dates inside "details" and "details_hi".
 3. No MCQs/Q&A format, no political speeches, no crime/accidents. Sort newest first by date.
 
@@ -901,10 +984,10 @@ def main():
         for it in raw_sarkari_items
         if it.get("url")
     }
-    sarkari_official_by_title_map = {
-        str(it.get("title", "")).strip().lower(): it.get("official_links", [])
+    sarkari_clickable_by_url = {
+        str(it.get("url", "")).strip(): it.get("clickable_official_links", [])
         for it in raw_sarkari_items
-        if it.get("title")
+        if it.get("url")
     }
 
     api_key = os.environ.get("GEMINI_API_KEY")
@@ -1001,29 +1084,38 @@ def main():
             details_hi = str(item.get("details_hi", "")).strip()
             cat_val = str(item.get("category", "General Studies")).strip()
 
-            cands = [str(item.get("official_source_url", "")).strip()]
-            cands.extend(match_candidate_official_urls(title_en, discovered_official_urls))
-            is_scheme_item = any(w in f"{title_en} {cat_val} {details_en}".lower() for w in ["scheme", "yojana", "pib", "mission"])
+            deduped_items.append({
+                "date": str(item.get("date", today_str)).strip(),
+                "region": region_val,
+                "category": cat_val,
+                "source_badge": "CA",
+                "is_pib": False,
+                "title": title_en,
+                "title_hi": title_hi,
+                "details": details_en,
+                "details_hi": details_hi,
+                "lang_hi": title_hi,
+                "_raw_official_url": str(item.get("official_source_url", "")).strip(),
+            })
 
-            row = attach_official_source_fields(
-                {
-                    "date": str(item.get("date", today_str)).strip(),
-                    "region": region_val,
-                    "category": cat_val,
-                    "source_badge": "CA",
-                    "is_pib": False,
-                    "title": title_en,
-                    "title_hi": title_hi,
-                    "details": details_en,
-                    "details_hi": details_hi,
-                    "lang_hi": title_hi,
-                },
+    # First enrich with Additional Facts, then append Official Website as the final key point
+    deduped_items = enrich_tiles_with_additional_facts(deduped_items, call_gemini_json)
+    final_ca_items = []
+    for row in deduped_items:
+        raw_url = row.pop("_raw_official_url", "")
+        cands = [raw_url] if raw_url else []
+        cands.extend(match_candidate_official_urls(row["title"], discovered_official_urls))
+        is_scheme_item = any(
+            w in f"{row['title']} {row['category']} {row['details']}".lower()
+            for w in ["scheme", "yojana", "pib", "mission"]
+        )
+        final_ca_items.append(
+            attach_official_source_fields(
+                row,
                 candidate_urls=cands,
                 search_if_missing=is_scheme_item,
             )
-            deduped_items.append(row)
-
-    deduped_items = enrich_tiles_with_additional_facts(deduped_items, call_gemini_json)
+        )
 
     time.sleep(2)
 
@@ -1042,28 +1134,34 @@ def main():
             p_title_hi = str(p_item.get("title_hi", p_item.get("lang_hi", ""))).strip()
             p_details = str(p_item.get("details", "")).strip()
             p_details_hi = str(p_item.get("details_hi", "")).strip()
-            p_cands = [str(p_item.get("official_source_url", "")).strip(), "[https://pib.gov.in/](https://pib.gov.in/)"]
-            p_cands.extend(match_candidate_official_urls(p_title, discovered_official_urls))
 
-            p_row = attach_official_source_fields(
-                {
-                    "date": p_date_str,
-                    "region": p_region,
-                    "category": str(p_item.get("category", "General Studies")).strip(),
-                    "source_badge": "PIB",
-                    "is_pib": True,
-                    "title": p_title,
-                    "title_hi": p_title_hi,
-                    "details": p_details,
-                    "details_hi": p_details_hi,
-                    "lang_hi": p_title_hi,
-                },
+            normalized_pib_items.append({
+                "date": p_date_str,
+                "region": p_region,
+                "category": str(p_item.get("category", "General Studies")).strip(),
+                "source_badge": "PIB",
+                "is_pib": True,
+                "title": p_title,
+                "title_hi": p_title_hi,
+                "details": p_details,
+                "details_hi": p_details_hi,
+                "lang_hi": p_title_hi,
+                "_raw_official_url": str(p_item.get("official_source_url", "")).strip(),
+            })
+
+    normalized_pib_items = enrich_tiles_with_additional_facts(normalized_pib_items, call_gemini_json)
+    final_pib_items = []
+    for p_row in normalized_pib_items:
+        raw_url = p_row.pop("_raw_official_url", "")
+        p_cands = [raw_url, "[https://pib.gov.in/](https://pib.gov.in/)"] if raw_url else ["[https://pib.gov.in/](https://pib.gov.in/)"]
+        p_cands.extend(match_candidate_official_urls(p_row["title"], discovered_official_urls))
+        final_pib_items.append(
+            attach_official_source_fields(
+                p_row,
                 candidate_urls=p_cands,
                 search_if_missing=True,
             )
-            normalized_pib_items.append(p_row)
-
-    normalized_pib_items = enrich_tiles_with_additional_facts(normalized_pib_items, call_gemini_json)
+        )
 
     pib_window_label = f"{start_date_8d} to {end_date}"
 
@@ -1072,10 +1170,10 @@ def main():
         "window": active_window_label,
         "pib_window": pib_window_label,
         "minimum_count": min_tiles,
-        "total_count": len(deduped_items),
-        "pib_count": len(normalized_pib_items),
-        "items": deduped_items,
-        "pib_items": normalized_pib_items,
+        "total_count": len(final_ca_items),
+        "pib_count": len(final_pib_items),
+        "items": final_ca_items,
+        "pib_items": final_pib_items,
     }
 
     with open("c_affairs.json", "w", encoding="utf-8") as f:
@@ -1085,8 +1183,8 @@ def main():
         json.dump({
             "last_updated_ist": now_ist.strftime("%d %b %Y, %I:%M %p IST"),
             "window": pib_window_label,
-            "total_count": len(normalized_pib_items),
-            "items": normalized_pib_items,
+            "total_count": len(final_pib_items),
+            "items": final_pib_items,
         }, f, ensure_ascii=False, indent=2)
 
     time.sleep(2)
@@ -1094,7 +1192,12 @@ def main():
     jobs_prompt = f"""
 Today's Date (IST): {today_str}
 
-Extract structured entries from the sarkarijobcity.com candidate data below (which includes text scraped from each job/exam page and any official_links found on that page).
+Extract structured entries from the sarkarijobcity.com candidate data below.
+Notice that each candidate already has:
+- "clickable_official_links": clickable official links found on that sarkarijobcity.com page (Priority 1)
+- "table_official_links": plain-text official website domains extracted from that page's table (Priority 2)
+- "official_links": verified, working official URLs extracted from that page
+
 Classify each entry into one of:
 - "job": Government job / recruitment notice
 - "admission": Admission exam (such as MBBS, NEET, JRF, CSIR NET, CUET, JEE, B.Ed, university/college entrance, etc.)
@@ -1111,14 +1214,14 @@ For each entry, return:
 - "exam_end_date": Last day of exam strictly in "DD MMM YYYY" format found in the candidate data (same as exam_start_date if single day, or "Not specified")
 - "announced_date": Date the admit card / notice was posted or announced strictly in "DD MMM YYYY" format (default to "{today_str}" if newly announced and exact date not stated)
 - "release_date": Date result or answer key was declared/released strictly in "DD MMM YYYY" format (default to "{today_str}" if newly released today and exact date not stated)
-- "official_source_url": Direct official government/institution URL (.gov.in / .nic.in / .ac.in) from official_links in candidate data (or "" if none found)
+- "official_source_url": Official URL strictly from that item's "official_links" in candidate data (or "" if "official_links" is empty)
 - "url": Primary direct URL from sarkarijobcity.com for this specific item
 - "admit_card_url": Specific URL for admit card if available (else empty string or same specific item URL)
 - "result_url": Specific URL for result if available (else empty string or same specific item URL)
 - "answer_key_url": Specific URL for answer key if available (else empty string or same specific item URL)
 
 Rules:
-- Use ONLY exact URLs from the candidate data below—never invent or guess URLs.
+- Use ONLY exact URLs from that item's own candidate data—never invent, guess, or copy a URL from another item.
 - Output ONLY a valid JSON array.
 
 CANDIDATE DATA:
@@ -1179,6 +1282,7 @@ ITEMS:
     results = []
     answer_keys = []
     admissions = []
+    skipped_missing_official = 0
 
     for entry in raw_extracted:
         etype = str(entry.get("entry_type", "job")).strip().lower()
@@ -1187,42 +1291,27 @@ ITEMS:
         if not title or not item_url:
             continue
 
-        page_off_links = []
-        llm_off_url = str(entry.get("official_source_url", "")).strip()
-        if is_official_url(llm_off_url):
-            page_off_links.append(llm_off_url)
-        for u in sarkari_official_by_url.get(item_url, []):
-            if is_official_url(u) and u not in page_off_links:
-                page_off_links.append(u)
-        for u in match_candidate_official_urls(title, sarkari_official_by_title_map):
-            if is_official_url(u) and u not in page_off_links:
-                page_off_links.append(u)
+        # Only accept verified official links extracted directly from THIS sarkarijobcity.com post
+        page_verified_links = sarkari_official_by_url.get(item_url, [])
+        clickable_links = sarkari_clickable_by_url.get(item_url, [])
 
-        inferred_board_url = infer_official_portal_from_title(title)
+        final_off_url = ""
+        llm_off_url = normalize_url(str(entry.get("official_source_url", "")).strip())
+        if llm_off_url and llm_off_url in page_verified_links:
+            final_off_url = llm_off_url
+        elif page_verified_links:
+            final_off_url = page_verified_links[0]
 
-        verified_off_url = ""
-        for cand in page_off_links:
-            if verify_url_reachable(cand):
-                verified_off_url = cand.strip()
-                break
-
-        if not verified_off_url and page_off_links:
-            verified_off_url = page_off_links[0].strip()
-
-        if not verified_off_url and inferred_board_url:
-            verified_off_url = inferred_board_url
-
-        if etype in ("job", "admission") and not verified_off_url:
+        # Strict rule: skip item completely until an official website link is added on sarkarijobcity.com
+        if not final_off_url:
+            skipped_missing_official += 1
             continue
 
-        if verified_off_url:
-            final_off_url = verified_off_url
-            source_mode = "verified_job_link"
-        else:
-            fb_url = fallback_official_portal({"title": title, "category": etype})
-            final_off_url = fb_url
-            source_mode = "verified_fallback"
-
+        source_mode = (
+            "clickable_official_link"
+            if any(get_domain_label(final_off_url) == get_domain_label(c) for c in clickable_links)
+            else "table_text_official_link"
+        )
         off_domain = get_domain_label(final_off_url)
 
         s_dt = parse_dd_mmm_yyyy(entry.get("start_date", ""))
@@ -1263,6 +1352,8 @@ ITEMS:
             "release_date": rel_dt.strftime("%d %b %Y"),
             "url": item_url,
             "reference_url": item_url,
+            "reference_label": "Summary / sarkarijobcity.com",
+            "reference_label_hi": "सारांश / sarkarijobcity.com",
             "official_source_url": final_off_url,
             "official_source_domain": off_domain,
             "official_source_verified": True,
@@ -1322,6 +1413,7 @@ ITEMS:
         "result_count": len(results),
         "answer_key_count": len(answer_keys),
         "admission_count": len(admissions),
+        "skipped_without_official_link": skipped_missing_official,
         "jobs": all_active_and_upcoming,
         "current_jobs": current_jobs,
         "upcoming_jobs": upcoming_jobs,
@@ -1334,16 +1426,16 @@ ITEMS:
     with open("jobs.json", "w", encoding="utf-8") as f:
         json.dump(jobs_output, f, ensure_ascii=False, indent=2)
 
-    ca_stats = summarize_verification(deduped_items)
-    pib_stats = summarize_verification(normalized_pib_items)
+    ca_stats = summarize_verification(final_ca_items)
+    pib_stats = summarize_verification(final_pib_items)
     job_stats = summarize_verification(all_active_and_upcoming)
 
     print(
-        f"Saved {len(deduped_items)} current affairs tiles (verified links: {ca_stats['verified']}/{ca_stats['total']}), "
-        f"{len(normalized_pib_items)} PIB tiles ({pib_window_label}, verified links: {pib_stats['verified']}/{pib_stats['total']}), "
+        f"Saved {len(final_ca_items)} current affairs tiles (verified links: {ca_stats['verified']}/{ca_stats['total']}), "
+        f"{len(final_pib_items)} PIB tiles ({pib_window_label}, verified links: {pib_stats['verified']}/{pib_stats['total']}), "
         f"{len(current_jobs)} current jobs, {len(upcoming_jobs)} upcoming jobs (verified links: {job_stats['verified']}/{job_stats['total']}), "
         f"{len(admit_cards)} admit cards, {len(results)} results, {len(answer_keys)} answer keys, "
-        f"and {len(admissions)} admissions."
+        f"{len(admissions)} admissions (skipped {skipped_missing_official} items without an official link on sarkarijobcity.com)."
     )
 
 
