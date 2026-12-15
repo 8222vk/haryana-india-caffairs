@@ -98,17 +98,32 @@ ERROR_PAGE_MARKERS = (
     "access denied",
 )
 
-NOISE_CONTAINER_MARKERS = (
+OTHER_POST_SECTION_MARKERS = (
+    "related updates",
     "related posts",
+    "related jobs",
+    "latest jobs",
+    "upcoming last date",
     "you may also like",
     "popular posts",
-    "latest jobs",
     "trending",
+    "more jobs",
+    "recent posts",
+    "check all latest sarkari job",
+    "sarkari jobcity is not a government website",
+)
+
+NOISE_ATTR_MARKERS = (
     "sidebar",
-    "comment",
-    "navigation",
-    "menu",
+    "widget",
+    "related",
     "footer",
+    "header",
+    "nav",
+    "menu",
+    "comments",
+    "author-box",
+    "breadcrumb",
 )
 
 _URL_VERIFY_CACHE: dict[str, str] = {}
@@ -160,10 +175,6 @@ def resolve_working_official_url(
     retries: int = 2,
     allow_403_waf: bool = False,
 ) -> str:
-    """
-    Verifies that an official URL is reachable and returns the working URL
-    (testing https:// first, then http:// if https:// fails), or "" if invalid/down.
-    """
     norm = normalize_url(url)
     if not is_official_url(norm):
         return ""
@@ -221,57 +232,63 @@ def resolve_working_official_url(
     return ""
 
 
-def extract_official_urls_from_text(text: str) -> list[str]:
-    if not text:
-        return []
-    found = []
-    for m in re.findall(r"https?://[^\s<>\"')\]}]+", text, flags=re.IGNORECASE):
-        cleaned = normalize_url(m)
-        if is_official_url(cleaned) and cleaned not in found:
-            found.append(cleaned)
-    for m in re.findall(
-        r"\b(?:[a-z0-9-]+\.)+(?:gov\.in|nic\.in|ac\.in|org\.in|res\.in|ibps\.in)(?:/[^\s<>\"')\]}]*)?\b",
-        text,
-        flags=re.IGNORECASE,
-    ):
-        candidate_url = normalize_url(m)
-        if is_official_url(candidate_url) and candidate_url not in found:
-            found.append(candidate_url)
-    return found
-
-
-def _is_inside_noise_section(el) -> bool:
+def _is_inside_noise_element(el) -> bool:
     curr = el
-    for _ in range(6):
+    for _ in range(7):
         if not curr or getattr(curr, "name", None) is None:
             break
         attrs_blob = " ".join([
             str(curr.get("id", "")),
-            " ".join(curr.get("class", []) if isinstance(curr.get("class"), list) else [str(curr.get("class", ""))]),
+            " ".join(
+                curr.get("class", [])
+                if isinstance(curr.get("class"), list)
+                else [str(curr.get("class", ""))]
+            ),
         ]).lower()
-        if any(m in attrs_blob for m in ("sidebar", "widget", "related", "footer", "nav", "menu", "comments")):
+        if any(m in attrs_blob for m in NOISE_ATTR_MARKERS):
             return True
-        heading = curr.find(["h1", "h2", "h3", "h4"])
-        if heading and curr.name in ("div", "section", "aside"):
-            h_text = heading.get_text(" ", strip=True).lower()
-            if any(m in h_text for m in NOISE_CONTAINER_MARKERS):
-                return True
         curr = curr.parent
     return False
 
 
-def _get_main_article_root(soup: BeautifulSoup):
-    for selector in ("article", "main", ".entry-content", ".post-content", ".article-content", "#content"):
-        node = soup.select_one(selector)
-        if node and len(node.get_text(" ", strip=True)) > 150:
-            return node
-    return soup
+def isolate_specific_job_area(soup: BeautifulSoup) -> BeautifulSoup:
+    """
+    Finds the single post container and removes sections that list other posts
+    (e.g., Related Updates, Latest Jobs, sidebars, comments, footers).
+    """
+    container = None
+    for selector in (
+        "article",
+        ".entry-content",
+        ".post-content",
+        ".article-content",
+        ".single-post-content",
+        "main",
+    ):
+        found = soup.select_one(selector)
+        if found and len(found.get_text(" ", strip=True)) > 150:
+            container = BeautifulSoup(str(found), "html.parser")
+            break
+
+    if container is None:
+        container = BeautifulSoup(str(soup), "html.parser")
+
+    for bad in container.find_all(["aside", "nav", "footer", "header", "script", "style", "noscript"]):
+        bad.decompose()
+
+    for tag in list(container.find_all(["div", "section", "ul", "ol"])):
+        if not getattr(tag, "parent", None):
+            continue
+        heading = tag.find(["h2", "h3", "h4", "strong", "b"])
+        h_text = " ".join(heading.get_text(" ", strip=True).split()).lower() if heading else ""
+        tag_start = " ".join(tag.get_text(" ", strip=True).split())[:140].lower()
+        if any(m in h_text or tag_start.startswith(m) for m in OTHER_POST_SECTION_MARKERS):
+            tag.decompose()
+
+    return container
 
 
 def fallback_official_portals(item: dict) -> list[str]:
-    """
-    Returns up to 3 relevant official portals for a Current Affairs / PIB tile.
-    """
     text = " ".join([
         str(item.get("title", "")),
         str(item.get("category", "")),
@@ -708,7 +725,7 @@ def scrape_sarkari_job_city_candidates() -> list[dict]:
             resp.raise_for_status()
             soup = BeautifulSoup(resp.text, "html.parser")
             for a in soup.find_all("a", href=True):
-                if _is_inside_noise_section(a):
+                if _is_inside_noise_element(a):
                     continue
                 title = " ".join(a.get_text(" ", strip=True).split())
                 href = urllib.parse.urljoin(base_url, a["href"].strip())
@@ -729,33 +746,13 @@ def scrape_sarkari_job_city_candidates() -> list[dict]:
         except Exception as e:
             print(f"Warning scraping {page_url}: {e}")
 
-    try:
-        rss_url = "https://news.google.com/rss/search?q=site:sarkarijobcity.com&hl=en-IN&gl=IN&ceid=IN:en"
-        feed = feedparser.parse(rss_url)
-        for entry in feed.entries[:30]:
-            link = entry.get("link", "").strip()
-            title = entry.get("title", "").rsplit(" - ", 1)[0].strip()
-            if title and link and link not in seen_links:
-                seen_links.add(link)
-                candidates.append({
-                    "title": title,
-                    "url": link,
-                    "section_hint": "rss",
-                    "context": entry.get("summary", "")[:350],
-                })
-    except Exception as e:
-        print(f"Warning fetching SarkariJobCity RSS: {e}")
-
     return candidates[:60]
 
 
 def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
     """
-    Extracts official links strictly from THIS sarkarijobcity.com post's main content
-    (excluding sidebar/related/footer noise sections):
-      1. Clickable official <a href> links inside the post.
-      2. Plain-text official website from tables or post text completed with https://.
-      3. Live reachability check; no guessing or fallback portals.
+    Isolates the specific job/exam post area on sarkarijobcity.com and extracts
+    ONLY clickable official <a href> links from that isolated area.
     """
     enriched = []
     date_keywords = (
@@ -768,29 +765,29 @@ def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
         url = item["url"]
         page_snippet = item["context"]
         extracted_links = [url]
-
         clickable_urls: list[str] = []
-        table_text_urls: list[str] = []
-        body_text_urls: list[str] = []
 
         if url.startswith("http"):
             try:
                 r = requests.get(url, headers=HEADERS, timeout=15)
                 r.raise_for_status()
                 s = BeautifulSoup(r.text, "html.parser")
-                root = _get_main_article_root(s)
-                article_text = " ".join(root.get_text(" ", strip=True).split())
+                specific_post_area = isolate_specific_job_area(s)
+                post_text = " ".join(specific_post_area.get_text(" ", strip=True).split())
                 matches = re.findall(
                     rf".{{0,120}}{date_keywords}.{{0,120}}",
-                    article_text,
+                    post_text,
                     flags=re.IGNORECASE,
                 )
 
-                # Step 1: Clickable official <a href> links inside the post content
-                for a in root.find_all("a", href=True):
-                    if _is_inside_noise_section(a):
+                # Only take clickable <a href> links inside the isolated specific job area
+                for a in specific_post_area.find_all("a", href=True):
+                    if _is_inside_noise_element(a):
                         continue
-                    full_href = normalize_url(urllib.parse.urljoin(url, a["href"].strip()))
+                    raw_href = a["href"].strip()
+                    if not raw_href or raw_href.startswith("#") or raw_href.lower().startswith(("javascript:", "mailto:", "tel:")):
+                        continue
+                    full_href = normalize_url(urllib.parse.urljoin(url, raw_href))
                     link_label = " ".join(a.get_text(" ", strip=True).split()).lower()
                     if full_href.startswith("http"):
                         if is_official_url(full_href) and full_href not in clickable_urls:
@@ -802,46 +799,23 @@ def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
                             if full_href not in extracted_links:
                                 extracted_links.append(full_href)
 
-                # Step 2A: Plain-text official website inside table rows of this post
-                for tr in root.find_all("tr"):
-                    if _is_inside_noise_section(tr):
-                        continue
-                    row_text = " ".join(tr.get_text(" ", strip=True).split())
-                    if any(k in row_text.lower() for k in ("official website", "official portal", "website", "portal", "apply online")):
-                        for found_url in extract_official_urls_from_text(row_text):
-                            if found_url not in table_text_urls:
-                                table_text_urls.append(found_url)
-
-                # Step 2B: Plain-text official website inside post text
-                for found_url in extract_official_urls_from_text(article_text):
-                    if found_url not in body_text_urls:
-                        body_text_urls.append(found_url)
-
-                page_snippet = " | ".join(matches[:10])[:1300] if matches else article_text[:900]
+                page_snippet = " | ".join(matches[:10])[:1300] if matches else post_text[:900]
             except Exception:
                 pass
 
-        ordered_candidates: list[str] = []
-        for group in (clickable_urls, table_text_urls, body_text_urls):
-            for link in group:
-                if link not in ordered_candidates:
-                    ordered_candidates.append(link)
-
-        # Step 3: Verify website works
-        verified_links: list[str] = []
-        for cand in ordered_candidates:
+        verified_clickable_links: list[str] = []
+        for cand in clickable_urls:
             working = resolve_working_official_url(cand, allow_403_waf=True)
-            if working and working not in verified_links:
-                verified_links.append(working)
-                if len(verified_links) >= 3:
+            if working and working not in verified_clickable_links:
+                verified_clickable_links.append(working)
+                if len(verified_clickable_links) >= 3:
                     break
 
         enriched.append({
             "title": item["title"],
             "url": url,
-            "clickable_official_links": clickable_urls[:3],
-            "table_official_links": table_text_urls[:3],
-            "official_links": verified_links,
+            "clickable_official_links": verified_clickable_links,
+            "official_links": verified_clickable_links,
             "related_links": extracted_links[:8],
             "section_hint": item.get("section_hint", ""),
             "snippet": page_snippet,
@@ -1004,11 +978,6 @@ def main():
         discovered_official_urls.update(d)
 
     raw_sarkari_items = enrich_sarkari_job_city_details(scrape_sarkari_job_city_candidates())
-    sarkari_official_by_url = {
-        str(it.get("url", "")).strip(): it.get("official_links", [])
-        for it in raw_sarkari_items
-        if it.get("url")
-    }
     sarkari_clickable_by_url = {
         str(it.get("url", "")).strip(): it.get("clickable_official_links", [])
         for it in raw_sarkari_items
@@ -1217,12 +1186,7 @@ def main():
 Today's Date (IST): {today_str}
 
 Extract structured entries from the sarkarijobcity.com candidate data below.
-Each candidate includes:
-- "title": Exact post title on that sarkarijobcity.com item
-- "url": Exact URL of that specific sarkarijobcity.com post
-- "clickable_official_links": Clickable official links found inside that specific post's main content
-- "table_official_links": Plain-text official website domains found in that specific post's table/text
-- "official_links": Verified, reachable official URLs from that specific post only
+Each candidate has already been scoped to its own specific post area (excluding related/latest posts and sidebars), and "clickable_official_links" contains ONLY verified clickable <a href> official links from that specific post's area.
 
 Classify each entry into one of:
 - "job": Government job / recruitment notice
@@ -1240,14 +1204,14 @@ For each entry, return:
 - "exam_end_date": Last day of exam strictly in "DD MMM YYYY" format found in the candidate data (same as exam_start_date if single day, or "Not specified")
 - "announced_date": Date the admit card / notice was posted or announced strictly in "DD MMM YYYY" format (default to "{today_str}" if newly announced and exact date not stated)
 - "release_date": Date result or answer key was declared/released strictly in "DD MMM YYYY" format (default to "{today_str}" if newly released today and exact date not stated)
-- "official_source_url": Official URL strictly from that item's own "official_links" (or "" if "official_links" is empty; NEVER guess or copy from another item)
+- "official_source_url": Official clickable URL strictly from that item's own "clickable_official_links" (or "" if empty)
 - "url": Exact URL from that item's own "url" field in candidate data
 - "admit_card_url": Specific URL for admit card if available in that item's data (else empty string)
 - "result_url": Specific URL for result if available in that item's data (else empty string)
 - "answer_key_url": Specific URL for answer key if available in that item's data (else empty string)
 
 Rules:
-- Keep each entry's title and URL strictly paired to its own candidate record—never swap or copy titles or URLs between different posts.
+- Use ONLY exact URLs from that item's own "clickable_official_links" list.
 - Output ONLY a valid JSON array.
 
 CANDIDATE DATA:
@@ -1314,29 +1278,23 @@ ITEMS:
         etype = str(entry.get("entry_type", "job")).strip().lower()
         title = str(entry.get("title", "")).strip()
         item_url = str(entry.get("url", "")).strip()
-        if not title or not item_url or item_url not in sarkari_official_by_url:
+        if not title or not item_url or item_url not in sarkari_clickable_by_url:
             continue
 
-        page_verified_links = sarkari_official_by_url.get(item_url, [])
-        clickable_links = sarkari_clickable_by_url.get(item_url, [])
+        verified_clickable = sarkari_clickable_by_url.get(item_url, [])
 
         final_off_url = ""
         llm_off_url = normalize_url(str(entry.get("official_source_url", "")).strip())
-        if llm_off_url and llm_off_url in page_verified_links:
+        if llm_off_url and llm_off_url in verified_clickable:
             final_off_url = llm_off_url
-        elif page_verified_links:
-            final_off_url = page_verified_links[0]
+        elif verified_clickable:
+            final_off_url = verified_clickable[0]
 
-        # Skip completely if no verified official link was found on that sarkarijobcity.com post
+        # Skip item until a clickable official website link is present inside that specific post area
         if not final_off_url:
             skipped_missing_official += 1
             continue
 
-        source_mode = (
-            "clickable_official_link"
-            if any(get_domain_label(final_off_url) == get_domain_label(c) for c in clickable_links)
-            else "table_text_official_link"
-        )
         off_domain = get_domain_label(final_off_url)
 
         s_dt = parse_dd_mmm_yyyy(entry.get("start_date", ""))
@@ -1382,7 +1340,7 @@ ITEMS:
             "official_source_url": final_off_url,
             "official_source_domain": off_domain,
             "official_source_verified": True,
-            "official_source_mode": source_mode,
+            "official_source_mode": "clickable_official_link",
             "requires_official_source": True,
             "official_source_label": f"Official Source: {off_domain}",
             "official_source_label_hi": f"आधिकारिक स्रोत: {off_domain}",
@@ -1460,7 +1418,7 @@ ITEMS:
         f"{len(final_pib_items)} PIB tiles ({pib_window_label}, verified links: {pib_stats['verified']}/{pib_stats['total']}), "
         f"{len(current_jobs)} current jobs, {len(upcoming_jobs)} upcoming jobs (verified links: {job_stats['verified']}/{job_stats['total']}), "
         f"{len(admit_cards)} admit cards, {len(results)} results, {len(answer_keys)} answer keys, "
-        f"{len(admissions)} admissions (skipped {skipped_missing_official} items without an official link on sarkarijobcity.com)."
+        f"{len(admissions)} admissions (skipped {skipped_missing_official} items without a clickable official link in the post area)."
     )
 
 
