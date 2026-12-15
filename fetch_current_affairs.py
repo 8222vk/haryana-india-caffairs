@@ -132,7 +132,7 @@ _URL_VERIFY_CACHE: dict[str, str] = {}
 def normalize_url(raw_url: str) -> str:
     if not raw_url or not isinstance(raw_url, str):
         return ""
-    u = raw_url.strip().rstrip(".,;:")
+    u = raw_url.strip().strip("<>\"'").rstrip(".,;:")
     if not u:
         return ""
     if u.startswith("//"):
@@ -171,8 +171,8 @@ def get_domain_label(url: str) -> str:
 
 def resolve_working_official_url(
     url: str,
-    timeout: int = 8,
-    retries: int = 2,
+    timeout: int = 6,
+    retries: int = 1,
     allow_403_waf: bool = False,
 ) -> str:
     norm = normalize_url(url)
@@ -214,7 +214,7 @@ def resolve_working_official_url(
 
                 if status >= 400:
                     if status in (403, 429, 500, 502, 503, 504) and attempt < retries:
-                        time.sleep(1.2 * (attempt + 1))
+                        time.sleep(0.8 * (attempt + 1))
                         continue
                     break
 
@@ -225,14 +225,14 @@ def resolve_working_official_url(
                 return final_url
             except requests.RequestException:
                 if attempt < retries:
-                    time.sleep(1.2 * (attempt + 1))
+                    time.sleep(0.8 * (attempt + 1))
                     continue
 
     _URL_VERIFY_CACHE[cache_key] = ""
     return ""
 
 
-def _is_inside_noise_element(el) -> bool:
+def _is_inside_noise_or_other_post(el) -> bool:
     curr = el
     for _ in range(7):
         if not curr or getattr(curr, "name", None) is None:
@@ -247,16 +247,18 @@ def _is_inside_noise_element(el) -> bool:
         ]).lower()
         if any(m in attrs_blob for m in NOISE_ATTR_MARKERS):
             return True
+
+        if curr.name in ("div", "section", "aside", "ul", "ol"):
+            heading = curr.find(["h2", "h3", "h4"])
+            if heading:
+                h_text = " ".join(heading.get_text(" ", strip=True).split()).lower()
+                if any(m in h_text for m in OTHER_POST_SECTION_MARKERS):
+                    return True
         curr = curr.parent
     return False
 
 
-def isolate_specific_job_area(soup: BeautifulSoup) -> BeautifulSoup:
-    """
-    Finds the single post container and removes sections that list other posts
-    (e.g., Related Updates, Latest Jobs, sidebars, comments, footers).
-    """
-    container = None
+def get_specific_post_container(soup: BeautifulSoup):
     for selector in (
         "article",
         ".entry-content",
@@ -267,25 +269,8 @@ def isolate_specific_job_area(soup: BeautifulSoup) -> BeautifulSoup:
     ):
         found = soup.select_one(selector)
         if found and len(found.get_text(" ", strip=True)) > 150:
-            container = BeautifulSoup(str(found), "html.parser")
-            break
-
-    if container is None:
-        container = BeautifulSoup(str(soup), "html.parser")
-
-    for bad in container.find_all(["aside", "nav", "footer", "header", "script", "style", "noscript"]):
-        bad.decompose()
-
-    for tag in list(container.find_all(["div", "section", "ul", "ol"])):
-        if not getattr(tag, "parent", None):
-            continue
-        heading = tag.find(["h2", "h3", "h4", "strong", "b"])
-        h_text = " ".join(heading.get_text(" ", strip=True).split()).lower() if heading else ""
-        tag_start = " ".join(tag.get_text(" ", strip=True).split())[:140].lower()
-        if any(m in h_text or tag_start.startswith(m) for m in OTHER_POST_SECTION_MARKERS):
-            tag.decompose()
-
-    return container
+            return found
+    return soup
 
 
 def fallback_official_portals(item: dict) -> list[str]:
@@ -369,7 +354,7 @@ def search_official_urls_via_rss(query_text: str, max_links: int = 3) -> list[st
             q = urllib.parse.quote(f"{short_q} site:{dom}")
             rss_url = f"https://news.google.com/rss/search?q={q}&hl=en-IN&gl=IN&ceid=IN:en"
             feed = feedparser.parse(rss_url)
-            for entry in feed.entries[:6]:
+            for entry in feed.entries[:4]:
                 raw_links = [(entry.get("link") or "").strip()]
                 soup = BeautifulSoup(entry.get("summary", ""), "html.parser")
                 raw_links.extend(a["href"].strip() for a in soup.find_all("a", href=True))
@@ -563,7 +548,7 @@ def search_google_for_exam_date(title: str) -> str:
             encoded_q = urllib.parse.quote(q)
             url = f"https://news.google.com/rss/search?q={encoded_q}&hl=en-IN&gl=IN&ceid=IN:en"
             feed = feedparser.parse(url)
-            for entry in feed.entries[:6]:
+            for entry in feed.entries[:5]:
                 pub = entry.get("published", "").strip()
                 t = entry.get("title", "").strip()
                 desc = BeautifulSoup(entry.get("summary", ""), "html.parser").get_text(" ", strip=True)[:220]
@@ -573,9 +558,9 @@ def search_google_for_exam_date(title: str) -> str:
                     snippets.append(line)
         except Exception:
             continue
-        if len(snippets) >= 6:
+        if len(snippets) >= 5:
             break
-    return " | ".join(snippets[:6])
+    return " | ".join(snippets[:5])
 
 
 def parse_dd_mmm_yyyy(date_text: str):
@@ -721,11 +706,11 @@ def scrape_sarkari_job_city_candidates() -> list[dict]:
 
     for page_url in urls_to_check:
         try:
-            resp = requests.get(page_url, headers=HEADERS, timeout=20)
+            resp = requests.get(page_url, headers=HEADERS, timeout=15)
             resp.raise_for_status()
             soup = BeautifulSoup(resp.text, "html.parser")
             for a in soup.find_all("a", href=True):
-                if _is_inside_noise_element(a):
+                if _is_inside_noise_or_other_post(a):
                     continue
                 title = " ".join(a.get_text(" ", strip=True).split())
                 href = urllib.parse.urljoin(base_url, a["href"].strip())
@@ -746,13 +731,13 @@ def scrape_sarkari_job_city_candidates() -> list[dict]:
         except Exception as e:
             print(f"Warning scraping {page_url}: {e}")
 
-    return candidates[:60]
+    return candidates[:45]
 
 
 def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
     """
-    Isolates the specific job/exam post area on sarkarijobcity.com and extracts
-    ONLY clickable official <a href> links from that isolated area.
+    Isolates the specific job/exam post container on sarkarijobcity.com and extracts
+    ONLY clickable official <a href> links inside that specific post area.
     """
     enriched = []
     date_keywords = (
@@ -761,7 +746,7 @@ def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
         r"आवेदन शुरू|अंतिम तिथि|परीक्षा तिथि|एडमिट कार्ड|रिजल्ट|आंसर की)"
     )
 
-    for item in job_candidates[:40]:
+    for item in job_candidates[:30]:
         url = item["url"]
         page_snippet = item["context"]
         extracted_links = [url]
@@ -769,20 +754,19 @@ def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
 
         if url.startswith("http"):
             try:
-                r = requests.get(url, headers=HEADERS, timeout=15)
+                r = requests.get(url, headers=HEADERS, timeout=12)
                 r.raise_for_status()
                 s = BeautifulSoup(r.text, "html.parser")
-                specific_post_area = isolate_specific_job_area(s)
-                post_text = " ".join(specific_post_area.get_text(" ", strip=True).split())
+                post_container = get_specific_post_container(s)
+                post_text = " ".join(post_container.get_text(" ", strip=True).split())
                 matches = re.findall(
                     rf".{{0,120}}{date_keywords}.{{0,120}}",
                     post_text,
                     flags=re.IGNORECASE,
                 )
 
-                # Only take clickable <a href> links inside the isolated specific job area
-                for a in specific_post_area.find_all("a", href=True):
-                    if _is_inside_noise_element(a):
+                for a in post_container.find_all("a", href=True):
+                    if _is_inside_noise_or_other_post(a):
                         continue
                     raw_href = a["href"].strip()
                     if not raw_href or raw_href.startswith("#") or raw_href.lower().startswith(("javascript:", "mailto:", "tel:")):
@@ -1229,14 +1213,14 @@ CANDIDATE DATA:
 
     if missing_exam_indices:
         search_payload = []
-        for idx in missing_exam_indices[:25]:
+        for idx in missing_exam_indices[:20]:
             t = str(raw_extracted[idx].get("title", "")).strip()
             search_payload.append({
                 "idx": idx,
                 "title": t,
                 "google_search_results": search_google_for_exam_date(t),
             })
-            time.sleep(0.5)
+            time.sleep(0.3)
 
         fallback_prompt = f"""
 Today's Date (IST): {today_str}
@@ -1290,7 +1274,6 @@ ITEMS:
         elif verified_clickable:
             final_off_url = verified_clickable[0]
 
-        # Skip item until a clickable official website link is present inside that specific post area
         if not final_off_url:
             skipped_missing_official += 1
             continue
