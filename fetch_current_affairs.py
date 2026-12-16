@@ -485,7 +485,7 @@ def attach_official_source_fields(
 def get_combined_rss(
     queries: list[str],
     window_days: int = 8,
-    max_per_query: int = 75,
+    max_per_query: int = 90,
 ) -> tuple[str, dict[str, list[str]]]:
     seen_titles = set()
     items = []
@@ -631,7 +631,7 @@ def enrich_tiles_with_additional_facts(tiles: list[dict], call_gemini_fn) -> lis
     if not tiles:
         return tiles
 
-    batch_size = 30
+    batch_size = 35
     facts_by_idx = {}
 
     for start_idx in range(0, len(tiles), batch_size):
@@ -747,10 +747,6 @@ def scrape_sarkari_job_city_candidates() -> list[dict]:
 
 
 def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
-    """
-    Isolates the specific job/exam post container on sarkarijobcity.com and extracts
-    ONLY clickable official <a href> links inside that specific post area.
-    """
     enriched = []
     date_keywords = (
         r"(?:start date|starting date|apply online|last date|closing date|end date|"
@@ -819,23 +815,31 @@ def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
     return enriched
 
 
-def build_ca_prompt(win_start: str, win_end: str, h_text: str, i_text: str, min_items: int = 50) -> str:
+def build_ca_prompt(win_start: str, win_end: str, h_text: str, i_text: str, min_items: int = 55) -> str:
     return f"""
-Role: Exam-Oriented General Studies & Current Affairs Compiler (RWA GS Sudha, Drishti IAS, HSSC, HCS, SSC, UPSC style).
-Date Window: Strictly the 8 days including today: {win_start} to {win_end}.
+Role: Exam-Oriented General Studies & Current Affairs Compiler (Drishti IAS, RWA GS Sudha, HSSC, HCS, SSC, UPSC style).
+Date Window: Strictly {win_start} to {win_end}.
 
-Count & Length Requirement:
-- Include AT LEAST {min_items} distinct, verified current events from {win_start} to {win_end} with NO upper limit (include every distinct exam-relevant update without cutting off at an upper cap), balanced across Haryana and National/International GS topics.
-- Provide clear, thorough exam notes formatted as 3 to 4 "• " bullet points with NO upper word limit (include full dates, venues, figures, and static GS facts needed for exam prep).
+Count & Topic Coverage Requirement:
+- Include AT LEAST {min_items} distinct, verified current events (aim for 55 to 75+ distinct items; NO upper cap) from {win_start} to {win_end}.
+- Do NOT merge multiple unrelated news stories into one tile—make each distinct event, scheme, policy, appointment, award, sports result, court ruling, summit, or scientific/economic/environmental update its own separate tile.
+- Cover Haryana & National/International GS across these syllabus areas:
+  1. Schemes, Policies, Portals, Apps & Governance (welfare, health, education, labour, urban/rural development, RTS/auto-appeal)
+  2. Economy, Budget, Taxation, Banking, Trade, Industry & Infrastructure (IMT, corridors, power, energy, startups, MSME)
+  3. Agriculture, MSP, Horticulture, Irrigation, Water Conservation & Animal Husbandry
+  4. Environment, Forests, Wildlife, National Parks, Ramsar Sites, Aravalli & Climate
+  5. Polity, Constitution, Parliament, Judiciary, Commissions & Appointments
+  6. Science, Space, Defence, AI, Drones, Digital Tech & Health
+  7. Sports, Medals, Rankings, Awards, Honours, Books, Culture, Fairs & Heritage
 
-CRITICAL STRUCTURE RULES:
+CRITICAL STRUCTURE RULES (MUST FOLLOW):
 1. Each item MUST contain:
    - "date": Exact event date in "DD MMM YYYY" format within {win_start} to {win_end}
    - "region": "Haryana" (if related to Haryana or Chandigarh) OR "India" (for national/international news)
    - "category": Subject/Topic name
    - "title": Clean, concise topic heading in English WITHOUT dates inside the heading
    - "title_hi": हिंदी में संक्षिप्त व स्पष्ट शीर्षक बिना किसी तिथि/अवधि के
-   - "details": Point-wise exam notes in English formatted as 3 to 4 "• " bullet points with no upper word limit.
+   - "details": Point-wise exam notes in English formatted as 3 to 4 "• " bullet points with NO upper word limit (include dates, locations, figures, and static GS facts inside the points).
    - "details_hi": हिंदी में बिंदुवार परीक्षा नोट्स 3 से 4 "• " बुलेट बिंदुओं के रूप में बिना किसी अधिकतम शब्द सीमा के।
    - "official_source_url": Official government/institution URL if mentioned in headlines, else "".
 2. NEVER put dates in "title" or "title_hi". No MCQs/Q&A, no political speeches, no crime/accidents. Sort newest first by date.
@@ -846,7 +850,7 @@ HARYANA HEADLINES:
 INDIA HEADLINES:
 {i_text}
 
-Output ONLY a valid JSON array (minimum {min_items} items from {win_start} to {win_end}, no upper limit):
+Output ONLY a valid JSON array (at least {min_items} items, no upper limit):
 [
   {{
     "date": "DD MMM YYYY",
@@ -865,7 +869,7 @@ Output ONLY a valid JSON array (minimum {min_items} items from {win_start} to {w
 def build_pib_prompt(win_start: str, win_end: str, p_text: str) -> str:
     return f"""
 Role: Official PIB (Press Information Bureau) Exam Notes Compiler for UPSC, SSC, Railways, and State PCS/HSSC.
-Date Window: Strictly the 8 days including today: {win_start} to {win_end}.
+Date Window: Strictly {win_start} to {win_end}.
 
 Generate exam-focused PIB tiles in the exact same structure as Current Affairs tiles, with "PIB" badge and no upper word limit:
 1. Each item MUST contain:
@@ -931,7 +935,7 @@ def main():
     start_30d_date = today_date - timedelta(days=29)
     start_date_30d = start_30d_date.strftime("%d %b %Y")
 
-    min_tiles = 50
+    min_tiles = 55
 
     haryana_queries = [
         "Haryana government scheme OR Haryana cabinet OR Nayab Singh Saini OR Haryana budget",
@@ -939,6 +943,7 @@ def main():
         "Haryana sports medal OR Haryana athlete OR Kurukshetra OR Gita Mahotsav OR Gurugram",
         "Haryana AI mission OR Haryana drone OR hydrogen train OR Haryana infrastructure IMT",
         "Haryana agriculture MSP OR Bhavantar Bharpai OR Aravalli Haryana OR wetland Haryana",
+        "Haryana university OR scholarship OR hospital OR TB OR HIV OR police OR panchayat",
     ]
 
     india_queries = [
@@ -960,9 +965,9 @@ def main():
     ]
 
     discovered_official_urls: dict[str, list[str]] = {}
-    haryana_news, h_urls = get_combined_rss(haryana_queries, window_days=8, max_per_query=85)
-    india_news, i_urls = get_combined_rss(india_queries, window_days=8, max_per_query=85)
-    pib_news, p_urls = get_combined_rss(pib_queries, window_days=8, max_per_query=75)
+    haryana_news, h_urls = get_combined_rss(haryana_queries, window_days=8, max_per_query=90)
+    india_news, i_urls = get_combined_rss(india_queries, window_days=8, max_per_query=90)
+    pib_news, p_urls = get_combined_rss(pib_queries, window_days=8, max_per_query=80)
     for d in (h_urls, i_urls, p_urls):
         discovered_official_urls.update(d)
 
@@ -1031,9 +1036,9 @@ def main():
     ca_items = call_gemini_json(build_ca_prompt(start_date_8d, end_date, haryana_news, india_news, min_tiles)) or []
 
     if len(ca_items) < min_tiles:
-        print(f"Got {len(ca_items)} items in 8d; expanding window to 14 days to reach minimum {min_tiles}...")
-        haryana_14d, h14_urls = get_combined_rss(haryana_queries, window_days=14, max_per_query=85)
-        india_14d, i14_urls = get_combined_rss(india_queries, window_days=14, max_per_query=85)
+        print(f"Got {len(ca_items)} items in 8d; expanding window to 14 days to reach at least {min_tiles}...")
+        haryana_14d, h14_urls = get_combined_rss(haryana_queries, window_days=14, max_per_query=90)
+        india_14d, i14_urls = get_combined_rss(india_queries, window_days=14, max_per_query=90)
         discovered_official_urls.update(h14_urls)
         discovered_official_urls.update(i14_urls)
         expanded_14d = call_gemini_json(build_ca_prompt(start_date_14d, end_date, haryana_14d, india_14d, min_tiles)) or []
@@ -1042,9 +1047,9 @@ def main():
             active_window_label = f"{start_date_14d} to {end_date}"
 
     if len(ca_items) < min_tiles:
-        print(f"Got {len(ca_items)} items in 14d; expanding window to 30 days to reach minimum {min_tiles}...")
-        haryana_30d, h30_urls = get_combined_rss(haryana_queries, window_days=30, max_per_query=85)
-        india_30d, i30_urls = get_combined_rss(india_queries, window_days=30, max_per_query=85)
+        print(f"Got {len(ca_items)} items in 14d; expanding window to 30 days to reach at least {min_tiles}...")
+        haryana_30d, h30_urls = get_combined_rss(haryana_queries, window_days=30, max_per_query=90)
+        india_30d, i30_urls = get_combined_rss(india_queries, window_days=30, max_per_query=90)
         discovered_official_urls.update(h30_urls)
         discovered_official_urls.update(i30_urls)
         expanded_30d = call_gemini_json(build_ca_prompt(start_date_30d, end_date, haryana_30d, india_30d, min_tiles)) or []
