@@ -4,6 +4,7 @@ import re
 import time
 import urllib.parse
 from datetime import datetime, timedelta, timezone
+from email.utils import parsedate_to_datetime
 
 import feedparser
 import requests
@@ -168,6 +169,69 @@ def load_existing_json(path: str) -> dict:
 
 def make_dedupe_key(text: str) -> str:
     return re.sub(r"\W+", "", (text or "").lower())
+
+
+def parse_ist_timestamp(ts_value) -> datetime | None:
+    if not ts_value or not isinstance(ts_value, str):
+        return None
+    s = ts_value.strip()
+    if not s:
+        return None
+    try:
+        dt = datetime.fromisoformat(s)
+        return dt.astimezone(IST) if dt.tzinfo else dt.replace(tzinfo=IST)
+    except ValueError:
+        pass
+    cleaned = re.sub(r"\s+IST$", "", s, flags=re.IGNORECASE).strip()
+    for fmt in ("%d %b %Y, %I:%M %p", "%d %B %Y, %I:%M %p", "%d %b %Y %H:%M:%S", "%d %b %Y"):
+        try:
+            return datetime.strptime(cleaned, fmt).replace(tzinfo=IST)
+        except ValueError:
+            continue
+    return None
+
+
+def compute_incremental_since_dt(prev_data: dict, now_ist: datetime) -> tuple[datetime | None, int, bool]:
+    """
+    Returns (since_dt, lookback_hours, is_initial_bootstrap).
+    If an existing dataset with a valid timestamp is present, anchors strictly to
+    the last successful run (6h normal, or 12h if a previous 6h run failed/missed).
+    """
+    anchor = (
+        parse_ist_timestamp(prev_data.get("last_successful_run_ist"))
+        or parse_ist_timestamp(prev_data.get("last_updated_ist"))
+    )
+    has_existing_items = bool(
+        prev_data.get("items") or prev_data.get("short_notes") or prev_data.get("long_form_items")
+    )
+    if not anchor or not has_existing_items:
+        return None, 0, True
+
+    if anchor > now_ist:
+        anchor = now_ist - timedelta(hours=6)
+
+    elapsed = now_ist - anchor
+    if elapsed >= timedelta(hours=11, minutes=30):
+        return max(anchor, now_ist - timedelta(hours=12)), 12, False
+    return anchor, 6, False
+
+
+def rss_entry_in_since_dt(entry, since_dt: datetime, now_ist: datetime) -> bool:
+    pub_struct = entry.get("published_parsed") or entry.get("updated_parsed")
+    if pub_struct:
+        try:
+            pub_dt = datetime(*pub_struct[:6], tzinfo=timezone.utc).astimezone(IST)
+            return since_dt <= pub_dt <= now_ist
+        except Exception:
+            pass
+    pub_raw = (entry.get("published") or entry.get("updated") or "").strip()
+    if pub_raw:
+        try:
+            pub_dt = parsedate_to_datetime(pub_raw).astimezone(IST)
+            return since_dt <= pub_dt <= now_ist
+        except Exception:
+            pass
+    return False
 
 
 def normalize_url(raw_url: str) -> str:
@@ -577,20 +641,26 @@ def attach_official_source_fields(
 def get_combined_rss(
     queries: list[str],
     window_days: int = 8,
-    max_per_query: int = 85,
-) -> tuple[str, dict[str, list[str]]]:
+    max_per_query: int = 95,
+    since_dt: datetime | None = None,
+    now_ist: datetime | None = None,
+) -> tuple[str, dict[str, list[str]], int]:
     seen_titles = set()
     items = []
     discovered_official_urls: dict[str, list[str]] = {}
+    effective_days = 1 if since_dt is not None else window_days
 
     for q in queries:
-        encoded_q = urllib.parse.quote(f"{q} when:{window_days}d")
+        encoded_q = urllib.parse.quote(f"{q} when:{effective_days}d")
         url = f"https://news.google.com/rss/search?q={encoded_q}&hl=en-IN&gl=IN&ceid=IN:en"
         try:
             feed = feedparser.parse(url)
         except Exception:
             continue
         for entry in feed.entries[:max_per_query]:
+            if since_dt is not None and now_ist is not None:
+                if not rss_entry_in_since_dt(entry, since_dt, now_ist):
+                    continue
             raw_title = (entry.get("title") or "").strip()
             clean_key = raw_title.rsplit(" - ", 1)[0].lower().strip()
             if raw_title and clean_key not in seen_titles:
@@ -612,8 +682,8 @@ def get_combined_rss(
                 if links_found:
                     discovered_official_urls[clean_key] = links_found
 
-    text_out = "\n".join(items) if items else "- No headlines fetched."
-    return text_out, discovered_official_urls
+    text_out = "\n".join(items) if items else ""
+    return text_out, discovered_official_urls, len(items)
 
 
 def match_candidate_official_urls(title: str, discovered_map: dict[str, list[str]]) -> list[str]:
@@ -842,12 +912,12 @@ def build_short_notes_disclaimer(short_notes: list[dict]) -> tuple[list[dict], l
     inline_sites_str = ", ".join(item["label"] for item in unique_links)
 
     disclaimer_en = (
-        "Disclaimer: Short Notes are compiled after cross-checking multiple sources for quick exam revision. "
-        f"Official websites (no repetition): {inline_sites_str}"
+        "Disclaimer: Short Notes are self-contained one-liner exam revision summaries compiled from multiple sources into their best-fitting categories. "
+        f"Official websites: {inline_sites_str}"
     )
     disclaimer_hi = (
-        "अस्वीकरण: शॉर्ट नोट्स विभिन्न स्रोतों से जानकारी पढ़कर व उपयुक्त श्रेणी में चुनकर परीक्षा रिवीजन के लिए तैयार किए गए हैं। "
-        f"आधिकारिक वेबसाइटें (बिना दोहराव): {inline_sites_str}"
+        "अस्वीकरण: शॉर्ट नोट्स विभिन्न स्रोतों से जानकारी पढ़कर व उपयुक्त श्रेणी में चुनकर परीक्षा रिवीजन के लिए तैयार किए गए संपूर्ण एक-पंक्ति तथ्य हैं। "
+        f"आधिकारिक वेबसाइटें: {inline_sites_str}"
     )
     return unique_links, unique_urls, disclaimer_en, disclaimer_hi
 
@@ -964,33 +1034,44 @@ def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
     return enriched
 
 
-def build_short_notes_prompt(win_start: str, win_end: str, h_text: str, i_text: str, p_text: str) -> str:
+def build_short_notes_prompt(
+    win_start: str,
+    win_end: str,
+    h_text: str,
+    i_text: str,
+    p_text: str,
+    target_count: int = 70,
+    incremental_note: str = "",
+) -> str:
     return f"""
-Role: Multi-Source Current Affairs Analyst & One-Liner Compiler (Kumar Gaurav Sir / HSSC / HCS / SSC / UPSC style).
-Date Window: Strictly the 1-week window {win_start} to {win_end}.
+Role: Multi-Source Current Affairs Analyst & One-Liner Compiler inspired by Kumar Gaurav Sir Marathon and Haryana GK One-Liner compilations.
+Active Section Window: {win_start} to {win_end}.
+{incremental_note}
 
-First read and compare the headlines across all sources below, select the sharpest factual updates that best fit each category (Appointments, Schemes, Economy, Polity & Governance, Defence & Space, Environment, Sports, Awards, Culture & Days), and write 35 to 50 complete, untruncated ONE-LINE notes:
-- Write the FULL statement cleanly without cutting off mid-sentence or ending with "...".
-- Include concrete facts, names, dates, places, or figures inside each single line—for example:
-  * "Haryana's Chief Secretary is 1990-batch IAS officer Anurag Rastogi, with tenure extended till 31 Dec 2026."
-  * "हरियाणा के मुख्य सचिव 1990 बैच के आईएएस अधिकारी अनुराग रस्तोगी हैं, जिनका कार्यकाल 31 दिसंबर 2026 तक बढ़ाया गया है।"
+SELF-CONTAINED READER COMPLETENESS RULE:
+- A reader studying ONLY Short Notes must receive EVERY current event from the supplied headlines that can be expressed as a sharp, complete one-liner—EVEN IF that same event is also covered in Standard Notes or Long Form Notes. Never skip an important event just because it fits another format too.
+- Read and compare all sources below, classify each fact into its best-fitting category (Appointments, Schemes & Welfare, Economy & Banking, Polity & Governance, Defence & Space, Science & Tech, Environment & Ramsar, Sports, Awards & Honours, Books & Culture, Days & Summits), and generate up to {target_count}+ distinct, complete, untruncated ONE-LINE notes:
+  * Write the FULL sentence cleanly without cutting off mid-sentence or ending with "...".
+  * Embed concrete names, dates, places, or figures inside each single line—for example:
+    - "Haryana's Chief Secretary is 1990-batch IAS officer Anurag Rastogi, whose extended term runs through 31 Dec 2026."
+    - "हरियाणा के मुख्य सचिव 1990 बैच के आईएएस अधिकारी अनुराग रस्तोगी हैं, जिनका विस्तारित कार्यकाल 31 दिसंबर 2026 तक है।"
 - Each item MUST contain:
   - "date": Exact event date in "DD MMM YYYY" format within {win_start} to {win_end}
   - "region": "Haryana" OR "India"
   - "category": Best-fitting category name
-  - "text": Complete, untruncated one-line fact in English (no URLs, no trailing ellipsis).
+  - "text": Complete, untruncated one-line statement in English (no URLs, no trailing ellipsis).
   - "text_hi": हिंदी में पूर्ण, बिना कटा हुआ एक-पंक्ति तथ्य (कोई URL या '...' नहीं)।
   - "official_source_url": Official government/institution URL (.gov.in / .nic.in / .org.in) relevant to this note for the combined section disclaimer, or "".
 - Exclude job/recruitment notices, crime/accidents, and political speeches.
 
 HARYANA HEADLINES:
-{h_text}
+{h_text or "- None"}
 
 INDIA HEADLINES:
-{i_text}
+{i_text or "- None"}
 
 PIB HEADLINES:
-{p_text}
+{p_text or "- None"}
 
 Output ONLY a valid JSON array:
 [
@@ -1006,13 +1087,22 @@ Output ONLY a valid JSON array:
 """
 
 
-def build_ca_prompt(win_start: str, win_end: str, h_text: str, i_text: str, min_items: int = 55) -> str:
+def build_ca_prompt(
+    win_start: str,
+    win_end: str,
+    h_text: str,
+    i_text: str,
+    target_items: int = 60,
+    incremental_note: str = "",
+) -> str:
     return f"""
 Role: Exam-Oriented General Studies & Current Affairs Compiler (RWA GS Sudha, Drishti IAS, HSSC, HCS, SSC, UPSC style).
-Date Window: Strictly {win_start} to {win_end}.
+Active Section Window: {win_start} to {win_end}.
+{incremental_note}
 
-Count & Detail Requirement:
-- Include AT LEAST {min_items} distinct, verified current events from {win_start} to {win_end} with NO upper limit (include every distinct exam-relevant update without cutting off at an upper cap), balanced across Haryana and National/International GS topics.
+SELF-CONTAINED READER COMPLETENESS & FORMAT RULE:
+- A reader studying ONLY Standard Notes must receive EVERY standard-eligible current event from the supplied headlines—EVEN IF its one-line summary also appears in Short Notes or its deep dive appears in Long Form Notes.
+- Include every distinct, verified current event from the supplied headlines (aim for {target_items}+ items on full runs; NO upper cap), balanced across Haryana and National/International GS topics.
 - Do NOT merge multiple unrelated stories into one tile; keep each distinct event/update as its own tile.
 - Write comprehensive, exam-ready bullet points with NO upper word limit per tile: use 4 "• " bullet points with clear topic labels:
   In English:
@@ -1040,12 +1130,12 @@ CRITICAL STRUCTURE RULES:
 2. NEVER put dates in "title" or "title_hi". No job/recruitment notices, no MCQs/Q&A, no political speeches, no crime/accidents. Sort newest first by date.
 
 HARYANA HEADLINES:
-{h_text}
+{h_text or "- None"}
 
 INDIA HEADLINES:
-{i_text}
+{i_text or "- None"}
 
-Output ONLY a valid JSON array (minimum {min_items} items from {win_start} to {win_end}, no upper limit):
+Output ONLY a valid JSON array:
 [
   {{
     "date": "DD MMM YYYY",
@@ -1061,30 +1151,38 @@ Output ONLY a valid JSON array (minimum {min_items} items from {win_start} to {w
 """
 
 
-def build_long_form_prompt(win_start: str, win_end: str, h_text: str, i_text: str, p_text: str) -> str:
+def build_long_form_prompt(
+    win_start: str,
+    win_end: str,
+    h_text: str,
+    i_text: str,
+    p_text: str,
+    incremental_note: str = "",
+) -> str:
     return f"""
-Role: Comprehensive Long-Form Current Affairs & GS Compiler (Union Budget / Grand Slam / Kumar Gaurav Marathon / UPSC & HCS Mains+Prelims style).
-Date Window: Strictly the rolling 1-month window {win_start} to {win_end}.
+Role: Comprehensive Long-Form Current Affairs & GS Compiler inspired by Union Budget 2026-27 (Pariksha Prahar), Tennis Grand Slam compilations, and Awards/Sports/Environment digests.
+Active Section Window (Rolling 1 Month): {win_start} to {win_end}.
+{incremental_note}
 
-Select 18 to 28 MAJOR events from {win_start} to {win_end} that carry rich, multi-layered facts (summits, budgets & economic packages, major schemes, sports tournaments & standings, space/defence missions, landmark rulings, major awards, environment/Ramsar/heritage, and major Haryana state initiatives).
-
-CRITICAL DEPTH & LENGTH REQUIREMENT:
-- Each Long Form tile MUST contain AT LEAST TWICE (2x or more) the information and detail of a Standard Notes tile—thorough, dense, structured exam notes with NO upper word limit.
-- Separate information clearly across distinct category/aspect bullets AND include explicit "Additional Points" and "Exam Perspective" points in BOTH English and Hindi:
+SELF-CONTAINED READER COMPLETENESS & DEPTH RULE:
+- A reader studying ONLY Long Form Notes must receive EVERY major multi-fact event from the supplied headlines—EVEN IF its summary also appears in Short Notes or Standard Notes.
+- Select all major multi-dimensional events from the supplied headlines (summits, budgets & economic packages, flagship schemes, sports championships & medal standings, space/defence missions, landmark rulings, major awards, environment/Ramsar/heritage, and major Haryana state initiatives).
+- Each Long Form tile MUST contain AT LEAST TWICE (2x or more) the word count and information depth of a Standard Notes tile—detailed, thorough, structured exam notes with NO upper word limit.
+- Separate details across distinct category/aspect bullets AND include explicit "Additional Points" and "Exam Perspective" points in BOTH English and Hindi:
   In English:
-  • Overview & Background: ...
-  • Key Provisions, Data & Figures: ...
-  • Institutional & Policy / Legal Dimensions: ...
-  • Regional & Sectoral Impact: ...
-  • Additional Points: ...
-  • Exam Perspective (Important for Prelims, Mains & State Exams): ...
+  • Background & Context: ...
+  • Key Provisions, Figures & Breakdown by Aspect: ...
+  • Institutional, Policy, Legal & Constitutional Linkages: ...
+  • Regional, Economic & Sectoral Impact: ...
+  • Additional Points (Static & Comparative Facts): ...
+  • Exam Perspective (Why Important for Prelims, Mains, HCS, HSSC & SSC): ...
   In Hindi:
-  • अवलोकन एवं पृष्ठभूमि: ...
-  • प्रमुख प्रावधान, आँकड़े एवं तथ्य: ...
-  • संस्थागत, नीतिगत एवं संवैधानिक/कानूनी आयाम: ...
-  • क्षेत्रीय एवं क्षेत्रवार प्रभाव: ...
-  • अतिरिक्त बिंदु: ...
-  • परीक्षा दृष्टिकोण (प्रारंभिक, मुख्य एवं राज्य परीक्षाओं हेतु महत्वपूर्ण): ...
+  • पृष्ठभूमि एवं संदर्भ: ...
+  • प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: ...
+  • संस्थागत, नीतिगत, कानूनी एवं संवैधानिक आयाम: ...
+  • क्षेत्रीय, आर्थिक एवं क्षेत्रवार प्रभाव: ...
+  • अतिरिक्त बिंदु (स्टैटिक एवं तुलनात्मक तथ्य): ...
+  • परीक्षा दृष्टिकोण (प्रारंभिक, मुख्य, HCS, HSSC व SSC परीक्षाओं हेतु महत्व): ...
 
 1. Each item MUST contain:
    - "date": Exact event date in "DD MMM YYYY" format within {win_start} to {win_end}
@@ -1092,19 +1190,19 @@ CRITICAL DEPTH & LENGTH REQUIREMENT:
    - "category": Subject/Topic name
    - "title": Clean, descriptive Long Form topic heading in English WITHOUT dates inside the heading
    - "title_hi": हिंदी में स्पष्ट व विस्तृत विषय शीर्षक बिना किसी तिथि के
-   - "details": Detailed multi-category Long Form notes in English (6 "• " bullet points, >=2x depth of standard notes, NO upper word limit).
+   - "details": Comprehensive multi-category Long Form notes in English (6 "• " bullet points, >=2x depth/length of standard notes, NO upper word limit).
    - "details_hi": हिंदी में विस्तृत बहु-बिंदु लॉन्ग-फॉर्म नोट्स (6 "• " बुलेट बिंदु, मानक नोट्स से कम से कम दोगुनी जानकारी व अतिरिक्त बिंदु/परीक्षा दृष्टिकोण सहित, बिना किसी अधिकतम शब्द सीमा के)।
    - "official_source_urls": Array of up to 4 relevant official government/ministry/institution URLs (.gov.in / .nic.in / .org.in / .ac.in) covering the event.
 2. NEVER put dates in "title" or "title_hi". No job/recruitment notices. Sort newest first by date.
 
-HARYANA HEADLINES (1 MONTH):
-{h_text}
+HARYANA HEADLINES:
+{h_text or "- None"}
 
-INDIA HEADLINES (1 MONTH):
-{i_text}
+INDIA HEADLINES:
+{i_text or "- None"}
 
 PIB HEADLINES:
-{p_text}
+{p_text or "- None"}
 
 Output ONLY a valid JSON array:
 [
@@ -1114,18 +1212,24 @@ Output ONLY a valid JSON array:
     "category": "Economy & Policy",
     "title": "Clean Long Form Topic Heading Without Date",
     "title_hi": "बिना तिथि का स्पष्ट लॉन्ग-फॉर्म हिंदी शीर्षक",
-    "details": "• Overview & Background: ...\\n• Key Provisions, Data & Figures: ...\\n• Institutional & Policy / Legal Dimensions: ...\\n• Regional & Sectoral Impact: ...\\n• Additional Points: ...\\n• Exam Perspective: ...",
-    "details_hi": "• अवलोकन एवं पृष्ठभूमि: ...\\n• प्रमुख प्रावधान, आँकड़े एवं तथ्य: ...\\n• संस्थागत, नीतिगत एवं संवैधानिक/कानूनी आयाम: ...\\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: ...\\n• अतिरिक्त बिंदु: ...\\n• परीक्षा दृष्टिकोण: ...",
+    "details": "• Background & Context: ...\\n• Key Provisions, Figures & Breakdown by Aspect: ...\\n• Institutional, Policy, Legal & Constitutional Linkages: ...\\n• Regional, Economic & Sectoral Impact: ...\\n• Additional Points: ...\\n• Exam Perspective: ...",
+    "details_hi": "• पृष्ठभूमि एवं संदर्भ: ...\\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: ...\\n• संस्थागत, नीतिगत, कानूनी एवं संवैधानिक आयाम: ...\\n• क्षेत्रीय, आर्थिक एवं क्षेत्रवार प्रभाव: ...\\n• अतिरिक्त बिंदु: ...\\n• परीक्षा दृष्टिकोण: ...",
     "official_source_urls": ["https://pib.gov.in/", "https://www.india.gov.in/"]
   }}
 ]
 """
 
 
-def build_pib_prompt(win_start: str, win_end: str, p_text: str) -> str:
+def build_pib_prompt(
+    win_start: str,
+    win_end: str,
+    p_text: str,
+    incremental_note: str = "",
+) -> str:
     return f"""
 Role: Official PIB (Press Information Bureau) Exam Notes Compiler for UPSC, SSC, Railways, and State PCS/HSSC.
-Date Window: Strictly {win_start} to {win_end}.
+Active Section Window: {win_start} to {win_end}.
+{incremental_note}
 
 Generate comprehensive PIB tiles in the exact same structure as Standard Current Affairs tiles, with "PIB" badge and NO upper word limit:
 1. Each item MUST contain:
@@ -1140,8 +1244,8 @@ Generate comprehensive PIB tiles in the exact same structure as Standard Current
    - "details_hi": हिंदी में विस्तृत व बिंदुवार परीक्षा नोट्स 4 "• " बुलेट बिंदुओं के रूप में बिना किसी अधिकतम शब्द सीमा के।
    - "official_source_url": Official pib.gov.in or relevant ministry .gov.in URL if present in headlines, else "https://pib.gov.in/".
 
-PIB HEADLINES ({win_start} TO {win_end}):
-{p_text}
+PIB HEADLINES:
+{p_text or "- None"}
 
 Output ONLY a valid JSON array:
 [
@@ -1185,25 +1289,42 @@ def main():
     today_str = now_ist.strftime("%d %b %Y")
     end_date = today_str
 
-    start_8d_date = today_date - timedelta(days=7)
-    start_date_8d = start_8d_date.strftime("%d %b %Y")
+    # Active rolling retention windows
+    start_1w_date = today_date - timedelta(days=7)
+    start_date_1w = start_1w_date.strftime("%d %b %Y")
 
-    start_14d_date = today_date - timedelta(days=13)
-    start_date_14d = start_14d_date.strftime("%d %b %Y")
-
-    start_30d_date = today_date - timedelta(days=30)
-    start_date_30d = start_30d_date.strftime("%d %b %Y")
+    start_1m_date = today_date - timedelta(days=30)
+    start_date_1m = start_1m_date.strftime("%d %b %Y")
 
     min_tiles = 55
+    min_short_notes = 65
 
-    # Load previous JSON outputs so existing still-valid tiles are preserved untouched
+    # Load previous JSON outputs and compute timestamp-anchored incremental window (6h normal / 12h after failure)
     prev_ca_data = load_existing_json("c_affairs.json")
     prev_pib_data = load_existing_json("pib.json")
 
+    since_dt, lookback_hours, is_initial_bootstrap = compute_incremental_since_dt(prev_ca_data, now_ist)
+
+    if is_initial_bootstrap:
+        print("Initial bootstrap run: seeding 1-week Short/Standard/PIB and 1-month Long Form timelines.")
+        incremental_prompt_note = ""
+    else:
+        since_label = since_dt.strftime("%d %b %Y, %I:%M %p IST")
+        print(
+            f"Timestamp-anchored incremental run ({lookback_hours}h window): "
+            f"fetching ONLY updates published between {since_label} and {now_ist.strftime('%d %b %Y, %I:%M %p IST')}."
+        )
+        incremental_prompt_note = (
+            f"STRICT INCREMENTAL RULE: Only extract events from the headlines below that were published "
+            f"between {since_label} and {now_ist.strftime('%d %b %Y, %I:%M %p IST')}. "
+            f"Do NOT invent or backfill older events."
+        )
+
+    # Retain all previously generated tiles still within their active period untouched, and prune expired ones
     retained_short_notes: list[dict] = []
     seen_short_keys: set[str] = set()
     for sn in prev_ca_data.get("short_notes", []):
-        if isinstance(sn, dict) and is_within_window(sn.get("date", ""), start_8d_date, today_date):
+        if isinstance(sn, dict) and is_within_window(sn.get("date", ""), start_1w_date, today_date):
             k = make_dedupe_key(sn.get("text", ""))
             if k and k not in seen_short_keys:
                 seen_short_keys.add(k)
@@ -1212,7 +1333,7 @@ def main():
     retained_standard_items: list[dict] = []
     seen_ca_keys: set[str] = set()
     for it in prev_ca_data.get("items", []):
-        if isinstance(it, dict) and is_within_window(it.get("date", ""), start_14d_date, today_date):
+        if isinstance(it, dict) and is_within_window(it.get("date", ""), start_1w_date, today_date):
             k = make_dedupe_key(it.get("title", ""))
             if k and k not in seen_ca_keys:
                 seen_ca_keys.add(k)
@@ -1221,7 +1342,7 @@ def main():
     retained_long_form_items: list[dict] = []
     seen_lf_keys: set[str] = set()
     for lf in prev_ca_data.get("long_form_items", []):
-        if isinstance(lf, dict) and is_within_window(lf.get("date", ""), start_30d_date, today_date):
+        if isinstance(lf, dict) and is_within_window(lf.get("date", ""), start_1m_date, today_date):
             k = make_dedupe_key(lf.get("title", ""))
             if k and k not in seen_lf_keys:
                 seen_lf_keys.add(k)
@@ -1231,7 +1352,7 @@ def main():
     seen_pib_keys: set[str] = set()
     prev_pib_list = prev_pib_data.get("items", []) or prev_ca_data.get("pib_items", [])
     for pb in prev_pib_list:
-        if isinstance(pb, dict) and is_within_window(pb.get("date", ""), start_8d_date, today_date):
+        if isinstance(pb, dict) and is_within_window(pb.get("date", ""), start_1w_date, today_date):
             k = make_dedupe_key(pb.get("title", ""))
             if k and k not in seen_pib_keys:
                 seen_pib_keys.add(k)
@@ -1265,11 +1386,20 @@ def main():
     ]
 
     discovered_official_urls: dict[str, list[str]] = {}
-    haryana_news, h_urls = get_combined_rss(haryana_queries, window_days=8, max_per_query=85)
-    india_news, i_urls = get_combined_rss(india_queries, window_days=8, max_per_query=85)
-    pib_news, p_urls = get_combined_rss(pib_queries, window_days=8, max_per_query=75)
+    haryana_news, h_urls, h_count = get_combined_rss(
+        haryana_queries, window_days=8, max_per_query=95, since_dt=since_dt, now_ist=now_ist
+    )
+    india_news, i_urls, i_count = get_combined_rss(
+        india_queries, window_days=8, max_per_query=95, since_dt=since_dt, now_ist=now_ist
+    )
+    pib_news, p_urls, p_count = get_combined_rss(
+        pib_queries, window_days=8, max_per_query=85, since_dt=since_dt, now_ist=now_ist
+    )
     for d in (h_urls, i_urls, p_urls):
         discovered_official_urls.update(d)
+
+    total_new_headlines = h_count + i_count + p_count
+    print(f"Fetched {total_new_headlines} new headlines in active fetch window (Haryana={h_count}, India={i_count}, PIB={p_count}).")
 
     raw_sarkari_items = enrich_sarkari_job_city_details(scrape_sarkari_job_city_candidates())
     sarkari_clickable_by_url = {
@@ -1332,41 +1462,56 @@ def main():
                         break
         return None
 
-    # --- PART 1: SHORT NOTES (1-WEEK WINDOW, FULL ONE-LINERS, NO PER-TILE URLS) ---
-    raw_short_notes = call_gemini_json(
-        build_short_notes_prompt(start_date_8d, end_date, haryana_news, india_news, pib_news)
-    ) or []
-
+    # --- PART 1: SHORT NOTES (1-WEEK WINDOW, SELF-CONTAINED ONE-LINERS, NO PER-TILE URLS) ---
     new_short_notes: list[dict] = []
-    for sn in raw_short_notes:
-        sn_date = str(sn.get("date", today_str)).strip()
-        if not is_within_window(sn_date, start_8d_date, today_date):
-            continue
-        sn_text = re.sub(r"\s+", " ", str(sn.get("text", "")).strip())
-        sn_text = re.sub(r"\s*\.\.\.\s*$", "", sn_text).strip()
-        sn_key = make_dedupe_key(sn_text)
-        if sn_text and sn_key not in seen_short_keys:
-            seen_short_keys.add(sn_key)
-            sn_region = "Haryana" if str(sn.get("region", "")).strip().lower() == "haryana" else "India"
-            sn_text_hi = re.sub(r"\s+", " ", str(sn.get("text_hi", "")).strip())
-            sn_text_hi = re.sub(r"\s*\.\.\.\s*$", "", sn_text_hi).strip()
-            raw_sn_url = str(sn.get("official_source_url", "")).strip()
-            cands = [raw_sn_url] if raw_sn_url else []
-            cands.extend(match_candidate_official_urls(sn_text, discovered_official_urls))
-            resolved_sn_urls, _ = resolve_official_urls_for_item(
-                {"title": sn_text, "region": sn_region, "category": sn.get("category", "")},
-                candidate_urls=cands,
-                search_if_missing=False,
-                max_links=2,
+    if total_new_headlines > 0:
+        raw_short_notes = call_gemini_json(
+            build_short_notes_prompt(
+                start_date_1w, end_date, haryana_news, india_news, pib_news,
+                target_count=min_short_notes,
+                incremental_note=incremental_prompt_note,
             )
-            new_short_notes.append({
-                "date": sn_date,
-                "region": sn_region,
-                "category": str(sn.get("category", "Quick Update")).strip(),
-                "text": sn_text,
-                "text_hi": sn_text_hi,
-                "_internal_official_urls": resolved_sn_urls,
-            })
+        ) or []
+
+        if is_initial_bootstrap and (len(retained_short_notes) + len(raw_short_notes) < min_short_notes):
+            extra_short = call_gemini_json(
+                build_short_notes_prompt(
+                    start_date_1w, end_date, india_news, haryana_news, pib_news,
+                    target_count=min_short_notes,
+                    incremental_note=incremental_prompt_note,
+                )
+            ) or []
+            raw_short_notes.extend(extra_short)
+
+        for sn in raw_short_notes:
+            sn_date = str(sn.get("date", today_str)).strip()
+            if not is_within_window(sn_date, start_1w_date, today_date):
+                continue
+            sn_text = re.sub(r"\s+", " ", str(sn.get("text", "")).strip())
+            sn_text = re.sub(r"\s*\.\.\.\s*$", "", sn_text).strip()
+            sn_key = make_dedupe_key(sn_text)
+            if sn_text and sn_key not in seen_short_keys:
+                seen_short_keys.add(sn_key)
+                sn_region = "Haryana" if str(sn.get("region", "")).strip().lower() == "haryana" else "India"
+                sn_text_hi = re.sub(r"\s+", " ", str(sn.get("text_hi", "")).strip())
+                sn_text_hi = re.sub(r"\s*\.\.\.\s*$", "", sn_text_hi).strip()
+                raw_sn_url = str(sn.get("official_source_url", "")).strip()
+                cands = [raw_sn_url] if raw_sn_url else []
+                cands.extend(match_candidate_official_urls(sn_text, discovered_official_urls))
+                resolved_sn_urls, _ = resolve_official_urls_for_item(
+                    {"title": sn_text, "region": sn_region, "category": sn.get("category", "")},
+                    candidate_urls=cands,
+                    search_if_missing=False,
+                    max_links=2,
+                )
+                new_short_notes.append({
+                    "date": sn_date,
+                    "region": sn_region,
+                    "category": str(sn.get("category", "Quick Update")).strip(),
+                    "text": sn_text,
+                    "text_hi": sn_text_hi,
+                    "_internal_official_urls": resolved_sn_urls,
+                })
 
     all_short_notes = sort_by_date_desc(retained_short_notes + new_short_notes, today_date)
     (
@@ -1386,180 +1531,196 @@ def main():
             "text_hi": sn_item.get("text_hi", ""),
         })
 
-    # --- PART 2: STANDARD / DETAILED NOTES (PREVIOUS STYLE KEPT INTACT, MORE TOPICS) ---
-    active_window_label = f"{start_date_8d} to {end_date}"
-    ca_items = call_gemini_json(build_ca_prompt(start_date_8d, end_date, haryana_news, india_news, min_tiles)) or []
-
-    if len(retained_standard_items) + len(ca_items) < min_tiles:
-        print(f"Expanding standard CA fetch window to 14 days to reach at least {min_tiles} tiles...")
-        haryana_14d, h14_urls = get_combined_rss(haryana_queries, window_days=14, max_per_query=85)
-        india_14d, i14_urls = get_combined_rss(india_queries, window_days=14, max_per_query=85)
-        discovered_official_urls.update(h14_urls)
-        discovered_official_urls.update(i14_urls)
-        expanded_14d = call_gemini_json(build_ca_prompt(start_date_14d, end_date, haryana_14d, india_14d, min_tiles)) or []
-        if len(expanded_14d) > len(ca_items):
-            ca_items = expanded_14d
-            active_window_label = f"{start_date_14d} to {end_date}"
-
-    new_standard_raw: list[dict] = []
-    for item in ca_items:
-        title_en = str(item.get("title", "")).strip()
-        dedupe_key = make_dedupe_key(title_en)
-        if title_en and dedupe_key not in seen_ca_keys:
-            seen_ca_keys.add(dedupe_key)
-            region_val = "Haryana" if str(item.get("region", "")).strip().lower() == "haryana" else "India"
-            title_hi = str(item.get("title_hi", item.get("lang_hi", ""))).strip()
-            details_en = str(item.get("details", "")).strip()
-            details_hi = str(item.get("details_hi", "")).strip()
-            cat_val = str(item.get("category", "General Studies")).strip()
-
-            new_standard_raw.append({
-                "date": str(item.get("date", today_str)).strip(),
-                "region": region_val,
-                "category": cat_val,
-                "source_badge": "CA",
-                "is_pib": False,
-                "title": title_en,
-                "title_hi": title_hi,
-                "details": details_en,
-                "details_hi": details_hi,
-                "lang_hi": title_hi,
-                "_raw_official_url": str(item.get("official_source_url", "")).strip(),
-            })
-
-    new_standard_raw = enrich_tiles_with_additional_facts(new_standard_raw, call_gemini_json)
+    # --- PART 2: STANDARD / DETAILED NOTES (1-WEEK WINDOW, UNCHANGED STYLE, SELF-CONTAINED) ---
     new_standard_final: list[dict] = []
-    for row in new_standard_raw:
-        raw_url = row.pop("_raw_official_url", "")
-        cands = [raw_url] if raw_url else []
-        cands.extend(match_candidate_official_urls(row["title"], discovered_official_urls))
-        is_scheme_item = any(
-            w in f"{row['title']} {row['category']} {row['details']}".lower()
-            for w in ["scheme", "yojana", "pib", "mission"]
-        )
-        new_standard_final.append(
-            attach_official_source_fields(
-                row,
-                candidate_urls=cands,
-                search_if_missing=is_scheme_item,
-                max_links=3,
+    if (h_count + i_count) > 0:
+        ca_items = call_gemini_json(
+            build_ca_prompt(
+                start_date_1w, end_date, haryana_news, india_news,
+                target_items=min_tiles,
+                incremental_note=incremental_prompt_note,
             )
-        )
+        ) or []
 
-    final_ca_items = sort_by_date_desc(retained_standard_items + new_standard_final, today_date)
-    if not final_ca_items:
-        raise RuntimeError("Failed to generate current affairs JSON.")
+        new_standard_raw: list[dict] = []
+        for item in ca_items:
+            st_date = str(item.get("date", today_str)).strip()
+            if not is_within_window(st_date, start_1w_date, today_date):
+                continue
+            title_en = str(item.get("title", "")).strip()
+            dedupe_key = make_dedupe_key(title_en)
+            if title_en and dedupe_key not in seen_ca_keys:
+                seen_ca_keys.add(dedupe_key)
+                region_val = "Haryana" if str(item.get("region", "")).strip().lower() == "haryana" else "India"
+                title_hi = str(item.get("title_hi", item.get("lang_hi", ""))).strip()
+                details_en = str(item.get("details", "")).strip()
+                details_hi = str(item.get("details_hi", "")).strip()
+                cat_val = str(item.get("category", "General Studies")).strip()
 
-    # --- PART 3: LONG FORM NOTES (ROLLING 1-MONTH WINDOW, 2X+ DEPTH, UP TO 4 OFFICIAL SITES) ---
-    haryana_30d, h30_urls = get_combined_rss(haryana_queries, window_days=30, max_per_query=85)
-    india_30d, i30_urls = get_combined_rss(india_queries, window_days=30, max_per_query=85)
-    discovered_official_urls.update(h30_urls)
-    discovered_official_urls.update(i30_urls)
+                new_standard_raw.append({
+                    "date": st_date,
+                    "region": region_val,
+                    "category": cat_val,
+                    "source_badge": "CA",
+                    "is_pib": False,
+                    "title": title_en,
+                    "title_hi": title_hi,
+                    "details": details_en,
+                    "details_hi": details_hi,
+                    "lang_hi": title_hi,
+                    "_raw_official_url": str(item.get("official_source_url", "")).strip(),
+                })
 
-    raw_long_form = call_gemini_json(
-        build_long_form_prompt(start_date_30d, end_date, haryana_30d, india_30d, pib_news)
-    ) or []
-
-    new_long_form_final: list[dict] = []
-    for lf in raw_long_form:
-        lf_date = str(lf.get("date", today_str)).strip()
-        if not is_within_window(lf_date, start_30d_date, today_date):
-            continue
-        lf_title = str(lf.get("title", "")).strip()
-        lf_key = make_dedupe_key(lf_title)
-        if lf_title and lf_key not in seen_lf_keys:
-            seen_lf_keys.add(lf_key)
-            lf_region = "Haryana" if str(lf.get("region", "")).strip().lower() == "haryana" else "India"
-            lf_title_hi = str(lf.get("title_hi", "")).strip()
-            lf_details = str(lf.get("details", "")).strip()
-            lf_details_hi = str(lf.get("details_hi", "")).strip()
-            lf_cat = str(lf.get("category", "In-Depth GS")).strip()
-
-            raw_lf_urls = lf.get("official_source_urls") if isinstance(lf.get("official_source_urls"), list) else []
-            cands = [str(u).strip() for u in raw_lf_urls if str(u).strip()]
-            cands.extend(match_candidate_official_urls(lf_title, discovered_official_urls))
-
-            lf_record = {
-                "date": lf_date,
-                "region": lf_region,
-                "category": lf_cat,
-                "source_badge": "LONG_FORM",
-                "is_long_form": True,
-                "title": lf_title,
-                "title_hi": lf_title_hi,
-                "details": lf_details,
-                "details_hi": lf_details_hi,
-                "lang_hi": lf_title_hi,
-            }
-            new_long_form_final.append(
+        new_standard_raw = enrich_tiles_with_additional_facts(new_standard_raw, call_gemini_json)
+        for row in new_standard_raw:
+            raw_url = row.pop("_raw_official_url", "")
+            cands = [raw_url] if raw_url else []
+            cands.extend(match_candidate_official_urls(row["title"], discovered_official_urls))
+            is_scheme_item = any(
+                w in f"{row['title']} {row['category']} {row['details']}".lower()
+                for w in ["scheme", "yojana", "pib", "mission"]
+            )
+            new_standard_final.append(
                 attach_official_source_fields(
-                    lf_record,
+                    row,
                     candidate_urls=cands,
-                    search_if_missing=True,
-                    max_links=4,
+                    search_if_missing=is_scheme_item,
+                    max_links=3,
                 )
             )
 
+    final_ca_items = sort_by_date_desc(retained_standard_items + new_standard_final, today_date)
+
+    # --- PART 3: LONG FORM NOTES (ROLLING 1-MONTH WINDOW, 2X+ DEPTH, UP TO 4 OFFICIAL SITES) ---
+    new_long_form_final: list[dict] = []
+    if is_initial_bootstrap:
+        haryana_lf_src, h30_urls, _ = get_combined_rss(haryana_queries, window_days=30, max_per_query=95)
+        india_lf_src, i30_urls, _ = get_combined_rss(india_queries, window_days=30, max_per_query=95)
+        discovered_official_urls.update(h30_urls)
+        discovered_official_urls.update(i30_urls)
+        lf_has_headlines = True
+    else:
+        haryana_lf_src = haryana_news
+        india_lf_src = india_news
+        lf_has_headlines = total_new_headlines > 0
+
+    if lf_has_headlines:
+        raw_long_form = call_gemini_json(
+            build_long_form_prompt(
+                start_date_1m, end_date, haryana_lf_src, india_lf_src, pib_news,
+                incremental_note=incremental_prompt_note,
+            )
+        ) or []
+
+        for lf in raw_long_form:
+            lf_date = str(lf.get("date", today_str)).strip()
+            if not is_within_window(lf_date, start_1m_date, today_date):
+                continue
+            lf_title = str(lf.get("title", "")).strip()
+            lf_key = make_dedupe_key(lf_title)
+            if lf_title and lf_key not in seen_lf_keys:
+                seen_lf_keys.add(lf_key)
+                lf_region = "Haryana" if str(lf.get("region", "")).strip().lower() == "haryana" else "India"
+                lf_title_hi = str(lf.get("title_hi", "")).strip()
+                lf_details = str(lf.get("details", "")).strip()
+                lf_details_hi = str(lf.get("details_hi", "")).strip()
+                lf_cat = str(lf.get("category", "In-Depth GS")).strip()
+
+                raw_lf_urls = lf.get("official_source_urls") if isinstance(lf.get("official_source_urls"), list) else []
+                cands = [str(u).strip() for u in raw_lf_urls if str(u).strip()]
+                cands.extend(match_candidate_official_urls(lf_title, discovered_official_urls))
+
+                lf_record = {
+                    "date": lf_date,
+                    "region": lf_region,
+                    "category": lf_cat,
+                    "source_badge": "LONG_FORM",
+                    "is_long_form": True,
+                    "title": lf_title,
+                    "title_hi": lf_title_hi,
+                    "details": lf_details,
+                    "details_hi": lf_details_hi,
+                    "lang_hi": lf_title_hi,
+                }
+                new_long_form_final.append(
+                    attach_official_source_fields(
+                        lf_record,
+                        candidate_urls=cands,
+                        search_if_missing=True,
+                        max_links=4,
+                    )
+                )
+
     final_long_form_items = sort_by_date_desc(retained_long_form_items + new_long_form_final, today_date)
 
-    # --- PIB TILES (INCREMENTAL + PRESERVED) ---
-    raw_pib_items = call_gemini_json(build_pib_prompt(start_date_8d, end_date, pib_news)) or []
-    new_pib_raw: list[dict] = []
-    for p_item in raw_pib_items:
-        p_date_str = str(p_item.get("date", today_str)).strip()
-        if not is_within_window(p_date_str, start_8d_date, today_date):
-            continue
-        p_title = str(p_item.get("title", "")).strip()
-        p_key = make_dedupe_key(p_title)
-        if p_title and p_key not in seen_pib_keys:
-            seen_pib_keys.add(p_key)
-            p_region = "Haryana" if str(p_item.get("region", "")).strip().lower() == "haryana" else "India"
-            p_title_hi = str(p_item.get("title_hi", p_item.get("lang_hi", ""))).strip()
-            p_details = str(p_item.get("details", "")).strip()
-            p_details_hi = str(p_item.get("details_hi", "")).strip()
-
-            new_pib_raw.append({
-                "date": p_date_str,
-                "region": p_region,
-                "category": str(p_item.get("category", "General Studies")).strip(),
-                "source_badge": "PIB",
-                "is_pib": True,
-                "title": p_title,
-                "title_hi": p_title_hi,
-                "details": p_details,
-                "details_hi": p_details_hi,
-                "lang_hi": p_title_hi,
-                "_raw_official_url": str(p_item.get("official_source_url", "")).strip(),
-            })
-
-    new_pib_raw = enrich_tiles_with_additional_facts(new_pib_raw, call_gemini_json)
+    # --- PIB TILES (1-WEEK WINDOW, TIMESTAMP-ANCHORED + PRESERVED) ---
     new_pib_final: list[dict] = []
-    for p_row in new_pib_raw:
-        raw_url = p_row.pop("_raw_official_url", "")
-        p_cands = [raw_url, "[https://pib.gov.in/](https://pib.gov.in/)"] if raw_url else ["[https://pib.gov.in/](https://pib.gov.in/)"]
-        p_cands.extend(match_candidate_official_urls(p_row["title"], discovered_official_urls))
-        new_pib_final.append(
-            attach_official_source_fields(
-                p_row,
-                candidate_urls=p_cands,
-                search_if_missing=True,
-                max_links=3,
+    if p_count > 0:
+        raw_pib_items = call_gemini_json(
+            build_pib_prompt(start_date_1w, end_date, pib_news, incremental_note=incremental_prompt_note)
+        ) or []
+        new_pib_raw: list[dict] = []
+        for p_item in raw_pib_items:
+            p_date_str = str(p_item.get("date", today_str)).strip()
+            if not is_within_window(p_date_str, start_1w_date, today_date):
+                continue
+            p_title = str(p_item.get("title", "")).strip()
+            p_key = make_dedupe_key(p_title)
+            if p_title and p_key not in seen_pib_keys:
+                seen_pib_keys.add(p_key)
+                p_region = "Haryana" if str(p_item.get("region", "")).strip().lower() == "haryana" else "India"
+                p_title_hi = str(p_item.get("title_hi", p_item.get("lang_hi", ""))).strip()
+                p_details = str(p_item.get("details", "")).strip()
+                p_details_hi = str(p_item.get("details_hi", "")).strip()
+
+                new_pib_raw.append({
+                    "date": p_date_str,
+                    "region": p_region,
+                    "category": str(p_item.get("category", "General Studies")).strip(),
+                    "source_badge": "PIB",
+                    "is_pib": True,
+                    "title": p_title,
+                    "title_hi": p_title_hi,
+                    "details": p_details,
+                    "details_hi": p_details_hi,
+                    "lang_hi": p_title_hi,
+                    "_raw_official_url": str(p_item.get("official_source_url", "")).strip(),
+                })
+
+        new_pib_raw = enrich_tiles_with_additional_facts(new_pib_raw, call_gemini_json)
+        for p_row in new_pib_raw:
+            raw_url = p_row.pop("_raw_official_url", "")
+            p_cands = [raw_url, "[https://pib.gov.in/](https://pib.gov.in/)"] if raw_url else ["[https://pib.gov.in/](https://pib.gov.in/)"]
+            p_cands.extend(match_candidate_official_urls(p_row["title"], discovered_official_urls))
+            new_pib_final.append(
+                attach_official_source_fields(
+                    p_row,
+                    candidate_urls=p_cands,
+                    search_if_missing=True,
+                    max_links=3,
+                )
             )
-        )
 
     final_pib_items = sort_by_date_desc(retained_pib_items + new_pib_final, today_date)
 
-    short_notes_window_label = f"{start_date_8d} to {end_date}"
-    long_form_window_label = f"{start_date_30d} to {end_date}"
-    pib_window_label = f"{start_date_8d} to {end_date}"
+    short_notes_window_label = f"{start_date_1w} to {end_date}"
+    standard_window_label = f"{start_date_1w} to {end_date}"
+    long_form_window_label = f"{start_date_1m} to {end_date}"
+    pib_window_label = f"{start_date_1w} to {end_date}"
+
+    now_iso_ist = now_ist.isoformat()
+    now_display_ist = now_ist.strftime("%d %b %Y, %I:%M %p IST")
 
     ca_output = {
-        "last_updated_ist": now_ist.strftime("%d %b %Y, %I:%M %p IST"),
-        "window": active_window_label,
+        "last_successful_run_ist": now_iso_ist,
+        "last_updated_ist": now_display_ist,
+        "incremental_lookback_hours": lookback_hours if not is_initial_bootstrap else 168,
+        "window": standard_window_label,
         "short_notes_window": short_notes_window_label,
         "long_form_window": long_form_window_label,
         "pib_window": pib_window_label,
         "minimum_count": min_tiles,
+        "minimum_short_notes_count": min_short_notes,
         "short_notes_count": len(clean_short_notes),
         "total_count": len(final_ca_items),
         "long_form_count": len(final_long_form_items),
@@ -1579,13 +1740,14 @@ def main():
 
     with open("pib.json", "w", encoding="utf-8") as f:
         json.dump({
-            "last_updated_ist": now_ist.strftime("%d %b %Y, %I:%M %p IST"),
+            "last_successful_run_ist": now_iso_ist,
+            "last_updated_ist": now_display_ist,
             "window": pib_window_label,
             "total_count": len(final_pib_items),
             "items": final_pib_items,
         }, f, ensure_ascii=False, indent=2)
 
-    # --- PART 4: JOBS SECTION (SEPARATE `J` TAB, ISOLATED CLICKABLE OFFICIAL LINKS ONLY) ---
+    # --- PART 4: JOBS SECTION (ONLY ITEMS WITH A VERIFIED CLICKABLE OFFICIAL WEBSITE) ---
     jobs_prompt = f"""
 Today's Date (IST): {today_str}
 
@@ -1683,12 +1845,15 @@ ITEMS:
             continue
 
         verified_clickable = sarkari_clickable_by_url.get(item_url, [])
+        if not verified_clickable:
+            skipped_missing_official += 1
+            continue
 
         final_off_url = ""
         llm_off_url = normalize_url(str(entry.get("official_source_url", "")).strip())
         if llm_off_url and llm_off_url in verified_clickable:
             final_off_url = llm_off_url
-        elif verified_clickable:
+        else:
             final_off_url = verified_clickable[0]
 
         if not final_off_url:
@@ -1739,6 +1904,7 @@ ITEMS:
             "reference_label_hi": "सारांश / sarkarijobcity.com",
             "official_source_url": final_off_url,
             "official_source_domain": off_domain,
+            "official_source_label_clean": format_display_site(off_domain),
             "official_source_verified": True,
             "official_source_mode": "clickable_official_link",
             "requires_official_source": True,
@@ -1787,7 +1953,8 @@ ITEMS:
     all_active_and_upcoming = current_jobs + upcoming_jobs
 
     jobs_output = {
-        "last_updated_ist": now_ist.strftime("%d %b %Y, %I:%M %p IST"),
+        "last_successful_run_ist": now_iso_ist,
+        "last_updated_ist": now_display_ist,
         "source": "[https://sarkarijobcity.com/](https://sarkarijobcity.com/)",
         "total_count": len(all_active_and_upcoming),
         "current_count": len(current_jobs),
@@ -1815,10 +1982,10 @@ ITEMS:
     job_stats = summarize_verification(all_active_and_upcoming)
 
     print(
-        f"Saved {len(clean_short_notes)} short notes (disclaimer sites: {len(short_notes_official_links)}), "
-        f"{len(final_ca_items)} standard CA tiles (verified links: {ca_stats['verified']}/{ca_stats['total']}), "
-        f"{len(final_long_form_items)} long-form tiles ({long_form_window_label}, verified links: {lf_stats['verified']}/{lf_stats['total']}), "
-        f"{len(final_pib_items)} PIB tiles ({pib_window_label}, verified links: {pib_stats['verified']}/{pib_stats['total']}), "
+        f"Saved {len(clean_short_notes)} short notes (+{len(new_short_notes)} new, disclaimer sites: {len(short_notes_official_links)}), "
+        f"{len(final_ca_items)} standard CA tiles (+{len(new_standard_final)} new, verified links: {ca_stats['verified']}/{ca_stats['total']}), "
+        f"{len(final_long_form_items)} long-form tiles (+{len(new_long_form_final)} new, {long_form_window_label}, verified links: {lf_stats['verified']}/{lf_stats['total']}), "
+        f"{len(final_pib_items)} PIB tiles (+{len(new_pib_final)} new, {pib_window_label}, verified links: {pib_stats['verified']}/{pib_stats['total']}), "
         f"{len(current_jobs)} current jobs, {len(upcoming_jobs)} upcoming jobs (verified links: {job_stats['verified']}/{job_stats['total']}), "
         f"{len(admit_cards)} admit cards, {len(results)} results, {len(answer_keys)} answer keys, "
         f"{len(admissions)} admissions (skipped {skipped_missing_official} items without a clickable official link in the post area)."
