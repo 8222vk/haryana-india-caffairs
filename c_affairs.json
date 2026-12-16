@@ -1,14 +1,17 @@
 {
-  "last_updated_ist": "16 Dec 2026, 06:00 PM IST",
+  "last_successful_run_ist": "2026-12-16T19:17:45.111789+05:30",
+  "last_updated_ist": "16 Dec 2026, 07:17 PM IST",
+  "incremental_lookback_hours": 6,
   "window": "09 Dec 2026 to 16 Dec 2026",
   "short_notes_window": "09 Dec 2026 to 16 Dec 2026",
   "long_form_window": "16 Nov 2026 to 16 Dec 2026",
   "pib_window": "09 Dec 2026 to 16 Dec 2026",
   "minimum_count": 55,
-  "short_notes_count": 25,
-  "total_count": 109,
-  "long_form_count": 35,
-  "pib_count": 23,
+  "minimum_short_notes_count": 65,
+  "short_notes_count": 34,
+  "total_count": 121,
+  "long_form_count": 37,
+  "pib_count": 27,
   "short_notes_official_links": [
     {
       "domain": "indiabudget.gov.in",
@@ -31,9 +34,39 @@
       "url": "https://prharyana.gov.in/"
     },
     {
+      "domain": "pib.gov.in",
+      "label": "www.pib.gov.in",
+      "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+    },
+    {
       "domain": "commerce.gov.in",
       "label": "www.commerce.gov.in",
       "url": "https://www.commerce.gov.in/"
+    },
+    {
+      "domain": "moef.gov.in",
+      "label": "www.moef.gov.in",
+      "url": "https://moef.gov.in/"
+    },
+    {
+      "domain": "education.gov.in",
+      "label": "www.education.gov.in",
+      "url": "https://www.education.gov.in/"
+    },
+    {
+      "domain": "mod.gov.in",
+      "label": "www.mod.gov.in",
+      "url": "https://www.mod.gov.in/"
+    },
+    {
+      "domain": "drdo.gov.in",
+      "label": "www.drdo.gov.in",
+      "url": "https://www.drdo.gov.in/"
+    },
+    {
+      "domain": "mohfw.gov.in",
+      "label": "www.mohfw.gov.in",
+      "url": "https://www.mohfw.gov.in/"
     },
     {
       "domain": "indiacode.gov.in",
@@ -41,14 +74,24 @@
       "url": "https://indiacode.gov.in"
     },
     {
-      "domain": "rbi.org.in",
-      "label": "www.rbi.org.in",
-      "url": "https://rbi.org.in/"
+      "domain": "mca.gov.in",
+      "label": "www.mca.gov.in",
+      "url": "https://www.mca.gov.in/"
     },
     {
-      "domain": "pib.gov.in",
-      "label": "www.pib.gov.in",
-      "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      "domain": "rbi.org.in",
+      "label": "www.rbi.org.in",
+      "url": "https://www.rbi.org.in/"
+    },
+    {
+      "domain": "eci.gov.in",
+      "label": "www.eci.gov.in",
+      "url": "https://www.eci.gov.in/"
+    },
+    {
+      "domain": "legislative.gov.in",
+      "label": "www.legislative.gov.in",
+      "url": "https://www.legislative.gov.in/"
     },
     {
       "domain": "yas.gov.in",
@@ -66,16 +109,6 @@
       "url": "https://www.isro.gov.in/"
     },
     {
-      "domain": "mod.gov.in",
-      "label": "www.mod.gov.in",
-      "url": "https://www.mod.gov.in/"
-    },
-    {
-      "domain": "drdo.gov.in",
-      "label": "www.drdo.gov.in",
-      "url": "https://www.drdo.gov.in/"
-    },
-    {
       "domain": "csharyana.gov.in",
       "label": "www.csharyana.gov.in",
       "url": "https://csharyana.gov.in/"
@@ -84,11 +117,6 @@
       "domain": "haryanaassembly.gov.in",
       "label": "www.haryanaassembly.gov.in",
       "url": "https://haryanaassembly.gov.in/"
-    },
-    {
-      "domain": "moef.gov.in",
-      "label": "www.moef.gov.in",
-      "url": "https://moef.gov.in/"
     },
     {
       "domain": "padmaawards.gov.in",
@@ -106,23 +134,28 @@
     "https://mof.gov.in/",
     "https://www.haryana.gov.in",
     "https://prharyana.gov.in/",
-    "https://www.commerce.gov.in/",
-    "https://indiacode.gov.in",
-    "https://rbi.org.in/",
     "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+    "https://www.commerce.gov.in/",
+    "https://moef.gov.in/",
+    "https://www.education.gov.in/",
+    "https://www.mod.gov.in/",
+    "https://www.drdo.gov.in/",
+    "https://www.mohfw.gov.in/",
+    "https://indiacode.gov.in",
+    "https://www.mca.gov.in/",
+    "https://www.rbi.org.in/",
+    "https://www.eci.gov.in/",
+    "https://www.legislative.gov.in/",
     "http://yas.gov.in/",
     "https://www.kheloindia.gov.in/",
     "https://www.isro.gov.in/",
-    "https://www.mod.gov.in/",
-    "https://www.drdo.gov.in/",
     "https://csharyana.gov.in/",
     "https://haryanaassembly.gov.in/",
-    "https://moef.gov.in/",
     "https://www.padmaawards.gov.in/",
     "https://www.myscheme.gov.in/"
   ],
-  "short_notes_disclaimer": "Disclaimer: Short Notes are compiled after cross-checking multiple sources for quick exam revision. Official websites (no repetition): www.indiabudget.gov.in, www.mof.gov.in, www.haryana.gov.in, www.prharyana.gov.in, www.commerce.gov.in, www.indiacode.gov.in, www.rbi.org.in, www.pib.gov.in, www.yas.gov.in, www.kheloindia.gov.in, www.isro.gov.in, www.mod.gov.in, www.drdo.gov.in, www.csharyana.gov.in, www.haryanaassembly.gov.in, www.moef.gov.in, www.padmaawards.gov.in, www.myscheme.gov.in",
-  "short_notes_disclaimer_hi": "अस्वीकरण: शॉर्ट नोट्स विभिन्न स्रोतों से जानकारी पढ़कर व उपयुक्त श्रेणी में चुनकर परीक्षा रिवीजन के लिए तैयार किए गए हैं। आधिकारिक वेबसाइटें (बिना दोहराव): www.indiabudget.gov.in, www.mof.gov.in, www.haryana.gov.in, www.prharyana.gov.in, www.commerce.gov.in, www.indiacode.gov.in, www.rbi.org.in, www.pib.gov.in, www.yas.gov.in, www.kheloindia.gov.in, www.isro.gov.in, www.mod.gov.in, www.drdo.gov.in, www.csharyana.gov.in, www.haryanaassembly.gov.in, www.moef.gov.in, www.padmaawards.gov.in, www.myscheme.gov.in",
+  "short_notes_disclaimer": "Disclaimer: Short Notes are self-contained one-liner exam revision summaries compiled from multiple sources into their best-fitting categories. Official websites: www.indiabudget.gov.in, www.mof.gov.in, www.haryana.gov.in, www.prharyana.gov.in, www.pib.gov.in, www.commerce.gov.in, www.moef.gov.in, www.education.gov.in, www.mod.gov.in, www.drdo.gov.in, www.mohfw.gov.in, www.indiacode.gov.in, www.mca.gov.in, www.rbi.org.in, www.eci.gov.in, www.legislative.gov.in, www.yas.gov.in, www.kheloindia.gov.in, www.isro.gov.in, www.csharyana.gov.in, www.haryanaassembly.gov.in, www.padmaawards.gov.in, www.myscheme.gov.in",
+  "short_notes_disclaimer_hi": "अस्वीकरण: शॉर्ट नोट्स विभिन्न स्रोतों से जानकारी पढ़कर व उपयुक्त श्रेणी में चुनकर परीक्षा रिवीजन के लिए तैयार किए गए संपूर्ण एक-पंक्ति तथ्य हैं। आधिकारिक वेबसाइटें: www.indiabudget.gov.in, www.mof.gov.in, www.haryana.gov.in, www.prharyana.gov.in, www.pib.gov.in, www.commerce.gov.in, www.moef.gov.in, www.education.gov.in, www.mod.gov.in, www.drdo.gov.in, www.mohfw.gov.in, www.indiacode.gov.in, www.mca.gov.in, www.rbi.org.in, www.eci.gov.in, www.legislative.gov.in, www.yas.gov.in, www.kheloindia.gov.in, www.isro.gov.in, www.csharyana.gov.in, www.haryanaassembly.gov.in, www.padmaawards.gov.in, www.myscheme.gov.in",
   "short_notes": [
     {
       "date": "16 Dec 2026",
@@ -137,6 +170,69 @@
       "category": "Schemes",
       "text": "Haryana Chief Minister Nayab Singh Saini announced a special bonus of Rs 5,001 per acre for sugarcane farmers in the state.",
       "text_hi": "हरियाणा के मुख्यमंत्री नायब सिंह सैनी ने राज्य के गन्ना किसानों के लिए प्रति एकड़ 5,001 रुपये के विशेष बोनस की घोषणा की है।"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "text": "Minister of State Pabitra Margherita stated that the India-US trade deal is set to provide significant new momentum to the entire textile value chain.",
+      "text_hi": "राज्य मंत्री पवित्र मार्गेरिटा ने कहा कि भारत-अमेरिका व्यापार समझौता संपूर्ण कपड़ा मूल्य श्रृंखला को नई गति प्रदान करेगा।"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "Haryana",
+      "category": "Polity & Governance",
+      "text": "Haryana Chief Minister Nayab Singh Saini emphasized that the ties between Haryana and Africa are deeply rooted in shared aspirations and mutual trust.",
+      "text_hi": "हरियाणा के मुख्यमंत्री नायब सिंह सैनी ने जोर देकर कहा कि हरियाणा और अफ्रीका के बीच संबंध साझा आकांक्षाओं और आपसी विश्वास में गहराई से निहित हैं।"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "category": "Environment & Ramsar",
+      "text": "Union Minister Bhupender Yadav has finalized the 2027 Annual Action Plans for Delhi-NCR states to ensure effective implementation of clean air initiatives.",
+      "text_hi": "केंद्रीय मंत्री भूपेंद्र यादव ने स्वच्छ वायु पहलों के प्रभावी कार्यान्वयन को सुनिश्चित करने के लिए दिल्ली-एनसीआर राज्यों के लिए 2027 की वार्षिक कार्य योजनाओं को अंतिम रूप दिया है।"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "category": "Polity & Governance",
+      "text": "The Supreme Court of India has rejected a fresh Public Interest Litigation that challenged the insertion of the words 'Socialist' and 'Secular' in the Preamble of the Indian Constitution.",
+      "text_hi": "भारत के सर्वोच्च न्यायालय ने उस नई जनहित याचिका को खारिज कर दिया है जिसमें भारतीय संविधान की प्रस्तावना में 'समाजवादी' और 'धर्मनिरपेक्ष' शब्दों को शामिल करने को चुनौती दी गई थी।"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "text": "The Indian auto component industry recorded a 4.6 percent growth in exports during the first half of the fiscal year, reaching a total value of 12.7 billion dollars.",
+      "text_hi": "भारतीय ऑटो घटक उद्योग ने चालू वित्त वर्ष की पहली छमाही में निर्यात में 4.6 प्रतिशत की वृद्धि दर्ज की है, जो 12.7 बिलियन डॉलर के कुल मूल्य तक पहुंच गया है।"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "category": "Science & Tech",
+      "text": "The Technology Development Board under DST is supporting Panacea Medical Technologies for the development and commercialization of an indigenous 32-slice CT scanner.",
+      "text_hi": "डीएसटी के तहत प्रौद्योगिकी विकास बोर्ड स्वदेशी 32-स्लाइस सीटी स्कैनर के विकास और व्यावसायीकरण के लिए पैनेसिया मेडिकल टेक्नोलॉजीज को समर्थन दे रहा है।"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "category": "Days & Summits",
+      "text": "The National Commission for Scheduled Castes is organizing a nationwide Constitution Quiz and Elocution Competition for the first time to promote constitutional awareness.",
+      "text_hi": "राष्ट्रीय अनुसूचित जाति आयोग संवैधानिक जागरूकता को बढ़ावा देने के लिए पहली बार राष्ट्रव्यापी संविधान प्रश्नोत्तरी और भाषण प्रतियोगिता का आयोजन कर रहा है।"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "text": "The Ministry of Corporate Affairs marked the 10th anniversary of the Insolvency and Bankruptcy Code, 2016, during a commemorative event held in Mumbai.",
+      "text_hi": "कॉर्पोरेट मामलों के मंत्रालय ने मुंबई में आयोजित एक कार्यक्रम के दौरान दिवाला और दिवालियापन संहिता (IBC), 2016 की 10वीं वर्षगांठ मनाई।"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "category": "Polity & Governance",
+      "text": "The Election Commission of India conducted a review of poll preparedness for the upcoming 2027 Legislative Assembly elections in the state of Uttarakhand.",
+      "text_hi": "भारत निर्वाचन आयोग ने उत्तराखंड राज्य में आगामी 2027 विधानसभा चुनावों के लिए चुनाव तैयारियों की समीक्षा की।"
     },
     {
       "date": "15 Dec 2026",
@@ -1210,6 +1306,654 @@
       "requires_official_source": false,
       "official_source_label": "Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "category": "Economy & Trade",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "India US Trade Deal Boosting Textile Sector",
+      "title_hi": "भारत-अमेरिका व्यापार समझौता वस्त्र क्षेत्र को बढ़ावा",
+      "details": "• Key Event / Context: Union Minister of State Pabitra Margherita highlighted that the India-US trade deal will provide significant new momentum to the country's textiles sector.\n• Major Highlights & Figures: The entire textile value chain from farmers and spinners to weavers and exporters is expected to benefit immensely from bilateral trade growth.\n• Significance / Impact: The pact aims to deepen economic ties and enhance market access for Indian apparel and textile products in the United States.\n• Exam Point: Ministry of Textiles oversees export promotion schemes like PM MITRA and RoSCTL to boost global competitiveness.\n• Additional Facts:\n➤ PM MITRA (Pradhan Mantri Mega Integrated Textile Region and Apparel) scheme is inspired by the 5F vision: Farm to Fibre to Factory to Fashion to Foreign.\n➤ The RoSCTL (Remission of Duties and Taxes on Exported Products / Rebate of State and Central Taxes and Levies) scheme ensures zero-rating of exports by refunding embedded taxes.\n• Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: केंद्रीय राज्य मंत्री पवित्रा मार्गेटा ने रेखांकित किया कि भारत-अमेरिका व्यापार समझौता देश के वस्त्र क्षेत्र को नई गति प्रदान करेगा।\n• प्रमुख तथ्य व आँकड़े: किसानों और कताई मिलों से लेकर बुनकरों और निर्यातकों तक संपूर्ण वस्त्र मूल्य श्रृंखला को द्विपक्षीय व्यापार वृद्धि से भारी लाभ की उम्मीद है।\n• महत्व v प्रभाव: इस समझौते का उद्देश्य आर्थिक संबंधों को गहरा करना और संयुक्त राज्य अमेरिका में भारतीय परिधान तथा वस्त्र उत्पादों की बाजार पहुंच को बढ़ाना है।\n• परीक्षा बिंदु: केंद्रीय वस्त्र मंत्रालय वैश्विक प्रतिस्पर्धा को बढ़ावा देने के लिए पीएम मित्र (PM MITRA) और रोसकटेल (RoSCTL) जैसी निर्यात प्रोत्साहन योजनाओं की देखरेख करता है।\n• अतिरिक्त तथ्य:\n➤ पीएम मित्र (PM MITRA) योजना 'फार्म टू फाइबर टू फैक्ट्री टू फैशन टू फॉरेन' (Farm to Fibre to Factory to Fashion to Foreign) के 5F दृष्टिकोण से प्रेरित है।\n➤ रोसकटेल (RoSCTL) योजना अंतर्निहित करों को वापस करके निर्यात को कर-मुक्त सुनिश्चित करती है।\n• आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
+      "lang_hi": "भारत-अमेरिका व्यापार समझौता वस्त्र क्षेत्र को बढ़ावा",
+      "additional_facts": [
+        "PM MITRA (Pradhan Mantri Mega Integrated Textile Region and Apparel) scheme is inspired by the 5F vision: Farm to Fibre to Factory to Fashion to Foreign.",
+        "The RoSCTL (Remission of Duties and Taxes on Exported Products / Rebate of State and Central Taxes and Levies) scheme ensures zero-rating of exports by refunding embedded taxes."
+      ],
+      "additional_facts_hi": [
+        "पीएम मित्र (PM MITRA) योजना 'फार्म टू फाइबर टू फैक्ट्री टू फैशन टू फॉरेन' (Farm to Fibre to Factory to Fashion to Foreign) के 5F दृष्टिकोण से प्रेरित है।",
+        "रोसकटेल (RoSCTL) योजना अंतर्निहित करों को वापस करके निर्यात को कर-मुक्त सुनिश्चित करती है।"
+      ],
+      "official_source_url": "https://agriwelfare.gov.in/",
+      "official_source_domain": "agriwelfare.gov.in",
+      "official_source_urls": [
+        "https://agriwelfare.gov.in/",
+        "https://icar.org.in/",
+        "https://www.commerce.gov.in/"
+      ],
+      "official_source_domains": [
+        "agriwelfare.gov.in",
+        "icar.org.in",
+        "commerce.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        },
+        {
+          "domain": "icar.org.in",
+          "label": "www.icar.org.in",
+          "url": "https://icar.org.in/"
+        },
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": false,
+      "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "Haryana",
+      "category": "State Polity & Health",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Haryana Health Update of Minister Anil Vij",
+      "title_hi": "हरियाणा के मंत्री अनिल विज का स्वास्थ्य अपडेट",
+      "details": "• Key Event / Context: Senior Haryana cabinet minister Anil Vij was hospitalised following a sudden drop in his blood pressure.\n• Major Highlights & Figures: Medical bulletins confirmed that his condition is currently being monitored by a team of specialist doctors at the hospital.\n• Significance / Impact: Political leaders and well-wishers across party lines wished the veteran leader a speedy recovery.\n• Exam Point: Under Article 164 of the Constitution, ministers in states are appointed by the Governor on the advice of the Chief Minister.\n• Additional Facts:\n➤ Article 163 of the Constitution provides for a Council of Ministers with the Chief Minister at the head to aid and advise the Governor.\n➤ The total number of ministers, including the Chief Minister, in the Council of Ministers in a State shall not exceed 15% of the total strength of the Legislative Assembly under the 91st Amendment Act, 2003.\n• Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://csharyana.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: हरियाणा के वरिष्ठ कैबिनेट मंत्री अनिल विज को रक्तचाप (ब्लड प्रेशर) में अचानक गिरावट आने के बाद अस्पताल में भर्ती कराया गया।\n• प्रमुख तथ्य व आँकड़े: मेडिकल बुलेटिन ने पुष्टि की है कि अस्पताल में विशेषज्ञ डॉक्टरों की एक टीम द्वारा उनकी स्थिति की निगरानी की जा रही है।\n• महत्व व प्रभाव: विभिन्न राजनीतिक दलों के नेताओं और शुभचिंतकों ने दिग्गज नेता के शीघ्र स्वास्थ्य लाभ की कामना की।\n• परीक्षा बिंदु: संविधान के अनुच्छेद 164 के तहत राज्यों में मंत्रियों की नियुक्ति मुख्यमंत्री की सलाह पर राज्यपाल द्वारा की जाती है।\n• अतिरिक्त तथ्य:\n➤ संविधान का अनुच्छेद 163 राज्यपाल को सहायता और सलाह देने के लिए मुख्यमंत्री के नेतृत्व में मंत्रिपरिषद का प्रावधान करता है।\n➤ 91वें संशोधन अधिनियम, 2003 के तहत राज्य में मुख्यमंत्री सहित मंत्रिपरिषद में मंत्रियों की कुल संख्या विधानसभा की कुल ताकत के 15% से अधिक नहीं होगी।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://csharyana.gov.in/",
+      "lang_hi": "हरियाणा के मंत्री अनिल विज का स्वास्थ्य अपडेट",
+      "additional_facts": [
+        "Article 163 of the Constitution provides for a Council of Ministers with the Chief Minister at the head to aid and advise the Governor.",
+        "The total number of ministers, including the Chief Minister, in the Council of Ministers in a State shall not exceed 15% of the total strength of the Legislative Assembly under the 91st Amendment Act, 2003."
+      ],
+      "additional_facts_hi": [
+        "संविधान का अनुच्छेद 163 राज्यपाल को सहायता और सलाह देने के लिए मुख्यमंत्री के नेतृत्व में मंत्रिपरिषद का प्रावधान करता है।",
+        "91वें संशोधन अधिनियम, 2003 के तहत राज्य में मुख्यमंत्री सहित मंत्रिपरिषद में मंत्रियों की कुल संख्या विधानसभा की कुल ताकत के 15% से अधिक नहीं होगी।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/",
+        "https://csharyana.gov.in/"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "drdo.gov.in",
+        "csharyana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        },
+        {
+          "domain": "csharyana.gov.in",
+          "label": "www.csharyana.gov.in",
+          "url": "https://csharyana.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://csharyana.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://csharyana.gov.in/"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "Haryana",
+      "category": "International Relations",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Haryana Africa Bilateral Ties and Cooperation",
+      "title_hi": "हरियाणा-अफ्रीका द्विपक्षीय संबंध और सहयोग",
+      "details": "• Key Event / Context: Haryana Chief Minister Nayab Singh Saini stated that Haryana-Africa ties are deeply rooted in shared aspirations, mutual trust, and historic solidarity.\n• Major Highlights & Figures: Discussions focused on expanding cooperation in agriculture, education, skill development, and industrial manufacturing sectors.\n• Significance / Impact: Strengthening international partnerships opens new avenues for Haryana's diaspora, educational institutions, and exporting MSMEs.\n• Exam Point: India's diplomatic outreach to the African continent emphasizes South-South cooperation and capacity building through programmes like ITEC.\n• Additional Facts:\n➤ ITEC (Indian Technical and Economic Cooperation) programme was instituted in 1964 as a bilateral programme of assistance for skill development and capacity building.\n➤ South-South cooperation refers to the technical cooperation among developing countries in the Global South, sharing knowledge, skills, and successful initiatives.\n• Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: हरियाणा के मुख्यमंत्री नायब सिंह सैनी ने कहा कि हरियाणा-अफ्रीका के संबंध साझा आकांक्षाओं, आपसी विश्वास और ऐतिहासिक एकजुटता पर गहराई से आधारित हैं।\n• प्रमुख तथ्य व आँकड़े: चर्चा कृषि, शिक्षा, कौशल विकास और औद्योगिक विनिर्माण क्षेत्रों में सहयोग का विस्तार करने पर केंद्रित रही।\n• महत्व व प्रभाव: अंतरराष्ट्रीय साझेदारियों को मजबूत करने से हरियाणा के प्रवासियों, शैक्षणिक संस्थानों और निर्यातक सूक्ष्म, लघु एवं मध्यम उद्योगों (MSME) के लिए नए रास्ते खुलते हैं।\n• परीक्षा बिंदु: अफ्रीकी महाद्वीप के प्रति भारत की कूटनीतिक पहुंच दक्षिण-दक्षिण सहयोग और आईटीईसी (ITEC) जैसे कार्यक्रमों के माध्यम से क्षमता निर्माण पर जोर देती है।\n• अतिरिक्त तथ्य:\n➤ आईटीईसी (ITEC) कार्यक्रम को 1964 में कौशल विकास और क्षमता निर्माण के लिए सहायता के एक द्विपक्षीय कार्यक्रम के रूप में स्थापित किया गया था।\n➤ दक्षिण-दक्षिण सहयोग ग्लोबल साउथ में विकासशील देशों के बीच तकनीकी सहयोग को संदर्भित करता है, जो ज्ञान, कौशल और सफल पहलों को साझा करता है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
+      "lang_hi": "हरियाणा-अफ्रीका द्विपक्षीय संबंध और सहयोग",
+      "additional_facts": [
+        "ITEC (Indian Technical and Economic Cooperation) programme was instituted in 1964 as a bilateral programme of assistance for skill development and capacity building.",
+        "South-South cooperation refers to the technical cooperation among developing countries in the Global South, sharing knowledge, skills, and successful initiatives."
+      ],
+      "additional_facts_hi": [
+        "आईटीईसी (ITEC) कार्यक्रम को 1964 में कौशल विकास और क्षमता निर्माण के लिए सहायता के एक द्विपक्षीय कार्यक्रम के रूप में स्थापित किया गया था।",
+        "दक्षिण-दक्षिण सहयोग ग्लोबल साउथ में विकासशील देशों के बीच तकनीकी सहयोग को संदर्भित करता है, जो ज्ञान, कौशल और सफल पहलों को साझा करता है।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://prharyana.gov.in/",
+        "https://agriwelfare.gov.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "prharyana.gov.in",
+        "agriwelfare.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "prharyana.gov.in",
+          "label": "www.prharyana.gov.in",
+          "url": "https://prharyana.gov.in/"
+        },
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "Haryana",
+      "category": "Judiciary & Law",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Punjab and Haryana High Court Verdict on Gurmeet Ram Rahim Sentence",
+      "title_hi": "पंजाब एवं हरियाणा उच्च न्यायालय का गुरमीत राम रहीम की सजा पर निर्णय",
+      "details": "• Key Event / Context: The Punjab and Haryana High Court formally refused to suspend the sentence of Gurmeet Ram Rahim in an ongoing criminal rape case.\n• Major Highlights & Figures: The division bench reviewed the legal arguments presented by the defence counsel before delivering the restrictive order.\n• Significance / Impact: The judicial decision upholds the rigorous application of criminal law in high-profile criminal convictions.\n• Exam Point: High Courts under Article 226 of the Constitution possess writ jurisdiction, while appellate powers regarding criminal convictions are governed by the Code of Criminal Procedure (CrPC).\n• Additional Facts:\n➤ Under Article 226, High Courts can issue writs including habeas corpus, mandamus, prohibition, quo-warranto, and certiorari for the enforcement of fundamental rights and for any other purpose.\n➤ The Code of Criminal Procedure (CrPC), now largely replaced by the Bharatiya Nagarik Suraksha Sanhita (BNSS), governs the procedural aspects of criminal law in India.\n• Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://highcourtchd.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: पंजाब एवं हरियाणा उच्च न्यायालय ने एक चल रहे आपराधिक बलात्कार मामले में गुरमीत राम रहीम की सजा को निलंबित करने से औपचारिक रूप से इनकार कर दिया।\n• प्रमुख तथ्य व आँकड़े: खंडपीठ ने प्रतिबंधात्मक आदेश पारित करने से पहले बचाव पक्ष के वकीलों द्वारा प्रस्तुत कानूनी तर्कों की समीक्षा की।\n• महत्व व प्रभाव: यह न्यायिक निर्णय हाई-प्रोफाइल आपराधिक दोषसिद्धि के मामलों में आपराधिक कानून के कठोर अनुप्रयोग को बनाए रखता है।\n• परीक्षा बिंदु: संविधान के अनुच्छेद 226 के तहत उच्च न्यायालयों के पास रिट क्षेत्राधिकार होता है, जबकि आपराधिक दोषसिद्धि से संबंधित अपीलीय शक्तियां दंड प्रक्रिया संहिता (CrPC) द्वारा शासित होती हैं।\n• अतिरिक्त तथ्य:\n➤ अनुच्छेद 226 के तहत, उच्च न्यायालय मौलिक अधिकारों के प्रवर्तन के लिए और किसी अन्य उद्देश्य के लिए बंदी प्रत्यक्षीकरण, परमादेश, प्रतिषेध, अधिकारपृच्छा और उत्प्रेषण सहित रिट जारी कर सकते हैं।\n➤ दंड प्रक्रिया संहिता (CrPC), जिसे अब बड़े पैमाने पर भारतीय नागरिक सुरक्षा संहिता (BNSS) द्वारा प्रतिस्थापित किया गया है, भारत में आपराधिक कानून के प्रक्रियात्मक पहलुओं को नियंत्रित करती है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://highcourtchd.gov.in/",
+      "lang_hi": "पंजाब एवं हरियाणा उच्च न्यायालय का गुरमीत राम रहीम की सजा पर निर्णय",
+      "additional_facts": [
+        "Under Article 226, High Courts can issue writs including habeas corpus, mandamus, prohibition, quo-warranto, and certiorari for the enforcement of fundamental rights and for any other purpose.",
+        "The Code of Criminal Procedure (CrPC), now largely replaced by the Bharatiya Nagarik Suraksha Sanhita (BNSS), governs the procedural aspects of criminal law in India."
+      ],
+      "additional_facts_hi": [
+        "अनुच्छेद 226 के तहत, उच्च न्यायालय मौलिक अधिकारों के प्रवर्तन के लिए और किसी अन्य उद्देश्य के लिए बंदी प्रत्यक्षीकरण, परमादेश, प्रतिषेध, अधिकारपृच्छा और उत्प्रेषण सहित रिट जारी कर सकते हैं।",
+        "दंड प्रक्रिया संहिता (CrPC), जिसे अब बड़े पैमाने पर भारतीय नागरिक सुरक्षा संहिता (BNSS) द्वारा प्रतिस्थापित किया गया है, भारत में आपराधिक कानून के प्रक्रियात्मक पहलुओं को नियंत्रित करती है।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/",
+        "https://highcourtchd.gov.in/"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "drdo.gov.in",
+        "highcourtchd.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        },
+        {
+          "domain": "highcourtchd.gov.in",
+          "label": "www.highcourtchd.gov.in",
+          "url": "https://highcourtchd.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://highcourtchd.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://highcourtchd.gov.in/"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "Haryana",
+      "category": "Law & Enforcement",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Progress in Aashanand Murder Case Investigation",
+      "title_hi": "आशानंद हत्याकांड की जांच में प्रगति",
+      "details": "• Key Event / Context: Haryana Police arrested the 10th accused in connection with the high-profile Aashanand murder case and announced plans to seek police remand.\n• Major Highlights & Figures: Investigators have recovered crucial forensic evidence and are probing the deeper conspiracy involving absconding accomplices.\n• Significance / Impact: Swift legal action reinforces public confidence in state law enforcement and criminal justice delivery mechanisms.\n• Exam Point: Section 167 of the CrPC provides provisions regarding police custody and judicial remand during criminal investigations.\n• Additional Facts:\n➤ Section 167 of the CrPC mandates that police custody cannot exceed 15 days in total, while judicial remand can extend up to 60 or 90 days depending on the gravity of the offense.\n➤ Forensic evidence collected during criminal investigations is admissible in courts under the Indian Evidence Act, subject to proper chain of custody procedures.\n• Official Website: https://highcourtchd.gov.in/, https://www.haryana.gov.in, https://prharyana.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: हरियाणा पुलिस ने चर्चित आशानंद हत्याकांड के सिलसिले में 10वें आरोपी को गिरफ्तार किया और पुलिस रिमांड लेने की योजना की घोषणा की।\n• प्रमुख तथ्य व आँकड़े: जांचकर्ताओं ने महत्वपूर्ण फोरेंसिक साक्ष्य बरामद किए हैं और फरार सह-आरोपियों से जुड़ी गहरी साजिश की जांच कर रहे हैं।\n• महत्व व प्रभाव: त्वरित कानूनी कार्रवाई राज्य की कानून प्रवर्तन और आपराधिक न्याय वितरण प्रणाली में जनता के विश्वास को मजबूत करती है।\n• परीक्षा बिंदु: CrPC की धारा 167 आपराधिक जांच के दौरान पुलिस हिरासत और न्यायिक रिमांड से संबंधित प्रावधान प्रदान करती है।\n• अतिरिक्त तथ्य:\n➤ CrPC की धारा 167 यह अनिवार्य करती है कि पुलिस हिरासत कुल मिलाकर 15 दिनों से अधिक नहीं हो सकती है, जबकि अपराध की गंभीरता के आधार पर न्यायिक रिमांड 60 या 90 दिनों तक बढ़ सकती है।\n➤ आपराधिक जांच के दौरान एकत्र किए गए फोरेंसिक साक्ष्य उचित हिरासत श्रृंखला प्रक्रियाओं के अधीन भारतीय साक्ष्य अधिनियम के तहत अदालतों में स्वीकार्य हैं।\n• आधिकारिक वेबसाइट: https://highcourtchd.gov.in/, https://www.haryana.gov.in, https://prharyana.gov.in/",
+      "lang_hi": "आशानंद हत्याकांड की जांच में प्रगति",
+      "additional_facts": [
+        "Section 167 of the CrPC mandates that police custody cannot exceed 15 days in total, while judicial remand can extend up to 60 or 90 days depending on the gravity of the offense.",
+        "Forensic evidence collected during criminal investigations is admissible in courts under the Indian Evidence Act, subject to proper chain of custody procedures."
+      ],
+      "additional_facts_hi": [
+        "CrPC की धारा 167 यह अनिवार्य करती है कि पुलिस हिरासत कुल मिलाकर 15 दिनों से अधिक नहीं हो सकती है, जबकि अपराध की गंभीरता के आधार पर न्यायिक रिमांड 60 या 90 दिनों तक बढ़ सकती है।",
+        "आपराधिक जांच के दौरान एकत्र किए गए फोरेंसिक साक्ष्य उचित हिरासत श्रृंखला प्रक्रियाओं के अधीन भारतीय साक्ष्य अधिनियम के तहत अदालतों में स्वीकार्य हैं।"
+      ],
+      "official_source_url": "https://highcourtchd.gov.in/",
+      "official_source_domain": "highcourtchd.gov.in",
+      "official_source_urls": [
+        "https://highcourtchd.gov.in/",
+        "https://www.haryana.gov.in",
+        "https://prharyana.gov.in/"
+      ],
+      "official_source_domains": [
+        "highcourtchd.gov.in",
+        "haryana.gov.in",
+        "prharyana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "highcourtchd.gov.in",
+          "label": "www.highcourtchd.gov.in",
+          "url": "https://highcourtchd.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "prharyana.gov.in",
+          "label": "www.prharyana.gov.in",
+          "url": "https://prharyana.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://highcourtchd.gov.in/, https://www.haryana.gov.in, https://prharyana.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://highcourtchd.gov.in/, https://www.haryana.gov.in, https://prharyana.gov.in/"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "Haryana",
+      "category": "Law & Enforcement",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Balaji Telefilms Firing Case Haryana Police Probe",
+      "title_hi": "बालाजी टेलीफिल्म्स फायरिंग मामला और हरियाणा पुलिस जांच",
+      "details": "• Key Event / Context: Mumbai Police investigating the Balaji Telefilms firing incident successfully identified key suspects and dispatched specialized teams to Haryana.\n• Major Highlights & Figures: Inter-state criminal networks and actionable intelligence led police units towards hideouts located within the state.\n• Significance / Impact: Highlights the imperative need for seamless interstate police coordination to crack down on organized crime syndicates.\n• Exam Point: Inter-state police operations function under the cooperative framework of the Ministry of Home Affairs and state intelligence sharing grids.\n• Additional Facts:\n➤ Inter-state police coordination is crucial for tackling organized syndicates operating across state boundaries, often facilitated by the National Investigation Agency (NIA) and Inter-State Police Councils.\n➤ The Ministry of Home Affairs (MHA) coordinates internal security and facilitates intelligence sharing between state police forces via networks like the Crime and Criminal Tracking Network & Systems (CCTNS).\n• Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: बालाजी टेलीफिल्म्स फायरिंग की घटना की जांच कर रहे मुंबई पुलिस ने मुख्य संदिग्धों की पहचान कर ली है और हरियाणा विशेष टीमें भेजी हैं।\n• प्रमुख तथ्य व आँकड़े: अंतर-राज्यीय आपराधिक नेटवर्क और कार्रवाई योग्य खुफिया जानकारी ने पुलिस इकाइयों को राज्य के भीतर स्थित ठिकानों की ओर अग्रसर किया।\n• महत्व व प्रभाव: यह संगठित अपराध सिंडिकेट पर नकेल कसने के लिए निर्बाध अंतर-राज्यीय पुलिस समन्वय की अनिवार्यता को उजागर करता है।\n• परीक्षा बिंदु: अंतर-राज्यीय पुलिस अभियान गृह मंत्रालय के सहयोगात्मक ढांचे और राज्य खुफिया साझाकरण नेटवर्क के तहत कार्य करते हैं।\n• अतिरिक्त तथ्य:\n➤ राज्य की सीमाओं के पार काम करने वाले संगठित सिंडिकेट से निपटने के लिए अंतर-राज्यीय पुलिस समन्वय महत्वपूर्ण है, जिसे अक्सर राष्ट्रीय जांच एजेंसी (NIA) और अंतर-राज्यीय पुलिस परिषदों द्वारा सुगम बनाया जाता है।\n➤ गृह मंत्रालय (MHA) आंतरिक सुरक्षा का समन्वय करता है और क्राइम एंड क्रिमिनल ट्रैकिंग नेटवर्क एंड सिस्टम्स (CCTNS) जैसे नेटवर्क के माध्यम से राज्य पुलिस बलों के बीच खुफिया जानकारी साझा करने की सुविधा प्रदान करता है।\n• आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
+      "lang_hi": "बालाजी टेलीफिल्म्स फायरिंग मामला और हरियाणा पुलिस जांच",
+      "additional_facts": [
+        "Inter-state police coordination is crucial for tackling organized syndicates operating across state boundaries, often facilitated by the National Investigation Agency (NIA) and Inter-State Police Councils.",
+        "The Ministry of Home Affairs (MHA) coordinates internal security and facilitates intelligence sharing between state police forces via networks like the Crime and Criminal Tracking Network & Systems (CCTNS)."
+      ],
+      "additional_facts_hi": [
+        "राज्य की सीमाओं के पार काम करने वाले संगठित सिंडिकेट से निपटने के लिए अंतर-राज्यीय पुलिस समन्वय महत्वपूर्ण है, जिसे अक्सर राष्ट्रीय जांच एजेंसी (NIA) और अंतर-राज्यीय पुलिस परिषदों द्वारा सुगम बनाया जाता है।",
+        "गृह मंत्रालय (MHA) आंतरिक सुरक्षा का समन्वय करता है और क्राइम एंड क्रिमिनल ट्रैकिंग नेटवर्क एंड सिस्टम्स (CCTNS) जैसे नेटवर्क के माध्यम से राज्य पुलिस बलों के बीच खुफिया जानकारी साझा करने की सुविधा प्रदान करता है।"
+      ],
+      "official_source_url": "https://dbtindia.gov.in/",
+      "official_source_domain": "dbtindia.gov.in",
+      "official_source_urls": [
+        "https://dbtindia.gov.in/",
+        "https://www.meity.gov.in/",
+        "https://www.dst.gov.in/"
+      ],
+      "official_source_domains": [
+        "dbtindia.gov.in",
+        "meity.gov.in",
+        "dst.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "dbtindia.gov.in",
+          "label": "www.dbtindia.gov.in",
+          "url": "https://dbtindia.gov.in/"
+        },
+        {
+          "domain": "meity.gov.in",
+          "label": "www.meity.gov.in",
+          "url": "https://www.meity.gov.in/"
+        },
+        {
+          "domain": "dst.gov.in",
+          "label": "www.dst.gov.in",
+          "url": "https://www.dst.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "category": "Environment & Ecology",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Delhi NCR Clean Air Annual Action Plans 2027",
+      "title_hi": "दिल्ली-एनसीआर स्वच्छ वायु वार्षिक कार्य योजना 2027",
+      "details": "• Key Event / Context: Union Environment Minister Bhupender Yadav finalized the comprehensive 2027 Annual Action Plans for Delhi-NCR states to curb severe air pollution.\n• Major Highlights & Figures: The action framework targets stubble burning reduction, industrial emission control, vehicular pollution mitigation, and dust management.\n• Significance / Impact: A coordinated multi-state approach aims to drastically improve the Air Quality Index (AQI) across the National Capital Region during winter and summer seasons.\n• Exam Point: The Commission for Air Quality Management (CAQM) in NCR and Adjoining Areas statutory body was established under the CAQM Act 2021.\n• Additional Facts:\n➤ The Commission for Air Quality Management (CAQM) has jurisdiction over Delhi and adjoining areas in Haryana, Punjab, Rajasthan, and Uttar Pradesh.\n➤ The Air Quality Index (AQI) in India monitors eight major pollutants including PM2.5, PM10, Nitrogen Dioxide, Sulfur Dioxide, Carbon Monoxide, Ozone, Ammonia, and Lead.\n• Official Website: https://moef.gov.in/, https://www.haryana.gov.in, https://prharyana.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: केंद्रीय पर्यावरण मंत्री भूपेंद्र यादव ने गंभीर वायु प्रदूषण पर अंकुश लगाने के लिए दिल्ली-एनसीआर राज्यों के लिए व्यापक 2027 वार्षिक कार्य योजनाओं को अंतिम रूप दिया।\n• प्रमुख तथ्य व आँकड़े: कार्य रूपरेखा पराली जलाने में कमी, औद्योगिक उत्सर्जन नियंत्रण, vehicular प्रदूषण कम करने और धूल प्रबंधन को लक्षित करती है।\n• महत्व व प्रभाव: समन्वित बहु-राज्य दृष्टिकोण का उद्देश्य सर्दियों और गर्मियों के मौसम के दौरान राष्ट्रीय राजधानी क्षेत्र में वायु गुणवत्ता सूचकांक (AQI) में भारी सुधार करना है।\n• परीक्षा बिंदु: एनसीआर और आसपास के क्षेत्रों में वायु गुणवत्ता प्रबंधन आयोग (CAQM) एक वैधानिक निकाय है जिसे CAQM अधिनियम 2021 के तहत स्थापित किया गया था.\n• अतिरिक्त तथ्य:\n➤ वायु गुणवत्ता प्रबंधन आयोग (CAQM) का अधिकार क्षेत्र दिल्ली और हरियाणा, पंजाब, राजस्थान तथा उत्तर प्रदेश के आसपास के क्षेत्रों पर है।\n➤ भारत में वायु गुणवत्ता सूचकांक (AQI) PM2.5, PM10, नाइट्रोजन डाइऑक्साइड, सल्फर डाइऑक्साइड, कार्बन मोनोऑक्साइड, ओजोन, अमोनिया और सीसा सहित आठ प्रमुख प्रदूषकों की निगरानी करता है।\n• आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.haryana.gov.in, https://prharyana.gov.in/",
+      "lang_hi": "दिल्ली-एनसीआर स्वच्छ वायु वार्षिक कार्य योजना 2027",
+      "additional_facts": [
+        "The Commission for Air Quality Management (CAQM) has jurisdiction over Delhi and adjoining areas in Haryana, Punjab, Rajasthan, and Uttar Pradesh.",
+        "The Air Quality Index (AQI) in India monitors eight major pollutants including PM2.5, PM10, Nitrogen Dioxide, Sulfur Dioxide, Carbon Monoxide, Ozone, Ammonia, and Lead."
+      ],
+      "additional_facts_hi": [
+        "वायु गुणवत्ता प्रबंधन आयोग (CAQM) का अधिकार क्षेत्र दिल्ली और हरियाणा, पंजाब, राजस्थान तथा उत्तर प्रदेश के आसपास के क्षेत्रों पर है।",
+        "भारत में वायु गुणवत्ता सूचकांक (AQI) PM2.5, PM10, नाइट्रोजन डाइऑक्साइड, सल्फर डाइऑक्साइड, कार्बन मोनोऑक्साइड, ओजोन, अमोनिया और सीसा सहित आठ प्रमुख प्रदूषकों की निगरानी करता है।"
+      ],
+      "official_source_url": "https://moef.gov.in/",
+      "official_source_domain": "moef.gov.in",
+      "official_source_urls": [
+        "https://moef.gov.in/",
+        "https://www.haryana.gov.in",
+        "https://prharyana.gov.in/"
+      ],
+      "official_source_domains": [
+        "moef.gov.in",
+        "haryana.gov.in",
+        "prharyana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "prharyana.gov.in",
+          "label": "www.prharyana.gov.in",
+          "url": "https://prharyana.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://moef.gov.in/, https://www.haryana.gov.in, https://prharyana.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.haryana.gov.in, https://prharyana.gov.in/"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "category": "Indian Polity & Constitution",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Supreme Court PIL Challenging 107th Constitutional Amendment",
+      "title_hi": "107वें संविधान संशोधन को चुनौती देने वाली सुप्रीम कोर्ट की जनहित याचिका",
+      "details": "• Key Event / Context: A Public Interest Litigation (PIL) was filed in the Supreme Court challenging the 107th Constitutional Amendment, alleging encouragement of defections and coercion of MPs.\n• Major Highlights & Figures: The petitioner argued that legislative anomalies in constitutional amendments undermine foundational democratic principles and anti-defection safeguards.\n• Significance / Impact: The case brings renewed judicial scrutiny to parliamentary amendment procedures and political integrity frameworks in India.\n• Exam Point: Article 368 of the Constitution governs the Parliament's constituent power to amend the Constitution, requiring special majorities in certain categories.\n• Additional Facts:\n➤ Article 368 outlines two types of majorities for constitutional amendment: a special majority of Parliament, and a special majority with ratification by at least half of the state legislatures.\n➤ The Tenth Schedule of the Constitution contains provisions regarding disqualification on the ground of defection, commonly known as the Anti-Defection Law.\n• Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://main.sci.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: सुप्रीम कोर्ट में एक जनहित याचिका (PIL) दायर की गई जिसमें 107वें संविधान संशोधन को चुनौती दी गई, जिसमें दलबदल को बढ़ावा देने और सांसदों पर दबाव डालने का आरोप लगाया गया।\n• प्रमुख तथ्य व आँकड़े: याचिकाकर्ता ने तर्क दिया कि संवैधानिक संशोधनों में विधायी विसंगतियां बुनियादी लोकतांत्रिक सिद्धांतों और दलबदल विरोधी सुरक्षा उपायों को कमजोर करती हैं।\n• महत्व व प्रभाव: यह मामला भारत में संसदीय संशोधन प्रक्रियाओं और राजनीतिक अखंडता के ढांचे पर नए सिरे से न्यायिक जांच लाता है।\n• परीक्षा बिंदु: संविधान का अनुच्छेद 368 संविधान में संशोधन करने की संसद की घटक शक्ति को नियंत्रित करता है, जिसके लिए कुछ श्रेणियों में विशेष बहुमत की आवश्यकता होती है।\n• अतिरिक्त तथ्य:\n➤ अनुच्छेद 368 संवैधानिक संशोधन के लिए दो प्रकार के बहुमत की रूपरेखा तैयार करता है: संसद का विशेष बहुमत, और कम से कम आधे राज्य विधानमंडलों के अनुसमर्थन के साथ विशेष बहुमत।\n➤ संविधान की दसवीं अनुसूची में दलबदल के आधार पर अयोग्यता से संबंधित प्रावधान हैं, जिन्हें आमतौर पर दलबदल विरोधी कानून के रूप में जाना जाता है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://main.sci.gov.in/",
+      "lang_hi": "107वें संविधान संशोधन को चुनौती देने वाली सुप्रीम कोर्ट की जनहित याचिका",
+      "additional_facts": [
+        "Article 368 outlines two types of majorities for constitutional amendment: a special majority of Parliament, and a special majority with ratification by at least half of the state legislatures.",
+        "The Tenth Schedule of the Constitution contains provisions regarding disqualification on the ground of defection, commonly known as the Anti-Defection Law."
+      ],
+      "additional_facts_hi": [
+        "अनुच्छेद 368 संवैधानिक संशोधन के लिए दो प्रकार के बहुमत की रूपरेखा तैयार करता है: संसद का विशेष बहुमत, और कम से कम आधे राज्य विधानमंडलों के अनुसमर्थन के साथ विशेष बहुमत।",
+        "संविधान की दसवीं अनुसूची में दलबदल के आधार पर अयोग्यता से संबंधित प्रावधान हैं, जिन्हें आमतौर पर दलबदल विरोधी कानून के रूप में जाना जाता है।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/",
+        "https://main.sci.gov.in/"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "drdo.gov.in",
+        "main.sci.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        },
+        {
+          "domain": "main.sci.gov.in",
+          "label": "www.main.sci.gov.in",
+          "url": "https://main.sci.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://main.sci.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://main.sci.gov.in/"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "category": "Indian Polity & Governance",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Delimitation and Womens Reservation Impact on Electoral System",
+      "title_hi": "डिलिमिटेड और महिला आरक्षण का चुनावी प्रणाली पर प्रभाव",
+      "details": "• Key Event / Context: DD News analyzed the profound structural implications of upcoming delimitation exercises and the Women's Reservation Act on India's electoral landscape.\n• Major Highlights & Figures: The implementation aims to reserve one-third of seats in the Lok Sabha and State Legislative Assemblies for women following the next census and delimitation.\n• Significance / Impact: Reshapes political representation, constituency boundaries, and gender empowerment in grassroots and national legislative bodies.\n• Exam Point: The 106th Constitutional Amendment Act (Nari Shakti Vandan Adhiniyam) enacted in 2023 provides for women's reservation in legislatures.\n• Additional Facts:\n➤ The 106th Constitutional Amendment Act mandates that one-third of the total number of seats reserved for Scheduled Castes and Scheduled Tribes shall also be reserved for women.\n➤ Article 82 of the Constitution provides for the readjustment of seat allocation in the Lok Sabha and state assembly constituencies after each census through a delimitation commission.\n• Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.education.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: डीडी न्यूज ने आगामी परिसीमन अभ्यास और महिला आरक्षण अधिनियम के भारत के चुनावी परिदृश्य पर पड़ने वाले गहरे संरचनात्मक प्रभावों का विश्लेषण किया।\n• प्रमुख तथ्य व आँकड़े: इस कार्यान्वयन का उद्देश्य अगली जनगणना और परिसीमन के बाद लोकसभा और राज्य विधानसभाओं में एक तिहाई सीटें महिलाओं के लिए आरक्षित करना है।\n• महत्व व प्रभाव: यह जमीनी स्तर और राष्ट्रीय विधायी निकायों में राजनीतिक प्रतिनिधित्व, निर्वाचन क्षेत्र की सीमाओं और लैंगिक सशक्तिकरण को नया आकार देता है।\n• परीक्षा बिंदु: 2023 में अधिनियमित 106वां संविधान संशोधन अधिनियम (नारी शक्ति वंदन अधिनियम) विधानसभाओं में महिलाओं के आरक्षण का प्रावधान करता है।\n• अतिरिक्त तथ्य:\n➤ 106वें संविधान संशोधन अधिनियम के अनुसार अनुसूचित जातियों और अनुसूचित जनजातियों के लिए आरक्षित कुल सीटों में से एक तिहाई सीटें महिलाओं के लिए भी आरक्षित होंगी।\n➤ संविधान का अनुच्छेद 82 परिसीमन आयोग के माध्यम से प्रत्येक जनगणना के बाद लोकसभा और राज्य विधानसभा क्षेत्रों में सीट आवंटन के पुनर्गठन का प्रावधान करता है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.education.gov.in/",
+      "lang_hi": "डिलिमिटेड और महिला आरक्षण का चुनावी प्रणाली पर प्रभाव",
+      "additional_facts": [
+        "The 106th Constitutional Amendment Act mandates that one-third of the total number of seats reserved for Scheduled Castes and Scheduled Tribes shall also be reserved for women.",
+        "Article 82 of the Constitution provides for the readjustment of seat allocation in the Lok Sabha and state assembly constituencies after each census through a delimitation commission."
+      ],
+      "additional_facts_hi": [
+        "106वें संविधान संशोधन अधिनियम के अनुसार अनुसूचित जातियों और अनुसूचित जनजातियों के लिए आरक्षित कुल सीटों में से एक तिहाई सीटें महिलाओं के लिए भी आरक्षित होंगी।",
+        "संविधान का अनुच्छेद 82 परिसीमन आयोग के माध्यम से प्रत्येक जनगणना के बाद लोकसभा और राज्य विधानसभा क्षेत्रों में सीट आवंटन के पुनर्गठन का प्रावधान करता है।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/",
+        "https://www.education.gov.in/"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "drdo.gov.in",
+        "education.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.education.gov.in/"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "category": "Indian Polity & Constitution",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Supreme Court Plea on Socialist and Secular Preamble Terms",
+      "title_hi": "प्रस्तावना में समाजवादी और पंथनिरपेक्ष शब्दों पर सुप्रीम कोर्ट की याचिका खारिज",
+      "details": "• Key Event / Context: The Supreme Court dismissed a fresh PIL challenging the historical insertion of the terms 'Socialist' and 'Secular' into the Preamble of the Indian Constitution.\n• Major Highlights & Figures: The apex court upheld the validity of the 42nd Constitutional Amendment of 1976, reiterating settled constitutional jurisprudence.\n• Significance / Impact: Reaffirms the core foundational ethos and inclusive character of the Indian Republic as originally envisioned by the framers and modified constitutionally.\n• Exam Point: The Preamble was amended only once in history by the 42nd Constitution Amendment Act, 1976, adding 'Socialist', 'Secular', and 'Integrity'.\n• Additional Facts:\n➤ The 42nd Constitutional Amendment Act of 1976 is often referred to as a 'Mini-Constitution' due to the large number of amendments it brought to various parts of the text.\n➤ In the landmark Kesavananda Bharati case (1973), the Supreme Court held that the Preamble is an integral part of the Constitution and can be amended under Article 368, provided the basic structure is not violated.\n• Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://main.sci.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: सुप्रीम कोर्ट ने भारतीय संविधान की प्रस्तावना में 'समाजवादी' और 'पंथनिरपेक्ष' (Secular) शब्दों को ऐतिहासिक रूप से शामिल करने को चुनौती देने वाली एक नई जनहित याचिका को खारिज कर दिया।\n• प्रमुख तथ्य व आँकड़े: शीर्ष अदालत ने 1976 के 42वें संविधान संशोधन की वैधता को बरकरार रखा और स्थापित संवैधानिक न्यायशास्त्र को दोहराया।\n• महत्व व प्रभाव: यह निर्माताओं द्वारा मूल रूप से परिकल्पित और संवैधानिक रूप से संशोधित भारतीय गणराज्य के मूल संस्थागत लोकाचार और समावेशी चरित्र की पुष्टि करता है।\n• परीक्षा बिंदु: इतिहास में प्रस्तावना में केवल एक बार 42वें संविधान संशोधन अधिनियम, 1976 द्वारा संशोधन किया गया था, जिसमें 'समाजवादी', 'पंथनिरपेक्ष' और 'अखंडता' जोड़े गए थे।\n• अतिरिक्त तथ्य:\n➤ 1976 के 42वें संविधान संशोधन अधिनियम को पाठ के विभिन्न हिस्सों में किए गए बड़ी संख्या में संशोधनों के कारण अक्सर 'लघु-संविधान' कहा जाता है।\n➤ ऐतिहासिक केशवानंद भारती मामले (1973) में, सुप्रीम कोर्ट ने माना कि प्रस्तावना संविधान का एक अभिन्न अंग है और अनुच्छेद 368 के तहत इसमें संशोधन किया जा सकता है, बशर्ते बुनियादी ढांचा का उल्लंघन न हो।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://main.sci.gov.in/",
+      "lang_hi": "प्रस्तावना में समाजवादी और पंथनिरपेक्ष शब्दों पर सुप्रीम कोर्ट की याचिका खारिज",
+      "additional_facts": [
+        "The 42nd Constitutional Amendment Act of 1976 is often referred to as a 'Mini-Constitution' due to the large number of amendments it brought to various parts of the text.",
+        "In the landmark Kesavananda Bharati case (1973), the Supreme Court held that the Preamble is an integral part of the Constitution and can be amended under Article 368, provided the basic structure is not violated."
+      ],
+      "additional_facts_hi": [
+        "1976 के 42वें संविधान संशोधन अधिनियम को पाठ के विभिन्न हिस्सों में किए गए बड़ी संख्या में संशोधनों के कारण अक्सर 'लघु-संविधान' कहा जाता है।",
+        "ऐतिहासिक केशवानंद भारती मामले (1973) में, सुप्रीम कोर्ट ने माना कि प्रस्तावना संविधान का एक अभिन्न अंग है और अनुच्छेद 368 के तहत इसमें संशोधन किया जा सकता है, बशर्ते बुनियादी ढांचा का उल्लंघन न हो।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/",
+        "https://main.sci.gov.in/"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "drdo.gov.in",
+        "main.sci.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        },
+        {
+          "domain": "main.sci.gov.in",
+          "label": "www.main.sci.gov.in",
+          "url": "https://main.sci.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://main.sci.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://main.sci.gov.in/"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "category": "Governance & Social Justice",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Karnataka Government Action on Caste Survey Report",
+      "title_hi": "जाति सर्वेक्षण रिपोर्ट पर कर्नाटक सरकार की कार्रवाई",
+      "details": "• Key Event / Context: Senior leader Siddaramaiah urged the Karnataka government to act promptly on the findings of the caste survey report, noting no High Court stay exists on publication.\n• Major Highlights & Figures: The socio-economic and educational survey seeks to provide empirical data for targeted welfare policies and affirmative action.\n• Significance / Impact: Empowers state policy formulation with comprehensive demographic statistics for equitable resource allocation.\n• Exam Point: Article 340 of the Constitution empowers the President to appoint a commission to investigate conditions of socially and educationally backward classes.\n• Additional Facts:\n➤ Article 340 enables the formation of Backward Classes Commissions, historically leading to landmark bodies like the Kalelkar Commission and the Mandal Commission.\n➤ Empirical data from socio-economic and caste censuses help governments design targeted welfare schemes, scholarship programs, and reservation frameworks in compliance with judicial ceilings.\n• Official Website: https://main.sci.gov.in/, https://www.education.gov.in/, https://www.rbi.org.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: वरिष्ठ नेता सिद्धारमैया ने कर्नाटक सरकार से जाति सर्वेक्षण रिपोर्ट के निष्कर्षों पर तुरंत कार्रवाई करने का आग्रह किया, यह देखते हुए कि प्रकाशन पर कोई उच्च न्यायालय का स्थगन नहीं है।\n• प्रमुख तथ्य व आँकड़े: सामाजिक-आर्थिक और शैक्षणिक सर्वेक्षण का उद्देश्य लक्षित कल्याणकारी नीतियों और सकारात्मक कार्रवाई के लिए अनुभवजन्य डेटा प्रदान करना है।\n• महत्व व प्रभाव: यह न्यायसंगत संसाधन आवंटन के लिए व्यापक जनसांख्यिकी आंकड़ों के साथ राज्य नीति निर्माण को सशक्त बनाता है।\n• परीक्षा बिंदु: संविधान का अनुच्छेद 340 राष्ट्रपति को सामाजिक और शैक्षणिक रूप से पिछड़े वर्गों की स्थितियों की जांच के लिए आयोग नियुक्त करने का अधिकार देता है।\n• अतिरिक्त तथ्य:\n➤ अनुच्छेद 340 पिछड़े वर्ग आयोगों के गठन को सक्षम बनाता है, जिससे ऐतिहासिक रूप से कालेलकर आयोग और मंडल आयोग जैसे महत्वपूर्ण निकाय बने।\n➤ सामाजिक-आर्थिक और जाति जनगणना से प्राप्त अनुभवजन्य आंकड़े सरकारों को न्यायिक सीमाओं के अनुपालन में लक्षित कल्याणकारी योजनाओं, छात्रवृत्ति कार्यक्रमों और आरक्षण ढांचों को डिजाइन करने में मदद करते हैं।\n• आधिकारिक वेबसाइट: https://main.sci.gov.in/, https://www.education.gov.in/, https://www.rbi.org.in/",
+      "lang_hi": "जाति सर्वेक्षण रिपोर्ट पर कर्नाटक सरकार की कार्रवाई",
+      "additional_facts": [
+        "Article 340 enables the formation of Backward Classes Commissions, historically leading to landmark bodies like the Kalelkar Commission and the Mandal Commission.",
+        "Empirical data from socio-economic and caste censuses help governments design targeted welfare schemes, scholarship programs, and reservation frameworks in compliance with judicial ceilings."
+      ],
+      "additional_facts_hi": [
+        "अनुच्छेद 340 पिछड़े वर्ग आयोगों के गठन को सक्षम बनाता है, जिससे ऐतिहासिक रूप से कालेलकर आयोग और मंडल आयोग जैसे महत्वपूर्ण निकाय बने।",
+        "सामाजिक-आर्थिक और जाति जनगणना से प्राप्त अनुभवजन्य आंकड़े सरकारों को न्यायिक सीमाओं के अनुपालन में लक्षित कल्याणकारी योजनाओं, छात्रवृत्ति कार्यक्रमों और आरक्षण ढांचों को डिजाइन करने में मदद करते हैं।"
+      ],
+      "official_source_url": "https://main.sci.gov.in/",
+      "official_source_domain": "main.sci.gov.in",
+      "official_source_urls": [
+        "https://main.sci.gov.in/",
+        "https://www.education.gov.in/",
+        "https://www.rbi.org.in/"
+      ],
+      "official_source_domains": [
+        "main.sci.gov.in",
+        "education.gov.in",
+        "rbi.org.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "main.sci.gov.in",
+          "label": "www.main.sci.gov.in",
+          "url": "https://main.sci.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://main.sci.gov.in/, https://www.education.gov.in/, https://www.rbi.org.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://main.sci.gov.in/, https://www.education.gov.in/, https://www.rbi.org.in/"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "category": "Economy & Industry",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Auto Component Industry H1 Exports Growth",
+      "title_hi": "ऑटो घटक उद्योग के H1 निर्यात में वृद्धि",
+      "details": "• Key Event / Context: India's auto component manufacturing industry registered a robust 4.6% increase in exports during the first half (H1) of the fiscal year, reaching $12.7 billion.\n• Major Highlights & Figures: Global demand for quality precision engineering components, electric vehicle parts, and aftermarket spares propelled this upward trajectory.\n• Significance / Impact: Boosts India's position as a reliable global manufacturing hub under the Atmanirbhar Bharat and Make in India initiatives.\n• Exam Point: Automotive Mission Plan (AMP) and the Production Linked Incentive (PLI) scheme for Auto and Auto Components drive manufacturing excellence in this sector.\n• Additional Facts:\n➤ The Production Linked Incentive (PLI) scheme for the Auto and Auto Components sector aims to boost domestic manufacturing of advanced automotive technology (AAT) products.\n➤ India's auto component sector supplies critical parts to global original equipment manufacturers (OEMs), cementing its reputation for precision engineering and quality.\n• Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.commerce.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: भारत के ऑटो घटक विनिर्माण उद्योग ने वित्त वर्ष की पहली छमाही (H1) के दौरान निर्यात में 4.6% की मजबूत वृद्धि दर्ज की, जो 12.7 अरब डॉलर तक पहुंच गई।\n• प्रमुख तथ्य व आँकड़े: गुणवत्तापूर्ण परिशुद्धता इंजीनियरिंग घटकों, इलेक्ट्रिक वाहन भागों और आफ्टरमार्केट स्पेयर पार्ट्स की वैश्विक मांग ने इस ऊपर की ओर प्रक्षेपवक्र को गति दी।\n• महत्व व प्रभाव: यह आत्मनिर्भर भारत और मेक इन इंडिया पहलों के तहत एक विश्वसनीय वैश्विक विनिर्माण केंद्र के रूप में भारत की स्थिति को बढ़ावा देता है।\n• परीक्षा बिंदु: ऑटो और ऑटो घटकों के लिए ऑटोमोटिव मिशन योजना (AMP) और उत्पादन से जुड़ी प्रोत्साहन (PLI) योजना इस क्षेत्र में विनिर्माण उत्कृष्टता को बढ़ावा देती है।\n• अतिरिक्त तथ्य:\n➤ ऑटो और ऑटो घटकों के लिए उत्पादन से जुड़ी प्रोत्साहन (PLI) योजना का उद्देश्य उन्नत ऑटोमोटिव प्रौद्योगिकी (AAT) उत्पादों के घरेलू विनिर्माण को बढ़ावा देना है।\n➤ भारत का ऑटो घटक क्षेत्र वैश्विक मूल उपकरण निर्माताओं (OEMs) को महत्वपूर्ण हिस्से की आपूर्ति करता है, जिससे परिशुद्धता इंजीनियरिंग और गुणवत्ता के लिए इसकी प्रतिष्ठा मजबूत होती है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.commerce.gov.in/",
+      "lang_hi": "ऑटो घटक उद्योग के H1 निर्यात में वृद्धि",
+      "additional_facts": [
+        "The Production Linked Incentive (PLI) scheme for the Auto and Auto Components sector aims to boost domestic manufacturing of advanced automotive technology (AAT) products.",
+        "India's auto component sector supplies critical parts to global original equipment manufacturers (OEMs), cementing its reputation for precision engineering and quality."
+      ],
+      "additional_facts_hi": [
+        "ऑटो और ऑटो घटकों के लिए उत्पादन से जुड़ी प्रोत्साहन (PLI) योजना का उद्देश्य उन्नत ऑटोमोटिव प्रौद्योगिकी (AAT) उत्पादों के घरेलू विनिर्माण को बढ़ावा देना है।",
+        "भारत का ऑटो घटक क्षेत्र वैश्विक मूल उपकरण निर्माताओं (OEMs) को महत्वपूर्ण हिस्से की आपूर्ति करता है, जिससे परिशुद्धता इंजीनियरिंग और गुणवत्ता के लिए इसकी प्रतिष्ठा मजबूत होती है।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/",
+        "https://www.commerce.gov.in/"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "drdo.gov.in",
+        "commerce.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        },
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": false,
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.commerce.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.commerce.gov.in/"
     },
     {
       "date": "15 Dec 2026",
@@ -6225,6 +6969,112 @@
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.haryana.gov.in, https://www.mod.gov.in/, https://www.drdo.gov.in/"
     },
     {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "category": "Science & Technology",
+      "source_badge": "LONG_FORM",
+      "is_long_form": true,
+      "title": "Development and Commercialisation of Indigenous 32-Slice CT Scanner",
+      "title_hi": "स्वदेशी 32-स्लाइस सीटी स्कैनर का विकास और व्यावसायीकरण",
+      "details": "• Background & Context: The Technology Development Board (TDB) under the Department of Science and Technology (DST) has extended financial support to Panacea Medical Technologies Pvt. Ltd. for the development and commercialization of an indigenous 32-slice Computed Tomography (CT) scanner, marking a significant step toward 'Atmanirbhar Bharat' in medical diagnostics.\n• Key Provisions, Figures & Breakdown by Aspect: The project aims to reduce the high import dependency for medical imaging equipment. The 32-slice scanner is designed to provide high-resolution imaging at a significantly lower cost compared to imported counterparts, making advanced diagnostics accessible to Tier-2 and Tier-3 cities.\n• Institutional, Policy, Legal & Constitutional Linkages: This initiative aligns with the National Health Policy 2017 and the 'Make in India' initiative, leveraging the TDB Act, 1995, which mandates the promotion of indigenous technology and commercial application of research.\n• Regional, Economic & Sectoral Impact: By localizing the manufacturing of high-end medical devices, India expects to save substantial foreign exchange reserves and create a robust ecosystem for medical electronics, fostering job creation in the high-tech manufacturing sector.\n• Additional Points: The 32-slice configuration is a critical mid-range diagnostic tool used for routine scans, trauma assessment, and cardiac imaging, bridging the gap between basic scanners and high-end 128-slice machines.\n• Exam Perspective: Crucial for UPSC Prelims (Science & Tech/Health) and Mains (GS-III: Indigenization of Technology). Focus on TDB's role in bridging the 'lab-to-market' gap and the impact of medical device localization on public health infrastructure.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.dst.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
+      "details_hi": "• पृष्ठभूमि एवं संदर्भ: विज्ञान और प्रौद्योगिकी विभाग (DST) के तहत प्रौद्योगिकी विकास बोर्ड (TDB) ने 'आत्मनिर्भर भारत' की दिशा में एक महत्वपूर्ण कदम उठाते हुए पैनेसिया मेडिकल टेक्नोलॉजीज प्राइवेट लिमिटेड को स्वदेशी 32-स्लाइस सीटी स्कैनर के विकास और व्यावसायीकरण के लिए वित्तीय सहायता प्रदान की है।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: इस परियोजना का उद्देश्य चिकित्सा इमेजिंग उपकरणों के लिए आयात निर्भरता को कम करना है। 32-स्लाइस स्कैनर को आयातित मशीनों की तुलना में काफी कम लागत पर उच्च-रिज़ॉल्यूशन इमेजिंग प्रदान करने के लिए डिज़ाइन किया गया है, जिससे टियर-2 और टियर-3 शहरों में उन्नत निदान सुलभ हो सकेगा।\n• संस्थागत, नीतिगत, कानूनी एवं संवैधानिक आयाम: यह पहल राष्ट्रीय स्वास्थ्य नीति 2017 और 'मेक इन इंडिया' के अनुरूप है, जो TDB अधिनियम, 1995 का उपयोग करती है, जिसका उद्देश्य स्वदेशी तकनीक को बढ़ावा देना और अनुसंधान के व्यावसायिक अनुप्रयोग को सुगम बनाना है।\n• क्षेत्रीय, आर्थिक एवं क्षेत्रवार प्रभाव: उच्च-स्तरीय चिकित्सा उपकरणों के निर्माण के स्थानीयकरण से भारत को विदेशी मुद्रा भंडार बचाने और चिकित्सा इलेक्ट्रॉनिक्स के लिए एक मजबूत पारिस्थितिकी तंत्र बनाने की उम्मीद है, जिससे उच्च-तकनीकी विनिर्माण क्षेत्र में रोजगार सृजन होगा।\n• अतिरिक्त बिंदु: 32-स्लाइस कॉन्फ़िगरेशन एक महत्वपूर्ण मध्यम-श्रेणी का नैदानिक उपकरण है जिसका उपयोग नियमित स्कैन, आघात मूल्यांकन और कार्डियक इमेजिंग के लिए किया जाता है।\n• परीक्षा दृष्टिकोण: UPSC प्रारंभिक (विज्ञान एवं तकनीक/स्वास्थ्य) और मुख्य परीक्षा (GS-III: तकनीक का स्वदेशीकरण) के लिए महत्वपूर्ण। TDB की 'लैब-टू-मार्केट' भूमिका और सार्वजनिक स्वास्थ्य बुनियादी ढांचे पर चिकित्सा उपकरण स्थानीयकरण के प्रभाव पर ध्यान दें।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.dst.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
+      "lang_hi": "स्वदेशी 32-स्लाइस सीटी स्कैनर का विकास और व्यावसायीकरण",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.dst.gov.in/",
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "dst.gov.in",
+        "mod.gov.in",
+        "drdo.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "dst.gov.in",
+          "label": "www.dst.gov.in",
+          "url": "https://www.dst.gov.in/"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "requires_official_source": false,
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.dst.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.dst.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "category": "Economy & Policy",
+      "source_badge": "LONG_FORM",
+      "is_long_form": true,
+      "title": "Decade of Insolvency and Bankruptcy Code Implementation",
+      "title_hi": "दिवाला और शोधन अक्षमता संहिता (IBC) कार्यान्वयन का एक दशक",
+      "details": "• Background & Context: The Ministry of Corporate Affairs (MCA) marked the 10th anniversary of the Insolvency and Bankruptcy Code (IBC), 2016, in Mumbai, reflecting on a decade of transformative changes in India's corporate insolvency resolution landscape.\n• Key Provisions, Figures & Breakdown by Aspect: The IBC was enacted to consolidate and amend laws relating to reorganization and insolvency resolution of corporate persons, partnership firms, and individuals in a time-bound manner to maximize the value of assets.\n• Institutional, Policy, Legal & Constitutional Linkages: The code established the Insolvency and Bankruptcy Board of India (IBBI) as the regulator. It fundamentally shifted the power dynamic from 'Debtor-in-possession' to 'Creditor-in-control', significantly improving India's 'Ease of Doing Business' rankings.\n• Regional, Economic & Sectoral Impact: The IBC has been instrumental in cleaning up bank balance sheets by addressing Non-Performing Assets (NPAs) and fostering a culture of financial discipline among corporate borrowers, thereby strengthening the banking sector's stability.\n• Additional Points: Over the last decade, the code has undergone several amendments to address operational challenges, including the introduction of the Pre-packaged Insolvency Resolution Process (PIRP) for MSMEs.\n• Exam Perspective: Essential for UPSC GS-III (Economy/Banking/Corporate Law). Focus on the shift in creditor rights, the role of NCLT (National Company Law Tribunal), and the impact on NPA reduction in the Indian banking system.\n• Official Website: https://www.mca.gov.in/, https://ibbi.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
+      "details_hi": "• पृष्ठभूमि एवं संदर्भ: कॉर्पोरेट मामलों के मंत्रालय (MCA) ने मुंबई में दिवाला और शोधन अक्षमता संहिता (IBC), 2016 के 10 वर्ष पूरे होने का जश्न मनाया, जो भारत के कॉर्पोरेट दिवाला समाधान परिदृश्य में परिवर्तनकारी बदलावों का प्रतीक है।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: IBC को कॉर्पोरेट व्यक्तियों, साझेदारी फर्मों और व्यक्तियों के पुनर्गठन और दिवाला समाधान से संबंधित कानूनों को समेकित और संशोधित करने के लिए अधिनियमित किया गया था, ताकि परिसंपत्तियों के मूल्य को अधिकतम करने के लिए समयबद्ध तरीके से समाधान किया जा सके।\n• संस्थागत, नीतिगत, कानूनी एवं संवैधानिक आयाम: इस संहिता ने भारतीय दिवाला और शोधन अक्षमता बोर्ड (IBBI) को नियामक के रूप में स्थापित किया। इसने शक्ति के संतुलन को 'ऋणी के नियंत्रण' से 'लेनदार के नियंत्रण' में स्थानांतरित कर दिया, जिससे भारत की 'ईज ऑफ डूइंग बिजनेस' रैंकिंग में सुधार हुआ।\n• क्षेत्रीय, आर्थिक एवं क्षेत्रवार प्रभाव: IBC ने गैर-निष्पादित परिसंपत्तियों (NPA) को संबोधित करके बैंक बैलेंस शीट को साफ करने और कॉर्पोरेट उधारकर्ताओं के बीच वित्तीय अनुशासन की संस्कृति को बढ़ावा देने में महत्वपूर्ण भूमिका निभाई है, जिससे बैंकिंग क्षेत्र की स्थिरता मजबूत हुई है।\n• अतिरिक्त बिंदु: पिछले एक दशक में, संहिता में परिचालन संबंधी चुनौतियों का समाधान करने के लिए कई संशोधन किए गए हैं, जिसमें MSMEs के लिए प्री-पैकेज्ड इंसॉल्वेंसी रेजोल्यूशन प्रोसेस (PIRP) की शुरुआत शामिल है।\n• परीक्षा दृष्टिकोण: UPSC GS-III (अर्थव्यवस्था/बैंकिंग/कॉर्पोरेट कानून) के लिए आवश्यक। लेनदार अधिकारों में बदलाव, NCLT (राष्ट्रीय कंपनी कानून न्यायाधिकरण) की भूमिका और भारतीय बैंकिंग प्रणाली में NPA कमी पर प्रभाव पर ध्यान दें।\n• आधिकारिक वेबसाइट: https://www.mca.gov.in/, https://ibbi.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
+      "lang_hi": "दिवाला और शोधन अक्षमता संहिता (IBC) कार्यान्वयन का एक दशक",
+      "official_source_url": "https://www.mca.gov.in/",
+      "official_source_domain": "mca.gov.in",
+      "official_source_urls": [
+        "https://www.mca.gov.in/",
+        "https://ibbi.gov.in/",
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/"
+      ],
+      "official_source_domains": [
+        "mca.gov.in",
+        "ibbi.gov.in",
+        "mod.gov.in",
+        "drdo.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mca.gov.in",
+          "label": "www.mca.gov.in",
+          "url": "https://www.mca.gov.in/"
+        },
+        {
+          "domain": "ibbi.gov.in",
+          "label": "www.ibbi.gov.in",
+          "url": "https://ibbi.gov.in/"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://www.mca.gov.in/, https://ibbi.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mca.gov.in/, https://ibbi.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/"
+    },
+    {
       "date": "15 Dec 2026",
       "region": "Haryana",
       "category": "Polity & Governance",
@@ -8069,6 +8919,230 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "category": "Science & Technology",
+      "source_badge": "PIB",
+      "is_pib": true,
+      "title": "TDB-DST Supports Commercialisation of Indigenous 32-Slice CT Scanner",
+      "title_hi": "TDB-DST ने स्वदेशी 32-स्लाइस सीटी स्कैनर के व्यावसायीकरण को दिया समर्थन",
+      "details": "• Key Event / Context: The Technology Development Board (TDB), under the Department of Science and Technology (DST), has provided financial support for the indigenous development and commercialisation of a 32-Slice CT Scanner by Panacea Medical Technologies Pvt. Ltd.\n• Major Highlights & Figures: This high-tech diagnostic medical imaging solution aims to deliver high-quality, low-dose imaging capabilities made domestically at an affordable cost point.\n• Significance / Impact: The initiative reduces import dependence on medical technology, boosts domestic manufacturing under 'Make in India', and improves affordable healthcare diagnostic infrastructure across the nation.\n• Exam Point: TDB is a statutory body constituted under the Technology Development Board Act, 1995, working under DST to encourage commercial application of indigenous technologies.\n• Additional Facts:\n➤ The Technology Development Board (TDB) is the first organization of its kind in the government to provide equity capital, soft loans, and grants for the commercialization of indigenous technology.\n➤ The Department of Science and Technology (DST) was established in 1971 to provide an impetus to the promotion of new areas of science and technology in India.\n➤ CT Scanners utilize X-ray technology combined with computer processing to create cross-sectional images of the body, a process known as computed tomography.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: विज्ञान और प्रौद्योगिकी विभाग (DST) के तहत प्रौद्योगिकी विकास बोर्ड (TDB) ने पनासिया मेडिकल टेक्नोलॉजीज प्राइवेट लिमिटेड द्वारा निर्मित स्वदेशी 32-स्लाइस सीटी स्कैनर के विकास और व्यावसायीकरण का समर्थन किया है।\n• प्रमुख तथ्य व आँकड़े: यह उच्च-तकनीकी निदान चिकित्सा इमेजिंग प्रणाली किफायती लागत पर उच्च गुणवत्ता और कम विकिरण खुराक वाली इमेजिंग सुविधाएं प्रदान करने के उद्देश्य से तैयार की गई है।\n• महत्व व प्रभाव: यह पहल चिकित्सा प्रौद्योगिकी में आयात निर्भरता घटाती है, 'मेक इन इंडिया' के तहत घरेलू विनिर्माण को बढ़ावा देती है और स्वास्थ्य बुनियादी ढांचे को सुदृढ़ करती है।\n• परीक्षा बिंदु: TDB विज्ञान एवं प्रौद्योगिकी विभाग के तहत प्रौद्योगिकी विकास बोर्ड अधिनियम, 1995 के अंतर्गत गठित एक वैधानिक निकाय है।\n• अतिरिक्त तथ्य:\n➤ प्रौद्योगिकी विकास बोर्ड (TDB) सरकार का अपनी तरह का पहला संगठन है जो स्वदेशी तकनीक के व्यावसायीकरण के लिए इक्विटी पूंजी, सॉफ्ट लोन और अनुदान प्रदान करता है।\n➤ विज्ञान और प्रौद्योगिकी विभाग (DST) की स्थापना 1971 में भारत में विज्ञान और प्रौद्योगिकी के नए क्षेत्रों को बढ़ावा देने के लिए की गई थी।\n➤ सीटी स्कैनर शरीर की क्रॉस-सेक्शनल छवियां बनाने के लिए कंप्यूटर प्रोसेसिंग के साथ एक्स-रे तकनीक का उपयोग करते हैं, जिसे कंप्यूटेड टोमोग्राफी कहा जाता है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "lang_hi": "TDB-DST ने स्वदेशी 32-स्लाइस सीटी स्कैनर के व्यावसायीकरण को दिया समर्थन",
+      "additional_facts": [
+        "The Technology Development Board (TDB) is the first organization of its kind in the government to provide equity capital, soft loans, and grants for the commercialization of indigenous technology.",
+        "The Department of Science and Technology (DST) was established in 1971 to provide an impetus to the promotion of new areas of science and technology in India.",
+        "CT Scanners utilize X-ray technology combined with computer processing to create cross-sectional images of the body, a process known as computed tomography."
+      ],
+      "additional_facts_hi": [
+        "प्रौद्योगिकी विकास बोर्ड (TDB) सरकार का अपनी तरह का पहला संगठन है जो स्वदेशी तकनीक के व्यावसायीकरण के लिए इक्विटी पूंजी, सॉफ्ट लोन और अनुदान प्रदान करता है।",
+        "विज्ञान और प्रौद्योगिकी विभाग (DST) की स्थापना 1971 में भारत में विज्ञान और प्रौद्योगिकी के नए क्षेत्रों को बढ़ावा देने के लिए की गई थी।",
+        "सीटी स्कैनर शरीर की क्रॉस-सेक्शनल छवियां बनाने के लिए कंप्यूटर प्रोसेसिंग के साथ एक्स-रे तकनीक का उपयोग करते हैं, जिसे कंप्यूटेड टोमोग्राफी कहा जाता है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.mohfw.gov.in/",
+        "https://www.icmr.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "mohfw.gov.in",
+        "icmr.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        },
+        {
+          "domain": "icmr.gov.in",
+          "label": "www.icmr.gov.in",
+          "url": "https://www.icmr.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "category": "Social Justice & Polity",
+      "source_badge": "PIB",
+      "is_pib": true,
+      "title": "National Commission for Scheduled Castes Organises Nationwide Constitution Quiz",
+      "title_hi": "राष्ट्रीय अनुसूचित जाति आयोग द्वारा पहली बार राष्ट्रव्यापी संविधान क्विज़ और भाषण प्रतियोगिता आयोजित",
+      "details": "• Key Event / Context: The National Commission for Scheduled Castes (NCSC) organized a nationwide Constitution Quiz and Elocution Competition for the first time to promote constitutional literacy and social awareness.\n• Major Highlights & Figures: The competition aims to engage youth across academic institutions, highlighting constitutional rights, safeguards for Scheduled Castes, and the teachings of Dr. B.R. Ambedkar.\n• Significance / Impact: This nationwide effort fosters civic awareness, emphasizes constitutional morality, and encourages active youth participation in national integration and social inclusion.\n• Exam Point: NCSC is a constitutional body established under Article 338 of the Indian Constitution to investigate and monitor all matters relating to safeguards provided for SCs.\n• Additional Facts:\n➤ The NCSC was bifurcated from the erstwhile National Commission for Scheduled Castes and Scheduled Tribes into a separate body under the 89th Constitutional Amendment Act, 2003.\n➤ The Commission consists of a Chairperson, a Vice-Chairperson, and three other members, all appointed by the President of India.\n➤ The NCSC has the powers of a civil court while investigating any matter or inquiring into any complaint regarding the deprivation of rights of Scheduled Castes.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: राष्ट्रीय अनुसूचित जाति आयोग (NCSC) ने संवैधानिक साक्षरता और सामाजिक जागरूकता को बढ़ावा देने के लिए पहली बार राष्ट्रव्यापी संविधान क्विज़ और भाषण प्रतियोगिता का आयोजन किया।\n• प्रमुख तथ्य व आँकड़े: प्रतियोगिता का उद्देश्य शैक्षणिक संस्थानों के युवाओं को जोड़ना, संवैधानिक अधिकारों, अनुसूचित जातियों के संरक्षण प्रावधानों और डॉ. बी.आर. अंबेडकर के विचारों के प्रति जागरूक करना है।\n• महत्व व प्रभाव: यह पहल नागरिक जागरूकता बढ़ाती है, संवैधानिक नैतिकता पर जोर देती है और युवाओं को सामाजिक समावेशिता और राष्ट्रीय एकीकरण में सक्रिय भागीदारी के लिए प्रेरित करती है।\n• परीक्षा बिंदु: NCSC भारतीय संविधान के अनुच्छेद 338 के तहत स्थापित एक संवैधानिक निकाय है, जो अनुसूचित जातियों के संवैधानिक अधिकारों की रक्षा और निगरानी करता है।\n• अतिरिक्त तथ्य:\n➤ NCSC को 89वें संवैधानिक संशोधन अधिनियम, 2003 के तहत पूर्ववर्ती राष्ट्रीय अनुसूचित जाति और अनुसूचित जनजाति आयोग से अलग करके एक स्वतंत्र निकाय बनाया गया था।\n➤ आयोग में एक अध्यक्ष, एक उपाध्यक्ष और तीन अन्य सदस्य होते हैं, जिनकी नियुक्ति भारत के राष्ट्रपति द्वारा की जाती है।\n➤ अनुसूचित जातियों के अधिकारों के हनन से संबंधित किसी भी मामले की जांच करते समय NCSC के पास दीवानी अदालत (Civil Court) की शक्तियां होती हैं।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
+      "lang_hi": "राष्ट्रीय अनुसूचित जाति आयोग द्वारा पहली बार राष्ट्रव्यापी संविधान क्विज़ और भाषण प्रतियोगिता आयोजित",
+      "additional_facts": [
+        "The NCSC was bifurcated from the erstwhile National Commission for Scheduled Castes and Scheduled Tribes into a separate body under the 89th Constitutional Amendment Act, 2003.",
+        "The Commission consists of a Chairperson, a Vice-Chairperson, and three other members, all appointed by the President of India.",
+        "The NCSC has the powers of a civil court while investigating any matter or inquiring into any complaint regarding the deprivation of rights of Scheduled Castes."
+      ],
+      "additional_facts_hi": [
+        "NCSC को 89वें संवैधानिक संशोधन अधिनियम, 2003 के तहत पूर्ववर्ती राष्ट्रीय अनुसूचित जाति और अनुसूचित जनजाति आयोग से अलग करके एक स्वतंत्र निकाय बनाया गया था।",
+        "आयोग में एक अध्यक्ष, एक उपाध्यक्ष और तीन अन्य सदस्य होते हैं, जिनकी नियुक्ति भारत के राष्ट्रपति द्वारा की जाती है।",
+        "अनुसूचित जातियों के अधिकारों के हनन से संबंधित किसी भी मामले की जांच करते समय NCSC के पास दीवानी अदालत (Civil Court) की शक्तियां होती हैं।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://indiacode.gov.in",
+        "https://www.india.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "indiacode.gov.in",
+        "india.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "category": "Economy & Corporate Governance",
+      "source_badge": "PIB",
+      "is_pib": true,
+      "title": "Ministry of Corporate Affairs Marks 10 Years of Insolvency and Bankruptcy Code",
+      "title_hi": "कॉर्पोरेट कार्य मंत्रालय ने दिवाला एवं शोधन अक्षमता संहिता (IBC), 2016 के 10 वर्ष पूरे होने पर आयोजित किया कार्यक्रम",
+      "details": "• Key Event / Context: The Ministry of Corporate Affairs (MCA) commemorated 10 years of the enactment of the Insolvency and Bankruptcy Code (IBC), 2016 at a event in Mumbai.\n• Major Highlights & Figures: Over the past decade, IBC has fundamentally transformed India's insolvency landscape, facilitating speedy resolution of stressed assets and boosting creditor rights.\n• Significance / Impact: IBC has enhanced Ease of Doing Business in India by discouraging willful defaults, improving bank balance sheets, and reallocating capital efficiently back into the economy.\n• Exam Point: The Insolvency and Bankruptcy Board of India (IBBI) is the regulatory oversight body established under IBC 2016 to regulate insolvency professionals and entities.\n• Additional Facts:\n➤ The IBC replaced the Sick Industrial Companies Act (SICA) and the Recovery of Debts Due to Banks and Financial Institutions Act to streamline the insolvency resolution process.\n➤ The 'Insolvency and Bankruptcy Board of India' (IBBI) is a statutory body headquartered in New Delhi, responsible for implementing the code.\n➤ The code introduced the concept of 'Insolvency Professionals' (IPs) and 'Information Utilities' (IUs) to manage the resolution process and store financial data respectively.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: कॉर्पोरेट कार्य मंत्रालय (MCA) ने मुंबई में आयोजित कार्यक्रम में दिवाला एवं शोधन अक्षमता संहिता (IBC), 2016 के लागू होने के 10 वर्ष पूरे होने का जश्न मनाया।\n• प्रमुख तथ्य व आँकड़े: पिछले एक दशक में IBC ने तनावग्रस्त परिसंपत्तियों के त्वरित समाधान और लेनदारों के अधिकारों की रक्षा के माध्यम से भारत के इंसॉल्वेंसी ढांचे में क्रांतिकारी बदलाव किया है।\n• महत्व व प्रभाव: IBC ने ईज ऑफ डूइंग बिजनेस में सुधार किया है, विलफुल डिफॉल्ट पर अंकुश लगाया है और बैंकों के एनपीए प्रबंधन को मजबूत कर अर्थव्यवस्था में पूंजी प्रवाह सुगम बनाया है।\n• परीक्षा बिंदु: इंसॉल्वेंसी एंड बैंकरप्सी बोर्ड ऑफ इंडिया (IBBI) IBC 2016 के तहत स्थापित नियामक निकाय है जो दिवाला पेशेवरों और संस्थाओं का नियमन करता है।\n• अतिरिक्त तथ्य:\n➤ IBC ने दिवाला समाधान प्रक्रिया को सुव्यवस्थित करने के लिए 'सिक इंडस्ट्रियल कंपनीज एक्ट' (SICA) और 'रिकवरी ऑफ डेट्स ड्यू टू बैंक्स एंड फाइनेंशियल इंस्टीट्यूशंस एक्ट' का स्थान लिया।\n➤ इंसॉल्वेंसी एंड बैंकरप्सी बोर्ड ऑफ इंडिया (IBBI) नई दिल्ली में स्थित एक वैधानिक निकाय है, जो इस संहिता को लागू करने के लिए जिम्मेदार है।\n➤ इस संहिता ने समाधान प्रक्रिया का प्रबंधन करने और वित्तीय डेटा संग्रहीत करने के लिए क्रमशः 'इंसॉल्वेंसी प्रोफेशनल्स' (IPs) और 'इंफॉर्मेशन यूटिलिटीज' (IUs) की अवधारणा पेश की।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "कॉर्पोरेट कार्य मंत्रालय ने दिवाला एवं शोधन अक्षमता संहिता (IBC), 2016 के 10 वर्ष पूरे होने पर आयोजित किया कार्यक्रम",
+      "additional_facts": [
+        "The IBC replaced the Sick Industrial Companies Act (SICA) and the Recovery of Debts Due to Banks and Financial Institutions Act to streamline the insolvency resolution process.",
+        "The 'Insolvency and Bankruptcy Board of India' (IBBI) is a statutory body headquartered in New Delhi, responsible for implementing the code.",
+        "The code introduced the concept of 'Insolvency Professionals' (IPs) and 'Information Utilities' (IUs) to manage the resolution process and store financial data respectively."
+      ],
+      "additional_facts_hi": [
+        "IBC ने दिवाला समाधान प्रक्रिया को सुव्यवस्थित करने के लिए 'सिक इंडस्ट्रियल कंपनीज एक्ट' (SICA) और 'रिकवरी ऑफ डेट्स ड्यू टू बैंक्स एंड फाइनेंशियल इंस्टीट्यूशंस एक्ट' का स्थान लिया।",
+        "इंसॉल्वेंसी एंड बैंकरप्सी बोर्ड ऑफ इंडिया (IBBI) नई दिल्ली में स्थित एक वैधानिक निकाय है, जो इस संहिता को लागू करने के लिए जिम्मेदार है।",
+        "इस संहिता ने समाधान प्रक्रिया का प्रबंधन करने और वित्तीय डेटा संग्रहीत करने के लिए क्रमशः 'इंसॉल्वेंसी प्रोफेशनल्स' (IPs) और 'इंफॉर्मेशन यूटिलिटीज' (IUs) की अवधारणा पेश की।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "education.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in"
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "category": "Polity & Governance",
+      "source_badge": "PIB",
+      "is_pib": true,
+      "title": "ECI Reviews Poll Preparedness for Uttarakhand Assembly Elections 2027",
+      "title_hi": "चुनाव आयोग ने उत्तराखंड विधानसभा चुनाव 2027 की चुनावी तैयारियों की समीक्षा की",
+      "details": "• Key Event / Context: The Election Commission of India (ECI) conducted a comprehensive review meeting regarding poll preparedness for the upcoming General Elections to the Legislative Assembly of Uttarakhand scheduled for 2027.\n• Major Highlights & Figures: The review focused on voter list updating, polling booth accessibility, security arrangements, EVM/VVPAT deployment, and logistics in hilly terrains.\n• Significance / Impact: Advance planning ensures smooth, free, fair, transparent, and inclusive election administration across all electoral constituencies.\n• Exam Point: Article 324 of the Constitution vests the superintendence, direction, and control of the preparation of electoral rolls and conduct of state assembly elections in the ECI.\n• Additional Facts:\n➤ The Election Commission of India is a permanent constitutional body, originally consisting of only one Chief Election Commissioner, but now includes two additional Election Commissioners.\n➤ The Model Code of Conduct (MCC) is a set of guidelines issued by the ECI for the conduct of political parties and candidates during elections.\n➤ The ECI is responsible for the administration of elections to the offices of the President, Vice-President, Parliament, and State Legislatures.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.legislative.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: भारत निर्वाचन आयोग (ECI) ने 2027 में होने वाले उत्तराखंड विधानसभा के आगामी आम चुनावों की चुनावी तैयारियों की समीक्षा बैठक आयोजित की।\n• प्रमुख तथ्य व आँकड़े: समीक्षा बैठक में मतदाता सूची के अद्यतनीकरण, मतदान केंद्रों की सुगमता, सुरक्षा व्यवस्था, EVM/VVPAT की तैनाती और पर्वतीय क्षेत्रों की रसद व्यवस्था पर ध्यान केंद्रित किया गया।\n• महत्व व प्रभाव: समय से पूर्व योजना और समीक्षा निष्पक्ष, पारदर्शी और समावेशी चुनाव संचालन सुनिश्चित करने में सहायक होती है।\n• परीक्षा बिंदु: संविधान का अनुच्छेद 324 राज्य विधानसभा चुनावों के संचालन, निर्देशन और नियंत्रण का अधिकार भारत निर्वाचन आयोग को प्रदान करता है।\n• अतिरिक्त तथ्य:\n➤ भारत निर्वाचन आयोग एक स्थायी संवैधानिक निकाय है, जिसमें मूल रूप से केवल एक मुख्य चुनाव आयुक्त होता था, लेकिन अब इसमें दो अतिरिक्त चुनाव आयुक्त भी शामिल हैं।\n➤ आदर्श आचार संहिता (MCC) चुनाव के दौरान राजनीतिक दलों और उम्मीदवारों के आचरण के लिए ECI द्वारा जारी दिशा-निर्देशों का एक समूह है।\n➤ ECI राष्ट्रपति, उपराष्ट्रपति, संसद और राज्य विधानसभाओं के कार्यालयों के चुनाव के प्रशासन के लिए जिम्मेदार है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.legislative.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "चुनाव आयोग ने उत्तराखंड विधानसभा चुनाव 2027 की चुनावी तैयारियों की समीक्षा की",
+      "additional_facts": [
+        "The Election Commission of India is a permanent constitutional body, originally consisting of only one Chief Election Commissioner, but now includes two additional Election Commissioners.",
+        "The Model Code of Conduct (MCC) is a set of guidelines issued by the ECI for the conduct of political parties and candidates during elections.",
+        "The ECI is responsible for the administration of elections to the offices of the President, Vice-President, Parliament, and State Legislatures."
+      ],
+      "additional_facts_hi": [
+        "भारत निर्वाचन आयोग एक स्थायी संवैधानिक निकाय है, जिसमें मूल रूप से केवल एक मुख्य चुनाव आयुक्त होता था, लेकिन अब इसमें दो अतिरिक्त चुनाव आयुक्त भी शामिल हैं।",
+        "आदर्श आचार संहिता (MCC) चुनाव के दौरान राजनीतिक दलों और उम्मीदवारों के आचरण के लिए ECI द्वारा जारी दिशा-निर्देशों का एक समूह है।",
+        "ECI राष्ट्रपति, उपराष्ट्रपति, संसद और राज्य विधानसभाओं के कार्यालयों के चुनाव के प्रशासन के लिए जिम्मेदार है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.legislative.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "legislative.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "legislative.gov.in",
+          "label": "www.legislative.gov.in",
+          "url": "https://www.legislative.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.legislative.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.legislative.gov.in/, https://indiacode.gov.in"
     },
     {
       "date": "15 Dec 2026",
