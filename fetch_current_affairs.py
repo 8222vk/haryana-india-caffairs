@@ -31,6 +31,7 @@ OFFICIAL_DOMAINS = (
     "india.gov.in",
     "haryana.gov.in",
     "prharyana.gov.in",
+    "csharyana.gov.in",
     "haryanaassembly.gov.in",
     "haryanahealth.gov.in",
     "socialjusticehry.gov.in",
@@ -67,6 +68,7 @@ OFFICIAL_DOMAINS = (
     "ssc.gov.in",
     "hssc.gov.in",
     "hpsc.gov.in",
+    "hbse.gov.in",
     "ibps.in",
     "nta.ac.in",
     "indiapost.gov.in",
@@ -182,6 +184,20 @@ def normalize_url(raw_url: str) -> str:
         else:
             return ""
     return u
+
+
+def format_display_site(url_or_host: str) -> str:
+    raw = (url_or_host or "").strip()
+    if not raw:
+        return ""
+    try:
+        parsed = urllib.parse.urlparse(raw if "://" in raw else f"https://{raw}")
+        host = (parsed.netloc or raw).lower().split(":")[0].strip("/")
+        if host and not host.startswith("www.") and host.count(".") >= 1:
+            return f"www.{host}"
+        return host
+    except Exception:
+        return raw
 
 
 def is_official_url(url: str) -> bool:
@@ -357,11 +373,12 @@ def fallback_official_portals(item: dict, max_links: int = 3) -> list[str]:
             add("https://highcourtchd.gov.in/")
         if not portals:
             add("https://main.sci.gov.in/")
-    if any(k in text for k in ["vidhan sabha", "legislative assembly", "ratifies", "ratify"]):
-        if "haryana" in text:
+    if any(k in text for k in ["vidhan sabha", "legislative assembly", "ratifies", "ratify", "chief secretary", "anurag rastogi"]):
+        if "haryana" in text or "chief secretary" in text or "anurag rastogi" in text:
+            add("https://csharyana.gov.in/")
             add("https://haryanaassembly.gov.in/")
         add("https://legislative.gov.in/")
-    if any(k in text for k in ["hssc", "hpsc", "haryana", "nayab", "kurukshetra", "hisar", "gurugram", "hansi", "jind", "panchkula", "faridabad", "rohtak", "sonipat", "karnal", "ambala", "sirsa"]):
+    if any(k in text for k in ["hssc", "hpsc", "hbse", "haryana", "nayab", "kurukshetra", "hisar", "gurugram", "hansi", "jind", "panchkula", "faridabad", "rohtak", "sonipat", "karnal", "ambala", "sirsa"]):
         add("https://haryana.gov.in/")
         add("https://prharyana.gov.in/")
     if any(k in text for k in ["agriculture", "farmer", "crop", "msp", "kisan", "irrigation", "sugarcane", "horticulture", "dairy", "fisheries", "pmmsy"]):
@@ -517,7 +534,7 @@ def attach_official_source_fields(
     domains_list = [get_domain_label(u) for u in chosen_urls]
 
     link_objects = [
-        {"domain": get_domain_label(u), "url": u}
+        {"domain": get_domain_label(u), "label": format_display_site(u), "url": u}
         for u in chosen_urls
     ]
 
@@ -580,7 +597,7 @@ def get_combined_rss(
                 seen_titles.add(clean_key)
                 pub_date = (entry.get("published") or "").strip()
                 raw_summary = entry.get("summary") or ""
-                summary = BeautifulSoup(raw_summary, "html.parser").get_text(" ", strip=True)[:260]
+                summary = BeautifulSoup(raw_summary, "html.parser").get_text(" ", strip=True)[:280]
                 items.append(f"- [{pub_date}] {raw_title} | Context: {summary}")
 
                 links_found = []
@@ -783,13 +800,15 @@ TILES TO CHECK:
     return updated_tiles
 
 
-def build_short_notes_disclaimer(short_notes: list[dict]) -> tuple[list[str], list[str], str, str]:
+def build_short_notes_disclaimer(short_notes: list[dict]) -> tuple[list[dict], list[str], str, str]:
     """
-    Collects all unique, deduplicated official government/institution URLs across
-    currently active 1-week short notes and formats a dynamic disclaimer.
+    Builds ONE consolidated, deduplicated disclaimer for Short Notes only.
+    Each unique site appears once with display form like `www.ssc.gov.in, www.hbse.gov.in`
+    and its verified clickable URL.
     """
+    unique_links: list[dict] = []
     unique_urls: list[str] = []
-    seen_domains: set[str] = set()
+    seen_hosts: set[str] = set()
 
     for note in short_notes:
         note_urls = note.get("_internal_official_urls") or []
@@ -798,26 +817,39 @@ def build_short_notes_disclaimer(short_notes: list[dict]) -> tuple[list[str], li
         for u in note_urls:
             norm = normalize_url(u)
             if norm and is_official_url(norm):
-                dom = get_domain_label(norm)
-                if dom not in seen_domains:
-                    seen_domains.add(dom)
+                host = get_domain_label(norm)
+                if host not in seen_hosts:
+                    seen_hosts.add(host)
                     unique_urls.append(norm)
+                    unique_links.append({
+                        "domain": host,
+                        "label": format_display_site(host),
+                        "url": norm,
+                    })
 
-    if not unique_urls:
-        unique_urls = ["https://pib.gov.in/", "https://www.india.gov.in/"]
+    if not unique_links:
+        for default_u in ("https://pib.gov.in/", "https://www.india.gov.in/"):
+            host = get_domain_label(default_u)
+            if host not in seen_hosts:
+                seen_hosts.add(host)
+                unique_urls.append(default_u)
+                unique_links.append({
+                    "domain": host,
+                    "label": format_display_site(host),
+                    "url": default_u,
+                })
 
-    unique_domains = [get_domain_label(u) for u in unique_urls]
-    links_str = ", ".join(unique_urls)
+    inline_sites_str = ", ".join(item["label"] for item in unique_links)
 
     disclaimer_en = (
-        "Disclaimer: Short Notes are concise one-line educational summaries compiled for exam revision. "
-        f"For official verification, visit the respective official portals: {links_str}"
+        "Disclaimer: Short Notes are compiled after cross-checking multiple sources for quick exam revision. "
+        f"Official websites (no repetition): {inline_sites_str}"
     )
     disclaimer_hi = (
-        "अस्वीकरण: शॉर्ट नोट्स परीक्षा रिवीजन के लिए तैयार किए गए संक्षिप्त एक-पंक्ति सारांश हैं। "
-        f"आधिकारिक पुष्टि के लिए संबंधित आधिकारिक वेबसाइट देखें: {links_str}"
+        "अस्वीकरण: शॉर्ट नोट्स विभिन्न स्रोतों से जानकारी पढ़कर व उपयुक्त श्रेणी में चुनकर परीक्षा रिवीजन के लिए तैयार किए गए हैं। "
+        f"आधिकारिक वेबसाइटें (बिना दोहराव): {inline_sites_str}"
     )
-    return unique_urls, unique_domains, disclaimer_en, disclaimer_hi
+    return unique_links, unique_urls, disclaimer_en, disclaimer_hi
 
 
 def scrape_sarkari_job_city_candidates() -> list[dict]:
@@ -934,18 +966,22 @@ def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
 
 def build_short_notes_prompt(win_start: str, win_end: str, h_text: str, i_text: str, p_text: str) -> str:
     return f"""
-Role: Rapid One-Liner Current Affairs Compiler (Kumar Gaurav Sir / HSSC / SSC / UPSC Rapid Revision style).
+Role: Multi-Source Current Affairs Analyst & One-Liner Compiler (Kumar Gaurav Sir / HSSC / HCS / SSC / UPSC style).
 Date Window: Strictly the 1-week window {win_start} to {win_end}.
 
-Generate 30 to 45 crisp, high-yield ONE-LINE Current Affairs notes from {win_start} to {win_end} covering Haryana, National, International, Schemes, Sports, Awards, Books, Days, Appointments, Defence, Space, Economy, and Environment:
-1. Each item MUST contain:
-   - "date": Exact event date in "DD MMM YYYY" format within {win_start} to {win_end}
-   - "region": "Haryana" OR "India"
-   - "category": Short topic label
-   - "text": Single crisp, self-contained one-line Current Affairs statement in English (18 to 32 words, embedding the key fact, person/place/figure, and date). Do NOT include any URLs inside "text".
-   - "text_hi": हिंदी में एक स्पष्ट, संपूर्ण एक-पंक्ति समसामयिक तथ्य (18 से 32 शब्द, मुख्य तथ्य, स्थान/व्यक्ति/आँकड़ा और तिथि सहित)। "text_hi" में कोई वेबसाइट लिंक न लिखें।
-   - "official_source_url": Official government/institution URL (.gov.in / .nic.in / .org.in) relevant to this note for the section disclaimer, or "".
-2. No job/recruitment notices, no crime/accidents, no political speeches.
+First read and compare the headlines across all sources below, select the sharpest factual updates that best fit each category (Appointments, Schemes, Economy, Polity & Governance, Defence & Space, Environment, Sports, Awards, Culture & Days), and write 35 to 50 complete, untruncated ONE-LINE notes:
+- Write the FULL statement cleanly without cutting off mid-sentence or ending with "...".
+- Include concrete facts, names, dates, places, or figures inside each single line—for example:
+  * "Haryana's Chief Secretary is 1990-batch IAS officer Anurag Rastogi, with tenure extended till 31 Dec 2026."
+  * "हरियाणा के मुख्य सचिव 1990 बैच के आईएएस अधिकारी अनुराग रस्तोगी हैं, जिनका कार्यकाल 31 दिसंबर 2026 तक बढ़ाया गया है।"
+- Each item MUST contain:
+  - "date": Exact event date in "DD MMM YYYY" format within {win_start} to {win_end}
+  - "region": "Haryana" OR "India"
+  - "category": Best-fitting category name
+  - "text": Complete, untruncated one-line fact in English (no URLs, no trailing ellipsis).
+  - "text_hi": हिंदी में पूर्ण, बिना कटा हुआ एक-पंक्ति तथ्य (कोई URL या '...' नहीं)।
+  - "official_source_url": Official government/institution URL (.gov.in / .nic.in / .org.in) relevant to this note for the combined section disclaimer, or "".
+- Exclude job/recruitment notices, crime/accidents, and political speeches.
 
 HARYANA HEADLINES:
 {h_text}
@@ -961,9 +997,9 @@ Output ONLY a valid JSON array:
   {{
     "date": "DD MMM YYYY",
     "region": "Haryana",
-    "category": "Schemes",
-    "text": "Single-line current affairs fact in English without any URL.",
-    "text_hi": "बिना किसी वेबसाइट लिंक के हिंदी में एक-पंक्ति समसामयिक तथ्य।",
+    "category": "Appointments",
+    "text": "Complete one-line current affairs statement without truncation or URLs.",
+    "text_hi": "बिना कटे व बिना किसी लिंक के हिंदी में पूरा एक-पंक्ति तथ्य।",
     "official_source_url": ""
   }}
 ]
@@ -1027,34 +1063,37 @@ Output ONLY a valid JSON array (minimum {min_items} items from {win_start} to {w
 
 def build_long_form_prompt(win_start: str, win_end: str, h_text: str, i_text: str, p_text: str) -> str:
     return f"""
-Role: Comprehensive Long-Form Current Affairs & GS Analyzer (Drishti IAS / Kumar Gaurav Marathon / Union Budget / UPSC & HCS Mains+Prelims style).
+Role: Comprehensive Long-Form Current Affairs & GS Compiler (Union Budget / Grand Slam / Kumar Gaurav Marathon / UPSC & HCS Mains+Prelims style).
 Date Window: Strictly the rolling 1-month window {win_start} to {win_end}.
 
-Select 18 to 28 MAJOR events from {win_start} to {win_end} that carry rich, multi-dimensional facts (major summits like BRICS/G7/COP, budgets & economic surveys, flagship schemes/policies, major sports championships & medal tallies, space/defence missions, landmark Supreme Court/High Court rulings, major awards like Padma/National Awards, Ramsar/UNESCO/environment initiatives, and major Haryana state initiatives).
+Select 18 to 28 MAJOR events from {win_start} to {win_end} that carry rich, multi-layered facts (summits, budgets & economic packages, major schemes, sports tournaments & standings, space/defence missions, landmark rulings, major awards, environment/Ramsar/heritage, and major Haryana state initiatives).
 
-Write rich, in-depth Long Form exam notes with NO upper word limit per tile, structured with clear multi-part bullet sections:
+CRITICAL DEPTH & LENGTH REQUIREMENT:
+- Each Long Form tile MUST contain AT LEAST TWICE (2x or more) the information and detail of a Standard Notes tile—thorough, dense, structured exam notes with NO upper word limit.
+- Separate information clearly across distinct category/aspect bullets AND include explicit "Additional Points" and "Exam Perspective" points in BOTH English and Hindi:
   In English:
-  • Background & Context: ...
-  • Key Provisions, Figures & Facts: ...
-  • Institutional & Constitutional / Policy Linkages: ...
-  • Multi-Dimensional Impact & Significance: ...
-  • Static GS & Prelims/Mains Exam Takeaways: ...
+  • Overview & Background: ...
+  • Key Provisions, Data & Figures: ...
+  • Institutional & Policy / Legal Dimensions: ...
+  • Regional & Sectoral Impact: ...
+  • Additional Points: ...
+  • Exam Perspective (Important for Prelims, Mains & State Exams): ...
   In Hindi:
-  • पृष्ठभूमि एवं संदर्भ: ...
+  • अवलोकन एवं पृष्ठभूमि: ...
   • प्रमुख प्रावधान, आँकड़े एवं तथ्य: ...
-  • संस्थागत, संवैधानिक एवं नीतिगत जुड़ाव: ...
-  • बहुआयामी प्रभाव एवं महत्व: ...
-  • स्टैटिक GS एवं प्रारंभिक/मुख्य परीक्षा बिंदु: ...
+  • संस्थागत, नीतिगत एवं संवैधानिक/कानूनी आयाम: ...
+  • क्षेत्रीय एवं क्षेत्रवार प्रभाव: ...
+  • अतिरिक्त बिंदु: ...
+  • परीक्षा दृष्टिकोण (प्रारंभिक, मुख्य एवं राज्य परीक्षाओं हेतु महत्वपूर्ण): ...
 
-CRITICAL STRUCTURE RULES:
 1. Each item MUST contain:
    - "date": Exact event date in "DD MMM YYYY" format within {win_start} to {win_end}
    - "region": "Haryana" OR "India"
    - "category": Subject/Topic name
    - "title": Clean, descriptive Long Form topic heading in English WITHOUT dates inside the heading
    - "title_hi": हिंदी में स्पष्ट व विस्तृत विषय शीर्षक बिना किसी तिथि के
-   - "details": In-depth multi-point Long Form notes in English (5 to 7 "• " bullet points, NO upper word limit).
-   - "details_hi": हिंदी में गहन व बहु-बिंदु लॉन्ग-फॉर्म नोट्स (5 से 7 "• " बुलेट बिंदु, बिना किसी अधिकतम शब्द सीमा के)।
+   - "details": Detailed multi-category Long Form notes in English (6 "• " bullet points, >=2x depth of standard notes, NO upper word limit).
+   - "details_hi": हिंदी में विस्तृत बहु-बिंदु लॉन्ग-फॉर्म नोट्स (6 "• " बुलेट बिंदु, मानक नोट्स से कम से कम दोगुनी जानकारी व अतिरिक्त बिंदु/परीक्षा दृष्टिकोण सहित, बिना किसी अधिकतम शब्द सीमा के)।
    - "official_source_urls": Array of up to 4 relevant official government/ministry/institution URLs (.gov.in / .nic.in / .org.in / .ac.in) covering the event.
 2. NEVER put dates in "title" or "title_hi". No job/recruitment notices. Sort newest first by date.
 
@@ -1075,8 +1114,8 @@ Output ONLY a valid JSON array:
     "category": "Economy & Policy",
     "title": "Clean Long Form Topic Heading Without Date",
     "title_hi": "बिना तिथि का स्पष्ट लॉन्ग-फॉर्म हिंदी शीर्षक",
-    "details": "• Background & Context: ...\\n• Key Provisions, Figures & Facts: ...\\n• Institutional & Constitutional / Policy Linkages: ...\\n• Multi-Dimensional Impact & Significance: ...\\n• Static GS & Prelims/Mains Exam Takeaways: ...",
-    "details_hi": "• पृष्ठभूमि एवं संदर्भ: ...\\n• प्रमुख प्रावधान, आँकड़े एवं तथ्य: ...\\n• संस्थागत, संवैधानिक एवं नीतिगत जुड़ाव: ...\\n• बहुआयामी प्रभाव एवं महत्व: ...\\n• स्टैटिक GS एवं प्रारंभिक/मुख्य परीक्षा बिंदु: ...",
+    "details": "• Overview & Background: ...\\n• Key Provisions, Data & Figures: ...\\n• Institutional & Policy / Legal Dimensions: ...\\n• Regional & Sectoral Impact: ...\\n• Additional Points: ...\\n• Exam Perspective: ...",
+    "details_hi": "• अवलोकन एवं पृष्ठभूमि: ...\\n• प्रमुख प्रावधान, आँकड़े एवं तथ्य: ...\\n• संस्थागत, नीतिगत एवं संवैधानिक/कानूनी आयाम: ...\\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: ...\\n• अतिरिक्त बिंदु: ...\\n• परीक्षा दृष्टिकोण: ...",
     "official_source_urls": ["https://pib.gov.in/", "https://www.india.gov.in/"]
   }}
 ]
@@ -1200,7 +1239,7 @@ def main():
 
     haryana_queries = [
         "Haryana government scheme OR Haryana cabinet OR Nayab Singh Saini OR Haryana budget",
-        "Haryana appointment OR HSSC OR Haryana High Court OR Right to Service Haryana",
+        "Haryana appointment OR Chief Secretary Haryana OR Anurag Rastogi OR HSSC OR Haryana High Court",
         "Haryana sports medal OR Haryana athlete OR Kurukshetra OR Gita Mahotsav OR Gurugram",
         "Haryana AI mission OR Haryana drone OR hydrogen train OR Haryana infrastructure IMT",
         "Haryana agriculture MSP OR Bhavantar Bharpai OR Aravalli Haryana OR wetland Haryana",
@@ -1293,7 +1332,7 @@ def main():
                         break
         return None
 
-    # --- PART 1: SHORT NOTES (1-WEEK WINDOW, ONE-LINERS, NO PER-TILE URLS) ---
+    # --- PART 1: SHORT NOTES (1-WEEK WINDOW, FULL ONE-LINERS, NO PER-TILE URLS) ---
     raw_short_notes = call_gemini_json(
         build_short_notes_prompt(start_date_8d, end_date, haryana_news, india_news, pib_news)
     ) or []
@@ -1303,12 +1342,14 @@ def main():
         sn_date = str(sn.get("date", today_str)).strip()
         if not is_within_window(sn_date, start_8d_date, today_date):
             continue
-        sn_text = str(sn.get("text", "")).strip()
+        sn_text = re.sub(r"\s+", " ", str(sn.get("text", "")).strip())
+        sn_text = re.sub(r"\s*\.\.\.\s*$", "", sn_text).strip()
         sn_key = make_dedupe_key(sn_text)
         if sn_text and sn_key not in seen_short_keys:
             seen_short_keys.add(sn_key)
             sn_region = "Haryana" if str(sn.get("region", "")).strip().lower() == "haryana" else "India"
-            sn_text_hi = str(sn.get("text_hi", "")).strip()
+            sn_text_hi = re.sub(r"\s+", " ", str(sn.get("text_hi", "")).strip())
+            sn_text_hi = re.sub(r"\s*\.\.\.\s*$", "", sn_text_hi).strip()
             raw_sn_url = str(sn.get("official_source_url", "")).strip()
             cands = [raw_sn_url] if raw_sn_url else []
             cands.extend(match_candidate_official_urls(sn_text, discovered_official_urls))
@@ -1329,23 +1370,21 @@ def main():
 
     all_short_notes = sort_by_date_desc(retained_short_notes + new_short_notes, today_date)
     (
+        short_notes_official_links,
         short_notes_official_urls,
-        short_notes_official_domains,
         short_notes_disclaimer,
         short_notes_disclaimer_hi,
     ) = build_short_notes_disclaimer(all_short_notes)
 
-    # Strip internal URL helper so individual short notes carry zero site links
     clean_short_notes: list[dict] = []
     for sn_item in all_short_notes:
-        sn_clean = {
+        clean_short_notes.append({
             "date": sn_item.get("date", today_str),
             "region": sn_item.get("region", "India"),
             "category": sn_item.get("category", "Quick Update"),
             "text": sn_item.get("text", ""),
             "text_hi": sn_item.get("text_hi", ""),
-        }
-        clean_short_notes.append(sn_clean)
+        })
 
     # --- PART 2: STANDARD / DETAILED NOTES (PREVIOUS STYLE KEPT INTACT, MORE TOPICS) ---
     active_window_label = f"{start_date_8d} to {end_date}"
@@ -1411,7 +1450,7 @@ def main():
     if not final_ca_items:
         raise RuntimeError("Failed to generate current affairs JSON.")
 
-    # --- PART 3: LONG FORM NOTES (ROLLING 1-MONTH WINDOW, UP TO 4 OFFICIAL SITES) ---
+    # --- PART 3: LONG FORM NOTES (ROLLING 1-MONTH WINDOW, 2X+ DEPTH, UP TO 4 OFFICIAL SITES) ---
     haryana_30d, h30_urls = get_combined_rss(haryana_queries, window_days=30, max_per_query=85)
     india_30d, i30_urls = get_combined_rss(india_queries, window_days=30, max_per_query=85)
     discovered_official_urls.update(h30_urls)
@@ -1525,8 +1564,8 @@ def main():
         "total_count": len(final_ca_items),
         "long_form_count": len(final_long_form_items),
         "pib_count": len(final_pib_items),
+        "short_notes_official_links": short_notes_official_links,
         "short_notes_official_urls": short_notes_official_urls,
-        "short_notes_official_domains": short_notes_official_domains,
         "short_notes_disclaimer": short_notes_disclaimer,
         "short_notes_disclaimer_hi": short_notes_disclaimer_hi,
         "short_notes": clean_short_notes,
@@ -1776,7 +1815,7 @@ ITEMS:
     job_stats = summarize_verification(all_active_and_upcoming)
 
     print(
-        f"Saved {len(clean_short_notes)} short notes (disclaimer sites: {len(short_notes_official_urls)}), "
+        f"Saved {len(clean_short_notes)} short notes (disclaimer sites: {len(short_notes_official_links)}), "
         f"{len(final_ca_items)} standard CA tiles (verified links: {ca_stats['verified']}/{ca_stats['total']}), "
         f"{len(final_long_form_items)} long-form tiles ({long_form_window_label}, verified links: {lf_stats['verified']}/{lf_stats['total']}), "
         f"{len(final_pib_items)} PIB tiles ({pib_window_label}, verified links: {pib_stats['verified']}/{pib_stats['total']}), "
