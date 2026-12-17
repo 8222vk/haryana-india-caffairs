@@ -1,21 +1,41 @@
 {
-  "last_successful_run_ist": "2026-12-17T18:00:41.836966+05:30",
-  "last_updated_ist": "17 Dec 2026, 06:00 PM IST",
+  "last_successful_run_ist": "2026-12-18T00:00:42.121548+05:30",
+  "last_updated_ist": "18 Dec 2026, 12:00 AM IST",
   "incremental_lookback_hours": 6,
-  "window": "10 Dec 2026 to 17 Dec 2026",
-  "short_notes_window": "10 Dec 2026 to 17 Dec 2026",
-  "long_form_window": "17 Nov 2026 to 17 Dec 2026",
-  "pib_window": "10 Dec 2026 to 17 Dec 2026",
+  "window": "11 Dec 2026 to 18 Dec 2026",
+  "short_notes_window": "11 Dec 2026 to 18 Dec 2026",
+  "long_form_window": "18 Nov 2026 to 18 Dec 2026",
+  "pib_window": "11 Dec 2026 to 18 Dec 2026",
   "short_notes_mode": "qa",
-  "short_notes_description": "1-Week Exam Q&A Short Notes (10 Dec 2026 to 17 Dec 2026): Tap 'A' beside the language toggle to show or hide answers & additional facts.",
-  "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर संक्षिप्त नोट्स (10 Dec 2026 to 17 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
+  "short_notes_description": "1-Week Exam Q&A Short Notes (11 Dec 2026 to 18 Dec 2026): Tap 'A' beside the language toggle to show or hide answers & additional facts.",
+  "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर संक्षिप्त नोट्स (11 Dec 2026 to 18 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 29,
-  "total_count": 115,
+  "short_notes_count": 36,
+  "total_count": 114,
   "long_form_count": 43,
-  "pib_count": 34,
+  "pib_count": 35,
   "short_notes_official_links": [
+    {
+      "domain": "commerce.gov.in",
+      "label": "www.commerce.gov.in",
+      "url": "https://www.commerce.gov.in/"
+    },
+    {
+      "domain": "indiacode.gov.in",
+      "label": "www.indiacode.gov.in",
+      "url": "https://indiacode.gov.in"
+    },
+    {
+      "domain": "isro.gov.in",
+      "label": "www.isro.gov.in",
+      "url": "https://www.isro.gov.in/"
+    },
+    {
+      "domain": "moef.gov.in",
+      "label": "www.moef.gov.in",
+      "url": "https://moef.gov.in/"
+    },
     {
       "domain": "haryana.gov.in",
       "label": "www.haryana.gov.in",
@@ -25,11 +45,6 @@
       "domain": "prharyana.gov.in",
       "label": "www.prharyana.gov.in",
       "url": "https://prharyana.gov.in/"
-    },
-    {
-      "domain": "commerce.gov.in",
-      "label": "www.commerce.gov.in",
-      "url": "https://www.commerce.gov.in/"
     },
     {
       "domain": "pib.gov.in",
@@ -52,11 +67,6 @@
       "url": "https://www.icmr.gov.in/"
     },
     {
-      "domain": "moef.gov.in",
-      "label": "www.moef.gov.in",
-      "url": "https://moef.gov.in/"
-    },
-    {
       "domain": "main.sci.gov.in",
       "label": "www.main.sci.gov.in",
       "url": "https://main.sci.gov.in/"
@@ -70,11 +80,6 @@
       "domain": "kheloindia.gov.in",
       "label": "www.kheloindia.gov.in",
       "url": "https://www.kheloindia.gov.in/"
-    },
-    {
-      "domain": "indiacode.gov.in",
-      "label": "www.indiacode.gov.in",
-      "url": "https://indiacode.gov.in"
     },
     {
       "domain": "india.gov.in",
@@ -95,11 +100,6 @@
       "domain": "mof.gov.in",
       "label": "www.mof.gov.in",
       "url": "https://mof.gov.in/"
-    },
-    {
-      "domain": "isro.gov.in",
-      "label": "www.isro.gov.in",
-      "url": "https://www.isro.gov.in/"
     },
     {
       "domain": "greentribunal.gov.in",
@@ -123,31 +123,69 @@
     }
   ],
   "short_notes_official_urls": [
+    "https://www.commerce.gov.in/",
+    "https://indiacode.gov.in",
+    "https://www.isro.gov.in/",
+    "https://moef.gov.in/",
     "https://www.haryana.gov.in",
     "https://prharyana.gov.in/",
-    "https://www.commerce.gov.in/",
     "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
     "https://www.education.gov.in/",
     "https://www.mohfw.gov.in/",
     "https://www.icmr.gov.in/",
-    "https://moef.gov.in/",
     "https://main.sci.gov.in/",
     "http://yas.gov.in/",
     "https://www.kheloindia.gov.in/",
-    "https://indiacode.gov.in",
     "https://www.india.gov.in/",
     "https://www.rbi.org.in/",
     "https://www.indiabudget.gov.in/",
     "https://mof.gov.in/",
-    "https://www.isro.gov.in/",
     "https://www.greentribunal.gov.in/",
     "https://highcourtchd.gov.in/",
     "https://www.mod.gov.in/",
     "https://www.drdo.gov.in/"
   ],
-  "short_notes_disclaimer": "Disclaimer: This is an independent educational app for competitive exam preparation and is not a government app. Short Notes contain exam-oriented question-answer pairs compiled into their best-fitting categories. Official websites for verification: www.haryana.gov.in, www.prharyana.gov.in, www.commerce.gov.in, www.pib.gov.in, www.education.gov.in, www.mohfw.gov.in, www.icmr.gov.in, www.moef.gov.in, www.main.sci.gov.in, www.yas.gov.in, www.kheloindia.gov.in, www.indiacode.gov.in, www.india.gov.in, www.rbi.org.in, www.indiabudget.gov.in, www.mof.gov.in, www.isro.gov.in, www.greentribunal.gov.in, www.highcourtchd.gov.in, www.mod.gov.in, www.drdo.gov.in.",
-  "short_notes_disclaimer_hi": "अस्वीकरण: यह एक स्वतंत्र शैक्षिक ऐप है और यह सरकारी ऐप नहीं है। संक्षिप्त नोट्स प्रतियोगी परीक्षाओं की तैयारी के लिए तैयार किए गए प्रश्न-उत्तर हैं, जिनकी आधिकारिक पुष्टि संबंधित सरकारी पोर्टल पर करें। आधिकारिक वेबसाइटें: www.haryana.gov.in, www.prharyana.gov.in, www.commerce.gov.in, www.pib.gov.in, www.education.gov.in, www.mohfw.gov.in, www.icmr.gov.in, www.moef.gov.in, www.main.sci.gov.in, www.yas.gov.in, www.kheloindia.gov.in, www.indiacode.gov.in, www.india.gov.in, www.rbi.org.in, www.indiabudget.gov.in, www.mof.gov.in, www.isro.gov.in, www.greentribunal.gov.in, www.highcourtchd.gov.in, www.mod.gov.in, www.drdo.gov.in.",
+  "short_notes_disclaimer": "Disclaimer: This is an independent educational app for competitive exam preparation and is not a government app. Short Notes contain exam-oriented question-answer pairs compiled into their best-fitting categories. Official websites for verification: www.commerce.gov.in, www.indiacode.gov.in, www.isro.gov.in, www.moef.gov.in, www.haryana.gov.in, www.prharyana.gov.in, www.pib.gov.in, www.education.gov.in, www.mohfw.gov.in, www.icmr.gov.in, www.main.sci.gov.in, www.yas.gov.in, www.kheloindia.gov.in, www.india.gov.in, www.rbi.org.in, www.indiabudget.gov.in, www.mof.gov.in, www.greentribunal.gov.in, www.highcourtchd.gov.in, www.mod.gov.in, www.drdo.gov.in.",
+  "short_notes_disclaimer_hi": "अस्वीकरण: यह एक स्वतंत्र शैक्षिक ऐप है और यह सरकारी ऐप नहीं है। संक्षिप्त नोट्स प्रतियोगी परीक्षाओं की तैयारी के लिए तैयार किए गए प्रश्न-उत्तर हैं, जिनकी आधिकारिक पुष्टि संबंधित सरकारी पोर्टल पर करें। आधिकारिक वेबसाइटें: www.commerce.gov.in, www.indiacode.gov.in, www.isro.gov.in, www.moef.gov.in, www.haryana.gov.in, www.prharyana.gov.in, www.pib.gov.in, www.education.gov.in, www.mohfw.gov.in, www.icmr.gov.in, www.main.sci.gov.in, www.yas.gov.in, www.kheloindia.gov.in, www.india.gov.in, www.rbi.org.in, www.indiabudget.gov.in, www.mof.gov.in, www.greentribunal.gov.in, www.highcourtchd.gov.in, www.mod.gov.in, www.drdo.gov.in.",
   "short_notes": [
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "International Relations",
+      "question": "India signed a landmark comprehensive trade pact encompassing roughly two billion people with which major global economic bloc?",
+      "question_hi": "भारत ने लगभग दो अरब लोगों को कवर करने वाले किस प्रमुख वैश्विक आर्थिक ब्लॉक के साथ एक ऐतिहासिक व्यापक व्यापार समझौते पर हस्ताक्षर किए?",
+      "answer": "The European Union (EU).",
+      "answer_hi": "यूरोपीय संघ (ईयू)।",
+      "text": "India signed a landmark comprehensive trade pact encompassing roughly two billion people with which major global economic bloc?",
+      "text_hi": "भारत ने लगभग दो अरब लोगों को कवर करने वाले किस प्रमुख वैश्विक आर्थिक ब्लॉक के साथ एक ऐतिहासिक व्यापक व्यापार समझौते पर हस्ताक्षर किए?",
+      "additional_facts": [
+        "The mega deal liberalizes trade for 99% of Indian exports.",
+        "European leaders welcomed the pact for connecting commerce with jobs, security cooperation, and strategic autonomy."
+      ],
+      "additional_facts_hi": [
+        "इस मेगा डील ने भारत के 99% निर्यात के लिए व्यापार को उदार बनाया है।",
+        "यूरोपीय नेताओं ने वाणिज्य को रोजगार, सुरक्षा सहयोग और रणनीतिक स्वायत्तता से जोड़ने के लिए इस समझौते का स्वागत किया।"
+      ]
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Environment & Ecology",
+      "question": "Which judicial body recently barred construction on Ganga floodplains and mandated satellite surveillance for real-time encroachment detection?",
+      "question_hi": "किस न्यायिक निकाय ने हाल ही में गंगा के बाढ़ के मैदानों पर निर्माण पर प्रतिबंध लगा दिया और वास्तविक समय में अतिक्रमण का पता लगाने के लिए उपग्रह निगरानी के निर्देश दिए?",
+      "answer": "The Supreme Court of India.",
+      "answer_hi": "भारत का सुप्रीम कोर्ट।",
+      "text": "Which judicial body recently barred construction on Ganga floodplains and mandated satellite surveillance for real-time encroachment detection?",
+      "text_hi": "किस न्यायिक निकाय ने हाल ही में गंगा के बाढ़ के मैदानों पर निर्माण पर प्रतिबंध लगा दिया और वास्तविक समय में अतिक्रमण का पता लगाने के लिए उपग्रह निगरानी के निर्देश दिए?",
+      "additional_facts": [
+        "The directive aims to protect river ecosystems and preserve natural groundwater recharge.",
+        "The latest amendment addresses pollution sources and pressures on riverbanks."
+      ],
+      "additional_facts_hi": [
+        "इस निर्देश का उद्देश्य नदी पारिस्थितिकी तंत्र की रक्षा करना और प्राकृतिक भूजल पुनर्भरण को संरक्षित करना है।",
+        "नवीनतम संशोधन नदी के किनारों पर प्रदूषण स्रोतों और दबावों को संबोधित करता है।"
+      ]
+    },
     {
       "date": "17 Dec 2026",
       "region": "Haryana",
@@ -336,25 +374,6 @@
       "additional_facts_hi": [
         "इंडियन प्रीमियर लीग फ्रेंचाइजी टीमों द्वारा प्रतिवर्ष खेली जाने वाली एक पेशेवर ट्वेंटी-20 क्रिकेट लीग है।",
         "फ्रैंचाइज़ी-आधारित खेल लीगों में खिलाड़ी नीलामियों में जटिल वित्तीय बोलियां और वेतन सीमा नियम शामिल होते हैं।"
-      ]
-    },
-    {
-      "date": "17 Dec 2026",
-      "region": "India",
-      "category": "International Relations",
-      "question": "Which two major global economies signed a historic Free Trade Agreement (FTA) covering about two billion people and a quarter of global GDP, hailed by Prime Minister Narendra Modi as a historic turning point?",
-      "question_hi": "किन दो प्रमुख वैश्विक अर्थव्यवस्थाओं ने लगभग दो अरब लोगों और वैश्विक जीडीपी के एक चौथाई हिस्से को कवर करने वाले ऐतिहासिक मुक्त व्यापार समझौते (FTA) पर हस्ताक्षर किए, जिसे प्रधानमंत्री नरेंद्र मोदी ने एक ऐतिहासिक मोड़ बताया?",
-      "answer": "India and the European Union (EU) (Covering Horizon Europe programme of €93.5 billion)",
-      "answer_hi": "भारत और यूरोपीय संघ (EU) (93.5 बिलियन यूरो के हूपर क्षितिज यूरोप कार्यक्रम को शामिल करते हुए)",
-      "text": "Which two major global economies signed a historic Free Trade Agreement (FTA) covering about two billion people and a quarter of global GDP, hailed by Prime Minister Narendra Modi as a historic turning point?",
-      "text_hi": "किन दो प्रमुख वैश्विक अर्थव्यवस्थाओं ने लगभग दो अरब लोगों और वैश्विक जीडीपी के एक चौथाई हिस्से को कवर करने वाले ऐतिहासिक मुक्त व्यापार समझौते (FTA) पर हस्ताक्षर किए, जिसे प्रधानमंत्री नरेंद्र मोदी ने एक ऐतिहासिक मोड़ बताया?",
-      "additional_facts": [
-        "Horizon Europe is the EU's key funding programme for research and innovation with a substantial budget.",
-        "India's foreign policy increasingly emphasizes deep economic integration and strategic partnerships with developed blocs."
-      ],
-      "additional_facts_hi": [
-        "हॉराइजन यूरोप एक बड़े बजट के साथ अनुसंधान और नवाचार के लिए यूरोपीय संघ का प्रमुख वित्त पोषण कार्यक्रम है।",
-        "भारत की विदेश नीति तेजी से विकसित ब्लॉकों के साथ गहरे आर्थिक और रणनीतिक साझेदारी पर जोर देती है।"
       ]
     },
     {
@@ -645,25 +664,6 @@
     {
       "date": "17 Dec 2026",
       "region": "India",
-      "category": "Environment & Ecology",
-      "question": "Which judicial body recently banned construction in the entire 100-year floodplain zone of the Ganga and ordered satellite surveillance?",
-      "question_hi": "किस न्यायिक निकाय ने हाल ही में गंगा के पूरे 100-वर्षीय बाढ़ के मैदान (floodplain) क्षेत्र में निर्माण पर प्रतिबंध लगा दिया और उपग्रह निगरानी का आदेश दिया?",
-      "answer": "The Supreme Court of India.",
-      "answer_hi": "भारत का सुप्रीम कोर्ट।",
-      "text": "Which judicial body recently banned construction in the entire 100-year floodplain zone of the Ganga and ordered satellite surveillance?",
-      "text_hi": "किस न्यायिक निकाय ने हाल ही में गंगा के पूरे 100-वर्षीय बाढ़ के मैदान (floodplain) क्षेत्र में निर्माण पर प्रतिबंध लगा दिया और उपग्रह निगरानी का आदेश दिया?",
-      "additional_facts": [
-        "The judicial intervention aims to reduce pollution sources and preserve natural groundwater recharge.",
-        "Banks of the Ganga and its tributaries along with floodplains are mandated to be maintained ecologically."
-      ],
-      "additional_facts_hi": [
-        "इस न्यायिक हस्तक्षेप का उद्देश्य प्रदूषण के स्रोतों को कम करना और प्राकृतिक भूजल पुनर्भरण को संरक्षित करना है।",
-        "गंगा और उसकी सहायक नदियों के किनारों और बाढ़ के मैदानों को पारिस्थितिक रूप से बनाए रखने का निर्देश दिया गया है।"
-      ]
-    },
-    {
-      "date": "17 Dec 2026",
-      "region": "India",
       "category": "Environment & Biodiversity",
       "question": "Which is India’s sole island-dwelling cobra species that faces severe conservation challenges due to human-wildlife conflict?",
       "question_hi": "मानव-वन्यजीव संघर्ष के कारण गंभीर संरक्षण चुनौतियों का सामना करने वाली भारत की एकमात्र द्वीप-वासी कोबरा प्रजाति कौन सी है?",
@@ -698,9 +698,370 @@
         "यह बैठक रूस-यूक्रेन युद्ध को समाप्त करने के लिए नए सिरे से किए जा रहे अंतरराष्ट्रीय कूटनीतिक प्रयासों के बीच हुई।",
         "चर्चा मुख्य रूप से स्थायी शांति की दिशा में कूटनीतिक रास्तों पर केंद्रित थी।"
       ]
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "category": "Governance & Administration",
+      "question": "How many senior officers were recently reassigned in a major administrative reshuffle by the Haryana government?",
+      "question_hi": "हाल ही में हरियाणा सरकार द्वारा एक बड़े प्रशासनिक फेरबदल के तहत कितने वरिष्ठ अधिकारियों को नए पद सौंपे गए?",
+      "answer": "A total of 31 officers, comprising 17 IAS, 13 HCS, and 1 IFoS officer, were assigned new postings.",
+      "answer_hi": "कुल 31 अधिकारियों को, जिनमें 17 आईएएस, 13 एचसीएस और 1 आईएफओएस अधिकारी शामिल हैं, नए पद सौंपे गए।",
+      "text": "How many senior officers were recently reassigned in a major administrative reshuffle by the Haryana government?",
+      "text_hi": "हाल ही में हरियाणा सरकार द्वारा एक बड़े प्रशासनिक फेरबदल के तहत कितने वरिष्ठ अधिकारियों को नए पद सौंपे गए?",
+      "additional_facts": [
+        "The reshuffle aimed to streamline governance across various departments in the state.",
+        "IAS stands for Indian Administrative Service, and HCS stands for Haryana Civil Services."
+      ],
+      "additional_facts_hi": [
+        "इस फेरबदल का उद्देश्य राज्य के विभिन्न विभागों में शासन को सुव्यवस्थित करना था।",
+        "आईएएस का पूर्ण रूप भारतीय प्रशासनिक सेवा है।"
+      ]
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "category": "Agriculture & Livestock",
+      "question": "What is the approximate total number of cattle accommodated in registered gaushalas across Haryana, as announced by Chief Minister Nayab Saini?",
+      "question_hi": "मुख्यमंत्री नायब सैनी की घोषणा के अनुसार, हरियाणा भर में पंजीकृत गोशालाओं में रखे गए मवेशियों की कुल संख्या लगभग कितनी हो गई है?",
+      "answer": "The total number of cattle in registered gaushalas has crossed the 4 lakh mark.",
+      "answer_hi": "पंजीकृत गोशालाओं में मवेशियों की कुल संख्या 4 लाख के आंकड़े को पार कर गई है।",
+      "text": "What is the approximate total number of cattle accommodated in registered gaushalas across Haryana, as announced by Chief Minister Nayab Saini?",
+      "text_hi": "मुख्यमंत्री नायब सैनी की घोषणा के अनुसार, हरियाणा भर में पंजीकृत गोशालाओं में रखे गए मवेशियों की कुल संख्या लगभग कितनी हो गई है?",
+      "additional_facts": [
+        "The state government supports various animal welfare and shelter programs.",
+        "Cattle welfare and management are critical administrative focus areas in agrarian states like Haryana."
+      ],
+      "additional_facts_hi": [
+        "राज्य सरकार विभिन्न पशु कल्याण और आश्रय कार्यक्रमों का समर्थन करती है।",
+        "हरियाणा जैसे कृषि प्रधान राज्यों में मवेशी कल्याण और प्रबंधन प्रमुख प्रशासनिक फोकस क्षेत्र हैं।"
+      ]
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "category": "Sports",
+      "question": "Which state's women's team advanced to the summit clash of the Senior National Badminton Championships, propelled by players like Unnati?",
+      "question_hi": "उन्नति जैसी खिलाड़ियों के प्रदर्शन के दम पर किस राज्य की महिला टीम सीनियर राष्ट्रीय बैडमिंटन चैंपियनशिप के फाइनल में पहुंची है?",
+      "answer": "Haryana's women's team.",
+      "answer_hi": "हरियाणा की महिला टीम।",
+      "text": "Which state's women's team advanced to the summit clash of the Senior National Badminton Championships, propelled by players like Unnati?",
+      "text_hi": "उन्नति जैसी खिलाड़ियों के प्रदर्शन के दम पर किस राज्य की महिला टीम सीनियर राष्ट्रीय बैडमिंटन चैंपियनशिप के फाइनल में पहुंची है?",
+      "additional_facts": [
+        "The tournament witnessed top-tier shuttlers competing at the national level.",
+        "Haryana has increasingly produced elite badminton talent in recent years."
+      ],
+      "additional_facts_hi": [
+        "इस टूर्नामेंट में राष्ट्रीय स्तर पर शीर्ष स्तर के शटलरों ने प्रतिस्पर्धा की।",
+        "हरियाणा ने हाल के वर्षों में लगातार उत्कृष्ट बैडमिंटन प्रतिभाएं दी हैं।"
+      ]
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "category": "Environment & Infrastructure",
+      "question": "According to government data presented in the Haryana Assembly, approximately how many water samples failed bacteriological tests over a span of six years?",
+      "question_hi": "हरियाणा विधानसभा में प्रस्तुत सरकारी आंकड़ों के अनुसार, 6 साल की अवधि में लगभग कितने पानी के नमूने बैक्टीरियोलॉजिकल परीक्षण में विफल रहे?",
+      "answer": "Approximately 1 lakh water samples.",
+      "answer_hi": "लगभग 1 लाख पानी के नमूने।",
+      "text": "According to government data presented in the Haryana Assembly, approximately how many water samples failed bacteriological tests over a span of six years?",
+      "text_hi": "हरियाणा विधानसभा में प्रस्तुत सरकारी आंकड़ों के अनुसार, 6 साल की अवधि में लगभग कितने पानी के नमूने बैक्टीरियोलॉजिकल परीक्षण में विफल रहे?",
+      "additional_facts": [
+        "The data highlighted critical challenges in rural and urban drinking water purity.",
+        "Safe drinking water is a key priority under national missions like the Jal Jeevan Mission."
+      ],
+      "additional_facts_hi": [
+        "इन आंकड़ों ने ग्रामीण और शहरी पेयजल शुद्धता में गंभीर चुनौतियों को उजागर किया।",
+        "जल जीवन मिशन जैसे राष्ट्रीय अभियानों के तहत सुरक्षित पेयजल एक प्रमुख प्राथमिकता है।"
+      ]
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "question": "What is the cumulative penalty levied by the Reserve Bank of India (RBI) on 14 banks due to regulatory violations involving KYC and customer service norms?",
+      "question_hi": "केवाईसी और ग्राहक सेवा मानदंडों से संबंधित उल्लंघनों के लिए भारतीय रिजर्व बैंक (आरबीआई) द्वारा 14 बैंकों पर कुल कितना जुर्माना लगाया गया है?",
+      "answer": "Rs 6.62 crore.",
+      "answer_hi": "6.62 करोड़ रुपये।",
+      "text": "What is the cumulative penalty levied by the Reserve Bank of India (RBI) on 14 banks due to regulatory violations involving KYC and customer service norms?",
+      "text_hi": "केवाईसी और ग्राहक सेवा मानदंडों से संबंधित उल्लंघनों के लिए भारतीय रिजर्व बैंक (आरबीआई) द्वारा 14 बैंकों पर कुल कितना जुर्माना लगाया गया है?",
+      "additional_facts": [
+        "The RBI enforces strict regulatory oversight to ensure banking compliance and protect consumer interests.",
+        "The Reserve Bank of India was established on April 1, 1935."
+      ],
+      "additional_facts_hi": [
+        "आरबीआई बैंकिंग अनुपालन सुनिश्चित करने और उपभोक्ता हितों की रक्षा के लिए सख्त विनियामक निगरानी लागू करता है।",
+        "भारतीय रिजर्व बैंक की स्थापना 1 अप्रैल 1935 को हुई थी।"
+      ]
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "question": "Outflows linked to tax payments drove the Indian banking system liquidity deficit to a near two-year high of how much?",
+      "question_hi": "कर भुगतानों से जुड़े बहिर्प्रवाह के कारण भारतीय बैंकिंग प्रणाली का तरलता घाटा लगभग दो साल के उच्चतम स्तर पर पहुंचकर कितना हो गया?",
+      "answer": "Rs 2.85 lakh crore.",
+      "answer_hi": "2.85 लाख करोड़ रुपये।",
+      "text": "Outflows linked to tax payments drove the Indian banking system liquidity deficit to a near two-year high of how much?",
+      "text_hi": "कर भुगतानों से जुड़े बहिर्प्रवाह के कारण भारतीय बैंकिंग प्रणाली का तरलता घाटा लगभग दो साल के उच्चतम स्तर पर पहुंचकर कितना हो गया?",
+      "additional_facts": [
+        "Advance tax payments significantly drained liquidity from domestic financial institutions.",
+        "Liquidity deficit indicates a shortage of funds in the banking system relative to demand."
+      ],
+      "additional_facts_hi": [
+        "अग्रिम कर भुगतानों ने घरेलू वित्तीय संस्थानों से तरलता को काफी हद तक कम कर दिया।",
+        "तरलता घाटा मांग के मुकाबले बैंकिंग प्रणाली में धन की कमी को इंगित करता है।"
+      ]
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Disaster Management & Safety",
+      "question": "What is the reported death toll in the tragic coal mine disaster following an industrial blast in West Bengal?",
+      "question_hi": "पश्चिम बंगाल में एक औद्योगिक विस्फोट के बाद हुई दुखद कोयला खदान आपदा में मरने वालों की संख्या कितनी बताई गई है?",
+      "answer": "36 deaths.",
+      "answer_hi": "36 मौतें।",
+      "text": "What is the reported death toll in the tragic coal mine disaster following an industrial blast in West Bengal?",
+      "text_hi": "पश्चिम बंगाल में एक औद्योगिक विस्फोट के बाद हुई दुखद कोयला खदान आपदा में मरने वालों की संख्या कितनी बताई गई है?",
+      "additional_facts": [
+        "Intensive multi-agency rescue operations faced challenges due to toxic gas hazards and debris.",
+        "Specialized domestic and foreign experts were involved in monitoring safety parameters during the rescue."
+      ],
+      "additional_facts_hi": [
+        "विषाक्त गैस के खतरों और मलबे के कारण गहन बहु-एजेंसी बचाव अभियानों को चुनौतियों का सामना करना पड़ा।",
+        "बचाव के दौरान सुरक्षा मापदंडों की निगरानी में विशिष्ट घरेलू और विदेशी विशेषज्ञ शामिल थे।"
+      ]
     }
   ],
   "items": [
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Indian Banking System Liquidity Deficit Surges to Multi-Year High Amid Tax Outflows",
+      "title_hi": "कर बहिर्वाह के बीच भारतीय बैंकिंग प्रणाली का तरलता घाटा बहु-वर्षीय उच्च स्तर पर पहुंचा",
+      "details": "• Key Event / Context: India's banking sector experienced a sudden tightening of cash availability and a pronounced liquidity crunch driven by heavy corporate and advance tax payments.\n• Major Highlights & Figures: Banking system liquidity slipped into a deficit, surging significantly to reach a near two-year high of ₹2.85 lakh crore following massive seasonal tax outflows (compared to initial tighter periods of around ₹42,000 crore).\n• Significance / Impact: Impacts short-term interbank borrowing rates, drives up rates such as the weighted average call rate (WACR), and prompts central bank interventions including potential liquidity injection operations by the Reserve Bank of India (RBI) to stabilize short-term interest rates.\n• Exam Point: RBI liquidity management tools, Liquidity Adjustment Facility (LAF), Variable Rate Repo (VRR) auctions, Repo/Reverse Repo rates, and banking system dynamics are core economics syllabus items.\n• Additional Facts:\n➤ The Liquidity Adjustment Facility (LAF) is the RBI's primary monetary policy tool used to aid banks in adjusting their daily liquidity mismatches through repo and reverse repo operations.\n➤ Excessive government spending or seasonal tax outflows can cause sudden cash crunches in the banking sector, leading to spikes in overnight borrowing rates.\n➤ A liquidity deficit in the banking system typically drives up short-term interest rates, such as the weighted average call rate (WACR).\n➤ Advance tax installments are paid by corporate entities and individuals quarterly, often resulting in massive temporary liquidity withdrawals from the banking system.\n• Additional Facts:\n➤ The Liquidity Adjustment Facility (LAF) is the RBI's primary monetary policy tool used to aid banks in adjusting their daily liquidity mismatches through repo and reverse repo operations.\n➤ Excessive government spending or seasonal tax outflows can cause sudden cash crunches in the banking sector, leading to spikes in overnight borrowing rates.\n➤ A liquidity deficit in the banking system typically drives up short-term interest rates, such as the weighted average call rate (WACR).\n• Official Website: https://www.indiabudget.gov.in/, https://www.rbi.org.in/, https://mof.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: भारी कॉर्पोरेट और अग्रिम कर भुगतान के कारण भारत के बैंकिंग क्षेत्र में नकदी उपलब्धता में अचानक कसाव और स्पष्ट तरलता संकट पैदा हो गया।\n• प्रमुख तथ्य व आँकड़े: भारी मौसमी कर बहिर्वाह के बाद बैंकिंग प्रणाली का तरलता घाटा काफी बढ़ गया और यह लगभग दो साल के उच्चतम स्तर 2.85 लाख करोड़ रुपये पर पहुंच गया (जो शुरुआती तंग अवधि के दौरान लगभग 42,000 करोड़ रुपये था)।\n• महत्व व प्रभाव: यह अल्पकालिक अंतरबैंक उधार दरों को प्रभावित करता है, भारित औसत कॉल दर (WACR) जैसी दरों को बढ़ाता है, और अल्पकालिक ब्याज दरों को स्थिर करने के लिए भारतीय रिजर्व बैंक (RBI) द्वारा संभावित नकदी इंजेक्शन संचालन सहित केंद्रीय बैंक के हस्तक्षेप को प्रेरित करता है।\n• परीक्षा बिंदु: आरबीआई तरलता प्रबंधन उपकरण, तरलता समायोजन सुविधा (LAF), परिवर्तनीय दर रेपो (VRR) नीलामियां, रेपो/रिवर्स रेपो दरें और बैंकिंग प्रणाली की गतिशीलता मुख्य अर्थशास्त्र पाठ्यक्रम की वस्तुएं हैं।\n• अतिरिक्त तथ्य:\n➤ तरलता समायोजन सुविधा (LAF) रेपो और रिवर्स रेपो संचालन के माध्यम से बैंकों को उनकी दैनिक तरलता बेमेल को समायोजित करने में सहायता के लिए आरबीआई का प्राथमिक मौद्रिक नीति उपकरण है।\n➤ अत्यधिक सरकारी खर्च या मौसमी कर बहिर्वाह बैंकिंग क्षेत्र में अचानक नकदी संकट का कारण बन सकता है, जिससे रातोंरात उधार दरों में उछाल आ सकता है।\n➤ बैंकिंग प्रणाली में तरलता घाटा आमतौर पर भारित औसत कॉल दर (WACR) जैसी अल्पकालिक ब्याज दरों को बढ़ा देता है।\n➤ कॉर्पोरेट संस्थाओं और व्यक्तियों द्वारा त्रैमासिक रूप से अग्रिम कर की किस्तें चुकाई जाती हैं, जिसके परिणामस्वरूप अक्सर बैंकिंग प्रणाली से भारी मात्रा में अस्थायी तरलता निकासी होती है।\n• अतिरिक्त तथ्य:\n➤ तरलता समायोजन सुविधा (LAF) रेपो और रिवर्स रेपो संचालन के माध्यम से बैंकों को उनकी दैनिक तरलता बेमेल को समायोजित करने में सहायता के लिए आरबीआई का प्राथमिक मौद्रिक नीति उपकरण है।\n➤ अत्यधिक सरकारी खर्च या मौसमी कर बहिर्वाह बैंकिंग क्षेत्र में अचानक नकदी संकट का कारण बन सकता है, जिससे रातोंरात उधार दरों में उछाल आ सकता है।\n➤ बैंकिंग प्रणाली में तरलता घाटा आमतौर पर भारित औसत कॉल दर (WACR) जैसी अल्पकालिक ब्याज दरों को बढ़ा देता है।\n• आधिकारिक वेबसाइट: https://www.indiabudget.gov.in/, https://www.rbi.org.in/, https://mof.gov.in/",
+      "lang_hi": "कर बहिर्वाह के बीच भारतीय बैंकिंग प्रणाली का तरलता घाटा बहु-वर्षीय उच्च स्तर पर पहुंचा",
+      "additional_facts": [
+        "The Liquidity Adjustment Facility (LAF) is the RBI's primary monetary policy tool used to aid banks in adjusting their daily liquidity mismatches through repo and reverse repo operations.",
+        "Excessive government spending or seasonal tax outflows can cause sudden cash crunches in the banking sector, leading to spikes in overnight borrowing rates.",
+        "A liquidity deficit in the banking system typically drives up short-term interest rates, such as the weighted average call rate (WACR)."
+      ],
+      "additional_facts_hi": [
+        "तरलता समायोजन सुविधा (LAF) रेपो और रिवर्स रेपो संचालन के माध्यम से बैंकों को उनकी दैनिक तरलता बेमेल को समायोजित करने में सहायता के लिए आरबीआई का प्राथमिक मौद्रिक नीति उपकरण है।",
+        "अत्यधिक सरकारी खर्च या मौसमी कर बहिर्वाह बैंकिंग क्षेत्र में अचानक नकदी संकट का कारण बन सकता है, जिससे रातोंरात उधार दरों में उछाल आ सकता है।",
+        "बैंकिंग प्रणाली में तरलता घाटा आमतौर पर भारित औसत कॉल दर (WACR) जैसी अल्पकालिक ब्याज दरों को बढ़ा देता है।"
+      ],
+      "official_source_url": "https://www.indiabudget.gov.in/",
+      "official_source_domain": "indiabudget.gov.in",
+      "official_source_urls": [
+        "https://www.indiabudget.gov.in/",
+        "https://www.rbi.org.in/",
+        "https://mof.gov.in/"
+      ],
+      "official_source_domains": [
+        "indiabudget.gov.in",
+        "rbi.org.in",
+        "mof.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "indiabudget.gov.in",
+          "label": "www.indiabudget.gov.in",
+          "url": "https://www.indiabudget.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "mof.gov.in",
+          "label": "www.mof.gov.in",
+          "url": "https://mof.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "requires_official_source": false,
+      "official_source_label": "Official Website: https://www.indiabudget.gov.in/, https://www.rbi.org.in/, https://mof.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.indiabudget.gov.in/, https://www.rbi.org.in/, https://mof.gov.in/",
+      "merged_updated": true
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Economy & Trade",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "India and European Union Sign Landmark Free Trade Agreement",
+      "title_hi": "भारत और यूरोपीय संघ ने ऐतिहासिक मुक्त व्यापार समझौते पर हस्ताक्षर किए",
+      "details": "• Key Event / Context: India and the European Union officially signed a historic Free Trade Agreement (FTA) in Brussels, hailed by Prime Minister Narendra Modi as a historic turning point in global economic diplomacy and bilateral relations, and described by EU Chief Ursula von der Leyen as the 'mother of all deals'.\n• Major Highlights & Figures: The comprehensive pact covers approximately two billion people, represents 25% (one-quarter) of global GDP, liberalizes trade for 99% of Indian exports, and includes India officially joining the €93.5 billion Horizon Europe research and innovation programme, with trade deals also advancing with the US and Canada.\n• Significance / Impact: The agreement significantly expands bilateral trade across sectors like AI, chips, quantum tech, boosts electronics, MSMEs, enhances manufacturing, expands export horizons globally, drives joint innovation, economic integration, tackles global challenges, and deepens geopolitical and strategic cooperation between India and European nations.\n• Exam Point: FTAs are governed under international trade laws and regulated by the World Trade Organization (WTO) framework, while Horizon Europe serves as the EU's key funding programme for research and innovation with a budget of €93.5 billion, and trade agreements involving the EU require complex consensus across member states and ratification by the European Parliament.\n• Additional Facts:\n➤ The World Trade Organization (WTO), headquartered in Geneva, Switzerland, regulates international trade and ensures that trade flows smoothly, predictably, and freely.\n➤ Horizon Europe is the European Union's key funding programme for research and innovation with a budget of €93.5 billion, tackling climate change and helping to achieve the UN Sustainable Development Goals.\n➤ Free Trade Agreements (FTAs) typically involve reciprocal reductions or eliminations of tariffs and non-tariff barriers on goods and services between participating nations.\n• Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.mod.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: भारत और यूरोपीय संघ ने ब्रसेल्स में आधिकारिक तौर पर एक ऐतिहासिक मुक्त व्यापार समझौते (FTA) पर हस्ताक्षर किए, जिसे प्रधानमंत्री नरेंद्र मोदी ने वैश्विक आर्थिक कूटनीति और द्विपक्षीय संबंधों में एक ऐतिहासिक मोड़ बताया, और ईयू प्रमुख उर्सुला वॉन डेर लेयेन ने इसे 'सभी सौदों की जननी' कहा।\n• प्रमुख तथ्य व आँकड़े: इस व्यापक समझौते में लगभग दो अरब लोग शामिल हैं, यह वैश्विक जीडीपी का 25% (एक चौथाई) हिस्सा है, भारत के 99% निर्यात के लिए व्यापार को उदार बनाता है, और भारत आधिकारिक तौर पर €93.5 बिलियन के हॉर्टाइजन यूरोप अनुसंधान और नवाचार कार्यक्रम में शामिल हो गया है, साथ ही अमेरिका और कनाडा के साथ भी व्यापार समझौते आगे बढ़ रहे हैं।\n• महत्व व प्रभाव: यह समझौता एआई, चिप्स, क्वांटम तकनीक जैसे क्षेत्रों में द्विपक्षीय व्यापार का विस्तार करने, इलेक्ट्रॉनिक्स, एमएसएमई को बढ़ावा देने, विनिर्माण में सुधार करने, वैश्विक स्तर पर निर्यात के दायरे का विस्तार करने, संयुक्त नवाचार, आर्थिक एकीकरण और वैश्विक चुनौतियों से निपटने के साथ-साथ भारत और यूरोपीय देशों के बीच भू-राजनीतिक व रणनीतिक सहयोग को गहरा करने के लिए तैयार है।\n• परीक्षा बिंदु: एफटीए अंतरराष्ट्रीय व्यापार कानूनों के तहत शासित होते हैं और विश्व व्यापार संगठन (WTO) ढांचे द्वारा विनियमित होते हैं, जबकि हॉर्टाइजन यूरोप €93.5 बिलियन के बजट के साथ अनुसंधान और नवाचार के लिए यूरोपीय संघ का प्रमुख वित्तपोषण कार्यक्रम है, और ईयू से जुड़े व्यापार समझौतों के लिए सदस्य राज्यों और यूरोपीय संसद में व्यापक आम सहमति तथा अनुसमर्थन की आवश्यकता होती है।\n• अतिरिक्त तथ्य:\n➤ जिनेवा, स्विट्जरलैंड में मुख्यालय वाला विश्व व्यापार संगठन (WTO), अंतर्राष्ट्रीय व्यापार को विनियमित करता है और यह सुनिश्चित करता है कि व्यापार सुचारू रूप से, अनुमानित रूप से और स्वतंत्र रूप से प्रवाहित हो।\n➤ हॉर्टाइजन यूरोप जलवायु परिवर्तन से निपटने और संयुक्त राष्ट्र सतत विकास लक्ष्यों को प्राप्त करने में मदद करने के लिए €93.5 बिलियन के बजट के साथ अनुसंधान और नवाचार के लिए यूरोपीय संघ का प्रमुख वित्तपोषण कार्यक्रम है।\n➤ मुक्त व्यापार समझौते (FTA) में आम तौर पर भाग लेने वाले देशों के बीच वस्तुओं और सेवाओं पर टैरिफ और गैर-टैरिफ बाधाओं में पारस्परिक कटौती या उन्मूलन शामिल होता है।\n• आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.mod.gov.in/",
+      "lang_hi": "भारत और यूरोपीय संघ ने ऐतिहासिक मुक्त व्यापार समझौते पर हस्ताक्षर किए",
+      "additional_facts": [
+        "The World Trade Organization (WTO), headquartered in Geneva, Switzerland, regulates international trade and ensures that trade flows smoothly, predictably, and freely.",
+        "Horizon Europe is the European Union's key funding programme for research and innovation with a budget of €93.5 billion, tackling climate change and helping to achieve the UN Sustainable Development Goals.",
+        "Free Trade Agreements (FTAs) typically involve reciprocal reductions or eliminations of tariffs and non-tariff barriers on goods and services between participating nations."
+      ],
+      "additional_facts_hi": [
+        "जिनेवा, स्विट्जरलैंड में मुख्यालय वाला विश्व व्यापार संगठन (WTO), अंतर्राष्ट्रीय व्यापार को विनियमित करता है और यह सुनिश्चित करता है कि व्यापार सुचारू रूप से, अनुमानित रूप से और स्वतंत्र रूप से प्रवाहित हो।",
+        "हॉर्टाइजन यूरोप जलवायु परिवर्तन से निपटने और संयुक्त राष्ट्र सतत विकास लक्ष्यों को प्राप्त करने में मदद करने के लिए €93.5 बिलियन के बजट के साथ अनुसंधान और नवाचार के लिए यूरोपीय संघ का प्रमुख वित्तपोषण कार्यक्रम है।",
+        "मुक्त व्यापार समझौते (FTA) में आम तौर पर भाग लेने वाले देशों के बीच वस्तुओं और सेवाओं पर टैरिफ और गैर-टैरिफ बाधाओं में पारस्परिक कटौती या उन्मूलन शामिल होता है।"
+      ],
+      "official_source_url": "https://www.meity.gov.in/",
+      "official_source_domain": "meity.gov.in",
+      "official_source_urls": [
+        "https://www.meity.gov.in/",
+        "https://www.dst.gov.in/",
+        "https://www.mod.gov.in/"
+      ],
+      "official_source_domains": [
+        "meity.gov.in",
+        "dst.gov.in",
+        "mod.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "meity.gov.in",
+          "label": "www.meity.gov.in",
+          "url": "https://www.meity.gov.in/"
+        },
+        {
+          "domain": "dst.gov.in",
+          "label": "www.dst.gov.in",
+          "url": "https://www.dst.gov.in/"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "requires_official_source": false,
+      "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.mod.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.mod.gov.in/",
+      "merged_updated": true
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Environment & Disasters",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "West Bengal Chinakuri Coal Mine Explosion and Safety Crisis",
+      "title_hi": "पश्चिम बंगाल चिनकुरी कोयला खदान विस्फोट और सुरक्षा संकट",
+      "details": "• Key Event / Context: A massive methane gas explosion occurred at the Chinakuri Colliery No. 3 in Asansol, West Bengal, triggering intensive multi-agency rescue operations through treacherous paths, toxic gas hazards, and challenging structural debris. Rescue operations and relief measures continue following the disaster, raising nationwide concern over declining safety inspections, aging infrastructure, and worker safety in mining operations.\n• Major Highlights & Figures: The death toll in the coal mine blast has climbed to 36, with approximately 40 miners reported missing, while specialized rescue teams work tirelessly. Mine manager Rakesh Garai has been arrested. Prime Minister Narendra Modi announced an ex-gratia of ₹2 lakh for the kin of the deceased and ₹50,000 for the injured.\n• Significance / Impact: The tragedy highlights critical industrial safety and regulatory compliance gaps, including weak safety enforcement, declining statutory inspections, and serious questions regarding regulatory oversight, labor rights, and accountability of private mining entities. It has triggered strict administrative actions, including arrests, and intensified safety audits across regional mines, drawing urgent attention towards mine management accountability in India.\n• Exam Point: Chinakuri Colliery is located in Asansol, West Bengal, under the jurisdiction of Eastern Coalfields Limited (ECL), a subsidiary of Coal India Limited (CIL). Industrial safety is governed by the Mines Act, 1952, and overseen by the Directorate General of Mines Safety (DGMS), which regulates safety standards in Indian mines. Mine safety regulations, National Disaster Response Force (NDRF) protocols, disaster management protocols, and statutory ex-gratia frameworks are vital areas for administrative and civil services exams.\n• Additional Facts:\n➤ The Mines Act, 1952 provides the core legislative framework and statutory provisions regulating working conditions, occupational health, safety, and welfare of workers in Indian coal and mineral mines.\n➤ The Directorate General of Mines Safety (DGMS), under the Union Ministry of Labour and Employment, is the national regulatory agency for safety and health in Indian mines and oilfields.\n➤ Methane gas explosions in underground coal mines often occur due to inadequate ventilation systems or the accumulation of flammable gases ignited by sparks, prompting rigorous reviews of gas monitoring sensors and emergency evacuation infrastructure.\n• Official Website: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: पश्चिम बंगाल के आसनसोल स्थित चिनकुरी कोलियरी नंबर 3 में एक भीषण मीथेन गैस विस्फोट हुआ, जिसके बाद जहरीली गैस के खतरों और चुनौतीपूर्ण संरचनात्मक मलबे के बीच गहन बहु-एजेंसी बचाव अभियान चल रहा है। इस खदान आपदा के बाद बचाव अभियान और राहत उपाय जारी हैं, जिसने खनन कार्यों में घटती सुरक्षा निरीक्षणों, पुराने बुनियादी ढांचे और श्रमिकों की सुरक्षा पर देशव्यापी चिंता बढ़ा दी है।\n• प्रमुख तथ्य व आँकड़े: कोयला खदान विस्फोट में मरने वालों की संख्या बढ़कर 36 हो गई है, जबकि लगभग 40 खनिक लापता हैं और विशेष बचाव दल लगातार काम कर रहे हैं। खदान प्रबंधक राकेश गराई को गिरफ्तार कर लिया गया है। प्रधानमंत्री नरेंद्र मोदी ने मृतकों के परिजनों के लिए ₹2 लाख और घायलों के लिए ₹50,000 की अनुग्रह राशि की घोषणा की है।\n• महत्व व प्रभाव: इस त्रासदी ने महत्वपूर्ण औद्योगिक सुरक्षा और विनियामक अनुपालन कमियों को उजागर किया है, जिसमें कमजोर सुरक्षा प्रवर्तन, घटते वैधानिक निरीक्षण और निजी खनन संस्थाओं की नियामक निगरानी, श्रम अधिकारों और जवाबदेही पर गंभीर सवाल शामिल हैं। इस घटना के बाद खदान प्रबंधक की गिरफ्तारी सहित कड़ी प्रशासनिक कार्रवाई की गई है, क्षेत्रीय खदानों में सुरक्षा ऑडिट तेज कर दिए गए हैं और भारत में खदान प्रबंधन की जवाबदेही पर तत्काल ध्यान आकर्षित किया गया है।\n• परीक्षा बिंदु: चिनकुरी कोलियरी पश्चिम बंगाल के आसनसोल में स्थित है, जो कोल इंडिया लिमिटेड (CIL) की सहायक कंपनी ईस्टर्न कोलफील्ड्स लिमिटेड (ECL) के अंतर्गत आती है। औद्योगिक सुरक्षा खान अधिनियम, 1952 द्वारा शासित है और इसकी देखरेख खान सुरक्षा महानिदेशालय (DGMS) द्वारा की जाती है जो भारतीय खानों में सुरक्षा मानकों को विनियमित करता है। खदान सुरक्षा नियम, राष्ट्रीय आपदा प्रतिक्रिया बल (NDRF) प्रोटोकॉल, आपदा प्रबंधन प्रोटोकॉल और सरकारी अनुग्रह राशि के प्रावधान प्रशासनिक और सिविल सेवा परीक्षाओं के लिए महत्वपूर्ण हैं।\n• अतिरिक्त तथ्य:\n➤ खान अधिनियम, 1952 भारतीय कोयला और खनिज खानों में श्रमिकों की कार्य परिस्थितियों, व्यावसायिक स्वास्थ्य, सुरक्षा और कल्याणकारी स्थितियों के लिए मुख्य विधायी ढांचा और वैधानिक प्रावधान प्रदान करता है।\n➤ केंद्रीय श्रम और रोजगार मंत्रालय के तहत खान सुरक्षा महानिदेशालय (DGMS), भारतीय खानों और तेल क्षेत्रों में सुरक्षा और स्वास्थ्य के लिए राष्ट्रीय नियामक एजेंसी है।\n➤ भूमिगत कोयला खानों में मीथेन गैस के विस्फोट अक्सर अपर्याप्त वेंटिलेशन प्रणालियों या चिंगारी से प्रज्वलित ज्वलनशील गैसों के संचय के कारण होते हैं, जिसके बाद गैस निगरानी सेंसर और आपातकालीन निकासी बुनियादी ढांचे की कड़ी समीक्षा की जाती है।\n• आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "lang_hi": "पश्चिम बंगाल चिनकुरी कोयला खदान विस्फोट और सुरक्षा संकट",
+      "additional_facts": [
+        "The Mines Act, 1952 provides the core legislative framework and statutory provisions regulating working conditions, occupational health, safety, and welfare of workers in Indian coal and mineral mines.",
+        "The Directorate General of Mines Safety (DGMS), under the Union Ministry of Labour and Employment, is the national regulatory agency for safety and health in Indian mines and oilfields.",
+        "Methane gas explosions in underground coal mines often occur due to inadequate ventilation systems or the accumulation of flammable gases ignited by sparks, prompting rigorous reviews of gas monitoring sensors and emergency evacuation infrastructure."
+      ],
+      "additional_facts_hi": [
+        "खान अधिनियम, 1952 भारतीय कोयला और खनिज खानों में श्रमिकों की कार्य परिस्थितियों, व्यावसायिक स्वास्थ्य, सुरक्षा और कल्याणकारी स्थितियों के लिए मुख्य विधायी ढांचा और वैधानिक प्रावधान प्रदान करता है।",
+        "केंद्रीय श्रम और रोजगार मंत्रालय के तहत खान सुरक्षा महानिदेशालय (DGMS), भारतीय खानों और तेल क्षेत्रों में सुरक्षा और स्वास्थ्य के लिए राष्ट्रीय नियामक एजेंसी है।",
+        "भूमिगत कोयला खानों में मीथेन गैस के विस्फोट अक्सर अपर्याप्त वेंटिलेशन प्रणालियों या चिंगारी से प्रज्वलित ज्वलनशील गैसों के संचय के कारण होते हैं, जिसके बाद गैस निगरानी सेंसर और आपातकालीन निकासी बुनियादी ढांचे की कड़ी समीक्षा की जाती है।"
+      ],
+      "official_source_url": "https://moef.gov.in/",
+      "official_source_domain": "moef.gov.in",
+      "official_source_urls": [
+        "https://moef.gov.in/",
+        "https://www.mohfw.gov.in/",
+        "https://www.icmr.gov.in/"
+      ],
+      "official_source_domains": [
+        "moef.gov.in",
+        "mohfw.gov.in",
+        "icmr.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        },
+        {
+          "domain": "icmr.gov.in",
+          "label": "www.icmr.gov.in",
+          "url": "https://www.icmr.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "requires_official_source": false,
+      "official_source_label": "Official Website: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "merged_updated": true
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Indian Polity & Constitution",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Constitutional Amendments: Delimitation, Women's Reservation, and Preamble Jurisprudence",
+      "title_hi": "संवैधानिक संशोधन: परिसीमन, महिला आरक्षण और प्रस्तावना न्यायशास्त्र",
+      "details": "• Key Event / Context: The Supreme Court is reviewing a PIL challenging the 107th Constitutional Amendment (alleging issues with the Delimitation Act and women's reservations) while simultaneously, the government has initiated the implementation of the 106th Constitutional Amendment Act (Nari Shakti Vandan Adhiniyam) for 33% women's reservation. Separately, the apex court dismissed a plea challenging the 42nd Amendment's insertion of 'Socialist' and 'Secular' into the Preamble.\n• Major Highlights & Figures: The 106th Amendment aims to reserve one-third of seats in the Lok Sabha and State Assemblies for women by 2029, post-census and delimitation, potentially expanding Lok Sabha strength to 850 seats. Meanwhile, the court reaffirmed the 42nd Amendment (1976) as settled constitutional law, and petitioners in the delimitation case argue that legislative anomalies threaten democratic principles and federal balance.\n• Significance / Impact: These developments represent a major structural overhaul of India's electoral map and parliamentary architecture since independence, testing the limits of Article 368 and the basic structure doctrine while reshaping gender empowerment and political representation.\n• Exam Point: Article 368 governs special majorities for amendments; Article 81 defines Lok Sabha composition (max 550 states + 20 UTs); Article 82 mandates seat readjustment post-census via Delimitation Commission; Article 329(a) bars court interference in delimitation laws; the Preamble was amended only once (42nd Act, 1976) adding 'Socialist', 'Secular', and 'Integrity'.\n• Additional Facts:\n➤ The 106th Constitutional Amendment Act mandates that one-third of the total number of seats reserved for Scheduled Castes and Scheduled Tribes shall also be reserved for women.\n➤ The Tenth Schedule of the Constitution contains provisions regarding disqualification on the ground of defection, known as the Anti-Defection Law.\n➤ The Delimitation Commission is a high-powered independent body whose orders have the force of law and cannot be questioned in any court.\n• Official Website: https://www.mod.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: सुप्रीम कोर्ट 107वें संविधान संशोधन (परिसीमन अधिनियम और महिला आरक्षण से संबंधित) को चुनौती देने वाली जनहित याचिका की सुनवाई कर रहा है, जबकि सरकार ने 106वें संविधान संशोधन अधिनियम (नारी शक्ति वंदन अधिनियम) के तहत 33% महिला आरक्षण लागू करने की प्रक्रिया शुरू की है। साथ ही, अदालत ने प्रस्तावना में 'समाजवादी' और 'पंथनिरपेक्ष' शब्दों को जोड़ने वाले 42वें संशोधन को चुनौती देने वाली याचिका खारिज कर दी।\n• प्रमुख तथ्य व आँकड़े: 106वें संशोधन का उद्देश्य अगली जनगणना और परिसीमन के बाद 2029 तक लोकसभा और राज्य विधानसभाओं में महिलाओं के लिए एक तिहाई सीटें आरक्षित करना है, जिससे लोकसभा की संख्या 850 तक बढ़ सकती है। शीर्ष अदालत ने 42वें संशोधन (1976) को संवैधानिक रूप से वैध माना है, जबकि परिसीमन याचिका में विधायी विसंगतियों और संघीय संतुलन पर सवाल उठाए गए हैं।\n• महत्व व प्रभाव: ये घटनाक्रम स्वतंत्रता के बाद से भारत के चुनावी मानचित्र और संसदीय ढांचे के सबसे बड़े संरचनात्मक सुधार का प्रतिनिधित्व करते हैं, जो अनुच्छेद 368 और मूल ढांचा सिद्धांत की सीमाओं का परीक्षण करते हुए लैंगिक सशक्तिकरण और राजनीतिक प्रतिनिधित्व को नया आकार दे रहे हैं।\n• परीक्षा बिंदु: अनुच्छेद 368 संशोधन के लिए विशेष बहुमत निर्धारित करता है; अनुच्छेद 81 लोकसभा की संरचना (550 राज्य + 20 केंद्र शासित प्रदेश) को परिभाषित करता है; अनुच्छेद 82 परिसीमन आयोग के माध्यम से जनगणना के बाद सीट पुनर्समायोजन का प्रावधान करता है; अनुच्छेद 329(a) परिसीमन कानूनों में अदालती हस्तक्षेप को रोकता है; प्रस्तावना में केवल एक बार (42वां संशोधन, 1976) 'समाजवादी', 'पंथनिरपेक्ष' और 'अखंडता' शब्द जोड़े गए थे।\n• अतिरिक्त तथ्य:\n➤ 106वें संविधान संशोधन अधिनियम के अनुसार अनुसूचित जातियों और अनुसूचित जनजातियों के लिए आरक्षित कुल सीटों में से एक तिहाई सीटें महिलाओं के लिए भी आरक्षित होंगी।\n➤ संविधान की दसवीं अनुसूची में दलबदल के आधार पर अयोग्यता से संबंधित प्रावधान हैं, जिन्हें दलबदल विरोधी कानून कहा जाता है।\n➤ परिसीमन आयोग एक उच्च-स्तरीय स्वतंत्र निकाय है जिसके आदेशों का कानून का बल होता है और किसी भी अदालत में सवाल नहीं उठाया जा सकता है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "lang_hi": "संवैधानिक संशोधन: परिसीमन, महिला आरक्षण और प्रस्तावना न्यायशास्त्र",
+      "additional_facts": [
+        "The 106th Constitutional Amendment Act mandates that one-third of the total number of seats reserved for Scheduled Castes and Scheduled Tribes shall also be reserved for women.",
+        "The Tenth Schedule of the Constitution contains provisions regarding disqualification on the ground of defection, known as the Anti-Defection Law.",
+        "The Delimitation Commission is a high-powered independent body whose orders have the force of law and cannot be questioned in any court."
+      ],
+      "additional_facts_hi": [
+        "106वें संविधान संशोधन अधिनियम के अनुसार अनुसूचित जातियों और अनुसूचित जनजातियों के लिए आरक्षित कुल सीटों में से एक तिहाई सीटें महिलाओं के लिए भी आरक्षित होंगी।",
+        "संविधान की दसवीं अनुसूची में दलबदल के आधार पर अयोग्यता से संबंधित प्रावधान हैं, जिन्हें दलबदल विरोधी कानून कहा जाता है।",
+        "परिसीमन आयोग एक उच्च-स्तरीय स्वतंत्र निकाय है जिसके आदेशों का कानून का बल होता है और किसी भी अदालत में सवाल नहीं उठाया जा सकता है।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "yas.gov.in",
+        "kheloindia.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://www.mod.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "merged_updated": true
+    },
     {
       "date": "17 Dec 2026",
       "region": "Haryana",
@@ -1196,60 +1557,6 @@
     {
       "date": "17 Dec 2026",
       "region": "India",
-      "category": "Economy & Banking",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Banking System Liquidity Slips into Deficit Due to Tax Outflows",
-      "title_hi": "कर बहिर्वाह के कारण बैंकिंग प्रणाली की नकदी घाटे में फिसली",
-      "details": "• Key Event / Context: India's banking sector experienced a sudden tightening of cash availability driven by heavy corporate and advance tax payments.\n• Major Highlights & Figures: Banking system liquidity slipped into a deficit of approximately ₹42,000 crore following massive seasonal tax outflows.\n• Significance / Impact: Impacts short-term interbank borrowing rates (like Call Money rates) and prompts potential liquidity injection operations by the Reserve Bank of India (RBI).\n• Exam Point: RBI liquidity management tools, LAF (Liquidity Adjustment Facility), Repo/Reverse Repo rates, and banking system dynamics are core economics syllabus items.\n• Additional Facts:\n➤ The Liquidity Adjustment Facility (LAF) is the RBI's primary monetary policy tool for controlling liquidity through repo and reverse repo operations.\n➤ Excessive government spending or seasonal tax outflows can cause sudden cash crunches in the banking sector, leading to spikes in overnight borrowing rates.\n• Official Website: https://www.indiabudget.gov.in/, https://mof.gov.in/, https://www.rbi.org.in/",
-      "details_hi": "• मुख्य बिंदु / संदर्भ: भारी कॉर्पोरेट और अग्रिम कर भुगतान के कारण भारत के बैंकिंग क्षेत्र में नकदी उपलब्धता में अचानक कसाव आया।\n• प्रमुख तथ्य व आँकड़े: भारी मौसमी कर बहिर्वाह के बाद बैंकिंग प्रणाली की नकदी लगभग 42,000 करोड़ रुपये के घाटे में फिसल गई।\n• महत्व व प्रभाव: यह अल्पकालिक अंतरबैंक उधार दरों (जैसे कॉल मनी दरें) को प्रभावित करता है और भारतीय रिजर्व बैंक (RBI) द्वारा संभावित नकदी इंजेक्शन संचालन को प्रेरित करता है।\n• परीक्षा बिंदु: आरबीआई तरलता प्रबंधन उपकरण, एलएएफ (तरलता समायोजन सुविधा), रेपो/रिवर्स रेपो दरें और बैंकिंग प्रणाली की गतिशीलता मुख्य अर्थशास्त्र पाठ्यक्रम की वस्तुएं हैं।\n• अतिरिक्त तथ्य:\n➤ तरलता समायोजन सुविधा (LAF) रेपो और रिवर्स रेपो संचालन के माध्यम से तरलता को नियंत्रित करने के लिए आरबीआई का प्राथमिक मौद्रिक नीति उपकरण है।\n➤ अत्यधिक सरकारी खर्च या मौसमी कर बहिर्वाह बैंकिंग क्षेत्र में अचानक नकदी संकट का कारण बन सकता है, जिससे रातोंरात उधार दरों में उछाल आ सकता है।\n• आधिकारिक वेबसाइट: https://www.indiabudget.gov.in/, https://mof.gov.in/, https://www.rbi.org.in/",
-      "lang_hi": "कर बहिर्वाह के कारण बैंकिंग प्रणाली की नकदी घाटे में फिसली",
-      "additional_facts": [
-        "The Liquidity Adjustment Facility (LAF) is the RBI's primary monetary policy tool for controlling liquidity through repo and reverse repo operations.",
-        "Excessive government spending or seasonal tax outflows can cause sudden cash crunches in the banking sector, leading to spikes in overnight borrowing rates."
-      ],
-      "additional_facts_hi": [
-        "तरलता समायोजन सुविधा (LAF) रेपो और रिवर्स रेपो संचालन के माध्यम से तरलता को नियंत्रित करने के लिए आरबीआई का प्राथमिक मौद्रिक नीति उपकरण है।",
-        "अत्यधिक सरकारी खर्च या मौसमी कर बहिर्वाह बैंकिंग क्षेत्र में अचानक नकदी संकट का कारण बन सकता है, जिससे रातोंरात उधार दरों में उछाल आ सकता है।"
-      ],
-      "official_source_url": "https://www.indiabudget.gov.in/",
-      "official_source_domain": "indiabudget.gov.in",
-      "official_source_urls": [
-        "https://www.indiabudget.gov.in/",
-        "https://mof.gov.in/",
-        "https://www.rbi.org.in/"
-      ],
-      "official_source_domains": [
-        "indiabudget.gov.in",
-        "mof.gov.in",
-        "rbi.org.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "indiabudget.gov.in",
-          "label": "www.indiabudget.gov.in",
-          "url": "https://www.indiabudget.gov.in/"
-        },
-        {
-          "domain": "mof.gov.in",
-          "label": "www.mof.gov.in",
-          "url": "https://mof.gov.in/"
-        },
-        {
-          "domain": "rbi.org.in",
-          "label": "www.rbi.org.in",
-          "url": "https://www.rbi.org.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "requires_official_source": false,
-      "official_source_label": "Official Website: https://www.indiabudget.gov.in/, https://mof.gov.in/, https://www.rbi.org.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.indiabudget.gov.in/, https://mof.gov.in/, https://www.rbi.org.in/"
-    },
-    {
-      "date": "17 Dec 2026",
-      "region": "India",
       "category": "Economy & Industry",
       "source_badge": "CA",
       "is_pib": false,
@@ -1470,63 +1777,6 @@
     {
       "date": "17 Dec 2026",
       "region": "India",
-      "category": "Economy & Trade",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "India and European Union Sign Landmark Free Trade Agreement",
-      "title_hi": "भारत और यूरोपीय संघ ने ऐतिहासिक मुक्त व्यापार समझौते पर हस्ताक्षर किए",
-      "details": "• Key Event / Context: India and the European Union officially signed a historic Free Trade Agreement (FTA) in Brussels, hailed by Prime Minister Narendra Modi as a historic turning point in global economic diplomacy and bilateral relations, and described by EU Chief Ursula von der Leyen as the 'mother of all deals'.\n• Major Highlights & Figures: The comprehensive pact covers approximately two billion people, represents 25% (one-quarter) of global GDP, and includes India officially joining the €93.5 billion Horizon Europe research and innovation programme, establishing robust economic ties.\n• Significance / Impact: The agreement significantly expands bilateral trade across sectors like AI, chips, quantum tech, boosts electronics and market access, drives joint innovation, economic integration, tackles global challenges, and deepens geopolitical and strategic cooperation between India and European nations.\n• Exam Point: FTAs are governed under international trade laws and regulated by the World Trade Organization (WTO) framework, while Horizon Europe serves as the EU's key funding programme for research and innovation with a budget of €93.5 billion, and the India-EU FTA covers a massive demographic base representing 25% of the world's GDP as one of the largest economic pacts.\n• Additional Facts:\n➤ The World Trade Organization (WTO), headquartered in Geneva, Switzerland, regulates international trade and ensures that trade flows smoothly, predictably, and freely.\n➤ Horizon Europe is the European Union's key funding programme for research and innovation with a budget of €93.5 billion, tackling climate change and helping to achieve the UN Sustainable Development Goals.\n➤ Free Trade Agreements (FTAs) typically involve reciprocal reductions or eliminations of tariffs and non-tariff barriers on goods and services between participating nations.\n• Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.mod.gov.in/",
-      "details_hi": "• मुख्य बिंदु / संदर्भ: भारत और यूरोपीय संघ ने ब्रसेल्स में आधिकारिक तौर पर एक ऐतिहासिक मुक्त व्यापार समझौते (FTA) पर हस्ताक्षर किए, जिसे प्रधानमंत्री नरेंद्र मोदी ने वैश्विक आर्थिक कूटनीति और द्विपक्षीय संबंधों में एक ऐतिहासिक मोड़ बताया, और ईयू प्रमुख उर्सुला वॉन डेर लेयेन ने इसे 'सभी सौदों की जननी' कहा।\n• प्रमुख तथ्य व आँकड़े: इस व्यापक समझौते में लगभग दो अरब लोग शामिल हैं और यह वैश्विक जीडीपी का 25% (एक चौथाई) हिस्सा है, साथ ही भारत आधिकारिक तौर पर €93.5 बिलियन के हॉर्टाइजन यूरोप अनुसंधान और नवाचार कार्यक्रम में शामिल हो गया है, जिससे मजबूत आर्थिक संबंध स्थापित हुए हैं।\n• महत्व व प्रभाव: यह समझौता एआई, चिप्स, क्वांटम तकनीक जैसे क्षेत्रों में द्विपक्षीय व्यापार का विस्तार करने, इलेक्ट्रॉनिक्स और बाजार की पहुंच को बढ़ावा देने, संयुक्त नवाचार, आर्थिक एकीकरण और वैश्विक चुनौतियों से निपटने के साथ-साथ भारत और यूरोपीय देशों के बीच भू-राजनीतिक व रणनीतिक सहयोग को गहरा करने के लिए तैयार है।\n• परीक्षा बिंदु: एफटीए अंतरराष्ट्रीय व्यापार कानूनों के तहत शासित होते हैं और विश्व व्यापार संगठन (WTO) ढांचे द्वारा विनियमित होते हैं, जबकि हॉर्टाइजन यूरोप €93.5 बिलियन के बजट के साथ अनुसंधान और नवाचार के लिए यूरोपीय संघ का प्रमुख वित्तपोषण कार्यक्रम है, और भारत-ईयू एफटीए दुनिया के 25% जीडीपी का प्रतिनिधित्व करने वाले विशाल जनसांख्यिकीय आधार को कवर करता है।\n• अतिरिक्त तथ्य:\n➤ जिनेवा, स्विट्जरलैंड में मुख्यालय वाला विश्व व्यापार संगठन (WTO), अंतर्राष्ट्रीय व्यापार को विनियमित करता है और यह सुनिश्चित करता है कि व्यापार सुचारू रूप से, अनुमानित रूप से और स्वतंत्र रूप से प्रवाहित हो।\n➤ हॉर्टाइजन यूरोप जलवायु परिवर्तन से निपटने और संयुक्त राष्ट्र सतत विकास लक्ष्यों को प्राप्त करने में मदद करने के लिए €93.5 बिलियन के बजट के साथ अनुसंधान और नवाचार के लिए यूरोपीय संघ का प्रमुख वित्तपोषण कार्यक्रम है।\n➤ मुक्त व्यापार समझौते (FTA) में आम तौर पर भाग लेने वाले देशों के बीच वस्तुओं और सेवाओं पर टैरिफ और गैर-टैरिफ बाधाओं में पारस्परिक कटौती या उन्मूलन शामिल होता है।\n• आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.mod.gov.in/",
-      "lang_hi": "भारत और यूरोपीय संघ ने ऐतिहासिक मुक्त व्यापार समझौते पर हस्ताक्षर किए",
-      "additional_facts": [
-        "The World Trade Organization (WTO), headquartered in Geneva, Switzerland, regulates international trade and ensures that trade flows smoothly, predictably, and freely.",
-        "Horizon Europe is the European Union's key funding programme for research and innovation with a budget of €93.5 billion, tackling climate change and helping to achieve the UN Sustainable Development Goals.",
-        "Free Trade Agreements (FTAs) typically involve reciprocal reductions or eliminations of tariffs and non-tariff barriers on goods and services between participating nations."
-      ],
-      "additional_facts_hi": [
-        "जिनेवा, स्विट्जरलैंड में मुख्यालय वाला विश्व व्यापार संगठन (WTO), अंतर्राष्ट्रीय व्यापार को विनियमित करता है और यह सुनिश्चित करता है कि व्यापार सुचारू रूप से, अनुमानित रूप से और स्वतंत्र रूप से प्रवाहित हो।",
-        "हॉर्टाइजन यूरोप जलवायु परिवर्तन से निपटने और संयुक्त राष्ट्र सतत विकास लक्ष्यों को प्राप्त करने में मदद करने के लिए €93.5 बिलियन के बजट के साथ अनुसंधान और नवाचार के लिए यूरोपीय संघ का प्रमुख वित्तपोषण कार्यक्रम है।",
-        "मुक्त व्यापार समझौते (FTA) में आम तौर पर भाग लेने वाले देशों के बीच वस्तुओं और सेवाओं पर टैरिफ और गैर-टैरिफ बाधाओं में पारस्परिक कटौती या उन्मूलन शामिल होता है।"
-      ],
-      "official_source_url": "https://www.meity.gov.in/",
-      "official_source_domain": "meity.gov.in",
-      "official_source_urls": [
-        "https://www.meity.gov.in/",
-        "https://www.dst.gov.in/",
-        "https://www.mod.gov.in/"
-      ],
-      "official_source_domains": [
-        "meity.gov.in",
-        "dst.gov.in",
-        "mod.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "meity.gov.in",
-          "label": "www.meity.gov.in",
-          "url": "https://www.meity.gov.in/"
-        },
-        {
-          "domain": "dst.gov.in",
-          "label": "www.dst.gov.in",
-          "url": "https://www.dst.gov.in/"
-        },
-        {
-          "domain": "mod.gov.in",
-          "label": "www.mod.gov.in",
-          "url": "https://www.mod.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "requires_official_source": false,
-      "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.mod.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.mod.gov.in/",
-      "merged_updated": true
-    },
-    {
-      "date": "17 Dec 2026",
-      "region": "India",
       "category": "Governance & Welfare",
       "source_badge": "CA",
       "is_pib": false,
@@ -1635,63 +1885,6 @@
       "requires_official_source": false,
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/"
-    },
-    {
-      "date": "17 Dec 2026",
-      "region": "India",
-      "category": "Environment & Disasters",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "West Bengal Chinakuri Coal Mine Explosion and Safety Crisis",
-      "title_hi": "पश्चिम बंगाल चिनकुरी कोयला खदान विस्फोट और सुरक्षा संकट",
-      "details": "• Key Event / Context: A massive methane gas explosion occurred at the Chinakuri Colliery No. 3 in Asansol, West Bengal, triggering multi-agency rescue operations through treacherous paths. Rescue operations and relief measures continue following the disaster, which has raised nationwide concern over declining safety inspections, aging infrastructure, and worker safety in mining operations.\n• Major Highlights & Figures: The death toll has reached 33, with approximately 40 miners reported missing. Mine manager Rakesh Garai has been arrested. Prime Minister Narendra Modi announced an ex-gratia of ₹2 lakh for the kin of the deceased and ₹50,000 for the injured.\n• Significance / Impact: The tragedy highlights critical industrial safety concerns, including weak safety enforcement, declining statutory inspections, and serious questions regarding regulatory oversight, labor rights, and accountability of private mining entities. It has also triggered strict administrative actions, including arrests, and intensified safety audits across regional mines, drawing urgent attention towards mine management accountability in India.\n• Exam Point: Chinakuri Colliery is located in Asansol, West Bengal, under the jurisdiction of Eastern Coalfields Limited (ECL), a subsidiary of Coal India Limited (CIL). Industrial safety is governed by the Mines Act, 1952, and overseen by the Directorate General of Mines Safety (DGMS). Mine safety regulations, National Disaster Response Force (NDRF) protocols, disaster management protocols, and statutory ex-gratia frameworks are vital areas for administrative and civil services exams.\n• Additional Facts:\n➤ The Mines Act, 1952, provides statutory provisions and regulates the working conditions, occupational health, safety, and welfare conditions of workers in Indian mines.\n➤ The Directorate General of Mines Safety (DGMS), under the Union Ministry of Labour and Employment, is the national regulatory agency for safety in mines and oilfields.\n➤ Methane gas explosions in underground coal mines often occur due to inadequate ventilation systems or the accumulation of flammable gases ignited by sparks.\n• Official Website: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "details_hi": "• मुख्य बिंदु / संदर्भ: पश्चिम बंगाल के आसनसोल स्थित चिनकुरी कोलियरी नंबर 3 में एक भीषण मीथेन गैस विस्फोट हुआ, जिसके बाद बचाव दल कठिन रास्तों से गुजरते हुए बहु-एजेंसी बचाव अभियान चला रहे हैं। खदान में हुए इस बड़े विस्फोट के बाद बचाव अभियान और राहत उपाय जारी हैं, जिसने खनन कार्यों में घटती सुरक्षा निरीक्षणों, पुराने बुनियादी ढांचे और श्रमिकों की सुरक्षा पर देशव्यापी चिंता बढ़ा दी है।\n• प्रमुख तथ्य व आँकड़े: मरने वालों की संख्या 33 हो गई है, जबकि लगभग 40 खनिक लापता हैं। खदान प्रबंधक राकेश गराई को गिरफ्तार कर लिया गया है। प्रधानमंत्री नरेंद्र मोदी ने मृतकों के परिजनों के लिए ₹2 लाख और घायलों के लिए ₹50,000 की अनुग्रह राशि की घोषणा की है।\n• महत्व व प्रभाव: इस त्रासदी ने महत्वपूर्ण औद्योगिक सुरक्षा चिंताओं को उजागर किया है, जिसमें कमजोर सुरक्षा प्रवर्तन, घटते वैधानिक निरीक्षण और निजी खनन संस्थाओं की नियामक निगरानी, श्रम अधिकारों और जवाबदेही पर गंभीर सवाल शामिल हैं। इस घटना के बाद खदान प्रबंधक की गिरफ्तारी सहित कड़ी प्रशासनिक कार्रवाई की गई है, क्षेत्रीय खदानों में सुरक्षा ऑडिट तेज कर दिए गए हैं और भारत में खदान प्रबंधन की जवाबदेही पर तत्काल ध्यान आकर्षित किया गया है।\n• परीक्षा बिंदु: चिनकुरी कोलियरी पश्चिम बंगाल के आसनसोल में स्थित है, जो कोल इंडिया लिमिटेड (CIL) की सहायक कंपनी ईस्टर्न कोलफील्ड्स लिमिटेड (ECL) के अंतर्गत आती है। औद्योगिक सुरक्षा खान अधिनियम, 1952 द्वारा शासित है और इसकी देखरेख खान सुरक्षा महानिदेशालय (DGMS) द्वारा की जाती है। खदान सुरक्षा नियम, राष्ट्रीय आपदा प्रतिक्रिया बल (NDRF) प्रोटोकॉल, आपदा प्रबंधन प्रोटोकॉल और सरकारी अनुग्रह राशि के प्रावधान प्रशासनिक और सिविल सेवा परीक्षाओं के लिए महत्वपूर्ण हैं।\n• अतिरिक्त तथ्य:\n➤ खान अधिनियम, 1952 भारतीय खदानों में कार्यरत श्रमिकों के व्यावसायिक स्वास्थ्य, कार्य परिस्थितियों, सुरक्षा और कल्याणकारी स्थितियों के लिए वैधानिक प्रावधान प्रदान करता है और उन्हें नियंत्रित करता है।\n➤ केंद्रीय श्रम और रोजगार मंत्रालय के तहत खान सुरक्षा महानिदेशालय (DGMS), खानों और तेल क्षेत्रों में सुरक्षा के लिए राष्ट्रीय नियामक एजेंसी है।\n➤ भूमिगत कोयला खानों में मीथेन गैस के विस्फोट अक्सर अपर्याप्त वेंटिलेशन प्रणालियों या चिंगारी से प्रज्वलित ज्वलनशील गैसों के संचय के कारण होते हैं।\n• आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "lang_hi": "पश्चिम बंगाल चिनकुरी कोयला खदान विस्फोट और सुरक्षा संकट",
-      "additional_facts": [
-        "The Mines Act, 1952, provides statutory provisions and regulates the working conditions, occupational health, safety, and welfare conditions of workers in Indian mines.",
-        "The Directorate General of Mines Safety (DGMS), under the Union Ministry of Labour and Employment, is the national regulatory agency for safety in mines and oilfields.",
-        "Methane gas explosions in underground coal mines often occur due to inadequate ventilation systems or the accumulation of flammable gases ignited by sparks."
-      ],
-      "additional_facts_hi": [
-        "खान अधिनियम, 1952 भारतीय खदानों में कार्यरत श्रमिकों के व्यावसायिक स्वास्थ्य, कार्य परिस्थितियों, सुरक्षा और कल्याणकारी स्थितियों के लिए वैधानिक प्रावधान प्रदान करता है और उन्हें नियंत्रित करता है।",
-        "केंद्रीय श्रम और रोजगार मंत्रालय के तहत खान सुरक्षा महानिदेशालय (DGMS), खानों और तेल क्षेत्रों में सुरक्षा के लिए राष्ट्रीय नियामक एजेंसी है।",
-        "भूमिगत कोयला खानों में मीथेन गैस के विस्फोट अक्सर अपर्याप्त वेंटिलेशन प्रणालियों या चिंगारी से प्रज्वलित ज्वलनशील गैसों के संचय के कारण होते हैं।"
-      ],
-      "official_source_url": "https://moef.gov.in/",
-      "official_source_domain": "moef.gov.in",
-      "official_source_urls": [
-        "https://moef.gov.in/",
-        "https://www.mohfw.gov.in/",
-        "https://www.icmr.gov.in/"
-      ],
-      "official_source_domains": [
-        "moef.gov.in",
-        "mohfw.gov.in",
-        "icmr.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "moef.gov.in",
-          "label": "www.moef.gov.in",
-          "url": "https://moef.gov.in/"
-        },
-        {
-          "domain": "mohfw.gov.in",
-          "label": "www.mohfw.gov.in",
-          "url": "https://www.mohfw.gov.in/"
-        },
-        {
-          "domain": "icmr.gov.in",
-          "label": "www.icmr.gov.in",
-          "url": "https://www.icmr.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "requires_official_source": false,
-      "official_source_label": "Official Website: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "merged_updated": true
     },
     {
       "date": "17 Dec 2026",
@@ -2473,120 +2666,6 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.haryana.gov.in/, https://www.drdo.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.haryana.gov.in/, https://www.drdo.gov.in/",
-      "merged_updated": true
-    },
-    {
-      "date": "17 Dec 2026",
-      "region": "India",
-      "category": "Indian Polity & Constitution",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Supreme Court PILs on Constitutional Amendments: Delimitation Act and Preamble Terms",
-      "title_hi": "संवैधानिक संशोधनों पर सुप्रीम कोर्ट की जनहित याचिकाएं: परिसीमन अधिनियम और प्रस्तावना के शब्द",
-      "details": "• Key Event / Context: The Supreme Court is hearing a PIL challenging the 107th Constitutional Amendment (alleging encouragement of defections, coercion of MPs, and issues related to the Delimitation Act linked to women's reservations), while separately dismissing a fresh plea challenging the historical insertion of 'Socialist' and 'Secular' into the Preamble via the 42nd Amendment.\n• Major Highlights & Figures: The petitioner in the delimitation plea argued that legislative anomalies undermine democratic principles, anti-defection safeguards, and federal representation balance, whereas in the Preamble case, the apex court upheld the 42nd Constitutional Amendment of 1976, reiterating settled constitutional jurisprudence.\n• Significance / Impact: These cases bring renewed judicial scrutiny to parliamentary amendment procedures, political integrity frameworks, and test the limits of parliamentary amendment powers under Article 368 against the basic structure doctrine, while reaffirming the inclusive character of the Indian Republic.\n• Exam Point: Article 368 governs the Parliament's constituent power to amend the Constitution requiring special majorities, Article 329(a) bars courts from interfering in electoral constituency delimitation laws under Article 327 (though constitutional validity remains reviewable), and the Preamble was amended only once by the 42nd Constitution Amendment Act, 1976, adding 'Socialist', 'Secular', and 'Integrity'.\n• Additional Facts:\n➤ Article 368 outlines two types of majorities for constitutional amendment: a special majority of Parliament, and a special majority with ratification by at least half of the state legislatures.\n➤ The Tenth Schedule of the Constitution contains provisions regarding disqualification on the ground of defection, commonly known as the Anti-Defection Law.\n➤ Article 329 of the Constitution bars interference by courts in electoral matters, specifically stating that parliamentary laws relating to constituency delimitation cannot be questioned in any court.\n• Official Website: https://www.mod.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "details_hi": "• मुख्य बिंदु / संदर्भ: सुप्रीम कोर्ट 107वें संविधान संशोधन को चुनौती देने वाली एक जनहित याचिका पर सुनवाई कर रहा है (जिसमें दलबदल को बढ़ावा देने, सांसदों पर दबाव डालने और महिलाओं के आरक्षण से जुड़े परिसीमन अधिनियम का आरोप है), जबकि एक अन्य मामले में प्रस्तावना में 'समाजवादी' और 'पंथनिरपेक्ष' शब्दों को शामिल करने को चुनौती देने वाली याचिका को खारिज कर दिया गया।\n• प्रमुख तथ्य व आँकड़े: परिसीमन याचिका में याचिकाकर्ता ने तर्क दिया कि विधायी विसंगतियां लोकतांत्रिक सिद्धांतों और संघीय प्रतिनिधित्व संतुलन को कमजोर करती हैं, जबकि प्रस्तावना मामले में शीर्ष अदालत ने 1976 के 42वें संविधान संशोधन की वैधता को बरकरार रखा।\n• महत्व व प्रभाव: ये मामले संसदीय संशोधन प्रक्रियाओं, राजनीतिक अखंडता के ढांचे पर नए सिरे से न्यायिक जांच लाते हैं और मूल ढांचा सिद्धांत के खिलाफ अनुच्छेद 368 के तहत संशोधनों की सीमाओं का परीक्षण करते हैं, साथ ही भारतीय गणराज्य के समावेशी चरित्र की पुष्टि करते हैं।\n• परीक्षा बिंदु: अनुच्छेद 368 विशेष बहुमत के साथ संविधान संशोधन की संसद की शक्ति को नियंत्रित करता है, अनुच्छेद 329(a) अदालतों को परिसीमन कानूनों में हस्तक्षेप करने से रोकता है (संवैधानिक वैधता न्यायिक समीक्षा के अधीन है), और प्रस्तावना में इतिहास में केवल एक बार 42वें संविधान संशोधन अधिनियम, 1976 द्वारा 'समाजवादी', 'पंथनिरपेक्ष' और 'अखंडता' जोड़कर संशोधन किया गया था।\n• अतिरिक्त तथ्य:\n➤ अनुच्छेद 368 संवैधानिक संशोधन के लिए दो प्रकार के बहुमत की रूपरेखा तैयार करता है: संसद का विशेष बहुमत, और कम से कम आधे राज्य विधानमंडलों के अनुसमर्थन के साथ विशेष बहुमत।\n➤ संविधान की दसवीं अनुसूची में दलबदल के आधार पर अयोग्यता से संबंधित प्रावधान हैं, जिन्हें आमतौर पर दलबदल विरोधी कानून के रूप में जाना जाता है।\n➤ संविधान का अनुच्छेद 329 चुनावी मामलों में अदालतों के हस्तक्षेप पर रोक लगाता है, विशेष रूप से यह कहते हुए कि निर्वाचन क्षेत्र के परिसीमन से संबंधित संसदीय कानूनों को किसी भी अदालत में चुनौती नहीं दी जा सकती है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "lang_hi": "संवैधानिक संशोधनों पर सुप्रीम कोर्ट की जनहित याचिकाएं: परिसीमन अधिनियम और प्रस्तावना के शब्द",
-      "additional_facts": [
-        "Article 368 outlines two types of majorities for constitutional amendment: a special majority of Parliament, and a special majority with ratification by at least half of the state legislatures.",
-        "The Tenth Schedule of the Constitution contains provisions regarding disqualification on the ground of defection, commonly known as the Anti-Defection Law.",
-        "Article 329 of the Constitution bars interference by courts in electoral matters, specifically stating that parliamentary laws relating to constituency delimitation cannot be questioned in any court."
-      ],
-      "additional_facts_hi": [
-        "अनुच्छेद 368 संवैधानिक संशोधन के लिए दो प्रकार के बहुमत की रूपरेखा तैयार करता है: संसद का विशेष बहुमत, और कम से कम आधे राज्य विधानमंडलों के अनुसमर्थन के साथ विशेष बहुमत।",
-        "संविधान की दसवीं अनुसूची में दलबदल के आधार पर अयोग्यता से संबंधित प्रावधान हैं, जिन्हें आमतौर पर दलबदल विरोधी कानून के रूप में जाना जाता है।",
-        "संविधान का अनुच्छेद 329 चुनावी मामलों में अदालतों के हस्तक्षेप पर रोक लगाता है, विशेष रूप से यह कहते हुए कि निर्वाचन क्षेत्र के परिसीमन से संबंधित संसदीय कानूनों को किसी भी अदालत में चुनौती नहीं दी जा सकती है।"
-      ],
-      "official_source_url": "https://www.mod.gov.in/",
-      "official_source_domain": "mod.gov.in",
-      "official_source_urls": [
-        "https://www.mod.gov.in/",
-        "http://yas.gov.in/",
-        "https://www.kheloindia.gov.in/"
-      ],
-      "official_source_domains": [
-        "mod.gov.in",
-        "yas.gov.in",
-        "kheloindia.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "mod.gov.in",
-          "label": "www.mod.gov.in",
-          "url": "https://www.mod.gov.in/"
-        },
-        {
-          "domain": "yas.gov.in",
-          "label": "www.yas.gov.in",
-          "url": "http://yas.gov.in/"
-        },
-        {
-          "domain": "kheloindia.gov.in",
-          "label": "www.kheloindia.gov.in",
-          "url": "https://www.kheloindia.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "requires_official_source": true,
-      "official_source_label": "Official Website: https://www.mod.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "merged_updated": true
-    },
-    {
-      "date": "17 Dec 2026",
-      "region": "India",
-      "category": "Indian Polity & Governance",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Delimitation and Women's Reservation Act: Structural Electoral Reforms",
-      "title_hi": "डिलिमिटेशन और महिला आरक्षण अधिनियम: संरचनात्मक चुनावी सुधार",
-      "details": "• Key Event / Context: President Droupadi Murmu granted assent to legislative restructuring, including the 107th Constitution Amendment Bill / 106th Constitutional Amendment Act (Nari Shakti Vandan Adhiniyam) and the Delimitation Act, initiating the formal implementation of the 33% women's reservation law for Lok Sabha and State Legislative Assemblies.\n• Major Highlights & Figures: The implementation aims to reserve one-third of seats in the Lok Sabha and State Legislative Assemblies for women by 2029 following the next census and delimitation, paving the way for establishing a fresh Delimitation Commission and expanding Lok Sabha strength up to 850 seats.\n• Significance / Impact: Reshapes political representation, constituency boundaries, and gender empowerment in grassroots and national legislative bodies, representing the largest legislative restructuring and structural overhaul of India's electoral map and parliamentary architecture since independence.\n• Exam Point: The 106th Constitutional Amendment Act enacted in 2023 provides for women's reservation in legislatures, Article 81 defines the composition and maximum strength of the Lok Sabha (550 members representing states and 20 representing UTs), and Article 82 provides for the readjustment of seat allocations after each census.\n• Additional Facts:\n➤ The 106th Constitutional Amendment Act mandates that one-third of the total number of seats reserved for Scheduled Castes and Scheduled Tribes shall also be reserved for women.\n➤ Article 82 of the Constitution provides for the readjustment of seat allocation in the Lok Sabha and state assembly constituencies after each census through a delimitation commission.\n➤ Article 81 of the Constitution provides for the maximum strength of the Lok Sabha to be fixed at 550 members representing states and 20 representing Union Territories.\n➤ The Delimitation Commission acts as a high-powered independent body whose orders have the force of law and cannot be called in question in any court.\n• Additional Facts:\n➤ The 106th Constitutional Amendment Act mandates that one-third of the total number of seats reserved for Scheduled Castes and Scheduled Tribes shall also be reserved for women.\n➤ Article 82 of the Constitution provides for the readjustment of seat allocation in the Lok Sabha and state assembly constituencies after each census through a delimitation commission.\n➤ Article 81 of the Constitution provides for the maximum strength of the Lok Sabha to be fixed at 550 members representing states and 20 representing Union Territories.\n• Official Website: https://www.mod.gov.in/, https://www.education.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "details_hi": "• मुख्य बिंदु / संदर्भ: राष्ट्रपति द्रौपदी मुर्मू ने 107वें संविधान संशोधन विधेयक/106वें संविधान संशोधन अधिनियम (नारी शक्ति वंदन अधिनियम) और परिसीमन अधिनियम को मंजूरी दी, जिससे लोकसभा और राज्य विधानसभाओं के लिए 33% महिला आरक्षण कानून औपचारिक रूप से लागू हो गया और विधायी पुनर्गठन शुरू हुआ।\n• प्रमुख तथ्य व आँकड़े: इस कार्यान्वयन का उद्देश्य अगली जनगणना और परिसीमन के बाद 2029 तक लोकसभा और राज्य विधानसभाओं में एक तिहाई सीटें महिलाओं के लिए आरक्षित करना है, जिससे एक नए परिसीमन आयोग की स्थापना और लोकसभा की ताकत 850 सीटों तक बढ़ाने का मार्ग प्रशस्त होता है।\n• महत्व व प्रभाव: यह जमीनी स्तर और राष्ट्रीय विधायी निकायों में राजनीतिक प्रतिनिधित्व, निर्वाचन क्षेत्र की सीमाओं और लैंगिक सशक्तिकरण को नया आकार देता है, जो स्वतंत्रता के बाद से भारत के चुनावी मानचित्र और संसदीय ढांचे के सबसे बड़े विधायी पुनर्गठन और संरचनात्मक ओवरहाल का प्रतिनिधित्व करता है।\n• परीक्षा बिंदु: 2023 में अधिनियमित 106वां संविधान संशोधन अधिनियम विधानसभाओं में महिलाओं के आरक्षण का प्रावधान करता है, अनुच्छेद 81 लोकसभा की संरचना और अधिकतम ताकत (राज्यों के 550 और केंद्र शासित प्रदेशों के 20 सदस्य) को परिभाषित करता है, और अनुच्छेद 82 प्रत्येक जनगणना के बाद सीट आवंटन के पुनर्समायोजन का प्रावधान करता है।\n• अतिरिक्त तथ्य:\n➤ 106वें संविधान संशोधन अधिनियम के अनुसार अनुसूचित जातियों और अनुसूचित जनजातियों के लिए आरक्षित कुल सीटों में से एक तिहाई सीटें महिलाओं के लिए भी आरक्षित होंगी।\n➤ संविधान का अनुच्छेद 82 परिसीमन आयोग के माध्यम से प्रत्येक जनगणना के बाद लोकसभा और राज्य विधानसभा क्षेत्रों में सीट आवंटन के पुनर्गठन का प्रावधान करता है।\n➤ संविधान का अनुच्छेद 81 राज्यों का प्रतिनिधित्व करने वाले 550 सदस्यों और केंद्र शासित प्रदेशों का प्रतिनिधित्व करने वाले 20 सदस्यों पर लोकसभा की अधिकतम ताकत तय करने का प्रावधान करता है।\n➤ परिसीमन आयोग एक उच्च-स्तरीय स्वतंत्र निकाय के रूप में कार्य करता है जिसके आदेशों का कानून का बल होता है और किसी भी अदालत में सवाल नहीं उठाया जा सकता है।\n• अतिरिक्त तथ्य:\n➤ 106वें संविधान संशोधन अधिनियम के अनुसार अनुसूचित जातियों और अनुसूचित जनजातियों के लिए आरक्षित कुल सीटों में से एक तिहाई सीटें महिलाओं के लिए भी आरक्षित होंगी।\n➤ संविधान का अनुच्छेद 82 परिसीमन आयोग के माध्यम से प्रत्येक जनगणना के बाद लोकसभा और राज्य विधानसभा क्षेत्रों में सीट आवंटन के पुनर्गठन का प्रावधान करता है।\n➤ संविधान का अनुच्छेद 81 राज्यों का प्रतिनिधित्व करने वाले 550 सदस्यों और केंद्र शासित प्रदेशों का प्रतिनिधित्व करने वाले 20 सदस्यों पर लोकसभा की अधिकतम ताकत तय करने का प्रावधान करता है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "lang_hi": "डिलिमिटेशन और महिला आरक्षण अधिनियम: संरचनात्मक चुनावी सुधार",
-      "additional_facts": [
-        "The 106th Constitutional Amendment Act mandates that one-third of the total number of seats reserved for Scheduled Castes and Scheduled Tribes shall also be reserved for women.",
-        "Article 82 of the Constitution provides for the readjustment of seat allocation in the Lok Sabha and state assembly constituencies after each census through a delimitation commission.",
-        "Article 81 of the Constitution provides for the maximum strength of the Lok Sabha to be fixed at 550 members representing states and 20 representing Union Territories."
-      ],
-      "additional_facts_hi": [
-        "106वें संविधान संशोधन अधिनियम के अनुसार अनुसूचित जातियों और अनुसूचित जनजातियों के लिए आरक्षित कुल सीटों में से एक तिहाई सीटें महिलाओं के लिए भी आरक्षित होंगी।",
-        "संविधान का अनुच्छेद 82 परिसीमन आयोग के माध्यम से प्रत्येक जनगणना के बाद लोकसभा और राज्य विधानसभा क्षेत्रों में सीट आवंटन के पुनर्गठन का प्रावधान करता है।",
-        "संविधान का अनुच्छेद 81 राज्यों का प्रतिनिधित्व करने वाले 550 सदस्यों और केंद्र शासित प्रदेशों का प्रतिनिधित्व करने वाले 20 सदस्यों पर लोकसभा की अधिकतम ताकत तय करने का प्रावधान करता है।"
-      ],
-      "official_source_url": "https://www.mod.gov.in/",
-      "official_source_domain": "mod.gov.in",
-      "official_source_urls": [
-        "https://www.mod.gov.in/",
-        "https://www.education.gov.in/",
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-      ],
-      "official_source_domains": [
-        "mod.gov.in",
-        "education.gov.in",
-        "pib.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "mod.gov.in",
-          "label": "www.mod.gov.in",
-          "url": "https://www.mod.gov.in/"
-        },
-        {
-          "domain": "education.gov.in",
-          "label": "www.education.gov.in",
-          "url": "https://www.education.gov.in/"
-        },
-        {
-          "domain": "pib.gov.in",
-          "label": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "requires_official_source": true,
-      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.education.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "merged_updated": true
     },
     {
@@ -3941,6 +4020,336 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mohfw.gov.in/"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "category": "Governance & Administration",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Haryana Administrative Reshuffle Involves 31 Senior Officers",
+      "title_hi": "हरियाणा में 31 वरिष्ठ अधिकारियों का प्रशासनिक फेरबदल",
+      "details": "• Key Event / Context: The Haryana government executed a major administrative reshuffle transferring several top bureaucrats.\n• Major Highlights & Figures: As many as 17 IAS, 13 HCS, and 1 IFoS officers were assigned new postings across various departments.\n• Significance / Impact: Aimed at streamlining governance and expediting public welfare projects across districts.\n• Exam Point: Major bureaucratic reallocations fall under the administrative control of the Chief Secretary's office in states.\n• Additional Facts:\n➤ The Chief Secretary of a state is the senior-most civil servant, serving as the head of the state administrative apparatus and chief advisor to the Chief Minister.\n➤ All bureaucratic transfers and postings at the senior level in states are formally approved by the Appointments Committee headed by the Chief Minister.\n➤ The All India Services (AIS) comprising the IAS, IPS, and IFoS are governed under Article 312 of the Indian Constitution.\n• Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: हरियाणा सरकार ने एक बड़े प्रशासनिक फेरबदल के तहत कई शीर्ष नौकरशाहों के तबादले किए हैं।\n• प्रमुख तथ्य व आँकड़े: कुल 17 आईएएस, 13 एचसीएस और 1 आईएफओएस अधिकारियों को नए पद सौंपे गए हैं।\n• महत्व व प्रभाव: इसका उद्देश्य शासन को सुव्यवस्थित करना और जिलों में जन कल्याणकारी परियोजनाओं में तेजी लाना है।\n• परीक्षा बिंदु: प्रमुख प्रशासनिक पुनर्गठन राज्य के मुख्य सचिव कार्यालय के प्रशासनिक नियंत्रण के अंतर्गत आते हैं।\n• अतिरिक्त तथ्य:\n➤ राज्य का मुख्य सचिव सबसे वरिष्ठ सिविल सेवक होता है, जो राज्य प्रशासनिक तंत्र के प्रमुख और मुख्यमंत्री के मुख्य सलाहकार के रूप में कार्य करता है।\n➤ राज्यों में वरिष्ठ स्तर पर सभी नौकरशाही तबादलों और पोस्टिंग को औपचारिक रूप से मुख्यमंत्री की अध्यक्षता वाली नियुक्ति समिति द्वारा अनुमोदित किया जाता है।\n➤ भारतीय संविधान के अनुच्छेद 312 के तहत आईएएस, आईपीएस और आईएफओएस से युक्त अखिल भारतीय सेवाओं (AIS) को शासित किया जाता है।\n• आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in",
+      "lang_hi": "हरियाणा में 31 वरिष्ठ अधिकारियों का प्रशासनिक फेरबदल",
+      "additional_facts": [
+        "The Chief Secretary of a state is the senior-most civil servant, serving as the head of the state administrative apparatus and chief advisor to the Chief Minister.",
+        "All bureaucratic transfers and postings at the senior level in states are formally approved by the Appointments Committee headed by the Chief Minister.",
+        "The All India Services (AIS) comprising the IAS, IPS, and IFoS are governed under Article 312 of the Indian Constitution."
+      ],
+      "additional_facts_hi": [
+        "राज्य का मुख्य सचिव सबसे वरिष्ठ सिविल सेवक होता है, जो राज्य प्रशासनिक तंत्र के प्रमुख और मुख्यमंत्री के मुख्य सलाहकार के रूप में कार्य करता है।",
+        "राज्यों में वरिष्ठ स्तर पर सभी नौकरशाही तबादलों और पोस्टिंग को औपचारिक रूप से मुख्यमंत्री की अध्यक्षता वाली नियुक्ति समिति द्वारा अनुमोदित किया जाता है।",
+        "भारतीय संविधान के अनुच्छेद 312 के तहत आईएएस, आईपीएस और आईएफओएस से युक्त अखिल भारतीय सेवाओं (AIS) को शासित किया जाता है।"
+      ],
+      "official_source_url": "https://csharyana.gov.in/",
+      "official_source_domain": "csharyana.gov.in",
+      "official_source_urls": [
+        "https://csharyana.gov.in/",
+        "https://haryanaassembly.gov.in/",
+        "https://www.haryana.gov.in"
+      ],
+      "official_source_domains": [
+        "csharyana.gov.in",
+        "haryanaassembly.gov.in",
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "csharyana.gov.in",
+          "label": "www.csharyana.gov.in",
+          "url": "https://csharyana.gov.in/"
+        },
+        {
+          "domain": "haryanaassembly.gov.in",
+          "label": "www.haryanaassembly.gov.in",
+          "url": "https://haryanaassembly.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "category": "Agriculture & Livestock",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Cattle Count in Haryana Gaushalas Crosses Four Lakh Mark",
+      "title_hi": "हरियाणा की गोशालाओं में मवेशियों की संख्या चार लाख के पार",
+      "details": "• Key Event / Context: Chief Minister Nayab Saini announced significant updates regarding the welfare and housing of cattle in state-run and aided shelters.\n• Major Highlights & Figures: The total number of cattle accommodated in registered gaushalas across Haryana has officially surpassed the 4 lakh mark.\n• Significance / Impact: Reflects state efforts in bovine protection, stray cattle management, and financial grants to gaushalas.\n• Exam Point: Haryana Gau Sewa Aayog oversees the welfare and registration of cattle shelters in the state.\n• Additional Facts:\n➤ Haryana Gau Sewa Aayog operates under the Animal Husbandry and Dairying Department of the state government.\n➤ Article 48 of the Indian Constitution, under the Directive Principles of State Policy (DPSP), directs the state to organize agriculture and animal husbandry on modern lines and prohibit the slaughter of cows and calves.\n➤ Stray cattle management is increasingly supported through corporate social responsibility (CSR) funds and state-levied cow cesses on various commodities.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: मुख्यमंत्री नायब सैनी ने राज्य संचालित और सहायता प्राप्त आश्रयों में मवेशियों के कल्याण और आवास को लेकर महत्वपूर्ण अपडेट की घोषणा की।\n• प्रमुख तथ्य व आँकड़े: हरियाणा भर में पंजीकृत गोशालाओं में रखे गए मवेशियों की कुल संख्या आधिकारिक तौर पर 4 लाख के आंकड़े को पार कर गई है।\n• महत्व व प्रभाव: यह गोवंश संरक्षण, आवारा मवेशी प्रबंधन और गोशालाओं को दिए जाने वाले वित्तीय अनुदानों में राज्य के प्रयासों को दर्शाता है।\n• परीक्षा बिंदु: हरियाणा गौ सेवा आयोग राज्य में गो आश्रयों के कल्याण और पंजीकरण की देखरेख करता है।\n• अतिरिक्त तथ्य:\n➤ हरियाणा गौ सेवा आयोग राज्य सरकार के पशुपालन और डेयरी विभाग के अधीन कार्य करता है।\n➤ भारतीय संविधान के अनुच्छेद 48 के तहत, राज्य नीति के निर्देशक सिद्धांतों (DPSP) के अंतर्गत, राज्य को आधुनिक तर्ज पर कृषि और पशुपालन को व्यवस्थित करने तथा गायों और बछड़ों के वध पर प्रतिबंध लगाने का निर्देश दिया गया है।\n➤ आवारा मवेशी प्रबंधन को कॉर्पोरेट सामाजिक उत्तरदायित्व (CSR) फंड और विभिन्न वस्तुओं पर राज्य द्वारा लगाए गए गौ उपकर के माध्यम से तेजी से समर्थन मिल रहा है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
+      "lang_hi": "हरियाणा की गोशालाओं में मवेशियों की संख्या चार लाख के पार",
+      "additional_facts": [
+        "Haryana Gau Sewa Aayog operates under the Animal Husbandry and Dairying Department of the state government.",
+        "Article 48 of the Indian Constitution, under the Directive Principles of State Policy (DPSP), directs the state to organize agriculture and animal husbandry on modern lines and prohibit the slaughter of cows and calves.",
+        "Stray cattle management is increasingly supported through corporate social responsibility (CSR) funds and state-levied cow cesses on various commodities."
+      ],
+      "additional_facts_hi": [
+        "हरियाणा गौ सेवा आयोग राज्य सरकार के पशुपालन और डेयरी विभाग के अधीन कार्य करता है।",
+        "भारतीय संविधान के अनुच्छेद 48 के तहत, राज्य नीति के निर्देशक सिद्धांतों (DPSP) के अंतर्गत, राज्य को आधुनिक तर्ज पर कृषि और पशुपालन को व्यवस्थित करने तथा गायों और बछड़ों के वध पर प्रतिबंध लगाने का निर्देश दिया गया है।",
+        "आवारा मवेशी प्रबंधन को कॉर्पोरेट सामाजिक उत्तरदायित्व (CSR) फंड और विभिन्न वस्तुओं पर राज्य द्वारा लगाए गए गौ उपकर के माध्यम से तेजी से समर्थन मिल रहा है।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.mod.gov.in/"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "mod.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "category": "Sports",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Haryana Women Reach Senior National Badminton Championships Final",
+      "title_hi": "हरियाणा महिला टीम सीनियर राष्ट्रीय बैडमिंटन चैंपियनशिप के फाइनल में पहुंची",
+      "details": "• Key Event / Context: The Senior National Badminton Championships witnessed strong performances from Haryana's contingent.\n• Major Highlights & Figures: Propelled by standout performances from players like Unnati, the Haryana women's team advanced to the summit clash against Andhra.\n• Significance / Impact: Highlights the state's growing dominance and robust talent pipeline in national-level badminton.\n• Exam Point: The Badminton Association of India (BAI) is the governing body for badminton in the country.\n• Additional Facts:\n➤ The Badminton Association of India (BAI) was established in 1934 and is headquartered in New Delhi.\n➤ India has witnessed historic global triumphs in badminton, including Thomas Cup victories and multiple Olympic medals by players like P.V. Sindhu and Saina Nehwal.\n➤ The Senior National Badminton Championships serve as a crucial platform for selecting players for national camps and international tournaments like the Asian Games and Commonwealth Games.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: सीनियर राष्ट्रीय बैडमिंटन चैंपियनशिप में हरियाणा के खिलाड़ियों ने शानदार प्रदर्शन किया।\n• प्रमुख तथ्य व आँकड़े: उन्नति जैसे खिलाड़ियों के बेहतरीन प्रदर्शन के दम पर हरियाणा की महिला टीम आंध्र प्रदेश के खिलाफ खिताबी मुकाबले में पहुंच गई।\n• महत्व व प्रभाव: यह राष्ट्रीय स्तर के बैडमिंटन में राज्य के बढ़ते दबदबे और मजबूत प्रतिभा पाइपलाइन को उजागर करता है।\n• परीक्षा बिंदु: बैडमिंटन एसोसिएशन ऑफ इंडिया (BAI) देश में बैडमिंटन की नियामक संस्था है।\n• अतिरिक्त तथ्य:\n➤ बैडमिंटन एसोसिएशन ऑफ इंडिया (BAI) की स्थापना 1934 में हुई थी और इसका मुख्यालय नई दिल्ली में है।\n➤ भारत ने बैडमिंटन में थॉमस कप की जीत और पी.वी. सिंधु तथा सायना नेहवाल जैसे खिलाड़ियों द्वारा कई ओलंपिक पदक सहित ऐतिहासिक वैश्विक सफलताएं देखी हैं।\n➤ सीनियर राष्ट्रीय बैडमिंटन चैंपियनशिप राष्ट्रीय शिविरों और एशियाई खेलों तथा राष्ट्रमंडल खेलों जैसे अंतरराष्ट्रीय टूर्नामेंटों के लिए खिलाड़ियों के चयन हेतु एक महत्वपूर्ण मंच के रूप में कार्य करती है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "lang_hi": "हरियाणा महिला टीम सीनियर राष्ट्रीय बैडमिंटन चैंपियनशिप के फाइनल में पहुंची",
+      "additional_facts": [
+        "The Badminton Association of India (BAI) was established in 1934 and is headquartered in New Delhi.",
+        "India has witnessed historic global triumphs in badminton, including Thomas Cup victories and multiple Olympic medals by players like P.V. Sindhu and Saina Nehwal.",
+        "The Senior National Badminton Championships serve as a crucial platform for selecting players for national camps and international tournaments like the Asian Games and Commonwealth Games."
+      ],
+      "additional_facts_hi": [
+        "बैडमिंटन एसोसिएशन ऑफ इंडिया (BAI) की स्थापना 1934 में हुई थी और इसका मुख्यालय नई दिल्ली में है।",
+        "भारत ने बैडमिंटन में थॉमस कप की जीत और पी.वी. सिंधु तथा सायना नेहवाल जैसे खिलाड़ियों द्वारा कई ओलंपिक पदक सहित ऐतिहासिक वैश्विक सफलताएं देखी हैं।",
+        "सीनियर राष्ट्रीय बैडमिंटन चैंपियनशिप राष्ट्रीय शिविरों और एशियाई खेलों तथा राष्ट्रमंडल खेलों जैसे अंतरराष्ट्रीय टूर्नामेंटों के लिए खिलाड़ियों के चयन हेतु एक महत्वपूर्ण मंच के रूप में कार्य करती है।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.haryana.gov.in"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "category": "Environment & Infrastructure",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Haryana Water Quality Report Highlights Bacteriological Test Failures",
+      "title_hi": "हरियाणा जल गुणवत्ता रिपोर्ट में बैक्टीरियोलॉजिकल परीक्षण विफलताओं का खुलासा",
+      "details": "• Key Event / Context: Government data presented in the assembly exposed critical challenges in rural and urban drinking water purity.\n• Major Highlights & Figures: Approximately 1 lakh water samples failed bacteriological tests across Haryana over a span of 6 years.\n• Significance / Impact: Emphasizes the urgent need for enhanced water filtration, purification systems, and regular health audits.\n• Exam Point: Safe drinking water accessibility falls under Jal Jeevan Mission targets and Sustainable Development Goal 6 (SDG 6).\n• Additional Facts:\n➤ Sustainable Development Goal 6 (SDG 6) aims to ensure availability and sustainable management of water and sanitation for all by 2030.\n➤ The Jal Jeevan Mission, launched in 2019, aims to provide safe and adequate drinking water through individual household tap connections to all rural households in India.\n➤ Bacteriological contamination in drinking water primarily indicates the presence of coliform bacteria, posing severe risks of waterborne diseases like cholera, typhoid, and dysentery.\n• Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: विधानसभा में प्रस्तुत सरकारी आंकड़ों ने ग्रामीण और शहरी पेयजल शुद्धता में गंभीर चुनौतियों को उजागर किया।\n• प्रमुख तथ्य व आँकड़े: 6 साल की अवधि के दौरान हरियाणा में लगभग 1 लाख पानी के नमूने बैक्टीरियोलॉजिकल परीक्षण में विफल रहे।\n• महत्व व प्रभाव: बेहतर जल निस्पंदन, शुद्धिकरण प्रणालियों और नियमित स्वास्थ्य ऑडिट की तत्काल आवश्यकता पर जोर देता है।\n• परीक्षा बिंदु: सुरक्षित पेयजल की उपलब्धता जल जीवन मिशन के लक्ष्यों और सतत विकास लक्ष्य 6 (SDG 6) के अंतर्गत आती है।\n• अतिरिक्त तथ्य:\n➤ सतत विकास लक्ष्य 6 (SDG 6) का उद्देश्य 2030 तक सभी के लिए पानी और स्वच्छता की उपलब्धता तथा सतत प्रबंधन सुनिश्चित करना है।\n➤ 2019 में शुरू किए गए जल जीवन मिशन का उद्देश्य भारत के सभी ग्रामीण परिवारों को व्यक्तिगत घरेलू नल कनेक्शन के माध्यम से सुरक्षित और पर्याप्त पेयजल उपलब्ध कराना है।\n➤ पेयजल में बैक्टीरियोलॉजिकल संदूषण मुख्य रूप से कोलिफॉर्म बैक्टीरिया की उपस्थिति को इंगित करता है, जिससे हैजा, टाइफाइड और पेचिश जैसी जलजनित बीमारियों का गंभीर खतरा पैदा होता है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
+      "lang_hi": "हरियाणा जल गुणवत्ता रिपोर्ट में बैक्टीरियोलॉजिकल परीक्षण विफलताओं का खुलासा",
+      "additional_facts": [
+        "Sustainable Development Goal 6 (SDG 6) aims to ensure availability and sustainable management of water and sanitation for all by 2030.",
+        "The Jal Jeevan Mission, launched in 2019, aims to provide safe and adequate drinking water through individual household tap connections to all rural households in India.",
+        "Bacteriological contamination in drinking water primarily indicates the presence of coliform bacteria, posing severe risks of waterborne diseases like cholera, typhoid, and dysentery."
+      ],
+      "additional_facts_hi": [
+        "सतत विकास लक्ष्य 6 (SDG 6) का उद्देश्य 2030 तक सभी के लिए पानी और स्वच्छता की उपलब्धता तथा सतत प्रबंधन सुनिश्चित करना है।",
+        "2019 में शुरू किए गए जल जीवन मिशन का उद्देश्य भारत के सभी ग्रामीण परिवारों को व्यक्तिगत घरेलू नल कनेक्शन के माध्यम से सुरक्षित और पर्याप्त पेयजल उपलब्ध कराना है।",
+        "पेयजल में बैक्टीरियोलॉजिकल संदूषण मुख्य रूप से कोलिफॉर्म बैक्टीरिया की उपस्थिति को इंगित करता है, जिससे हैजा, टाइफाइड और पेचिश जैसी जलजनित बीमारियों का गंभीर खतरा पैदा होता है।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/",
+        "https://moef.gov.in/"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "drdo.gov.in",
+        "moef.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        },
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Environment & Conservation",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Supreme Court Directs Strict Ban and Satellite Surveillance on Ganga Floodplains",
+      "title_hi": "सुप्रीम कोर्ट ने गंगा के बाढ़ के मैदानों पर सख्त प्रतिबंध और उपग्रह निगरानी के निर्देश दिए",
+      "details": "• Key Event / Context: The apex court took rigorous steps to protect river ecosystems and prevent encroachments.\n• Major Highlights & Figures: The court barred construction on Ganga floodplains and mandated satellite surveillance for real-time encroachment detection.\n• Significance / Impact: Aims to protect natural groundwater recharge zones, curtail pollution sources, and preserve river biodiversity.\n• Exam Point: National Mission for Clean Ganga (NMCG) operates under the Ministry of Jal Shakti.\n• Additional Facts:\n➤ The National Mission for Clean Ganga (NMCG) acts as the implementation arm of the National Council for Rejuvenation, Protection and Management of River Ganga.\n➤ Ganga floodplains are ecologically sensitive zones critical for flood mitigation, groundwater recharge, and sustenance of riparian biodiversity.\n➤ The Namami Gange Programme is an integrated conservation mission approved as a flagship program by the Union Government in 2014.\n• Official Website: https://www.isro.gov.in/, https://moef.gov.in/, https://main.sci.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: शीर्ष अदालत ने नदी पारिस्थितिकी तंत्र की रक्षा करने और अतिक्रमण रोकने के लिए कड़े कदम उठाए हैं।\n• प्रमुख तथ्य व आँकड़े: अदालत ने गंगा के बाढ़ के मैदानों पर निर्माण पर प्रतिबंध लगा दिया और वास्तविक समय में अतिक्रमण का पता लगाने के लिए उपग्रह निगरानी को अनिवार्य कर दिया।\n• महत्व व प्रभाव: इसका उद्देश्य प्राकृतिक भूजल पुनर्भरण क्षेत्रों की रक्षा करना, प्रदूषण स्रोतों को कम करना और नदी की जैव विविधता को संरक्षित करना है।\n• परीक्षा बिंदु: राष्ट्रीय स्वच्छ गंगा मिशन (NMCG) जल शक्ति मंत्रालय के अधीन कार्य करता है।\n• अतिरिक्त तथ्य:\n➤ राष्ट्रीय स्वच्छ गंगा मिशन (NMCG) गंगा नदी के पुनरुद्धार, संरक्षण और प्रबंधन के लिए राष्ट्रीय परिषद की कार्यान्वयन शाखा के रूप में कार्य करता है।\n➤ गंगा के बाढ़ के मैदान पारिस्थितिक रूप से संवेदनशील क्षेत्र हैं जो बाढ़ के रोकथाम, भूजल पुनर्भरण और नदी तट की जैव विविधता के पोषण के लिए महत्वपूर्ण हैं।\n➤ नमामि गंगे कार्यक्रम एक एकीकृत संरक्षण मिशन है जिसे 2014 में केंद्र सरकार द्वारा एक प्रमुख कार्यक्रम के रूप में अनुमोदित किया गया था।\n• आधिकारिक वेबसाइट: https://www.isro.gov.in/, https://moef.gov.in/, https://main.sci.gov.in/",
+      "lang_hi": "सुप्रीम कोर्ट ने गंगा के बाढ़ के मैदानों पर सख्त प्रतिबंध और उपग्रह निगरानी के निर्देश दिए",
+      "additional_facts": [
+        "The National Mission for Clean Ganga (NMCG) acts as the implementation arm of the National Council for Rejuvenation, Protection and Management of River Ganga.",
+        "Ganga floodplains are ecologically sensitive zones critical for flood mitigation, groundwater recharge, and sustenance of riparian biodiversity.",
+        "The Namami Gange Programme is an integrated conservation mission approved as a flagship program by the Union Government in 2014."
+      ],
+      "additional_facts_hi": [
+        "राष्ट्रीय स्वच्छ गंगा मिशन (NMCG) गंगा नदी के पुनरुद्धार, संरक्षण और प्रबंधन के लिए राष्ट्रीय परिषद की कार्यान्वयन शाखा के रूप में कार्य करता है।",
+        "गंगा के बाढ़ के मैदान पारिस्थितिक रूप से संवेदनशील क्षेत्र हैं जो बाढ़ के रोकथाम, भूजल पुनर्भरण और नदी तट की जैव विविधता के पोषण के लिए महत्वपूर्ण हैं।",
+        "नमामि गंगे कार्यक्रम एक एकीकृत संरक्षण मिशन है जिसे 2014 में केंद्र सरकार द्वारा एक प्रमुख कार्यक्रम के रूप में अनुमोदित किया गया था।"
+      ],
+      "official_source_url": "https://www.isro.gov.in/",
+      "official_source_domain": "isro.gov.in",
+      "official_source_urls": [
+        "https://www.isro.gov.in/",
+        "https://moef.gov.in/",
+        "https://main.sci.gov.in/"
+      ],
+      "official_source_domains": [
+        "isro.gov.in",
+        "moef.gov.in",
+        "main.sci.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "isro.gov.in",
+          "label": "www.isro.gov.in",
+          "url": "https://www.isro.gov.in/"
+        },
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        },
+        {
+          "domain": "main.sci.gov.in",
+          "label": "www.main.sci.gov.in",
+          "url": "https://main.sci.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.isro.gov.in/, https://moef.gov.in/, https://main.sci.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.isro.gov.in/, https://moef.gov.in/, https://main.sci.gov.in/"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "RBI Imposes Penalties on Multiple Banks for Regulatory Lapses",
+      "title_hi": "आरबीआई ने विनियामक चूकों के लिए कई बैंकों पर जुर्माना लगाया",
+      "details": "• Key Event / Context: The Reserve Bank of India enforced strict regulatory oversight against banking non-compliance.\n• Major Highlights & Figures: A cumulative penalty of Rs 6.62 crore was levied across 14 banks due to violations involving KYC norms and customer service lapses.\n• Significance / Impact: Reinforces strict adherence to regulatory guidelines and consumer protection protocols in the financial sector.\n• Exam Point: RBI regulates commercial banks in India under the Banking Regulation Act, 1949.\n• Additional Facts:\n➤ The Reserve Bank of India (RBI) regulates commercial banks under the provisions of the Banking Regulation Act, 1949.\n➤ Know Your Customer (KYC) guidelines are mandated by the RBI to prevent financial institutions from being used, intentionally or unintentionally, by criminal elements for money laundering.\n➤ Section 47A of the Banking Regulation Act empowers the RBI to impose monetary penalties on banks for non-compliance with statutory directions.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.rbi.org.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: भारतीय रिजर्व बैंक ने बैंकिंग नियमों के अनुपालन में ढिलाई के खिलाफ सख्त विनियामक कार्रवाई की।\n• प्रमुख तथ्य व आँकड़े: केवाईसी मानदंडों और ग्राहक सेवा में चूकों से जुड़े उल्लंघनों के कारण 14 बैंकों पर कुल 6.62 करोड़ रुपये का जुर्माना लगाया गया।\n• महत्व व प्रभाव: यह वित्तीय क्षेत्र में विनियामक दिशानिर्देशों और उपभोक्ता संरक्षण प्रोटोकॉल के सख्त पालन को मजबूत करता है।\n• परीक्षा बिंदु: आरबीआई बैंकिंग विनियमन अधिनियम, 1949 के तहत भारत में वाणिज्यिक बैंकों को विनियमित करता है।\n• अतिरिक्त तथ्य:\n➤ भारतीय रिजर्व बैंक (RBI) बैंकिंग विनियमन अधिनियम, 1949 के प्रावधानों के तहत वाणिज्यिक बैंकों को विनियमित करता है।\n➤ वित्तीय संस्थानों को आपराधिक तत्वों द्वारा मनी लॉन्ड्रिंग के लिए जानबूझकर या अनजाने में उपयोग किए जाने से रोकने के लिए आरबीआई द्वारा अपने ग्राहक को जानें (KYC) दिशानिर्देश अनिवार्य किए गए हैं।\n➤ बैंकिंग विनियमन अधिनियम की धारा 47A आरबीआई को सांविधिक निर्देशों का पालन न करने पर बैंकों पर मौद्रिक जुर्माना लगाने का अधिकार देती है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.rbi.org.in/",
+      "lang_hi": "आरबीआई ने विनियामक चूकों के लिए कई बैंकों पर जुर्माना लगाया",
+      "additional_facts": [
+        "The Reserve Bank of India (RBI) regulates commercial banks under the provisions of the Banking Regulation Act, 1949.",
+        "Know Your Customer (KYC) guidelines are mandated by the RBI to prevent financial institutions from being used, intentionally or unintentionally, by criminal elements for money laundering.",
+        "Section 47A of the Banking Regulation Act empowers the RBI to impose monetary penalties on banks for non-compliance with statutory directions."
+      ],
+      "additional_facts_hi": [
+        "भारतीय रिजर्व बैंक (RBI) बैंकिंग विनियमन अधिनियम, 1949 के प्रावधानों के तहत वाणिज्यिक बैंकों को विनियमित करता है।",
+        "वित्तीय संस्थानों को आपराधिक तत्वों द्वारा मनी लॉन्ड्रिंग के लिए जानबूझकर या अनजाने में उपयोग किए जाने से रोकने के लिए आरबीआई द्वारा अपने ग्राहक को जानें (KYC) दिशानिर्देश अनिवार्य किए गए हैं।",
+        "बैंकिंग विनियमन अधिनियम की धारा 47A आरबीआई को सांविधिक निर्देशों का पालन न करने पर बैंकों पर मौद्रिक जुर्माना लगाने का अधिकार देती है।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.rbi.org.in/"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "rbi.org.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.rbi.org.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.rbi.org.in/"
     },
     {
       "date": "16 Dec 2026",
@@ -6730,259 +7139,44 @@
       "requires_official_source": false,
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.commerce.gov.in/"
-    },
+    }
+  ],
+  "long_form_items": [
     {
-      "date": "10 Dec 2026",
-      "region": "Haryana",
-      "category": "Economy & Industry",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Fraunhofer IISB, Haryana, and JBM Group Sign MoU for Semiconductor Centre",
-      "title_hi": "फ्रेनहोफर आईआईएसबी, हरियाणा और जेबीएम ग्रुप ने सेमीकंडक्टर सेंटर के लिए समझौता ज्ञापन पर हस्ताक्षर किए",
-      "details": "• Key Event / Context: A landmark tripartite memorandum of understanding was signed to establish a dedicated semiconductor and power electronics centre in Haryana.\n• Major Highlights / Figures: Partners include Fraunhofer IISB of Germany, the Haryana government, and the JBM Group to drive advanced technology manufacturing.\n• Significance / Impact: Boosts high-tech industrial investments, promotes domestic electronics design, and generates skilled engineering employment.\n• Exam Point: Semiconductors are foundational components for electronic devices, utilizing silicon wafers and integrated circuits.\n• Additional Facts:\n➤ Semiconductor fabrication plants (fabs) require ultra-clean environments, specialized chemicals, and massive capital investments.\n➤ Power electronics play a critical role in managing electrical power conversion efficiently in electric vehicles and renewable energy systems.\n➤ India's semiconductor mission aims to position the country as a global hub for electronics manufacturing and design innovation.\n• Official Website: https://dbtindia.gov.in/, https://www.haryana.gov.in, https://prharyana.gov.in/",
-      "details_hi": "• मुख्य बिंदु / संदर्भ: हरियाणा में एक समर्पित सेमीकंडक्टर और पावर इलेक्ट्रॉनिक्स केंद्र स्थापित करने के लिए एक ऐतिहासिक त्रिपक्षीय समझौता ज्ञापन पर हस्ताक्षर किए गए।\n• प्रमुख तथ्य व आँकड़े: उन्नत प्रौद्योगिकी विनिर्माण को बढ़ावा देने के लिए भागीदारों में जर्मनी का फ्रेनहोफर आईआईएसबी, हरियाणा सरकार और जेबीएम ग्रुप शामिल हैं।\n• महत्व व प्रभाव: यह उच्च-तकनीकी औद्योगिक निवेश को बढ़ावा देता है, घरेलू इलेक्ट्रॉनिक्स डिजाइन को बढ़ावा देता है और कुशल इंजीनियरिंग रोजगार पैदा करता है।\n• परीक्षा बिंदु: सेमीकंडक्टर इलेक्ट्रॉनिक उपकरणों के लिए मूलभूत घटक हैं, जो सिलिकॉन वेफर और एकीकृत सर्किट का उपयोग करते हैं।\n• अतिरिक्त तथ्य:\n➤ सेमीकंडक्टर फैब्रिकेशन प्लांट (फैब) के लिए अति-स्वच्छ वातावरण, विशेष रसायन और भारी पूंजी निवेश की आवश्यकता होती है।\n➤ पावर इलेक्ट्रॉनिक्स इलेक्ट्रिक वाहनों और अक्षय ऊर्जा प्रणालियों में बिजली रूपांतरण को कुशलतापूर्वक प्रबंधित करने में एक महत्वपूर्ण भूमिका निभाते हैं।\n➤ भारत का सेमीकंडक्टर मिशन देश को इलेक्ट्रॉनिक्स विनिर्माण और डिजाइन नवाचार के लिए एक वैश्विक केंद्र के रूप में स्थापित करना है।\n• आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.haryana.gov.in, https://prharyana.gov.in/",
-      "lang_hi": "फ्रेनहोफर आईआईएसबी, हरियाणा और जेबीएम ग्रुप ने सेमीकंडक्टर सेंटर के लिए समझौता ज्ञापन पर हस्ताक्षर किए",
-      "additional_facts": [
-        "Semiconductor fabrication plants (fabs) require ultra-clean environments, specialized chemicals, and massive capital investments.",
-        "Power electronics play a critical role in managing electrical power conversion efficiently in electric vehicles and renewable energy systems.",
-        "India's semiconductor mission aims to position the country as a global hub for electronics manufacturing and design innovation."
-      ],
-      "additional_facts_hi": [
-        "सेमीकंडक्टर फैब्रिकेशन प्लांट (फैब) के लिए अति-स्वच्छ वातावरण, विशेष रसायन और भारी पूंजी निवेश की आवश्यकता होती है।",
-        "पावर इलेक्ट्रॉनिक्स इलेक्ट्रिक वाहनों और अक्षय ऊर्जा प्रणालियों में बिजली रूपांतरण को कुशलतापूर्वक प्रबंधित करने में एक महत्वपूर्ण भूमिका निभाते हैं।",
-        "भारत का सेमीकंडक्टर मिशन देश को इलेक्ट्रॉनिक्स विनिर्माण और डिजाइन नवाचार के लिए एक वैश्विक केंद्र के रूप में स्थापित करना है।"
-      ],
-      "official_source_url": "https://dbtindia.gov.in/",
-      "official_source_domain": "dbtindia.gov.in",
-      "official_source_urls": [
-        "https://dbtindia.gov.in/",
-        "https://www.haryana.gov.in",
-        "https://prharyana.gov.in/"
-      ],
-      "official_source_domains": [
-        "dbtindia.gov.in",
-        "haryana.gov.in",
-        "prharyana.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "dbtindia.gov.in",
-          "url": "https://dbtindia.gov.in/"
-        },
-        {
-          "domain": "haryana.gov.in",
-          "url": "https://www.haryana.gov.in"
-        },
-        {
-          "domain": "prharyana.gov.in",
-          "url": "https://prharyana.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "requires_official_source": true,
-      "official_source_label": "Official Website: https://dbtindia.gov.in/, https://www.haryana.gov.in, https://prharyana.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.haryana.gov.in, https://prharyana.gov.in/"
-    },
-    {
-      "date": "10 Dec 2026",
+      "date": "18 Dec 2026",
       "region": "India",
-      "category": "Science & Technology",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Ancient Flower Fossil Discovered in Gujarat Amber Yields Evolutionary Clues",
-      "title_hi": "गुजरात अंबर में खोजे गए प्राचीन फूल के जीवाश्म से विकास संबंधी सुराग मिले",
-      "details": "• Key Event / Context: Paleontologists discovered a remarkably preserved ancient flower fossil trapped in amber from Gujarat, offering new insights into angiosperm evolution.\n• Major Highlights / Figures: The fossil dates back millions of years, tracing the emergence of early flowering plants in the Indian subcontinent during prehistoric drift.\n• Significance / Impact: Enriches evolutionary botany and highlights India's rich paleontological repository preserved in sedimentary amber formations.\n• Exam Point: Angiosperms are vascular plants that produce flowers and bear seeds enclosed within a fruit, representing the most diverse group of land plants.\n• Additional Facts:\n➤ Amber is fossilized tree resin that often preserves delicate biological specimens, including insects and plant tissues, in a three-dimensional state.\n➤ The Cambay Shale formation in Gujarat is globally renowned for preserving rich amber deposits dating to the Early Eocene epoch, approximately 54 to 56 million years ago.\n➤ The movement of the Indian tectonic plate towards the Asian mainland created unique tropical ecosystems that fostered high biological diversity during the Cenozoic era.\n• Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.education.gov.in/",
-      "details_hi": "• मुख्य बिंदु / संदर्भ: पुरावनस्पति वैज्ञानिकों ने गुजरात के अंबर में फंसे एक उल्लेखनीय रूप से संरक्षित प्राचीन फूल के जीवाश्म की खोज की, जो आवृतबीजी (angiosperm) विकास में नई अंतर्दृष्टि प्रदान करता है।\n• प्रमुख तथ्य व आँकड़े: यह जीवाश्म लाखों वर्ष पुराना है, जो प्रागैतिहासिक बहाव के दौरान भारतीय उपमहाद्वीप में शुरुआती फूलों के पौधों के उद्भव का पता लगाता है।\n• महत्व व प्रभाव: यह विकासवादी वनस्पति विज्ञान को समृद्ध करता है और तलछटी अंबर संरचनाओं में संरक्षित भारत के समृद्ध पुरातात्विक भंडार को उजागर करता है।\n• परीक्षा बिंदु: आवृतबीजी ऐसे संवहनी पौधे हैं जो फूल पैदा करते हैं और फल के भीतर संलग्न बीज रखते हैं, जो भूमि के पौधों के सबसे विविध समूह का प्रतिनिधित्व करते हैं।\n• अतिरिक्त तथ्य:\n➤ अंबर जीवाश्मीकृत पेड़ का रेजिन है जो अक्सर कीड़ों और पौधों के ऊतकों सहित नाजुक जैविक नमूनों को त्रि-आयामी अवस्था में संरक्षित करता है।\n➤ गुजरात में कैम्बे शेल संरचना लगभग 54 से 56 मिलियन वर्ष पहले की शुरुआती ईओसीन अवधि के समृद्ध अंबर भंडारों को संरक्षित करने के लिए विश्व स्तर पर प्रसिद्ध है।\n➤ एशियाई मुख्य भूमि की ओर भारतीय टेक्टोनिक प्लेट की गति ने अद्वितीय उष्णकटिबंधीय पारिस्थितिक तंत्र का निर्माण किया जिसने सेनोजोइक युग के दौरान उच्च जैविक विविधता को बढ़ावा दिया।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.education.gov.in/",
-      "lang_hi": "गुजरात अंबर में खोजे गए प्राचीन फूल के जीवाश्म से विकास संबंधी सुराग मिले",
-      "additional_facts": [
-        "Amber is fossilized tree resin that often preserves delicate biological specimens, including insects and plant tissues, in a three-dimensional state.",
-        "The Cambay Shale formation in Gujarat is globally renowned for preserving rich amber deposits dating to the Early Eocene epoch, approximately 54 to 56 million years ago.",
-        "The movement of the Indian tectonic plate towards the Asian mainland created unique tropical ecosystems that fostered high biological diversity during the Cenozoic era."
-      ],
-      "additional_facts_hi": [
-        "अंबर जीवाश्मीकृत पेड़ का रेजिन है जो अक्सर कीड़ों और पौधों के ऊतकों सहित नाजुक जैविक नमूनों को त्रि-आयामी अवस्था में संरक्षित करता है।",
-        "गुजरात में कैम्बे शेल संरचना लगभग 54 से 56 मिलियन वर्ष पहले की शुरुआती ईओसीन अवधि के समृद्ध अंबर भंडारों को संरक्षित करने के लिए विश्व स्तर पर प्रसिद्ध है।",
-        "एशियाई मुख्य भूमि की ओर भारतीय टेक्टोनिक प्लेट की गति ने अद्वितीय उष्णकटिबंधीय पारिस्थितिक तंत्र का निर्माण किया जिसने सेनोजोइक युग के दौरान उच्च जैविक विविधता को बढ़ावा दिया।"
-      ],
-      "official_source_url": "https://www.mod.gov.in/",
-      "official_source_domain": "mod.gov.in",
+      "category": "Economy & Social Welfare",
+      "source_badge": "LONG_FORM",
+      "is_long_form": true,
+      "title": "Ministry of DoNER Celebrates Poverty Reduction Milestone and Implementation of VB-G RAM G Act",
+      "title_hi": "डोनर मंत्रालय ने गरीबी उन्मूलन मील के पत्थर और VB-G RAM G अधिनियम के कार्यान्वयन का जश्न मनाया",
+      "details": "• Background & Context: The Ministry of DoNER and recent official government reviews highlighted India’s historic macroeconomic achievement of lifting nearly 50 crore citizens out of multidimensional poverty over recent years, marking a decisive strategic shift from mere welfare distribution to structured empowerment, inclusive growth, and targeted developmental schemes.\n• Key Provisions, Figures & Breakdown by Aspect: Comprehensive multi-sectoral data indicates massive improvements in basic amenities, financial inclusion via Jan Dhan accounts, Mudra schemes, direct benefit transfers (DBT), housing schemes, rural electrification, and livelihood generation across lagging regions including the Northeast. Central to this rural transformation is the implementation of the VB–G RAM G Act, which expands rural employment guarantee to 125 days and generates an impressive 66.33 crore person-days, fortified by science, technology, and targeted entrepreneurship schemes.\n• Institutional, Policy, Legal & Constitutional Linkages: Reflects the successful implementation of central welfare policies, statutory employment frameworks bridged with digital governance, NITI Aayog's multidimensional poverty index tracking, skill development ministries (MSDE), and constitutional commitments toward socio-economic justice under the Directive Principles of State Policy (DPSP), institutionalizing transparent tracking of livelihood security and asset creation.\n• Regional, Economic & Sectoral Impact: Massive reduction in regional disparities, heightened purchasing power among bottom-of-the-pyramid demographics, expanded consumer markets, mitigation of distress migration, cushioning of agrarian vulnerabilities, and accelerated human capital formation, empowering women, marginalized communities, and Scheduled Castes/Scheduled Tribes across remote districts and rural sectors.\n• Additional Points (Static & Comparative Facts): International bodies such as UNDP and the World Bank have lauded India's targeted welfare architecture for achieving unprecedented poverty reduction at such a massive demographic scale. Ministerial evaluations emphasize that technological interventions, scientific breakthroughs, and financial inclusion campaigns acted as force multipliers in eradicating extreme poverty.\n• Exam Perspective (Why Important for Prelims, Mains, HCS, HSSC & SSC): Crucial for UPSC GS Paper II (Welfare Schemes, Governance, Social Sector) and GS Paper III (Inclusive Growth, Poverty, Employment), as well as HCS, HSSC, and SSC exams focusing on poverty alleviation metrics, statutory changes in rural employment frameworks, multidimensional poverty index indicators, and the convergence of technology with social welfare schemes.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mdoner.gov.in/, https://www.meity.gov.in/, http://yas.gov.in/",
+      "details_hi": "• पृष्ठभूमि एवं संदर्भ: डोनर मंत्रालय और हालिया आधिकारिक सरकारी समीक्षाओं ने हाल के वर्षों में लगभग 50 करोड़ नागरिकों को बहुआयामी गरीबी से बाहर निकालने की भारत की ऐतिहासिक उपलब्धि को रेखांकित किया है, जो केवल कल्याणकारी वितरण से लेकर संरचित सशक्तिकरण, समावेशी विकास और लक्षित विकास योजनाओं की ओर एक निर्णायक रणनीतिक बदलाव को दर्शाता है।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: व्यापक बहु-क्षेत्रीय डेटा बुनियादी सुविधाओं में भारी सुधार, जन धन और मुद्रा खातों के माध्यम से वित्तीय समावेशन, प्रत्यक्ष लाभ हस्तांतरण (DBT), आवास योजनाओं और पूर्वोत्तर सहित पिछड़े क्षेत्रों में आजीविका सृजन को दर्शाता है। इस ग्रामीण परिवर्तन के केंद्र में VB–G RAM G अधिनियम का कार्यान्वयन है, जो ग्रामीण रोजगार गारंटी को 125 दिनों तक विस्तारित करके और 66.33 करोड़ व्यक्ति-दिवस का सृजन करके ग्रामीण रोजगार गारंटी के एक नए युग की शुरुआत करता है, जिसे विज्ञान, प्रौद्योगिकी और लक्षित उद्यमिता योजनाओं द्वारा मजबूत किया गया है।\n• संस्थागत, नीतिगत, कानूनी एवं संवैधानिक आयाम: यह विभिन्न केंद्रीय कल्याणकारी नीतियों के सफल कार्यान्वयन, डिजिटल शासन के साथ जुड़े वैधानिक रोजगार ढांचे, नीति आयोग के बहुआयामी गरीबी सूचकांक, कौशल विकास मंत्रालयों (MSDE) और राज्य के नीति निदेशक सिद्धांतों (DPSP) के तहत सामाजिक-आर्थिक न्याय के प्रति संवैधानिक प्रतिबद्धताओं को दर्शाता है।\n• क्षेत्रीय, आर्थिक एवं क्षेत्रवार प्रभाव: क्षेत्रीय असमानताओं में भारी कमी, निचले पायदान के जनसांख्यिकी में क्रय शक्ति में वृद्धि, संकटग्रस्त प्रवास को कम करना, कृषि संबंधी कमजोरियों को कुशन प्रदान करना, और दूरदराज के जिलों में महिलाओं, हाशिए के समुदायों और SC/ST वर्गों को सशक्त बनाते हुए ग्रामीण तथा दूरदराज के क्षेत्रों में मानव पूंजी निर्माण में तेजी।\n• अतिरिक्त बिंदु (स्टैटिक एवं तुलनात्मक तथ्य): यूएनडीपी (UNDP) और विश्व बैंक जैसे अंतरराष्ट्रीय निकायों ने बड़े पैमाने पर गरीबी उन्मूलन प्राप्त करने के लिए भारत के लक्षित कल्याणकारी ढांचे की सराहना की है। मंत्रिस्तरीय मूल्यांकनों में इस बात पर जोर दिया गया है कि तकनीकी हस्तक्षेपों, वैज्ञानिक सफलताओं और वित्तीय समावेशन अभियानों ने अत्यधिक गरीबी को मिटाने में उत्प्रेरक की भूमिका निभाई है।\n• परीक्षा दृष्टिकोण (प्रारंभिक, मुख्य, HCS, HSSC व SSC परीक्षाओं हेतु महत्व): यूपीएससी (GS पेपर II - कल्याणकारी योजनाएं, शासन, सामाजिक क्षेत्र; GS पेपर III - समावेशी विकास, गरीबी, रोजगार), HCS, HSSC और SSC परीक्षाओं के लिए महत्वपूर्ण, जो गरीबी उन्मूलन मेट्रिक्स, ग्रामीण रोजगार के कानूनी ढांचे और कल्याणकारी योजनाओं पर केंद्रित हैं।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mdoner.gov.in/, https://www.meity.gov.in/, http://yas.gov.in/",
+      "lang_hi": "डोनर मंत्रालय ने गरीबी उन्मूलन मील के पत्थर और VB-G RAM G अधिनियम के कार्यान्वयन का जश्न मनाया",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
       "official_source_urls": [
-        "https://www.mod.gov.in/",
-        "https://www.drdo.gov.in/",
-        "https://www.education.gov.in/"
-      ],
-      "official_source_domains": [
-        "mod.gov.in",
-        "drdo.gov.in",
-        "education.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "mod.gov.in",
-          "url": "https://www.mod.gov.in/"
-        },
-        {
-          "domain": "drdo.gov.in",
-          "url": "https://www.drdo.gov.in/"
-        },
-        {
-          "domain": "education.gov.in",
-          "url": "https://www.education.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "requires_official_source": false,
-      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.education.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.education.gov.in/"
-    },
-    {
-      "date": "10 Dec 2026",
-      "region": "India",
-      "category": "Heritage",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Heritage PPP Policy",
-      "title_hi": "विरासत पीपीपी नीति",
-      "details": "• Key Event / Context: The Union Cabinet approved a national policy for Public-Private Partnerships (PPP) at heritage sites.\n• Major Highlights & Figures: The policy targets Rs 10,000 crore in private investment and aims to create 80,000 jobs over three years.\n• Significance / Impact: It seeks to upgrade visitor facilities at 500 protected monuments by leveraging private sector expertise.\n• Exam Point: The Archaeological Survey of India (ASI) will oversee the implementation of this policy.\n• Additional Facts:\n➤ The Archaeological Survey of India (ASI), functioning under the Ministry of Culture, is the premier organization for archaeological researches and protection of cultural heritage.\n➤ The Ancient Monuments and Archaeological Sites and Remains (AMASR) Act regulates the preservation and maintenance of protected monuments in India.\n• Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.education.gov.in/",
-      "details_hi": "• मुख्य बिंदु / संदर्भ: केंद्रीय मंत्रिमंडल ने विरासत स्थलों पर सार्वजनिक-निजी भागीदारी (PPP) के लिए एक राष्ट्रीय नीति को मंजूरी दी।\n• प्रमुख तथ्य व आँकड़े: यह नीति 10,000 करोड़ रुपये के निजी निवेश को लक्षित करती है और तीन वर्षों में 80,000 नौकरियां पैदा करने का लक्ष्य रखती है।\n• महत्व व प्रभाव: यह निजी क्षेत्र की विशेषज्ञता का लाभ उठाकर 500 संरक्षित स्मारकों पर आगंतुक सुविधाओं को अपग्रेड करना चाहती है।\n• परीक्षा बिंदु: भारतीय पुरातत्व सर्वेक्षण (ASI) इस नीति के कार्यान्वयन की देखरेख करेगा।\n• अतिरिक्त तथ्य:\n➤ संस्कृति मंत्रालय के तहत काम करने वाला भारतीय पुरातत्व सर्वेक्षण (ASI), पुरातात्विक अनुसंधान और सांस्कृतिक विरासत के संरक्षण के लिए प्रमुख संगठन है।\n➤ प्राचीन स्मारक और पुरातात्विक स्थल और अवशेष (AMASR) अधिनियम भारत में संरक्षित स्मारकों के संरक्षण और रखरखाव को नियंत्रित करता है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.education.gov.in/",
-      "lang_hi": "विरासत पीपीपी नीति",
-      "additional_facts": [
-        "The Archaeological Survey of India (ASI), functioning under the Ministry of Culture, is the premier organization for archaeological researches and protection of cultural heritage.",
-        "The Ancient Monuments and Archaeological Sites and Remains (AMASR) Act regulates the preservation and maintenance of protected monuments in India."
-      ],
-      "additional_facts_hi": [
-        "संस्कृति मंत्रालय के तहत काम करने वाला भारतीय पुरातत्व सर्वेक्षण (ASI), पुरातात्विक अनुसंधान और सांस्कृतिक विरासत के संरक्षण के लिए प्रमुख संगठन है।",
-        "प्राचीन स्मारक और पुरातात्विक स्थल और अवशेष (AMASR) अधिनियम भारत में संरक्षित स्मारकों के संरक्षण और रखरखाव को नियंत्रित करता है।"
-      ],
-      "official_source_url": "https://www.mod.gov.in/",
-      "official_source_domain": "mod.gov.in",
-      "official_source_urls": [
-        "https://www.mod.gov.in/",
-        "https://www.drdo.gov.in/",
-        "https://www.education.gov.in/"
-      ],
-      "official_source_domains": [
-        "mod.gov.in",
-        "drdo.gov.in",
-        "education.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "mod.gov.in",
-          "label": "www.mod.gov.in",
-          "url": "https://www.mod.gov.in/"
-        },
-        {
-          "domain": "drdo.gov.in",
-          "label": "www.drdo.gov.in",
-          "url": "https://www.drdo.gov.in/"
-        },
-        {
-          "domain": "education.gov.in",
-          "label": "www.education.gov.in",
-          "url": "https://www.education.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "requires_official_source": true,
-      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.education.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.education.gov.in/"
-    },
-    {
-      "date": "10 Dec 2026",
-      "region": "Haryana",
-      "category": "Infrastructure",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Gurugram Global City Road Link",
-      "title_hi": "गुरुग्राम ग्लोबल सिटी रोड लिंक",
-      "details": "• Key Event / Context: The Haryana government approved a new road link connecting Gurugram’s Global City with the Central Peripheral Road (CPR).\n• Major Highlights & Figures: The project is designed to ease traffic congestion and improve connectivity in the NCR region.\n• Significance / Impact: This infrastructure development is expected to boost real estate and commercial activity in the area.\n• Exam Point: Global City is a major urban development project in Gurugram aimed at attracting international investment.\n• Additional Facts:\n➤ Gurugram's Global City project is envisioned as a futuristic, smart business district designed to attract international finance and advanced technology hubs.\n➤ Peripheral road networks around major metropolitan areas are crucial for redirecting transit traffic and curbing urban congestion.\n• Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.rbi.org.in/",
-      "details_hi": "• मुख्य बिंदु / संदर्भ: हरियाणा सरकार ने गुरुग्राम की ग्लोबल सिटी को सेंट्रल पेरिफेरल रोड (CPR) से जोड़ने वाले एक नए सड़क लिंक को मंजूरी दी।\n• प्रमुख तथ्य व आँकड़े: यह परियोजना यातायात की भीड़ को कम करने और NCR क्षेत्र में कनेक्टिविटी में सुधार करने के लिए डिज़ाइन की गई है।\n• महत्व व प्रभाव: इस बुनियादी ढांचे के विकास से क्षेत्र में रियल एस्टेट और व्यावसायिक गतिविधियों को बढ़ावा मिलने की उम्मीद है।\n• परीक्षा बिंदु: ग्लोबल सिटी गुरुग्राम में एक प्रमुख शहरी विकास परियोजना है जिसका उद्देश्य अंतरराष्ट्रीय निवेश को आकर्षित करना है।\n• अतिरिक्त तथ्य:\n➤ गुरुग्राम की ग्लोबल सिटी परियोजना को अंतरराष्ट्रीय वित्त और उन्नत प्रौद्योगिकी केंद्रों को आकर्षित करने के लिए डिज़ाइन किए गए एक भविष्यवादी, स्मार्ट व्यावसायिक जिले के रूप में परिकल्पित किया गया है।\n➤ प्रमुख महानगरों के आसपास परिधीय सड़क नेटवर्क पारगमन यातायात को पुनर्निर्देशित करने और शहरी भीड़भाड़ पर अंकुश लगाने के लिए महत्वपूर्ण हैं।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.rbi.org.in/",
-      "lang_hi": "गुरुग्राम ग्लोबल सिटी रोड लिंक",
-      "additional_facts": [
-        "Gurugram's Global City project is envisioned as a futuristic, smart business district designed to attract international finance and advanced technology hubs.",
-        "Peripheral road networks around major metropolitan areas are crucial for redirecting transit traffic and curbing urban congestion."
-      ],
-      "additional_facts_hi": [
-        "गुरुग्राम की ग्लोबल सिटी परियोजना को अंतरराष्ट्रीय वित्त और उन्नत प्रौद्योगिकी केंद्रों को आकर्षित करने के लिए डिज़ाइन किए गए एक भविष्यवादी, स्मार्ट व्यावसायिक जिले के रूप में परिकल्पित किया गया है।",
-        "प्रमुख महानगरों के आसपास परिधीय सड़क नेटवर्क पारगमन यातायात को पुनर्निर्देशित करने और शहरी भीड़भाड़ पर अंकुश लगाने के लिए महत्वपूर्ण हैं।"
-      ],
-      "official_source_url": "https://www.haryana.gov.in",
-      "official_source_domain": "haryana.gov.in",
-      "official_source_urls": [
-        "https://www.haryana.gov.in",
-        "https://prharyana.gov.in/",
-        "https://www.rbi.org.in/"
-      ],
-      "official_source_domains": [
-        "haryana.gov.in",
-        "prharyana.gov.in",
-        "rbi.org.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "haryana.gov.in",
-          "label": "www.haryana.gov.in",
-          "url": "https://www.haryana.gov.in"
-        },
-        {
-          "domain": "prharyana.gov.in",
-          "label": "www.prharyana.gov.in",
-          "url": "https://prharyana.gov.in/"
-        },
-        {
-          "domain": "rbi.org.in",
-          "label": "www.rbi.org.in",
-          "url": "https://www.rbi.org.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "requires_official_source": true,
-      "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.rbi.org.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.rbi.org.in/"
-    },
-    {
-      "date": "10 Dec 2026",
-      "region": "Haryana",
-      "category": "Governance",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Welfare Assistance Release",
-      "title_hi": "कल्याण सहायता जारी",
-      "details": "• Key Event / Context: Haryana CM released Rs 1,866.59 crore under 24 monthly welfare assistance schemes.\n• Major Highlights & Figures: The funds are intended to benefit lakhs of beneficiaries across the state.\n• Significance / Impact: Direct Benefit Transfer (DBT) ensures that welfare funds reach the intended recipients without leakage.\n• Exam Point: Welfare schemes are crucial for achieving the goal of 'Antyodaya' or serving the last person in the queue.\n• Additional Facts:\n➤ Direct Benefit Transfer (DBT) was launched on January 1, 2013, with the aim of reforming the government delivery system by transferring subsidies directly into the Aadhaar-linked bank accounts of beneficiaries.\n➤ The term 'Antyodaya' was coined by Mahatma Gandhi and refers to the upliftment or welfare of the weakest and marginalized person in society.\n➤ The National Social Assistance Programme (NSAP) is a central welfare scheme that provides financial assistance to elderly, widows, and persons with disabilities.\n• Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "details_hi": "• मुख्य बिंदु / संदर्भ: हरियाणा के मुख्यमंत्री ने 24 मासिक कल्याण सहायता योजनाओं के तहत 1,866.59 करोड़ रुपये जारी किए।\n• प्रमुख तथ्य व आँकड़े: यह धनराशि राज्य भर के लाखों लाभार्थियों को लाभान्वित करने के लिए है।\n• महत्व व प्रभाव: प्रत्यक्ष लाभ हस्तांतरण (DBT) यह सुनिश्चित करता है कि कल्याणकारी धन बिना किसी रिसाव के इच्छित प्राप्तकर्ताओं तक पहुंचे।\n• परीक्षा बिंदु: कल्याणकारी योजनाएं 'अंत्योदय' या कतार में खड़े अंतिम व्यक्ति की सेवा करने के लक्ष्य को प्राप्त करने के लिए महत्वपूर्ण हैं।\n• अतिरिक्त तथ्य:\n➤ प्रत्यक्ष लाभ हस्तांतरण (DBT) 1 जनवरी 2013 को शुरू किया गया था, जिसका उद्देश्य लाभार्थियों के आधार से जुड़े बैंक खातों में सीधे सब्सिडी स्थानांतरित करके सरकार की वितरण प्रणाली में सुधार करना है।\n➤ 'अंत्योदय' शब्द महात्मा गांधी द्वारा गढ़ा गया था और यह समाज के सबसे कमजोर और हाशिए के व्यक्ति के उत्थान या कल्याण को संदर्भित करता है।\n➤ राष्ट्रीय सामाजिक सहायता कार्यक्रम (NSAP) एक केंद्रीय कल्याणकारी योजना है जो बुजुर्गों, विधवाओं और विकलांग व्यक्तियों को वित्तीय सहायता प्रदान करती है।\n• आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "lang_hi": "कल्याण सहायता जारी",
-      "additional_facts": [
-        "Direct Benefit Transfer (DBT) was launched on January 1, 2013, with the aim of reforming the government delivery system by transferring subsidies directly into the Aadhaar-linked bank accounts of beneficiaries.",
-        "The term 'Antyodaya' was coined by Mahatma Gandhi and refers to the upliftment or welfare of the weakest and marginalized person in society.",
-        "The National Social Assistance Programme (NSAP) is a central welfare scheme that provides financial assistance to elderly, widows, and persons with disabilities."
-      ],
-      "additional_facts_hi": [
-        "प्रत्यक्ष लाभ हस्तांतरण (DBT) 1 जनवरी 2013 को शुरू किया गया था, जिसका उद्देश्य लाभार्थियों के आधार से जुड़े बैंक खातों में सीधे सब्सिडी स्थानांतरित करके सरकार की वितरण प्रणाली में सुधार करना है।",
-        "'अंत्योदय' शब्द महात्मा गांधी द्वारा गढ़ा गया था और यह समाज के सबसे कमजोर और हाशिए के व्यक्ति के उत्थान या कल्याण को संदर्भित करता है।",
-        "राष्ट्रीय सामाजिक सहायता कार्यक्रम (NSAP) एक केंद्रीय कल्याणकारी योजना है जो बुजुर्गों, विधवाओं और विकलांग व्यक्तियों को वित्तीय सहायता प्रदान करती है।"
-      ],
-      "official_source_url": "https://dbtindia.gov.in/",
-      "official_source_domain": "dbtindia.gov.in",
-      "official_source_urls": [
-        "https://dbtindia.gov.in/",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.mdoner.gov.in/",
         "https://www.meity.gov.in/",
-        "https://www.dst.gov.in/"
+        "http://yas.gov.in/"
       ],
       "official_source_domains": [
-        "dbtindia.gov.in",
+        "pib.gov.in",
+        "mdoner.gov.in",
         "meity.gov.in",
-        "dst.gov.in"
+        "yas.gov.in"
       ],
       "official_source_links": [
         {
-          "domain": "dbtindia.gov.in",
-          "label": "www.dbtindia.gov.in",
-          "url": "https://dbtindia.gov.in/"
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "mdoner.gov.in",
+          "label": "www.mdoner.gov.in",
+          "url": "https://www.mdoner.gov.in/"
         },
         {
           "domain": "meity.gov.in",
@@ -6990,75 +7184,20 @@
           "url": "https://www.meity.gov.in/"
         },
         {
-          "domain": "dst.gov.in",
-          "label": "www.dst.gov.in",
-          "url": "https://www.dst.gov.in/"
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
         }
       ],
       "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
+      "official_source_mode": "verified_direct",
       "requires_official_source": true,
-      "official_source_label": "Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/"
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mdoner.gov.in/, https://www.meity.gov.in/, http://yas.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mdoner.gov.in/, https://www.meity.gov.in/, http://yas.gov.in/",
+      "additional_facts": [],
+      "additional_facts_hi": [],
+      "merged_updated": true
     },
-    {
-      "date": "10 Dec 2026",
-      "region": "India",
-      "category": "Science & Technology",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "New Coral Species Discovery",
-      "title_hi": "नई मूंगा प्रजाति की खोज",
-      "details": "• Key Event / Context: Scientists discovered a new coral species in Lakshadweep, characterized by its violet-blue color with green edges.\n• Major Highlights & Figures: The discovery adds to the known biodiversity of India's reef ecosystems.\n• Significance / Impact: Protecting coral reefs is essential for marine biodiversity and coastal protection.\n• Exam Point: Coral reefs are often called the 'rainforests of the sea' due to their high biodiversity.\n• Additional Facts:\n➤ Coral reefs are marine invertebrates characterized by hard exoskeleton structures made of calcium carbonate, supporting nearly 25% of all marine life.\n➤ Lakshadweep is an archipelago of 36 islands located in the Arabian Sea, renowned for its pristine coral atolls and diverse marine biodiversity.\n➤ The Zoological Survey of India (ZSI) and Fishery institutes play active roles in identifying and cataloging new marine species in Indian waters.\n• Official Website: https://moef.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "details_hi": "• मुख्य बिंदु / संदर्भ: वैज्ञानिकों ने लक्षद्वीप में एक नई मूंगा प्रजाति की खोज की, जो हरे किनारों के साथ बैंगनी-नीले रंग की है।\n• प्रमुख तथ्य व आँकड़े: यह खोज भारत के रीफ पारिस्थितिकी तंत्र की ज्ञात जैव विविधता में इजाफा करती है।\n• महत्व व प्रभाव: समुद्री जैव विविधता और तटीय सुरक्षा के लिए मूंगा चट्टानों की रक्षा करना आवश्यक है।\n• परीक्षा बिंदु: मूंगा चट्टानों को उनकी उच्च जैव विविधता के कारण अक्सर 'समुद्र के वर्षावन' कहा जाता है।\n• अतिरिक्त तथ्य:\n➤ मूंगा चट्टानें कैल्शियम कार्बोनेट से बने कठोर बाह्य कंकाल संरचनाओं द्वारा विशेषता वाले समुद्री अकशेरुकी जीव हैं, जो सभी समुद्री जीवन का लगभग 25% समर्थन करते हैं।\n➤ लक्षद्वीप अरब सागर में स्थित 36 द्वीपों का एक द्वीपसमूह है, जो अपने प्राचीन कोरल एटोल और विविध समुद्री जैव विविधता के लिए प्रसिद्ध है।\n➤ भारतीय प्राणी सर्वेक्षण (ZSI) और मत्स्य संस्थान भारतीय जल में नई समुद्री प्रजातियों की पहचान करने और सूची बनाने में सक्रिय भूमिका निभाते हैं।\n• आधिकारिक वेबसाइट: https://moef.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "lang_hi": "नई मूंगा प्रजाति की खोज",
-      "additional_facts": [
-        "Coral reefs are marine invertebrates characterized by hard exoskeleton structures made of calcium carbonate, supporting nearly 25% of all marine life.",
-        "Lakshadweep is an archipelago of 36 islands located in the Arabian Sea, renowned for its pristine coral atolls and diverse marine biodiversity.",
-        "The Zoological Survey of India (ZSI) and Fishery institutes play active roles in identifying and cataloging new marine species in Indian waters."
-      ],
-      "additional_facts_hi": [
-        "मूंगा चट्टानें कैल्शियम कार्बोनेट से बने कठोर बाह्य कंकाल संरचनाओं द्वारा विशेषता वाले समुद्री अकशेरुकी जीव हैं, जो सभी समुद्री जीवन का लगभग 25% समर्थन करते हैं।",
-        "लक्षद्वीप अरब सागर में स्थित 36 द्वीपों का एक द्वीपसमूह है, जो अपने प्राचीन कोरल एटोल और विविध समुद्री जैव विविधता के लिए प्रसिद्ध है।",
-        "भारतीय प्राणी सर्वेक्षण (ZSI) और मत्स्य संस्थान भारतीय जल में नई समुद्री प्रजातियों की पहचान करने और सूची बनाने में सक्रिय भूमिका निभाते हैं।"
-      ],
-      "official_source_url": "https://moef.gov.in/",
-      "official_source_domain": "moef.gov.in",
-      "official_source_urls": [
-        "https://moef.gov.in/",
-        "https://indiacode.gov.in",
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-      ],
-      "official_source_domains": [
-        "moef.gov.in",
-        "indiacode.gov.in",
-        "pib.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "moef.gov.in",
-          "label": "www.moef.gov.in",
-          "url": "https://moef.gov.in/"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
-        },
-        {
-          "domain": "pib.gov.in",
-          "label": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "requires_official_source": false,
-      "official_source_label": "Official Website: https://moef.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-    }
-  ],
-  "long_form_items": [
     {
       "date": "17 Dec 2026",
       "region": "India",
@@ -8195,6 +8334,58 @@
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mea.gov.in/, https://www.digitalindia.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/"
     },
     {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Economy & Trade",
+      "source_badge": "LONG_FORM",
+      "is_long_form": true,
+      "title": "India-EU Landmark Trade Deal and Climate Finance Taxonomy Framework",
+      "title_hi": "भारत-यूरोपीय संघ ऐतिहासिक व्यापार समझौता और जलवायु वित्त वर्गीकरण ढांचा",
+      "details": "• Background & Context: India and the European Union (EU) have sealed a landmark, comprehensive trade and investment agreement covering two billion people, marking a historic milestone in bilateral strategic and commercial relations. Simultaneously, the Department of Economic Affairs (DEA), Ministry of Finance, released India's official Climate Finance Taxonomy framework to channel investments toward sustainable, green initiatives.\n• Key Provisions, Figures & Category Breakdown: The India-EU trade agreement liberalizes trade for 99% of Indian exports, significantly boosting MSMEs, manufacturing, and textile sectors (with India targeting $40 billion in textile exports this year and $60 billion by FY28). It emphasizes strategic autonomy, security cooperation, and professional mobility via facilitated business visas. Meanwhile, the Climate Finance Taxonomy establishes rigorous green investment benchmarks, explicitly putting adaptation at the forefront to curb environmental degradation and greenwashing.\n• Institutional, Policy & Legal Linkages: Aligned with India's Panchamrit commitments under COP26 and net-zero targets by 2070, the taxonomy framework serves as a foundational regulatory instrument for SEBI, RBI, and financial institutions to categorize sustainable economic activities, bridging domestic capital with global ESG funds.\n• Regional & Sectoral Impact: The trade pact provides immense impetus to Indian micro, small, and medium enterprises (MSMEs), agriculture, and tech services, while the climate taxonomy standardizes green bonds, renewable energy financing, and low-carbon infrastructure investments nationwide.\n• Additional Points: High-level diplomatic engagements accompanied the signing, highlighting mutual commitments to plurilateral trade rules and resilient supply chains amidst global trade friction and protectionist headwinds.\n• Exam Perspective: Essential for UPSC Civil Services Examination (GS Paper III - Economy, Inclusive Growth, External Sector, and Environment & Climate Change). Focus on the scope of India-EU FTA, definition and utility of Climate Finance Taxonomies, and sustainable financing instruments.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
+      "details_hi": "• पृष्ठभूमि एवं संदर्भ: भारत और यूरोपीय संघ (EU) ने दो अरब लोगों को कवर करते हुए एक ऐतिहासिक व्यापक व्यापार और निवेश समझौते पर हस्ताक्षर किए हैं, जो द्विपक्षीय रणनीतिक और वाणिज्यिक संबंधों में एक महत्वपूर्ण मील का पत्थर है। साथ ही, वित्त मंत्रालय के आर्थिक मामलों के विभाग (DEA) ने सतत और हरित पहलों की ओर निवेश को निर्देशित करने के लिए भारत के आधिकारिक 'जलवायु वित्त वर्गीकरण' (Climate Finance Taxonomy) ढांचे को जारी किया है।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: भारत-EU व्यापार समझौता भारतीय निर्यात के 99% के लिए व्यापार को उदार बनाता है, जिससे MSMEs, विनिर्माण और कपड़ा क्षेत्रों को भारी बढ़ावा मिलता है (भारत का लक्ष्य इस वर्ष कपड़ा निर्यात में 40 अरब डॉलर और FY28 तक 60 अरब डॉलर तक पहुंचना है)। यह सुगम व्यावसायिक वीजा के माध्यम से रणनीतिक स्वायत्तता, सुरक्षा सहयोग और पेशेवर गतिशीलता पर जोर देता है। इस बीच, जलवायु वित्त वर्गीकरण ढांचा पर्यावरणीय क्षरण और ग्रीनवॉशिंग पर अंकुश लगाने के लिए अनुकूलन (adaptation) को सबसे आगे रखते हुए कठोर हरित निवेश मानदंड स्थापित करता है।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: COP26 के तहत भारत की पंचामृत प्रतिबद्धताओं और 2070 तक शुद्ध-शून्य (net-zero) लक्ष्यों के अनुरूप, वर्गीकरण ढांचा SEBI, RBI और वित्तीय संस्थानों के लिए संधारणीय आर्थिक गतिविधियों को वर्गीकृत करने हेतु एक नियामक उपकरण के रूप में कार्य करता है।\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: व्यापार समझौता भारतीय सूक्ष्म, लघु और मध्यम उद्यमों (MSMEs), कृषि और तकनीकी सेवाओं को जबरदस्त गति प्रदान करता है, जबकि जलवायु वर्गीकरण हरित बांड, नवीकरणीय ऊर्जा वित्तपोषण और निम्न-कार्बन बुनियादी ढांचा निवेश को मानकीकृत करता है।\n• अतिरिक्त बिंदु: हस्ताक्षर के दौरान उच्च स्तरीय कूटनीतिक बैठकें हुईं, जो वैश्विक व्यापार अनिश्चितताओं के बीच लचीली आपूर्ति श्रृंखलाओं के प्रति प्रतिबद्धता को दर्शाती हैं।\n• परीक्षा दृष्टिकोण: संघ लोक सेवा आयोग परीक्षा (GS पेपर III - अर्थव्यवस्था, समावेशी विकास, बाह्य क्षेत्र, तथा पर्यावरण एवं जलवायु परिवर्तन) के लिए अत्यंत महत्वपूर्ण। भारत-EU FTA के दायरे, जलवायु वित्त वर्गीकरण के महत्व और संधारणीय वित्तीय उपकरणों पर विशेष ध्यान दें।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
+      "lang_hi": "भारत-यूरोपीय संघ ऐतिहासिक व्यापार समझौता और जलवायु वित्त वर्गीकरण ढांचा",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://moef.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "moef.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/"
+    },
+    {
       "date": "16 Dec 2026",
       "region": "India",
       "category": "Science & Technology",
@@ -8670,59 +8861,6 @@
       "requires_official_source": false,
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.csir.res.in/hi, https://www.mod.gov.in/, https://www.drdo.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.csir.res.in/hi, https://www.mod.gov.in/, https://www.drdo.gov.in/"
-    },
-    {
-      "date": "16 Dec 2026",
-      "region": "India",
-      "category": "Economy & Social Welfare",
-      "source_badge": "LONG_FORM",
-      "is_long_form": true,
-      "title": "Ministry of DoNER Celebrates Historic Poverty Reduction Milestone",
-      "title_hi": "डोनर मंत्रालय ने ऐतिहासिक गरीबी उन्मूलन मील के पत्थर का जश्न मनाया",
-      "details": "• Background & Context: The Ministry of DoNER celebrated India’s historic macroeconomic achievement of lifting nearly 50 crore citizens out of multidimensional poverty over recent years, showcasing inclusive growth and targeted developmental schemes.\n• Key Provisions, Figures & Breakdown by Aspect: Comprehensive multi-sectoral data indicates massive improvements in basic amenities, financial inclusion via Jan Dhan accounts, direct benefit transfers (DBT), housing schemes, rural electrification, and livelihood generation across lagging regions including the Northeast.\n• Institutional, Policy, Legal & Constitutional Linkages: Reflects the successful implementation of various central welfare policies, NITI Aayog's multidimensional poverty index tracking, and constitutional commitments toward socio-economic justice under the Directive Principles of State Policy (DPSP).\n• Regional, Economic & Sectoral Impact: Massive reduction in regional disparities, heightened purchasing power among bottom-of-the-pyramid demographics, expanded consumer markets, and accelerated human capital formation across rural and remote sectors.\n• Additional Points (Static & Comparative Facts): International bodies such as UNDP and the World Bank have lauded India's targeted welfare architecture for achieving unprecedented poverty reduction at such a massive demographic scale.\n• Exam Perspective (Why Important for Prelims, Mains, HCS, HSSC & SSC): Crucial for Economics and Governance questions in UPSC, HCS, and SSC exams focusing on poverty alleviation metrics, welfare schemes, and inclusive development.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mdoner.gov.in/, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "details_hi": "• पृष्ठभूमि एवं संदर्भ: डोनर मंत्रालय ने हाल के वर्षों में लगभग 50 करोड़ नागरिकों को बहुआयामी गरीबी से बाहर निकालने की भारत की ऐतिहासिक उपलब्धि का जश्न मनाया, जो समावेशी विकास और लक्षित विकास योजनाओं को प्रदर्शित करता है।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: व्यापक बहु-क्षेत्रीय डेटा बुनियादी सुविधाओं में भारी सुधार, जन धन खातों के माध्यम से वित्तीय समावेशन, प्रत्यक्ष लाभ हस्तांतरण (DBT), आवास योजनाओं और पूर्वोत्तर सहित पिछड़े क्षेत्रों में आजीविका सृजन को दर्शाता है।\n• संस्थागत, नीतिगत, कानूनी एवं संवैधानिक आयाम: यह विभिन्न केंद्रीय कल्याणकारी नीतियों के सफल कार्यान्वयन, नीति आयोग के बहुआयामी गरीबी सूचकांक और राज्य के नीति निदेशक सिद्धांतों (DPSP) के तहत सामाजिक-आर्थिक न्याय के प्रति संवैधानिक प्रतिबद्धताओं को दर्शाता है।\n• क्षेत्रीय, आर्थिक एवं क्षेत्रवार प्रभाव: क्षेत्रीय असमानताओं में भारी कमी, निचले पायदान के जनसांख्यिकी में क्रय शक्ति में वृद्धि, और ग्रामीण तथा दूरदराज के क्षेत्रों में मानव पूंजी निर्माण में तेजी।\n• अतिरिक्त बिंदु (स्टैटिक एवं तुलनात्मक तथ्य): यूएनडीपी (UNDP) और विश्व बैंक जैसे अंतरराष्ट्रीय निकायों ने बड़े पैमाने पर गरीबी उन्मूलन प्राप्त करने के लिए भारत के लक्षित कल्याणकारी ढांचे की सराहना की है।\n• परीक्षा दृष्टिकोण (प्रारंभिक, मुख्य, HCS, HSSC व SSC परीक्षाओं हेतु महत्व): यूपीएससी, HCS और SSC परीक्षाओं में गरीबी उन्मूलन मेट्रिक्स और कल्याणकारी योजनाओं पर केंद्रित प्रश्नों के लिए महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mdoner.gov.in/, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "lang_hi": "डोनर मंत्रालय ने ऐतिहासिक गरीबी उन्मूलन मील के पत्थर का जश्न मनाया",
-      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "official_source_domain": "pib.gov.in",
-      "official_source_urls": [
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-        "https://www.mdoner.gov.in/",
-        "https://dbtindia.gov.in/",
-        "https://www.meity.gov.in/"
-      ],
-      "official_source_domains": [
-        "pib.gov.in",
-        "mdoner.gov.in",
-        "dbtindia.gov.in",
-        "meity.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "pib.gov.in",
-          "label": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        },
-        {
-          "domain": "mdoner.gov.in",
-          "label": "www.mdoner.gov.in",
-          "url": "https://www.mdoner.gov.in/"
-        },
-        {
-          "domain": "dbtindia.gov.in",
-          "label": "www.dbtindia.gov.in",
-          "url": "https://dbtindia.gov.in/"
-        },
-        {
-          "domain": "meity.gov.in",
-          "label": "www.meity.gov.in",
-          "url": "https://www.meity.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "requires_official_source": true,
-      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mdoner.gov.in/, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mdoner.gov.in/, https://dbtindia.gov.in/, https://www.meity.gov.in/"
     },
     {
       "date": "15 Dec 2026",
@@ -9335,59 +9473,6 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://haryanaforest.gov.in/, https://moef.gov.in/, https://highcourtchd.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://haryanaforest.gov.in/, https://moef.gov.in/, https://highcourtchd.gov.in/"
-    },
-    {
-      "date": "17 Nov 2026",
-      "region": "Haryana",
-      "category": "Infrastructure & Urban Mobility",
-      "source_badge": "LONG_FORM",
-      "is_long_form": true,
-      "title": "Haryana Inaugurates Modern Electric Bus Depot in Jagadhri",
-      "title_hi": "हरियाणा ने जगाधरी में आधुनिक इलेक्ट्रिक बस depot का उद्घाटन किया",
-      "details": "• Overview & Background: As part of the state's green public transport transition, the Haryana government inaugurated a modern electric bus depot in Jagadhri, equipped with advanced charging infrastructure and maintenance bays.\n• Key Provisions, Data & Figures: The depot supports expanding electric bus fleets operating across northern Haryana districts, reducing urban carbon emissions and reliance on fossil fuels.\n• Institutional & Policy / Legal Dimensions: Spearheaded by the Transport Department, the initiative supports India's National Electric Mobility Mission Plan (NEMMP) and state urban decarbonization goals.\n• Regional & Sectoral Impact: Jagadhri, Yamunanagar, and neighboring transit corridors benefit from improved public transit reliability, reduced vehicular pollution, and modernized mobility services.\n• Additional Points: The rollout complements similar e-bus fleet launches executed in Gurugram and other major municipal corporations.\n• Exam Perspective: Relevant for UPSC GS Paper III (Sustainable Infrastructure, Electric Mobility, Urban Transport) and HCS regional infrastructure questions.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.haryana.gov.in, https://prharyana.gov.in/, https://indiacode.gov.in",
-      "details_hi": "• अवलोकन एवं पृष्ठभूमि: राज्य के हरित सार्वजनिक परिवहन संक्रमण के हिस्से के रूप में, हरियाणा सरकार ने जगाधरी में एक आधुनिक इलेक्ट्रिक बस डिपो का उद्घाटन किया, जो उन्नत चार्जिंग बुनियादी ढांचे और रखरखाव बे से सुसज्जित है।\n• प्रमुख प्रावधान, आँकड़े एवं तथ्य: डिपो उत्तरी हरियाणा के जिलों में चलने वाले इलेक्ट्रिक बस बेड़े का विस्तार करने का समर्थन करता है, जिससे शहरी कार्बन उत्सर्जन और जीवाश्म ईंधन पर निर्भरता कम होती है।\n• संस्थागत, नीतिगत एवं संवैधानिक/कानूनी आयाम: परिवहन विभाग द्वारा नेतृत्व किया गया यह पहल भारत के राष्ट्रीय इलेक्ट्रिक गतिशीलता मिशन योजना (NEMMP) और राज्य शहरी डीकार्बोनाइजेशन लक्ष्यों का समर्थन करती है।\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: जगाधरी, यमुनानगर और पड़ोसी पारगमन गलियारे बेहतर सार्वजनिक पारगमन विश्वसनीयता, कम वाहन प्रदूषण और आधुनिक गतिशीलता सेवाओं से लाभान्वित होते हैं।\n• अतिरिक्त बिंदु: यह रोलआउट गुरुग्राम और अन्य प्रमुख नगर निगमों में निष्पादित इसी तरह के ई-बस बेड़े लॉन्च का पूरक है।\n• परीक्षा दृष्टिकोण: UPSC GS पेपर III (सतत बुनियादी ढांचा, इलेक्ट्रिक गतिशीलता, शहरी परिवहन) और HCS क्षेत्रीय बुनियादी ढांचे के प्रश्नों के लिए प्रासंगिक।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.haryana.gov.in, https://prharyana.gov.in/, https://indiacode.gov.in",
-      "lang_hi": "हरियाणा ने जगाधरी में आधुनिक इलेक्ट्रिक बस depot का उद्घाटन किया",
-      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "official_source_domain": "pib.gov.in",
-      "official_source_urls": [
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-        "https://www.haryana.gov.in",
-        "https://prharyana.gov.in/",
-        "https://indiacode.gov.in"
-      ],
-      "official_source_domains": [
-        "pib.gov.in",
-        "haryana.gov.in",
-        "prharyana.gov.in",
-        "indiacode.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "pib.gov.in",
-          "label": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        },
-        {
-          "domain": "haryana.gov.in",
-          "label": "www.haryana.gov.in",
-          "url": "https://www.haryana.gov.in"
-        },
-        {
-          "domain": "prharyana.gov.in",
-          "label": "www.prharyana.gov.in",
-          "url": "https://prharyana.gov.in/"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "requires_official_source": true,
-      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.haryana.gov.in, https://prharyana.gov.in/, https://indiacode.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.haryana.gov.in, https://prharyana.gov.in/, https://indiacode.gov.in"
     }
   ],
   "pib_items": [
@@ -10288,6 +10373,116 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "National & Cultural Events",
+      "source_badge": "PIB",
+      "is_pib": true,
+      "title": "Lok Sabha Speaker Pays Floral Tributes to Maulana Abul Kalam Azad",
+      "title_hi": "लोकसभा अध्यक्ष ने मौलाना আবুল कलाम आज़ाद को पुष्पांजलि अर्पित की",
+      "details": "• Key Event / Context: Lok Sabha Speaker paid floral tributes to the eminent freedom fighter, scholar, and independent India's first Minister of Education, Maulana Abul Kalam Azad.\n• Major Highlights & Figures: Dignitaries gathered to remember his monumental contributions to nation-building, education policy, and communal harmony.\n• Significance / Impact: Highlights the continuous reverence for national icons whose visionary frameworks laid the foundation for modern Indian education and democratic institutions.\n• Exam Point: Maulana Abul Kalam Azad served as India's first Education Minister and was posthumously awarded the Bharat Ratna in 1992.\n• Additional Facts:\n➤ Maulana Abul Kalam Azad was the youngest person to serve as the President of the Indian National Congress, first in 1923 and later from 1940 to 1946.\n➤ His birthday, November 11, is celebrated annually across India as National Education Day.\n➤ He was the chief architect behind the establishment of the University Grants Commission (UGC), the Indian Institutes of Technology (IITs), and Sahitya Akademi.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: लोकसभा अध्यक्ष ने प्रमुख स्वतंत्रता सेनानी, विद्वान और स्वतंत्र भारत के पहले शिक्षा मंत्री मौलाना अबुल कलाम आजाद को पुष्पांजलि अर्पित की।\n• प्रमुख तथ्य व आँकड़े: राष्ट्र निर्माण, शिक्षा नीति और सांप्रदायिक सौहार्द में उनके महत्वपूर्ण योगदान को याद करने के लिए गणमान्य व्यक्ति एकत्र हुए।\n• महत्व व प्रभाव: उन राष्ट्रीय प्रतीकों के प्रति निरंतर सम्मान को रेखांकित करता है जिनके दूरदर्शी ढांचों ने आधुनिक भारतीय शिक्षा और लोकतांत्रिक संस्थानों की नींव रखी।\n• परीक्षा बिंदु: मौलाना अबुल कलाम आजाद स्वतंत्र भारत के पहले शिक्षा मंत्री थे और उन्हें 1992 में मरणोपरांत भारत रत्न से सम्मानित किया गया था।\n• अतिरिक्त तथ्य:\n➤ मौलाना ابुल कलाम आजाद भारतीय राष्ट्रीय कांग्रेस के अध्यक्ष के रूप में सेवा करने वाले सबसे कम उम्र के व्यक्ति थे, पहले 1923 में और बाद में 1940 से 1946 तक।\n➤ उनकी जयंती, 11 नवंबर को प्रतिवर्ष पूरे भारत में राष्ट्रीय शिक्षा दिवस के रूप में मनाया जाता है।\n➤ वह विश्वविद्यालय अनुदान आयोग (UGC), भारतीय प्रौद्योगिकी संस्थानों (IITs) और साहित्य अकादमी की स्थापना के मुख्य वास्तुकार थे।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "लोकसभा अध्यक्ष ने मौलाना আবুল कलाम आज़ाद को पुष्पांजलि अर्पित की",
+      "additional_facts": [
+        "Maulana Abul Kalam Azad was the youngest person to serve as the President of the Indian National Congress, first in 1923 and later from 1940 to 1946.",
+        "His birthday, November 11, is celebrated annually across India as National Education Day.",
+        "He was the chief architect behind the establishment of the University Grants Commission (UGC), the Indian Institutes of Technology (IITs), and Sahitya Akademi."
+      ],
+      "additional_facts_hi": [
+        "मौलाना ابुल कलाम आजाद भारतीय राष्ट्रीय कांग्रेस के अध्यक्ष के रूप में सेवा करने वाले सबसे कम उम्र के व्यक्ति थे, पहले 1923 में और बाद में 1940 से 1946 तक।",
+        "उनकी जयंती, 11 नवंबर को प्रतिवर्ष पूरे भारत में राष्ट्रीय शिक्षा दिवस के रूप में मनाया जाता है।",
+        "वह विश्वविद्यालय अनुदान आयोग (UGC), भारतीय प्रौद्योगिकी संस्थानों (IITs) और साहित्य अकादमी की स्थापना के मुख्य वास्तुकार थे।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "education.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Economy & Industry",
+      "source_badge": "PIB",
+      "is_pib": true,
+      "title": "Manufacturing Momentum: Building a Self-Reliant India",
+      "title_hi": "विनिर्माण गति: एक आत्मनिर्भर भारत का निर्माण",
+      "details": "• Key Event / Context: The Ministry highlighted the steady progress and structural reforms driving India's manufacturing sector towards self-reliance (Atmanirbhar Bharat).\n• Major Highlights & Figures: Strategic initiatives such as Production Linked Incentive (PLI) schemes, ease of doing business reforms, and infrastructure synchronization have catalyzed domestic production and foreign investments.\n• Significance / Impact: Strengthens India's position as a global manufacturing hub, reduces import dependency, and generates high-value employment across sectors.\n• Exam Point: The PLI scheme covers multiple critical sectors to boost domestic manufacturing capabilities and export competitiveness.\n• Additional Facts:\n➤ The Production Linked Incentive (PLI) scheme was introduced in 2020 under the Atmanirbhar Bharat initiative to incentivize domestic production in strategic sectors.\n➤ Make in India, launched on September 25, 2014, aims to transform India into a global design and manufacturing hub.\n➤ India's Goods and Services Tax (GST) and corporate tax rate reductions are key fiscal measures implemented to improve the ease of doing business.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: मंत्रालय ने भारत के विनिर्माण क्षेत्र को आत्मनिर्भरता (आत्मनिर्भर भारत) की ओर ले जाने वाली निरंतर प्रगति और संरचनात्मक सुधारों पर प्रकाश डाला।\n• प्रमुख तथ्य व आँकड़े: उत्पादन से जुड़े प्रोत्साहन (पीएलआई) योजनाएं, व्यापार करने में सुगमता के सुधार और बुनियादी ढांचे के समन्वय जैसी रणनीतिक पहलों ने घरेलू उत्पादन और विदेशी निवेश को उत्प्रेरित किया है।\n• महत्व व प्रभाव: वैश्विक विनिर्माण केंद्र के रूप में भारत की स्थिति को मजबूत करता है, आयात निर्भरता को कम करता है और विभिन्न क्षेत्रों में उच्च मूल्य वाले रोजगार का सृजन करता है।\n• परीक्षा बिंदु: पीएलआई योजना घरेलू विनिर्माण क्षमताओं और निर्यात प्रतिस्पर्धात्मकता को बढ़ावा देने के लिए कई महत्वपूर्ण क्षेत्रों को कवर करती है।\n• अतिरिक्त तथ्य:\n➤ उत्पादन से जुड़ी प्रोत्साहन (पीएलआई) योजना को रणनीतिक क्षेत्रों में घरेलू उत्पादन को प्रोत्साहित करने के लिए 2020 में आत्मनिर्भर भारत पहल के तहत शुरू किया गया था।\n➤ 25 सितंबर 2014 को शुरू की गई 'मेक इन इंडिया' पहल का उद्देश्य भारत को एक वैश्विक डिजाइन और विनिर्माण केंद्र में बदलना है।\n➤ व्यापार करने में सुगमता में सुधार के लिए लागू किए गए प्रमुख राजकोषीय उपायों में वस्तु एवं सेवा कर (GST) और कॉर्पोरेट कर दरों में कटौती शामिल हैं।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "lang_hi": "विनिर्माण गति: एक आत्मनिर्भर भारत का निर्माण",
+      "additional_facts": [
+        "The Production Linked Incentive (PLI) scheme was introduced in 2020 under the Atmanirbhar Bharat initiative to incentivize domestic production in strategic sectors.",
+        "Make in India, launched on September 25, 2014, aims to transform India into a global design and manufacturing hub.",
+        "India's Goods and Services Tax (GST) and corporate tax rate reductions are key fiscal measures implemented to improve the ease of doing business."
+      ],
+      "additional_facts_hi": [
+        "उत्पादन से जुड़ी प्रोत्साहन (पीएलआई) योजना को रणनीतिक क्षेत्रों में घरेलू उत्पादन को प्रोत्साहित करने के लिए 2020 में आत्मनिर्भर भारत पहल के तहत शुरू किया गया था।",
+        "25 सितंबर 2014 को शुरू की गई 'मेक इन इंडिया' पहल का उद्देश्य भारत को एक वैश्विक डिजाइन और विनिर्माण केंद्र में बदलना है।",
+        "व्यापार करने में सुगमता में सुधार के लिए लागू किए गए प्रमुख राजकोषीय उपायों में वस्तु एवं सेवा कर (GST) और कॉर्पोरेट कर दरों में कटौती शामिल हैं।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "yas.gov.in",
+        "kheloindia.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/"
     },
     {
       "date": "16 Dec 2026",
@@ -11216,59 +11411,6 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.drdo.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.drdo.gov.in/"
-    },
-    {
-      "date": "10 Dec 2026",
-      "region": "India",
-      "category": "Labour & Social Security",
-      "source_badge": "PIB",
-      "is_pib": true,
-      "title": "EPFO Launches Non-Compliance Alert Response Portal for Employers",
-      "title_hi": "ईपीएफओ ने नियोक्ताओं के लिए गैर-अनुपालन चेतावनी प्रतिक्रिया पोर्टल लॉन्च किया",
-      "details": "• Portal Launch: Employees' Provident Fund Organisation (EPFO) launched the Non-Compliance Alert Response portal to enable online communication with employers.\n• Digital Ease: Employers can now directly respond online to non-compliance alerts, nudges, and discrepancies regarding PF contributions.\n• Transparency: Eliminates physical paperwork, speeds up compliance checks, and ensures timely safeguarding of employee social security benefits.\n• Exam Point: EPFO is a statutory body under the Ministry of Labour and Employment, Government of India, administering the EPF and MP Act, 1952.\n• Additional Facts:\n➤ Employees' Provident Fund Organisation (EPFO) administers the Employees' Provident Funds and Miscellaneous Provisions Act, 1952, providing universal social security coverage.\n➤ Employers registered with EPFO are legally mandated to make timely monthly contributions toward employee provident funds, pension schemes, and insurance funds.\n➤ Digital transformation initiatives in EPFO help reduce grievance redressal turnaround time and ensure seamless tracking of corporate compliance records.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.labour.gov.in/, https://www.myscheme.gov.in/",
-      "details_hi": "• पोर्टल लॉन्च: कर्मचारी भविष्य निधि संगठन (EPFO) ने नियोक्ताओं के साथ ऑनलाइन संचार सक्षम करने के लिए गैर-अनुपालन चेतावनी प्रतिक्रिया पोर्टल लॉन्च किया।\n• डिजिटल आसानी: नियोक्ता अब पीएफ योगदान के संबंध में गैर-अनुपालन चेतावनियों, आग्रहों और विसंगतियों का ऑनलाइन सीधे जवाब दे सकते हैं।\n• पारदर्शिता: भौतिक कागजी कार्रवाई को समाप्त करता है, अनुपालन जांच में तेजी लाता है, और कर्मचारी सामाजिक सुरक्षा लाभों की समय पर सुरक्षा सुनिश्चित करता है।\n• परीक्षा बिंदु: EPFO भारत सरकार के श्रम और रोजगार मंत्रालय के तहत एक वैधानिक निकाय है, जो EPF और MP अधिनियम, 1952 का प्रशासन करता है।\n• अतिरिक्त तथ्य:\n➤ कर्मचारी भविष्य निधि संगठन (EPFO) कर्मचारी भविष्य निधि और विविध प्रावधान अधिनियम, 1952 का प्रशासन करता है, जो सार्वभौमिक सामाजिक सुरक्षा कवरेज प्रदान करता है।\n➤ EPFO के साथ पंजीकृत नियोक्ताओं को कर्मचारी भविष्य निधि, पेंशन योजनाओं और बीमा फंडों की ओर समय पर मासिक योगदान करने के लिए कानूनी रूप से अनिवार्य किया गया है।\n➤ EPFO में डिजिटल परिवर्तन पहल से शिकायत निवारण समय को कम करने और कॉर्पोरेट अनुपालन रिकॉर्ड की सहज ट्रैकिंग सुनिश्चित करने में मदद मिलती है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.labour.gov.in/, https://www.myscheme.gov.in/",
-      "lang_hi": "ईपीएफओ ने नियोक्ताओं के लिए गैर-अनुपालन चेतावनी प्रतिक्रिया पोर्टल लॉन्च किया",
-      "additional_facts": [
-        "Employees' Provident Fund Organisation (EPFO) administers the Employees' Provident Funds and Miscellaneous Provisions Act, 1952, providing universal social security coverage.",
-        "Employers registered with EPFO are legally mandated to make timely monthly contributions toward employee provident funds, pension schemes, and insurance funds.",
-        "Digital transformation initiatives in EPFO help reduce grievance redressal turnaround time and ensure seamless tracking of corporate compliance records."
-      ],
-      "additional_facts_hi": [
-        "कर्मचारी भविष्य निधि संगठन (EPFO) कर्मचारी भविष्य निधि और विविध प्रावधान अधिनियम, 1952 का प्रशासन करता है, जो सार्वभौमिक सामाजिक सुरक्षा कवरेज प्रदान करता है।",
-        "EPFO के साथ पंजीकृत नियोक्ताओं को कर्मचारी भविष्य निधि, पेंशन योजनाओं और बीमा फंडों की ओर समय पर मासिक योगदान करने के लिए कानूनी रूप से अनिवार्य किया गया है।",
-        "EPFO में डिजिटल परिवर्तन पहल से शिकायत निवारण समय को कम करने और कॉर्पोरेट अनुपालन रिकॉर्ड की सहज ट्रैकिंग सुनिश्चित करने में मदद मिलती है।"
-      ],
-      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "official_source_domain": "pib.gov.in",
-      "official_source_urls": [
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-        "https://www.labour.gov.in/",
-        "https://www.myscheme.gov.in/"
-      ],
-      "official_source_domains": [
-        "pib.gov.in",
-        "labour.gov.in",
-        "myscheme.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        },
-        {
-          "domain": "labour.gov.in",
-          "url": "https://www.labour.gov.in/"
-        },
-        {
-          "domain": "myscheme.gov.in",
-          "url": "https://www.myscheme.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "requires_official_source": true,
-      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.labour.gov.in/, https://www.myscheme.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.labour.gov.in/, https://www.myscheme.gov.in/"
     }
   ]
 }
