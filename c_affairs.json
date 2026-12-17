@@ -1,19 +1,19 @@
 {
-  "last_successful_run_ist": "2026-12-17T12:01:09.663397+05:30",
-  "last_updated_ist": "17 Dec 2026, 12:01 PM IST",
+  "last_successful_run_ist": "2026-12-17T12:57:10.670583+05:30",
+  "last_updated_ist": "17 Dec 2026, 12:57 PM IST",
   "incremental_lookback_hours": 6,
   "window": "10 Dec 2026 to 17 Dec 2026",
   "short_notes_window": "10 Dec 2026 to 17 Dec 2026",
   "long_form_window": "17 Nov 2026 to 17 Dec 2026",
   "pib_window": "10 Dec 2026 to 17 Dec 2026",
   "short_notes_mode": "qa",
-  "short_notes_description": "1-Week Exam Q&A Short Notes (10 Dec 2026 to 17 Dec 2026): Tap 'A' beside the language toggle to show or hide answers.",
-  "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर संक्षिप्त नोट्स (10 Dec 2026 to 17 Dec 2026): उत्तर देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
+  "short_notes_description": "1-Week Exam Q&A Short Notes (10 Dec 2026 to 17 Dec 2026): Tap 'A' beside the language toggle to show or hide answers & additional facts.",
+  "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर संक्षिप्त नोट्स (10 Dec 2026 to 17 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 14,
-  "total_count": 150,
-  "long_form_count": 54,
+  "short_notes_count": 18,
+  "total_count": 153,
+  "long_form_count": 55,
   "pib_count": 38,
   "short_notes_official_links": [
     {
@@ -42,9 +42,9 @@
       "url": "https://www.education.gov.in/"
     },
     {
-      "domain": "myscheme.gov.in",
-      "label": "www.myscheme.gov.in",
-      "url": "https://www.myscheme.gov.in/"
+      "domain": "pib.gov.in",
+      "label": "www.pib.gov.in",
+      "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
     },
     {
       "domain": "mohfw.gov.in",
@@ -60,11 +60,6 @@
       "domain": "moef.gov.in",
       "label": "www.moef.gov.in",
       "url": "https://moef.gov.in/"
-    },
-    {
-      "domain": "pib.gov.in",
-      "label": "www.pib.gov.in",
-      "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
     },
     {
       "domain": "main.sci.gov.in",
@@ -85,6 +80,11 @@
       "domain": "india.gov.in",
       "label": "www.india.gov.in",
       "url": "https://www.india.gov.in/"
+    },
+    {
+      "domain": "rbi.org.in",
+      "label": "www.rbi.org.in",
+      "url": "https://www.rbi.org.in/"
     }
   ],
   "short_notes_official_urls": [
@@ -93,18 +93,18 @@
     "https://www.commerce.gov.in/",
     "https://indiacode.gov.in",
     "https://www.education.gov.in/",
-    "https://www.myscheme.gov.in/",
+    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
     "https://www.mohfw.gov.in/",
     "https://www.icmr.gov.in/",
     "https://moef.gov.in/",
-    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
     "https://main.sci.gov.in/",
     "http://yas.gov.in/",
     "https://www.kheloindia.gov.in/",
-    "https://www.india.gov.in/"
+    "https://www.india.gov.in/",
+    "https://www.rbi.org.in/"
   ],
-  "short_notes_disclaimer": "Disclaimer: This is an independent educational app for competitive exam preparation and is not a government app. Short Notes contain exam-oriented question-answer pairs compiled into their best-fitting categories. Official websites for verification: www.haryana.gov.in, www.prharyana.gov.in, www.commerce.gov.in, www.indiacode.gov.in, www.education.gov.in, www.myscheme.gov.in, www.mohfw.gov.in, www.icmr.gov.in, www.moef.gov.in, www.pib.gov.in, www.main.sci.gov.in, www.yas.gov.in, www.kheloindia.gov.in, www.india.gov.in.",
-  "short_notes_disclaimer_hi": "अस्वीकरण: यह एक स्वतंत्र शैक्षिक ऐप है और यह सरकारी ऐप नहीं है। संक्षिप्त नोट्स प्रतियोगी परीक्षाओं की तैयारी के लिए तैयार किए गए प्रश्न-उत्तर हैं, जिनकी आधिकारिक पुष्टि संबंधित सरकारी पोर्टल पर करें। आधिकारिक वेबसाइटें: www.haryana.gov.in, www.prharyana.gov.in, www.commerce.gov.in, www.indiacode.gov.in, www.education.gov.in, www.myscheme.gov.in, www.mohfw.gov.in, www.icmr.gov.in, www.moef.gov.in, www.pib.gov.in, www.main.sci.gov.in, www.yas.gov.in, www.kheloindia.gov.in, www.india.gov.in.",
+  "short_notes_disclaimer": "Disclaimer: This is an independent educational app for competitive exam preparation and is not a government app. Short Notes contain exam-oriented question-answer pairs compiled into their best-fitting categories. Official websites for verification: www.haryana.gov.in, www.prharyana.gov.in, www.commerce.gov.in, www.indiacode.gov.in, www.education.gov.in, www.pib.gov.in, www.mohfw.gov.in, www.icmr.gov.in, www.moef.gov.in, www.main.sci.gov.in, www.yas.gov.in, www.kheloindia.gov.in, www.india.gov.in, www.rbi.org.in.",
+  "short_notes_disclaimer_hi": "अस्वीकरण: यह एक स्वतंत्र शैक्षिक ऐप है और यह सरकारी ऐप नहीं है। संक्षिप्त नोट्स प्रतियोगी परीक्षाओं की तैयारी के लिए तैयार किए गए प्रश्न-उत्तर हैं, जिनकी आधिकारिक पुष्टि संबंधित सरकारी पोर्टल पर करें। आधिकारिक वेबसाइटें: www.haryana.gov.in, www.prharyana.gov.in, www.commerce.gov.in, www.indiacode.gov.in, www.education.gov.in, www.pib.gov.in, www.mohfw.gov.in, www.icmr.gov.in, www.moef.gov.in, www.main.sci.gov.in, www.yas.gov.in, www.kheloindia.gov.in, www.india.gov.in, www.rbi.org.in.",
   "short_notes": [
     {
       "date": "17 Dec 2026",
@@ -115,7 +115,9 @@
       "answer": "₹5,001 per acre (direct financial incentive to boost agrarian support and farm incomes)",
       "answer_hi": "₹5,001 प्रति एकड़ (कृषि समर्थन और किसानों की आय बढ़ाने के लिए प्रत्यक्ष वित्तीय प्रोत्साहन)",
       "text": "How much bonus per acre has been announced by Haryana Chief Minister Nayab Singh Saini for sugarcane farmers in the state?",
-      "text_hi": "हरियाणा के मुख्यमंत्री नायब सिंह सैनी ने राज्य के गन्ना किसानों के लिए प्रति एकड़ कितने बोनस की घोषणा की है?"
+      "text_hi": "हरियाणा के मुख्यमंत्री नायब सिंह सैनी ने राज्य के गन्ना किसानों के लिए प्रति एकड़ कितने बोनस की घोषणा की है?",
+      "additional_facts": [],
+      "additional_facts_hi": []
     },
     {
       "date": "17 Dec 2026",
@@ -126,7 +128,9 @@
       "answer": "IDFC First Bank Case (complete financial recovery of diverted public funds confirmed)",
       "answer_hi": "आईडीएफसी फर्स्ट बैंक मामला (डाइवर्ट किए गए सार्वजनिक फंड की पूरी वित्तीय रिकवरी की पुष्टि)",
       "text": "Which financial institution's controversy funds recovery was officially confirmed by the Haryana Chief Minister?",
-      "text_hi": "हरियाणा के मुख्यमंत्री ने किस वित्तीय संस्थान से जुड़े विवादित फंड की पूरी रिकवरी की आधिकारिक पुष्टि की है?"
+      "text_hi": "हरियाणा के मुख्यमंत्री ने किस वित्तीय संस्थान से जुड़े विवादित फंड की पूरी रिकवरी की आधिकारिक पुष्टि की है?",
+      "additional_facts": [],
+      "additional_facts_hi": []
     },
     {
       "date": "17 Dec 2026",
@@ -137,7 +141,9 @@
       "answer": "Decentralisation of powers for contractual compassionate appointments and associated financial assistance",
       "answer_hi": "संविदात्मक अनुकंपा नियुक्तियों और संबंधित वित्तीय सहायता की शक्तियों का विकेंद्रीकरण",
       "text": "What major administrative reform was introduced by Haryana regarding contractual compassionate appointments?",
-      "text_hi": "संविदात्मक अनुकंपा नियुक्तियों के संबंध में हरियाणा सरकार द्वारा क्या बड़ा प्रशासनिक सुधार पेश किया गया है?"
+      "text_hi": "संविदात्मक अनुकंपा नियुक्तियों के संबंध में हरियाणा सरकार द्वारा क्या बड़ा प्रशासनिक सुधार पेश किया गया है?",
+      "additional_facts": [],
+      "additional_facts_hi": []
     },
     {
       "date": "17 Dec 2026",
@@ -148,7 +154,9 @@
       "answer": "European Union (EU) (hailed as a landmark $25 trillion partnership covering 25% of global GDP)",
       "answer_hi": "यूरोपीय संघ (EU) (वैश्विक जीडीपी का 25% कवर करने वाली $25 ट्रिलियन की ऐतिहासिक साझेदारी)",
       "text": "India and which regional bloc officially signed a historic Free Trade Agreement (FTA) covering about two billion people in December 2026?",
-      "text_hi": "दिसंबर 2026 में भारत और किस क्षेत्रीय ब्लॉक ने लगभग दो अरब लोगों को कवर करने वाले ऐतिहासिक मुक्त व्यापार समझौते (FTA) पर आधिकारिक रूप से हस्ताक्षर किए?"
+      "text_hi": "दिसंबर 2026 में भारत और किस क्षेत्रीय ब्लॉक ने लगभग दो अरब लोगों को कवर करने वाले ऐतिहासिक मुक्त व्यापार समझौते (FTA) पर आधिकारिक रूप से हस्ताक्षर किए?",
+      "additional_facts": [],
+      "additional_facts_hi": []
     },
     {
       "date": "17 Dec 2026",
@@ -159,7 +167,9 @@
       "answer": "2% increase (effective from January of the current year)",
       "answer_hi": "2% की वृद्धि (चालू वर्ष के जनवरी से प्रभावी)",
       "text": "What percentage hike in Dearness Allowance (DA) and Dearness Relief (DR) was approved by the Union Cabinet for central employees and pensioners?",
-      "text_hi": "केंद्रीय मंत्रिमंडल ने केंद्रीय कर्मचारियों और पेंशनभोगियों के लिए महंगाई भत्ते (DA) और महंगाई राहत (DR) में कितने प्रतिशत बढ़ोतरी को मंजूरी दी?"
+      "text_hi": "केंद्रीय मंत्रिमंडल ने केंद्रीय कर्मचारियों और पेंशनभोगियों के लिए महंगाई भत्ते (DA) और महंगाई राहत (DR) में कितने प्रतिशत बढ़ोतरी को मंजूरी दी?",
+      "additional_facts": [],
+      "additional_facts_hi": []
     },
     {
       "date": "17 Dec 2026",
@@ -170,7 +180,9 @@
       "answer": "2028-29 academic session",
       "answer_hi": "शैक्षणिक सत्र 2028-29 तक",
       "text": "By which academic session has the National Medical Commission (NMC) made enlistment on its portal mandatory for foreign medical colleges?",
-      "text_hi": "राष्ट्रीय चिकित्सा आयोग (NMC) ने किस शैक्षणिक सत्र तक विदेशी मेडिकल कॉलेजों के लिए अपने पोर्टल पर नामांकन अनिवार्य कर दिया है?"
+      "text_hi": "राष्ट्रीय चिकित्सा आयोग (NMC) ने किस शैक्षणिक सत्र तक विदेशी मेडिकल कॉलेजों के लिए अपने पोर्टल पर नामांकन अनिवार्य कर दिया है?",
+      "additional_facts": [],
+      "additional_facts_hi": []
     },
     {
       "date": "17 Dec 2026",
@@ -181,7 +193,9 @@
       "answer": "Chinakuri No. 3 Coal Mine in Asansol",
       "answer_hi": "आसनसोल स्थित चिनाकूरी नंबर 3 कोयला खदान",
       "text": "At which coal mine in West Bengal did a tragic methane gas explosion lead to multi-agency rescue operations in December 2026?",
-      "text_hi": "दिसंबर 2026 में पश्चिम बंगाल की किस कोयला खदान में हुए दुखद मीथेन गैस विस्फोट के बाद बचाव अभियान चलाया गया?"
+      "text_hi": "दिसंबर 2026 में पश्चिम बंगाल की किस कोयला खदान में हुए दुखद मीथेन गैस विस्फोट के बाद बचाव अभियान चलाया गया?",
+      "additional_facts": [],
+      "additional_facts_hi": []
     },
     {
       "date": "17 Dec 2026",
@@ -192,7 +206,9 @@
       "answer": "Hotels (ruling by Justices K.V. Viswanathan and Arun Palli restraining unauthorized usage of IPRS works)",
       "answer_hi": "होटल (न्यायमूर्ति के.वी. विश्वनाथन और न्यायमूर्ति अरुण पल्ली की पीठ का फैसला)",
       "text": "According to the Supreme Court verdict delivered in December 2026, which establishments require a separate copyright licence to play music on cable TV in rooms?",
-      "text_hi": "दिसंबर 2026 में सुनाए गए सुप्रीम कोर्ट के फैसले के अनुसार, कमरों में केबल टीवी पर संगीत बजाने के लिए किन प्रतिष्ठानों को अलग से कॉपीराइट लाइसेंस लेना होगा?"
+      "text_hi": "दिसंबर 2026 में सुनाए गए सुप्रीम कोर्ट के फैसले के अनुसार, कमरों में केबल टीवी पर संगीत बजाने के लिए किन प्रतिष्ठानों को अलग से कॉपीराइट लाइसेंस लेना होगा?",
+      "additional_facts": [],
+      "additional_facts_hi": []
     },
     {
       "date": "17 Dec 2026",
@@ -203,7 +219,9 @@
       "answer": "Piyush Goyal (Union Commerce and Industry Minister)",
       "answer_hi": "पीयूष गोयल (केंद्रीय वाणिज्य और उद्योग मंत्री)",
       "text": "Who termed the India-EU Free Trade Agreement as the 'Mother of All Trade Deals'?",
-      "text_hi": "किसने भारत-यूरोपीय संघ मुक्त व्यापार समझौते को 'सभी व्यापार सौदों की जननी' (Mother of All Trade Deals) कहा है?"
+      "text_hi": "किसने भारत-यूरोपीय संघ मुक्त व्यापार समझौते को 'सभी व्यापार सौदों की जननी' (Mother of All Trade Deals) कहा है?",
+      "additional_facts": [],
+      "additional_facts_hi": []
     },
     {
       "date": "17 Dec 2026",
@@ -214,7 +232,9 @@
       "answer": "Indian Premier League (IPL 2027 auction)",
       "answer_hi": "इंडियन प्रीमियर लीग (IPL 2027 नीलामी)",
       "text": "Which tournament's mini-auction held in Goa in December 2026 saw Matheesha Pathirana secure a record signing with Mumbai Indians?",
-      "text_hi": "दिसंबर 2026 में गोवा में आयोजित किस टूर्नामेंट की मिनी-नीलाम में मथीषा पथिराना ने मुंबई इंडियंस के साथ रिकॉर्ड अनुबंध हासिल किया?"
+      "text_hi": "दिसंबर 2026 में गोवा में आयोजित किस टूर्नामेंट की मिनी-नीलाम में मथीषा पथिराना ने मुंबई इंडियंस के साथ रिकॉर्ड अनुबंध हासिल किया?",
+      "additional_facts": [],
+      "additional_facts_hi": []
     },
     {
       "date": "17 Dec 2026",
@@ -225,7 +245,9 @@
       "answer": "India and the European Union (EU) (Covering Horizon Europe programme of €93.5 billion)",
       "answer_hi": "भारत और यूरोपीय संघ (EU) (93.5 बिलियन यूरो के हूपर क्षितिज यूरोप कार्यक्रम को शामिल करते हुए)",
       "text": "Which two major global economies signed a historic Free Trade Agreement (FTA) covering about two billion people and a quarter of global GDP, hailed by Prime Minister Narendra Modi as a historic turning point?",
-      "text_hi": "किन दो प्रमुख वैश्विक अर्थव्यवस्थाओं ने लगभग दो अरब लोगों और वैश्विक जीडीपी के एक चौथाई हिस्से को कवर करने वाले ऐतिहासिक मुक्त व्यापार समझौते (FTA) पर हस्ताक्षर किए, जिसे प्रधानमंत्री नरेंद्र मोदी ने एक ऐतिहासिक मोड़ बताया?"
+      "text_hi": "किन दो प्रमुख वैश्विक अर्थव्यवस्थाओं ने लगभग दो अरब लोगों और वैश्विक जीडीपी के एक चौथाई हिस्से को कवर करने वाले ऐतिहासिक मुक्त व्यापार समझौते (FTA) पर हस्ताक्षर किए, जिसे प्रधानमंत्री नरेंद्र मोदी ने एक ऐतिहासिक मोड़ बताया?",
+      "additional_facts": [],
+      "additional_facts_hi": []
     },
     {
       "date": "17 Dec 2026",
@@ -236,7 +258,9 @@
       "answer": "MV LILAC (Out of 23 crew members, 19 were rescued and two Indians were among the four missing)",
       "answer_hi": "एमवी लिलाक (23 चालक दल के सदस्यों में से 19 को बचाया गया और चार लापता लोगों में दो भारतीय शामिल थे)",
       "text": "What was the name of the Chinese-flagged cargo ship that sank off Djibouti in the Gulf of Aden, involving missing Indian nationals among its crew?",
-      "text_hi": "अदन की खाड़ी में जिबूती के पास डूबने वाले चीनी ध्वज वाले मालवाहक जहाज का नाम क्या था, जिसके चालक दल में लापता भारतीय नागरिक भी शामिल थे?"
+      "text_hi": "अदन की खाड़ी में जिबूती के पास डूबने वाले चीनी ध्वज वाले मालवाहक जहाज का नाम क्या था, जिसके चालक दल में लापता भारतीय नागरिक भी शामिल थे?",
+      "additional_facts": [],
+      "additional_facts_hi": []
     },
     {
       "date": "17 Dec 2026",
@@ -247,7 +271,9 @@
       "answer": "Chennai, Tamil Nadu (Organized in association with SIMATS)",
       "answer_hi": "चेन्नई, तमिलनाडु (SIMATS के सहयोग से आयोजित)",
       "text": "In which Indian city did 'The Hindu Sustainability Dialogues 2026' conclude with a strong focus on reimagining school education for equity, access, and ability?",
-      "text_hi": "किस भारतीय शहर में 'द हिंदू सस्टेनेबिलिटी डायलॉग्स 2026' का समापन हुआ, जिसमें समानता, पहुंच और क्षमता के लिए स्कूली शिक्षा की पुनः कल्पना करने पर विशेष जोर दिया गया?"
+      "text_hi": "किस भारतीय शहर में 'द हिंदू सस्टेनेबिलिटी डायलॉग्स 2026' का समापन हुआ, जिसमें समानता, पहुंच और क्षमता के लिए स्कूली शिक्षा की पुनः कल्पना करने पर विशेष जोर दिया गया?",
+      "additional_facts": [],
+      "additional_facts_hi": []
     },
     {
       "date": "17 Dec 2026",
@@ -258,7 +284,85 @@
       "answer": "Italy (Adding regulatory pressure on platforms like TikTok, YouTube, Instagram, and Facebook)",
       "answer_hi": "इटली (टिकटॉक, यूट्यूब, इंस्टाग्राम और फेसबुक जैसे प्लेटफार्मों पर नियामक दबाव बढ़ाना)",
       "text": "Which European country recently joined the global regulatory crackdown aimed at restricting and monitoring children's social media usage?",
-      "text_hi": "हाल ही में कौन सा यूरोपीय देश बच्चों के सोशल मीडिया के उपयोग को प्रतिबंधित करने और उसकी निगरानी करने के उद्देश्य से वैश्विक नियामक कार्रवाई में शामिल हुआ है?"
+      "text_hi": "हाल ही में कौन सा यूरोपीय देश बच्चों के सोशल मीडिया के उपयोग को प्रतिबंधित करने और उसकी निगरानी करने के उद्देश्य से वैश्विक नियामक कार्रवाई में शामिल हुआ है?",
+      "additional_facts": [],
+      "additional_facts_hi": []
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Economy & Trade",
+      "question": "How many major trade agreements did India conclude within a span of six days as announced by the Commerce Minister in December 2026?",
+      "question_hi": "दिसंबर 2026 में वाणिज्य मंत्री द्वारा की गई घोषणा के अनुसार, भारत ने कितने दिनों की अवधि में तीन प्रमुख व्यापार समझौतों को अंतिम रूप दिया?",
+      "answer": "Three major trade agreements, including deals with the U.S., Canada, and the EU.",
+      "answer_hi": "तीन प्रमुख व्यापार समझौते, जिसमें अमेरिका, कनाडा और यूरोपीय संघ के साथ हुए समझौते शामिल हैं।",
+      "text": "How many major trade agreements did India conclude within a span of six days as announced by the Commerce Minister in December 2026?",
+      "text_hi": "दिसंबर 2026 में वाणिज्य मंत्री द्वारा की गई घोषणा के अनुसार, भारत ने कितने दिनों की अवधि में तीन प्रमुख व्यापार समझौतों को अंतिम रूप दिया?",
+      "additional_facts": [
+        "These agreements are aimed at boosting India's trade and economic ties with key global markets.",
+        "India has protected itself from future policy and tariff changes in both EU and U.S. deals."
+      ],
+      "additional_facts_hi": [
+        "इन समझौतों का उद्देश्य प्रमुख वैश्विक बाजारों के साथ भारत के व्यापार और आर्थिक संबंधों को बढ़ावा देना है।",
+        "भारत ने यूरोपीय संघ और अमेरिका दोनों समझौतों में भविष्य की नीति और टैरिफ परिवर्तनों से खुद को सुरक्षित कर लिया है।"
+      ]
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Disaster Management & Safety",
+      "question": "What was the announced ex-gratia amount for the next of kin of the deceased following the Bengal mine explosion reported in December 2026?",
+      "question_hi": "दिसंबर 2026 में रिपोर्ट किए गए बंगाल खदान विस्फोट के बाद मृतकों के परिजनों के लिए घोषित अनुग्रह राशि (एक्स-ग्रेशिया) कितनी थी?",
+      "answer": "₹2 lakh for the kin of the deceased and ₹50,000 for the injured, announced by Prime Minister Narendra Modi.",
+      "answer_hi": "प्रधानमंत्री नरेंद्र मोदी द्वारा घोषित मृतकों के परिजनों के लिए 2 लाख रुपये और घायलों के लिए 50,000 रुपये।",
+      "text": "What was the announced ex-gratia amount for the next of kin of the deceased following the Bengal mine explosion reported in December 2026?",
+      "text_hi": "दिसंबर 2026 में रिपोर्ट किए गए बंगाल खदान विस्फोट के बाद मृतकों के परिजनों के लिए घोषित अनुग्रह राशि (एक्स-ग्रेशिया) कितनी थी?",
+      "additional_facts": [
+        "The death toll in the Bengal mine explosion rose to 33 after 15 more bodies were located.",
+        "Mine manager Rakesh Garai was arrested following the tragic incident."
+      ],
+      "additional_facts_hi": [
+        "15 और शव मिलने के बाद बंगाल खदान विस्फोट में मरने वालों की संख्या बढ़कर 33 हो गई।",
+        "इस दुखद घटना के बाद खदान प्रबंधक राकेश गढ़ाई को गिरफ्तार कर लिया गया।"
+      ]
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Polity & Judiciary",
+      "question": "Which High Court recently ruled that a man can be prosecuted for the rape of a transgender person recognised as a woman while rejecting a police officer's anticipatory bail plea?",
+      "question_hi": "किस उच्च न्यायालय ने हाल ही में फैसला सुनाया है कि महिला के रूप में मान्यता प्राप्त ट्रांसजेंडर व्यक्ति के बलात्कार के लिए एक व्यक्ति पर मुकदमा चलाया जा सकता है, और एक पुलिस अधिकारी की अग्रिम जमानत याचिका खारिज कर दी?",
+      "answer": "Kerala High Court.",
+      "answer_hi": "केरल उच्च न्यायालय।",
+      "text": "Which High Court recently ruled that a man can be prosecuted for the rape of a transgender person recognised as a woman while rejecting a police officer's anticipatory bail plea?",
+      "text_hi": "किस उच्च न्यायालय ने हाल ही में फैसला सुनाया है कि महिला के रूप में मान्यता प्राप्त ट्रांसजेंडर व्यक्ति के बलात्कार के लिए एक व्यक्ति पर मुकदमा चलाया जा सकता है, और एक पुलिस अधिकारी की अग्रिम जमानत याचिका खारिज कर दी?",
+      "additional_facts": [
+        "The ruling dismissed the anticipatory bail plea of a police officer accused of sexually assaulting a transgender woman.",
+        "The victim had undergone gender reassignment surgery from male to female."
+      ],
+      "additional_facts_hi": [
+        "इस फैसले ने एक ट्रांसजेंडर महिला के यौन उत्पीड़न के आरोपी पुलिस अधिकारी की अग्रिम जमानत याचिका को खारिज कर दिया।",
+        "पीड़िता ने पुरुष से महिला में लिंग परिवर्तन सर्जरी कराई थी।"
+      ]
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Governance & Education",
+      "question": "Which state released a draft policy on the proposed unified school education system merging school and Intermediate education in December 2026?",
+      "question_hi": "किस राज्य ने दिसंबर 2026 में स्कूली शिक्षा और इंटरमीडिएट शिक्षा को मिलाने वाली प्रस्तावित एकीकृत स्कूली शिक्षा प्रणाली पर एक मसौदा नीति जारी की?",
+      "answer": "Telangana.",
+      "answer_hi": "तेलंगाना।",
+      "text": "Which state released a draft policy on the proposed unified school education system merging school and Intermediate education in December 2026?",
+      "text_hi": "किस राज्य ने दिसंबर 2026 में स्कूली शिक्षा और इंटरमीडिएट शिक्षा को मिलाने वाली प्रस्तावित एकीकृत स्कूली शिक्षा प्रणाली पर एक मसौदा नीति जारी की?",
+      "additional_facts": [
+        "Suggestions and feedback on the unified system for government and private institutions are accepted until December 31.",
+        "The policy outlines the rollout of the merger across educational institutions."
+      ],
+      "additional_facts_hi": [
+        "सरकारी और निजी संस्थानों के लिए एकीकृत प्रणाली पर सुझाव और प्रतिक्रियाएं 31 दिसंबर तक स्वीकार की जा रही हैं।",
+        "यह नीति शैक्षणिक संस्थानों में विलय के रोलआउट की रूपरेखा तैयार करती है।"
+      ]
     }
   ],
   "items": [
@@ -1252,11 +1356,11 @@
       "category": "Environment & Disasters",
       "source_badge": "CA",
       "is_pib": false,
-      "title": "Rescue Operations Continue Following West Bengal Mine Explosion",
-      "title_hi": "पश्चिम बंगाल खदान विस्फोट के बाद बचाव अभियान जारी",
-      "details": "• Key Event / Context: Multi-agency rescue operations continue following a tragic methane gas explosion at the Chinakuri coal mine in Asansol, West Bengal.\n• Major Highlights & Figures: The death toll in the incident reached 18 as rescue teams retrieved bodies, with the Prime Minister announcing ex-gratia financial support for the affected families.\n• Significance / Impact: The disaster highlights critical industrial safety concerns and regulatory compliance within underground coal mining operations.\n• Exam Point: Industrial safety standards in Indian mines are regulated under the Mines Act, 1952, and overseen by the Directorate General of Mines Safety (DGMS).\n• Additional Facts:\n➤ The Mines Act, 1952, provides statutory provisions for occupational health, safety, and welfare conditions of workers employed in Indian mines.\n➤ The Directorate General of Mines Safety (DGMS), functioning under the Union Ministry of Labour and Employment, acts as the national regulatory agency for safety in mines and oilfields.\n➤ Methane gas explosions in underground coal mines often occur due to inadequate ventilation systems or the accumulation of flammable gases ignited by sparks or open flames.\n• Official Website: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "details_hi": "• मुख्य बिंदु / संदर्भ: पश्चिम बंगाल के आसनसोल में चिनाकूरी कोयला खदान में एक दुखद मीथेन गैस विस्फोट के बाद बहु-एजेंसी बचाव अभियान जारी है।\n• प्रमुख तथ्य व आँकड़े: बचाव दलों द्वारा शवों को बाहर निकालने के बाद इस घटना में मरने वालों की संख्या बढ़कर 18 हो गई है, और प्रधानमंत्री ने प्रभावित परिवारों के लिए अनुग्रह राशि की वित्तीय सहायता की घोषणा की है।\n• महत्व व प्रभाव: यह आपदा भूमिगत कोयला खनन कार्यों के भीतर महत्वपूर्ण औद्योगिक सुरक्षा चिंताओं और नियामक अनुपालन पर प्रकाश डालती है।\n• परीक्षा बिंदु: भारतीय खदानों में औद्योगिक सुरक्षा मानकों को खान अधिनियम, 1952 के तहत विनियमित किया जाता है और खान सुरक्षा महानिदेशालय (DGMS) द्वारा इसकी देखरेख की जाती है।\n• अतिरिक्त तथ्य:\n➤ खान अधिनियम, 1952 भारतीय खदानों में कार्यरत श्रमिकों की व्यावसायिक स्वास्थ्य, सुरक्षा और कल्याणकारी स्थितियों के लिए वैधानिक प्रावधान प्रदान करता है।\n➤ केंद्रीय श्रम और रोजगार मंत्रालय के तहत काम करने वाला खान सुरक्षा महानिदेशालय (DGMS), खानों और तेल क्षेत्रों में सुरक्षा के लिए राष्ट्रीय नियामक एजेंसी के रूप में कार्य करता है।\n➤ भूमिगत कोयला खानों में मीथेन गैस के विस्फोट अक्सर अपर्याप्त वेंटिलेशन प्रणालियों या चिंगारी या खुली लपटों द्वारा प्रज्वलित ज्वलनशील गैसों के संचय के कारण होते हैं।\n• आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "lang_hi": "पश्चिम बंगाल खदान विस्फोट के बाद बचाव अभियान जारी",
+      "title": "Rescue Operations and Relief Measures Continue After West Bengal Mine Explosion",
+      "title_hi": "पश्चिम बंगाल खदान विस्फोट के बाद बचाव अभियान और राहत उपाय जारी",
+      "details": "• Key Event / Context: Multi-agency rescue operations and relief measures continue following a tragic methane gas explosion at the Chinakuri coal mine in Asansol, West Bengal, leading to the arrest of mine manager Rakesh Garai.\n• Major Highlights & Figures: The death toll in the incident reached 33 after rescue teams retrieved a total of 33 bodies, with the Prime Minister announcing ex-gratia financial support of ₹2 lakh for the kin of the deceased and ₹50,000 for the injured individuals.\n• Significance / Impact: The disaster highlights critical industrial safety concerns, aging infrastructure, weak safety enforcement, regulatory compliance, and rising fatalities within underground coal mining operations.\n• Exam Point: Industrial safety standards and coal mine safety regulations in Indian mines are regulated under the Mines Act, 1952, overseen by the Directorate General of Mines Safety (DGMS), and encompass industrial disaster management along with government ex-gratia frameworks.\n• Additional Facts:\n➤ The Mines Act, 1952, provides statutory provisions for occupational health, safety, and welfare conditions of workers employed in Indian mines.\n➤ The Directorate General of Mines Safety (DGMS), functioning under the Union Ministry of Labour and Employment, acts as the national regulatory agency for safety in mines and oilfields.\n➤ Methane gas explosions in underground coal mines often occur due to inadequate ventilation systems or the accumulation of flammable gases ignited by sparks or open flames.\n➤ The Prime Minister's National Relief Fund (PMNRF) and Prime Minister's Citizen Assistance and Relief in Emergency Situations (PM-CARES) are standard mechanisms for granting ex-gratia relief during disasters.\n➤ The National Disaster Management Authority (NDMA), established under the Disaster Management Act of 2005, lays down policies and guidelines for disaster management in India.\n• Additional Facts:\n➤ The Mines Act, 1952, provides statutory provisions for occupational health, safety, and welfare conditions of workers employed in Indian mines.\n➤ The Directorate General of Mines Safety (DGMS), functioning under the Union Ministry of Labour and Employment, acts as the national regulatory agency for safety in mines and oilfields.\n➤ Methane gas explosions in underground coal mines often occur due to inadequate ventilation systems or the accumulation of flammable gases ignited by sparks or open flames.\n• Official Website: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: पश्चिम बंगाल के आसनसोल में चिनाकूरी कोयला खदान में एक दुखद मीथेन गैस विस्फोट के बाद बहु-एजेंसी बचाव अभियान और राहत उपाय जारी हैं, जिसके परिणामस्वरूप खदान प्रबंधक राकेश गढ़ाई को गिरफ्तार कर लिया गया है।\n• प्रमुख तथ्य व आँकड़े: बचाव दलों द्वारा कुल 33 शवों को बाहर निकालने के बाद इस घटना में मरने वालों की संख्या बढ़कर 33 हो गई है, और प्रधानमंत्री ने मृतकों के परिजनों के लिए 2 लाख रुपये तथा घायलों के लिए 50,000 रुपये की अनुग्रह राशि की वित्तीय सहायता की घोषणा की है।\n• महत्व व प्रभाव: यह आपदा भूमिगत कोयला खनन कार्यों के भीतर महत्वपूर्ण औद्योगिक सुरक्षा चिंताओं, पुराने बुनियादी ढांचे, कमजोर सुरक्षा प्रवर्तन, नियामक अनुपालन और बढ़ती मौतों पर प्रकाश डालती है।\n• परीक्षा बिंदु: भारतीय खदानों में औद्योगिक सुरक्षा मानकों और कोयला खदान सुरक्षा नियमों को खान अधिनियम, 1952 के तहत विनियमित किया जाता है, खान सुरक्षा महानिदेशालय (DGMS) द्वारा इसकी देखरेख की जाती है, और इसमें औद्योगिक आपदा प्रबंधन तथा सरकारी अनुग्रह राशि के प्रावधान शामिल हैं।\n• अतिरिक्त तथ्य:\n➤ खान अधिनियम, 1952 भारतीय खदानों में कार्यरत श्रमिकों की व्यावसायिक स्वास्थ्य, सुरक्षा और कल्याणकारी स्थितियों के लिए वैधानिक प्रावधान प्रदान करता है।\n➤ केंद्रीय श्रम और रोजगार मंत्रालय के तहत काम करने वाला खान सुरक्षा महानिदेशालय (DGMS), खानों और तेल क्षेत्रों में सुरक्षा के लिए राष्ट्रीय नियामक एजेंसी के रूप में कार्य करता है।\n➤ भूमिगत कोयला खानों में मीथेन गैस के विस्फोट अक्सर अपर्याप्त वेंटिलेशन प्रणालियों या चिंगारी या खुली लपटों द्वारा प्रज्वलित ज्वलनशील गैसों के संचय के कारण होते हैं।\n➤ प्रधानमंत्री राष्ट्रीय राहत कोष (PMNRF) और आपात स्थिति में नागरिक सहायता और राहत कोष (PM-CARES) आपदाओं के दौरान अनुग्रह राशि प्रदान करने के मानक तंत्र हैं।\n➤ आपदा प्रबंधन अधिनियम, 2005 के तहत स्थापित राष्ट्रीय आपदा प्रबंधन प्राधिकरण (NDMA), भारत में आपदा प्रबंधन के लिए नीतियां और दिशानिर्देश तय करता है।\n• अतिरिक्त तथ्य:\n➤ खान अधिनियम, 1952 भारतीय खदानों में कार्यरत श्रमिकों की व्यावसायिक स्वास्थ्य, सुरक्षा और कल्याणकारी स्थितियों के लिए वैधानिक प्रावधान प्रदान करता है।\n➤ केंद्रीय श्रम और रोजगार मंत्रालय के तहत काम करने वाला खान सुरक्षा महानिदेशालय (DGMS), खानों और तेल क्षेत्रों में सुरक्षा के लिए राष्ट्रीय नियामक एजेंसी के रूप में कार्य करता है।\n➤ भूमिगत कोयला खानों में मीथेन गैस के विस्फोट अक्सर अपर्याप्त वेंटिलेशन प्रणालियों या चिंगारी या खुली लपटों द्वारा प्रज्वलित ज्वलनशील गैसों के संचय के कारण होते हैं।\n• आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "lang_hi": "पश्चिम बंगाल खदान विस्फोट के बाद बचाव अभियान और राहत उपाय जारी",
       "additional_facts": [
         "The Mines Act, 1952, provides statutory provisions for occupational health, safety, and welfare conditions of workers employed in Indian mines.",
         "The Directorate General of Mines Safety (DGMS), functioning under the Union Ministry of Labour and Employment, acts as the national regulatory agency for safety in mines and oilfields.",
@@ -1297,10 +1401,11 @@
         }
       ],
       "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
+      "official_source_mode": "verified_direct",
       "requires_official_source": false,
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/"
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "merged_updated": true
     },
     {
       "date": "17 Dec 2026",
@@ -1573,6 +1678,171 @@
       "requires_official_source": false,
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Economy & Trade",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "India Concludes Three Major Trade Agreements in Six Days",
+      "title_hi": "भारत ने छह दिनों में तीन प्रमुख व्यापार समझौतों को अंतिम रूप दिया",
+      "details": "• Key Event / Context: Commerce Minister announced the successful conclusion of three major trade agreements within a span of six days, including deals with the U.S., Canada, and the EU.\n• Major Highlights & Figures: These pacts are expected to boost India's trade and economic ties with key global markets and open new opportunities for domestic businesses and exporters.\n• Significance / Impact: India has successfully protected itself from future policy and tariff changes in both EU and U.S. deals, mitigating risks from upcoming environmental measures and baseline tariffs.\n• Exam Point: Major international trade agreements and their strategic economic significance for India.\n• Additional Facts:\n➤ Free Trade Agreements (FTAs) in India are negotiated and concluded by the Ministry of Commerce and Industry, specifically through the Department of Commerce.\n➤ India's foreign trade policy emphasizes expanding bilateral and multilateral economic partnerships to achieve the target of USD 2 trillion in exports by 2030.\n➤ The European Union's Carbon Border Adjustment Mechanism (CBAM) is a key environmental trade measure prompting India to seek strategic trade protections.\n• Official Website: https://moef.gov.in/, https://www.education.gov.in/, https://www.commerce.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: वाणिज्य मंत्री ने घोषणा की कि भारत ने अमेरिका, कनाडा और यूरोपीय संघ के साथ समझौतों सहित छह दिन की अवधि में तीन बड़े व्यापार समझौतों को सफलतापूर्वक पूरा कर लिया है।\n• प्रमुख तथ्य व आँकड़े: इन समझौतों से प्रमुख वैश्विक बाजारों के साथ भारत के व्यापार और आर्थिक संबंधों को बढ़ावा मिलने तथा घरेलू व्यवसायों और निर्यातकों के लिए नए अवसर खुलने की उम्मीद है।\n• महत्व व प्रभाव: भारत ने यूरोपीय संघ और अमेरिका दोनों के समझौतों में भविष्य की नीति और टैरिफ परिवर्तनों से खुद को सुरक्षित कर लिया है, जिससे आगामी पर्यावरणीय उपायों और आधार टैरिफ से होने वाले जोखिम कम होंगे।\n• परीक्षा बिंदु: प्रमुख अंतरराष्ट्रीय व्यापार समझौते और भारत के लिए उनका रणनीतिक आर्थिक महत्व।\n• अतिरिक्त तथ्य:\n➤ भारत में मुक्त व्यापार समझौते (FTAs) वाणिज्य और उद्योग मंत्रालय द्वारा, विशेष रूप से वाणिज्य विभाग के माध्यम से, वार्ताओं द्वारा तय किए जाते हैं।\n➤ भारत की विदेश व्यापार नीति 2030 तक 2 ट्रिलियन अमेरिकी डॉलर के निर्यात के लक्ष्य को प्राप्त करने के लिए द्विपक्षीय और बहुपक्षीय आर्थिक साझेदारियों के विस्तार पर जोर देती है।\n➤ यूरोपीय संघ का कार्बन बॉर्डर एडजस्टमेंट मैकेनिज्म (CBAM) एक प्रमुख पर्यावरणीय व्यापार उपाय है जो भारत को रणनीतिक व्यापार सुरक्षा तलाशने के लिए प्रेरित कर रहा है।\n• आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.education.gov.in/, https://www.commerce.gov.in/",
+      "lang_hi": "भारत ने छह दिनों में तीन प्रमुख व्यापार समझौतों को अंतिम रूप दिया",
+      "additional_facts": [
+        "Free Trade Agreements (FTAs) in India are negotiated and concluded by the Ministry of Commerce and Industry, specifically through the Department of Commerce.",
+        "India's foreign trade policy emphasizes expanding bilateral and multilateral economic partnerships to achieve the target of USD 2 trillion in exports by 2030.",
+        "The European Union's Carbon Border Adjustment Mechanism (CBAM) is a key environmental trade measure prompting India to seek strategic trade protections."
+      ],
+      "additional_facts_hi": [
+        "भारत में मुक्त व्यापार समझौते (FTAs) वाणिज्य और उद्योग मंत्रालय द्वारा, विशेष रूप से वाणिज्य विभाग के माध्यम से, वार्ताओं द्वारा तय किए जाते हैं।",
+        "भारत की विदेश व्यापार नीति 2030 तक 2 ट्रिलियन अमेरिकी डॉलर के निर्यात के लक्ष्य को प्राप्त करने के लिए द्विपक्षीय और बहुपक्षीय आर्थिक साझेदारियों के विस्तार पर जोर देती है।",
+        "यूरोपीय संघ का कार्बन बॉर्डर एडजस्टमेंट मैकेनिज्म (CBAM) एक प्रमुख पर्यावरणीय व्यापार उपाय है जो भारत को रणनीतिक व्यापार सुरक्षा तलाशने के लिए प्रेरित कर रहा है।"
+      ],
+      "official_source_url": "https://moef.gov.in/",
+      "official_source_domain": "moef.gov.in",
+      "official_source_urls": [
+        "https://moef.gov.in/",
+        "https://www.education.gov.in/",
+        "https://www.commerce.gov.in/"
+      ],
+      "official_source_domains": [
+        "moef.gov.in",
+        "education.gov.in",
+        "commerce.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://moef.gov.in/, https://www.education.gov.in/, https://www.commerce.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.education.gov.in/, https://www.commerce.gov.in/"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Polity & Judiciary",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Kerala High Court Ruling on Transgender Protection in Criminal Prosecution",
+      "title_hi": "आपराधिक अभियोजन में ट्रांसजेंडर सुरक्षा पर केरल उच्च न्यायालय का फैसला",
+      "details": "• Key Event / Context: The Kerala High Court ruled that a man can be prosecuted for the rape of a transperson recognised as a woman, rejecting a police officer's anticipatory bail plea.\n• Major Highlights & Figures: The court dismissed the anticipatory bail plea of the police officer accused of sexually assaulting a transgender woman who had undergone gender reassignment.\n• Significance / Impact: This judicial stance reinforces legal protections and rights for transgender individuals under criminal law.\n• Exam Point: Landmark court judgments concerning transgender rights and protections in India.\n• Additional Facts:\n➤ The Transgender Persons (Protection of Rights) Act, 2019, prohibits discrimination against transgender persons in education, employment, and healthcare.\n➤ The Supreme Court of India in the landmark National Legal Services Authority (NALSA) v. Union of India (2014) case legally recognized transgender persons as the 'third gender'.\n➤ Amendments to the Indian Penal Code (now Bharatiya Nyaya Sanhita) and related criminal laws have progressively sought to expand protections against sexual offenses to all genders.\n• Official Website: https://main.sci.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: केरल उच्च न्यायालय ने फैसला सुनाया है कि महिला के रूप में मान्यता प्राप्त ट्रांसजेंडर व्यक्ति के बलात्कार के लिए एक व्यक्ति पर मुकदमा चलाया जा सकता है, और एक पुलिस अधिकारी की अग्रिम जमानत याचिका खारिज कर दी।\n• प्रमुख तथ्य व आँकड़े: अदालत ने लिंग परिवर्तन करवा चुकी ट्रांसजेंडर महिला के साथ यौन उत्पीड़न के आरोपी पुलिस अधिकारी की अग्रिम जमानत याचिका खारिज कर दी।\n• महत्व व प्रभाव: यह न्यायिक रुख आपराधिक कानून के तहत ट्रांसजेंडर व्यक्तियों के लिए कानूनी सुरक्षा और अधिकारों को मजबूत करता है।\n• परीक्षा बिंदु: भारत में ट्रांसजेंडर अधिकारों और सुरक्षा से संबंधित महत्वपूर्ण अदालत के फैसले।\n• अतिरिक्त तथ्य:\n➤ ट्रांसजेंडर व्यक्ति (अधिकारों का संरक्षण) अधिनियम, 2019 शिक्षा, रोजगार और स्वास्थ्य सेवा में ट्रांसजेंडर व्यक्तियों के खिलाफ भेदभाव को प्रतिबंधित करता है।\n➤ भारत के सर्वोच्च न्यायालय ने नेशनल लीगल सर्विसेज अथॉरिटी (NALSA) बनाम भारत संघ (2014) के ऐतिहासिक मामले में ट्रांसजेंडर व्यक्तियों को कानूनी रूप से 'तीसरे लिंग' के रूप में मान्यता दी थी।\n➤ भारतीय दंड संहिता (अब भारतीय न्याय संहिता) और संबंधित आपराधिक कानूनों में संशोधनों ने उत्तरोत्तर सभी लिंगों के लिए यौन अपराधों के खिलाफ सुरक्षा का विस्तार करने का प्रयास किया है।\n• आधिकारिक वेबसाइट: https://main.sci.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "lang_hi": "आपराधिक अभियोजन में ट्रांसजेंडर सुरक्षा पर केरल उच्च न्यायालय का फैसला",
+      "additional_facts": [
+        "The Transgender Persons (Protection of Rights) Act, 2019, prohibits discrimination against transgender persons in education, employment, and healthcare.",
+        "The Supreme Court of India in the landmark National Legal Services Authority (NALSA) v. Union of India (2014) case legally recognized transgender persons as the 'third gender'.",
+        "Amendments to the Indian Penal Code (now Bharatiya Nyaya Sanhita) and related criminal laws have progressively sought to expand protections against sexual offenses to all genders."
+      ],
+      "additional_facts_hi": [
+        "ट्रांसजेंडर व्यक्ति (अधिकारों का संरक्षण) अधिनियम, 2019 शिक्षा, रोजगार और स्वास्थ्य सेवा में ट्रांसजेंडर व्यक्तियों के खिलाफ भेदभाव को प्रतिबंधित करता है।",
+        "भारत के सर्वोच्च न्यायालय ने नेशनल लीगल सर्विसेज अथॉरिटी (NALSA) बनाम भारत संघ (2014) के ऐतिहासिक मामले में ट्रांसजेंडर व्यक्तियों को कानूनी रूप से 'तीसरे लिंग' के रूप में मान्यता दी थी।",
+        "भारतीय दंड संहिता (अब भारतीय न्याय संहिता) और संबंधित आपराधिक कानूनों में संशोधनों ने उत्तरोत्तर सभी लिंगों के लिए यौन अपराधों के खिलाफ सुरक्षा का विस्तार करने का प्रयास किया है।"
+      ],
+      "official_source_url": "https://main.sci.gov.in/",
+      "official_source_domain": "main.sci.gov.in",
+      "official_source_urls": [
+        "https://main.sci.gov.in/",
+        "https://www.mohfw.gov.in/",
+        "https://www.icmr.gov.in/"
+      ],
+      "official_source_domains": [
+        "main.sci.gov.in",
+        "mohfw.gov.in",
+        "icmr.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "main.sci.gov.in",
+          "label": "www.main.sci.gov.in",
+          "url": "https://main.sci.gov.in/"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        },
+        {
+          "domain": "icmr.gov.in",
+          "label": "www.icmr.gov.in",
+          "url": "https://www.icmr.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://main.sci.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://main.sci.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Governance & Education",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Telangana Releases Draft Policy on SSC-Intermediate Education Merger",
+      "title_hi": "तेलंगाना ने एसएससी-इंटरमीडिएट शिक्षा विलय पर मसौदा नीति जारी की",
+      "details": "• Key Event / Context: Telangana released a draft policy on the proposed unified school education system, merging school and Intermediate education.\n• Major Highlights & Figures: Suggestions and feedback on the unified system for government and private institutions will be accepted until December 31.\n• Significance / Impact: The initiative aims to streamline educational administration and academic pathways for students and parents across the state.\n• Exam Point: Educational reforms and structural changes in school education systems in India.\n• Additional Facts:\n➤ The National Education Policy (NEP) 2020 recommends restructuring school education into a 5+3+3+4 design, aiming to integrate early childhood and secondary education seamlessly.\n➤ Article 21A of the Constitution of India provides for free and compulsory education of all children in the age group of six to fourteen years as a fundamental right.\n➤ State educational boards in India oversee secondary (SSC) and higher secondary (Intermediate) examinations, with several states exploring unified administrative structures for better coordination.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: तेलंगाना ने स्कूली शिक्षा और इंटरमीडिएट शिक्षा को मिलाते हुए प्रस्तावित एकीकृत स्कूली शिक्षा प्रणाली पर एक मसौदा नीति जारी की है।\n• प्रमुख तथ्य व आँकड़े: सरकारी और निजी संस्थानों के लिए एकीकृत प्रणाली पर सुझाव और प्रतिक्रियाएं 31 दिसंबर तक स्वीकार की जाएंगी।\n• महत्व व प्रभाव का उद्देश्य राज्य भर के छात्रों और अभिभावकों के लिए शैक्षिक प्रशासन और शैक्षणिक मार्गों को सुव्यवस्थित करना है।\n• परीक्षा बिंदु: भारत में स्कूली शिक्षा प्रणालियों में शैक्षिक सुधार और संरचनात्मक परिवर्तन।\n• अतिरिक्त तथ्य:\n➤ राष्ट्रीय शिक्षा नीति (NEP) 2020 स्कूली शिक्षा को 5+3+3+4 डिजाइन में पुनर्गठित करने की सिफारिश करती है, जिसका उद्देश्य प्रारंभिक और माध्यमिक शिक्षा को सहजता से एकीकृत करना है।\n➤ भारत के संविधान का अनुच्छेद 21A छह से चौदह वर्ष की आयु के सभी बच्चों को एक मौलिक अधिकार के रूप में मुफ्त और अनिवार्य शिक्षा प्रदान करता है।\n➤ भारत में राज्य शिक्षा बोर्ड माध्यमिक (SSC) और उच्च माध्यमिक (इंटरमीडिएट) परीक्षाओं की देखरेख करते हैं, जिसमें कई राज्य बेहतर समन्वय के लिए एकीकृत प्रशासनिक संरचनाओं की तलाश कर रहे हैं।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "तेलंगाना ने एसएससी-इंटरमीडिएट शिक्षा विलय पर मसौदा नीति जारी की",
+      "additional_facts": [
+        "The National Education Policy (NEP) 2020 recommends restructuring school education into a 5+3+3+4 design, aiming to integrate early childhood and secondary education seamlessly.",
+        "Article 21A of the Constitution of India provides for free and compulsory education of all children in the age group of six to fourteen years as a fundamental right.",
+        "State educational boards in India oversee secondary (SSC) and higher secondary (Intermediate) examinations, with several states exploring unified administrative structures for better coordination."
+      ],
+      "additional_facts_hi": [
+        "राष्ट्रीय शिक्षा नीति (NEP) 2020 स्कूली शिक्षा को 5+3+3+4 डिजाइन में पुनर्गठित करने की सिफारिश करती है, जिसका उद्देश्य प्रारंभिक और माध्यमिक शिक्षा को सहजता से एकीकृत करना है।",
+        "भारत के संविधान का अनुच्छेद 21A छह से चौदह वर्ष की आयु के सभी बच्चों को एक मौलिक अधिकार के रूप में मुफ्त और अनिवार्य शिक्षा प्रदान करता है।",
+        "भारत में राज्य शिक्षा बोर्ड माध्यमिक (SSC) और उच्च माध्यमिक (इंटरमीडिएट) परीक्षाओं की देखरेख करते हैं, जिसमें कई राज्य बेहतर समन्वय के लिए एकीकृत प्रशासनिक संरचनाओं की तलाश कर रहे हैं।"
+      ],
+      "official_source_url": "https://www.education.gov.in/",
+      "official_source_domain": "education.gov.in",
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "education.gov.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2"
     },
     {
       "date": "16 Dec 2026",
@@ -8821,6 +9091,58 @@
       "requires_official_source": false,
       "official_source_label": "Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.mod.gov.in/"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Economy & Trade",
+      "source_badge": "LONG_FORM",
+      "is_long_form": true,
+      "title": "India’s Strategic Trade Integration: Tripartite Agreements with U.S., Canada, and EU",
+      "title_hi": "भारत का रणनीतिक व्यापार एकीकरण: अमेरिका, कनाडा और यूरोपीय संघ के साथ त्रिपक्षीय समझौते",
+      "details": "• Background & Context: The Ministry of Commerce and Industry has announced the successful conclusion of three major trade agreements within a six-day window, marking a significant shift in India's global trade diplomacy. These agreements with the U.S., Canada, and the EU are designed to insulate India from future policy shifts and tariff volatility.\n• Key Provisions & Strategic Safeguards: A critical component of these deals is the 'future-proofing' mechanism. India has secured protections against upcoming environmental measures (such as CBAM) from the EU and potential baseline tariff adjustments from the U.S. These agreements aim to integrate India deeper into global value chains, particularly in the automotive and manufacturing sectors.\n• Institutional & Policy Linkages: The agreements align with the 'Make in India' initiative, transitioning towards a 'Certified in India' trust framework for professional services (e.g., Chartered Accountants). This is intended to boost global confidence in Indian professional standards and exportable services.\n• Sectoral Impact: The automotive industry is identified as a primary beneficiary, with expectations of increased FDI and technology transfer. The agreements provide a stable regulatory environment, reducing the risk of sudden trade barriers.\n• Additional Points: The rapid succession of these deals highlights a pivot towards bilateral and plurilateral trade frameworks as the WTO multilateral process faces stagnation. The focus remains on market access for Indian exporters and securing supply chain resilience.\n• Exam Perspective: Focus on the concept of 'Trade Diversification' and 'Strategic Autonomy' in trade policy. Understand the implications of EU environmental regulations (like CBAM) on Indian exports and how bilateral pacts act as a buffer against protectionist tendencies in developed economies.\n• Official Website: https://www.commerce.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• पृष्ठभूमि एवं संदर्भ: वाणिज्य और उद्योग मंत्रालय ने छह दिनों के भीतर तीन प्रमुख व्यापार समझौतों के समापन की घोषणा की है, जो भारत की वैश्विक व्यापार कूटनीति में एक महत्वपूर्ण बदलाव है। अमेरिका, कनाडा और यूरोपीय संघ के साथ ये समझौते भारत को भविष्य की नीतिगत बदलावों और टैरिफ अस्थिरता से बचाने के लिए डिज़ाइन किए गए हैं।\n• प्रमुख प्रावधान एवं रणनीतिक सुरक्षा: इन सौदों का एक महत्वपूर्ण घटक 'फ्यूचर-प्रूफिंग' तंत्र है। भारत ने यूरोपीय संघ के आगामी पर्यावरणीय उपायों (जैसे CBAM) और अमेरिका से संभावित बेसलाइन टैरिफ समायोजन के खिलाफ सुरक्षा सुनिश्चित की है। इन समझौतों का उद्देश्य भारत को वैश्विक मूल्य श्रृंखलाओं, विशेष रूप से ऑटोमोटिव और विनिर्माण क्षेत्रों में गहराई से एकीकृत करना है।\n• संस्थागत एवं नीतिगत आयाम: ये समझौते 'मेक इन इंडिया' पहल के अनुरूप हैं, जो पेशेवर सेवाओं (जैसे चार्टर्ड अकाउंटेंट्स) के लिए 'सर्टिफाइड इन इंडिया' ट्रस्ट फ्रेमवर्क की ओर बढ़ रहे हैं। इसका उद्देश्य भारतीय पेशेवर मानकों और निर्यात योग्य सेवाओं में वैश्विक विश्वास को बढ़ावा देना है।\n• क्षेत्रवार प्रभाव: ऑटोमोटिव उद्योग को प्राथमिक लाभार्थी के रूप में पहचाना गया है, जिसमें प्रत्यक्ष विदेशी निवेश (FDI) और प्रौद्योगिकी हस्तांतरण में वृद्धि की उम्मीद है। ये समझौते एक स्थिर नियामक वातावरण प्रदान करते हैं, जिससे अचानक व्यापार बाधाओं का जोखिम कम हो जाता है।\n• अतिरिक्त बिंदु: इन सौदों की तीव्र सफलता बहुपक्षीय व्यापार ढांचे के बजाय द्विपक्षीय और बहुपक्षीय व्यापार ढांचे की ओर भारत के झुकाव को दर्शाती है। ध्यान भारतीय निर्यातकों के लिए बाजार पहुंच और आपूर्ति श्रृंखला लचीलापन सुरक्षित करने पर है।\n• परीक्षा दृष्टिकोण: व्यापार नीति में 'व्यापार विविधीकरण' और 'रणनीतिक स्वायत्तता' की अवधारणा पर ध्यान दें। भारतीय निर्यात पर यूरोपीय संघ के पर्यावरणीय नियमों (जैसे CBAM) के निहितार्थों को समझें और यह जानें कि कैसे द्विपक्षीय समझौते विकसित अर्थव्यवस्थाओं में संरक्षणवादी प्रवृत्तियों के खिलाफ एक बफर के रूप में कार्य करते हैं।\n• आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "lang_hi": "भारत का रणनीतिक व्यापार एकीकरण: अमेरिका, कनाडा और यूरोपीय संघ के साथ त्रिपक्षीय समझौते",
+      "official_source_url": "https://www.commerce.gov.in/",
+      "official_source_domain": "commerce.gov.in",
+      "official_source_urls": [
+        "https://www.commerce.gov.in/",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/"
+      ],
+      "official_source_domains": [
+        "commerce.gov.in",
+        "pib.gov.in",
+        "yas.gov.in",
+        "kheloindia.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/"
     },
     {
       "date": "16 Dec 2026",
