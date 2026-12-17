@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-17T17:21:29.082738+05:30",
-  "last_updated_ist": "17 Dec 2026, 05:21 PM IST",
+  "last_successful_run_ist": "2026-12-17T18:00:41.836966+05:30",
+  "last_updated_ist": "17 Dec 2026, 06:00 PM IST",
   "incremental_lookback_hours": 6,
   "window": "10 Dec 2026 to 17 Dec 2026",
   "short_notes_window": "10 Dec 2026 to 17 Dec 2026",
@@ -11,9 +11,9 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर संक्षिप्त नोट्स (10 Dec 2026 to 17 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 25,
-  "total_count": 113,
-  "long_form_count": 41,
+  "short_notes_count": 29,
+  "total_count": 115,
+  "long_form_count": 43,
   "pib_count": 34,
   "short_notes_official_links": [
     {
@@ -57,11 +57,6 @@
       "url": "https://moef.gov.in/"
     },
     {
-      "domain": "rbi.org.in",
-      "label": "www.rbi.org.in",
-      "url": "https://www.rbi.org.in/"
-    },
-    {
       "domain": "main.sci.gov.in",
       "label": "www.main.sci.gov.in",
       "url": "https://main.sci.gov.in/"
@@ -87,6 +82,11 @@
       "url": "https://www.india.gov.in/"
     },
     {
+      "domain": "rbi.org.in",
+      "label": "www.rbi.org.in",
+      "url": "https://www.rbi.org.in/"
+    },
+    {
       "domain": "indiabudget.gov.in",
       "label": "www.indiabudget.gov.in",
       "url": "https://www.indiabudget.gov.in/"
@@ -110,6 +110,16 @@
       "domain": "highcourtchd.gov.in",
       "label": "www.highcourtchd.gov.in",
       "url": "https://highcourtchd.gov.in/"
+    },
+    {
+      "domain": "mod.gov.in",
+      "label": "www.mod.gov.in",
+      "url": "https://www.mod.gov.in/"
+    },
+    {
+      "domain": "drdo.gov.in",
+      "label": "www.drdo.gov.in",
+      "url": "https://www.drdo.gov.in/"
     }
   ],
   "short_notes_official_urls": [
@@ -121,20 +131,22 @@
     "https://www.mohfw.gov.in/",
     "https://www.icmr.gov.in/",
     "https://moef.gov.in/",
-    "https://www.rbi.org.in/",
     "https://main.sci.gov.in/",
     "http://yas.gov.in/",
     "https://www.kheloindia.gov.in/",
     "https://indiacode.gov.in",
     "https://www.india.gov.in/",
+    "https://www.rbi.org.in/",
     "https://www.indiabudget.gov.in/",
     "https://mof.gov.in/",
     "https://www.isro.gov.in/",
     "https://www.greentribunal.gov.in/",
-    "https://highcourtchd.gov.in/"
+    "https://highcourtchd.gov.in/",
+    "https://www.mod.gov.in/",
+    "https://www.drdo.gov.in/"
   ],
-  "short_notes_disclaimer": "Disclaimer: This is an independent educational app for competitive exam preparation and is not a government app. Short Notes contain exam-oriented question-answer pairs compiled into their best-fitting categories. Official websites for verification: www.haryana.gov.in, www.prharyana.gov.in, www.commerce.gov.in, www.pib.gov.in, www.education.gov.in, www.mohfw.gov.in, www.icmr.gov.in, www.moef.gov.in, www.rbi.org.in, www.main.sci.gov.in, www.yas.gov.in, www.kheloindia.gov.in, www.indiacode.gov.in, www.india.gov.in, www.indiabudget.gov.in, www.mof.gov.in, www.isro.gov.in, www.greentribunal.gov.in, www.highcourtchd.gov.in.",
-  "short_notes_disclaimer_hi": "अस्वीकरण: यह एक स्वतंत्र शैक्षिक ऐप है और यह सरकारी ऐप नहीं है। संक्षिप्त नोट्स प्रतियोगी परीक्षाओं की तैयारी के लिए तैयार किए गए प्रश्न-उत्तर हैं, जिनकी आधिकारिक पुष्टि संबंधित सरकारी पोर्टल पर करें। आधिकारिक वेबसाइटें: www.haryana.gov.in, www.prharyana.gov.in, www.commerce.gov.in, www.pib.gov.in, www.education.gov.in, www.mohfw.gov.in, www.icmr.gov.in, www.moef.gov.in, www.rbi.org.in, www.main.sci.gov.in, www.yas.gov.in, www.kheloindia.gov.in, www.indiacode.gov.in, www.india.gov.in, www.indiabudget.gov.in, www.mof.gov.in, www.isro.gov.in, www.greentribunal.gov.in, www.highcourtchd.gov.in.",
+  "short_notes_disclaimer": "Disclaimer: This is an independent educational app for competitive exam preparation and is not a government app. Short Notes contain exam-oriented question-answer pairs compiled into their best-fitting categories. Official websites for verification: www.haryana.gov.in, www.prharyana.gov.in, www.commerce.gov.in, www.pib.gov.in, www.education.gov.in, www.mohfw.gov.in, www.icmr.gov.in, www.moef.gov.in, www.main.sci.gov.in, www.yas.gov.in, www.kheloindia.gov.in, www.indiacode.gov.in, www.india.gov.in, www.rbi.org.in, www.indiabudget.gov.in, www.mof.gov.in, www.isro.gov.in, www.greentribunal.gov.in, www.highcourtchd.gov.in, www.mod.gov.in, www.drdo.gov.in.",
+  "short_notes_disclaimer_hi": "अस्वीकरण: यह एक स्वतंत्र शैक्षिक ऐप है और यह सरकारी ऐप नहीं है। संक्षिप्त नोट्स प्रतियोगी परीक्षाओं की तैयारी के लिए तैयार किए गए प्रश्न-उत्तर हैं, जिनकी आधिकारिक पुष्टि संबंधित सरकारी पोर्टल पर करें। आधिकारिक वेबसाइटें: www.haryana.gov.in, www.prharyana.gov.in, www.commerce.gov.in, www.pib.gov.in, www.education.gov.in, www.mohfw.gov.in, www.icmr.gov.in, www.moef.gov.in, www.main.sci.gov.in, www.yas.gov.in, www.kheloindia.gov.in, www.indiacode.gov.in, www.india.gov.in, www.rbi.org.in, www.indiabudget.gov.in, www.mof.gov.in, www.isro.gov.in, www.greentribunal.gov.in, www.highcourtchd.gov.in, www.mod.gov.in, www.drdo.gov.in.",
   "short_notes": [
     {
       "date": "17 Dec 2026",
@@ -254,19 +266,19 @@
       "date": "17 Dec 2026",
       "region": "India",
       "category": "Environment & Disasters",
-      "question": "What is the reported death toll in the Chinakuri mine explosion in West Bengal as of December 17, 2026?",
-      "question_hi": "17 दिसंबर 2026 तक पश्चिम बंगाल की चिनाकुरी खदान विस्फोट में मरने वालों की आधिकारिक संख्या क्या है?",
-      "answer": "33.",
-      "answer_hi": "33।",
-      "text": "What is the reported death toll in the Chinakuri mine explosion in West Bengal as of December 17, 2026?",
-      "text_hi": "17 दिसंबर 2026 तक पश्चिम बंगाल की चिनाकुरी खदान विस्फोट में मरने वालों की आधिकारिक संख्या क्या है?",
+      "question": "What is the ex-gratia amount announced by the Prime Minister for the kin of the deceased in the recent West Bengal mine explosion?",
+      "question_hi": "पश्चिम बंगाल में हाल ही में हुए खदान विस्फोट में मृतकों के परिजनों के लिए प्रधानमंत्री द्वारा घोषित अनुग्रह राशि (ex-gratia) कितनी है?",
+      "answer": "₹2 lakh for the kin of the deceased and ₹50,000 for the injured.",
+      "answer_hi": "मृतकों के परिजनों के लिए 2 लाख रुपये और घायलों के लिए 50,000 रुपये।",
+      "text": "What is the ex-gratia amount announced by the Prime Minister for the kin of the deceased in the recent West Bengal mine explosion?",
+      "text_hi": "पश्चिम बंगाल में हाल ही में हुए खदान विस्फोट में मृतकों के परिजनों के लिए प्रधानमंत्री द्वारा घोषित अनुग्रह राशि (ex-gratia) कितनी है?",
       "additional_facts": [
-        "Prime Minister Narendra Modi announced an ex-gratia of ₹2 lakh for the kin of the deceased.",
-        "Rescue operations are ongoing in the treacherous path of the mine."
+        "Rescue operations faced treacherous paths as the death toll in the Bengal mine explosion rose significantly.",
+        "The mine manager, Rakesh Garai, was arrested in connection with the disaster."
       ],
       "additional_facts_hi": [
-        "प्रधानमंत्री नरेंद्र मोदी ने मृतकों के परिजनों के लिए ₹2 लाख की अनुग्रह राशि की घोषणा की है।",
-        "खदान के कठिन रास्तों में बचाव अभियान अभी भी जारी है।"
+        "बंगाल खदान विस्फोट में मरने वालों की संख्या बढ़ने के कारण बचाव अभियानों को कठिन रास्तों का सामना करना पड़ा।",
+        "इस आपदा के सिलसिले में खदान प्रबंधक राकेश गढ़ाई को गिरफ्तार किया गया।"
       ]
     },
     {
@@ -609,6 +621,82 @@
       "additional_facts_hi": [
         "यह मामला बहु-न्यायिक कानूनी विवादों से जुड़ा था।",
         "सुप्रीम कोर्ट ने कानूनी विवाद को सुलझाने के लिए यह स्थानांतरण आदेश दिया।"
+      ]
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Infrastructure & Technology",
+      "question": "Which project has been initiated to connect eight islands of Andaman through an undersea cable network to tackle connectivity hurdles?",
+      "question_hi": "कनेक्टिविटी की बाधाओं को दूर करने के लिए अंडमान के आठ द्वीपों को अंडरसी केबल नेटवर्क से जोड़ने के लिए कौन सी परियोजना शुरू की गई है?",
+      "answer": "The PANI project.",
+      "answer_hi": "PANI परियोजना।",
+      "text": "Which project has been initiated to connect eight islands of Andaman through an undersea cable network to tackle connectivity hurdles?",
+      "text_hi": "कनेक्टिविटी की बाधाओं को दूर करने के लिए अंडमान के आठ द्वीपों को अंडरसी केबल नेटवर्क से जोड़ने के लिए कौन सी परियोजना शुरू की गई है?",
+      "additional_facts": [
+        "The PANI project aims to address mobile and internet connectivity challenges in remote islands.",
+        "It ensures reliable communication, particularly during emergency situations."
+      ],
+      "additional_facts_hi": [
+        "PANI परियोजना का उद्देश्य दूरदराज के द्वीपों में मोबाइल और इंटरनेट कनेक्टिविटी की चुनौतियों का समाधान करना है।",
+        "यह विशेष रूप से आपातकालीन स्थिति के दौरान विश्वसनीय संचार सुनिश्चित करता है।"
+      ]
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Environment & Ecology",
+      "question": "Which judicial body recently banned construction in the entire 100-year floodplain zone of the Ganga and ordered satellite surveillance?",
+      "question_hi": "किस न्यायिक निकाय ने हाल ही में गंगा के पूरे 100-वर्षीय बाढ़ के मैदान (floodplain) क्षेत्र में निर्माण पर प्रतिबंध लगा दिया और उपग्रह निगरानी का आदेश दिया?",
+      "answer": "The Supreme Court of India.",
+      "answer_hi": "भारत का सुप्रीम कोर्ट।",
+      "text": "Which judicial body recently banned construction in the entire 100-year floodplain zone of the Ganga and ordered satellite surveillance?",
+      "text_hi": "किस न्यायिक निकाय ने हाल ही में गंगा के पूरे 100-वर्षीय बाढ़ के मैदान (floodplain) क्षेत्र में निर्माण पर प्रतिबंध लगा दिया और उपग्रह निगरानी का आदेश दिया?",
+      "additional_facts": [
+        "The judicial intervention aims to reduce pollution sources and preserve natural groundwater recharge.",
+        "Banks of the Ganga and its tributaries along with floodplains are mandated to be maintained ecologically."
+      ],
+      "additional_facts_hi": [
+        "इस न्यायिक हस्तक्षेप का उद्देश्य प्रदूषण के स्रोतों को कम करना और प्राकृतिक भूजल पुनर्भरण को संरक्षित करना है।",
+        "गंगा और उसकी सहायक नदियों के किनारों और बाढ़ के मैदानों को पारिस्थितिक रूप से बनाए रखने का निर्देश दिया गया है।"
+      ]
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Environment & Biodiversity",
+      "question": "Which is India’s sole island-dwelling cobra species that faces severe conservation challenges due to human-wildlife conflict?",
+      "question_hi": "मानव-वन्यजीव संघर्ष के कारण गंभीर संरक्षण चुनौतियों का सामना करने वाली भारत की एकमात्र द्वीप-वासी कोबरा प्रजाति कौन सी है?",
+      "answer": "The Andaman cobra.",
+      "answer_hi": "अंडमान कोबरा।",
+      "text": "Which is India’s sole island-dwelling cobra species that faces severe conservation challenges due to human-wildlife conflict?",
+      "text_hi": "मानव-वन्यजीव संघर्ष के कारण गंभीर संरक्षण चुनौतियों का सामना करने वाली भारत की एकमात्र द्वीप-वासी कोबरा प्रजाति कौन सी है?",
+      "additional_facts": [
+        "The Andaman cobra is highly venomous.",
+        "It is capable of spitting venom as a defense mechanism, which often leads to people killing it out of fear."
+      ],
+      "additional_facts_hi": [
+        "अंडमान कोबरा अत्यधिक विषैला होता है।",
+        "यह रक्षा तंत्र के रूप में जहर थूकने में सक्षम है, जिसके कारण अक्सर लोग डरकर इसे मार देते हैं।"
+      ]
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "International Relations",
+      "question": "Prime Minister Narendra Modi held bilateral talks with which global leader in Brussels to focus on ending the ongoing conflict?",
+      "question_hi": "प्रधान मंत्री नरेंद्र मोदी ने चल रहे संघर्ष को समाप्त करने पर ध्यान केंद्रित करने के लिए ब्रसेल्स में किस वैश्विक नेता के साथ द्विपक्षीय वार्ता की?",
+      "answer": "Ukrainian President Volodymyr Zelenskyy.",
+      "answer_hi": "यूक्रेनी राष्ट्रपति वोलोडिमिर ज़ेलेंस्की।",
+      "text": "Prime Minister Narendra Modi held bilateral talks with which global leader in Brussels to focus on ending the ongoing conflict?",
+      "text_hi": "प्रधान मंत्री नरेंद्र मोदी ने चल रहे संघर्ष को समाप्त करने पर ध्यान केंद्रित करने के लिए ब्रसेल्स में किस वैश्विक नेता के साथ द्विपक्षीय वार्ता की?",
+      "additional_facts": [
+        "The meeting took place amidst renewed international diplomatic efforts to end the Russia-Ukraine war.",
+        "Discussions centered heavily on diplomatic paths toward lasting peace."
+      ],
+      "additional_facts_hi": [
+        "यह बैठक रूस-यूक्रेन युद्ध को समाप्त करने के लिए नए सिरे से किए जा रहे अंतरराष्ट्रीय कूटनीतिक प्रयासों के बीच हुई।",
+        "चर्चा मुख्य रूप से स्थायी शांति की दिशा में कूटनीतिक रास्तों पर केंद्रित थी।"
       ]
     }
   ],
@@ -1556,16 +1644,16 @@
       "is_pib": false,
       "title": "West Bengal Chinakuri Coal Mine Explosion and Safety Crisis",
       "title_hi": "पश्चिम बंगाल चिनकुरी कोयला खदान विस्फोट और सुरक्षा संकट",
-      "details": "• Key Event / Context: A massive methane gas explosion occurred at the Chinakuri Colliery No. 3 in Asansol, West Bengal, triggering multi-agency rescue operations through treacherous paths. The disaster has raised nationwide concern over declining safety inspections, aging infrastructure, and worker safety in mining operations.\n• Major Highlights & Figures: The death toll has reached 33, with approximately 40 miners reported missing. Mine manager Rakesh Garai has been arrested. Prime Minister Narendra Modi announced an ex-gratia of ₹2 lakh for the kin of the deceased and ₹50,000 for the injured.\n• Significance / Impact: The tragedy highlights critical industrial safety concerns, including weak safety enforcement, declining statutory inspections, and serious questions regarding regulatory oversight and accountability of private mining entities. It has also triggered strict administrative actions, including arrests, and intensified safety audits across regional mines.\n• Exam Point: Chinakuri Colliery is located in Asansol, West Bengal, under the jurisdiction of Eastern Coalfields Limited (ECL), a subsidiary of Coal India Limited (CIL). Industrial safety is governed by the Mines Act, 1952, and overseen by the Directorate General of Mines Safety (DGMS). Mine safety regulations, disaster management protocols, and statutory ex-gratia frameworks are vital areas for administrative and civil services exams.\n• Additional Facts:\n➤ The Mines Act, 1952, provides statutory provisions for occupational health, safety, and welfare conditions of workers in Indian mines.\n➤ The Directorate General of Mines Safety (DGMS), under the Union Ministry of Labour and Employment, is the national regulatory agency for safety in mines and oilfields.\n➤ Methane gas explosions in underground coal mines often occur due to inadequate ventilation systems or the accumulation of flammable gases ignited by sparks.\n• Official Website: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "details_hi": "• मुख्य बिंदु / संदर्भ: पश्चिम बंगाल के आसनसोल स्थित चिनकुरी कोलियरी नंबर 3 में एक भीषण मीथेन गैस विस्फोट हुआ, जिसके बाद बचाव दल कठिन रास्तों से गुजरते हुए बहु-एजेंसी बचाव अभियान चला रहे हैं। इस दुर्घटना ने खनन कार्यों में घटती सुरक्षा निरीक्षणों, पुराने बुनियादी ढांचे और श्रमिकों की सुरक्षा पर देशव्यापी चिंता बढ़ा दी है।\n• प्रमुख तथ्य व आँकड़े: मरने वालों की संख्या 33 हो गई है, जबकि लगभग 40 खनिक लापता हैं। खदान प्रबंधक राकेश गराई को गिरफ्तार कर लिया गया है। प्रधानमंत्री नरेंद्र मोदी ने मृतकों के परिजनों के लिए ₹2 लाख और घायलों के लिए ₹50,000 की अनुग्रह राशि की घोषणा की है।\n• महत्व व प्रभाव: इस त्रासदी ने महत्वपूर्ण औद्योगिक सुरक्षा चिंताओं को उजागर किया है, जिसमें कमजोर सुरक्षा प्रवर्तन, घटते वैधानिक निरीक्षण और निजी खनन संस्थाओं की नियामक निगरानी और जवाबदेही पर गंभीर सवाल शामिल हैं। इस घटना के बाद खदान प्रबंधक की गिरफ्तारी सहित कड़ी प्रशासनिक कार्रवाई की गई है और क्षेत्रीय खदानों में सुरक्षा ऑडिट तेज कर दिए गए हैं।\n• परीक्षा बिंदु: चिनकुरी कोलियरी पश्चिम बंगाल के आसनसोल में स्थित है, जो कोल इंडिया लिमिटेड (CIL) की सहायक कंपनी ईस्टर्न कोलफील्ड्स लिमिटेड (ECL) के अंतर्गत आती है। औद्योगिक सुरक्षा खान अधिनियम, 1952 द्वारा शासित है और इसकी देखरेख खान सुरक्षा महानिदेशालय (DGMS) द्वारा की जाती है। खदान सुरक्षा नियम, आपदा प्रबंधन प्रोटोकॉल और सरकारी अनुग्रह राशि के प्रावधान प्रशासनिक परीक्षाओं के लिए महत्वपूर्ण हैं।\n• अतिरिक्त तथ्य:\n➤ खान अधिनियम, 1952 भारतीय खदानों में कार्यरत श्रमिकों के व्यावसायिक स्वास्थ्य, सुरक्षा और कल्याणकारी स्थितियों के लिए वैधानिक प्रावधान प्रदान करता है।\n➤ केंद्रीय श्रम और रोजगार मंत्रालय के तहत खान सुरक्षा महानिदेशालय (DGMS), खानों और तेल क्षेत्रों में सुरक्षा के लिए राष्ट्रीय नियामक एजेंसी है।\n➤ भूमिगत कोयला खानों में मीथेन गैस के विस्फोट अक्सर अपर्याप्त वेंटिलेशन प्रणालियों या चिंगारी से प्रज्वलित ज्वलनशील गैसों के संचय के कारण होते हैं।\n• आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "details": "• Key Event / Context: A massive methane gas explosion occurred at the Chinakuri Colliery No. 3 in Asansol, West Bengal, triggering multi-agency rescue operations through treacherous paths. Rescue operations and relief measures continue following the disaster, which has raised nationwide concern over declining safety inspections, aging infrastructure, and worker safety in mining operations.\n• Major Highlights & Figures: The death toll has reached 33, with approximately 40 miners reported missing. Mine manager Rakesh Garai has been arrested. Prime Minister Narendra Modi announced an ex-gratia of ₹2 lakh for the kin of the deceased and ₹50,000 for the injured.\n• Significance / Impact: The tragedy highlights critical industrial safety concerns, including weak safety enforcement, declining statutory inspections, and serious questions regarding regulatory oversight, labor rights, and accountability of private mining entities. It has also triggered strict administrative actions, including arrests, and intensified safety audits across regional mines, drawing urgent attention towards mine management accountability in India.\n• Exam Point: Chinakuri Colliery is located in Asansol, West Bengal, under the jurisdiction of Eastern Coalfields Limited (ECL), a subsidiary of Coal India Limited (CIL). Industrial safety is governed by the Mines Act, 1952, and overseen by the Directorate General of Mines Safety (DGMS). Mine safety regulations, National Disaster Response Force (NDRF) protocols, disaster management protocols, and statutory ex-gratia frameworks are vital areas for administrative and civil services exams.\n• Additional Facts:\n➤ The Mines Act, 1952, provides statutory provisions and regulates the working conditions, occupational health, safety, and welfare conditions of workers in Indian mines.\n➤ The Directorate General of Mines Safety (DGMS), under the Union Ministry of Labour and Employment, is the national regulatory agency for safety in mines and oilfields.\n➤ Methane gas explosions in underground coal mines often occur due to inadequate ventilation systems or the accumulation of flammable gases ignited by sparks.\n• Official Website: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: पश्चिम बंगाल के आसनसोल स्थित चिनकुरी कोलियरी नंबर 3 में एक भीषण मीथेन गैस विस्फोट हुआ, जिसके बाद बचाव दल कठिन रास्तों से गुजरते हुए बहु-एजेंसी बचाव अभियान चला रहे हैं। खदान में हुए इस बड़े विस्फोट के बाद बचाव अभियान और राहत उपाय जारी हैं, जिसने खनन कार्यों में घटती सुरक्षा निरीक्षणों, पुराने बुनियादी ढांचे और श्रमिकों की सुरक्षा पर देशव्यापी चिंता बढ़ा दी है।\n• प्रमुख तथ्य व आँकड़े: मरने वालों की संख्या 33 हो गई है, जबकि लगभग 40 खनिक लापता हैं। खदान प्रबंधक राकेश गराई को गिरफ्तार कर लिया गया है। प्रधानमंत्री नरेंद्र मोदी ने मृतकों के परिजनों के लिए ₹2 लाख और घायलों के लिए ₹50,000 की अनुग्रह राशि की घोषणा की है।\n• महत्व व प्रभाव: इस त्रासदी ने महत्वपूर्ण औद्योगिक सुरक्षा चिंताओं को उजागर किया है, जिसमें कमजोर सुरक्षा प्रवर्तन, घटते वैधानिक निरीक्षण और निजी खनन संस्थाओं की नियामक निगरानी, श्रम अधिकारों और जवाबदेही पर गंभीर सवाल शामिल हैं। इस घटना के बाद खदान प्रबंधक की गिरफ्तारी सहित कड़ी प्रशासनिक कार्रवाई की गई है, क्षेत्रीय खदानों में सुरक्षा ऑडिट तेज कर दिए गए हैं और भारत में खदान प्रबंधन की जवाबदेही पर तत्काल ध्यान आकर्षित किया गया है।\n• परीक्षा बिंदु: चिनकुरी कोलियरी पश्चिम बंगाल के आसनसोल में स्थित है, जो कोल इंडिया लिमिटेड (CIL) की सहायक कंपनी ईस्टर्न कोलफील्ड्स लिमिटेड (ECL) के अंतर्गत आती है। औद्योगिक सुरक्षा खान अधिनियम, 1952 द्वारा शासित है और इसकी देखरेख खान सुरक्षा महानिदेशालय (DGMS) द्वारा की जाती है। खदान सुरक्षा नियम, राष्ट्रीय आपदा प्रतिक्रिया बल (NDRF) प्रोटोकॉल, आपदा प्रबंधन प्रोटोकॉल और सरकारी अनुग्रह राशि के प्रावधान प्रशासनिक और सिविल सेवा परीक्षाओं के लिए महत्वपूर्ण हैं।\n• अतिरिक्त तथ्य:\n➤ खान अधिनियम, 1952 भारतीय खदानों में कार्यरत श्रमिकों के व्यावसायिक स्वास्थ्य, कार्य परिस्थितियों, सुरक्षा और कल्याणकारी स्थितियों के लिए वैधानिक प्रावधान प्रदान करता है और उन्हें नियंत्रित करता है।\n➤ केंद्रीय श्रम और रोजगार मंत्रालय के तहत खान सुरक्षा महानिदेशालय (DGMS), खानों और तेल क्षेत्रों में सुरक्षा के लिए राष्ट्रीय नियामक एजेंसी है।\n➤ भूमिगत कोयला खानों में मीथेन गैस के विस्फोट अक्सर अपर्याप्त वेंटिलेशन प्रणालियों या चिंगारी से प्रज्वलित ज्वलनशील गैसों के संचय के कारण होते हैं।\n• आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "lang_hi": "पश्चिम बंगाल चिनकुरी कोयला खदान विस्फोट और सुरक्षा संकट",
       "additional_facts": [
-        "The Mines Act, 1952, provides statutory provisions for occupational health, safety, and welfare conditions of workers in Indian mines.",
+        "The Mines Act, 1952, provides statutory provisions and regulates the working conditions, occupational health, safety, and welfare conditions of workers in Indian mines.",
         "The Directorate General of Mines Safety (DGMS), under the Union Ministry of Labour and Employment, is the national regulatory agency for safety in mines and oilfields.",
         "Methane gas explosions in underground coal mines often occur due to inadequate ventilation systems or the accumulation of flammable gases ignited by sparks."
       ],
       "additional_facts_hi": [
-        "खान अधिनियम, 1952 भारतीय खदानों में कार्यरत श्रमिकों के व्यावसायिक स्वास्थ्य, सुरक्षा और कल्याणकारी स्थितियों के लिए वैधानिक प्रावधान प्रदान करता है।",
+        "खान अधिनियम, 1952 भारतीय खदानों में कार्यरत श्रमिकों के व्यावसायिक स्वास्थ्य, कार्य परिस्थितियों, सुरक्षा और कल्याणकारी स्थितियों के लिए वैधानिक प्रावधान प्रदान करता है और उन्हें नियंत्रित करता है।",
         "केंद्रीय श्रम और रोजगार मंत्रालय के तहत खान सुरक्षा महानिदेशालय (DGMS), खानों और तेल क्षेत्रों में सुरक्षा के लिए राष्ट्रीय नियामक एजेंसी है।",
         "भूमिगत कोयला खानों में मीथेन गैस के विस्फोट अक्सर अपर्याप्त वेंटिलेशन प्रणालियों या चिंगारी से प्रज्वलित ज्वलनशील गैसों के संचय के कारण होते हैं।"
       ],
@@ -2393,11 +2481,11 @@
       "category": "Indian Polity & Constitution",
       "source_badge": "CA",
       "is_pib": false,
-      "title": "Supreme Court PIL Challenging 107th Constitutional Amendment and Delimitation",
-      "title_hi": "107वें संविधान संशोधन और परिसीमन को चुनौती देने वाली सुप्रीम कोर्ट की जनहित याचिका",
-      "details": "• Key Event / Context: A Public Interest Litigation (PIL) was filed in the Supreme Court challenging the 107th Constitutional Amendment, alleging encouragement of defections, coercion of MPs, and issues related to the Delimitation Act linked to women's reservations, with the court fixing a hearing date.\n• Major Highlights & Figures: The petitioner argued that legislative anomalies in constitutional amendments undermine foundational democratic principles, anti-defection safeguards, and that linking parliamentary seat expansions to future censuses disrupts federal representation balance among states.\n• Significance / Impact: The case brings renewed judicial scrutiny to parliamentary amendment procedures, political integrity frameworks, and tests the limits of parliamentary amendment powers under Article 368 against the basic structure doctrine concerning federalism in India.\n• Exam Point: Article 368 of the Constitution governs the Parliament's constituent power to amend the Constitution, requiring special majorities, while Article 329(a) bars courts from interfering in electoral constituency delimitation laws made under Article 327, though constitutional validity remains judicially reviewable.\n• Additional Facts:\n➤ Article 368 outlines two types of majorities for constitutional amendment: a special majority of Parliament, and a special majority with ratification by at least half of the state legislatures.\n➤ The Tenth Schedule of the Constitution contains provisions regarding disqualification on the ground of defection, commonly known as the Anti-Defection Law.\n➤ Article 329 of the Constitution bars interference by courts in electoral matters, specifically stating that parliamentary laws relating to constituency delimitation cannot be questioned in any court.\n• Official Website: https://www.mod.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "details_hi": "• मुख्य बिंदु / संदर्भ: सुप्रीम कोर्ट में एक जनहित याचिका (PIL) दायर की गई जिसमें 107वें संविधान संशोधन को चुनौती दी गई (दलबदल को बढ़ावा देने और सांसदों पर दबाव डालने का आरोप) तथा महिलाओं के आरक्षण से जुड़े परिसीमन अधिनियम को चुनौती दी गई, जिसकी सुनवाई के लिए अदालत ने तिथि तय की है।\n• प्रमुख तथ्य व आँकड़े: याचिकाकर्ता ने तर्क दिया कि संवैधानिक संशोधनों में विधायी विसंगतियां बुनियादी लोकतांत्रिक सिद्धांतों और दलबदल विरोधी सुरक्षा उपायों को कमजोर करती हैं, और संसदीय सीट के विस्तार को भविष्य की जनगणना से जोड़ने से राज्यों के बीच संघीय प्रतिनिधित्व संतुलन बाधित होता है।\n• महत्व व प्रभाव: यह मामला भारत में संसदीय संशोधन प्रक्रियाओं, राजनीतिक अखंडता के ढांचे पर नए सिरे से न्यायिक जांच लाता है और संघवाद से संबंधित मूल ढांचा सिद्धांत के खिलाफ अनुच्छेद 368 के तहत संसदीय संशोधन शक्तियों की सीमाओं का परीक्षण करता है।\n• परीक्षा बिंदु: संविधान का अनुच्छेद 368 संविधान में संशोधन करने की संसद की घटक शक्ति को नियंत्रित करता है (विशेष बहुमत की आवश्यकता), जबकि अनुच्छेद 329(a) अदालतों को अनुच्छेद 327 के तहत बनाए गए चुनावी निर्वाचन क्षेत्र परिसीमन कानूनों में हस्तक्षेप करने से रोकता है, हालांकि संवैधानिक वैधता न्यायिक समीक्षा के अधीन रहती है।\n• अतिरिक्त तथ्य:\n➤ अनुच्छेद 368 संवैधानिक संशोधन के लिए दो प्रकार के बहुमत की रूपरेखा तैयार करता है: संसद का विशेष बहुमत, और कम से कम आधे राज्य विधानमंडलों के अनुसमर्थन के साथ विशेष बहुमत।\n➤ संविधान की दसवीं अनुसूची में दलबदल के आधार पर अयोग्यता से संबंधित प्रावधान हैं, जिन्हें आमतौर पर दलबदल विरोधी कानून के रूप में जाना जाता है।\n➤ संविधान का अनुच्छेद 329 चुनावी मामलों में अदालतों के हस्तक्षेप पर रोक लगाता है, विशेष रूप से यह कहते हुए कि निर्वाचन क्षेत्र के परिसीमन से संबंधित संसदीय कानूनों को किसी भी अदालत में चुनौती नहीं दी जा सकती है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "lang_hi": "107वें संविधान संशोधन और परिसीमन को चुनौती देने वाली सुप्रीम कोर्ट की जनहित याचिका",
+      "title": "Supreme Court PILs on Constitutional Amendments: Delimitation Act and Preamble Terms",
+      "title_hi": "संवैधानिक संशोधनों पर सुप्रीम कोर्ट की जनहित याचिकाएं: परिसीमन अधिनियम और प्रस्तावना के शब्द",
+      "details": "• Key Event / Context: The Supreme Court is hearing a PIL challenging the 107th Constitutional Amendment (alleging encouragement of defections, coercion of MPs, and issues related to the Delimitation Act linked to women's reservations), while separately dismissing a fresh plea challenging the historical insertion of 'Socialist' and 'Secular' into the Preamble via the 42nd Amendment.\n• Major Highlights & Figures: The petitioner in the delimitation plea argued that legislative anomalies undermine democratic principles, anti-defection safeguards, and federal representation balance, whereas in the Preamble case, the apex court upheld the 42nd Constitutional Amendment of 1976, reiterating settled constitutional jurisprudence.\n• Significance / Impact: These cases bring renewed judicial scrutiny to parliamentary amendment procedures, political integrity frameworks, and test the limits of parliamentary amendment powers under Article 368 against the basic structure doctrine, while reaffirming the inclusive character of the Indian Republic.\n• Exam Point: Article 368 governs the Parliament's constituent power to amend the Constitution requiring special majorities, Article 329(a) bars courts from interfering in electoral constituency delimitation laws under Article 327 (though constitutional validity remains reviewable), and the Preamble was amended only once by the 42nd Constitution Amendment Act, 1976, adding 'Socialist', 'Secular', and 'Integrity'.\n• Additional Facts:\n➤ Article 368 outlines two types of majorities for constitutional amendment: a special majority of Parliament, and a special majority with ratification by at least half of the state legislatures.\n➤ The Tenth Schedule of the Constitution contains provisions regarding disqualification on the ground of defection, commonly known as the Anti-Defection Law.\n➤ Article 329 of the Constitution bars interference by courts in electoral matters, specifically stating that parliamentary laws relating to constituency delimitation cannot be questioned in any court.\n• Official Website: https://www.mod.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: सुप्रीम कोर्ट 107वें संविधान संशोधन को चुनौती देने वाली एक जनहित याचिका पर सुनवाई कर रहा है (जिसमें दलबदल को बढ़ावा देने, सांसदों पर दबाव डालने और महिलाओं के आरक्षण से जुड़े परिसीमन अधिनियम का आरोप है), जबकि एक अन्य मामले में प्रस्तावना में 'समाजवादी' और 'पंथनिरपेक्ष' शब्दों को शामिल करने को चुनौती देने वाली याचिका को खारिज कर दिया गया।\n• प्रमुख तथ्य व आँकड़े: परिसीमन याचिका में याचिकाकर्ता ने तर्क दिया कि विधायी विसंगतियां लोकतांत्रिक सिद्धांतों और संघीय प्रतिनिधित्व संतुलन को कमजोर करती हैं, जबकि प्रस्तावना मामले में शीर्ष अदालत ने 1976 के 42वें संविधान संशोधन की वैधता को बरकरार रखा।\n• महत्व व प्रभाव: ये मामले संसदीय संशोधन प्रक्रियाओं, राजनीतिक अखंडता के ढांचे पर नए सिरे से न्यायिक जांच लाते हैं और मूल ढांचा सिद्धांत के खिलाफ अनुच्छेद 368 के तहत संशोधनों की सीमाओं का परीक्षण करते हैं, साथ ही भारतीय गणराज्य के समावेशी चरित्र की पुष्टि करते हैं।\n• परीक्षा बिंदु: अनुच्छेद 368 विशेष बहुमत के साथ संविधान संशोधन की संसद की शक्ति को नियंत्रित करता है, अनुच्छेद 329(a) अदालतों को परिसीमन कानूनों में हस्तक्षेप करने से रोकता है (संवैधानिक वैधता न्यायिक समीक्षा के अधीन है), और प्रस्तावना में इतिहास में केवल एक बार 42वें संविधान संशोधन अधिनियम, 1976 द्वारा 'समाजवादी', 'पंथनिरपेक्ष' और 'अखंडता' जोड़कर संशोधन किया गया था।\n• अतिरिक्त तथ्य:\n➤ अनुच्छेद 368 संवैधानिक संशोधन के लिए दो प्रकार के बहुमत की रूपरेखा तैयार करता है: संसद का विशेष बहुमत, और कम से कम आधे राज्य विधानमंडलों के अनुसमर्थन के साथ विशेष बहुमत।\n➤ संविधान की दसवीं अनुसूची में दलबदल के आधार पर अयोग्यता से संबंधित प्रावधान हैं, जिन्हें आमतौर पर दलबदल विरोधी कानून के रूप में जाना जाता है।\n➤ संविधान का अनुच्छेद 329 चुनावी मामलों में अदालतों के हस्तक्षेप पर रोक लगाता है, विशेष रूप से यह कहते हुए कि निर्वाचन क्षेत्र के परिसीमन से संबंधित संसदीय कानूनों को किसी भी अदालत में चुनौती नहीं दी जा सकती है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "lang_hi": "संवैधानिक संशोधनों पर सुप्रीम कोर्ट की जनहित याचिकाएं: परिसीमन अधिनियम और प्रस्तावना के शब्द",
       "additional_facts": [
         "Article 368 outlines two types of majorities for constitutional amendment: a special majority of Parliament, and a special majority with ratification by at least half of the state legislatures.",
         "The Tenth Schedule of the Constitution contains provisions regarding disqualification on the ground of defection, commonly known as the Anti-Defection Law.",
@@ -3584,25 +3672,25 @@
       "category": "Infrastructure & Telecom",
       "source_badge": "CA",
       "is_pib": false,
-      "title": "Remote Andaman and Nicobar Islands Receive Mobile Connectivity Through BSNL 2G Service",
-      "title_hi": "दूरस्थ अंडमान और निकोबार द्वीप समूह को BSNL 2G सेवा के माध्यम से पहली बार मोबाइल कनेक्टिविटी मिली",
-      "details": "• Key Event / Context: A new Base Transceiver Station (BTS) was established at Alihat, providing initial mobile communication coverage to remote islands.\n• Major Highlights & Figures: The network enables residents of Chongamong and Kuitasuk villages in the Nicobar district to make and receive voice calls for the first time.\n• Significance / Impact: It bridges the digital divide for marginalized island populations, integrating them into the national mainstream and improving emergency response.\n• Exam Point: BSNL's expansion under remote connectivity initiatives highlights the government's focus on inclusive telecommunications in island territories.\n• Additional Facts:\n➤ The Andaman and Nicobar Islands are strategically located at the intersection of the Bay of Bengal and the Andaman Sea, near the Strait of Malacca.\n➤ Barren Island, situated in the Andaman archipelago, is the only active volcano in South Asia.\n➤ The administration of the Union Territory of Andaman and Nicobar Islands functions under the Lieutenant Governor appointed by the President of India under Article 239.\n• Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "details_hi": "• मुख्य बिंदु / संदर्भ: अलीहट में एक नए बेस ट्रांसीवर स्टेशन (BTS) की स्थापना के साथ, दूरस्थ अंडमान और निकोबार के गांवों को मोबाइल संचार कवरेज प्राप्त हुआ।\n• प्रमुख तथ्य व आँकड़े: इस नेटवर्क से निकोबार जिले के चोंगलोंग और कुइतासुक गांवों के निवासी पहली बार फोन कॉल करने और प्राप्त करने में सक्षम हुए हैं।\n• महत्व / प्रभाव: यह दूरदराज की आबादी के लिए डिजिटल विभाजन को पाटने, उन्हें राष्ट्रीय मुख्यधारा में एकीकृत करने और आपातकालीन प्रतिक्रिया में सुधार करने का काम करता है।\n• परीक्षा बिंदु: दूरदराज के क्षेत्रों में कनेक्टिविटी पहलों के तहत BSNL का यह विस्तार द्वीप क्षेत्रों में समावेशी दूरसंचार पर सरकार के फोकस को उजागर करता है।\n• अतिरिक्त तथ्य:\n➤ अंडमान और निकोबार द्वीप समूह रणनीतिक रूप से बंगाल की खाड़ी और अंडमान सागर के संगम पर, मलक्का जलडमरूमध्य के पास स्थित है।\n➤ अंडमान द्वीपसमूह में स्थित बैरन द्वीप, दक्षिण एशिया का एकमात्र सक्रिय ज्वालामुखी है।\n➤ अंडमान और निकोबार द्वीप समूह के केंद्र शासित प्रदेश का प्रशासन भारत के राष्ट्रपति द्वारा अनुच्छेद 239 के तहत नियुक्त उपराज्यपाल के अधीन कार्य करता है।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "lang_hi": "दूरस्थ अंडमान और निकोबार द्वीप समूह को BSNL 2G सेवा के माध्यम से पहली बार मोबाइल कनेक्टिविटी मिली",
+      "title": "BSNL 2G Service and PANI Undersea Cable Project Boost Connectivity in Andaman and Nicobar Islands",
+      "title_hi": "BSNL 2G सेवा और PANI अंडरसी केबल परियोजना ने अंडमान और निकोबार द्वीप समूह में कनेक्टिविटी को बढ़ाया",
+      "details": "• Key Event / Context: A new Base Transceiver Station (BTS) was established at Alihat, and the PANI project has been initiated to connect eight islands of Andaman through an undersea cable network to overcome communication hurdles.\n• Major Highlights & Figures: The BSNL network enables residents of Chongamong and Kuitasuk villages in the Nicobar district to make and receive voice calls for the first time, while the PANI project aims to resolve persistent mobile and internet connectivity challenges in remote island regions.\n• Significance / Impact: It bridges the digital divide for marginalized island populations, integrates them into the national mainstream, ensures reliable communication infrastructure, and significantly enhances emergency response and disaster management capabilities.\n• Exam Point: BSNL's expansion under remote connectivity initiatives and undersea optical fiber cable projects highlight the government's focus on inclusive telecommunications and improving digital connectivity in strategic remote archipelagos like the Andaman and Nicobar Islands.\n• Additional Facts:\n➤ The Andaman and Nicobar Islands are strategically located at the intersection of the Bay of Bengal and the Andaman Sea, near the Strait of Malacca, which is a critical chokepoint for global maritime trade.\n➤ Barren Island, situated in the Andaman archipelago, is the only active volcano in South Asia.\n➤ Undersea optical fiber cable connectivity to the Andaman and Nicobar Islands was previously inaugurated by the Prime Minister to provide high-speed broadband, similar to the Chennai-Port Blair link.\n➤ The administration of the Union Territory of Andaman and Nicobar Islands functions under a Lieutenant Governor appointed by the President of India under Article 239.\n• Additional Facts:\n➤ The Andaman and Nicobar Islands are strategically located at the intersection of the Bay of Bengal and the Andaman Sea, near the Strait of Malacca, which is a critical chokepoint for global maritime trade.\n➤ Barren Island, situated in the Andaman archipelago, is the only active volcano in South Asia.\n➤ Undersea optical fiber cable connectivity to the Andaman and Nicobar Islands was previously inaugurated by the Prime Minister to provide high-speed broadband, similar to the Chennai-Port Blair link.\n• Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: अलीहट में एक नए बेस ट्रांसीवर स्टेशन (BTS) की स्थापना के साथ-साथ संचार बाधाओं को दूर करने के लिए अंडमान के आठ द्वीपों को अंडरसी केबल नेटवर्क से जोड़ने हेतु PANI परियोजना शुरू की गई है।\n• प्रमुख तथ्य व आँकड़े: BSNL नेटवर्क से निकोबार जिले के चोंगलोंग (चोंगलोंग/चोंगामोंग) और कुइतासुक गांवों के निवासी पहली बार फोन कॉल करने और प्राप्त करने में सक्षम हुए हैं, जबकि PANI परियोजना का उद्देश्य दूरदराज के द्वीपीय क्षेत्रों में मोबाइल और इंटरनेट कनेक्टिविटी की लगातार बनी रहने वाली चुनौतियों का समाधान करना है।\n• महत्व / प्रभाव: यह दूरदराज की आबादी के लिए डिजिटल विभाजन को पाटने, उन्हें राष्ट्रीय मुख्यधारा में एकीकृत करने, एक विश्वसनीय संचार बुनियादी ढांचा सुनिश्चित करने और आपातकालीन प्रतिक्रिया व आपदा प्रबंधन क्षमताओं में सुधार करने का काम करता है।\n• परीक्षा बिंदु: दूरदराज के क्षेत्रों में कनेक्टिविटी पहलों के तहत BSNL का विस्तार और अंडरसी ऑप्टिकल फाइबर केबल परियोजनाएं अंडमान और निकोबार जैसे सामरिक रूप से महत्वपूर्ण दूरदराज के द्वीप समूहों में समावेशी दूरसंचार और डिजिटल कनेक्टिविटी पर सरकार के फोकस को उजागर करती हैं।\n• अतिरिक्त तथ्य:\n➤ अंडमान और निकोबार द्वीप समूह रणनीतिक रूप से बंगाल की खाड़ी और अंडमान सागर के संगम पर, मलक्का जलडमरूमध्य के पास स्थित हैं, जो वैश्विक समुद्री व्यापार के लिए एक महत्वपूर्ण चोकपॉइंट है।\n➤ अंडमान द्वीपसमूह में स्थित बैरन द्वीप, दक्षिण एशिया का एकमात्र सक्रिय ज्वालामुखी है।\n➤ अंडमान और निकोबार द्वीप समूह को हाई-स्पीड ब्रॉडबैंड प्रदान करने के लिए पहले भी अंडरसी ऑप्टिकल फाइबर केबल कनेक्टिविटी शुरू की गई थी, जैसे चेन्नई-पोर्ट ब्लेयर लिंक।\n➤ अंडमान और निकोबार द्वीप समूह के केंद्र शासित प्रदेश का प्रशासन भारत के राष्ट्रपति द्वारा अनुच्छेद 239 के तहत नियुक्त उपराज्यपाल के अधीन कार्य करता है।\n• अतिरिक्त तथ्य:\n➤ अंडमान और निकोबार द्वीप समूह रणनीतिक रूप से बंगाल की खाड़ी और अंडमान सागर के संगम पर, मलक्का जलडमरूमध्य के पास स्थित हैं, जो वैश्विक समुद्री व्यापार के लिए एक महत्वपूर्ण चोकपॉइंट है।\n➤ अंडमान द्वीपसमूह में स्थित बैरन द्वीप, दक्षिण एशिया का एकमात्र सक्रिय ज्वालामुखी है।\n➤ अंडमान और निकोबार द्वीप समूह को हाई-स्पीड ब्रॉडबैंड प्रदान करने के लिए पहले भी अंडरसी ऑप्टिकल फाइबर केबल कनेक्टिविटी शुरू की गई थी, जैसे चेन्नई-पोर्ट ब्लेयर लिंक।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "lang_hi": "BSNL 2G सेवा और PANI अंडरसी केबल परियोजना ने अंडमान और निकोबार द्वीप समूह में कनेक्टिविटी को बढ़ाया",
       "additional_facts": [
-        "The Andaman and Nicobar Islands are strategically located at the intersection of the Bay of Bengal and the Andaman Sea, near the Strait of Malacca.",
+        "The Andaman and Nicobar Islands are strategically located at the intersection of the Bay of Bengal and the Andaman Sea, near the Strait of Malacca, which is a critical chokepoint for global maritime trade.",
         "Barren Island, situated in the Andaman archipelago, is the only active volcano in South Asia.",
-        "The administration of the Union Territory of Andaman and Nicobar Islands functions under the Lieutenant Governor appointed by the President of India under Article 239."
+        "Undersea optical fiber cable connectivity to the Andaman and Nicobar Islands was previously inaugurated by the Prime Minister to provide high-speed broadband, similar to the Chennai-Port Blair link."
       ],
       "additional_facts_hi": [
-        "अंडमान और निकोबार द्वीप समूह रणनीतिक रूप से बंगाल की खाड़ी और अंडमान सागर के संगम पर, मलक्का जलडमरूमध्य के पास स्थित है।",
+        "अंडमान और निकोबार द्वीप समूह रणनीतिक रूप से बंगाल की खाड़ी और अंडमान सागर के संगम पर, मलक्का जलडमरूमध्य के पास स्थित हैं, जो वैश्विक समुद्री व्यापार के लिए एक महत्वपूर्ण चोकपॉइंट है।",
         "अंडमान द्वीपसमूह में स्थित बैरन द्वीप, दक्षिण एशिया का एकमात्र सक्रिय ज्वालामुखी है।",
-        "अंडमान और निकोबार द्वीप समूह के केंद्र शासित प्रदेश का प्रशासन भारत के राष्ट्रपति द्वारा अनुच्छेद 239 के तहत नियुक्त उपराज्यपाल के अधीन कार्य करता है।"
+        "अंडमान और निकोबार द्वीप समूह को हाई-स्पीड ब्रॉडबैंड प्रदान करने के लिए पहले भी अंडरसी ऑप्टिकल फाइबर केबल कनेक्टिविटी शुरू की गई थी, जैसे चेन्नई-पोर्ट ब्लेयर लिंक।"
       ],
-      "official_source_url": "https://indiacode.gov.in",
+      "official_source_url": "https://indiacode.gov.in/",
       "official_source_domain": "indiacode.gov.in",
       "official_source_urls": [
-        "https://indiacode.gov.in",
+        "https://indiacode.gov.in/",
         "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
         "https://www.india.gov.in/"
       ],
@@ -3615,7 +3703,7 @@
         {
           "domain": "indiacode.gov.in",
           "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
+          "url": "https://indiacode.gov.in/"
         },
         {
           "domain": "pib.gov.in",
@@ -3629,9 +3717,10 @@
         }
       ],
       "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/"
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "merged_updated": true
     },
     {
       "date": "17 Dec 2026",
@@ -3687,6 +3776,171 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://main.sci.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://main.sci.gov.in/"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Environment & Ecology",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Supreme Court Bans Construction in Ganga Floodplain Zone",
+      "title_hi": "सुप्रीम कोर्ट ने गंगा के बाढ़ के मैदान क्षेत्र में निर्माण पर प्रतिबंध लगाया",
+      "details": "• Key Event / Context: The Supreme Court has imposed a complete ban on construction within the entire 100-year floodplain zone of the Ganga and directed satellite surveillance.\n• Major Highlights & Figures: The judicial intervention addresses amendments affecting the natural groundwater recharge and pollution reduction pressures along riverbanks.\n• Significance / Impact: Protects the ecological integrity of the river system, curbs pollution sources, and preserves natural water bodies.\n• Exam Point: Ganga river basin management, floodplain zoning, and environmental jurisprudence under Article 21 and the Environment Protection Act.\n• Additional Facts:\n➤ Floodplain zoning is a vital non-structural measure for flood management, restricting land use to minimize flood damage.\n➤ The Environment Protection Act, 1986 gives the central government broad powers to take measures for protecting and improving the quality of the environment.\n➤ The National Ganga Council, headed by the Prime Minister, oversees overall policy, planning, and implementation of the Namami Gange program.\n• Official Website: https://www.isro.gov.in/, https://moef.gov.in/, https://main.sci.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: सुप्रीम कोर्ट ने गंगा के पूरे 100-वर्षीय बाढ़ के मैदान (floodplain) क्षेत्र में निर्माण पर पूर्ण प्रतिबंध लगा दिया है और उपग्रह निगरानी के निर्देश दिए हैं।\n• प्रमुख तथ्य व आँकड़े: यह न्यायिक हस्तक्षेप नदियों के किनारों पर प्राकृतिक भूजल पुनर्भरण और प्रदूषण कम करने के दबाव को प्रभावित करने वाले संशोधनों से संबंधित है।\n• महत्व व प्रभाव: यह नदी प्रणाली की पारिस्थितिक अखंडता की रक्षा करता है, प्रदूषण स्रोतों पर अंकुश लगाता है और प्राकृतिक जल निकायों को संरक्षित करता है।\n• परीक्षा बिंदु: गंगा नदी बेसिन प्रबंधन, बाढ़ का मैदान क्षेत्र निर्धारण (floodplain zoning), और पर्यावरण संरक्षण अधिनियम।\n• अतिरिक्त तथ्य:\n➤ बाढ़ का मैदान क्षेत्र निर्धारण (फ्लडप्लेन ज़ोनिंग) बाढ़ प्रबंधन के लिए एक महत्वपूर्ण गैर-संरचनात्मक उपाय है, जो बाढ़ के नुकसान को कम करने के लिए भूमि उपयोग को प्रतिबंधित करता है।\n➤ पर्यावरण संरक्षण अधिनियम, 1986 केंद्र सरकार को पर्यावरण की गुणवत्ता की रक्षा और सुधार के लिए उपाय करने की व्यापक शक्तियां देता है।\n➤ प्रधान मंत्री की अध्यक्षता वाली राष्ट्रीय गंगा परिषद, नमामि गंगे कार्यक्रम की समग्र नीति, योजना और कार्यान्वयन की देखरेख करती है।\n• आधिकारिक वेबसाइट: https://www.isro.gov.in/, https://moef.gov.in/, https://main.sci.gov.in/",
+      "lang_hi": "सुप्रीम कोर्ट ने गंगा के बाढ़ के मैदान क्षेत्र में निर्माण पर प्रतिबंध लगाया",
+      "additional_facts": [
+        "Floodplain zoning is a vital non-structural measure for flood management, restricting land use to minimize flood damage.",
+        "The Environment Protection Act, 1986 gives the central government broad powers to take measures for protecting and improving the quality of the environment.",
+        "The National Ganga Council, headed by the Prime Minister, oversees overall policy, planning, and implementation of the Namami Gange program."
+      ],
+      "additional_facts_hi": [
+        "बाढ़ का मैदान क्षेत्र निर्धारण (फ्लडप्लेन ज़ोनिंग) बाढ़ प्रबंधन के लिए एक महत्वपूर्ण गैर-संरचनात्मक उपाय है, जो बाढ़ के नुकसान को कम करने के लिए भूमि उपयोग को प्रतिबंधित करता है।",
+        "पर्यावरण संरक्षण अधिनियम, 1986 केंद्र सरकार को पर्यावरण की गुणवत्ता की रक्षा और सुधार के लिए उपाय करने की व्यापक शक्तियां देता है।",
+        "प्रधान मंत्री की अध्यक्षता वाली राष्ट्रीय गंगा परिषद, नमामि गंगे कार्यक्रम की समग्र नीति, योजना और कार्यान्वयन की देखरेख करती है।"
+      ],
+      "official_source_url": "https://www.isro.gov.in/",
+      "official_source_domain": "isro.gov.in",
+      "official_source_urls": [
+        "https://www.isro.gov.in/",
+        "https://moef.gov.in/",
+        "https://main.sci.gov.in/"
+      ],
+      "official_source_domains": [
+        "isro.gov.in",
+        "moef.gov.in",
+        "main.sci.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "isro.gov.in",
+          "label": "www.isro.gov.in",
+          "url": "https://www.isro.gov.in/"
+        },
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        },
+        {
+          "domain": "main.sci.gov.in",
+          "label": "www.main.sci.gov.in",
+          "url": "https://main.sci.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.isro.gov.in/, https://moef.gov.in/, https://main.sci.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.isro.gov.in/, https://moef.gov.in/, https://main.sci.gov.in/"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Environment & Biodiversity",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Conservation Challenges Faced by Andaman Cobra",
+      "title_hi": "अंडमान कोबरा के सामने आने वाली संरक्षण चुनौतियाँ",
+      "details": "• Key Event / Context: India’s sole island-dwelling cobra species, the Andaman cobra, is facing severe conservation challenges due to human-wildlife conflict.\n• Major Highlights & Figures: The Andaman cobra is highly venomous and capable of spitting venom as a defense mechanism, leading to preemptive killings.\n• Significance / Impact: Highlights the need for specialized wildlife management and public awareness campaigns in island ecosystems.\n• Exam Note: Endemic fauna of the Andaman and Nicobar Islands, venomous snakes of India, and wildlife conservation acts.\n• Additional Facts:\n➤ The Andaman Cobra (Naja sagittifera) is endemic to the Andaman group of islands and is known for its ability to spit venom.\n➤ Under the Wildlife Protection Act of 1972, various species of snakes and reptiles are protected under different schedules to prevent illegal trade and killing.\n➤ Island ecosystems exhibit high levels of endemism due to geographic isolation, making them particularly vulnerable to invasive species and anthropogenic pressures.\n• Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: भारत की एकमात्र द्वीप-वासी कोबरा प्रजाति, अंडमान कोबरा, मानव-वन्यजीव संघर्ष के कारण गंभीर संरक्षण चुनौतियों का सामना कर रही है।\n• प्रमुख तथ्य व आँकड़े: अंडमान कोबरा अत्यधिक विषैला होता है और रक्षा तंत्र के रूप में जहर थूकने में सक्षम है, जिससे लोग डर के मारे इसे मार देते हैं।\n• महत्व व प्रभाव: यह द्वीपीय पारिस्थितिक तंत्र में विशेष वन्यजीव प्रबंधन और जन जागरूकता अभियानों की आवश्यकता को उजागर करता है।\n• परीक्षा बिंदु: अंडमान और निकोबार द्वीप समूह के स्थानिक जीव (Endemic fauna), भारत के जहरीले सांप, और वन्यजीव संरक्षण अधिनियम।\n• अतिरिक्त तथ्य:\n➤ अंडमान कोबरा (नाजा सेजिटिफेरा) अंडमान द्वीप समूह का स्थानिक है और जहर थूकने की अपनी क्षमता के लिए जाना जाता है।\n➤ वन्यजीव संरक्षण अधिनियम, 1972 के तहत, अवैध व्यापार और हत्या को रोकने के लिए सांपों और सरीसृपों की विभिन्न प्रजातियों को विभिन्न अनुसूचियों के तहत संरक्षित किया जाता है।\n➤ भौगोलिक अलगाव के कारण द्वीपीय पारिस्थितिकी तंत्र में उच्च स्तर की स्थानिक प्रजातियां पाई जाती हैं, जिससे वे आक्रामक प्रजातियों और मानवीय दबावों के प्रति विशेष रूप से संवेदनशील हो जाते हैं।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
+      "lang_hi": "अंडमान कोबरा के सामने आने वाली संरक्षण चुनौतियाँ",
+      "additional_facts": [
+        "The Andaman Cobra (Naja sagittifera) is endemic to the Andaman group of islands and is known for its ability to spit venom.",
+        "Under the Wildlife Protection Act of 1972, various species of snakes and reptiles are protected under different schedules to prevent illegal trade and killing.",
+        "Island ecosystems exhibit high levels of endemism due to geographic isolation, making them particularly vulnerable to invasive species and anthropogenic pressures."
+      ],
+      "additional_facts_hi": [
+        "अंडमान कोबरा (नाजा सेजिटिफेरा) अंडमान द्वीप समूह का स्थानिक है और जहर थूकने की अपनी क्षमता के लिए जाना जाता है।",
+        "वन्यजीव संरक्षण अधिनियम, 1972 के तहत, अवैध व्यापार और हत्या को रोकने के लिए सांपों और सरीसृपों की विभिन्न प्रजातियों को विभिन्न अनुसूचियों के तहत संरक्षित किया जाता है।",
+        "भौगोलिक अलगाव के कारण द्वीपीय पारिस्थितिकी तंत्र में उच्च स्तर की स्थानिक प्रजातियां पाई जाती हैं, जिससे वे आक्रामक प्रजातियों और मानवीय दबावों के प्रति विशेष रूप से संवेदनशील हो जाते हैं।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/",
+        "https://moef.gov.in/"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "drdo.gov.in",
+        "moef.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        },
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "International Relations",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Prime Minister Modi Holds Bilateral Talks with President Zelenskyy",
+      "title_hi": "प्रधानमंत्री मोदी ने राष्ट्रपति ज़ेलेंस्की के साथ द्विपक्षीय वार्ता की",
+      "details": "• Key Event / Context: PM Narendra Modi held discussions with Ukrainian President Volodymyr Zelenskyy in Brussels, focusing on diplomatic paths to end the conflict.\n• Major Highlights & Figures: The meeting took place amidst renewed international diplomatic efforts to find a peaceful resolution to the Russia-Ukraine war.\n• Significance / Impact: Reaffirms India's consistent stance on dialogue and diplomacy for resolving global geopolitical conflicts.\n• Exam Point: India's diplomatic policy of strategic autonomy, bilateral relations with Eastern European nations, and multilateral summits.\n• Additional Facts:\n➤ India's foreign policy has historically been anchored on the principle of strategic autonomy, maintaining independent relations with major global powers.\n➤ Bilateral relations between India and Ukraine encompass key areas such as trade in pharmaceuticals, agricultural products, and educational exchanges for medical students.\n➤ India maintains a consistent position on multilateral global platforms advocating for dialogue, diplomacy, and adherence to the UN Charter for resolving international disputes.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mohfw.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: प्रधानमंत्री नरेंद्र मोदी ने ब्रसेल्स में यूक्रेनी राष्ट्रपति वोलोडिमिर ज़ेलेंस्की के साथ चर्चा की, जिसमें संघर्ष को समाप्त करने के लिए कूटनीतिक रास्ते पर ध्यान केंद्रित किया गया।\n• प्रमुख तथ्य व आँकड़े: यह बैठक रूस-Ukraine युद्ध के शांतिपूर्ण समाधान खोजने के लिए नए सिरे से किए जा रहे अंतरराष्ट्रीय कूटनीतिक प्रयासों के बीच हुई।\n• महत्व व प्रभाव: यह वैश्विक भू-राजनीतिक संघर्षों को हल करने के लिए संवाद और कूटनीति पर भारत के निरंतर रुख की पुष्टि करता है।\n• परीक्षा बिंदु: रणनीतिक स्वायत्तता की भारत की कूटनीतिक नीति, पूर्वी यूरोपीय देशों के साथ द्विपक्षीय संबंध, और बहुपक्षीय शिखर सम्मेलन।\n• अतिरिक्त तथ्य:\n➤ भारत की विदेश नीति ऐतिहासिक रूप से रणनीतिक स्वायत्तता के सिद्धांत पर टिकी रही है, जो प्रमुख वैश्विक शक्तियों के साथ स्वतंत्र संबंध बनाए रखती है।\n➤ भारत और यूक्रेन के बीच द्विपक्षीय संबंधों में फार्मास्यूटिकल्स, कृषि उत्पादों में व्यापार और चिकित्सा छात्रों के लिए शैक्षिक आदान-प्रदान जैसे प्रमुख क्षेत्र शामिल हैं।\n➤ भारत अंतरराष्ट्रीय विवादों को हल करने के लिए संवाद, कूटनीति और संयुक्त राष्ट्र चार्टर के पालन की वकालत करते हुए बहुपक्षीय वैश्विक मंचों पर एक निरंतर रुख बनाए रखता है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mohfw.gov.in/",
+      "lang_hi": "प्रधानमंत्री मोदी ने राष्ट्रपति ज़ेलेंस्की के साथ द्विपक्षीय वार्ता की",
+      "additional_facts": [
+        "India's foreign policy has historically been anchored on the principle of strategic autonomy, maintaining independent relations with major global powers.",
+        "Bilateral relations between India and Ukraine encompass key areas such as trade in pharmaceuticals, agricultural products, and educational exchanges for medical students.",
+        "India maintains a consistent position on multilateral global platforms advocating for dialogue, diplomacy, and adherence to the UN Charter for resolving international disputes."
+      ],
+      "additional_facts_hi": [
+        "भारत की विदेश नीति ऐतिहासिक रूप से रणनीतिक स्वायत्तता के सिद्धांत पर टिकी रही है, जो प्रमुख वैश्विक शक्तियों के साथ स्वतंत्र संबंध बनाए रखती है।",
+        "भारत और यूक्रेन के बीच द्विपक्षीय संबंधों में फार्मास्यूटिकल्स, कृषि उत्पादों में व्यापार और चिकित्सा छात्रों के लिए शैक्षिक आदान-प्रदान जैसे प्रमुख क्षेत्र शामिल हैं।",
+        "भारत अंतरराष्ट्रीय विवादों को हल करने के लिए संवाद, कूटनीति और संयुक्त राष्ट्र चार्टर के पालन की वकालत करते हुए बहुपक्षीय वैश्विक मंचों पर एक निरंतर रुख बनाए रखता है।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.mohfw.gov.in/"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "mohfw.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mohfw.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mohfw.gov.in/"
     },
     {
       "date": "16 Dec 2026",
@@ -4178,60 +4432,6 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.haryana.gov.in, https://prharyana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.haryana.gov.in, https://prharyana.gov.in/"
-    },
-    {
-      "date": "16 Dec 2026",
-      "region": "India",
-      "category": "Indian Polity & Constitution",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Supreme Court Plea on Socialist and Secular Preamble Terms",
-      "title_hi": "प्रस्तावना में समाजवादी और पंथनिरपेक्ष शब्दों पर सुप्रीम कोर्ट की याचिका खारिज",
-      "details": "• Key Event / Context: The Supreme Court dismissed a fresh PIL challenging the historical insertion of the terms 'Socialist' and 'Secular' into the Preamble of the Indian Constitution.\n• Major Highlights & Figures: The apex court upheld the validity of the 42nd Constitutional Amendment of 1976, reiterating settled constitutional jurisprudence.\n• Significance / Impact: Reaffirms the core foundational ethos and inclusive character of the Indian Republic as originally envisioned by the framers and modified constitutionally.\n• Exam Point: The Preamble was amended only once in history by the 42nd Constitution Amendment Act, 1976, adding 'Socialist', 'Secular', and 'Integrity'.\n• Additional Facts:\n➤ The 42nd Constitutional Amendment Act of 1976 is often referred to as a 'Mini-Constitution' due to the large number of amendments it brought to various parts of the text.\n➤ In the landmark Kesavananda Bharati case (1973), the Supreme Court held that the Preamble is an integral part of the Constitution and can be amended under Article 368, provided the basic structure is not violated.\n• Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://main.sci.gov.in/",
-      "details_hi": "• मुख्य बिंदु / संदर्भ: सुप्रीम कोर्ट ने भारतीय संविधान की प्रस्तावना में 'समाजवादी' और 'पंथनिरपेक्ष' (Secular) शब्दों को ऐतिहासिक रूप से शामिल करने को चुनौती देने वाली एक नई जनहित याचिका को खारिज कर दिया।\n• प्रमुख तथ्य व आँकड़े: शीर्ष अदालत ने 1976 के 42वें संविधान संशोधन की वैधता को बरकरार रखा और स्थापित संवैधानिक न्यायशास्त्र को दोहराया।\n• महत्व व प्रभाव: यह निर्माताओं द्वारा मूल रूप से परिकल्पित और संवैधानिक रूप से संशोधित भारतीय गणराज्य के मूल संस्थागत लोकाचार और समावेशी चरित्र की पुष्टि करता है।\n• परीक्षा बिंदु: इतिहास में प्रस्तावना में केवल एक बार 42वें संविधान संशोधन अधिनियम, 1976 द्वारा संशोधन किया गया था, जिसमें 'समाजवादी', 'पंथनिरपेक्ष' और 'अखंडता' जोड़े गए थे।\n• अतिरिक्त तथ्य:\n➤ 1976 के 42वें संविधान संशोधन अधिनियम को पाठ के विभिन्न हिस्सों में किए गए बड़ी संख्या में संशोधनों के कारण अक्सर 'लघु-संविधान' कहा जाता है।\n➤ ऐतिहासिक केशवानंद भारती मामले (1973) में, सुप्रीम कोर्ट ने माना कि प्रस्तावना संविधान का एक अभिन्न अंग है और अनुच्छेद 368 के तहत इसमें संशोधन किया जा सकता है, बशर्ते बुनियादी ढांचा का उल्लंघन न हो।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://main.sci.gov.in/",
-      "lang_hi": "प्रस्तावना में समाजवादी और पंथनिरपेक्ष शब्दों पर सुप्रीम कोर्ट की याचिका खारिज",
-      "additional_facts": [
-        "The 42nd Constitutional Amendment Act of 1976 is often referred to as a 'Mini-Constitution' due to the large number of amendments it brought to various parts of the text.",
-        "In the landmark Kesavananda Bharati case (1973), the Supreme Court held that the Preamble is an integral part of the Constitution and can be amended under Article 368, provided the basic structure is not violated."
-      ],
-      "additional_facts_hi": [
-        "1976 के 42वें संविधान संशोधन अधिनियम को पाठ के विभिन्न हिस्सों में किए गए बड़ी संख्या में संशोधनों के कारण अक्सर 'लघु-संविधान' कहा जाता है।",
-        "ऐतिहासिक केशवानंद भारती मामले (1973) में, सुप्रीम कोर्ट ने माना कि प्रस्तावना संविधान का एक अभिन्न अंग है और अनुच्छेद 368 के तहत इसमें संशोधन किया जा सकता है, बशर्ते बुनियादी ढांचा का उल्लंघन न हो।"
-      ],
-      "official_source_url": "https://www.mod.gov.in/",
-      "official_source_domain": "mod.gov.in",
-      "official_source_urls": [
-        "https://www.mod.gov.in/",
-        "https://www.drdo.gov.in/",
-        "https://main.sci.gov.in/"
-      ],
-      "official_source_domains": [
-        "mod.gov.in",
-        "drdo.gov.in",
-        "main.sci.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "mod.gov.in",
-          "label": "www.mod.gov.in",
-          "url": "https://www.mod.gov.in/"
-        },
-        {
-          "domain": "drdo.gov.in",
-          "label": "www.drdo.gov.in",
-          "url": "https://www.drdo.gov.in/"
-        },
-        {
-          "domain": "main.sci.gov.in",
-          "label": "www.main.sci.gov.in",
-          "url": "https://main.sci.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "requires_official_source": true,
-      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://main.sci.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://main.sci.gov.in/"
     },
     {
       "date": "16 Dec 2026",
@@ -7889,6 +8089,110 @@
       "additional_facts": [],
       "additional_facts_hi": [],
       "merged_updated": true
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Environment & Ecology",
+      "source_badge": "LONG_FORM",
+      "is_long_form": true,
+      "title": "Supreme Court Directive on Ganga Floodplain Protection and Satellite Surveillance",
+      "title_hi": "गंगा बाढ़ क्षेत्र संरक्षण और उपग्रह निगरानी पर सर्वोच्च न्यायालय का निर्देश",
+      "details": "• Background & Context: The Supreme Court has issued a landmark directive banning all construction activities within the entire 100-year floodplain zone of the Ganga River. This move aims to mitigate pollution, preserve natural groundwater recharge, and protect the river's ecological integrity.\n• Key Provisions: The directive mandates the removal of 'construction-free zone' ambiguity, replacing it with a strict regulatory framework. It requires the maintenance of riverbanks and floodplains to reduce pollution sources and pressures. The court has explicitly ordered the implementation of satellite surveillance to monitor compliance in real-time.\n• Institutional & Legal Linkages: This order aligns with the National Mission for Clean Ganga (NMCG) objectives. It emphasizes the legal responsibility of state authorities to maintain the natural flow and health of the river system under the Environment (Protection) Act.\n• Sectoral Impact: The ruling will significantly impact urban planning, infrastructure development, and real estate projects located along the Ganga basin, forcing a shift toward sustainable development models.\n• Additional Points: The focus is on preserving the natural groundwater recharge capacity, which is critical for the long-term water security of the Indo-Gangetic plains.\n• Exam Perspective: UPSC/State PCS aspirants should focus on the '100-year floodplain' concept, the role of satellite monitoring in environmental governance, and the legal evolution of the 'Rights of Rivers' in India.\n• Official Website: https://www.isro.gov.in/, https://moef.gov.in/, https://main.sci.gov.in/, https://www.mohfw.gov.in/",
+      "details_hi": "• पृष्ठभूमि एवं संदर्भ: सर्वोच्च न्यायालय ने गंगा नदी के पूरे 100-वर्षीय बाढ़ क्षेत्र (floodplain) में सभी निर्माण गतिविधियों पर प्रतिबंध लगाने का ऐतिहासिक निर्देश जारी किया है। इसका उद्देश्य प्रदूषण को कम करना, प्राकृतिक भूजल पुनर्भरण को संरक्षित करना और नदी की पारिस्थितिक अखंडता की रक्षा करना है।\n• प्रमुख प्रावधान: निर्देश में 'निर्माण-मुक्त क्षेत्र' की अस्पष्टता को दूर करते हुए एक सख्त नियामक ढांचा लागू किया गया है। यह प्रदूषण के स्रोतों को कम करने के लिए नदी के किनारों और बाढ़ के मैदानों के रखरखाव को अनिवार्य बनाता है। न्यायालय ने अनुपालन की वास्तविक समय में निगरानी के लिए उपग्रह निगरानी (satellite surveillance) लागू करने का आदेश दिया है।\n• संस्थागत एवं कानूनी आयाम: यह आदेश 'नमामि गंगे' (NMCG) के उद्देश्यों के अनुरूप है। यह पर्यावरण (संरक्षण) अधिनियम के तहत नदी के प्राकृतिक प्रवाह और स्वास्थ्य को बनाए रखने के लिए राज्य अधिकारियों की कानूनी जिम्मेदारी पर जोर देता है।\n• क्षेत्रवार प्रभाव: यह निर्णय गंगा बेसिन के किनारे स्थित शहरी नियोजन, बुनियादी ढांचा विकास और रियल एस्टेट परियोजनाओं को प्रभावित करेगा, जिससे सतत विकास मॉडल की ओर बदलाव अनिवार्य हो जाएगा।\n• अतिरिक्त बिंदु: इसका मुख्य उद्देश्य प्राकृतिक भूजल पुनर्भरण क्षमता को संरक्षित करना है, जो गंगा के मैदानी इलाकों की दीर्घकालिक जल सुरक्षा के लिए महत्वपूर्ण है।\n• परीक्षा दृष्टिकोण: UPSC/राज्य PCS के उम्मीदवारों को '100-वर्षीय बाढ़ क्षेत्र' की अवधारणा, पर्यावरण शासन में उपग्रह निगरानी की भूमिका और भारत में 'नदियों के अधिकार' के कानूनी विकास पर ध्यान केंद्रित करना चाहिए।\n• आधिकारिक वेबसाइट: https://www.isro.gov.in/, https://moef.gov.in/, https://main.sci.gov.in/, https://www.mohfw.gov.in/",
+      "lang_hi": "गंगा बाढ़ क्षेत्र संरक्षण और उपग्रह निगरानी पर सर्वोच्च न्यायालय का निर्देश",
+      "official_source_url": "https://www.isro.gov.in/",
+      "official_source_domain": "isro.gov.in",
+      "official_source_urls": [
+        "https://www.isro.gov.in/",
+        "https://moef.gov.in/",
+        "https://main.sci.gov.in/",
+        "https://www.mohfw.gov.in/"
+      ],
+      "official_source_domains": [
+        "isro.gov.in",
+        "moef.gov.in",
+        "main.sci.gov.in",
+        "mohfw.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "isro.gov.in",
+          "label": "www.isro.gov.in",
+          "url": "https://www.isro.gov.in/"
+        },
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        },
+        {
+          "domain": "main.sci.gov.in",
+          "label": "www.main.sci.gov.in",
+          "url": "https://main.sci.gov.in/"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.isro.gov.in/, https://moef.gov.in/, https://main.sci.gov.in/, https://www.mohfw.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.isro.gov.in/, https://moef.gov.in/, https://main.sci.gov.in/, https://www.mohfw.gov.in/"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Infrastructure & Connectivity",
+      "source_badge": "LONG_FORM",
+      "is_long_form": true,
+      "title": "PANI Project: Undersea Cable Network for Andaman Islands",
+      "title_hi": "PANI परियोजना: अंडमान द्वीप समूह के लिए अंडरसी समुद्र के नीचे केबल नेटवर्क",
+      "details": "• Background & Context: The PANI project is a strategic infrastructure initiative designed to connect eight islands of the Andaman archipelago through an undersea cable network. This is a critical step toward bridging the digital divide in remote Indian territories.\n• Key Provisions: The project aims to address persistent mobile and internet connectivity challenges. It is designed to ensure reliable communication, which is vital for disaster management, emergency response, and administrative efficiency in the remote islands.\n• Institutional & Policy Linkages: The project is part of the broader 'Digital India' and 'Act East' policy frameworks, aimed at strengthening the strategic and economic integration of the Andaman and Nicobar Islands with the mainland.\n• Regional Impact: Enhanced connectivity will boost tourism, local trade, and the delivery of government services (e-governance) to the islanders, while also serving as a backbone for maritime security communications.\n• Additional Points: The project involves complex engineering challenges due to the deep-sea topography and the need to protect fragile marine ecosystems during cable laying.\n• Exam Perspective: Focus on the strategic importance of the Andaman and Nicobar Islands, the role of undersea cables in national security, and the challenges of infrastructure development in ecologically sensitive zones.\n• Official Website: https://www.mea.gov.in/, https://www.digitalindia.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
+      "details_hi": "• पृष्ठभूमि एवं संदर्भ: PANI परियोजना एक रणनीतिक बुनियादी ढांचा पहल है जिसे अंडमान द्वीप समूह के आठ द्वीपों को अंडरसी केबल नेटवर्क के माध्यम से जोड़ने के लिए डिज़ाइन किया गया है। यह दूरदराज के भारतीय क्षेत्रों में डिजिटल अंतर को पाटने की दिशा में एक महत्वपूर्ण कदम है।\n• प्रमुख प्रावधान: इस परियोजना का उद्देश्य मोबाइल और इंटरनेट कनेक्टिविटी की चुनौतियों का समाधान करना है। इसे विश्वसनीय संचार सुनिश्चित करने के लिए डिज़ाइन किया गया है, जो आपदा प्रबंधन, आपातकालीन प्रतिक्रिया और दूरदराज के द्वीपों में प्रशासनिक दक्षता के लिए महत्वपूर्ण है।\n• संस्थागत एवं नीतिगत आयाम: यह परियोजना 'डिजिटल इंडिया' और 'एक्ट ईस्ट' नीति ढांचे का हिस्सा है, जिसका उद्देश्य अंडमान और निकोबार द्वीप समूह के मुख्य भूमि के साथ रणनीतिक और आर्थिक एकीकरण को मजबूत करना है।\n• क्षेत्रीय प्रभाव: बेहतर कनेक्टिविटी से पर्यटन, स्थानीय व्यापार और द्वीपवासियों तक सरकारी सेवाओं (ई-गवर्नेंस) की पहुंच बढ़ेगी, साथ ही यह समुद्री सुरक्षा संचार के लिए एक आधार के रूप में कार्य करेगा।\n• अतिरिक्त बिंदु: गहरे समुद्र की स्थलाकृति और केबल बिछाने के दौरान नाजुक समुद्री पारिस्थितिकी तंत्र की रक्षा करने की आवश्यकता के कारण इस परियोजना में जटिल इंजीनियरिंग चुनौतियां शामिल हैं।\n• परीक्षा दृष्टिकोण: अंडमान और निकोबार द्वीप समूह के रणनीतिक महत्व, राष्ट्रीय सुरक्षा में अंडरसी केबल की भूमिका और पारिस्थितिक रूप से संवेदनशील क्षेत्रों में बुनियादी ढांचे के विकास की चुनौतियों पर ध्यान दें।\n• आधिकारिक वेबसाइट: https://www.mea.gov.in/, https://www.digitalindia.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
+      "lang_hi": "PANI परियोजना: अंडमान द्वीप समूह के लिए अंडरसी समुद्र के नीचे केबल नेटवर्क",
+      "official_source_url": "https://www.mea.gov.in/",
+      "official_source_domain": "mea.gov.in",
+      "official_source_urls": [
+        "https://www.mea.gov.in/",
+        "https://www.digitalindia.gov.in/",
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/"
+      ],
+      "official_source_domains": [
+        "mea.gov.in",
+        "digitalindia.gov.in",
+        "mod.gov.in",
+        "drdo.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mea.gov.in",
+          "label": "www.mea.gov.in",
+          "url": "https://www.mea.gov.in/"
+        },
+        {
+          "domain": "digitalindia.gov.in",
+          "label": "www.digitalindia.gov.in",
+          "url": "https://www.digitalindia.gov.in/"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.mea.gov.in/, https://www.digitalindia.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mea.gov.in/, https://www.digitalindia.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/"
     },
     {
       "date": "16 Dec 2026",
