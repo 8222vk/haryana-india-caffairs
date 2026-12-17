@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-17T00:00:47.270597+05:30",
-  "last_updated_ist": "17 Dec 2026, 12:00 AM IST",
+  "last_successful_run_ist": "2026-12-17T06:00:41.021144+05:30",
+  "last_updated_ist": "17 Dec 2026, 06:00 AM IST",
   "incremental_lookback_hours": 6,
   "window": "10 Dec 2026 to 17 Dec 2026",
   "short_notes_window": "10 Dec 2026 to 17 Dec 2026",
@@ -10,21 +10,11 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा वन-लाइनर (10 Dec 2026 to 17 Dec 2026): समसामयिक घटनाओं और विस्तृत नोट्स से चुने गए महत्वपूर्ण तथ्य त्वरित रिवीजन के लिए।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 55,
-  "total_count": 126,
-  "long_form_count": 45,
-  "pib_count": 31,
+  "short_notes_count": 67,
+  "total_count": 138,
+  "long_form_count": 49,
+  "pib_count": 32,
   "short_notes_official_links": [
-    {
-      "domain": "indiabudget.gov.in",
-      "label": "www.indiabudget.gov.in",
-      "url": "https://www.indiabudget.gov.in/"
-    },
-    {
-      "domain": "mof.gov.in",
-      "label": "www.mof.gov.in",
-      "url": "https://mof.gov.in/"
-    },
     {
       "domain": "haryana.gov.in",
       "label": "www.haryana.gov.in",
@@ -36,19 +26,59 @@
       "url": "https://prharyana.gov.in/"
     },
     {
+      "domain": "moef.gov.in",
+      "label": "www.moef.gov.in",
+      "url": "https://moef.gov.in/"
+    },
+    {
+      "domain": "niti.gov.in",
+      "label": "www.niti.gov.in",
+      "url": "https://www.niti.gov.in/"
+    },
+    {
+      "domain": "pib.gov.in",
+      "label": "www.pib.gov.in",
+      "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+    },
+    {
+      "domain": "dbtindia.gov.in",
+      "label": "www.dbtindia.gov.in",
+      "url": "https://dbtindia.gov.in/"
+    },
+    {
+      "domain": "meity.gov.in",
+      "label": "www.meity.gov.in",
+      "url": "https://www.meity.gov.in/"
+    },
+    {
+      "domain": "indiabudget.gov.in",
+      "label": "www.indiabudget.gov.in",
+      "url": "https://www.indiabudget.gov.in/"
+    },
+    {
+      "domain": "mof.gov.in",
+      "label": "www.mof.gov.in",
+      "url": "https://mof.gov.in/"
+    },
+    {
+      "domain": "isro.gov.in",
+      "label": "www.isro.gov.in",
+      "url": "https://www.isro.gov.in/"
+    },
+    {
       "domain": "commerce.gov.in",
       "label": "www.commerce.gov.in",
       "url": "https://www.commerce.gov.in/"
     },
     {
+      "domain": "agriwelfare.gov.in",
+      "label": "www.agriwelfare.gov.in",
+      "url": "https://agriwelfare.gov.in/"
+    },
+    {
       "domain": "rbi.org.in",
       "label": "www.rbi.org.in",
       "url": "https://www.rbi.org.in/"
-    },
-    {
-      "domain": "moef.gov.in",
-      "label": "www.moef.gov.in",
-      "url": "https://moef.gov.in/"
     },
     {
       "domain": "education.gov.in",
@@ -81,11 +111,6 @@
       "url": "https://indiacode.gov.in"
     },
     {
-      "domain": "pib.gov.in",
-      "label": "www.pib.gov.in",
-      "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-    },
-    {
       "domain": "legislative.gov.in",
       "label": "www.legislative.gov.in",
       "url": "https://www.legislative.gov.in/"
@@ -104,11 +129,6 @@
       "domain": "yas.gov.in",
       "label": "www.yas.gov.in",
       "url": "http://yas.gov.in/"
-    },
-    {
-      "domain": "isro.gov.in",
-      "label": "www.isro.gov.in",
-      "url": "https://www.isro.gov.in/"
     },
     {
       "domain": "india.gov.in",
@@ -142,25 +162,29 @@
     }
   ],
   "short_notes_official_urls": [
-    "https://www.indiabudget.gov.in/",
-    "https://mof.gov.in/",
     "https://www.haryana.gov.in",
     "https://prharyana.gov.in/",
-    "https://www.commerce.gov.in/",
-    "https://www.rbi.org.in/",
     "https://moef.gov.in/",
+    "https://www.niti.gov.in/",
+    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+    "https://dbtindia.gov.in/",
+    "https://www.meity.gov.in/",
+    "https://www.indiabudget.gov.in/",
+    "https://mof.gov.in/",
+    "https://www.isro.gov.in/",
+    "https://www.commerce.gov.in/",
+    "https://agriwelfare.gov.in/",
+    "https://www.rbi.org.in/",
     "https://www.education.gov.in/",
     "https://www.mod.gov.in/",
     "https://www.drdo.gov.in/",
     "https://www.mohfw.gov.in/",
     "https://www.icmr.gov.in/",
     "https://indiacode.gov.in",
-    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
     "https://www.legislative.gov.in/",
     "https://main.sci.gov.in/",
     "https://highcourtchd.gov.in/",
     "http://yas.gov.in/",
-    "https://www.isro.gov.in/",
     "https://www.india.gov.in/",
     "https://www.kheloindia.gov.in/",
     "https://www.padmaawards.gov.in/",
@@ -168,9 +192,93 @@
     "https://csharyana.gov.in/",
     "https://haryanaassembly.gov.in/"
   ],
-  "short_notes_disclaimer": "Disclaimer: This is an independent educational app for competitive exam preparation and is not a government app. Short Notes are exam-oriented one-liner summaries compiled into their best-fitting categories. Official websites for verification: www.indiabudget.gov.in, www.mof.gov.in, www.haryana.gov.in, www.prharyana.gov.in, www.commerce.gov.in, www.rbi.org.in, www.moef.gov.in, www.education.gov.in, www.mod.gov.in, www.drdo.gov.in, www.mohfw.gov.in, www.icmr.gov.in, www.indiacode.gov.in, www.pib.gov.in, www.legislative.gov.in, www.main.sci.gov.in, www.highcourtchd.gov.in, www.yas.gov.in, www.isro.gov.in, www.india.gov.in, www.kheloindia.gov.in, www.padmaawards.gov.in, www.myscheme.gov.in, www.csharyana.gov.in, www.haryanaassembly.gov.in.",
-  "short_notes_disclaimer_hi": "अस्वीकरण: यह एक स्वतंत्र शैक्षिक ऐप है और यह सरकारी ऐप नहीं है। संक्षिप्त नोट्स प्रतियोगी परीक्षाओं की तैयारी के लिए तैयार किए गए एक-पंक्ति तथ्य हैं, जिनकी आधिकारिक पुष्टि संबंधित सरकारी पोर्टल पर करें। आधिकारिक वेबसाइटें: www.indiabudget.gov.in, www.mof.gov.in, www.haryana.gov.in, www.prharyana.gov.in, www.commerce.gov.in, www.rbi.org.in, www.moef.gov.in, www.education.gov.in, www.mod.gov.in, www.drdo.gov.in, www.mohfw.gov.in, www.icmr.gov.in, www.indiacode.gov.in, www.pib.gov.in, www.legislative.gov.in, www.main.sci.gov.in, www.highcourtchd.gov.in, www.yas.gov.in, www.isro.gov.in, www.india.gov.in, www.kheloindia.gov.in, www.padmaawards.gov.in, www.myscheme.gov.in, www.csharyana.gov.in, www.haryanaassembly.gov.in.",
+  "short_notes_disclaimer": "Disclaimer: This is an independent educational app for competitive exam preparation and is not a government app. Short Notes are exam-oriented one-liner summaries compiled into their best-fitting categories. Official websites for verification: www.haryana.gov.in, www.prharyana.gov.in, www.moef.gov.in, www.niti.gov.in, www.pib.gov.in, www.dbtindia.gov.in, www.meity.gov.in, www.indiabudget.gov.in, www.mof.gov.in, www.isro.gov.in, www.commerce.gov.in, www.agriwelfare.gov.in, www.rbi.org.in, www.education.gov.in, www.mod.gov.in, www.drdo.gov.in, www.mohfw.gov.in, www.icmr.gov.in, www.indiacode.gov.in, www.legislative.gov.in, www.main.sci.gov.in, www.highcourtchd.gov.in, www.yas.gov.in, www.india.gov.in, www.kheloindia.gov.in, www.padmaawards.gov.in, www.myscheme.gov.in, www.csharyana.gov.in, www.haryanaassembly.gov.in.",
+  "short_notes_disclaimer_hi": "अस्वीकरण: यह एक स्वतंत्र शैक्षिक ऐप है और यह सरकारी ऐप नहीं है। संक्षिप्त नोट्स प्रतियोगी परीक्षाओं की तैयारी के लिए तैयार किए गए एक-पंक्ति तथ्य हैं, जिनकी आधिकारिक पुष्टि संबंधित सरकारी पोर्टल पर करें। आधिकारिक वेबसाइटें: www.haryana.gov.in, www.prharyana.gov.in, www.moef.gov.in, www.niti.gov.in, www.pib.gov.in, www.dbtindia.gov.in, www.meity.gov.in, www.indiabudget.gov.in, www.mof.gov.in, www.isro.gov.in, www.commerce.gov.in, www.agriwelfare.gov.in, www.rbi.org.in, www.education.gov.in, www.mod.gov.in, www.drdo.gov.in, www.mohfw.gov.in, www.icmr.gov.in, www.indiacode.gov.in, www.legislative.gov.in, www.main.sci.gov.in, www.highcourtchd.gov.in, www.yas.gov.in, www.india.gov.in, www.kheloindia.gov.in, www.padmaawards.gov.in, www.myscheme.gov.in, www.csharyana.gov.in, www.haryanaassembly.gov.in.",
   "short_notes": [
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "category": "Schemes & Welfare",
+      "text": "The Haryana Government announced a special financial bonus of Rs 5,001 per acre for sugarcane growers in the state to boost agrarian incomes and support crop production.",
+      "text_hi": "हरियाणा सरकार ने राज्य में गन्ने के किसानों की आय बढ़ाने और फसल उत्पादन को समर्थन देने के लिए प्रति एकड़ 5,001 रुपये के विशेष वित्तीय बोनस की घोषणा की है।"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "category": "Days & Summits",
+      "text": "The Haryana-Africa conclave was inaugurated by Union MoS Pabitra Margherita and state authorities to open new avenues for global trade, investment, and agricultural collaboration.",
+      "text_hi": "केंद्रीय राज्य मंत्री पवित्रा मार्गेरटा और राज्य के अधिकारियों द्वारा वैश्विक व्यापार, निवेश और कृषि सहयोग के नए रास्ते खोलने के लिए हरियाणा-अफ्रीका कॉन्क्लेव का उद्घाटन किया गया।"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "category": "Environment & Ramsar",
+      "text": "Official reports revealed that around 8.2 lakh tonnes of legacy waste will remain at the prominent Bandhwari landfill site even after the extended deadline of February 2027.",
+      "text_hi": "आधिकारिक रिपोर्टों से पता चला है कि फरवरी 2027 की विस्तारित समय सीमा के बाद भी प्रमुख बंधवाड़ी लैंडफिल साइट पर लगभग 8.2 लाख टन पुराना कचरा शेष रहेगा।"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "category": "Science & Tech",
+      "text": "The high-profile Rs 43-crore Murrah Buffalo Research Centre project has missed its recruitment targets and its completion timeline has been pushed to 2028.",
+      "text_hi": "भर्ती लक्ष्यों से चूकने और प्रशासनिक देरी के कारण 43 करोड़ रुपये की हाई-प्रोफाइल मुर्गा भैंस अनुसंधान केंद्र परियोजना की समय सीमा 2028 तक बढ़ा दी गई है।"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "category": "Books & Culture",
+      "text": "The President of Mauritius has been confirmed as the chief dignitary to inaugurate the main events of the grand International Gita Mahotsav in Haryana.",
+      "text_hi": "मॉरीशस के राष्ट्रपति हरियाणा में भव्य अंतर्राष्ट्रीय गीता महोत्सव के मुख्य कार्यक्रमों का उद्घाटन करने वाले मुख्य गणमान्य व्यक्ति के रूप में कन्फर्म हो गए हैं।"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "category": "Health & Welfare",
+      "text": "The Haryana health department has announced a major healthcare expansion plan to establish state-of-the-art cath labs in all government medical colleges.",
+      "text_hi": "हरियाणा स्वास्थ्य विभाग ने सभी सरकारी मेडिकल कॉलेजों में अत्याधुनिक कैथ लैब स्थापित करने के लिए एक बड़ी स्वास्थ्य सेवा विस्तार योजना की घोषणा की है।"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "category": "Polity & Governance",
+      "text": "The 150-year-old historic building of the erstwhile Chandimandir police station has been successfully renovated while strictly preserving its colonial architectural heritage.",
+      "text_hi": "पूर्व चंडीमंदिर पुलिस स्टेशन की 150 साल पुरानी ऐतिहासिक इमारत का इसकी औपनिवेशिक वास्तुशिल्प विरासत को सख्ती से संरक्षित करते हुए सफलतापूर्वक जीर्णोद्धार किया गया है।"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Science & Tech",
+      "text": "Niti Aayog has proposed a dedicated National Fusion Mission aiming to construct a 150MW demonstration unit using a blended public-private funding model.",
+      "text_hi": "नीति आयोग ने मिश्रित सार्वजनिक-निजी वित्त पोषण मॉडल का उपयोग करके 150MW प्रदर्शन इकाई के निर्माण के उद्देश्य से एक समर्पित राष्ट्रीय संलयन मिशन का प्रस्ताव रखा है।"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Science & Tech",
+      "text": "Artificial intelligence algorithms accelerated material science by discovering six new metal alloys in just weeks, with one showing 85 percent less oxidation mass gain at 1,000 degrees Celsius.",
+      "text_hi": "कृत्रिम बुद्धिमत्ता एल्गोरिदम ने मात्र हफ्तों में छह नए धातु मिश्र धातुओं की खोज कर सामग्री विज्ञान को गति दी, जिसमें एक ने 1,000 डिग्री सेल्सियस पर 85% कम ऑक्सीकरण द्रव्यमान वृद्धि दिखाई।"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "text": "Heavy corporate and advance tax outflows caused India's banking system liquidity to slip into a deficit of approximately ₹42,000 crore.",
+      "text_hi": "भारी कॉर्पोरेट और अग्रिम कर बहिर्वाह के कारण भारत की बैंकिंग प्रणाली की नकदी लगभग 42,000 करोड़ रुपये के घाटे में फिसल गई।"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Economy & Industry",
+      "text": "Global satellite internet provider Starlink is actively evaluating localized manufacturing facilities within India for its satellite internet terminals.",
+      "text_hi": "वैश्विक उपग्रह इंटरनेट प्रदाता स्टारलिंक अपने उपग्रह इंटरनेट टर्मिनलों के लिए भारत के भीतर स्थानीय विनिर्माण सुविधाओं का सक्रिय रूप से मूल्यांकन कर रहा है।"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Environment & Ramsar",
+      "text": "India and the European Union advanced bilateral cooperation on agrifood policies, ocean fisheries, and formally acknowledged the inclusion of Indian ship recycling facilities.",
+      "text_hi": "भारत और यूरोपीय संघ ने कृषि खाद्य नीतियों, महासागर मत्स्य पालन पर द्विपक्षीय सहयोग को आगे बढ़ाया और भारतीय जहाज पुनर्चक्रण सुविधाओं के समावेश को औपचारिक रूप से स्वीकार किया।"
+    },
     {
       "date": "16 Dec 2026",
       "region": "India",
@@ -558,6 +666,654 @@
     }
   ],
   "items": [
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "category": "Agriculture & Farmers Welfare",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Haryana Government Announces Bonus for Sugarcane Farmers",
+      "title_hi": "हरियाणा सरकार ने गन्ने के किसानों के लिए बोनस की घोषणा की",
+      "details": "• Key Event / Context: The Chief Minister of Haryana announced a special financial bonus for sugarcane growers in the state to boost agrarian incomes and support crop production.\n• Major Highlights & Figures: An incentive bonus of Rs 5,001 per acre has been officially declared for eligible sugarcane farmers across the state.\n• Significance / Impact: This move aims to alleviate financial distress among cane cultivators, encourage higher crop yields, and offset rising input costs.\n• Exam Point: State-specific agricultural support schemes and input subsidies are crucial topics under Haryana GS and rural economy sections.\n• Additional Facts:\n➤ Haryana is a leading contributor to the central pool of food grains, particularly wheat and paddy, under India's public distribution system.\n➤ The Minimum Support Price (MSP) framework and state-advised prices (SAP) for sugarcane are vital instruments used by governments to safeguard farmers' revenue.\n• Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: हरियाणा के मुख्यमंत्री ने राज्य में गन्ने के किसानों की आय बढ़ाने और फसल उत्पादन को समर्थन देने के लिए एक विशेष वित्तीय बोनस की घोषणा की है।\n• प्रमुख तथ्य व आँकड़े: राज्य भर के पात्र गन्ना किसानों के लिए प्रति एकड़ 5,001 रुपये के प्रोत्साहन बोनस की आधिकारिक घोषणा की गई है।\n• महत्व व प्रभाव: इस कदम का उद्देश्य गन्ना उत्पादकों की वित्तीय कठिनाइयों को कम करना, उच्च फसल उपज को प्रोत्साहित करना और बढ़ती इनपुट लागत की भरपाई करना है।\n• परीक्षा बिंदु: राज्य-विशिष्ट कृषि सहायता योजनाएं और इनपुट सब्सिडी हरियाणा सामान्य अध्ययन और ग्रामीण अर्थव्यवस्था के महत्वपूर्ण विषय हैं।\n• अतिरिक्त तथ्य:\n➤ भारत की सार्वजनिक वितरण प्रणाली के तहत केंद्रीय खाद्यान्न पूल में हरियाणा का योगदान सबसे अधिक है, विशेष रूप से गेहूं और धान का।\n➤ गन्ने के लिए न्यूनतम समर्थन मूल्य (MSP) और राज्य-सलाह प्राप्त मूल्य (SAP) किसानों के राजस्व की रक्षा के लिए सरकारों द्वारा उपयोग किए जाने वाले महत्वपूर्ण उपकरण हैं।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
+      "lang_hi": "हरियाणा सरकार ने गन्ने के किसानों के लिए बोनस की घोषणा की",
+      "additional_facts": [
+        "Haryana is a leading contributor to the central pool of food grains, particularly wheat and paddy, under India's public distribution system.",
+        "The Minimum Support Price (MSP) framework and state-advised prices (SAP) for sugarcane are vital instruments used by governments to safeguard farmers' revenue."
+      ],
+      "additional_facts_hi": [
+        "भारत की सार्वजनिक वितरण प्रणाली के तहत केंद्रीय खाद्यान्न पूल में हरियाणा का योगदान सबसे अधिक है, विशेष रूप से गेहूं और धान का।",
+        "गन्ने के लिए न्यूनतम समर्थन मूल्य (MSP) और राज्य-सलाह प्राप्त मूल्य (SAP) किसानों के राजस्व की रक्षा के लिए सरकारों द्वारा उपयोग किए जाने वाले महत्वपूर्ण उपकरण हैं।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://prharyana.gov.in/",
+        "https://agriwelfare.gov.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "prharyana.gov.in",
+        "agriwelfare.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "prharyana.gov.in",
+          "label": "www.prharyana.gov.in",
+          "url": "https://prharyana.gov.in/"
+        },
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "category": "Economy & Trade",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Haryana-Africa Conclave Opens New Avenues for Trade and Investment",
+      "title_hi": "हरियाणा-अफ्रीका कॉन्क्लेव ने व्यापार और निवेश के लिए नए रास्ते खोले",
+      "details": "• Key Event / Context: The Haryana-Africa conclave was inaugurated with the core objective of expanding global trade horizons, explored by Union MoS Pabitra Margherita and state authorities.\n• Major Highlights & Figures: Discussions highlighted potential agricultural expansion, with proposals floated for Haryana farmers to potentially cultivate up to 1 lakh hectares of land in Africa.\n• Significance / Impact: The initiative strengthens international economic diplomacy, opening diverse avenues for bilateral trade, technical collaboration, and investment opportunities.\n• Exam Point: International trade partnerships and agricultural globalization initiatives are vital for HCS and UPSC economic segments.\n• Additional Facts:\n➤ Economic diplomacy with the African continent has gained substantial momentum through forums like the India-Africa Forum Summit (IAFS).\n➤ Agricultural cooperation with developing nations often involves transfer of technology, seed development, and capacity building under South-South cooperation.\n• Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: केंद्रीय राज्य मंत्री पवित्रा मार्गेरटा और राज्य के अधिकारियों द्वारा वैश्विक व्यापार क्षितिज का विस्तार करने के मुख्य उद्देश्य के साथ हरियाणा-अफ्रीका कॉन्क्लेव का उद्घाटन किया गया।\n• प्रमुख तथ्य व आँकड़े: चर्चाओं में संभावित कृषि विस्तार पर जोर दिया गया, जिसमें हरियाणा के किसानों द्वारा अफ्रीका में 1 लाख हेक्टेयर तक भूमि पर खेती करने का प्रस्ताव रखा गया।\n• महत्व व प्रभाव: यह पहल अंतरराष्ट्रीय आर्थिक कूटनीति को मजबूत करती है, द्विपक्षीय व्यापार, तकनीकी सहयोग और निवेश के अवसरों के लिए विभिन्न रास्ते खोलती है।\n• परीक्षा बिंदु: एचसीएस और यूपीएससी के आर्थिक खंड के लिए अंतर्राष्ट्रीय व्यापार साझेदारियाँ और कृषि वैश्वीकरण पहल महत्वपूर्ण हैं।\n• अतिरिक्त तथ्य:\n➤ भारत-अfrica फोरम शिखर सम्मेलन (IAFS) जैसे मंचों के माध्यम से अफ्रीकी महाद्वीप के साथ आर्थिक कूटनीति को काफी गति मिली है।\n➤ विकासशील देशों के साथ कृषि सहयोग में अक्सर दक्षिण-दक्षिण सहयोग के तहत प्रौद्योगिकी का हस्तांतरण, बीज विकास और क्षमता निर्माण शामिल होता है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
+      "lang_hi": "हरियाणा-अफ्रीका कॉन्क्लेव ने व्यापार और निवेश के लिए नए रास्ते खोले",
+      "additional_facts": [
+        "Economic diplomacy with the African continent has gained substantial momentum through forums like the India-Africa Forum Summit (IAFS).",
+        "Agricultural cooperation with developing nations often involves transfer of technology, seed development, and capacity building under South-South cooperation."
+      ],
+      "additional_facts_hi": [
+        "भारत-अfrica फोरम शिखर सम्मेलन (IAFS) जैसे मंचों के माध्यम से अफ्रीकी महाद्वीप के साथ आर्थिक कूटनीति को काफी गति मिली है।",
+        "विकासशील देशों के साथ कृषि सहयोग में अक्सर दक्षिण-दक्षिण सहयोग के तहत प्रौद्योगिकी का हस्तांतरण, बीज विकास और क्षमता निर्माण शामिल होता है।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://prharyana.gov.in/",
+        "https://agriwelfare.gov.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "prharyana.gov.in",
+        "agriwelfare.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "prharyana.gov.in",
+          "label": "www.prharyana.gov.in",
+          "url": "https://prharyana.gov.in/"
+        },
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "category": "Infrastructure & Environment",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Bandhwari Landfill Waste Remediation Target Timeline Extended",
+      "title_hi": "बंधवाड़ी लैंडफिल अपशिष्ट सुधार लक्ष्य समय सीमा बढ़ाई गई",
+      "details": "• Key Event / Context: Assessments regarding waste management reveal structural delays in clearing legacy waste at the prominent Bandhwari landfill site.\n• Major Highlights & Figures: Official reports indicate that around 8.2 lakh tonnes of waste will remain at the Bandhwari landfill even after the slated February 2027 deadline.\n• Significance / Impact: Highlights persistent urban governance and solid waste management challenges in the National Capital Region (NCR) districts of Haryana.\n• Exam Point: Urban local bodies, solid waste management rules, and environmental compliance are essential topics for state civil services exams.\n• Additional Facts:\n➤ Solid Waste Management Rules mandate the scientific processing of municipal solid waste, discouraging dumping at open land sites.\n➤ Legacy waste remediation involves biomining and bioremediation techniques to reclaim valuable urban land occupied by old garbage mounds.\n• Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: प्रमुख बंधवाड़ी लैंडफिल साइट पर पुराने कचरे को साफ करने में संरचनात्मक देरी का खुलासा कचरा प्रबंधन के आकलन से हुआ है।\n• प्रमुख तथ्य व आँकड़े: आधिकारिक रिपोर्टों से संकेत मिलता है कि फरवरी 2027 की निर्धारित समय सीमा के बाद भी लगभग 8.2 लाख टन कचरा बंधवाड़ी लैंडफिल में बचा रहेगा।\n• महत्व व प्रभाव: यह हरियाणा के राष्ट्रीय राजधानी क्षेत्र (NCR) के जिलों में निरंतर शहरी शासन और ठोस अपशिष्ट प्रबंधन की चुनौतियों को उजागर करता है।\n• परीक्षा बिंदु: शहरी स्थानीय निकाय, ठोस अपशिष्ट प्रबंधन नियम और पर्यावरण अनुपालन राज्य सिविल सेवा परीक्षाओं के लिए आवश्यक विषय हैं।\n• अतिरिक्त तथ्य:\n➤ ठोस अपशिष्ट प्रबंधन नियम नगरपालिका ठोस कचरे के वैज्ञानिक प्रसंस्करण को अनिवार्य बनाते हैं, जिससे खुले भूमि स्थलों पर डंपिंग हतोत्साहित होती है।\n➤ पुराने कचरे के ढेर से घिरी मूल्यवान शहरी भूमि को पुनः प्राप्त करने के लिए लिगेसी वेस्ट रेमेडिएशन में बायोमाइनिंग और बायोरेमेडिएशन तकनीक शामिल हैं।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
+      "lang_hi": "बंधवाड़ी लैंडफिल अपशिष्ट सुधार लक्ष्य समय सीमा बढ़ाई गई",
+      "additional_facts": [
+        "Solid Waste Management Rules mandate the scientific processing of municipal solid waste, discouraging dumping at open land sites.",
+        "Legacy waste remediation involves biomining and bioremediation techniques to reclaim valuable urban land occupied by old garbage mounds."
+      ],
+      "additional_facts_hi": [
+        "ठोस अपशिष्ट प्रबंधन नियम नगरपालिका ठोस कचरे के वैज्ञानिक प्रसंस्करण को अनिवार्य बनाते हैं, जिससे खुले भूमि स्थलों पर डंपिंग हतोत्साहित होती है।",
+        "पुराने कचरे के ढेर से घिरी मूल्यवान शहरी भूमि को पुनः प्राप्त करने के लिए लिगेसी वेस्ट रेमेडिएशन में बायोमाइनिंग और बायोरेमेडिएशन तकनीक शामिल हैं।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/",
+        "https://moef.gov.in/"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "drdo.gov.in",
+        "moef.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        },
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "category": "Agriculture & Research",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Murrah Buffalo Research Centre Project Pushed to 2028",
+      "title_hi": "मुर्गा भैंस अनुसंधान केंद्र परियोजना 2028 तक टली",
+      "details": "• Key Event / Context: The high-profile Murrah buffalo research facility project has suffered administrative setbacks due to recruitment bottlenecks and administrative delays.\n• Major Highlights & Figures: The Rs 43-crore project timeline has missed its initial recruitment targets and has now been officially pushed forward to 2028.\n• Significance / Impact: Delays in specialized livestock research infrastructure impact breed improvement programs and dairy development initiatives in the region.\n• Exam Point: Livestock development, indigenous breeds like Murrah (often called the 'Black Gold' of Haryana), and agricultural research infrastructure are key focus areas.\n• Additional Facts:\n➤ The Murrah buffalo is globally renowned for its high milk yield and is frequently referred to as 'Black Gold' due to its immense economic value in the dairy sector.\n➤ Central Institute for Research on Buffaloes (CIRB) is located in Hisar, Haryana, acting as a premier institution for buffalo research and genetics.\n• Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: भर्ती बाधाओं और प्रशासनिक देरी के कारण हाई-प्रोफाइल मुर्गा भैंस अनुसंधान सुविधा परियोजना को प्रशासनिक झटके लगे हैं।\n• प्रमुख तथ्य व आँकड़े: 43 करोड़ रुपये की इस परियोजना की समय सीमा अपने शुरुआती भर्ती लक्ष्यों से चूक गई है और अब इसे आधिकारिक तौर पर 2028 तक आगे बढ़ा दिया गया है।\n• महत्व व प्रभाव: विशेष पशुधन अनुसंधान बुनियादी ढांचे में देरी से इस क्षेत्र में नस्ल सुधार कार्यक्रमों और डेयरी विकास पहलों पर असर पड़ता है।\n• परीक्षा बिंदु: पशुधन विकास, मुर्गा जैसी स्वदेशी नस्लें (जिन्हें अक्सर हरियाणा का 'काला सोना' कहा जाता है) और कृषि अनुसंधान बुनियादी ढांचा प्रमुख फोकस क्षेत्र हैं।\n• अतिरिक्त तथ्य:\n➤ मुर्गा भैंस अपनी उच्च दूध उत्पादन क्षमता के लिए विश्व स्तर पर प्रसिद्ध है और डेयरी क्षेत्र में इसके अत्यधिक आर्थिक मूल्य के कारण इसे अक्सर 'काला सोना' कहा जाता है।\n➤ केंद्रीय भैंस अनुसंधान संस्थान (CIRB) हिसार, हरियाणा में स्थित है, जो भैंस अनुसंधान और आनुवंशिकी के लिए एक प्रमुख संस्थान के रूप में कार्य करता है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
+      "lang_hi": "मुर्गा भैंस अनुसंधान केंद्र परियोजना 2028 तक टली",
+      "additional_facts": [
+        "The Murrah buffalo is globally renowned for its high milk yield and is frequently referred to as 'Black Gold' due to its immense economic value in the dairy sector.",
+        "Central Institute for Research on Buffaloes (CIRB) is located in Hisar, Haryana, acting as a premier institution for buffalo research and genetics."
+      ],
+      "additional_facts_hi": [
+        "मुर्गा भैंस अपनी उच्च दूध उत्पादन क्षमता के लिए विश्व स्तर पर प्रसिद्ध है और डेयरी क्षेत्र में इसके अत्यधिक आर्थिक मूल्य के कारण इसे अक्सर 'काला सोना' कहा जाता है।",
+        "केंद्रीय भैंस अनुसंधान संस्थान (CIRB) हिसार, हरियाणा में स्थित है, जो भैंस अनुसंधान और आनुवंशिकी के लिए एक प्रमुख संस्थान के रूप में कार्य करता है।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://prharyana.gov.in/",
+        "https://agriwelfare.gov.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "prharyana.gov.in",
+        "agriwelfare.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "prharyana.gov.in",
+          "label": "www.prharyana.gov.in",
+          "url": "https://prharyana.gov.in/"
+        },
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "category": "Culture & Tourism",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Mauritius President to Inaugurate International Gita Mahotsav Main Events",
+      "title_hi": "मॉरीशस के राष्ट्रपति अंतर्राष्ट्रीय गीता महोत्सव के मुख्य कार्यक्रमों का उद्घाटन करेंगे",
+      "details": "• Key Event / Context: Preparations for the grand International Gita Mahotsav in Haryana have reached final stages, drawing international dignitaries.\n• Major Highlights & Figures: The President of Mauritius has been confirmed as the chief dignitary to inaugurate the main events of the spiritual and cultural extravaganza.\n• Significance / Impact: Enhances the global cultural footprint of Haryana's heritage tourism and strengthens diplomatic-cultural ties with the Mauritian diaspora.\n• Exam Point: International Gita Mahotsav, held annually in Kurukshetra, is a premier cultural event frequently asked in competitive exams.\n• Additional Facts:\n➤ The International Gita Mahotsav is organized annually in Kurukshetra, the sacred land where the Bhagavad Gita was expounded during the Mahabharata war.\n➤ Mauritius has a significant diaspora population of Indian origin, making cultural and religious exchanges central to bilateral diplomatic relations.\n• Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: हरियाणा में भव्य अंतर्राष्ट्रीय गीता महोत्सव की तैयारियां अंतिम चरण में पहुंच गई हैं, जिससे अंतरराष्ट्रीय गणमान्य व्यक्ति आकर्षित हो रहे हैं।\n• प्रमुख तथ्य व आँकड़े: मॉरीशस के राष्ट्रपति को इस आध्यात्मिक और सांस्कृतिक महाकुंभ के मुख्य कार्यक्रमों का उद्घाटन करने वाले मुख्य गणमान्य व्यक्ति के रूप में पुष्टि की गई है।\n• महत्व व प्रभाव: यह हरियाणा के विरासत पर्यटन की वैश्विक सांस्कृतिक पदचिह्न को बढ़ाता है और मॉरीशस के प्रवासियों के साथ राजनयिक-सांस्कृतिक संबंधों को मजबूत करता है।\n• परीक्षा बिंदु: कुरुक्षेत्र में प्रतिवर्ष आयोजित होने वाला अंतर्राष्ट्रीय गीता महोत्सव एक प्रमुख सांस्कृतिक कार्यक्रम है जो प्रतियोगी परीक्षाओं में अक्सर पूछा जाता है।\n• अतिरिक्त तथ्य:\n➤ अंतर्राष्ट्रीय गीता महोत्सव प्रतिवर्ष कुरुक्षेत्र में आयोजित किया जाता है, जो वह पवित्र भूमि है जहाँ महाभारत युद्ध के दौरान भगवद्गीता का उपदेश दिया गया था।\n➤ मॉरीशस में भारतीय मूल की एक महत्वपूर्ण प्रवासी आबादी है, जो सांस्कृतिक और धार्मिक आदान-प्रदान को द्विपक्षीय राजनयिक संबंधों के केंद्र में रखती है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "मॉरीशस के राष्ट्रपति अंतर्राष्ट्रीय गीता महोत्सव के मुख्य कार्यक्रमों का उद्घाटन करेंगे",
+      "additional_facts": [
+        "The International Gita Mahotsav is organized annually in Kurukshetra, the sacred land where the Bhagavad Gita was expounded during the Mahabharata war.",
+        "Mauritius has a significant diaspora population of Indian origin, making cultural and religious exchanges central to bilateral diplomatic relations."
+      ],
+      "additional_facts_hi": [
+        "अंतर्राष्ट्रीय गीता महोत्सव प्रतिवर्ष कुरुक्षेत्र में आयोजित किया जाता है, जो वह पवित्र भूमि है जहाँ महाभारत युद्ध के दौरान भगवद्गीता का उपदेश दिया गया था।",
+        "मॉरीशस में भारतीय मूल की एक महत्वपूर्ण प्रवासी आबादी है, जो सांस्कृतिक और धार्मिक आदान-प्रदान को द्विपक्षीय राजनयिक संबंधों के केंद्र में रखती है।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://prharyana.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "prharyana.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "prharyana.gov.in",
+          "label": "www.prharyana.gov.in",
+          "url": "https://prharyana.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://indiacode.gov.in"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "category": "Health & Infrastructure",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Haryana Plans Cath Labs in All Government Medical Colleges",
+      "title_hi": "हरियाणा ने सभी सरकारी मेडिकल कॉलेजों में कैथ लैब की योजना बनाई",
+      "details": "• Key Event / Context: The Haryana government has unveiled a major healthcare expansion plan to upgrade cardiology and emergency cardiac care infrastructure.\n• Major Highlights & Figures: The state health department plans to establish state-of-the-art Catheterization Laboratories (Cath Labs) across all government medical colleges.\n• Significance / Impact: Ensures affordable, advanced cardiac interventions and critical life-saving procedures for rural and urban populations within public healthcare institutions.\n• Exam Point: Public health infrastructure policies, medical education expansion, and healthcare missions are crucial for state exams.\n• Additional Facts:\n➤ Cardiovascular diseases represent a major non-communicable disease (NCD) challenge in India, requiring accessible advanced medical interventions.\n➤ The National Health Mission (NHM) and Ayushman Bharat scheme work towards strengthening public health delivery and reducing out-of-pocket expenditure.\n• Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.haryana.gov.in",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: हरियाणा सरकार ने कार्डियोलॉजी और आपातकालीन कार्डियक केयर बुनियादी ढांचे को अपग्रेड करने के लिए एक बड़ी स्वास्थ्य सेवा विस्तार योजना का अनावरण किया है।\n• प्रमुख तथ्य व आँकड़े: राज्य स्वास्थ्य विभाग ने सभी सरकारी मेडिकल कॉलेजों में अत्याधुनिक कैथेटरIZATION लेबोरेटरीज (कैथ लैब) स्थापित करने की योजना बनाई है।\n• महत्व व प्रभाव: यह सार्वजनिक स्वास्थ्य संस्थानों के भीतर ग्रामीण और शहरी आबादी के लिए किफायती, उन्नत कार्डियक हस्तक्षेप और महत्वपूर्ण जीवन रक्षक प्रक्रियाओं को सुनिश्चित करता है।\n• परीक्षा बिंदु: सार्वजनिक स्वास्थ्य बुनियादी ढांचा नीतियां, चिकित्सा शिक्षा विस्तार और स्वास्थ्य सेवा मिशन राज्य परीक्षाओं के लिए महत्वपूर्ण हैं।\n• अतिरिक्त तथ्य:\n➤ हृदय रोग भारत में एक प्रमुख गैर-संचारी रोग (NCD) चुनौती का प्रतिनिधित्व करते हैं, जिसके लिए सुलभ उन्नत चिकित्सा हस्तक्षेपों की आवश्यकता होती है।\n➤ राष्ट्रीय स्वास्थ्य मिशन (NHM) और आयुष्मान भारत योजना सार्वजनिक स्वास्थ्य वितरण को मजबूत करने और जेब से होने वाले खर्च को कम करने की दिशा में काम करती हैं।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.haryana.gov.in",
+      "lang_hi": "हरियाणा ने सभी सरकारी मेडिकल कॉलेजों में कैथ लैब की योजना बनाई",
+      "additional_facts": [
+        "Cardiovascular diseases represent a major non-communicable disease (NCD) challenge in India, requiring accessible advanced medical interventions.",
+        "The National Health Mission (NHM) and Ayushman Bharat scheme work towards strengthening public health delivery and reducing out-of-pocket expenditure."
+      ],
+      "additional_facts_hi": [
+        "हृदय रोग भारत में एक प्रमुख गैर-संचारी रोग (NCD) चुनौती का प्रतिनिधित्व करते हैं, जिसके लिए सुलभ उन्नत चिकित्सा हस्तक्षेपों की आवश्यकता होती है।",
+        "राष्ट्रीय स्वास्थ्य मिशन (NHM) और आयुष्मान भारत योजना सार्वजनिक स्वास्थ्य वितरण को मजबूत करने और जेब से होने वाले खर्च को कम करने की दिशा में काम करती हैं।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/",
+        "https://www.haryana.gov.in"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "drdo.gov.in",
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.haryana.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.haryana.gov.in"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "category": "Heritage & Administration",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Historic Chandimandir Police Station Building Renovated",
+      "title_hi": "ऐतिहासिक चंडीमंदिर पुलिस स्टेशन की इमारत का जीर्णोद्धार किया गया",
+      "details": "• Key Event / Context: Heritage conservation efforts in Haryana have led to the successful restoration of a colonial-era law enforcement facility.\n• Major Highlights & Figures: The 150-year-old historic building of the erstwhile Chandimandir police station has been meticulously renovated while strictly preserving its architectural heritage.\n• Significance / Impact: Bridges administrative history with modern preservation, serving as a model for maintaining colonial and pre-independence administrative landmarks.\n• Exam Point: Architectural heritage sites, historical police administration, and conservation projects in Haryana are important for local GK.\n• Additional Facts:\n➤ Chandimandir is historically significant, housing ancient temples and colonial administrative structures near the foothills of the Shivalik range.\n➤ The Ancient Monuments and Archaeological Sites and Remains (AMASR) Act governs the preservation and restoration of historic landmarks in India.\n• Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.haryana.gov.in",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: हरियाणा में विरासत संरक्षण के प्रयासों से औपनिवेशिक काल की कानून प्रवर्तन सुविधा की सफल बहाली हुई है।\n• प्रमुख तथ्य व आँकड़े: पूर्व चंडीमंदिर पुलिस स्टेशन की 150 साल पुरानी ऐतिहासिक इमारत का इसकी वास्तुशिल्प विरासत को सख्ती से संरक्षित करते हुए सावधानीपूर्वक जीर्णोद्धार किया गया है।\n• महत्व व प्रभाव: यह प्रशासनिक इतिहास को आधुनिक संरक्षण के साथ जोड़ता है, और औपनिवेशिक तथा स्वतंत्रता पूर्व प्रशासनिक स्थलों को बनाए रखने के लिए एक मॉडल के रूप में कार्य करता है।\n• परीक्षा बिंदु: हरियाणा में वास्तुकला विरासत स्थल, ऐतिहासिक पुलिस प्रशासन और संरक्षण परियोजनाएं स्थानीय सामान्य ज्ञान के लिए महत्वपूर्ण हैं।\n• अतिरिक्त तथ्य:\n➤ चंडीमंदिर ऐतिहासिक रूप से महत्वपूर्ण है, जिसमें शिवालिक श्रेणी की तलहटी के पास प्राचीन मंदिर और औपनिवेशिक प्रशासनिक संरचनाएं हैं।\n➤ प्राचीन स्मारक और पुरातात्विक स्थल और अवशेष (AMASR) अधिनियम भारत में ऐतिहासिक स्थलों के संरक्षण और पुनर्स्थापना को नियंत्रित करता है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.haryana.gov.in",
+      "lang_hi": "ऐतिहासिक चंडीमंदिर पुलिस स्टेशन की इमारत का जीर्णोद्धार किया गया",
+      "additional_facts": [
+        "Chandimandir is historically significant, housing ancient temples and colonial administrative structures near the foothills of the Shivalik range.",
+        "The Ancient Monuments and Archaeological Sites and Remains (AMASR) Act governs the preservation and restoration of historic landmarks in India."
+      ],
+      "additional_facts_hi": [
+        "चंडीमंदिर ऐतिहासिक रूप से महत्वपूर्ण है, जिसमें शिवालिक श्रेणी की तलहटी के पास प्राचीन मंदिर और औपनिवेशिक प्रशासनिक संरचनाएं हैं।",
+        "प्राचीन स्मारक और पुरातात्विक स्थल और अवशेष (AMASR) अधिनियम भारत में ऐतिहासिक स्थलों के संरक्षण और पुनर्स्थापना को नियंत्रित करता है।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/",
+        "https://www.haryana.gov.in"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "drdo.gov.in",
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.haryana.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.haryana.gov.in"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Science & Technology",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Niti Aayog Proposes National Fusion Mission with 150MW Demonstration Unit",
+      "title_hi": "नीति आयोग ने 150MW प्रदर्शन इकाई के साथ राष्ट्रीय संलयन मिशन का प्रस्ताव रखा",
+      "details": "• Key Event / Context: To secure future clean energy independence, Niti Aayog has formulated a comprehensive framework for advancing nuclear fusion technology in India.\n• Major Highlights & Figures: The proposal outlines a dedicated fusion mission aiming to construct a 150MW demonstration unit utilizing blended public-private funding models.\n• Significance / Impact: Positions India at the forefront of futuristic clean energy sources, reducing long-term dependence on fossil fuels and traditional nuclear fission.\n• Exam Point: Nuclear energy policy, clean tech initiatives, and Niti Aayog policy recommendations are staple questions for UPSC and civil service exams.\n• Additional Facts:\n➤ Nuclear fusion replicates the energy-generating process of the sun, utilizing isotopes like deuterium and tritium to produce virtually limitless clean energy.\n➤ International Thermonuclear Experimental Reactor (ITER) is a massive international nuclear fusion research and engineering project based in France, of which India is a partner.\n• Official Website: https://www.education.gov.in/, https://www.niti.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: भविष्य की स्वच्छ ऊर्जा स्वतंत्रता को सुरक्षित करने के लिए, नीति आयोग ने भारत में परमाणु संलयन तकनीक को आगे बढ़ाने के लिए एक व्यापक ढांचा तैयार किया है।\n• प्रमुख तथ्य व आँकड़े: इस प्रस्ताव में मिश्रित सार्वजनिक-निजी वित्त पोषण मॉडल का उपयोग करके 150 मेगावाट की प्रदर्शन इकाई के निर्माण का लक्ष्य रखने वाले एक समर्पित संलयन मिशन की रूपरेखा तैयार की गई है।\n• महत्व व प्रभाव: यह भारत को भविष्य के स्वच्छ ऊर्जा स्रोतों में सबसे आगे रखता है, जिससे जीवाश्म ईंधन और पारंपरिक परमाणु विखंडन पर दीर्घकालिक निर्भरता कम होती है।\n• परीक्षा बिंदु: परमाणु ऊर्जा नीति, स्वच्छ तकनीक पहल और नीति आयोग की नीतिगत सिफारिशें यूपीएससी और सिविल सेवा परीक्षाओं के लिए मुख्य प्रश्न हैं।\n• अतिरिक्त तथ्य:\n➤ परमाणु संलयन सूर्य की ऊर्जा-उत्पादक प्रक्रिया की नकल करता है, जो वस्तुतः असीमित स्वच्छ ऊर्जा का उत्पादन करने के लिए ड्यूटेरियम और ट्रिटियम जैसे समस्थानिकों का उपयोग करता है।\n➤ इंटरनेशनल थर्मोन्यूक्लियर एक्सपेरिमेंटल रिएक्टर (ITER) फ्रांस में स्थित एक विशाल अंतरराष्ट्रीय परमाणु संलयन अनुसंधान और इंजीनियरिंग परियोजना है, जिसमें भारत एक भागीदार है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.niti.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "नीति आयोग ने 150MW प्रदर्शन इकाई के साथ राष्ट्रीय संलयन मिशन का प्रस्ताव रखा",
+      "additional_facts": [
+        "Nuclear fusion replicates the energy-generating process of the sun, utilizing isotopes like deuterium and tritium to produce virtually limitless clean energy.",
+        "International Thermonuclear Experimental Reactor (ITER) is a massive international nuclear fusion research and engineering project based in France, of which India is a partner."
+      ],
+      "additional_facts_hi": [
+        "परमाणु संलयन सूर्य की ऊर्जा-उत्पादक प्रक्रिया की नकल करता है, जो वस्तुतः असीमित स्वच्छ ऊर्जा का उत्पादन करने के लिए ड्यूटेरियम और ट्रिटियम जैसे समस्थानिकों का उपयोग करता है।",
+        "इंटरनेशनल थर्मोन्यूक्लियर एक्सपेरिमेंटल रिएक्टर (ITER) फ्रांस में स्थित एक विशाल अंतरराष्ट्रीय परमाणु संलयन अनुसंधान और इंजीनियरिंग परियोजना है, जिसमें भारत एक भागीदार है।"
+      ],
+      "official_source_url": "https://www.education.gov.in/",
+      "official_source_domain": "education.gov.in",
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://www.niti.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "education.gov.in",
+        "niti.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "niti.gov.in",
+          "label": "www.niti.gov.in",
+          "url": "https://www.niti.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": false,
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://www.niti.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.niti.gov.in/, https://indiacode.gov.in"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Science & Technology",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Artificial Intelligence Discovers Six New Metal Alloys in Weeks",
+      "title_hi": "कृत्रिम बुद्धिमत्ता ने हफ्तों में छह नए धातु मिश्र धातु की खोज की",
+      "details": "• Key Event / Context: Breakthrough applications of artificial intelligence in material science have accelerated the discovery of novel high-performance metallic compositions.\n• Major Highlights & Figures: AI algorithms discovered six new metal alloys in just weeks, with one specific alloy exhibiting 85% less oxidation mass gain at 1,000°C compared to standard benchmarks.\n• Significance / Impact: Dramatically reduces the R&D timeline for advanced aerospace, defense, and industrial materials operating under extreme thermal stress.\n• Exam Point: Applications of Artificial Intelligence in material science, aerospace engineering metallurgy, and emerging tech are vital for current affairs.\n• Additional Facts:\n➤ Material science utilizes machine learning models to predict crystal structures and phase stability, bypassing lengthy trial-and-error laboratory experiments.\n➤ High-entropy alloys are a novel class of metallic materials designed by mixing equal or near-equal quantities of multiple elements to achieve superior thermal and mechanical properties.\n• Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: सामग्री विज्ञान में कृत्रिम बुद्धिमत्ता के अभूतपूर्व अनुप्रयोगों ने नवीन उच्च-प्रदर्शन धातु संरचनाओं की खोज को तेज कर दिया है।\n• प्रमुख तथ्य व आँकड़े: एआई एल्गोरिदम ने मात्र हफ्तों में छह नए धातु मिश्र धातुओं की खोज की, जिसमें एक विशिष्ट मिश्र धातु ने मानक बेंचमार्क की तुलना में 1,000 डिग्री सेल्सियस पर 85% कम ऑक्सीकरण द्रव्यमान लाभ प्रदर्शित किया।\n• महत्व व प्रभाव: अत्यधिक थर्मल तनाव के तहत काम करने वाली उन्नत एयरोस्पेस, रक्षा और औद्योगिक सामग्रियों के लिए अनुसंधान एवं विकास समय सीमा को नाटकीय रूप से कम करता है।\n• परीक्षा बिंदु: सामग्री विज्ञान, एयरोस्पेस इंजीनियरिंग धातु विज्ञान में आर्टिफिशियल इंटेलिजेंस के अनुप्रयोग और उभरती तकनीकें करंट अफेयर्स के लिए महत्वपूर्ण हैं।\n• अतिरिक्त तथ्य:\n➤ सामग्री विज्ञान क्रिस्टल संरचनाओं और चरण स्थिरता की भविष्यवाणी करने के लिए मशीन लर्निंग मॉडल का उपयोग करता है, जिससे लंबी परीक्षण-और-त्रुटि प्रयोगशाला प्रयोगों से बचा जा सकता है।\n➤ उच्च-एंट्रॉपी मिश्र धातुएं बेहतर थर्मल और यांत्रिक गुण प्राप्त करने के लिए कई तत्वों की समान या लगभग समान मात्रा को मिलाकर डिज़ाइन की गई धातु सामग्री का एक नया वर्ग हैं।\n• आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
+      "lang_hi": "कृत्रिम बुद्धिमत्ता ने हफ्तों में छह नए धातु मिश्र धातु की खोज की",
+      "additional_facts": [
+        "Material science utilizes machine learning models to predict crystal structures and phase stability, bypassing lengthy trial-and-error laboratory experiments.",
+        "High-entropy alloys are a novel class of metallic materials designed by mixing equal or near-equal quantities of multiple elements to achieve superior thermal and mechanical properties."
+      ],
+      "additional_facts_hi": [
+        "सामग्री विज्ञान क्रिस्टल संरचनाओं और चरण स्थिरता की भविष्यवाणी करने के लिए मशीन लर्निंग मॉडल का उपयोग करता है, जिससे लंबी परीक्षण-और-त्रुटि प्रयोगशाला प्रयोगों से बचा जा सकता है।",
+        "उच्च-एंट्रॉपी मिश्र धातुएं बेहतर थर्मल और यांत्रिक गुण प्राप्त करने के लिए कई तत्वों की समान या लगभग समान मात्रा को मिलाकर डिज़ाइन की गई धातु सामग्री का एक नया वर्ग हैं।"
+      ],
+      "official_source_url": "https://dbtindia.gov.in/",
+      "official_source_domain": "dbtindia.gov.in",
+      "official_source_urls": [
+        "https://dbtindia.gov.in/",
+        "https://www.meity.gov.in/",
+        "https://www.dst.gov.in/"
+      ],
+      "official_source_domains": [
+        "dbtindia.gov.in",
+        "meity.gov.in",
+        "dst.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "dbtindia.gov.in",
+          "label": "www.dbtindia.gov.in",
+          "url": "https://dbtindia.gov.in/"
+        },
+        {
+          "domain": "meity.gov.in",
+          "label": "www.meity.gov.in",
+          "url": "https://www.meity.gov.in/"
+        },
+        {
+          "domain": "dst.gov.in",
+          "label": "www.dst.gov.in",
+          "url": "https://www.dst.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": false,
+      "official_source_label": "Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Banking System Liquidity Slips into Deficit Due to Tax Outflows",
+      "title_hi": "कर बहिर्वाह के कारण बैंकिंग प्रणाली की नकदी घाटे में फिसली",
+      "details": "• Key Event / Context: India's banking sector experienced a sudden tightening of cash availability driven by heavy corporate and advance tax payments.\n• Major Highlights & Figures: Banking system liquidity slipped into a deficit of approximately ₹42,000 crore following massive seasonal tax outflows.\n• Significance / Impact: Impacts short-term interbank borrowing rates (like Call Money rates) and prompts potential liquidity injection operations by the Reserve Bank of India (RBI).\n• Exam Point: RBI liquidity management tools, LAF (Liquidity Adjustment Facility), Repo/Reverse Repo rates, and banking system dynamics are core economics syllabus items.\n• Additional Facts:\n➤ The Liquidity Adjustment Facility (LAF) is the RBI's primary monetary policy tool for controlling liquidity through repo and reverse repo operations.\n➤ Excessive government spending or seasonal tax outflows can cause sudden cash crunches in the banking sector, leading to spikes in overnight borrowing rates.\n• Official Website: https://www.indiabudget.gov.in/, https://mof.gov.in/, https://www.rbi.org.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: भारी कॉर्पोरेट और अग्रिम कर भुगतान के कारण भारत के बैंकिंग क्षेत्र में नकदी उपलब्धता में अचानक कसाव आया।\n• प्रमुख तथ्य व आँकड़े: भारी मौसमी कर बहिर्वाह के बाद बैंकिंग प्रणाली की नकदी लगभग 42,000 करोड़ रुपये के घाटे में फिसल गई।\n• महत्व व प्रभाव: यह अल्पकालिक अंतरबैंक उधार दरों (जैसे कॉल मनी दरें) को प्रभावित करता है और भारतीय रिजर्व बैंक (RBI) द्वारा संभावित नकदी इंजेक्शन संचालन को प्रेरित करता है।\n• परीक्षा बिंदु: आरबीआई तरलता प्रबंधन उपकरण, एलएएफ (तरलता समायोजन सुविधा), रेपो/रिवर्स रेपो दरें और बैंकिंग प्रणाली की गतिशीलता मुख्य अर्थशास्त्र पाठ्यक्रम की वस्तुएं हैं।\n• अतिरिक्त तथ्य:\n➤ तरलता समायोजन सुविधा (LAF) रेपो और रिवर्स रेपो संचालन के माध्यम से तरलता को नियंत्रित करने के लिए आरबीआई का प्राथमिक मौद्रिक नीति उपकरण है।\n➤ अत्यधिक सरकारी खर्च या मौसमी कर बहिर्वाह बैंकिंग क्षेत्र में अचानक नकदी संकट का कारण बन सकता है, जिससे रातोंरात उधार दरों में उछाल आ सकता है।\n• आधिकारिक वेबसाइट: https://www.indiabudget.gov.in/, https://mof.gov.in/, https://www.rbi.org.in/",
+      "lang_hi": "कर बहिर्वाह के कारण बैंकिंग प्रणाली की नकदी घाटे में फिसली",
+      "additional_facts": [
+        "The Liquidity Adjustment Facility (LAF) is the RBI's primary monetary policy tool for controlling liquidity through repo and reverse repo operations.",
+        "Excessive government spending or seasonal tax outflows can cause sudden cash crunches in the banking sector, leading to spikes in overnight borrowing rates."
+      ],
+      "additional_facts_hi": [
+        "तरलता समायोजन सुविधा (LAF) रेपो और रिवर्स रेपो संचालन के माध्यम से तरलता को नियंत्रित करने के लिए आरबीआई का प्राथमिक मौद्रिक नीति उपकरण है।",
+        "अत्यधिक सरकारी खर्च या मौसमी कर बहिर्वाह बैंकिंग क्षेत्र में अचानक नकदी संकट का कारण बन सकता है, जिससे रातोंरात उधार दरों में उछाल आ सकता है।"
+      ],
+      "official_source_url": "https://www.indiabudget.gov.in/",
+      "official_source_domain": "indiabudget.gov.in",
+      "official_source_urls": [
+        "https://www.indiabudget.gov.in/",
+        "https://mof.gov.in/",
+        "https://www.rbi.org.in/"
+      ],
+      "official_source_domains": [
+        "indiabudget.gov.in",
+        "mof.gov.in",
+        "rbi.org.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "indiabudget.gov.in",
+          "label": "www.indiabudget.gov.in",
+          "url": "https://www.indiabudget.gov.in/"
+        },
+        {
+          "domain": "mof.gov.in",
+          "label": "www.mof.gov.in",
+          "url": "https://mof.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": false,
+      "official_source_label": "Official Website: https://www.indiabudget.gov.in/, https://mof.gov.in/, https://www.rbi.org.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.indiabudget.gov.in/, https://mof.gov.in/, https://www.rbi.org.in/"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Economy & Industry",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Starlink Eyes India Manufacturing for Satellite Internet Terminals",
+      "title_hi": "स्टारलिंक की उपग्रह इंटरनेट टर्मिनलों के लिए भारत में विनिर्माण पर नजर",
+      "details": "• Key Event / Context: Global satellite internet provider Starlink is exploring localized manufacturing hubs to tap into India's expanding digital connectivity ecosystem.\n• Major Highlights & Figures: The company is evaluating production facilities within India for satellite internet user terminals to meet domestic demand and export requirements.\n• Significance / Impact: Aligns with the 'Make in India' initiative, boosting high-tech manufacturing, localized supply chains, and broadband accessibility in remote areas.\n• Exam Point: Satellite communication, Department of Telecommunications (DoT) licensing, and Make in India high-tech manufacturing policies are important for UPSC/SSC.\n• Additional Facts:\n➤ Low Earth Orbit (LEO) satellite constellations provide high-speed, low-latency broadband connectivity to remote and geographically challenging terrains.\n➤ The Indian Space Policy outlines guidelines for private sector participation in commercial space activities, including satellite communications and manufacturing.\n• Official Website: https://www.isro.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: वैश्विक उपग्रह इंटरनेट प्रदाता स्टारलिंक भारत के बढ़ते डिजिटल कनेक्टिविटी पारिस्थितिकी तंत्र का लाभ उठाने के लिए स्थानीय विनिर्माण केंद्रों की खोज कर रहा है।\n• प्रमुख तथ्य व आँकड़े: कंपनी घरेलू मांग और निर्यात आवश्यकताओं को पूरा करने के लिए उपग्रह इंटरनेट उपयोगकर्ता टर्मिनलों के लिए भारत के भीतर उत्पादन सुविधाओं का मूल्यांकन कर रही है।\n• महत्व व प्रभाव: यह 'मेक इन इंडिया' पहल के साथ संरेखित है, जो उच्च तकनीक विनिर्माण, स्थानीय आपूर्ति श्रृंखला और दूरदराज के क्षेत्रों में ब्रॉडबैंड पहुंच को बढ़ावा देता है।\n• परीक्षा बिंदु: उपग्रह संचार, दूरसंचार विभाग (DoT) लाइसेंसिंग और मेक इन इंडिया हाई-तकनीक विनिर्माण नीतियां UPSC/SSC के लिए महत्वपूर्ण हैं।\n• अतिरिक्त तथ्य:\n➤ लो अर्थ ऑर्बिट (LEO) उपग्रह तारामंडल दूरदराज और भौगोलिक रूप से चुनौतीपूर्ण इलाकों को हाई-स्पीड, कम-विलंबता वाली ब्रॉडबैंड कनेक्टिविटी प्रदान करते हैं।\n➤ भारतीय अंतरिक्ष नीति उपग्रह संचार और विनिर्माण सहित व्यावसायिक अंतरिक्ष गतिविधियों में निजी क्षेत्र की भागीदारी के लिए दिशानिर्देशों की रूपरेखा तैयार करती है।\n• आधिकारिक वेबसाइट: https://www.isro.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
+      "lang_hi": "स्टारलिंक की उपग्रह इंटरनेट टर्मिनलों के लिए भारत में विनिर्माण पर नजर",
+      "additional_facts": [
+        "Low Earth Orbit (LEO) satellite constellations provide high-speed, low-latency broadband connectivity to remote and geographically challenging terrains.",
+        "The Indian Space Policy outlines guidelines for private sector participation in commercial space activities, including satellite communications and manufacturing."
+      ],
+      "additional_facts_hi": [
+        "लो अर्थ ऑर्बिट (LEO) उपग्रह तारामंडल दूरदराज और भौगोलिक रूप से चुनौतीपूर्ण इलाकों को हाई-स्पीड, कम-विलंबता वाली ब्रॉडबैंड कनेक्टिविटी प्रदान करते हैं।",
+        "भारतीय अंतरिक्ष नीति उपग्रह संचार और विनिर्माण सहित व्यावसायिक अंतरिक्ष गतिविधियों में निजी क्षेत्र की भागीदारी के लिए दिशानिर्देशों की रूपरेखा तैयार करती है।"
+      ],
+      "official_source_url": "https://www.isro.gov.in/",
+      "official_source_domain": "isro.gov.in",
+      "official_source_urls": [
+        "https://www.isro.gov.in/",
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/"
+      ],
+      "official_source_domains": [
+        "isro.gov.in",
+        "mod.gov.in",
+        "drdo.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "isro.gov.in",
+          "label": "www.isro.gov.in",
+          "url": "https://www.isro.gov.in/"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://www.isro.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.isro.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "International Relations & Trade",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "India and EU Advance Cooperation on Agrifood Policy and Ocean Fisheries",
+      "title_hi": "भारत और यूरोपीय संघ ने कृषि खाद्य नीति और महासागर मत्स्य पालन पर सहयोग आगे बढ़ाया",
+      "details": "• Key Event / Context: Bilateral talks between India and the European Union focused on strengthening sustainable trade, agricultural standards, and maritime cooperation.\n• Major Highlights & Figures: Both sides advanced cooperation on agrifood policies, ocean and fisheries management, alongside recognizing the formal inclusion of Indian ship recycling facilities.\n• Significance / Impact: Enhances regulatory compliance of Indian maritime industries with global environmental standards and opens wider European markets for Indian agrifood exports.\n• Exam Point: India-EU bilateral relations, international maritime conventions (like Hong Kong Convention for ship recycling), and WTO agricultural norms are vital for civil services.\n• Additional Facts:\n➤ The Hong Kong International Convention for the Safe and Environmentally Sound Recycling of Ships sets global standards for shipbreaking and recycling facilities.\n➤ Sanitary and Phytosanitary (SPS) measures under the World Trade Organization ensure food safety and animal/plant health standards in international trade.\n• Official Website: https://moef.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: भारत और यूरोपीय संघ के बीच द्विपक्षीय वार्ताओं का केंद्र टिकाऊ व्यापार, कृषि मानकों और समुद्री सहयोग को मजबूत करना था।\n• प्रमुख तथ्य व आँकड़े: दोनों पक्षों ने भारतीय जहाज पुनर्चक्रण सुविधाओं के औपचारिक समावेश को स्वीकार करने के साथ-साथ कृषि खाद्य नीतियों, महासागर और मत्स्य पालन प्रबंधन पर सहयोग को आगे बढ़ाया।\n• महत्व व प्रभाव: यह वैश्विक पर्यावरणीय मानकों के साथ भारतीय समुद्री उद्योगों के विनियामक अनुपालन को बढ़ाता है और भारतीय कृषि खाद्य निर्यात के लिए व्यापक यूरोपीय बाजारों को खोलता है।\n• परीक्षा बिंदु: भारत-ईयू द्विपक्षीय संबंध, अंतरराष्ट्रीय समुद्री सम्मेलन (जैसे जहाज पुनर्चक्रण के लिए हांगकांग सम्मेलन) और डब्ल्यूटीओ कृषि मानक सिविल सेवा के लिए महत्वपूर्ण हैं।\n• अतिरिक्त तथ्य:\n➤ जहाजों के सुरक्षित और पर्यावरण के अनुकूल पुनर्चक्रण के लिए हांगकांग अंतरराष्ट्रीय सम्मेलन जहाज तोड़ने और पुनर्चक्रण सुविधाओं के लिए वैश्विक मानक निर्धारित करता है।\n➤ विश्व व्यापार संगठन के तहत स्वच्छता और पादप स्वच्छता (SPS) उपाय अंतर्राष्ट्रीय व्यापार में खाद्य सुरक्षा और पशु/पौधे के स्वास्थ्य मानकों को सुनिश्चित करते हैं।\n• आधिकारिक वेबसाइट: https://moef.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "lang_hi": "भारत और यूरोपीय संघ ने कृषि खाद्य नीति और महासागर मत्स्य पालन पर सहयोग आगे बढ़ाया",
+      "additional_facts": [
+        "The Hong Kong International Convention for the Safe and Environmentally Sound Recycling of Ships sets global standards for shipbreaking and recycling facilities.",
+        "Sanitary and Phytosanitary (SPS) measures under the World Trade Organization ensure food safety and animal/plant health standards in international trade."
+      ],
+      "additional_facts_hi": [
+        "जहाजों के सुरक्षित और पर्यावरण के अनुकूल पुनर्चक्रण के लिए हांगकांग अंतरराष्ट्रीय सम्मेलन जहाज तोड़ने और पुनर्चक्रण सुविधाओं के लिए वैश्विक मानक निर्धारित करता है।",
+        "विश्व व्यापार संगठन के तहत स्वच्छता और पादप स्वच्छता (SPS) उपाय अंतर्राष्ट्रीय व्यापार में खाद्य सुरक्षा और पशु/पौधे के स्वास्थ्य मानकों को सुनिश्चित करते हैं।"
+      ],
+      "official_source_url": "https://moef.gov.in/",
+      "official_source_domain": "moef.gov.in",
+      "official_source_urls": [
+        "https://moef.gov.in/",
+        "https://agriwelfare.gov.in/",
+        "https://icar.org.in/"
+      ],
+      "official_source_domains": [
+        "moef.gov.in",
+        "agriwelfare.gov.in",
+        "icar.org.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        },
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        },
+        {
+          "domain": "icar.org.in",
+          "label": "www.icar.org.in",
+          "url": "https://icar.org.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://moef.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/"
+    },
     {
       "date": "16 Dec 2026",
       "region": "Haryana",
@@ -7330,6 +8086,218 @@
   ],
   "long_form_items": [
     {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Science & Technology",
+      "source_badge": "LONG_FORM",
+      "is_long_form": true,
+      "title": "Niti Aayog Proposes National Fusion Mission for 150MW Demonstration Unit",
+      "title_hi": "नीति आयोग ने 150 मेगावाट प्रदर्शन इकाई के लिए राष्ट्रीय संलयन मिशन का प्रस्ताव रखा",
+      "details": "• Background & Context: Niti Aayog has proposed a comprehensive National Fusion Mission aimed at advancing nuclear fusion technology in India, seeking to establish a 150MW demonstration unit through innovative blended funding mechanisms combining public and private capital.\n• Key Provisions, Figures & Breakdown by Aspect: The proposed mission focuses on building a 150MW magnetic confinement fusion demonstration reactor, fostering indigenous research in plasma physics, tritium breeding blankets, and advanced superconducting magnets to secure clean, limitless baseload energy for the future.\n• Institutional, Policy, Legal & Constitutional Linkages: The initiative aligns with India's long-term net-zero commitments under the Paris Agreement, operating in synergy with the Department of Atomic Energy (DAE), the Bhabha Atomic Research Centre (BARC), and international mega-science projects like ITER (International Thermonuclear Experimental Reactor).\n• Regional, Economic & Sectoral Impact: This mission is expected to catalyze high-tech manufacturing, advanced materials engineering, and public-private partnerships (PPPs) in the deep-tech sector, reducing India's reliance on imported fossil fuels and traditional fission fuels over the coming decades.\n• Additional Points (Static & Comparative Facts): Unlike nuclear fission which splits heavy atoms like uranium and generates radioactive waste with long half-lives, nuclear fusion mimics the sun's energy generation by fusing light hydrogen isotopes (deuterium and tritium), producing minimal radioactive waste and zero risk of core meltdown.\n• Exam Perspective (Why Important for Prelims, Mains, HCS, HSSC & SSC): Highly critical for UPSC Mains General Studies Paper-III (Science & Technology - developments and applications) and Prelims questions regarding clean energy sources, nuclear physics fundamentals, and strategic technology missions.\n• Official Website: https://www.niti.gov.in/, https://dae.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
+      "details_hi": "• पृष्ठभूमि एवं संदर्भ: नीति आयोग ने भारत में परमाणु संलयन (nuclear fusion) तकनीक को आगे बढ़ाने के उद्देश्य से एक व्यापक 'राष्ट्रीय संलयन मिशन' का प्रस्ताव रखा है, जिसके तहत सार्वजनिक और निजी पूंजी को मिलाकर मिश्रित वित्त पोषण के माध्यम से 150 मेगावाट की प्रदर्शन इकाई स्थापित करने का लक्ष्य है।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: इस प्रस्तावित मिशन का मुख्य फोकस 150MW के चुंबकीय परितोरण (magnetic confinement) संलयन प्रदर्शन रिएक्टर का निर्माण करना है, ताकि भविष्य के लिए स्वच्छ और असीमित आधार-भार ऊर्जा (baseload energy) सुनिश्चित की जा सके।\n• संस्थागत, नीतिगत, कानूनी एवं संवैधानिक आयाम: यह पहल पेरिस समझौते के तहत भारत की दीर्घकालिक नेट-जीरो प्रतिबद्धताओं के अनुरूप है, जो परमाणु ऊर्जा विभाग (DAE), भाभा परमाणु अनुसंधान केंद्र (BARC) और ITER जैसी अंतर्राष्ट्रीय मेगा-साइंस परियोजनाओं के साथ समन्वय में काम करेगी।\n• क्षेत्रीय, आर्थिक एवं क्षेत्रवार प्रभाव: इस मिशन से डीप-टेक क्षेत्र में उच्च-तकनीक विनिर्माण, उन्नत सामग्री इंजीनियरिंग और सार्वजनिक-निजी भागीदारी (PPP) को बढ़ावा मिलने की उम्मीद है, जिससे आने वाले दशकों में जीवाश्म ईंधन पर भारत की निर्भरता कम होगी।\n• अतिरिक्त बिंदु (स्टैटिक एवं तुलनात्मक तथ्य): परमाणु विखंडन के विपरीत, जो यूरेनियम जैसे भारी परमाणुओं को विभाजित करता है और खतरनाक कचरा उत्पन्न करता है, परमाणु संलयन हल्के हाइड्रोजन समस्थानिकों (ड्यूटेरियम और ट्रिटियम) को मिलाकर सूर्य की तरह ऊर्जा पैदा करता है।\n• परीक्षा दृष्टिकोण (प्रारंभिक, मुख्य, HCS, HSSC व SSC परीक्षाओं हेतु महत्व): यूपीएससी मुख्य परीक्षा सामान्य अध्ययन पेपर-III (विज्ञान एवं प्रौद्योगिकी) और प्रारंभिक परीक्षा में स्वच्छ ऊर्जा स्रोतों से संबंधित प्रश्नों के लिए अत्यंत महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://www.niti.gov.in/, https://dae.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
+      "lang_hi": "नीति आयोग ने 150 मेगावाट प्रदर्शन इकाई के लिए राष्ट्रीय संलयन मिशन का प्रस्ताव रखा",
+      "official_source_url": "https://www.niti.gov.in/",
+      "official_source_domain": "niti.gov.in",
+      "official_source_urls": [
+        "https://www.niti.gov.in/",
+        "https://dae.gov.in/",
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/"
+      ],
+      "official_source_domains": [
+        "niti.gov.in",
+        "dae.gov.in",
+        "mod.gov.in",
+        "drdo.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "niti.gov.in",
+          "label": "www.niti.gov.in",
+          "url": "https://www.niti.gov.in/"
+        },
+        {
+          "domain": "dae.gov.in",
+          "label": "www.dae.gov.in",
+          "url": "https://dae.gov.in/"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "requires_official_source": false,
+      "official_source_label": "Official Website: https://www.niti.gov.in/, https://dae.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.niti.gov.in/, https://dae.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "category": "Agriculture & Rural Development",
+      "source_badge": "LONG_FORM",
+      "is_long_form": true,
+      "title": "Haryana Government Announces Rs 5,001 Per Acre Bonus for Sugarcane Farmers",
+      "title_hi": "हरियाणा सरकार ने गन्ना किसानों के लिए 5,001 रुपये प्रति एकड़ बोनस की घोषणा की",
+      "details": "• Background & Context: In a major welfare push ahead of the crushing season, the Haryana government has officially announced a financial incentive of Rs 5,001 per acre for sugarcane cultivators across the state to boost agrarian incomes and incentivize sustainable cane farming.\n• Key Provisions, Figures & Breakdown by Aspect: The bonus scheme directly targets registered sugarcane farmers, providing a direct financial transfer of Rs 5,001 per acre to offset rising input costs such as fertilizers, irrigation, and labor wages, thereby bolstering the rural economy.\n• Institutional, Policy, Legal & Constitutional Linkages: The initiative operates under the administrative framework of the Haryana Agriculture and Farmers Welfare Department, supplementing the Central Government's Fair and Remunerative Price (FRP) and the State Advised Price (SAP) mechanisms.\n• Regional, Economic & Sectoral Impact: This financial buffer will provide substantial relief to farmers in key sugarcane-belt districts such as Yamunanagar, Kurukshetra, Ambala, and Karnal, ensuring better liquidity and timely clearance of dues by sugar mills.\n• Additional Points (Static & Comparative Facts): Haryana is one of the leading producers of high-yielding sugarcane varieties in northern India, with state advisory prices traditionally ranking among the highest in the country to protect cultivators' profit margins.\n• Exam Perspective (Why Important for Prelims, Mains, HCS, HSSC & SSC): Essential for Haryana Civil Services (HCS) and state-level competitive exams (HSSC/SSC) focusing on state agrarian policies, welfare schemes, and rural economic indicators.\n• Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "details_hi": "• पृष्ठभूमि एवं संदर्भ: पेराई सीजन से ठीक पहले एक बड़े कल्याणकारी कदम के रूप में, हरियाणा सरकार ने कृषि आय को बढ़ावा देने और टिकाऊ गन्ना खेती को प्रोत्साहित करने के लिए राज्य भर के गन्ना किसानों को 5,001 रुपये प्रति एकड़ की वित्तीय प्रोत्साहन राशि देने की घोषणा की है।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: यह बोनस योजना पंजीकृत गन्ना किसानों को उर्वरकों, सिंचाई और श्रम मजदूरी जैसे बढ़ते इनपुट खर्चों की भरपाई के लिए सीधे 5,001 रुपये प्रति एकड़ का वित्तीय हस्तांतरण प्रदान करती है।\n• संस्थागत, नीतिगत, कानूनी एवं संवैधानिक आयाम: यह पहल हरियाणा कृषि एवं किसान कल्याण विभाग के प्रशासनिक ढांचे के तहत संचालित होती है, जो केंद्र सरकार के उचित और लाभकारी मूल्य (FRP) और राज्य सलाहकारी मूल्य (SAP) तंत्र की पूरक है।\n• क्षेत्रीय, आर्थिक एवं क्षेत्रवार प्रभाव: यह वित्तीय सहायता यमुनानगर, कुरुक्षेत्र, अंबाला और करनाल जैसे प्रमुख गन्ना बेल्ट जिलों के किसानों को पर्याप्त राहत प्रदान करेगी, जिससे मिलों द्वारा बकाये का समय पर भुगतान सुनिश्चित होगा।\n• अतिरिक्त बिंदु (स्टैटिक एवं तुलनात्मक तथ्य): हरियाणा उत्तर भारत में उच्च उपज वाली गन्ना किस्मों के अग्रणी उत्पादकों में से एक है, जहाँ किसानों के लाभ मार्जिन की रक्षा के लिए राज्य का सलाहकारी मूल्य देश में सबसे अधिक है।\n• परीक्षा दृष्टिकोण (प्रारंभिक, मुख्य, HCS, HSSC व SSC परीक्षाओं हेतु महत्व): हरियाणा सिविल सेवा (HCS) और राज्य स्तरीय प्रतियोगी परीक्षाओं (HSSC/SSC) के लिए अत्यंत महत्वपूर्ण जो कृषि नीतियों और कल्याणकारी योजनाओं पर केंद्रित हैं।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "lang_hi": "हरियाणा सरकार ने गन्ना किसानों के लिए 5,001 रुपये प्रति एकड़ बोनस की घोषणा की",
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://prharyana.gov.in/",
+        "https://agriwelfare.gov.in/",
+        "https://icar.org.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "prharyana.gov.in",
+        "agriwelfare.gov.in",
+        "icar.org.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "prharyana.gov.in",
+          "label": "www.prharyana.gov.in",
+          "url": "https://prharyana.gov.in/"
+        },
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        },
+        {
+          "domain": "icar.org.in",
+          "label": "www.icar.org.in",
+          "url": "https://icar.org.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "category": "International Relations & Trade",
+      "source_badge": "LONG_FORM",
+      "is_long_form": true,
+      "title": "Haryana-Africa Conclave and Overseas Agricultural Collaboration Initiatives",
+      "title_hi": "हरियाणा-अफ्रीका कॉन्क्लेव और विदेशी कृषि सहयोग पहल",
+      "details": "• Background & Context: Highlighting new horizons for global economic cooperation, Union Minister of State Pabitra Margherita and Haryana Chief Minister spearheaded discussions at the Haryana-Africa Conclave, exploring avenues where Haryana farmers could potentially cultivate up to 1 lakh hectares of agricultural land in African nations.\n• Key Provisions, Figures & Breakdown by Aspect: The proposed framework envisions leveraging Haryana's advanced farming expertise, mechanization technology, and high-yielding seed varieties to enable farmers to undertake commercial farming across 1 lakh hectares in select African countries under bilateral agricultural pacts.\n• Institutional, Policy, Legal & Constitutional Linkages: The initiative involves close coordination between the Ministry of External Affairs (MEA), the Ministry of Commerce and Industry, and the Haryana government, aligning with India's 'Economic Diplomacy' and South-South cooperation frameworks.\n• Regional, Economic & Sectoral Impact: This trans-national agricultural partnership will open unprecedented avenues for trade, investment, and export of agricultural machinery, creating global exposure for Haryana's farming community and strengthening food security linkages.\n• Additional Points (Static & Comparative Facts): Africa holds roughly 60% of the world's uncultivated arable land, presenting massive potential for collaborative farming models that can absorb surplus Indian agricultural capital and technical know-how.\n• Exam Perspective (Why Important for Prelims, Mains, HCS, HSSC & SSC): Highly important for UPSC Mains GS-II/III (International Relations, Bilateral Pacts, Indian Diaspora & Agriculture) and HCS General Studies preparation regarding state-level global outreach.\n• Official Website: https://mea.gov.in/, https://www.commerce.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
+      "details_hi": "• पृष्ठभूमि एवं संदर्भ: वैश्विक आर्थिक सहयोग के नए क्षितिजों को उजागर करते हुए, केंद्रीय राज्य मंत्री पबित्रा मार्गेटा और हरियाणा के मुख्यमंत्री ने हरियाणा-अफ्रीका कॉन्क्लेव में चर्चा का नेतृत्व किया, जिसमें अफ्रीकी देशों में हरियाणा के किसानों द्वारा 1 लाख हेक्टेयर कृषि भूमि पर खेती करने की संभावनाओं का पता लगाया गया।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: इस प्रस्तावित ढांचे में द्विपक्षीय कृषि समझौतों के तहत चुनिंदा अफ्रीकी देशों में 1 लाख हेक्टेयर भूमि पर वाणिज्यिक खेती शुरू करने के लिए हरियाणा की उन्नत कृषि विशेषज्ञता, मशीनीकरण तकनीक और उच्च उपज वाली बीज किस्मों का लाभ उठाने की परिकल्पना की गई है।\n• संस्थागत, नीतिगत, कानूनी एवं संवैधानिक आयाम: इस पहल में विदेश मंत्रालय (MEA), वाणिज्य और उद्योग मंत्रालय तथा हरियाणा सरकार के बीच घनिष्ठ समन्वय शामिल है, जो भारत की 'आर्थिक कूटनीति' और दक्षिण-दक्षिण सहयोग के अनुरूप है।\n• क्षेत्रीय, आर्थिक एवं क्षेत्रवार प्रभाव: यह बहुराष्ट्रीय कृषि साझेदारी व्यापार, निवेश और कृषि मशीनरी के निर्यात के लिए अभूतपूर्व रास्ते खोलेगी, जिससे हरियाणा के कृषक समुदाय को वैश्विक प्रदर्शन मिलेगा।\n• अतिरिक्त बिंदु (स्टैटिक एवं तुलनात्मक तथ्य): अफ्रीका के पास दुनिया की लगभग 60% अकृषित arable land है, जो सहयोगी कृषि मॉडल के लिए भारी क्षमता प्रस्तुत करती है।\n• परीक्षा दृष्टिकोण (प्रारंभिक, मुख्य, HCS, HSSC व SSC परीक्षाओं हेतु महत्व): यूपीएससी मुख्य परीक्षा (अंतर्राष्ट्रीय संबंध, द्विपक्षीय समझौते) और HCS तैयारी के लिए अत्यंत महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://mea.gov.in/, https://www.commerce.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
+      "lang_hi": "हरियाणा-अफ्रीका कॉन्क्लेव और विदेशी कृषि सहयोग पहल",
+      "official_source_url": "https://mea.gov.in/",
+      "official_source_domain": "mea.gov.in",
+      "official_source_urls": [
+        "https://mea.gov.in/",
+        "https://www.commerce.gov.in/",
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/"
+      ],
+      "official_source_domains": [
+        "mea.gov.in",
+        "commerce.gov.in",
+        "mod.gov.in",
+        "drdo.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mea.gov.in",
+          "label": "www.mea.gov.in",
+          "url": "https://mea.gov.in/"
+        },
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://mea.gov.in/, https://www.commerce.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://mea.gov.in/, https://www.commerce.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/"
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "source_badge": "LONG_FORM",
+      "is_long_form": true,
+      "title": "Banking System Liquidity Slips into Deficit Due to Advance Tax Outflows",
+      "title_hi": "अग्रिम कर बहिर्प्रवाह के कारण बैंकिंग प्रणाली की तरलता घाटे में फिसली",
+      "details": "• Background & Context: The Indian banking system's liquidity experienced a sharp tightening, slipping into a deficit of approximately ₹42,000 crore, primarily driven by heavy corporate and individual advance tax outflows for the third quarter.\n• Key Provisions, Figures & Breakdown by Aspect: The ₹42,000 crore liquidity deficit reflects massive cash transfers from commercial bank accounts to government coffers, pushing overnight interbank rates higher and prompting the Reserve Bank of India (RBI) to monitor short-term money market conditions closely.\n• Institutional, Policy, Legal & Constitutional Linkages: Governed by the Reserve Bank of India Act, 1934, RBI manages systemic liquidity through Liquidity Adjustment Facility (LAF) windows, including Variable Rate Repo (VRR) and Variable Rate Reverse Repo (VRRR) auctions.\n• Regional, Economic & Sectoral Impact: The sudden liquidity tightening can lead to upward pressure on short-term borrowing costs, impacting commercial lending rates, corporate debt issuances, and treasury yields across financial markets nationwide.\n• Additional Points (Static & Comparative Facts): Advance tax payments in India are typically due in four installments across financial quarters (June, September, December, and March), often causing temporary liquidity crunches in the banking sector during mid-quarter deadlines.\n• Exam Perspective (Why Important for Prelims, Mains, HCS, HSSC & SSC): Essential for UPSC Prelims and Mains (Economy - Monetary Policy, Banking Operations, Liquidity Management) and banking recruitment examinations.\n• Official Website: https://www.rbi.org.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.haryana.gov.in",
+      "details_hi": "• पृष्ठभूमि एवं संदर्भ: तीसरी तिमाही के लिए भारी कॉर्पोरेट और व्यक्तिगत अग्रिम कर बहिर्प्रवाह के कारण भारतीय बैंकिंग प्रणाली की तरलता में भारी कसाव आया, जो लगभग ₹42,000 करोड़ के घाटे में फिसल गई।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: ₹42,000 करोड़ का यह तरलता घाटा वाणिज्यिक बैंक खातों से सरकारी खजाने में बड़े पैमाने पर नकदी हस्तांतरण को दर्शाता है, जिससे ओवरनाइट अंतर-बैंक दरें ऊपर चली गई हैं।\n• संस्थागत, नीतिगत, कानूनी एवं संवैधानिक आयाम: भारतीय रिजर्व बैंक अधिनियम, 1934 द्वारा शासित, आरबीआई तरलता समायोजन सुविधा (LAF) और परिवर्तनशील दर रेपो (VRR) नीलामियों के माध्यम से प्रणालीगत तरलता का प्रबंधन करता है।\n• क्षेत्रीय, आर्थिक एवं क्षेत्रवार प्रभाव: इस अचानक तरलता कसाव से अल्पकालिक उधार लागत पर दबाव बढ़ सकता है, जिससे पूरे देश में वाणिज्यिक ऋण दरों और ट्रेजरी यील्ड पर प्रभाव पड़ेगा।\n• अतिरिक्त बिंदु (स्टैटिक एवं तुलनात्मक तथ्य): भारत में अग्रिम कर भुगतान आमतौर पर वित्तीय तिमाहियों (जून, सितंबर, दिसंबर और मार्च) में चार किस्तों में देय होता है, जिससे अक्सर बैंकिंग क्षेत्र में अस्थायी तरलता संकट पैदा होता है।\n• परीक्षा दृष्टिकोण (प्रारंभिक, मुख्य, HCS, HSSC व SSC परीक्षाओं हेतु महत्व): यूपीएससी प्रारंभिक और मुख्य परीक्षा (अर्थव्यवस्था - मौद्रिक नीति, बैंकिंग संचालन) और बैंकिंग परीक्षाओं के लिए आवश्यक।\n• आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.haryana.gov.in",
+      "lang_hi": "अग्रिम कर बहिर्प्रवाह के कारण बैंकिंग प्रणाली की तरलता घाटे में फिसली",
+      "official_source_url": "https://www.rbi.org.in/",
+      "official_source_domain": "rbi.org.in",
+      "official_source_urls": [
+        "https://www.rbi.org.in/",
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/",
+        "https://www.haryana.gov.in"
+      ],
+      "official_source_domains": [
+        "rbi.org.in",
+        "mod.gov.in",
+        "drdo.gov.in",
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "requires_official_source": false,
+      "official_source_label": "Official Website: https://www.rbi.org.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.haryana.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.haryana.gov.in"
+    },
+    {
       "date": "16 Dec 2026",
       "region": "Haryana",
       "category": "Agriculture & Rural Development",
@@ -9648,6 +10616,62 @@
     }
   ],
   "pib_items": [
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "category": "Governance & Cooperation",
+      "source_badge": "PIB",
+      "is_pib": true,
+      "title": "Union Home Minister Reviews Regional Office of Central Registrar of Cooperative Societies in Pune",
+      "title_hi": "केंद्रीय गृह एवं सहकारिता मंत्री ने पुणे में केंद्रीय सहकारी समिति रजिस्ट्रार (CRCS) के क्षेत्रीय कार्यालय की समीक्षा की",
+      "details": "• Key Event / Context: Union Home Minister and Minister of Cooperation Shri Amit Shah visited the Regional Office of the Central Registrar of Cooperative Societies (CRCS) located in Pune, Maharashtra.\n• Major Highlights & Figures: During the visit, the Minister conducted a comprehensive review of the functioning, digital services, administrative setup, and the progress of key initiatives undertaken by the regional CRCS office.\n• Significance / Impact: Strengthening the regional reach of the Central Registrar ensures faster regulatory clearances, enhanced transparency, and better support for multi-state cooperative societies in western India.\n• Exam Point: The Central Registrar of Cooperative Societies operates under the Multi-State Cooperative Societies (MSCS) Act, 2002, under the Ministry of Cooperation which was established in July 2021 to fulfill the vision of 'Sahakar se Samriddhi'.\n• Additional Facts:\n➤ The Multi-State Cooperative Societies (MSCS) Amendment Act, 2023 was enacted to strengthen governance, enhance transparency, and improve election processes in multi-state cooperatives.\n➤ Article 43B of the Directive Principles of State Policy in the Indian Constitution, inserted by the 97th Constitutional Amendment Act of 2011, directs the State to promote voluntary formation, autonomous functioning, democratic control, and professional management of cooperative societies.\n➤ The Ministry of Cooperation was created in July 2021 to provide a separate administrative, legal, and policy framework for strengthening the cooperative movement in India.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने पुणे, महाराष्ट्र स्थित केंद्रीय सहकारी समिति रजिस्ट्रार (CRCS) के क्षेत्रीय कार्यालय का दौरा किया।\n• प्रमुख तथ्य व आँकड़े: यात्रा के दौरान, मंत्री ने क्षेत्रीय CRCS कार्यालय द्वारा शुरू की गई प्रमुख पहलों की कार्यप्रणाली, डिजिटल सेवाओं, प्रशासनिक व्यवस्था और प्रगति की व्यापक समीक्षा की।\n• महत्व व प्रभाव: केंद्रीय रजिस्ट्रार की क्षेत्रीय पहुँच को मजबूत करने से पश्चिमी भारत में बहु-राज्य सहकारी समितियों के लिए त्वरित नियामक मंजूरी, बढ़ी हुई पारदर्शिता और बेहतर सहायता सुनिश्चित होती है।\n• परीक्षा बिंदु: केंद्रीय सहकारी समिति रजिस्ट्रार (CRCS) 'सहकार से समृद्धि' के दृष्टिकोण को पूरा करने के लिए जुलाई 2021 में स्थापित सहकारिता मंत्रालय के तहत बहु-राज्य सहकारी समिति (MSCS) अधिनियम, 2002 के अंतर्गत कार्य करता है।\n• अतिरिक्त तथ्य:\n➤ बहु-राज्य सहकारी समिति (संशोधन) अधिनियम, 2023 को बहु-राज्य सहकारी समितियों में शासन को मजबूत करने, पारदर्शिता बढ़ाने और चुनाव प्रक्रियाओं में सुधार करने के लिए अधिनियमित किया गया था।\n➤ भारतीय संविधान के नीति निर्देशक तत्वों के अनुच्छेद 43B (जिसे 2011 के 97वें संविधान संशोधन अधिनियम द्वारा जोड़ा गया था) राज्यों को सहकारी समितियों के स्वैच्छिक गठन, स्वायत्त कामकाज, लोकतांत्रिक नियंत्रण और पेशेवर प्रबंधन को बढ़ावा देने का निर्देश देता है।\n➤ भारत में सहकारिता आंदोलन को मजबूत करने के लिए एक अलग प्रशासनिक, कानूनी और नीतिगत ढांचा प्रदान करने हेतु जुलाई 2021 में सहकारिता मंत्रालय का सृजन किया गया था।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "केंद्रीय गृह एवं सहकारिता मंत्री ने पुणे में केंद्रीय सहकारी समिति रजिस्ट्रार (CRCS) के क्षेत्रीय कार्यालय की समीक्षा की",
+      "additional_facts": [
+        "The Multi-State Cooperative Societies (MSCS) Amendment Act, 2023 was enacted to strengthen governance, enhance transparency, and improve election processes in multi-state cooperatives.",
+        "Article 43B of the Directive Principles of State Policy in the Indian Constitution, inserted by the 97th Constitutional Amendment Act of 2011, directs the State to promote voluntary formation, autonomous functioning, democratic control, and professional management of cooperative societies.",
+        "The Ministry of Cooperation was created in July 2021 to provide a separate administrative, legal, and policy framework for strengthening the cooperative movement in India."
+      ],
+      "additional_facts_hi": [
+        "बहु-राज्य सहकारी समिति (संशोधन) अधिनियम, 2023 को बहु-राज्य सहकारी समितियों में शासन को मजबूत करने, पारदर्शिता बढ़ाने और चुनाव प्रक्रियाओं में सुधार करने के लिए अधिनियमित किया गया था।",
+        "भारतीय संविधान के नीति निर्देशक तत्वों के अनुच्छेद 43B (जिसे 2011 के 97वें संविधान संशोधन अधिनियम द्वारा जोड़ा गया था) राज्यों को सहकारी समितियों के स्वैच्छिक गठन, स्वायत्त कामकाज, लोकतांत्रिक नियंत्रण और पेशेवर प्रबंधन को बढ़ावा देने का निर्देश देता है।",
+        "भारत में सहकारिता आंदोलन को मजबूत करने के लिए एक अलग प्रशासनिक, कानूनी और नीतिगत ढांचा प्रदान करने हेतु जुलाई 2021 में सहकारिता मंत्रालय का सृजन किया गया था।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "education.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "requires_official_source": true,
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in"
+    },
     {
       "date": "16 Dec 2026",
       "region": "India",
