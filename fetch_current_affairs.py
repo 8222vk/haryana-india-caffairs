@@ -21,6 +21,22 @@ HEADERS = {
     )
 }
 
+# Official & major newspaper/news RSS feeds for richer daily Current Affairs coverage
+DIRECT_NEWS_RSS_FEEDS = [
+    ("PIB India", "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"),
+    ("The Hindu National", "https://www.thehindu.com/news/national/feeder/default.rss"),
+    ("The Hindu Economy", "https://www.thehindu.com/business/Economy/feeder/default.rss"),
+    ("The Hindu Sci-Tech", "https://www.thehindu.com/sci-tech/feeder/default.rss"),
+    ("The Hindu Sport", "https://www.thehindu.com/sport/feeder/default.rss"),
+    ("Indian Express India", "https://indianexpress.com/section/india/feed/"),
+    ("Tribune India Haryana", "https://www.tribuneindia.com/rss/feed?catId=42"),
+    ("Times of India Top", "https://timesofindia.indiatimes.com/rssfeeds/-2128936835.cms"),
+    ("LiveMint Economy", "https://www.livemint.com/rss/economy"),
+    ("Economic Times Economy", "https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms"),
+    ("DD News National", "https://ddnews.gov.in/en/feed/"),
+    ("AIR News India", "https://newsonair.gov.in/RSS/national.xml"),
+]
+
 OFFICIAL_DOMAINS = (
     ".gov.in",
     ".nic.in",
@@ -390,6 +406,8 @@ def get_specific_post_container(soup: BeautifulSoup):
 def fallback_official_portals(item: dict, max_links: int = 3) -> list[str]:
     text = " ".join([
         str(item.get("title", "")),
+        str(item.get("question", "")),
+        str(item.get("answer", "")),
         str(item.get("text", "")),
         str(item.get("category", "")),
         str(item.get("details", "")),
@@ -552,7 +570,7 @@ def resolve_official_urls_for_item(
                     break
 
     if len(chosen_urls) < min(2, max_links) and search_if_missing:
-        title_str = str(item.get("title") or item.get("text") or "").strip()
+        title_str = str(item.get("title") or item.get("question") or item.get("text") or "").strip()
         cat_str = str(item.get("category", "")).strip()
         for rss_u in search_official_urls_via_rss(f"{title_str} {cat_str}", max_links=max_links):
             dom = get_domain_label(rss_u)
@@ -631,6 +649,41 @@ def attach_official_source_fields(
         max_links=max_links,
     )
     return updated
+
+
+def get_direct_newspaper_rss(
+    max_per_feed: int = 35,
+    since_dt: datetime | None = None,
+    now_ist: datetime | None = None,
+) -> tuple[str, dict[str, list[str]], int]:
+    """Fetches headlines from official news & major newspaper RSS feeds."""
+    seen_titles = set()
+    items = []
+    discovered_official_urls: dict[str, list[str]] = {}
+
+    for source_name, feed_url in DIRECT_NEWS_RSS_FEEDS:
+        try:
+            feed = feedparser.parse(feed_url)
+        except Exception:
+            continue
+        for entry in feed.entries[:max_per_feed]:
+            if since_dt is not None and now_ist is not None:
+                if not rss_entry_in_since_dt(entry, since_dt, now_ist):
+                    continue
+            raw_title = (entry.get("title") or "").strip()
+            clean_key = raw_title.rsplit(" - ", 1)[0].lower().strip()
+            if raw_title and clean_key not in seen_titles:
+                seen_titles.add(clean_key)
+                pub_date = (entry.get("published") or entry.get("updated") or "").strip()
+                raw_summary = entry.get("summary") or entry.get("description") or ""
+                summary = BeautifulSoup(raw_summary, "html.parser").get_text(" ", strip=True)[:260]
+                items.append(f"- [{source_name} | {pub_date}] {raw_title} | Context: {summary}")
+
+                entry_link = (entry.get("link") or "").strip()
+                if is_official_url(entry_link):
+                    discovered_official_urls.setdefault(clean_key, []).append(normalize_url(entry_link))
+
+    return ("\n".join(items) if items else ""), discovered_official_urls, len(items)
 
 
 def get_combined_rss(
@@ -866,11 +919,6 @@ TILES TO CHECK:
 
 
 def build_short_notes_disclaimer(short_notes: list[dict]) -> tuple[list[dict], list[str], str, str]:
-    """
-    Builds ONE consolidated, deduplicated disclaimer for Short Notes only.
-    Uses complete, untruncated Hindi sentences explicitly stating that this is
-    not a government app ('यह सरकारी ऐप नहीं है') and lists each unique site once.
-    """
     unique_links: list[dict] = []
     unique_urls: list[str] = []
     seen_hosts: set[str] = set()
@@ -908,12 +956,12 @@ def build_short_notes_disclaimer(short_notes: list[dict]) -> tuple[list[dict], l
 
     disclaimer_en = (
         "Disclaimer: This is an independent educational app for competitive exam preparation and is not a government app. "
-        "Short Notes are exam-oriented one-liner summaries compiled into their best-fitting categories. "
+        "Short Notes contain exam-oriented question-answer pairs compiled into their best-fitting categories. "
         f"Official websites for verification: {inline_sites_str}."
     )
     disclaimer_hi = (
         "अस्वीकरण: यह एक स्वतंत्र शैक्षिक ऐप है और यह सरकारी ऐप नहीं है। "
-        "संक्षिप्त नोट्स प्रतियोगी परीक्षाओं की तैयारी के लिए तैयार किए गए एक-पंक्ति तथ्य हैं, जिनकी आधिकारिक पुष्टि संबंधित सरकारी पोर्टल पर करें। "
+        "संक्षिप्त नोट्स प्रतियोगी परीक्षाओं की तैयारी के लिए तैयार किए गए प्रश्न-उत्तर हैं, जिनकी आधिकारिक पुष्टि संबंधित सरकारी पोर्टल पर करें। "
         f"आधिकारिक वेबसाइटें: {inline_sites_str}."
     )
     return unique_links, unique_urls, disclaimer_en, disclaimer_hi
@@ -1037,20 +1085,27 @@ def build_short_notes_prompt(
     h_text: str,
     i_text: str,
     p_text: str,
+    newspaper_text: str,
     detailed_reference_text: str = "",
     target_count: int = 70,
     incremental_note: str = "",
 ) -> str:
     return f"""
-Role: Exam-Focused One-Liner Current Affairs Compiler inspired by Kumar Gaurav Sir Marathon and Haryana GK One-Liner compilations.
+Role: Competitive Exam Current Affairs Question-Answer Compiler (HSSC, HCS, SSC, Railways, Defence & UPSC style).
 Active Section Window: {win_start} to {win_end}.
 {incremental_note}
 
-EXAM-RELEVANCE & SELF-CONTAINED COVERAGE RULE:
-- Extract concrete, exam-high-yield facts (exact names, dates, schemes, figures, committees, ranks, venues, summits, awards, appointments, and static GS hooks) from BOTH the raw headlines AND the detailed/standard tiles reference below, then present them as crisp, complete, untruncated ONE-LINE notes in their best-fitting category (Appointments, Schemes & Welfare, Economy & Banking, Polity & Governance, Defence & Space, Science & Tech, Environment & Ramsar, Sports, Awards & Honours, Books & Culture, Days & Summits).
-- A reader studying ONLY Short Notes must receive EVERY weekly update that can fit into a sharp one-liner—EVEN IF that same update also appears in Standard Notes or Long Form Notes.
-- Write complete sentences with NO truncation and NO trailing "...". Do NOT embed URLs inside "text" or "text_hi".
-- Aim for up to {target_count}+ distinct one-liners across Haryana and National/International GS.
+REFERENCE STYLE (Match the crisp, exam-oriented Q&A style of Haryana Current Affairs PDFs & Kumar Gaurav Sir Marathon):
+- Example EN Question: "Who was appointed as the Director General of Police (DGP) of Haryana in January 2026?"
+- Example EN Answer: "Ajay Singhal (1992-batch IPS officer, replacing O.P. Singh)"
+- Example HI Question: "जनवरी 2026 में हरियाणा का नया पुलिस महानिदेशक (DGP) किसे नियुक्त किया गया?"
+- Example HI Answer: "अजय सिंघल (1992 बैच के IPS अधिकारी; ओ.पी. सिंह का स्थान लिया)"
+
+RULES:
+- Convert every high-yield exam fact from the raw headlines, major newspapers, AND the detailed/standard tiles below into crisp, self-contained **Short Question & Answer pairs** (`question`, `question_hi`, `answer`, `answer_hi`).
+- Only include exam-relevant facts: appointments, schemes & amounts, rankings/indexes, awards, sports medals/venues, summits/themes, defence/space missions, AI/tech initiatives, GI tags, books/authors, important days, and Haryana state milestones.
+- Aim for up to {target_count}+ distinct Q&A items across Haryana and National/International GS.
+- No job/recruitment notices, no crime/accidents, no political speeches, and no URLs inside `question`/`answer`.
 
 RAW HARYANA HEADLINES:
 {h_text or "- None"}
@@ -1061,7 +1116,10 @@ RAW INDIA HEADLINES:
 RAW PIB HEADLINES:
 {p_text or "- None"}
 
-DETAILED / STANDARD TILES REFERENCE (EXTRACT EXAM-HIGH-YIELD FACTS INTO ONE-LINERS):
+OFFICIAL & NEWSPAPER RSS HEADLINES (The Hindu, Indian Express, Tribune, TOI, LiveMint, ET, DD News, AIR News):
+{newspaper_text or "- None"}
+
+DETAILED / STANDARD TILES REFERENCE:
 {detailed_reference_text or "- None"}
 
 Output ONLY a valid JSON array:
@@ -1069,9 +1127,11 @@ Output ONLY a valid JSON array:
   {{
     "date": "DD MMM YYYY",
     "region": "Haryana",
-    "category": "Schemes & Welfare",
-    "text": "Complete, exam-focused one-line statement without truncation or URLs.",
-    "text_hi": "परीक्षा के लिए महत्वपूर्ण, बिना कटे व बिना किसी लिंक के हिंदी में पूरा एक-पंक्ति तथ्य।",
+    "category": "Appointments",
+    "question": "Clear, exam-oriented question in English without URLs?",
+    "question_hi": "हिंदी में स्पष्ट व परीक्षा-उपयोगी प्रश्न बिना किसी लिंक के?",
+    "answer": "Concise, exact factual answer in English (with key figure/date/context in parentheses if helpful).",
+    "answer_hi": "हिंदी में सटीक व संक्षिप्त उत्तर (आवश्यक मुख्य आँकड़े/तिथि सहित)।",
     "official_source_url": ""
   }}
 ]
@@ -1092,7 +1152,7 @@ Active Section Window: {win_start} to {win_end}.
 {incremental_note}
 
 SELF-CONTAINED READER COMPLETENESS & FORMAT RULE:
-- A reader studying ONLY Standard Notes must receive EVERY standard-eligible current event from the supplied headlines—EVEN IF its one-line summary also appears in Short Notes or its deep dive appears in Long Form Notes.
+- A reader studying ONLY Standard Notes must receive EVERY standard-eligible current event from the supplied headlines—EVEN IF its question-answer pair also appears in Short Notes or its deep dive appears in Long Form Notes.
 - Include every distinct, verified current event from the supplied headlines (aim for {target_items}+ items on full runs; NO upper cap), balanced across Haryana and National/International GS topics.
 - Do NOT merge multiple unrelated stories into one tile; keep each distinct event/update as its own tile.
 - Write comprehensive, exam-ready bullet points with NO upper word limit per tile: use 4 "• " bullet points with clear topic labels:
@@ -1274,7 +1334,7 @@ def summarize_verification(records: list[dict]) -> dict[str, int]:
     return {"verified": verified, "fallback_or_default": total - verified, "total": total}
 
 
-def format_detailed_tiles_for_short_notes(tiles: list[dict], limit: int = 80) -> str:
+def format_detailed_tiles_for_short_notes(tiles: list[dict], limit: int = 85) -> str:
     lines = []
     for t in tiles[:limit]:
         dt = str(t.get("date", "")).strip()
@@ -1309,7 +1369,7 @@ def main():
     since_dt, lookback_hours, is_initial_bootstrap = compute_incremental_since_dt(prev_ca_data, now_ist)
 
     if is_initial_bootstrap:
-        print("Initial bootstrap run: seeding 1-week Short/Standard/PIB and 1-month Long Form timelines.")
+        print("Initial bootstrap run: seeding 1-week Short Q&A / Standard / PIB and 1-month Long Form timelines.")
         incremental_prompt_note = ""
     else:
         since_label = since_dt.strftime("%d %b %Y, %I:%M %p IST")
@@ -1323,12 +1383,14 @@ def main():
             f"Do NOT invent or backfill older events."
         )
 
+    # Retain previous Short Q&A items still within 1 week
     retained_short_notes: list[dict] = []
     seen_short_keys: set[str] = set()
     for sn in prev_ca_data.get("short_notes", []):
         if isinstance(sn, dict) and is_within_window(sn.get("date", ""), start_1w_date, today_date):
-            k = make_dedupe_key(sn.get("text", ""))
-            if k and k not in seen_short_keys:
+            dedupe_src = sn.get("question") or sn.get("text", "")
+            k = make_dedupe_key(dedupe_src)
+            if k and k not in seen_short_keys and sn.get("question"):
                 seen_short_keys.add(k)
                 retained_short_notes.append(dict(sn))
 
@@ -1397,11 +1459,17 @@ def main():
     pib_news, p_urls, p_count = get_combined_rss(
         pib_queries, window_days=8, max_per_query=85, since_dt=since_dt, now_ist=now_ist
     )
-    for d in (h_urls, i_urls, p_urls):
+    newspaper_news, np_urls, np_count = get_direct_newspaper_rss(
+        max_per_feed=35, since_dt=since_dt, now_ist=now_ist
+    )
+    for d in (h_urls, i_urls, p_urls, np_urls):
         discovered_official_urls.update(d)
 
-    total_new_headlines = h_count + i_count + p_count
-    print(f"Fetched {total_new_headlines} new headlines in active fetch window (Haryana={h_count}, India={i_count}, PIB={p_count}).")
+    total_new_headlines = h_count + i_count + p_count + np_count
+    print(
+        f"Fetched {total_new_headlines} new headlines "
+        f"(Haryana={h_count}, India={i_count}, PIB={p_count}, Newspapers/Official={np_count})."
+    )
 
     raw_sarkari_items = enrich_sarkari_job_city_details(scrape_sarkari_job_city_candidates())
     sarkari_clickable_by_url = {
@@ -1464,12 +1532,13 @@ def main():
                         break
         return None
 
-    # --- PART 2: STANDARD / DETAILED NOTES (1-WEEK WINDOW, UNCHANGED STYLE, SELF-CONTAINED) ---
+    # --- PART 2: STANDARD / DETAILED NOTES (1-WEEK WINDOW, UNCHANGED STYLE) ---
     new_standard_final: list[dict] = []
-    if (h_count + i_count) > 0:
+    if (h_count + i_count + np_count) > 0:
+        combined_india_src = "\n".join(filter(None, [india_news, newspaper_news]))
         ca_items = call_gemini_json(
             build_ca_prompt(
-                start_date_1w, end_date, haryana_news, india_news,
+                start_date_1w, end_date, haryana_news, combined_india_src,
                 target_items=min_tiles,
                 incremental_note=incremental_prompt_note,
             )
@@ -1524,16 +1593,16 @@ def main():
 
     final_ca_items = sort_by_date_desc(retained_standard_items + new_standard_final, today_date)
 
-    # --- PART 1: SHORT NOTES (1-WEEK WINDOW, EXAM-FOCUSED ONE-LINERS FROM TILES + SOURCES) ---
+    # --- PART 1: SHORT NOTES AS SHORT QUESTION-ANSWER PAIRS (1-WEEK WINDOW, NO PER-TILE URLS) ---
     new_short_notes: list[dict] = []
     if total_new_headlines > 0 or len(new_standard_final) > 0:
         tiles_for_short_ref = format_detailed_tiles_for_short_notes(
             new_standard_final if new_standard_final else final_ca_items,
-            limit=80,
+            limit=85,
         )
         raw_short_notes = call_gemini_json(
             build_short_notes_prompt(
-                start_date_1w, end_date, haryana_news, india_news, pib_news,
+                start_date_1w, end_date, haryana_news, india_news, pib_news, newspaper_news,
                 detailed_reference_text=tiles_for_short_ref,
                 target_count=min_short_notes,
                 incremental_note=incremental_prompt_note,
@@ -1543,7 +1612,7 @@ def main():
         if is_initial_bootstrap and (len(retained_short_notes) + len(raw_short_notes) < min_short_notes):
             extra_short = call_gemini_json(
                 build_short_notes_prompt(
-                    start_date_1w, end_date, india_news, haryana_news, pib_news,
+                    start_date_1w, end_date, india_news, haryana_news, pib_news, newspaper_news,
                     detailed_reference_text=tiles_for_short_ref,
                     target_count=min_short_notes,
                     incremental_note=incremental_prompt_note,
@@ -1555,19 +1624,19 @@ def main():
             sn_date = str(sn.get("date", today_str)).strip()
             if not is_within_window(sn_date, start_1w_date, today_date):
                 continue
-            sn_text = re.sub(r"\s+", " ", str(sn.get("text", "")).strip())
-            sn_text = re.sub(r"\s*\.\.\.\s*$", "", sn_text).strip()
-            sn_key = make_dedupe_key(sn_text)
-            if sn_text and sn_key not in seen_short_keys:
+            sn_q = re.sub(r"\s+", " ", str(sn.get("question", "")).strip())
+            sn_a = re.sub(r"\s+", " ", str(sn.get("answer", "")).strip())
+            sn_key = make_dedupe_key(sn_q)
+            if sn_q and sn_a and sn_key not in seen_short_keys:
                 seen_short_keys.add(sn_key)
                 sn_region = "Haryana" if str(sn.get("region", "")).strip().lower() == "haryana" else "India"
-                sn_text_hi = re.sub(r"\s+", " ", str(sn.get("text_hi", "")).strip())
-                sn_text_hi = re.sub(r"\s*\.\.\.\s*$", "", sn_text_hi).strip()
+                sn_q_hi = re.sub(r"\s+", " ", str(sn.get("question_hi", "")).strip())
+                sn_a_hi = re.sub(r"\s+", " ", str(sn.get("answer_hi", "")).strip())
                 raw_sn_url = str(sn.get("official_source_url", "")).strip()
                 cands = [raw_sn_url] if raw_sn_url else []
-                cands.extend(match_candidate_official_urls(sn_text, discovered_official_urls))
+                cands.extend(match_candidate_official_urls(f"{sn_q} {sn_a}", discovered_official_urls))
                 resolved_sn_urls, _ = resolve_official_urls_for_item(
-                    {"title": sn_text, "region": sn_region, "category": sn.get("category", "")},
+                    {"question": sn_q, "answer": sn_a, "region": sn_region, "category": sn.get("category", "")},
                     candidate_urls=cands,
                     search_if_missing=False,
                     max_links=2,
@@ -1575,9 +1644,13 @@ def main():
                 new_short_notes.append({
                     "date": sn_date,
                     "region": sn_region,
-                    "category": str(sn.get("category", "Exam One-Liner")).strip(),
-                    "text": sn_text,
-                    "text_hi": sn_text_hi,
+                    "category": str(sn.get("category", "Exam Q&A")).strip(),
+                    "question": sn_q,
+                    "question_hi": sn_q_hi,
+                    "answer": sn_a,
+                    "answer_hi": sn_a_hi,
+                    "text": sn_q,
+                    "text_hi": sn_q_hi,
                     "_internal_official_urls": resolved_sn_urls,
                 })
 
@@ -1594,9 +1667,13 @@ def main():
         clean_short_notes.append({
             "date": sn_item.get("date", today_str),
             "region": sn_item.get("region", "India"),
-            "category": sn_item.get("category", "Exam One-Liner"),
-            "text": sn_item.get("text", ""),
-            "text_hi": sn_item.get("text_hi", ""),
+            "category": sn_item.get("category", "Exam Q&A"),
+            "question": sn_item.get("question", ""),
+            "question_hi": sn_item.get("question_hi", ""),
+            "answer": sn_item.get("answer", ""),
+            "answer_hi": sn_item.get("answer_hi", ""),
+            "text": sn_item.get("question", ""),
+            "text_hi": sn_item.get("question_hi", ""),
         })
 
     # --- PART 3: LONG FORM NOTES (ROLLING 1-MONTH WINDOW, 2X+ DEPTH, UP TO 4 OFFICIAL SITES) ---
@@ -1609,7 +1686,7 @@ def main():
         lf_has_headlines = True
     else:
         haryana_lf_src = haryana_news
-        india_lf_src = india_news
+        india_lf_src = "\n".join(filter(None, [india_news, newspaper_news]))
         lf_has_headlines = total_new_headlines > 0
 
     if lf_has_headlines:
@@ -1717,10 +1794,10 @@ def main():
     pib_window_label = f"{start_date_1w} to {end_date}"
 
     short_notes_description_en = (
-        f"1-Week Exam One-Liners ({short_notes_window_label}): High-yield facts extracted from current affairs updates and detailed tiles for rapid revision."
+        f"1-Week Exam Q&A Short Notes ({short_notes_window_label}): Tap 'A' beside the language toggle to show or hide answers."
     )
     short_notes_description_hi = (
-        f"1-सप्ताह परीक्षा वन-लाइनर ({short_notes_window_label}): समसामयिक घटनाओं और विस्तृत नोट्स से चुने गए महत्वपूर्ण तथ्य त्वरित रिवीजन के लिए।"
+        f"1-सप्ताह परीक्षा प्रश्न-उत्तर संक्षिप्त नोट्स ({short_notes_window_label}): उत्तर देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।"
     )
 
     now_iso_ist = now_ist.isoformat()
@@ -1734,6 +1811,7 @@ def main():
         "short_notes_window": short_notes_window_label,
         "long_form_window": long_form_window_label,
         "pib_window": pib_window_label,
+        "short_notes_mode": "qa",
         "short_notes_description": short_notes_description_en,
         "short_notes_description_hi": short_notes_description_hi,
         "minimum_count": min_tiles,
@@ -1999,7 +2077,7 @@ ITEMS:
     job_stats = summarize_verification(all_active_and_upcoming)
 
     print(
-        f"Saved {len(clean_short_notes)} short notes (+{len(new_short_notes)} new, disclaimer sites: {len(short_notes_official_links)}), "
+        f"Saved {len(clean_short_notes)} short Q&A notes (+{len(new_short_notes)} new, disclaimer sites: {len(short_notes_official_links)}), "
         f"{len(final_ca_items)} standard CA tiles (+{len(new_standard_final)} new, verified links: {ca_stats['verified']}/{ca_stats['total']}), "
         f"{len(final_long_form_items)} long-form tiles (+{len(new_long_form_final)} new, {long_form_window_label}, verified links: {lf_stats['verified']}/{lf_stats['total']}), "
         f"{len(final_pib_items)} PIB tiles (+{len(new_pib_final)} new, {pib_window_label}, verified links: {pib_stats['verified']}/{pib_stats['total']}), "
