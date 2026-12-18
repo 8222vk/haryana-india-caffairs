@@ -49,6 +49,47 @@ ADDITIONAL_VERIFICATION_RSS_FEEDS = [
     ("Tribune Haryana", "https://www.tribuneindia.com/rss/feed?catId=42"),
 ]
 
+STATISTICAL_PORTAL_SOURCES = {
+    "economy_gdp": [
+        "https://www.mospi.gov.in/",
+        "https://esankhyiki.mospi.gov.in/",
+        "https://www.rbi.org.in/",
+        "https://www.indiabudget.gov.in/",
+    ],
+    "haryana_state_stats": [
+        "https://esaharyana.gov.in/",
+        "https://haryana.gov.in/",
+        "https://prharyana.gov.in/",
+    ],
+    "demographics_census": [
+        "https://censusindia.gov.in/",
+        "https://www.mospi.gov.in/",
+        "https://www.india.gov.in/",
+    ],
+    "agriculture_food": [
+        "https://agriwelfare.gov.in/",
+        "https://icar.org.in/",
+        "https://esaharyana.gov.in/",
+    ],
+    "health_education": [
+        "https://mohfw.gov.in/",
+        "https://www.education.gov.in/",
+        "https://www.icmr.gov.in/",
+    ],
+    "environment_forest": [
+        "https://moef.gov.in/",
+        "https://www.isro.gov.in/",
+    ],
+}
+
+STATISTICAL_RSS_QUERIES = [
+    "MoSPI CPI IIP GDP GSDP release India",
+    "RBI bulletin monetary policy liquidity inflation India",
+    "Haryana Economic Survey Statistical Abstract GSDP",
+    "India agricultural production MSP trade export statistics",
+    "India health education survey census report",
+]
+
 OFFICIAL_DOMAINS = (
     ".gov.in",
     ".nic.in",
@@ -127,6 +168,9 @@ OFFICIAL_DOMAINS = (
     "sportsauthorityofindia.nic.in",
     "padmaawards.gov.in",
     "sahitya-akademi.gov.in",
+    "mospi.gov.in",
+    "esankhyiki.mospi.gov.in",
+    "esaharyana.gov.in",
 )
 
 STOPWORDS = {
@@ -488,6 +532,9 @@ def fallback_official_portals(item: dict, max_links: int = 3) -> list[str]:
         add("https://mof.gov.in/")
     if any(k in text for k in ["rbi", "repo", "monetary policy", "banking", "liquidity", "inflation"]):
         add("https://www.rbi.org.in/")
+    if any(k in text for k in ["mospi", "cpi", "iip", "gdp", "gsdp", "statistics"]):
+        add("https://www.mospi.gov.in/")
+        add("https://esankhyiki.mospi.gov.in/")
     if any(k in text for k in ["niti aayog", "index", "ranking"]):
         add("https://www.niti.gov.in/")
     if any(k in text for k in ["act", "amendment", "bill", "constitution", "parliament"]):
@@ -531,7 +578,6 @@ def search_official_urls_via_rss(query_text: str, max_links: int = 3) -> list[st
 def collect_additional_verification_index(
     since_dt: datetime | None = None, now_ist: datetime | None = None
 ) -> dict[str, list[str]]:
-    """Builds a topic-token -> list[source_name] index across secondary RSS feeds."""
     index: dict[str, list[str]] = {}
     for source_name, feed_url in ADDITIONAL_VERIFICATION_RSS_FEEDS:
         try:
@@ -576,6 +622,83 @@ def cross_verify_item_across_sources(
     updated["source_verification_count"] = len(corroborating)
     updated["cross_verified"] = len(corroborating) >= 2
     return updated
+
+
+def classify_statistical_domain(item: dict) -> str:
+    blob = " ".join([
+        str(item.get("title", "")),
+        str(item.get("category", "")),
+        str(item.get("details", "")),
+        str(item.get("region", "")),
+    ]).lower()
+    if any(k in blob for k in ["census", "literacy", "population", "sex ratio", "demographic"]):
+        return "demographics_census"
+    if any(k in blob for k in ["crop", "msp", "sugarcane", "wheat", "paddy", "agriculture", "livestock", "dairy"]):
+        return "agriculture_food"
+    if any(k in blob for k in ["health", "hospital", "nmc", "education", "school", "university"]):
+        return "health_education"
+    if any(k in blob for k in ["ramsar", "forest", "wildlife", "emission", "air quality", "landfill"]):
+        return "environment_forest"
+    if str(item.get("region", "")).strip().lower() == "haryana" and any(
+        k in blob for k in ["gsdp", "survey", "abstract", "per capita", "district"]
+    ):
+        return "haryana_state_stats"
+    return "economy_gdp"
+
+
+def build_statistical_records(
+    ca_items: list[dict],
+    pib_items: list[dict],
+    now_display_ist: str,
+) -> list[dict]:
+    records: list[dict] = []
+    seen_keys: set[str] = set()
+
+    for tile in (ca_items + pib_items):
+        domain = classify_statistical_domain(tile)
+        raw_text = f"{tile.get('title', '')} {tile.get('details', '')}"
+        metrics = re.findall(
+            r"(?:₹|Rs\.?|€|\$)?\s*\d+(?:,\d{3})*(?:\.\d+)?\s*(?:%|lakh\s*crore|crore|lakh|billion|million|tonnes?|MW|GW|districts?)",
+            raw_text,
+            flags=re.IGNORECASE,
+        )
+        dedupe_key = make_dedupe_key(f"{domain}:{tile.get('title', '')}")
+        if not metrics or dedupe_key in seen_keys:
+            continue
+        seen_keys.add(dedupe_key)
+
+        portal_urls = list(dict.fromkeys(
+            (tile.get("official_source_urls") or []) + STATISTICAL_PORTAL_SOURCES.get(domain, [])
+        ))[:4]
+        unique_links = []
+        seen_domains = set()
+        for u in portal_urls:
+            dom = get_domain_label(u)
+            if dom not in seen_domains:
+                seen_domains.add(dom)
+                unique_links.append({
+                    "domain": dom,
+                    "label": format_display_site(u),
+                    "url": u,
+                })
+
+        records.append({
+            "date": tile.get("date", ""),
+            "region": tile.get("region", "India"),
+            "domain": domain,
+            "category": tile.get("category", "Statistics"),
+            "title": tile.get("title", ""),
+            "title_hi": tile.get("title_hi", ""),
+            "key_metrics": list(dict.fromkeys(m.strip() for m in metrics))[:5],
+            "reference_period": "Provisional / Subject to Official Revision",
+            "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+            "as_of_ist": now_display_ist,
+            "official_source_links": unique_links,
+            "official_source_urls": [lk["url"] for lk in unique_links],
+            "cross_verified": bool(tile.get("cross_verified", False)),
+        })
+
+    return records
 
 
 def append_official_websites_to_details(
@@ -1471,7 +1594,7 @@ def main():
         "India geography river dam project OR national park OR infrastructure expressway",
         "India art culture OR GI tag OR festival OR books authors awards honours",
         "India international summit OR bilateral MoU OR global index ranking OR important day theme",
-    ]
+    ] + STATISTICAL_RSS_QUERIES
     pib_queries = [
         "site:pib.gov.in Press Information Bureau India",
         "PIB release India ministry scheme cabinet mission",
@@ -1760,6 +1883,8 @@ def main():
     now_iso_ist = now_ist.isoformat()
     now_display_ist = now_ist.strftime("%d %b %Y, %I:%M %p IST")
 
+    statistical_items = build_statistical_records(final_ca_items, final_pib_items, now_display_ist)
+
     ca_output = {
         "last_successful_run_ist": now_iso_ist,
         "last_updated_ist": now_display_ist,
@@ -1777,6 +1902,7 @@ def main():
         "total_count": len(final_ca_items),
         "long_form_count": len(final_long_form_items),
         "pib_count": len(final_pib_items),
+        "statistical_count": len(statistical_items),
         "short_notes_official_links": short_notes_official_links,
         "short_notes_official_urls": short_notes_official_urls,
         "short_notes_disclaimer": short_notes_disclaimer,
@@ -1785,6 +1911,7 @@ def main():
         "items": final_ca_items,
         "long_form_items": final_long_form_items,
         "pib_items": final_pib_items,
+        "statistical_items": statistical_items,
     }
 
     with open("c_affairs.json", "w", encoding="utf-8") as f:
@@ -1806,8 +1933,9 @@ def main():
     print(
         f"Saved {len(clean_short_notes)} Q&A items, "
         f"{len(final_ca_items)} Detailed CA tiles (verified links: {ca_stats['verified']}/{ca_stats['total']}, cross-verified: {ca_stats['cross_verified']}), "
-        f"{len(final_long_form_items)} Long Form tiles (verified links: {lf_stats['verified']}/{lf_stats['total']}, cross-verified: {lf_stats['cross_verified']}), "
-        f"{len(final_pib_items)} PIB tiles (verified links: {pib_stats['verified']}/{pib_stats['total']}, cross-verified: {pib_stats['cross_verified']})."
+        f"{len(final_long_form_items)} Long Form tiles ({long_form_window_label}, verified links: {lf_stats['verified']}/{lf_stats['total']}, cross-verified: {lf_stats['cross_verified']}), "
+        f"{len(final_pib_items)} PIB tiles (verified links: {pib_stats['verified']}/{pib_stats['total']}, cross-verified: {pib_stats['cross_verified']}), "
+        f"{len(statistical_items)} statistical items."
     )
 
 
