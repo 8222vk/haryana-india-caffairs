@@ -901,8 +901,8 @@ def normalize_oversized_existing_tiles(tiles: list[dict], call_gemini_fn, max_li
         resize_prompt = f"""
 Condense this oversized Detailed Current Affairs tile so it matches the size of a normal standard Detailed tile.
 Keep the exact 4-bullet structure in EN and HI:
-EN: • Key Event / Context: ... / • Major Highlights & Figures: ... / • Significance / Impact: ... / • Exam Point: ...
-HI: • मुख्य बिंदु / संदर्भ: ... / • प्रमुख तथ्य व आँकड़े: ... / • महत्व व प्रभाव: ... / • परीक्षा बिंदु: ...
+EN: • Event Date & Context: <DD MMM YYYY or date range> — ... / • Major Highlights & Figures: ... / • Significance / Impact: ... / • Exam Point: ...
+HI: • घटना तिथि व संदर्भ: <DD MMM YYYY या अवधि> — ... / • प्रमुख तथ्य व आँकड़े: ... / • महत्व व प्रभाव: ... / • परीक्षा बिंदु: ...
 
 STRICT RULES:
 - ~110–145 words total across all 4 bullets (max ~35–40 words per bullet).
@@ -983,7 +983,7 @@ def merge_same_topic_tiles(
             "Write an exhaustive, multi-category Long Form note with NO upper word limit."
             if is_long_form
             else (
-                "Keep the exact 4-bullet Standard Notes structure ('• Key Event / Context:', "
+                "Keep the exact 4-bullet Standard Notes structure ('• Event Date & Context:', "
                 "'• Major Highlights & Figures:', '• Significance / Impact:', '• Exam Point:') in EN and HI. "
                 "STRICT SIZE LIMIT: Rewrite and condense concisely so the ENTIRE merged tile is roughly the SAME length "
                 "as ONE normal detailed tile (~110–145 words total across all 4 bullets; max ~35–40 words per bullet). "
@@ -1300,6 +1300,37 @@ RECORDS:
     return updated
 
 
+
+
+def ensure_event_date_key_point(record: dict, fallback_date: str) -> dict:
+    """Ensure Detailed, Long Form, and PIB tiles explicitly include an Event Date key point in EN & HI."""
+    updated = dict(record)
+    ev_date = str(updated.get("date") or fallback_date).strip() or fallback_date
+
+    det_en = str(updated.get("details") or "").strip()
+    det_hi = str(updated.get("details_hi") or "").strip()
+
+    if det_en and "event date" not in det_en.lower() and ev_date.lower() not in det_en.lower():
+        if det_en.startswith("•"):
+            parts = det_en.splitlines()
+            parts[0] = f"• Event Date & Context: {ev_date} — " + parts[0].lstrip("• ").strip()
+            det_en = "\n".join(parts)
+        else:
+            det_en = f"• Event Date: {ev_date}\n{det_en}"
+
+    if det_hi and "घटना तिथि" not in det_hi and "तिथि" not in det_hi and ev_date.lower() not in det_hi.lower():
+        if det_hi.startswith("•"):
+            parts = det_hi.splitlines()
+            parts[0] = f"• घटना तिथि व संदर्भ: {ev_date} — " + parts[0].lstrip("• ").strip()
+            det_hi = "\n".join(parts)
+        else:
+            det_hi = f"• घटना तिथि: {ev_date}\n{det_hi}"
+
+    updated["details"] = det_en
+    updated["details_hi"] = det_hi
+    return updated
+
+
 def strip_internal_flags(records: list[dict]) -> list[dict]:
     cleaned = []
     for r in records:
@@ -1421,8 +1452,8 @@ Active Section Window: {win_start} to {win_end}.
 RULES:
 - Include every distinct, verified current event (both major national events and smaller Haryana district/institutional updates) from the supplied headlines (aim for {target_items}+ items on full runs; NO upper cap). Do NOT create duplicate tiles for the same topic.
 - Use 4 "• " bullet points with clear topic labels in EN and HI (~110–145 words total across all 4 bullets):
-  EN: • Key Event / Context: ... / • Major Highlights & Figures: ... / • Significance / Impact: ... / • Exam Point: ...
-  HI: • मुख्य बिंदु / संदर्भ: ... / • प्रमुख तथ्य व आँकड़े: ... / • महत्व व प्रभाव: ... / • परीक्षा बिंदु: ...
+  EN: • Event Date & Context: <DD MMM YYYY or date range> — ... / • Major Highlights & Figures: ... / • Significance / Impact: ... / • Exam Point: ...
+  HI: • घटना तिथि व संदर्भ: <DD MMM YYYY या अवधि> — ... / • प्रमुख तथ्य व आँकड़े: ... / • महत्व व प्रभाव: ... / • परीक्षा बिंदु: ...
 - Include exact departments/vibhags, post/designation names, cadres/batches, village/district, acreage/cost/outlay, sports events/medals/distances, ranks, base years, and statutory/constitutional anchors.
 - Clean headings WITHOUT dates inside "title" or "title_hi". No job/recruitment notices, no MCQs/Q&A, no crime/accidents, and no coaching/Telegram promos.
 
@@ -1440,8 +1471,8 @@ Output ONLY a valid JSON array:
     "category": "Schemes & Welfare",
     "title": "Clean Topic Heading Without Date",
     "title_hi": "बिना तिथि का स्पष्ट हिंदी शीर्षक",
-    "details": "• Key Event / Context: ...\\n• Major Highlights & Figures: ...\\n• Significance / Impact: ...\\n• Exam Point: ...",
-    "details_hi": "• मुख्य बिंदु / संदर्भ: ...\\n• प्रमुख तथ्य व आँकड़े: ...\\n• महत्व व प्रभाव: ...\\n• परीक्षा बिंदु: ...",
+    "details": "• Event Date & Context: DD MMM YYYY — ...\\n• Major Highlights & Figures: ...\\n• Significance / Impact: ...\\n• Exam Point: ...",
+    "details_hi": "• घटना तिथि व संदर्भ: DD MMM YYYY — ...\\n• प्रमुख तथ्य व आँकड़े: ...\\n• महत्व व प्रभाव: ...\\n• परीक्षा बिंदु: ...",
     "official_source_url": ""
   }}
 ]
@@ -1489,8 +1520,8 @@ Output ONLY a valid JSON array:
     "category": "Economy & Trade",
     "title": "Clean Long Form Topic Heading Without Date",
     "title_hi": "बिना तिथि का स्पष्ट लॉन्ग-फॉर्म हिंदी शीर्षक",
-    "details": "• Background & Context: ...\\n• Key Provisions, Figures & Category Breakdown: ...\\n• Institutional, Policy & Legal Linkages: ...\\n• Regional & Sectoral Impact: ...\\n• Additional Points: ...\\n• Exam Perspective: ...",
-    "details_hi": "• पृष्ठभूमि एवं संदर्भ: ...\\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: ...\\n• संस्थागत, नीतिगत एवं कानूनी आयाम: ...\\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: ...\\n• अतिरिक्त बिंदु: ...\\n• परीक्षा दृष्टिकोण: ...",
+    "details": "• Key Event Date(s) & Timeline: DD MMM YYYY (or range / launch / effective date) ...\\n• Background & Context: ...\\n• Key Provisions, Figures & Category Breakdown: ...\\n• Institutional, Policy & Legal Linkages: ...\\n• Regional & Sectoral Impact: ...\\n• Additional Points: ...\\n• Exam Perspective: ...",
+    "details_hi": "• प्रमुख घटना तिथि व समयरेखा: DD MMM YYYY (या अवधि / लागू तिथि) ...\\n• पृष्ठभूमि एवं संदर्भ: ...\\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: ...\\n• संस्थागत, नीतिगत एवं कानूनी आयाम: ...\\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: ...\\n• अतिरिक्त बिंदु: ...\\n• परीक्षा दृष्टिकोण: ...",
     "official_source_urls": ["https://pib.gov.in/", "https://www.india.gov.in/"]
   }}
 ]
@@ -1899,6 +1930,10 @@ def main():
         self_dedupe_existing_tiles(final_pib_items, today_str, call_gemini_json, max_links=3, is_long_form=False),
         today_date,
     )
+
+    final_ca_items = [ensure_event_date_key_point(t, today_str) for t in final_ca_items]
+    final_long_form_items = [ensure_event_date_key_point(t, today_str) for t in final_long_form_items]
+    final_pib_items = [ensure_event_date_key_point(t, today_str) for t in final_pib_items]
 
     final_ca_items = strip_internal_flags(final_ca_items)
     final_long_form_items = strip_internal_flags(final_long_form_items)
