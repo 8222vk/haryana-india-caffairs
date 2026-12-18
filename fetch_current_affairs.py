@@ -182,8 +182,31 @@ def strip_official_line(details_text: str) -> str:
 
 def strip_official_and_additional(details_text: str) -> str:
     text = strip_official_line(details_text)
-    text = re.split(r"\n•\s*(?:Additional Facts?|अतिरिक्त तथ्य)\s*:", text, maxsplit=1)[0].strip()
+    text = re.split(
+        r"\n•\s*(?:Additional\s*Facts?|अतिरिक्त\s*तथ्य)\s*:",
+        text,
+        maxsplit=1,
+        flags=re.IGNORECASE,
+    )[0].strip()
     return text
+
+
+def enforce_detailed_tile_cap(details_text: str, max_bullets: int = 4, max_words_per_bullet: int = 42) -> str:
+    """Keeps merged Detailed tiles close to standard single-tile length."""
+    cleaned = strip_official_and_additional(details_text)
+    lines = [ln.strip() for ln in cleaned.splitlines() if ln.strip()]
+    out = []
+    for ln in lines:
+        if ln.startswith("•"):
+            words = ln.split()
+            if len(words) > max_words_per_bullet:
+                ln = " ".join(words[:max_words_per_bullet]).rstrip(".,;:") + "."
+            out.append(ln)
+            if len(out) >= max_bullets:
+                break
+        elif not out:
+            out.append(ln)
+    return "\n".join(out)
 
 
 def parse_ist_timestamp(ts_value) -> datetime | None:
@@ -728,10 +751,11 @@ def merge_same_topic_tiles(
             else (
                 "Keep the exact 4-bullet Standard Notes structure ('• Key Event / Context:', "
                 "'• Major Highlights & Figures:', '• Significance / Impact:', '• Exam Point:') in EN and HI. "
-                "Synthesize and condense overlapping details cleanly so the merged tile stays roughly the SAME size "
-                "as a normal detailed tile (or only slightly larger — NEVER double in length). "
-                "Return AT MOST 3 distinct, non-repetitive items in 'additional_facts' and 'additional_facts_hi'. "
-                "Do NOT include '• Additional Facts:' / '• अतिरिक्त तथ्य:' or '• Official Website:' / '• आधिकारिक वेबसाइट:' inside 'details' or 'details_hi'."
+                "STRICT SIZE LIMIT: Rewrite and condense concisely so the ENTIRE merged tile is roughly the SAME length "
+                "as ONE normal detailed tile (~110–145 words total across all 4 bullets; max ~35 words per bullet). "
+                "Do NOT concatenate both tiles' paragraphs. "
+                "Return AT MOST 3 short, distinct items in 'additional_facts' and 'additional_facts_hi'. "
+                "NEVER include '• Additional Facts:' / '• अतिरिक्त तथ्य:' or '• Official Website:' / '• आधिकारिक वेबसाइट:' inside 'details' or 'details_hi'."
             )
         )
         merge_prompt = f"""
@@ -766,16 +790,22 @@ Return ONLY a valid JSON array with 1 object:
                 (prev_t.get("official_source_urls") or []) + (new_t.get("official_source_urls") or [])
             ))
             add_en = normalize_additional_facts(
-                merged_raw.get("additional_facts") or (prev_t.get("additional_facts", []) + new_t.get("additional_facts", [])),
+                merged_raw.get("additional_facts")
+                or (prev_t.get("additional_facts", []) + new_t.get("additional_facts", [])),
                 max_facts=3,
             )[:3]
             add_hi = normalize_additional_facts(
-                merged_raw.get("additional_facts_hi") or (prev_t.get("additional_facts_hi", []) + new_t.get("additional_facts_hi", [])),
+                merged_raw.get("additional_facts_hi")
+                or (prev_t.get("additional_facts_hi", []) + new_t.get("additional_facts_hi", [])),
                 max_facts=3,
             )[:3]
+
             det_en = strip_official_and_additional(str(merged_raw.get("details", "")).strip() or new_t.get("details", ""))
             det_hi = strip_official_and_additional(str(merged_raw.get("details_hi", "")).strip() or new_t.get("details_hi", ""))
+
             if not is_long_form:
+                det_en = enforce_detailed_tile_cap(det_en, max_bullets=4, max_words_per_bullet=42)
+                det_hi = enforce_detailed_tile_cap(det_hi, max_bullets=4, max_words_per_bullet=45)
                 det_en = append_additional_facts_to_details(det_en, add_en, "Additional Facts", max_facts=3)
                 det_hi = append_additional_facts_to_details(det_hi, add_hi, "अतिरिक्त तथ्य", max_facts=3)
 
