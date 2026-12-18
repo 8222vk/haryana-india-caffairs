@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-18T13:39:46.382591+05:30",
-  "last_updated_ist": "18 Dec 2026, 01:39 PM IST",
+  "last_successful_run_ist": "2026-12-18T14:02:29.949814+05:30",
+  "last_updated_ist": "18 Dec 2026, 02:02 PM IST",
   "incremental_lookback_hours": 6,
   "window": "11 Dec 2026 to 18 Dec 2026",
   "short_notes_window": "11 Dec 2026 to 18 Dec 2026",
@@ -11,21 +11,12 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (11 Dec 2026 to 18 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 71,
-  "total_count": 140,
-  "long_form_count": 46,
+  "short_notes_count": 72,
+  "total_count": 141,
+  "long_form_count": 47,
   "pib_count": 41,
+  "statistical_count": 43,
   "short_notes_official_links": [
-    {
-      "domain": "mod.gov.in",
-      "label": "www.mod.gov.in",
-      "url": "https://www.mod.gov.in/"
-    },
-    {
-      "domain": "drdo.gov.in",
-      "label": "www.drdo.gov.in",
-      "url": "https://www.drdo.gov.in/"
-    },
     {
       "domain": "main.sci.gov.in",
       "label": "www.main.sci.gov.in",
@@ -37,24 +28,44 @@
       "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
     },
     {
+      "domain": "haryana.gov.in",
+      "label": "www.haryana.gov.in",
+      "url": "https://www.haryana.gov.in"
+    },
+    {
+      "domain": "prharyana.gov.in",
+      "label": "www.prharyana.gov.in",
+      "url": "https://prharyana.gov.in/"
+    },
+    {
       "domain": "india.gov.in",
       "label": "www.india.gov.in",
       "url": "https://www.india.gov.in/"
     },
     {
+      "domain": "mod.gov.in",
+      "label": "www.mod.gov.in",
+      "url": "https://www.mod.gov.in/"
+    },
+    {
+      "domain": "drdo.gov.in",
+      "label": "www.drdo.gov.in",
+      "url": "https://www.drdo.gov.in/"
+    },
+    {
+      "domain": "mospi.gov.in",
+      "label": "www.mospi.gov.in",
+      "url": "https://www.mospi.gov.in/"
+    },
+    {
+      "domain": "esankhyiki.mospi.gov.in",
+      "label": "www.esankhyiki.mospi.gov.in",
+      "url": "https://esankhyiki.mospi.gov.in/"
+    },
+    {
       "domain": "moef.gov.in",
       "label": "www.moef.gov.in",
       "url": "https://moef.gov.in/"
-    },
-    {
-      "domain": "yas.gov.in",
-      "label": "www.yas.gov.in",
-      "url": "http://yas.gov.in/"
-    },
-    {
-      "domain": "kheloindia.gov.in",
-      "label": "www.kheloindia.gov.in",
-      "url": "https://www.kheloindia.gov.in/"
     },
     {
       "domain": "commerce.gov.in",
@@ -72,14 +83,14 @@
       "url": "https://www.isro.gov.in/"
     },
     {
-      "domain": "haryana.gov.in",
-      "label": "www.haryana.gov.in",
-      "url": "https://www.haryana.gov.in"
+      "domain": "yas.gov.in",
+      "label": "www.yas.gov.in",
+      "url": "http://yas.gov.in/"
     },
     {
-      "domain": "prharyana.gov.in",
-      "label": "www.prharyana.gov.in",
-      "url": "https://prharyana.gov.in/"
+      "domain": "kheloindia.gov.in",
+      "label": "www.kheloindia.gov.in",
+      "url": "https://www.kheloindia.gov.in/"
     },
     {
       "domain": "rbi.org.in",
@@ -133,19 +144,21 @@
     }
   ],
   "short_notes_official_urls": [
-    "https://www.mod.gov.in/",
-    "https://www.drdo.gov.in/",
     "https://main.sci.gov.in/",
     "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+    "https://www.haryana.gov.in",
+    "https://prharyana.gov.in/",
     "https://www.india.gov.in/",
+    "https://www.mod.gov.in/",
+    "https://www.drdo.gov.in/",
+    "https://www.mospi.gov.in/",
+    "https://esankhyiki.mospi.gov.in/",
     "https://moef.gov.in/",
-    "http://yas.gov.in/",
-    "https://www.kheloindia.gov.in/",
     "https://www.commerce.gov.in/",
     "https://indiacode.gov.in",
     "https://www.isro.gov.in/",
-    "https://www.haryana.gov.in",
-    "https://prharyana.gov.in/",
+    "http://yas.gov.in/",
+    "https://www.kheloindia.gov.in/",
     "https://www.rbi.org.in/",
     "https://dbtindia.gov.in/",
     "https://www.meity.gov.in/",
@@ -157,9 +170,74 @@
     "https://www.greentribunal.gov.in/",
     "https://highcourtchd.gov.in/"
   ],
-  "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body. It is made strictly for educational purposes. Always verify government schemes, dates, and information through official government websites. We provide some official government website links for verification (www.mod.gov.in, www.drdo.gov.in, www.main.sci.gov.in, www.pib.gov.in, www.india.gov.in, www.moef.gov.in, www.yas.gov.in, www.kheloindia.gov.in, www.commerce.gov.in, www.indiacode.gov.in, www.isro.gov.in, www.haryana.gov.in, www.prharyana.gov.in, www.rbi.org.in, www.dbtindia.gov.in, www.meity.gov.in, www.education.gov.in, www.mohfw.gov.in, www.icmr.gov.in, www.indiabudget.gov.in, www.mof.gov.in, www.greentribunal.gov.in, www.highcourtchd.gov.in), and you can also verify independently on other official government websites.",
-  "short_notes_disclaimer_hi": "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था का प्रतिनिधित्व नहीं करता है। यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट से पुष्टि करें। सुविधा के लिए हम कुछ आधिकारिक सरकारी वेबसाइट लिंक देते हैं (www.mod.gov.in, www.drdo.gov.in, www.main.sci.gov.in, www.pib.gov.in, www.india.gov.in, www.moef.gov.in, www.yas.gov.in, www.kheloindia.gov.in, www.commerce.gov.in, www.indiacode.gov.in, www.isro.gov.in, www.haryana.gov.in, www.prharyana.gov.in, www.rbi.org.in, www.dbtindia.gov.in, www.meity.gov.in, www.education.gov.in, www.mohfw.gov.in, www.icmr.gov.in, www.indiabudget.gov.in, www.mof.gov.in, www.greentribunal.gov.in, www.highcourtchd.gov.in), और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं पुष्टि कर सकते हैं।",
+  "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body. It is made strictly for educational purposes. Always verify government schemes, dates, and information through official government websites. We provide some official government website links for verification (www.main.sci.gov.in, www.pib.gov.in, www.haryana.gov.in, www.prharyana.gov.in, www.india.gov.in, www.mod.gov.in, www.drdo.gov.in, www.mospi.gov.in, www.esankhyiki.mospi.gov.in, www.moef.gov.in, www.commerce.gov.in, www.indiacode.gov.in, www.isro.gov.in, www.yas.gov.in, www.kheloindia.gov.in, www.rbi.org.in, www.dbtindia.gov.in, www.meity.gov.in, www.education.gov.in, www.mohfw.gov.in, www.icmr.gov.in, www.indiabudget.gov.in, www.mof.gov.in, www.greentribunal.gov.in, www.highcourtchd.gov.in), and you can also verify independently on other official government websites.",
+  "short_notes_disclaimer_hi": "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था का प्रतिनिधित्व नहीं करता है। यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट से पुष्टि करें। सुविधा के लिए हम कुछ आधिकारिक सरकारी वेबसाइट लिंक देते हैं (www.main.sci.gov.in, www.pib.gov.in, www.haryana.gov.in, www.prharyana.gov.in, www.india.gov.in, www.mod.gov.in, www.drdo.gov.in, www.mospi.gov.in, www.esankhyiki.mospi.gov.in, www.moef.gov.in, www.commerce.gov.in, www.indiacode.gov.in, www.isro.gov.in, www.yas.gov.in, www.kheloindia.gov.in, www.rbi.org.in, www.dbtindia.gov.in, www.meity.gov.in, www.education.gov.in, www.mohfw.gov.in, www.icmr.gov.in, www.indiabudget.gov.in, www.mof.gov.in, www.greentribunal.gov.in, www.highcourtchd.gov.in), और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं पुष्टि कर सकते हैं।",
   "short_notes": [
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Judiciary & Legal",
+      "question": "Which court dismissed the review petition filed by a convict against conviction in the Bilkis Bano case citing an inordinate delay of 1,431 days?",
+      "question_hi": "किस अदालत ने 1,431 दिनों की अत्यधिक देरी का हवाला देते हुए बिल्कीस बानो मामले में दोषसिद्धि के खिलाफ एक दोषी द्वारा दायर समीक्षा याचिका को खारिज कर दिया?",
+      "answer": "The Supreme Court of India",
+      "answer_hi": "भारत का सर्वोच्च न्यायालय",
+      "text": "Which court dismissed the review petition filed by a convict against conviction in the Bilkis Bano case citing an inordinate delay of 1,431 days?",
+      "text_hi": "किस अदालत ने 1,431 दिनों की अत्यधिक देरी का हवाला देते हुए बिल्कीस बानो मामले में दोषसिद्धि के खिलाफ एक दोषी द्वारा दायर समीक्षा याचिका को खारिज कर दिया?",
+      "additional_facts": [
+        "The Supreme Court also refused to grant convicts any postponement or 'breathing time' to surrender by January 20.",
+        "The apex court allowed Bilkis Bano to be impleaded to contest the convicts' appeal, reaffirming that the victim has a right to be heard."
+      ],
+      "additional_facts_hi": [
+        "शीर्ष अदालत ने दोषियों को 20 जनवरी तक आत्मसमर्पण करने के लिए किसी भी तरह की मोहलत देने से भी इनकार कर दिया।",
+        "शीर्ष अदालत ने बिल्कीस बानो को दोषियों की अपील का विरोध करने के लिए पक्षकार बनने की अनुमति दी, यह दोहराते हुए कि पीड़ित को सुने जाने का अधिकार है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "Haryana",
+      "category": "Law & Order",
+      "question": "Jahnvi Malik, an operative of which notorious gang accused of luring gangster Sunny Ritoliya to a Rohtak dhaba shootout, was recently detained in Azerbaijan and brought back to India?",
+      "question_hi": "रोहतक के एक ढाबे पर हुई गोलीबारी में गैंगस्टर सनी रितोलिया को फंसाने की आरोपी, किस कुख्यात गिरोह की गुर्गें जान्हवी मलिक को हाल ही में अज़रबैजान में हिरासत में लेकर भारत लाया गया?",
+      "answer": "Himanshu Bhau gang",
+      "answer_hi": "हिमांशु भाऊ गिरोह",
+      "text": "Jahnvi Malik, an operative of which notorious gang accused of luring gangster Sunny Ritoliya to a Rohtak dhaba shootout, was recently detained in Azerbaijan and brought back to India?",
+      "text_hi": "रोहतक के एक ढाबे पर हुई गोलीबारी में गैंगस्टर सनी रितोलिया को फंसाने की आरोपी, किस कुख्यात गिरोह की गुर्गें जान्हवी मलिक को हाल ही में अज़रबैजान में हिरासत में लेकर भारत लाया गया?",
+      "additional_facts": [
+        "The accused woman was wanted in connection with the Rohtak shootout that took place last month.",
+        "She was successfully tracked down and detained in Azerbaijan before being brought back to India by law enforcement agencies."
+      ],
+      "additional_facts_hi": [
+        "यह महिला आरोपी पिछले महीने रोहतक में हुई गोलीबारी की घटना के सिलसिले में वांछित थी।",
+        "कानून प्रवर्तन एजेंसियों द्वारा भारत वापस लाए जाने से पहले उसे अज़रबैजान में ट्रैक किया गया और हिरासत में लिया गया।"
+      ],
+      "verified_sources": [],
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Technology & Economy",
+      "question": "Which regulatory body imposed a record fine on TikTok following a sweeping investigation launched in 2024 into the platform's 'addictive design'?",
+      "question_hi": "प्लेटफॉर्म के 'नशे की लत लगाने वाले डिजाइन' (addictive design) पर 2024 में शुरू की गई व्यापक जांच के बाद किस विनियामक निकाय ने टिकटॉक पर रिकॉर्ड जुर्माना लगाया?",
+      "answer": "The European Commission (the main executive arm of the European Union)",
+      "answer_hi": "यूरोपीय आयोग (यूरोपीय संघ की मुख्य कार्यकारी शाखा)",
+      "text": "Which regulatory body imposed a record fine on TikTok following a sweeping investigation launched in 2024 into the platform's 'addictive design'?",
+      "text_hi": "प्लेटफॉर्म के 'नशे की लत लगाने वाले डिजाइन' (addictive design) पर 2024 में शुरू की गई व्यापक जांच के बाद किस विनियामक निकाय ने टिकटॉक पर रिकॉर्ड जुर्माना लगाया?",
+      "additional_facts": [
+        "The European Commission's investigation specifically targeted the addictive design features integrated within the popular short-video application.",
+        "This regulatory action highlights increasing global scrutiny on social media platforms regarding user well-being and digital addiction."
+      ],
+      "additional_facts_hi": [
+        "यूरोपीय आयोग की जांच ने विशेष रूप से लोकप्रिय शॉर्ट-वीडियो एप्लिकेशन के भीतर एकीकृत व्यसनी डिजाइन सुविधाओं को लक्षित किया।",
+        "यह विनियामक कार्रवाई उपयोगकर्ता की भलाई और डिजिटल लत के संबंध में सोशल मीडिया प्लेटफार्मों पर बढ़ती वैश्विक जांच को उजागर करती है।"
+      ],
+      "verified_sources": [],
+      "cross_verified": false
+    },
     {
       "date": "18 Dec 2026",
       "region": "India",
@@ -177,29 +255,6 @@
       "additional_facts_hi": [
         "अदालत ने यह पाते हुए सभी आरोपियों को बरी कर दिया कि अभियोजन पक्ष आरोप साबित करने में विफल रहा।",
         "यह मामला केरल के पानूर में 2015 की एक हाई-प्रोफाइल हत्या की घटना से जुड़ा है।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
-    },
-    {
-      "date": "18 Dec 2026",
-      "region": "India",
-      "category": "Judiciary & Legal",
-      "question": "The Supreme Court dismissed the review petition of which convict in the Bilkis Bano case due to a delay of 1,431 days?",
-      "question_hi": "सुप्रीम कोर्ट ने 1,431 दिनों की देरी के कारण बिलकिस बानो मामले में किस दोषी की समीक्षा याचिका खारिज कर दी?",
-      "answer": "Convict Chandana.",
-      "answer_hi": "दोषी चंदना की।",
-      "text": "The Supreme Court dismissed the review petition of which convict in the Bilkis Bano case due to a delay of 1,431 days?",
-      "text_hi": "सुप्रीम कोर्ट ने 1,431 दिनों की देरी के कारण बिलकिस बानो मामले में किस दोषी की समीक्षा याचिका खारिज कर दी?",
-      "additional_facts": [
-        "The apex court held that the plea was barred by an inordinate delay of 1,431 days.",
-        "The court also ruled that no case for review had been made out on merits."
-      ],
-      "additional_facts_hi": [
-        "शीर्ष अदालत ने माना कि याचिका 1,431 दिनों की अत्यधिक देरी से बाधित थी।",
-        "अदालत ने यह भी फैसला सुनाया कि गुण-दोष के आधार पर समीक्षा का कोई मामला नहीं बनता है।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -269,27 +324,6 @@
       "additional_facts_hi": [
         "स्थल पर व्यापक खोज अभियानों के जारी रहने के कारण बचाव दलों ने और शव बरामद किए.",
         "प्रमुख खनन दुर्घटनाओं के दौरान अक्सर कोल इंडिया के संचालन और सुरक्षा प्रोटोकॉल की जांच की जाती है."
-      ],
-      "verified_sources": [],
-      "cross_verified": false
-    },
-    {
-      "date": "18 Dec 2026",
-      "region": "Haryana",
-      "category": "Law & Order",
-      "question": "Which influencer and shooting suspect was recently brought back to India from Baku, Azerbaijan, in connection with the Rohtak dhaba shootout case?",
-      "question_hi": "रोहतक ढाबा गोलीबारी मामले के संबंध में किस सोशल मीडिया इन्फ्लुएंसर और गोलीबारी की संदिग्ध को हाल ही में बाकू, अज़रबैजान से भारत वापस लाया गया?",
-      "answer": "Jhanvi Malik",
-      "answer_hi": "जान्हवी मलिक",
-      "text": "Which influencer and shooting suspect was recently brought back to India from Baku, Azerbaijan, in connection with the Rohtak dhaba shootout case?",
-      "text_hi": "रोहतक ढाबा गोलीबारी मामले के संबंध में किस सोशल मीडिया इन्फ्लुएंसर और गोलीबारी की संदिग्ध को हाल ही में बाकू, अज़रबैजान से भारत वापस लाया गया?",
-      "additional_facts": [
-        "Jhanvi Malik is accused of luring gangster Sunny Ritoliya to the Rohtak shootout.",
-        "She was detained in Baku, Azerbaijan, before being brought back to India."
-      ],
-      "additional_facts_hi": [
-        "जान्हवी मलिक पर गैंगस्टर सनी रितोलिया को रोहतक गोलीबारी में फंसाने का आरोप है.",
-        "भारत वापस लाए जाने से पहले उसे अज़रबैजान के बाकू में हिरासत में लिया गया था."
       ],
       "verified_sources": [],
       "cross_verified": false
@@ -1837,10 +1871,8 @@
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -2029,6 +2061,127 @@
     {
       "date": "18 Dec 2026",
       "region": "India",
+      "category": "Legal & Judiciary",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Supreme Court Dismisses Convict's Review Petition in Bilkis Bano Case",
+      "title_hi": "सुप्रीम कोर्ट ने बिलकिस बानो मामले में दोषी की समीक्षा याचिका खारिज की",
+      "details": "• Key Event / Context: The Supreme Court dismissed a convict's review petition challenging conviction in the Bilkis Bano case.\n• Major Highlights & Figures: The plea was barred by an inordinate delay of 1,431 days; the court refused any surrender extension beyond January 20.\n• Significance / Impact: Reaffirms strict legal timelines, upholds accountability, and mandates victim participation by allowing Bilkis Bano to contest appeals.\n• Exam Point: Article 137 of the Indian Constitution empowers the Supreme Court to review its own judgments and orders.\n• Additional Facts:\n➤ Article 137 of the Indian Constitution empowers the Supreme Court to review its own judgments and orders.\n➤ The Supreme Court Rules, 2013, mandate that a review petition must be filed within 30 days from the date of the judgment.\n➤ The Bilkis Bano case serves as a landmark precedent regarding the rule of law and victims' rights.\n• Official Website: https://www.mod.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: सुप्रीम कोर्ट ने बिलकिस बानो मामले में दोषसिद्धि को चुनौती देने वाली दोषी की समीक्षा याचिका को खारिज कर दिया।\n• प्रमुख तथ्य व आँकड़े: याचिका 1,431 दिनों की अत्यधिक देरी से बाधित थी; अदालत ने 20 जनवरी के बाद आत्मसमर्पण की मोहलत देने से इनकार किया।\n• महत्व व प्रभाव: सख्त समय सीमा और जवाबदेही की पुष्टि करता है, तथा बिलकिस बानो को पक्षकार बनाकर पीड़िता की सुनवाई सुनिश्चित करता है।\n• परीक्षा बिंदु: भारतीय संविधान का अनुच्छेद 137 सुप्रीम कोर्ट को अपने निर्णयों की समीक्षा करने की शक्ति प्रदान करता है।\n• अतिरिक्त तथ्य:\n➤ भारतीय संविधान का अनुच्छेद 137 सर्वोच्च न्यायालय को अपने स्वयं के निर्णयों और आदेशों की समीक्षा करने का अधिकार देता है।\n➤ सर्वोच्च न्यायालय नियम, 2013 के अनुसार, समीक्षा याचिका निर्णय की तारीख से 30 दिनों के भीतर दायर की जानी चाहिए।\n➤ बिलकिस बानो मामला कानून के शासन और पीड़ितों के अधिकारों के संबंध में एक ऐतिहासिक मिसाल है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
+      "lang_hi": "सुप्रीम कोर्ट ने बिलकिस बानो मामले में दोषी की समीक्षा याचिका खारिज की",
+      "additional_facts": [
+        "Article 137 of the Indian Constitution empowers the Supreme Court to review its own judgments and orders.",
+        "The Supreme Court Rules, 2013, mandate that a review petition must be filed within 30 days from the date of the judgment.",
+        "The Bilkis Bano case serves as a landmark precedent regarding the rule of law and victims' rights."
+      ],
+      "additional_facts_hi": [
+        "भारतीय संविधान का अनुच्छेद 137 सर्वोच्च न्यायालय को अपने स्वयं के निर्णयों और आदेशों की समीक्षा करने का अधिकार देता है।",
+        "सर्वोच्च न्यायालय नियम, 2013 के अनुसार, समीक्षा याचिका निर्णय की तारीख से 30 दिनों के भीतर दायर की जानी चाहिए।",
+        "बिलकिस बानो मामला कानून के शासन और पीड़ितों के अधिकारों के संबंध में एक ऐतिहासिक मिसाल है।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in/"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "education.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Security & Enforcement",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Accused in Rohtak Shootout Extradited from Azerbaijan",
+      "title_hi": "रोहतक गोलीबारी की आरोपी अज़रबैजान से प्रत्यर्पित",
+      "details": "• Key Event / Context: The European Commission imposed a record fine on TikTok following a sweeping investigation launched in 2024 into the platform's digital operations.\n• Major Highlights & Figures: The regulatory action specifically targeted the addictive design features integrated within the popular short-form video application.\n• Significance / Impact: This landmark ruling underscores stricter enforcement of digital regulations and user protection standards within the European Union markets.\n• Exam Point: The European Commission is the politically independent executive arm of the European Union responsible for proposing legislation and enforcing EU law.\n• Additional Facts:\n➤ The European Commission imposed a record fine on TikTok following an investigation launched into its digital operations.\n➤ The regulatory action specifically targeted the addictive design features integrated within the short-form video application.\n➤ The European Commission serves as the politically independent executive arm of the European Union responsible for enforcing EU law.\n• Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: यूरोपीय आयोग ने टिकटॉक के डिजिटल संचालन की 2024 में शुरू की गई व्यापक जांच के बाद उस पर भारी जुर्माना लगाया है।\n• प्रमुख तथ्य व आँकड़े: विनियामक कार्रवाई विशेष रूप से लोकप्रिय शॉर्ट-वीडियो एप्लिकेशन के भीतर एकीकृत व्यसनी डिज़ाइन सुविधाओं को लक्षित करती है।\n• महत्व व प्रभाव: यह ऐतिहासिक फैसला यूरोपीय संघ के बाजारों के भीतर डिजिटल नियमों और उपयोगकर्ता सुरक्षा मानकों के सख्त प्रवर्तन को रेखांकित करता है।\n• परीक्षा बिंदु: यूरोपीय आयोग यूरोपीय संघ की स्वतंत्र कार्यकारी शाखा है जो कानून प्रस्तावित करने और यूरोपीय संघ के कानून को लागू करने के लिए जिम्मेदार है।\n• अतिरिक्त तथ्य:\n➤ यूरोपीय आयोग ने टिकटॉक के डिजिटल संचालन की जांच के बाद उस पर भारी जुर्माना लगाया है।\n➤ विनियामक कार्रवाई ने विशेष रूप से शॉर्ट-वीडियो एप्लिकेशन के भीतर एकीकृत व्यसनी डिज़ाइन सुविधाओं को लक्षित किया।\n➤ यूरोपीय आयोग यूरोपीय संघ की स्वतंत्र कार्यकारी शाखा है जो कानून लागू करने के लिए जिम्मेदार है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "रोहतक गोलीबारी की आरोपी अज़रबैजान से प्रत्यर्पित",
+      "additional_facts": [
+        "The European Commission imposed a record fine on TikTok following an investigation launched into its digital operations.",
+        "The regulatory action specifically targeted the addictive design features integrated within the short-form video application.",
+        "The European Commission serves as the politically independent executive arm of the European Union responsible for enforcing EU law."
+      ],
+      "additional_facts_hi": [
+        "यूरोपीय आयोग ने टिकटॉक के डिजिटल संचालन की जांच के बाद उस पर भारी जुर्माना लगाया है।",
+        "विनियामक कार्रवाई ने विशेष रूप से शॉर्ट-वीडियो एप्लिकेशन के भीतर एकीकृत व्यसनी डिज़ाइन सुविधाओं को लक्षित किया।",
+        "यूरोपीय आयोग यूरोपीय संघ की स्वतंत्र कार्यकारी शाखा है जो कानून लागू करने के लिए जिम्मेदार है।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://prharyana.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "prharyana.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "prharyana.gov.in",
+          "label": "www.prharyana.gov.in",
+          "url": "https://prharyana.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
       "category": "Judiciary & Legal",
       "source_badge": "CA",
       "is_pib": false,
@@ -2080,66 +2233,6 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
-    },
-    {
-      "date": "18 Dec 2026",
-      "region": "India",
-      "category": "Legal & Judiciary",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Supreme Court Dismisses Convict Chandana's Review Petition in Bilkis Bano Case",
-      "title_hi": "सुप्रीम कोर्ट ने बिलकिस बानो मामले में दोषी चंदना की समीक्षा याचिका खारिज की",
-      "details": "• Key Event / Context: The Supreme Court of India formally dismissed a review petition filed by convict Chandana challenging her conviction in the landmark Bilkis Bano case.\n• Major Highlights & Figures: The apex court held that the plea was barred by an inordinate delay of 1,431 days and lacked merit.\n• Significance / Impact: Reaffirms the judicial stance on maintaining strict timelines for legal appeals and upholding accountability in historical criminal verdicts.\n• Exam Point: Supreme Court review petition guidelines and timelines under procedural law.\n• Additional Facts:\n➤ Article 137 of the Indian Constitution empowers the Supreme Court to review its own judgments.\n➤ The Supreme Court Rules, 2013, mandate that a review petition must be filed within 30 days from the date of the judgment.\n➤ The Bilkis Bano case is a landmark precedent regarding the remission of sentences and the rule of law.\n• Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://main.sci.gov.in/",
-      "details_hi": "• मुख्य बिंदु / संदर्भ: भारत के सर्वोच्च न्यायालय ने ऐतिहासिक बिलकिस बानो मामले में अपनी दोषसिद्धि को चुनौती देने वाली दोषी चंदना की समीक्षा याचिका को औपचारिक रूप से खारिज कर दिया है।\n• प्रमुख तथ्य व आँकड़े: शीर्ष अदालत ने माना कि याचिका 1,431 दिनों की अत्यधिक देरी से बाधित थी और इसमें कोई दम नहीं था।\n• महत्व व प्रभाव: यह फैसला कानूनी अपीलों के लिए सख्त समय सीमा बनाए रखने और ऐतिहासिक आपराधिक फैसलों में जवाबदेही बनाए रखने के न्यायिक रुख की पुष्टि करता है।\n• परीक्षा बिंदु: प्रक्रिया कानून के तहत सुप्रीम कोर्ट समीक्षा याचिका के नियम और समय सीमा।\n• अतिरिक्त तथ्य:\n➤ भारतीय संविधान का अनुच्छेद 137 सर्वोच्च न्यायालय को अपने स्वयं के निर्णयों की समीक्षा करने का अधिकार देता है।\n➤ सर्वोच्च न्यायालय नियम, 2013 के अनुसार, समीक्षा याचिका निर्णय की तारीख से 30 दिनों के भीतर दायर की जानी चाहिए।\n➤ बिलकिस बानो मामला सजा में छूट और कानून के शासन के संबंध में एक ऐतिहासिक मिसाल है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://main.sci.gov.in/",
-      "lang_hi": "सुप्रीम कोर्ट ने बिलकिस बानो मामले में दोषी चंदना की समीक्षा याचिका खारिज की",
-      "additional_facts": [
-        "Article 137 of the Indian Constitution empowers the Supreme Court to review its own judgments.",
-        "The Supreme Court Rules, 2013, mandate that a review petition must be filed within 30 days from the date of the judgment.",
-        "The Bilkis Bano case is a landmark precedent regarding the remission of sentences and the rule of law."
-      ],
-      "additional_facts_hi": [
-        "भारतीय संविधान का अनुच्छेद 137 सर्वोच्च न्यायालय को अपने स्वयं के निर्णयों की समीक्षा करने का अधिकार देता है।",
-        "सर्वोच्च न्यायालय नियम, 2013 के अनुसार, समीक्षा याचिका निर्णय की तारीख से 30 दिनों के भीतर दायर की जानी चाहिए।",
-        "बिलकिस बानो मामला सजा में छूट और कानून के शासन के संबंध में एक ऐतिहासिक मिसाल है।"
-      ],
-      "official_source_url": "https://www.mod.gov.in/",
-      "official_source_domain": "mod.gov.in",
-      "official_source_urls": [
-        "https://www.mod.gov.in/",
-        "https://www.drdo.gov.in/",
-        "https://main.sci.gov.in/"
-      ],
-      "official_source_domains": [
-        "mod.gov.in",
-        "drdo.gov.in",
-        "main.sci.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "mod.gov.in",
-          "label": "www.mod.gov.in",
-          "url": "https://www.mod.gov.in/"
-        },
-        {
-          "domain": "drdo.gov.in",
-          "label": "www.drdo.gov.in",
-          "url": "https://www.drdo.gov.in/"
-        },
-        {
-          "domain": "main.sci.gov.in",
-          "label": "www.main.sci.gov.in",
-          "url": "https://main.sci.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://main.sci.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://main.sci.gov.in/",
       "verified_sources": [
         "The Hindu"
       ],
@@ -2260,10 +2353,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://dbtindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://dbtindia.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -2440,10 +2531,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.indiabudget.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -2558,10 +2647,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -2618,10 +2705,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -2858,10 +2943,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3092,10 +3175,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3272,10 +3353,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.rbi.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3452,10 +3531,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3512,10 +3589,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.education.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.education.gov.in/, https://www.rbi.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3634,10 +3709,8 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://agriwelfare.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://agriwelfare.gov.in/, https://www.mod.gov.in/",
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3696,10 +3769,8 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://indiacode.gov.in/, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://indiacode.gov.in/, http://yas.gov.in/",
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3758,10 +3829,8 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://agriwelfare.gov.in/, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://agriwelfare.gov.in/, http://yas.gov.in/",
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3820,10 +3889,8 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://www.mod.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://www.mod.gov.in/, https://indiacode.gov.in/",
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3882,10 +3949,8 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://agriwelfare.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://agriwelfare.gov.in/, https://moef.gov.in/",
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4006,10 +4071,8 @@
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://dbtindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://dbtindia.gov.in/",
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4068,10 +4131,8 @@
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.legislative.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.legislative.gov.in/",
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4252,10 +4313,8 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.mod.gov.in/",
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4494,10 +4553,8 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://www.mohfw.gov.in/, https://prharyana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://www.mohfw.gov.in/, https://prharyana.gov.in/",
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4616,8 +4673,10 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://delhihighcourt.nic.in/web/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://delhihighcourt.nic.in/web/, https://www.kheloindia.gov.in/",
       "merged_updated": true,
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -4676,10 +4735,8 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in/",
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4738,10 +4795,8 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://www.mod.gov.in/, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://www.mod.gov.in/, http://yas.gov.in/",
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4800,10 +4855,8 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://www.mohfw.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://www.mohfw.gov.in/, https://www.mod.gov.in/",
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4862,10 +4915,8 @@
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://haryanaassembly.gov.in/, https://www.legislative.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://haryanaassembly.gov.in/, https://www.legislative.gov.in/",
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5044,10 +5095,8 @@
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5106,10 +5155,8 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://agriwelfare.gov.in/, https://prharyana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://agriwelfare.gov.in/, https://prharyana.gov.in/",
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5167,10 +5214,8 @@
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5397,10 +5442,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5456,10 +5499,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5515,10 +5556,8 @@
       "requires_official_source": false,
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.niti.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.niti.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5747,10 +5786,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5928,8 +5965,10 @@
       "requires_official_source": false,
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6220,10 +6259,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.education.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.education.gov.in/, https://www.commerce.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6398,10 +6435,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.indiabudget.gov.in/, https://mof.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.indiabudget.gov.in/, https://mof.gov.in/, https://www.rbi.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6516,10 +6551,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6696,10 +6729,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6756,10 +6787,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mohfw.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6932,10 +6961,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -7108,10 +7135,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -7169,10 +7194,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -7521,10 +7544,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -7637,10 +7658,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://main.sci.gov.in/, https://www.education.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://main.sci.gov.in/, https://www.education.gov.in/, https://www.rbi.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -7696,10 +7715,8 @@
       "requires_official_source": false,
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.commerce.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -7875,10 +7892,8 @@
       "requires_official_source": false,
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -8050,10 +8065,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -8109,10 +8122,8 @@
       "requires_official_source": false,
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.education.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.education.gov.in/, https://www.rbi.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -8406,10 +8417,8 @@
       "requires_official_source": false,
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, http://yas.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -8465,8 +8474,10 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.mha.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.mha.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -8522,10 +8533,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -8583,10 +8592,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://main.sci.gov.in/, https://highcourtchd.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://main.sci.gov.in/, https://highcourtchd.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -8644,10 +8651,8 @@
       "requires_official_source": false,
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -8929,10 +8934,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -9106,10 +9109,8 @@
       "requires_official_source": false,
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -9167,10 +9168,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.indiabudget.gov.in/, https://mof.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.indiabudget.gov.in/, https://mof.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -9228,10 +9227,8 @@
       "requires_official_source": false,
       "official_source_label": "Official Website: https://www.isro.gov.in/, https://www.education.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.isro.gov.in/, https://www.education.gov.in/, https://www.commerce.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -9289,10 +9286,8 @@
       "requires_official_source": false,
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -9586,10 +9581,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.education.gov.in/, https://www.mha.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.education.gov.in/, https://www.mha.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -10054,8 +10047,10 @@
       "additional_facts": [],
       "additional_facts_hi": [],
       "merged_updated": true,
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -10183,10 +10178,8 @@
         "इस आपदा में वेंटिलेशन पंखों की विफलता के कारण मीथेन का संचय हुआ।"
       ],
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -10253,24 +10246,24 @@
       "category": "Judiciary & Constitutional Law",
       "source_badge": "LONG_FORM",
       "is_long_form": true,
-      "title": "Supreme Court Jurisprudence on Review Petitions and Legal Delays",
-      "title_hi": "समीक्षा याचिकाओं और कानूनी देरी पर सर्वोच्च न्यायालय का न्यायशास्त्र",
-      "details": "• Background & Context: The Supreme Court dismissed a review petition in the Bilkis Bano case, citing an inordinate delay of 1,431 days. This reinforces the court's strict stance on the limitation period for seeking judicial review.\n• Key Provisions & Legal Principles: Under Order XLVII of the Supreme Court Rules, 2013, a review petition must be filed within 30 days from the date of the judgment. The court emphasized that 'delay' is not merely a procedural hurdle but a substantive bar to justice when not accompanied by a valid explanation.\n• Institutional Linkages: The ruling highlights the principle of 'Finality of Judgments' which is essential for the rule of law. It prevents the reopening of settled cases without compelling legal grounds.\n• Legal Analysis: The court clarified that even if a review petition is filed, it must satisfy the 'error apparent on the face of the record' test. The dismissal on grounds of delay (1,431 days) serves as a precedent for maintaining judicial efficiency.\n• Additional Points: The court also addressed the Indira Jaising plea regarding the UGC panel’s terms of reference, asserting its independent authority to decide questions of law, thereby maintaining the separation of powers.\n• Exam Perspective: Understand the scope of Article 137 (Review of judgments by SC) and the importance of the 'Limitation Act' in judicial proceedings. Focus on the balance between 'Substantive Justice' and 'Procedural Finality'.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://main.sci.gov.in/, https://www.education.gov.in/",
-      "details_hi": "• पृष्ठभूमि एवं संदर्भ: सर्वोच्च न्यायालय ने बिलकिस बानो मामले में 1,431 दिनों की अत्यधिक देरी का हवाला देते हुए एक समीक्षा याचिका खारिज कर दी। यह न्यायिक समीक्षा की मांग के लिए सीमा अवधि पर न्यायालय के सख्त रुख को पुष्ट करता है।\n• प्रमुख प्रावधान एवं कानूनी सिद्धांत: सर्वोच्च न्यायालय नियम, 2013 के आदेश XLVII के तहत, समीक्षा याचिका निर्णय की तारीख से 30 दिनों के भीतर दायर की जानी चाहिए। न्यायालय ने जोर दिया कि 'देरी' केवल एक प्रक्रियात्मक बाधा नहीं है, बल्कि उचित स्पष्टीकरण के बिना यह न्याय के लिए एक ठोस बाधा है।\n• संस्थागत आयाम: यह निर्णय 'निर्णयों की अंतिमता' (Finality of Judgments) के सिद्धांत को उजागर करता है जो कानून के शासन के लिए आवश्यक है। यह ठोस कानूनी आधार के बिना तय मामलों को फिर से खोलने से रोकता है।\n• कानूनी विश्लेषण: न्यायालय ने स्पष्ट किया कि समीक्षा याचिका को 'रिकॉर्ड के चेहरे पर स्पष्ट त्रुटि' (error apparent on the face of the record) के परीक्षण को पूरा करना होगा। देरी (1,431 दिन) के आधार पर खारिज करना न्यायिक दक्षता बनाए रखने के लिए एक मिसाल है।\n• अतिरिक्त बिंदु: न्यायालय ने यूजीसी पैनल के संदर्भ की शर्तों पर इंदिरा जयसिंह की याचिका को भी संबोधित किया, जिसमें कानून के सवालों पर निर्णय लेने के अपने स्वतंत्र अधिकार पर जोर दिया गया, जिससे शक्तियों का पृथक्करण बना रहे।\n• परीक्षा दृष्टिकोण: अनुच्छेद 137 (सर्वोच्च न्यायालय द्वारा निर्णयों की समीक्षा) के दायरे और न्यायिक कार्यवाही में 'परिसीमा अधिनियम' (Limitation Act) के महत्व को समझें। 'सारवान न्याय' और 'प्रक्रियात्मक अंतिमता' के बीच संतुलन पर ध्यान दें।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://main.sci.gov.in/, https://www.education.gov.in/",
-      "lang_hi": "समीक्षा याचिकाओं और कानूनी देरी पर सर्वोच्च न्यायालय का न्यायशास्त्र",
+      "title": "Supreme Court Jurisprudence on Review Petitions, Procedural Integrity, and Victim Rights in the Bilkis Bano Case",
+      "title_hi": "बिलकिस बानो मामले में समीक्षा याचिकाओं, प्रक्रियात्मक अखंडता और पीड़ित अधिकारों पर सर्वोच्च न्यायालय का न्यायशास्त्र",
+      "details": "• Background & Context: The Bilkis Bano case, stemming from the 2002 Gujarat riots, has witnessed significant legal developments regarding the conviction and sentencing of the accused. The Supreme Court dismissed a review petition filed by convict Chandana, citing an inordinate delay of 1,431 days. This reinforces the court's strict stance on the limitation period for seeking judicial review and maintains judicial efficiency.\n• Key Provisions & Legal Principles: Under Order XLVII of the Supreme Court Rules, 2013, a review petition must be filed within 30 days from the date of the judgment. The court emphasized that 'delay' is not merely a procedural hurdle but a substantive bar to justice when not accompanied by a valid explanation. Furthermore, the Court denied the convicts 'breathing time' to surrender, rejecting their pleas for postponement beyond the January 20 deadline, and reaffirmed the principle of 'audi alteram partem' (hear the other side), allowing Bilkis Bano to be impleaded in the convicts' appeals, noting that the victim must be a party to proceedings where their interests are directly affected.\n• Institutional & Legal Linkages: The ruling highlights the principle of 'Finality of Judgments' which is essential for the rule of law, preventing the reopening of settled cases without compelling legal grounds. It underscores the importance of the Code of Criminal Procedure (CrPC), the Bharatiya Nagarik Suraksha Sanhita (BNSS), and the Limitation Act regarding victim rights and procedural integrity in criminal appeals.\n• Legal Analysis: The court clarified that even if a review petition is filed, it must satisfy the 'error apparent on the face of the record' test. The dismissal on grounds of delay (1,431 days) and the refusal to grant extensions for surrender signal a zero-tolerance policy toward attempts to circumvent judicial orders, reinforcing the finality of criminal convictions.\n• Additional Points: The court also addressed the Indira Jaising plea regarding the UGC panel’s terms of reference, asserting its independent authority to decide questions of law, thereby maintaining the separation of powers and ensuring no circumvention of judicial oversight.\n• Exam Perspective: Understand the scope of Article 137 (Review of judgments by SC), the 'Rights of Victims' in the Indian Criminal Justice System, the doctrine of 'Locus Standi' in criminal appeals, the role of the 'Limitation Act', and the balance between 'Substantive Justice' and 'Procedural Finality'.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/, https://main.sci.gov.in/",
+      "details_hi": "• पृष्ठभूमि एवं संदर्भ: 2002 के गुजरात दंगों से जुड़े बिलकिस बानो मामले में दोषियों की सजा और अपील को लेकर महत्वपूर्ण कानूनी घटनाक्रम हुए हैं। सर्वोच्च न्यायालय ने दोषी चंदना की पुनर्विचार याचिका को 1,431 दिनों की अत्यधिक देरी का हवाला देते हुए खारिज कर दिया। यह न्यायिक समीक्षा की मांग के लिए सीमा अवधि पर न्यायालय के सख्त रुख को पुष्ट करता है और न्यायिक दक्षता बनाए रखता है।\n• प्रमुख प्रावधान एवं कानूनी सिद्धांत: सर्वोच्च न्यायालय नियम, 2013 के आदेश XLVII के तहत, समीक्षा याचिका निर्णय की तारीख से 30 दिनों के भीतर दायर की जानी चाहिए। न्यायालय ने जोर दिया कि 'देरी' केवल एक प्रक्रियात्मक बाधा नहीं है, बल्कि उचित स्पष्टीकरण के बिना यह न्याय के लिए एक ठोस बाधा है। इसके अतिरिक्त, न्यायालय ने दोषियों को आत्मसमर्पण के लिए 'सांस लेने का समय' (breathing time) देने से इनकार कर दिया और 20 जनवरी की समय सीमा को बरकरार रखा। न्यायालय ने 'ऑडी अल्टरम पार्टेम' (दूसरे पक्ष को भी सुनें) के सिद्धांत को दोहराते हुए बिलकिस बानो को दोषियों की अपील में पक्षकार बनने की अनुमति दी।\n• संस्थागत एवं कानूनी आयाम: यह निर्णय 'निर्णयों की अंतिमता' (Finality of Judgments) के सिद्धांत को उजागर करता है जो कानून के शासन के लिए आवश्यक है। यह आपराधिक प्रक्रिया संहिता (CrPC), भारतीय नागरिक सुरक्षा संहिता (BNSS) और परिसीमा अधिनियम (Limitation Act) के तहत पीड़ित के अधिकारों और आपराधिक अपीलों में प्रक्रियात्मक अखंडता को रेखांकित करता है।\n• कानूनी विश्लेषण: न्यायालय ने स्पष्ट किया कि समीक्षा याचिका को 'रिकॉर्ड के चेहरे पर स्पष्ट त्रुटि' (error apparent on the face of the record) के परीक्षण को पूरा करना होगा। देरी (1,431 दिन) के आधार पर याचिका खारिज करना और आत्मसमर्पण के लिए विस्तार देने से इनकार करना न्यायिक आदेशों के प्रति सख्ती और आपराधिक दोषसिद्धि की अंतिम स्थिति को सुदृढ़ करता है।\n• अतिरिक्त बिंदु: न्यायालय ने यूजीसी पैनल के संदर्भ की शर्तों पर इंदिरा जयसिंह की याचिका को भी संबोधित किया, जिसमें कानून के सवालों पर निर्णय लेने के अपने स्वतंत्र अधिकार पर जोर दिया गया, जिससे शक्तियों का पृथक्करण बना रहे।\n• परीक्षा दृष्टिकोण: अनुच्छेद 137 (सर्वोच्च न्यायालय द्वारा निर्णयों की समीक्षा) के दायरे, भारतीय आपराधिक न्याय प्रणाली में 'पीड़ित के अधिकार', आपराधिक अपीलों में 'लोकस स्टैंडाई' (Locus Standi) के सिद्धांत, 'परिसीमा अधिनियम' के महत्व, और 'सारवान न्याय' बनाम 'प्रक्रियात्मक अंतिमता' के बीच संतुलन पर ध्यान केंद्रित करें।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/, https://main.sci.gov.in/",
+      "lang_hi": "बिलकिस बानो मामले में समीक्षा याचिकाओं, प्रक्रियात्मक अखंडता और पीड़ित अधिकारों पर सर्वोच्च न्यायालय का न्यायशास्त्र",
       "official_source_url": "http://yas.gov.in/",
       "official_source_domain": "yas.gov.in",
       "official_source_urls": [
         "http://yas.gov.in/",
         "https://www.kheloindia.gov.in/",
-        "https://main.sci.gov.in/",
-        "https://www.education.gov.in/"
+        "https://www.education.gov.in/",
+        "https://main.sci.gov.in/"
       ],
       "official_source_domains": [
         "yas.gov.in",
         "kheloindia.gov.in",
-        "main.sci.gov.in",
-        "education.gov.in"
+        "education.gov.in",
+        "main.sci.gov.in"
       ],
       "official_source_links": [
         {
@@ -10284,20 +10277,80 @@
           "url": "https://www.kheloindia.gov.in/"
         },
         {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
           "domain": "main.sci.gov.in",
           "label": "www.main.sci.gov.in",
           "url": "https://main.sci.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/, https://main.sci.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/, https://main.sci.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "additional_facts": [],
+      "additional_facts_hi": [],
+      "merged_updated": true
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Technology & Regulation",
+      "source_badge": "LONG_FORM",
+      "is_long_form": true,
+      "title": "European Union Regulatory Action Against TikTok: Addictive Design and Digital Governance",
+      "title_hi": "टिकटॉक के खिलाफ यूरोपीय संघ की नियामक कार्रवाई: व्यसनी डिजाइन और डिजिटल शासन",
+      "details": "• Background & Context: The European Commission has imposed a record fine on TikTok, citing concerns over its 'addictive design' features. This follows a sweeping investigation launched in 2024, focusing on how algorithmic content delivery impacts user behavior, particularly among minors.\n• Key Provisions & Regulatory Framework: The investigation centers on the Digital Services Act (DSA), which mandates that large online platforms mitigate systemic risks. The 'addictive design' refers to features like infinite scrolling, push notifications, and personalized recommendation engines that are alleged to exploit psychological vulnerabilities.\n• Institutional & Policy Linkages: The action represents a global shift toward 'Algorithmic Accountability.' It aligns with the EU's broader strategy to curb the influence of Big Tech and protect digital well-being. This sets a precedent for how other jurisdictions, including India under the Digital India Act framework, might regulate social media algorithms.\n• Sectoral Impact: The ruling forces a re-evaluation of the 'Attention Economy' business model. Platforms may be required to introduce 'circuit breakers' or mandatory breaks for users to mitigate compulsive usage.\n• Exam Perspective: Study the Digital Services Act (DSA) of the EU, the concept of 'Dark Patterns' in UI/UX design, and the intersection of mental health and digital policy. Compare this with India's IT Rules 2021 and proposed Digital India Act.\n• Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• पृष्ठभूमि एवं संदर्भ: यूरोपीय आयोग ने टिकटॉक पर उसके 'व्यसनी डिजाइन' (addictive design) के लिए भारी जुर्माना लगाया है। यह 2024 में शुरू की गई एक व्यापक जांच का परिणाम है, जो इस बात पर केंद्रित है कि एल्गोरिथम सामग्री वितरण उपयोगकर्ताओं, विशेषकर नाबालिगों के व्यवहार को कैसे प्रभावित करता है।\n• प्रमुख प्रावधान एवं नियामक ढांचा: यह जांच 'डिजिटल सेवा अधिनियम' (DSA) पर केंद्रित है, जो बड़े ऑनलाइन प्लेटफॉर्मों को प्रणालीगत जोखिमों को कम करने के लिए अनिवार्य करता है। 'व्यसनी डिजाइन' का तात्पर्य अनंत स्क्रॉलिंग, पुश नोटिफिकेशन और वैयक्तिकृत अनुशंसा इंजन जैसी सुविधाओं से है, जो मनोवैज्ञानिक कमजोरियों का फायदा उठाने का आरोप झेल रहे हैं।\n• संस्थागत एवं नीतिगत आयाम: यह कार्रवाई 'एल्गोरिथम जवाबदेही' (Algorithmic Accountability) की दिशा में एक वैश्विक बदलाव का प्रतिनिधित्व करती है। यह बिग टेक के प्रभाव को नियंत्रित करने और डिजिटल कल्याण की रक्षा करने की यूरोपीय संघ की व्यापक रणनीति के अनुरूप है।\n• क्षेत्रवार प्रभाव: यह निर्णय 'अटेंशन इकोनॉमी' (Attention Economy) के बिजनेस मॉडल के पुनर्मूल्यांकन को मजबूर करता है। प्लेटफॉर्मों को अनिवार्य ब्रेक या 'सर्किट ब्रेकर' पेश करने की आवश्यकता हो सकती है।\n• परीक्षा दृष्टिकोण: यूरोपीय संघ के डिजिटल सेवा अधिनियम (DSA), UI/UX डिजाइन में 'डार्क पैटर्न' की अवधारणा, और मानसिक स्वास्थ्य एवं डिजिटल नीति के अंतर्संबंधों का अध्ययन करें। इसकी तुलना भारत के IT नियम 2021 और प्रस्तावित डिजिटल इंडिया अधिनियम से करें।\n• आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "टिकटॉक के खिलाफ यूरोपीय संघ की नियामक कार्रवाई: व्यसनी डिजाइन और डिजिटल शासन",
+      "official_source_url": "https://www.mohfw.gov.in/",
+      "official_source_domain": "mohfw.gov.in",
+      "official_source_urls": [
+        "https://www.mohfw.gov.in/",
+        "https://www.icmr.gov.in/",
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "mohfw.gov.in",
+        "icmr.gov.in",
+        "education.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        },
+        {
+          "domain": "icmr.gov.in",
+          "label": "www.icmr.gov.in",
+          "url": "https://www.icmr.gov.in/"
         },
         {
           "domain": "education.gov.in",
           "label": "www.education.gov.in",
           "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
         }
       ],
       "official_source_verified": true,
       "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://main.sci.gov.in/, https://www.education.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://main.sci.gov.in/, https://www.education.gov.in/",
+      "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
         "The Hindu"
       ],
@@ -10420,10 +10473,8 @@
         "प्राकृतिक खेती प्रोत्साहन का लक्ष्य विशेष रूप से भूमि क्षरण को उलटना और 100 करोड़ रुपये के जलवायु लचीलापन फंड के साथ एकीकृत होते हुए उत्तरी कृषि क्षेत्रों में गंभीर भूजल कमी से निपटना है।"
       ],
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -10481,10 +10532,8 @@
       "additional_facts": [],
       "additional_facts_hi": [],
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -10548,10 +10597,8 @@
         "गैर-अनुपालन के लिए चर्चा के तहत दंडात्मक प्रावधानों में संभावित कारावास या जुर्माना शामिल है।"
       ],
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -10668,10 +10715,8 @@
       "additional_facts": [],
       "additional_facts_hi": [],
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -10804,10 +10849,8 @@
         "विधायी विचार-विमर्श में जनसांख्यिकीय विस्तार को दक्षिणी और पूर्वी राज्यों की संघीय इक्विटी चिंताओं के साथ संतुलित करने पर विशेष जोर दिया गया।"
       ],
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -10930,10 +10973,8 @@
       "additional_facts": [],
       "additional_facts_hi": [],
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -10995,10 +11036,8 @@
         "यह शिलालेख भारत की समृद्ध सांस्कृतिक सॉफ्ट पावर और वाणिज्यिक एकीकरण के खिलाफ जीवित परंपराओं की सुरक्षा के लिए प्रतिबद्धता को मजबूत करता है।"
       ],
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -11112,10 +11151,8 @@
       "requires_official_source": false,
       "official_source_label": "Official Website: https://www.niti.gov.in/, https://dae.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.niti.gov.in/, https://dae.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -11282,8 +11319,10 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.haryana.gov.in, https://prharyana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.haryana.gov.in, https://prharyana.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -11505,10 +11544,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -11563,10 +11600,8 @@
       "requires_official_source": false,
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.dst.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.dst.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -11677,10 +11712,8 @@
       "requires_official_source": false,
       "official_source_label": "Official Website: https://www.sebi.gov.in/, https://www.india.gov.in/, https://www.education.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.sebi.gov.in/, https://www.india.gov.in/, https://www.education.gov.in/, https://www.commerce.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -11735,10 +11768,8 @@
       "requires_official_source": false,
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://socialjustice.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://socialjustice.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -12073,10 +12104,8 @@
       "requires_official_source": false,
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dae.gov.in/, https://www.isro.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dae.gov.in/, https://www.isro.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -12235,10 +12264,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.haryana.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.haryana.gov.in/, https://www.mod.gov.in/, https://www.drdo.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -12401,10 +12428,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://caqm.nic.in/, https://moef.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://caqm.nic.in/, https://moef.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -12459,10 +12484,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -12677,10 +12700,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://haryanaforest.gov.in/, https://moef.gov.in/, https://highcourtchd.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://haryanaforest.gov.in/, https://moef.gov.in/, https://highcourtchd.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     }
   ],
@@ -12739,10 +12760,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -12799,10 +12818,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.niti.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.niti.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -12917,10 +12934,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -13095,10 +13110,8 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -13219,10 +13232,8 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.rbi.org.in/",
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -13403,10 +13414,8 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.isro.gov.in/, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.isro.gov.in/, https://www.mohfw.gov.in/",
       "merged_updated": true,
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -13464,10 +13473,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -13704,10 +13711,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -13765,10 +13770,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.drdo.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.drdo.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -13883,10 +13886,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -14059,10 +14060,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -14231,10 +14230,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -14466,10 +14463,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.legislative.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.legislative.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -14645,10 +14640,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -14826,10 +14819,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.drdo.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.drdo.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -15054,10 +15045,8 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -15112,10 +15101,1865 @@
       "requires_official_source": true,
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.drdo.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.drdo.gov.in/",
-      "verified_sources": [
-        "The Hindu"
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false
+    }
+  ],
+  "statistical_items": [
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "domain": "economy_gdp",
+      "category": "Economy & Banking",
+      "title": "Indian Banking System Liquidity Deficit Surges to Multi-Year High Amid Tax Outflows",
+      "title_hi": "कर बहिर्वाह के बीच भारतीय बैंकिंग प्रणाली का तरलता घाटा बहु-वर्षीय उच्च स्तर पर पहुंचा",
+      "key_metrics": [
+        "₹2.85 lakh crore"
       ],
-      "source_verification_count": 1,
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "indiabudget.gov.in",
+          "label": "www.indiabudget.gov.in",
+          "url": "https://www.indiabudget.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "mof.gov.in",
+          "label": "www.mof.gov.in",
+          "url": "https://mof.gov.in/"
+        },
+        {
+          "domain": "mospi.gov.in",
+          "label": "www.mospi.gov.in",
+          "url": "https://www.mospi.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.indiabudget.gov.in/",
+        "https://www.rbi.org.in/",
+        "https://mof.gov.in/",
+        "https://www.mospi.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "domain": "economy_gdp",
+      "category": "Economy & Trade",
+      "title": "India and European Union Sign Landmark Free Trade Agreement",
+      "title_hi": "भारत और यूरोपीय संघ ने ऐतिहासिक मुक्त व्यापार समझौते पर हस्ताक्षर किए",
+      "key_metrics": [
+        "25%",
+        "99%",
+        "€93.5 billion"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "meity.gov.in",
+          "label": "www.meity.gov.in",
+          "url": "https://www.meity.gov.in/"
+        },
+        {
+          "domain": "dst.gov.in",
+          "label": "www.dst.gov.in",
+          "url": "https://www.dst.gov.in/"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "mospi.gov.in",
+          "label": "www.mospi.gov.in",
+          "url": "https://www.mospi.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.meity.gov.in/",
+        "https://www.dst.gov.in/",
+        "https://www.mod.gov.in/",
+        "https://www.mospi.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "domain": "health_education",
+      "category": "Environment & Disasters",
+      "title": "West Bengal Chinakuri Coal Mine Explosion and Nationwide Safety Audit",
+      "title_hi": "पश्चिम बंगाल चिनकुरी कोयला खदान विस्फोट और देशव्यापी सुरक्षा ऑडिट",
+      "key_metrics": [
+        "₹2 lakh"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        },
+        {
+          "domain": "icmr.gov.in",
+          "label": "www.icmr.gov.in",
+          "url": "https://www.icmr.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://moef.gov.in/",
+        "https://www.mohfw.gov.in/",
+        "https://www.icmr.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "domain": "demographics_census",
+      "category": "Indian Polity & Constitution",
+      "title": "Constitutional Amendments: Delimitation, Women's Reservation, and Preamble Jurisprudence",
+      "title_hi": "संवैधानिक संशोधन: परिसीमन, महिला आरक्षण और प्रस्तावना न्यायशास्त्र",
+      "key_metrics": [
+        "33%"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "censusindia.gov.in",
+          "label": "www.censusindia.gov.in",
+          "url": "https://censusindia.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://censusindia.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "Haryana",
+      "domain": "haryana_state_stats",
+      "category": "Sports",
+      "title": "63rd Haryana Khel Mahakumbh 2026 Set to Showcase 18,000 Athletes",
+      "title_hi": "63वां हरियाणा खेल महाकुंभ 2026 में 18,000 से अधिक एथलीट लेंगे हिस्सा",
+      "key_metrics": [
+        "22 districts"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "esaharyana.gov.in",
+          "label": "www.esaharyana.gov.in",
+          "url": "https://esaharyana.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.haryana.gov.in",
+        "https://esaharyana.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "domain": "economy_gdp",
+      "category": "Economy & Business",
+      "title": "Mercedes-Benz Cuts Prices of Imported Cars Following India-EU FTA",
+      "title_hi": "भारत-ईयू एफटीए के बाद मर्सिडीज-बेंज ने आयातित कारों के दाम घटाए",
+      "key_metrics": [
+        "₹65 lakh"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "mospi.gov.in",
+          "label": "www.mospi.gov.in",
+          "url": "https://www.mospi.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.commerce.gov.in/",
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.mospi.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "domain": "demographics_census",
+      "category": "Crime & Fraud",
+      "title": "Man Arrested for Cheating Investors Across 12 Telangana Districts",
+      "title_hi": "तेलंगाना के 12 जिलों में निवेशकों से ठगी करने वाला शख्स गिरफ्तार",
+      "key_metrics": [
+        "12 districts",
+        "₹75 crore",
+        "10%"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "censusindia.gov.in",
+          "label": "www.censusindia.gov.in",
+          "url": "https://censusindia.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.rbi.org.in/",
+        "https://censusindia.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "domain": "economy_gdp",
+      "category": "Judiciary",
+      "title": "Mumbai Court Declares Mehul Choksi a Fugitive Economic Offender",
+      "title_hi": "मुंबई की अदालत ने मेहुल चोकसी को भगोड़ा आर्थिक अपराधी घोषित किया",
+      "key_metrics": [
+        "₹100 crore"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "dbtindia.gov.in",
+          "label": "www.dbtindia.gov.in",
+          "url": "https://dbtindia.gov.in/"
+        },
+        {
+          "domain": "meity.gov.in",
+          "label": "www.meity.gov.in",
+          "url": "https://www.meity.gov.in/"
+        },
+        {
+          "domain": "dst.gov.in",
+          "label": "www.dst.gov.in",
+          "url": "https://www.dst.gov.in/"
+        },
+        {
+          "domain": "mospi.gov.in",
+          "label": "www.mospi.gov.in",
+          "url": "https://www.mospi.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://dbtindia.gov.in/",
+        "https://www.meity.gov.in/",
+        "https://www.dst.gov.in/",
+        "https://www.mospi.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "domain": "health_education",
+      "category": "Government Schemes",
+      "title": "PM Surya Ghar Scheme Portal Halts Fresh Applications",
+      "title_hi": "पीएम सूर्य घर योजना पोर्टल ने नए आवेदन स्वीकार करना बंद किए",
+      "key_metrics": [
+        "93 lakh",
+        "63 lakh",
+        "500 GW"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://mohfw.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/",
+        "https://www.education.gov.in/",
+        "https://mohfw.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "domain": "health_education",
+      "category": "Infrastructure & Energy",
+      "title": "Survey Completed for Kerala’s First Pumped Storage Hydroelectric Project at Kakkayam",
+      "title_hi": "काक्कायम में केरल की पहली पंपित भंडारण जलविद्युत परियोजना का सर्वेक्षण पूरा",
+      "key_metrics": [
+        "₹7.29 crore"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://mohfw.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://moef.gov.in/",
+        "https://www.education.gov.in/",
+        "https://www.rbi.org.in/",
+        "https://mohfw.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "domain": "health_education",
+      "category": "Economy & Banking",
+      "title": "RBI Keeps Repo Rate Unchanged at Monetary Policy Review",
+      "title_hi": "मौद्रिक नीति समीक्षा में आरबीआई ने रेपो रेट अपरिवर्तित रखा",
+      "key_metrics": [
+        "6.9%"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in/"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://mohfw.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://www.rbi.org.in/",
+        "https://indiacode.gov.in/",
+        "https://mohfw.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "domain": "economy_gdp",
+      "category": "Science & Technology",
+      "title": "IISc and IonQ Sign MoU to Establish Quantum Center of Excellence in India",
+      "title_hi": "IISc और IonQ ने भारत में क्वांटम सेंटर ऑफ एक्सीलेंस स्थापित करने के लिए समझौता ज्ञापन पर हस्ताक्षर किए",
+      "key_metrics": [
+        "Rs 6,003.65 crore"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "meity.gov.in",
+          "label": "www.meity.gov.in",
+          "url": "https://www.meity.gov.in/"
+        },
+        {
+          "domain": "dst.gov.in",
+          "label": "www.dst.gov.in",
+          "url": "https://www.dst.gov.in/"
+        },
+        {
+          "domain": "dbtindia.gov.in",
+          "label": "www.dbtindia.gov.in",
+          "url": "https://dbtindia.gov.in/"
+        },
+        {
+          "domain": "mospi.gov.in",
+          "label": "www.mospi.gov.in",
+          "url": "https://www.mospi.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.meity.gov.in/",
+        "https://www.dst.gov.in/",
+        "https://dbtindia.gov.in/",
+        "https://www.mospi.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "domain": "economy_gdp",
+      "category": "Law & Enforcement",
+      "title": "Haryana Police Tops Nation in Cyber Fraud Recovery and Mobile Blocking",
+      "title_hi": "साइबर फ्रॉड रिकवरी और मोबाइल ब्लॉकिंग में हरियाणा पुलिस देश में शीर्ष पर",
+      "key_metrics": [
+        "1.82 lakh",
+        "Rs 288 crore"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "mospi.gov.in",
+          "label": "www.mospi.gov.in",
+          "url": "https://www.mospi.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.haryana.gov.in/",
+        "https://www.rbi.org.in/",
+        "http://yas.gov.in/",
+        "https://www.mospi.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "domain": "economy_gdp",
+      "category": "Science & Technology",
+      "title": "India Launches First Commercial Rare Earth Magnet Plant in Hyderabad",
+      "title_hi": "भारत ने हैदराबाद में पहले वाणिज्यिक दुर्लभ पृथ्वी चुंबक संयंत्र का शुभारंभ किया",
+      "key_metrics": [
+        "6%"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "mospi.gov.in",
+          "label": "www.mospi.gov.in",
+          "url": "https://www.mospi.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.commerce.gov.in/",
+        "https://www.rbi.org.in/",
+        "https://www.mospi.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "domain": "haryana_state_stats",
+      "category": "Judiciary",
+      "title": "National Lok Adalat Settles Thousands of Cases Across Haryana and Punjab & Haryana High Court",
+      "title_hi": "राष्ट्रीय लोक अदालत ने हरियाणा और पंजाब एवं हरियाणा उच्च न्यायालय में हजारों मामलों का निपटारा किया",
+      "key_metrics": [
+        "Rs 13.87 crore"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in/"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "esaharyana.gov.in",
+          "label": "www.esaharyana.gov.in",
+          "url": "https://esaharyana.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.haryana.gov.in/",
+        "https://www.mod.gov.in/",
+        "http://yas.gov.in/",
+        "https://esaharyana.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "domain": "demographics_census",
+      "category": "Governance & Administration",
+      "title": "Haryana Assembly Ratifies Constitution Amendment Bill for Women Reservation and Delimitation",
+      "title_hi": "हरियाणा विधानसभा ने महिला आरक्षण और परिसीमन के लिए संविधान संशोधन विधेयक की पुष्टि की",
+      "key_metrics": [
+        "33%",
+        "50%"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "haryanaassembly.gov.in",
+          "label": "www.haryanaassembly.gov.in",
+          "url": "https://haryanaassembly.gov.in/"
+        },
+        {
+          "domain": "legislative.gov.in",
+          "label": "www.legislative.gov.in",
+          "url": "https://www.legislative.gov.in/"
+        },
+        {
+          "domain": "censusindia.gov.in",
+          "label": "www.censusindia.gov.in",
+          "url": "https://censusindia.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://haryanaassembly.gov.in/",
+        "https://www.legislative.gov.in/",
+        "https://censusindia.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "domain": "economy_gdp",
+      "category": "Science & Technology",
+      "title": "India's Manned Submersible Clears First Open-Ocean Trial",
+      "title_hi": "भारत की मानवयुक्त पनडुब्बी ने पहला खुले समुद्र का परीक्षण पास किया",
+      "key_metrics": [
+        "Rs 4,077 crore"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in/"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
+        },
+        {
+          "domain": "mospi.gov.in",
+          "label": "www.mospi.gov.in",
+          "url": "https://www.mospi.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://indiacode.gov.in/",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.india.gov.in/",
+        "https://www.mospi.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "domain": "economy_gdp",
+      "category": "Economy & Trade",
+      "title": "Haryana-Africa Conclave Opens New Avenues for Trade and Investment",
+      "title_hi": "हरियाणा-अफ्रीका कॉन्क्लेव ने व्यापार और निवेश के लिए नए रास्ते खोले",
+      "key_metrics": [
+        "1 lakh"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "prharyana.gov.in",
+          "label": "www.prharyana.gov.in",
+          "url": "https://prharyana.gov.in/"
+        },
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        },
+        {
+          "domain": "mospi.gov.in",
+          "label": "www.mospi.gov.in",
+          "url": "https://www.mospi.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://prharyana.gov.in/",
+        "https://agriwelfare.gov.in/",
+        "https://www.mospi.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "domain": "environment_forest",
+      "category": "Infrastructure & Environment",
+      "title": "Bandhwari Landfill Waste Remediation Target Timeline Extended",
+      "title_hi": "बंधवाड़ी लैंडफिल अपशिष्ट सुधार लक्ष्य समय सीमा बढ़ाई गई",
+      "key_metrics": [
+        "8.2 lakh"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        },
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        },
+        {
+          "domain": "isro.gov.in",
+          "label": "www.isro.gov.in",
+          "url": "https://www.isro.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/",
+        "https://moef.gov.in/",
+        "https://www.isro.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "domain": "health_education",
+      "category": "Science & Technology",
+      "title": "Niti Aayog Proposes National Fusion Mission with 150MW Demonstration Unit",
+      "title_hi": "नीति आयोग ने 150MW प्रदर्शन इकाई के साथ राष्ट्रीय संलयन मिशन का प्रस्ताव रखा",
+      "key_metrics": [
+        "150MW"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "niti.gov.in",
+          "label": "www.niti.gov.in",
+          "url": "https://www.niti.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://mohfw.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://www.niti.gov.in/",
+        "https://indiacode.gov.in",
+        "https://mohfw.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "domain": "economy_gdp",
+      "category": "Science & Technology",
+      "title": "Artificial Intelligence Discovers Six New Metal Alloys in Weeks",
+      "title_hi": "कृत्रिम बुद्धिमत्ता ने हफ्तों में छह नए धातु मिश्र धातु की खोज की",
+      "key_metrics": [
+        "85%"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "dbtindia.gov.in",
+          "label": "www.dbtindia.gov.in",
+          "url": "https://dbtindia.gov.in/"
+        },
+        {
+          "domain": "meity.gov.in",
+          "label": "www.meity.gov.in",
+          "url": "https://www.meity.gov.in/"
+        },
+        {
+          "domain": "dst.gov.in",
+          "label": "www.dst.gov.in",
+          "url": "https://www.dst.gov.in/"
+        },
+        {
+          "domain": "mospi.gov.in",
+          "label": "www.mospi.gov.in",
+          "url": "https://www.mospi.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://dbtindia.gov.in/",
+        "https://www.meity.gov.in/",
+        "https://www.dst.gov.in/",
+        "https://www.mospi.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "domain": "health_education",
+      "category": "Governance & Welfare",
+      "title": "Union Cabinet Approves DA and DR Hike for Central Employees",
+      "title_hi": "केंद्रीय मंत्रिमंडल ने केंद्रीय कर्मचारियों के लिए डीए और डीआर में बढ़ोतरी को मंजूरी दी",
+      "key_metrics": [
+        "2%"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "labour.gov.in",
+          "label": "www.labour.gov.in",
+          "url": "https://www.labour.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://mohfw.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://www.labour.gov.in/",
+        "https://www.rbi.org.in/",
+        "https://mohfw.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "domain": "economy_gdp",
+      "category": "Sports",
+      "title": "IPL Auction Record Signings and Franchise Expenditures",
+      "title_hi": "आईपीएल नीलामी रिकॉर्ड हस्ताक्षर और फ्रेंचाइजी खर्च",
+      "key_metrics": [
+        "₹223.20 crore"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "dbtindia.gov.in",
+          "label": "www.dbtindia.gov.in",
+          "url": "https://dbtindia.gov.in/"
+        },
+        {
+          "domain": "mospi.gov.in",
+          "label": "www.mospi.gov.in",
+          "url": "https://www.mospi.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://dbtindia.gov.in/",
+        "https://www.mospi.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "domain": "agriculture_food",
+      "category": "Agriculture & Livestock",
+      "title": "Cattle Count in Haryana Gaushalas Crosses Four Lakh Mark",
+      "title_hi": "हरियाणा की गोशालाओं में मवेशियों की संख्या चार लाख के पार",
+      "key_metrics": [
+        "4 lakh"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.mod.gov.in/",
+        "https://agriwelfare.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "Haryana",
+      "domain": "health_education",
+      "category": "Environment & Infrastructure",
+      "title": "Haryana Water Quality Report Highlights Bacteriological Test Failures",
+      "title_hi": "हरियाणा जल गुणवत्ता रिपोर्ट में बैक्टीरियोलॉजिकल परीक्षण विफलताओं का खुलासा",
+      "key_metrics": [
+        "1 lakh"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        },
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://mohfw.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/",
+        "https://moef.gov.in/",
+        "https://mohfw.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "domain": "economy_gdp",
+      "category": "Economy & Banking",
+      "title": "RBI Imposes Penalties on Multiple Banks for Regulatory Lapses",
+      "title_hi": "आरबीआई ने विनियामक चूकों के लिए कई बैंकों पर जुर्माना लगाया",
+      "key_metrics": [
+        "Rs 6.62 crore"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "mospi.gov.in",
+          "label": "www.mospi.gov.in",
+          "url": "https://www.mospi.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.rbi.org.in/",
+        "https://www.mospi.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "domain": "economy_gdp",
+      "category": "Economy & Industry",
+      "title": "Auto Component Industry H1 Exports Growth",
+      "title_hi": "ऑटो घटक उद्योग के H1 निर्यात में वृद्धि",
+      "key_metrics": [
+        "4.6%",
+        "$12.7 billion"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        },
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        },
+        {
+          "domain": "mospi.gov.in",
+          "label": "www.mospi.gov.in",
+          "url": "https://www.mospi.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/",
+        "https://www.commerce.gov.in/",
+        "https://www.mospi.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "Haryana",
+      "domain": "agriculture_food",
+      "category": "Agriculture",
+      "title": "Haryana Farmers' Agricultural Expansion in Africa",
+      "title_hi": "हरियाणा के किसानों का अफ्रीका में कृषि विस्तार",
+      "key_metrics": [
+        "1 lakh",
+        "100 billion"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "prharyana.gov.in",
+          "label": "www.prharyana.gov.in",
+          "url": "https://prharyana.gov.in/"
+        },
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        },
+        {
+          "domain": "icar.org.in",
+          "label": "www.icar.org.in",
+          "url": "https://icar.org.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://prharyana.gov.in/",
+        "https://agriwelfare.gov.in/",
+        "https://icar.org.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "domain": "health_education",
+      "category": "Environment & Paleontology",
+      "title": "Rare Turtle Fossil Dating Back to Cretaceous-Paleogene Extinction Era Discovered in Karnataka",
+      "title_hi": "कर्नाटक में डायनासोर युग के अंत के समय का दुर्लभ कछुआ जीवाश्म खोजा गया",
+      "key_metrics": [
+        "66 million",
+        "75%"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://mohfw.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://moef.gov.in/",
+        "https://www.education.gov.in/",
+        "https://www.rbi.org.in/",
+        "https://mohfw.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "domain": "economy_gdp",
+      "category": "Economy & Business",
+      "title": "Renesas Electronics to Acquire Sharp Corporation's Kameyama Plant No. 2",
+      "title_hi": "रेनेसिस इलेक्ट्रॉनिक्स शार्प कॉर्पोरेशन के कामेयमा प्लांट नंबर 2 का अधिग्रहण करेगा",
+      "key_metrics": [
+        "$525 million"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "dbtindia.gov.in",
+          "label": "www.dbtindia.gov.in",
+          "url": "https://dbtindia.gov.in/"
+        },
+        {
+          "domain": "meity.gov.in",
+          "label": "www.meity.gov.in",
+          "url": "https://www.meity.gov.in/"
+        },
+        {
+          "domain": "dst.gov.in",
+          "label": "www.dst.gov.in",
+          "url": "https://www.dst.gov.in/"
+        },
+        {
+          "domain": "mospi.gov.in",
+          "label": "www.mospi.gov.in",
+          "url": "https://www.mospi.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://dbtindia.gov.in/",
+        "https://www.meity.gov.in/",
+        "https://www.dst.gov.in/",
+        "https://www.mospi.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "domain": "agriculture_food",
+      "category": "Economy & Banking",
+      "title": "Priority Sector Lending Credit Delivery Challenges",
+      "title_hi": "प्राथमिकता प्राप्त क्षेत्र को ऋण वितरण में चुनौतियां",
+      "key_metrics": [
+        "40%"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        },
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        },
+        {
+          "domain": "icar.org.in",
+          "label": "www.icar.org.in",
+          "url": "https://icar.org.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/",
+        "https://agriwelfare.gov.in/",
+        "https://icar.org.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "15 Dec 2026",
+      "region": "Haryana",
+      "domain": "haryana_state_stats",
+      "category": "Governance",
+      "title": "Police Encounter Statistics",
+      "title_hi": "पुलिस मुठभेड़ के आंकड़े",
+      "key_metrics": [
+        "23 districts"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "main.sci.gov.in",
+          "label": "www.main.sci.gov.in",
+          "url": "https://main.sci.gov.in/"
+        },
+        {
+          "domain": "highcourtchd.gov.in",
+          "label": "www.highcourtchd.gov.in",
+          "url": "https://highcourtchd.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "esaharyana.gov.in",
+          "label": "www.esaharyana.gov.in",
+          "url": "https://esaharyana.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://main.sci.gov.in/",
+        "https://highcourtchd.gov.in/",
+        "https://www.haryana.gov.in",
+        "https://esaharyana.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "15 Dec 2026",
+      "region": "India",
+      "domain": "economy_gdp",
+      "category": "Economy",
+      "title": "Fitch GDP Growth Forecast",
+      "title_hi": "फिच GDP विकास पूर्वानुमान",
+      "key_metrics": [
+        "7%"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
+        },
+        {
+          "domain": "mospi.gov.in",
+          "label": "www.mospi.gov.in",
+          "url": "https://www.mospi.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.india.gov.in/",
+        "https://www.mospi.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "15 Dec 2026",
+      "region": "India",
+      "domain": "economy_gdp",
+      "category": "Economy",
+      "title": "Stand Up India Scheme Extension",
+      "title_hi": "स्टैंड अप इंडिया योजना विस्तार",
+      "key_metrics": [
+        "Rs 10 lakh",
+        "Rs 1 crore"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        },
+        {
+          "domain": "myscheme.gov.in",
+          "label": "www.myscheme.gov.in",
+          "url": "https://www.myscheme.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "mospi.gov.in",
+          "label": "www.mospi.gov.in",
+          "url": "https://www.mospi.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.commerce.gov.in/",
+        "https://www.myscheme.gov.in/",
+        "https://indiacode.gov.in",
+        "https://www.mospi.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "12 Dec 2026",
+      "region": "India",
+      "domain": "demographics_census",
+      "category": "Governance",
+      "title": "Presidential Assent to Delimitation Bills",
+      "title_hi": "परिसीमन विधेयकों को राष्ट्रपति की मंजूरी",
+      "key_metrics": [
+        "33%"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "greentribunal.gov.in",
+          "label": "www.greentribunal.gov.in",
+          "url": "https://www.greentribunal.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "mha.gov.in",
+          "label": "www.mha.gov.in",
+          "url": "https://www.mha.gov.in/"
+        },
+        {
+          "domain": "censusindia.gov.in",
+          "label": "www.censusindia.gov.in",
+          "url": "https://censusindia.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.greentribunal.gov.in/",
+        "https://www.education.gov.in/",
+        "https://www.mha.gov.in/",
+        "https://censusindia.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "12 Dec 2026",
+      "region": "India",
+      "domain": "health_education",
+      "category": "Sports",
+      "title": "Khelo India Youth Games Infrastructure",
+      "title_hi": "खेलो इंडिया यूथ गेम्स बुनियादी ढांचा",
+      "key_metrics": [
+        "Rs 36,441 crore",
+        "75%"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://mohfw.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.education.gov.in/",
+        "https://mohfw.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "11 Dec 2026",
+      "region": "India",
+      "domain": "health_education",
+      "category": "Economy",
+      "title": "Bank Credit Growth",
+      "title_hi": "बैंक ऋण वृद्धि",
+      "key_metrics": [
+        "20%"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        },
+        {
+          "domain": "icmr.gov.in",
+          "label": "www.icmr.gov.in",
+          "url": "https://www.icmr.gov.in/"
+        },
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.mohfw.gov.in/",
+        "https://www.icmr.gov.in/",
+        "https://www.commerce.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "domain": "health_education",
+      "category": "Infrastructure & Economy",
+      "title": "India's Infrastructure Transformation: Moving From Connectivity to Capacity",
+      "title_hi": "भारत का अवसंरचनात्मक परिवर्तन: कनेक्टिविटी से क्षमता निर्माण की ओर",
+      "key_metrics": [
+        "90%",
+        "14%",
+        "9%"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "niti.gov.in",
+          "label": "www.niti.gov.in",
+          "url": "https://www.niti.gov.in/"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://mohfw.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.education.gov.in/",
+        "https://www.niti.gov.in/",
+        "https://mohfw.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "domain": "economy_gdp",
+      "category": "Defence & Technology",
+      "title": "National Military Drone Technology Hub Launched at IIT Kanpur",
+      "title_hi": "IIT कानपुर में राष्ट्रीय सैन्य ड्रोन प्रौद्योगिकी केंद्र का शुभारंभ",
+      "key_metrics": [
+        "₹500 crore"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "mospi.gov.in",
+          "label": "www.mospi.gov.in",
+          "url": "https://www.mospi.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.commerce.gov.in/",
+        "https://www.mod.gov.in/",
+        "https://www.mospi.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "17 Dec 2026",
+      "region": "India",
+      "domain": "economy_gdp",
+      "category": "Social Welfare & Women Empowerment",
+      "title": "Sashakt Nari, Sashakt Bharat initiative highlights women empowerment",
+      "title_hi": "'सशक्त नारी, सशक्त भारत' पहल महिला सशक्तिकरण को उजागर करती है",
+      "key_metrics": [
+        "Rs 1 lakh"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        },
+        {
+          "domain": "mospi.gov.in",
+          "label": "www.mospi.gov.in",
+          "url": "https://www.mospi.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/",
+        "https://www.mospi.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "domain": "economy_gdp",
+      "category": "Energy & Sustainability",
+      "title": "GOBARdhan Scheme Attracts Investment of Rs 5,000 Crore",
+      "title_hi": "गोवर्धन योजना ने 5,000 करोड़ रुपये का निवेश आकर्षित किया",
+      "key_metrics": [
+        "Rs 5,000 Crore",
+        "₹5,000 crore"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        },
+        {
+          "domain": "icar.org.in",
+          "label": "www.icar.org.in",
+          "url": "https://icar.org.in/"
+        },
+        {
+          "domain": "mospi.gov.in",
+          "label": "www.mospi.gov.in",
+          "url": "https://www.mospi.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://agriwelfare.gov.in/",
+        "https://icar.org.in/",
+        "https://www.mospi.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "domain": "agriculture_food",
+      "category": "Economy & Rural Development",
+      "title": "Decline in Extreme Poverty and Joint Agriculture-Rural Development Workshop",
+      "title_hi": "अत्यधिक गरीबी में गिरावट और संयुक्त कृषि-ग्रामीण विकास कार्यशाला",
+      "key_metrics": [
+        "50 crore",
+        "2.6%"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "dbtindia.gov.in",
+          "label": "www.dbtindia.gov.in",
+          "url": "https://dbtindia.gov.in/"
+        },
+        {
+          "domain": "meity.gov.in",
+          "label": "www.meity.gov.in",
+          "url": "https://www.meity.gov.in/"
+        },
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://dbtindia.gov.in/",
+        "https://www.meity.gov.in/",
+        "https://agriwelfare.gov.in/"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "16 Dec 2026",
+      "region": "India",
+      "domain": "demographics_census",
+      "category": "Economy & Social Justice",
+      "title": "Ministry of DoNER Highlights Achievement of Lifting Nearly 50 Crore Citizens Out of Poverty",
+      "title_hi": "एमडोनर ने लगभग 50 करोड़ नागरिकों को गरीबी से बाहर निकालने की ऐतिहासिक उपलब्धि पर कार्यक्रम आयोजित किया",
+      "key_metrics": [
+        "50 Crore",
+        "50 crore"
+      ],
+      "reference_period": "Provisional / Subject to Official Revision",
+      "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
+      "as_of_ist": "18 Dec 2026, 02:02 PM IST",
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        },
+        {
+          "domain": "icmr.gov.in",
+          "label": "www.icmr.gov.in",
+          "url": "https://www.icmr.gov.in/"
+        },
+        {
+          "domain": "censusindia.gov.in",
+          "label": "www.censusindia.gov.in",
+          "url": "https://censusindia.gov.in/"
+        }
+      ],
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.mohfw.gov.in/",
+        "https://www.icmr.gov.in/",
+        "https://censusindia.gov.in/"
+      ],
       "cross_verified": false
     }
   ]
