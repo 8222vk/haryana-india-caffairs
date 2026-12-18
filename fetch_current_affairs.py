@@ -666,7 +666,7 @@ def classify_statistical_domain(item: dict) -> str:
     return "economy_gdp"
 
 
-def build_statistical_records(
+def build_statistical_reference_records(
     ca_items: list[dict],
     pib_items: list[dict],
     now_display_ist: str,
@@ -710,8 +710,6 @@ def build_statistical_records(
             "title": tile.get("title", ""),
             "title_hi": tile.get("title_hi", ""),
             "key_metrics": list(dict.fromkeys(m.strip() for m in metrics))[:5],
-            "reference_period": "Provisional / Subject to Official Revision",
-            "reference_period_hi": "अस्थायी / आधिकारिक संशोधन के अधीन",
             "as_of_ist": now_display_ist,
             "official_source_links": unique_links,
             "official_source_urls": [lk["url"] for lk in unique_links],
@@ -1831,15 +1829,15 @@ def main():
 
     now_iso_ist = now_ist.isoformat()
     now_display_ist = now_ist.strftime("%d %b %Y, %I:%M %p IST")
-    draft_statistical_items = build_statistical_records(final_ca_items, retained_pib_items, now_display_ist)
+    draft_statistical_ref = build_statistical_reference_records(final_ca_items, retained_pib_items, now_display_ist)
 
     # --- Q&A (SHORT NOTES) ---
     new_short_notes: list[dict] = []
-    if total_new_headlines > 0 or len(new_standard_final) > 0 or len(draft_statistical_items) > 0:
+    if total_new_headlines > 0 or len(new_standard_final) > 0 or len(draft_statistical_ref) > 0:
         tiles_ref = format_detailed_tiles_for_short_notes(
             new_standard_final if new_standard_final else final_ca_items, limit=85
         )
-        stats_ref = format_statistical_items_for_short_notes(draft_statistical_items, limit=35)
+        stats_ref = format_statistical_items_for_short_notes(draft_statistical_ref, limit=35)
         raw_short_notes = call_gemini_json(
             build_short_notes_prompt(
                 start_date_1w, end_date, haryana_news, india_news, pib_news, newspaper_news,
@@ -2024,8 +2022,6 @@ def main():
     short_notes_window_label = f"{start_date_1w} to {end_date}"
     long_form_window_label = f"{start_date_1m} to {end_date}"
 
-    statistical_items = build_statistical_records(final_ca_items, final_pib_items, now_display_ist)
-
     ca_output = {
         "last_successful_run_ist": now_iso_ist,
         "last_updated_ist": now_display_ist,
@@ -2043,7 +2039,6 @@ def main():
         "total_count": len(final_ca_items),
         "long_form_count": len(final_long_form_items),
         "pib_count": len(final_pib_items),
-        "statistical_count": len(statistical_items),
         "short_notes_official_links": short_notes_official_links,
         "short_notes_official_urls": short_notes_official_urls,
         "short_notes_disclaimer": short_notes_disclaimer,
@@ -2052,7 +2047,6 @@ def main():
         "items": final_ca_items,
         "long_form_items": final_long_form_items,
         "pib_items": final_pib_items,
-        "statistical_items": statistical_items,
     }
 
     with open("c_affairs.json", "w", encoding="utf-8") as f:
@@ -2075,8 +2069,7 @@ def main():
         f"Saved {len(clean_short_notes)} Q&A items, "
         f"{len(final_ca_items)} Detailed CA tiles (verified links: {ca_stats['verified']}/{ca_stats['total']}, cross-verified: {ca_stats['cross_verified']}), "
         f"{len(final_long_form_items)} Long Form tiles ({long_form_window_label}, verified links: {lf_stats['verified']}/{lf_stats['total']}, cross-verified: {lf_stats['cross_verified']}), "
-        f"{len(final_pib_items)} PIB tiles (verified links: {pib_stats['verified']}/{pib_stats['total']}, cross-verified: {pib_stats['cross_verified']}), "
-        f"{len(statistical_items)} statistical items."
+        f"{len(final_pib_items)} PIB tiles (verified links: {pib_stats['verified']}/{pib_stats['total']}, cross-verified: {pib_stats['cross_verified']})."
     )
 
 
