@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-18T00:00:42.121548+05:30",
-  "last_updated_ist": "18 Dec 2026, 12:00 AM IST",
+  "last_successful_run_ist": "2026-12-18T06:00:45.035764+05:30",
+  "last_updated_ist": "18 Dec 2026, 06:00 AM IST",
   "incremental_lookback_hours": 6,
   "window": "11 Dec 2026 to 18 Dec 2026",
   "short_notes_window": "11 Dec 2026 to 18 Dec 2026",
@@ -11,10 +11,10 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर संक्षिप्त नोट्स (11 Dec 2026 to 18 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 36,
-  "total_count": 114,
-  "long_form_count": 43,
-  "pib_count": 35,
+  "short_notes_count": 45,
+  "total_count": 119,
+  "long_form_count": 44,
+  "pib_count": 38,
   "short_notes_official_links": [
     {
       "domain": "commerce.gov.in",
@@ -37,6 +37,16 @@
       "url": "https://moef.gov.in/"
     },
     {
+      "domain": "yas.gov.in",
+      "label": "www.yas.gov.in",
+      "url": "http://yas.gov.in/"
+    },
+    {
+      "domain": "kheloindia.gov.in",
+      "label": "www.kheloindia.gov.in",
+      "url": "https://www.kheloindia.gov.in/"
+    },
+    {
       "domain": "haryana.gov.in",
       "label": "www.haryana.gov.in",
       "url": "https://www.haryana.gov.in"
@@ -50,6 +60,16 @@
       "domain": "pib.gov.in",
       "label": "www.pib.gov.in",
       "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+    },
+    {
+      "domain": "india.gov.in",
+      "label": "www.india.gov.in",
+      "url": "https://www.india.gov.in/"
+    },
+    {
+      "domain": "rbi.org.in",
+      "label": "www.rbi.org.in",
+      "url": "https://www.rbi.org.in/"
     },
     {
       "domain": "education.gov.in",
@@ -70,26 +90,6 @@
       "domain": "main.sci.gov.in",
       "label": "www.main.sci.gov.in",
       "url": "https://main.sci.gov.in/"
-    },
-    {
-      "domain": "yas.gov.in",
-      "label": "www.yas.gov.in",
-      "url": "http://yas.gov.in/"
-    },
-    {
-      "domain": "kheloindia.gov.in",
-      "label": "www.kheloindia.gov.in",
-      "url": "https://www.kheloindia.gov.in/"
-    },
-    {
-      "domain": "india.gov.in",
-      "label": "www.india.gov.in",
-      "url": "https://www.india.gov.in/"
-    },
-    {
-      "domain": "rbi.org.in",
-      "label": "www.rbi.org.in",
-      "url": "https://www.rbi.org.in/"
     },
     {
       "domain": "indiabudget.gov.in",
@@ -127,17 +127,17 @@
     "https://indiacode.gov.in",
     "https://www.isro.gov.in/",
     "https://moef.gov.in/",
+    "http://yas.gov.in/",
+    "https://www.kheloindia.gov.in/",
     "https://www.haryana.gov.in",
     "https://prharyana.gov.in/",
     "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+    "https://www.india.gov.in/",
+    "https://www.rbi.org.in/",
     "https://www.education.gov.in/",
     "https://www.mohfw.gov.in/",
     "https://www.icmr.gov.in/",
     "https://main.sci.gov.in/",
-    "http://yas.gov.in/",
-    "https://www.kheloindia.gov.in/",
-    "https://www.india.gov.in/",
-    "https://www.rbi.org.in/",
     "https://www.indiabudget.gov.in/",
     "https://mof.gov.in/",
     "https://www.greentribunal.gov.in/",
@@ -145,8 +145,8 @@
     "https://www.mod.gov.in/",
     "https://www.drdo.gov.in/"
   ],
-  "short_notes_disclaimer": "Disclaimer: This is an independent educational app for competitive exam preparation and is not a government app. Short Notes contain exam-oriented question-answer pairs compiled into their best-fitting categories. Official websites for verification: www.commerce.gov.in, www.indiacode.gov.in, www.isro.gov.in, www.moef.gov.in, www.haryana.gov.in, www.prharyana.gov.in, www.pib.gov.in, www.education.gov.in, www.mohfw.gov.in, www.icmr.gov.in, www.main.sci.gov.in, www.yas.gov.in, www.kheloindia.gov.in, www.india.gov.in, www.rbi.org.in, www.indiabudget.gov.in, www.mof.gov.in, www.greentribunal.gov.in, www.highcourtchd.gov.in, www.mod.gov.in, www.drdo.gov.in.",
-  "short_notes_disclaimer_hi": "अस्वीकरण: यह एक स्वतंत्र शैक्षिक ऐप है और यह सरकारी ऐप नहीं है। संक्षिप्त नोट्स प्रतियोगी परीक्षाओं की तैयारी के लिए तैयार किए गए प्रश्न-उत्तर हैं, जिनकी आधिकारिक पुष्टि संबंधित सरकारी पोर्टल पर करें। आधिकारिक वेबसाइटें: www.commerce.gov.in, www.indiacode.gov.in, www.isro.gov.in, www.moef.gov.in, www.haryana.gov.in, www.prharyana.gov.in, www.pib.gov.in, www.education.gov.in, www.mohfw.gov.in, www.icmr.gov.in, www.main.sci.gov.in, www.yas.gov.in, www.kheloindia.gov.in, www.india.gov.in, www.rbi.org.in, www.indiabudget.gov.in, www.mof.gov.in, www.greentribunal.gov.in, www.highcourtchd.gov.in, www.mod.gov.in, www.drdo.gov.in.",
+  "short_notes_disclaimer": "Disclaimer: This is an independent educational app for competitive exam preparation and is not a government app. Short Notes contain exam-oriented question-answer pairs compiled into their best-fitting categories. Official websites for verification: www.commerce.gov.in, www.indiacode.gov.in, www.isro.gov.in, www.moef.gov.in, www.yas.gov.in, www.kheloindia.gov.in, www.haryana.gov.in, www.prharyana.gov.in, www.pib.gov.in, www.india.gov.in, www.rbi.org.in, www.education.gov.in, www.mohfw.gov.in, www.icmr.gov.in, www.main.sci.gov.in, www.indiabudget.gov.in, www.mof.gov.in, www.greentribunal.gov.in, www.highcourtchd.gov.in, www.mod.gov.in, www.drdo.gov.in.",
+  "short_notes_disclaimer_hi": "अस्वीकरण: यह एक स्वतंत्र शैक्षिक ऐप है और यह सरकारी ऐप नहीं है। संक्षिप्त नोट्स प्रतियोगी परीक्षाओं की तैयारी के लिए तैयार किए गए प्रश्न-उत्तर हैं, जिनकी आधिकारिक पुष्टि संबंधित सरकारी पोर्टल पर करें। आधिकारिक वेबसाइटें: www.commerce.gov.in, www.indiacode.gov.in, www.isro.gov.in, www.moef.gov.in, www.yas.gov.in, www.kheloindia.gov.in, www.haryana.gov.in, www.prharyana.gov.in, www.pib.gov.in, www.india.gov.in, www.rbi.org.in, www.education.gov.in, www.mohfw.gov.in, www.icmr.gov.in, www.main.sci.gov.in, www.indiabudget.gov.in, www.mof.gov.in, www.greentribunal.gov.in, www.highcourtchd.gov.in, www.mod.gov.in, www.drdo.gov.in.",
   "short_notes": [
     {
       "date": "18 Dec 2026",
@@ -184,6 +184,196 @@
       "additional_facts_hi": [
         "इस निर्देश का उद्देश्य नदी पारिस्थितिकी तंत्र की रक्षा करना और प्राकृतिक भूजल पुनर्भरण को संरक्षित करना है।",
         "नवीनतम संशोधन नदी के किनारों पर प्रदूषण स्रोतों और दबावों को संबोधित करता है।"
+      ]
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "International Relations",
+      "question": "Prime Minister Narendra Modi met with which country's leader in Brussels to discuss dialogue and diplomacy for resolving conflict?",
+      "question_hi": "प्रधानमंत्री नरेंद्र मोदी ने संघर्ष को हल करने के लिए बातचीत और कूटनीति पर चर्चा करने के लिए ब्रुसेल्स में किस देश के नेता से मुलाकात की?",
+      "answer": "Ukraine (Volodymyr Zelenskyy)",
+      "answer_hi": "यूक्रेन (वलोडिमिर ज़ेलेंस्की)",
+      "text": "Prime Minister Narendra Modi met with which country's leader in Brussels to discuss dialogue and diplomacy for resolving conflict?",
+      "text_hi": "प्रधानमंत्री नरेंद्र मोदी ने संघर्ष को हल करने के लिए बातचीत और कूटनीति पर चर्चा करने के लिए ब्रुसेल्स में किस देश के नेता से मुलाकात की?",
+      "additional_facts": [
+        "The leaders reviewed bilateral cooperation and discussed safe Black Sea routes.",
+        "India has consistently emphasized dialogue and diplomacy."
+      ],
+      "additional_facts_hi": [
+        "नेताओं ने द्विपक्षीय सहयोग की समीक्षा की और सुरक्षित काला सागर मार्गों पर चर्चा की।",
+        "भारत ने लगातार बातचीत और कूटनीति पर जोर दिया है।"
+      ]
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "Haryana",
+      "category": "Governance & Security",
+      "question": "Which state government recently announced plans to establish a dedicated security and intelligence wing within its jails?",
+      "question_hi": "हाल ही में किस राज्य सरकार ने अपनी जेलों में एक समर्पित सुरक्षा और खुफिया विंग स्थापित करने की योजना की घोषणा की है?",
+      "answer": "Haryana government",
+      "answer_hi": "हरियाणा सरकार",
+      "text": "Which state government recently announced plans to establish a dedicated security and intelligence wing within its jails?",
+      "text_hi": "हाल ही में किस राज्य सरकार ने अपनी जेलों में एक समर्पित सुरक्षा और खुफिया विंग स्थापित करने की योजना की घोषणा की है?",
+      "additional_facts": [
+        "The dedicated wing will monitor illicit activities inside prisons.",
+        "It aims to enhance internal security and intelligence gathering."
+      ],
+      "additional_facts_hi": [
+        "यह समर्पित विंग जेलों के भीतर अवैध गतिविधियों पर नजर रखेगा।",
+        "इसका उद्देश्य आंतरिक सुरक्षा और खुफिया जानकारी जुटाना बढ़ाना है।"
+      ]
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "Haryana",
+      "category": "Infrastructure",
+      "question": "In which month and year is the construction work for the Bhambhoor-Salarpur channel officially scheduled to begin?",
+      "question_hi": "भम्हूर-सलारपुर चैनल का निर्माण कार्य आधिकारिक तौर पर किस महीने और वर्ष में शुरू होने वाला है?",
+      "answer": "April 2027",
+      "answer_hi": "अप्रैल 2027",
+      "text": "In which month and year is the construction work for the Bhambhoor-Salarpur channel officially scheduled to begin?",
+      "text_hi": "भम्हूर-सलारपुर चैनल का निर्माण कार्य आधिकारिक तौर पर किस महीने और वर्ष में शुरू होने वाला है?",
+      "additional_facts": [
+        "The project is designed to augment irrigation facilities in the designated command area.",
+        "The announcement was made by a Haryana state minister."
+      ],
+      "additional_facts_hi": [
+        "इस परियोजना को नामित कमांड क्षेत्र में सिंचाई सुविधाओं को बढ़ाने के लिए डिज़ाइन किया गया है।",
+        "यह घोषणा हरियाणा के एक राज्य मंत्री द्वारा की गई थी।"
+      ]
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "Haryana",
+      "category": "Schemes & Welfare",
+      "question": "How many houses have been built in Haryana under the Pradhan Mantri Awas Yojana (PMAY), as stated by Chief Minister Nayab Singh Saini?",
+      "question_hi": "मुख्यमंत्री नायब सिंह Saini के अनुसार, प्रधानमंत्री आवास योजना (PMAY) के तहत हरियाणा में कितने घर बनाए गए हैं?",
+      "answer": "1.60 lakh houses",
+      "answer_hi": "1.60 लाख घर",
+      "text": "How many houses have been built in Haryana under the Pradhan Mantri Awas Yojana (PMAY), as stated by Chief Minister Nayab Singh Saini?",
+      "text_hi": "मुख्यमंत्री नायब सिंह Saini के अनुसार, प्रधानमंत्री आवास योजना (PMAY) के तहत हरियाणा में कितने घर बनाए गए हैं?",
+      "additional_facts": [
+        "PMAY aims to provide housing for all eligible families in urban and rural areas.",
+        "Nayab Singh Saini is the current Chief Minister of Haryana."
+      ],
+      "additional_facts_hi": [
+        "PMAY का उद्देश्य शहरी और ग्रामीण क्षेत्रों में सभी पात्र परिवारों को आवास प्रदान करना है।",
+        "नायब सिंह सैनी हरियाणा के वर्तमान मुख्यमंत्री हैं।"
+      ]
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Economy & Transport",
+      "question": "Which body was recently approved by the Union Cabinet to streamline freight movement and multimodal logistics across India?",
+      "question_hi": "भारत भर में माल ढुलाई और मल्टीमॉडल लॉजिस्टिक्स को सुव्यवस्थित करने के लिए हाल ही में केंद्रीय मंत्रिमंडल द्वारा किस निकाय को मंजूरी दी गई थी?",
+      "answer": "Integrated Transport and Logistics Authority",
+      "answer_hi": "एकीकृत परिवहन और लॉजिस्टिक्स प्राधिकरण",
+      "text": "Which body was recently approved by the Union Cabinet to streamline freight movement and multimodal logistics across India?",
+      "text_hi": "भारत भर में माल ढुलाई और मल्टीमॉडल लॉजिस्टिक्स को सुव्यवस्थित करने के लिए हाल ही में केंद्रीय मंत्रिमंडल द्वारा किस निकाय को मंजूरी दी गई थी?",
+      "additional_facts": [
+        "The authority will help reduce logistics costs and improve supply chain efficiency.",
+        "It focuses on seamless integration of various transport modes."
+      ],
+      "additional_facts_hi": [
+        "यह प्राधिकरण लॉजिस्टिक्स लागत को कम करने और आपूर्ति श्रृंखला की दक्षता में सुधार करने में मदद करेगा।",
+        "यह परिवहन के विभिन्न साधनों के सहज एकीकरण पर केंद्रित है।"
+      ]
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Infrastructure",
+      "question": "The Union Cabinet cleared the expansion project for which metro corridor in Uttar Pradesh to improve urban mass transit?",
+      "question_hi": "शहरी मास रैपिड ट्रांसपोर्ट में सुधार के लिए केंद्रीय मंत्रिमंडल ने उत्तर प्रदेश में किस मेट्रो कॉरिडोर के विस्तार परियोजना को मंजूरी दी?",
+      "answer": "Kanpur Metro Corridor-3",
+      "answer_hi": "कानपुर मेट्रो कॉरिडोर-3",
+      "text": "The Union Cabinet cleared the expansion project for which metro corridor in Uttar Pradesh to improve urban mass transit?",
+      "text_hi": "शहरी मास रैपिड ट्रांसपोर्ट में सुधार के लिए केंद्रीय मंत्रिमंडल ने उत्तर प्रदेश में किस मेट्रो कॉरिडोर के विस्तार परियोजना को मंजूरी दी?",
+      "additional_facts": [
+        "The expansion covers major arterial routes to reduce traffic congestion.",
+        "It provides comfortable and eco-friendly urban transport options."
+      ],
+      "additional_facts_hi": [
+        "विस्तार यातायात की भीड़ को कम करने के लिए प्रमुख धमनी मार्गों को कवर करता है।",
+        "यह आरामदायक और पर्यावरण के अनुकूल शहरी परिवहन विकल्प प्रदान करता है।"
+      ]
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Environment & Heritage",
+      "question": "Sarnath, where Gautam Buddha delivered his first sermon, has become India's how manyth UNESCO World Heritage Site?",
+      "question_hi": "सारनाथ, जहाँ भगवान बुद्ध ने अपना पहला उपदेश दिया था, भारत का कौन सा यूनेस्को विश्व धरोहर स्थल बन गया है?",
+      "answer": "45th",
+      "answer_hi": "45वां",
+      "text": "Sarnath, where Gautam Buddha delivered his first sermon, has become India's how manyth UNESCO World Heritage Site?",
+      "text_hi": "सारनाथ, जहाँ भगवान बुद्ध ने अपना पहला उपदेश दिया था, भारत का कौन सा यूनेस्को विश्व धरोहर स्थल बन गया है?",
+      "additional_facts": [
+        "Sarnath is located near Varanasi in Uttar Pradesh.",
+        "Gautam Buddha's first sermon is known as Dhammacakkappavattana Sutta."
+      ],
+      "additional_facts_hi": [
+        "सारनाथ उत्तर प्रदेश में वाराणसी के पास स्थित है।",
+        "भगवान बुद्ध के पहले उपदेश को धर्मचक्रप्रवर्तन सूत्र के रूप में जाना जाता है।"
+      ]
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "question": "Which consortium recently completed the acquisition of Royal Challengers Bengaluru (RCB) for ₹16,660 crore?",
+      "question_hi": "किस कंसोर्टियम ने हाल ही में ₹16,660 करोड़ में रॉयल चैलेंजर्स बेंगलुरु (RCB) का अधिग्रहण पूरा किया है?",
+      "answer": "A designated consortium",
+      "answer_hi": "एक नामित कंसोर्टियम",
+      "text": "Which consortium recently completed the acquisition of Royal Challengers Bengaluru (RCB) for ₹16,660 crore?",
+      "text_hi": "किस कंसोर्टियम ने हाल ही में ₹16,660 करोड़ में रॉयल चैलेंजर्स बेंगलुरु (RCB) का अधिग्रहण पूरा किया है?",
+      "additional_facts": [
+        "RCB is one of the premier franchises in the Indian Premier League (IPL).",
+        "The transaction value was recorded at ₹16,660 crore."
+      ],
+      "additional_facts_hi": [
+        "आरसीबी इंडियन प्रीमियर लीग (आईपीएल) की प्रमुख फ्रेंचाइजी में से एक है।",
+        "लेनदेन का मूल्य ₹16,660 करोड़ दर्ज किया गया।"
+      ]
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "question": "According to the Food Secretary's statement in December 2026, what is the projected domestic sugar consumption compared to production in 2027-28?",
+      "question_hi": "दिसंबर 2026 में खाद्य सचिव के बयान के अनुसार, 2027-28 में उत्पादन की तुलना में अनुमानित घरेलू चीनी खपत क्या है?",
+      "answer": "Production projected at 270 lakh tonnes against consumption of 290 lakh tonnes",
+      "answer_hi": "290 लाख टन की खपत के मुकाबले उत्पादन 270 लाख टन अनुमानित",
+      "text": "According to the Food Secretary's statement in December 2026, what is the projected domestic sugar consumption compared to production in 2027-28?",
+      "text_hi": "दिसंबर 2026 में खाद्य सचिव के बयान के अनुसार, 2027-28 में उत्पादन की तुलना में अनुमानित घरेलू चीनी खपत क्या है?",
+      "additional_facts": [
+        "The government has urged the industry to maximize imports to steady prices.",
+        "Sugar supplies are expected to remain tight."
+      ],
+      "additional_facts_hi": [
+        "सरकार ने कीमतों को स्थिर करने के लिए उद्योग से अधिकतम आयात करने का आग्रह किया है।",
+        "चीनी की आपूर्ति तंग रहने की उम्मीद है।"
+      ]
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Governance & Law",
+      "question": "Which union minister is scheduled to visit Ayodhya's Ram Temple on December 23 to inaugurate a martyrs' memorial?",
+      "question_hi": "शहीद स्मारक का उद्घाटन करने के लिए 23 दिसंबर को अयोध्या के राम मंदिर का दौरा करने वाले केंद्रीय मंत्री कौन हैं?",
+      "answer": "Amit Shah",
+      "answer_hi": "अमित शाह",
+      "text": "Which union minister is scheduled to visit Ayodhya's Ram Temple on December 23 to inaugurate a martyrs' memorial?",
+      "text_hi": "शहीद स्मारक का उद्घाटन करने के लिए 23 दिसंबर को अयोध्या के राम मंदिर का दौरा करने वाले केंद्रीय मंत्री कौन हैं?",
+      "additional_facts": [
+        "The Martyrs' Memorial commemorates sages, kings, and karsevaks over the past 500 years.",
+        "Ayodhya is located on the banks of the Sarayu River in Uttar Pradesh."
+      ],
+      "additional_facts_hi": [
+        "शहीद स्मारक पिछले 500 वर्षों में संतों, राजाओं और कार सेवकों के बलिदान का स्मरण करता है।",
+        "अयोध्या उत्तर प्रदेश में सरयू नदी के तट पर स्थित है।"
       ]
     },
     {
@@ -682,25 +872,6 @@
     },
     {
       "date": "17 Dec 2026",
-      "region": "India",
-      "category": "International Relations",
-      "question": "Prime Minister Narendra Modi held bilateral talks with which global leader in Brussels to focus on ending the ongoing conflict?",
-      "question_hi": "प्रधान मंत्री नरेंद्र मोदी ने चल रहे संघर्ष को समाप्त करने पर ध्यान केंद्रित करने के लिए ब्रसेल्स में किस वैश्विक नेता के साथ द्विपक्षीय वार्ता की?",
-      "answer": "Ukrainian President Volodymyr Zelenskyy.",
-      "answer_hi": "यूक्रेनी राष्ट्रपति वोलोडिमिर ज़ेलेंस्की।",
-      "text": "Prime Minister Narendra Modi held bilateral talks with which global leader in Brussels to focus on ending the ongoing conflict?",
-      "text_hi": "प्रधान मंत्री नरेंद्र मोदी ने चल रहे संघर्ष को समाप्त करने पर ध्यान केंद्रित करने के लिए ब्रसेल्स में किस वैश्विक नेता के साथ द्विपक्षीय वार्ता की?",
-      "additional_facts": [
-        "The meeting took place amidst renewed international diplomatic efforts to end the Russia-Ukraine war.",
-        "Discussions centered heavily on diplomatic paths toward lasting peace."
-      ],
-      "additional_facts_hi": [
-        "यह बैठक रूस-यूक्रेन युद्ध को समाप्त करने के लिए नए सिरे से किए जा रहे अंतरराष्ट्रीय कूटनीतिक प्रयासों के बीच हुई।",
-        "चर्चा मुख्य रूप से स्थायी शांति की दिशा में कूटनीतिक रास्तों पर केंद्रित थी।"
-      ]
-    },
-    {
-      "date": "17 Dec 2026",
       "region": "Haryana",
       "category": "Governance & Administration",
       "question": "How many senior officers were recently reassigned in a major administrative reshuffle by the Haryana government?",
@@ -1061,6 +1232,281 @@
       "official_source_label": "Official Website: https://www.mod.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "merged_updated": true
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "Haryana",
+      "category": "Governance & Security",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Haryana Plans Security and Intelligence Wing in Jails",
+      "title_hi": "हरियाणा की जेलों में सुरक्षा और खुफिया विंग स्थापित करने की योजना",
+      "details": "• Key Event / Context: The Haryana government has announced plans to establish a dedicated security and intelligence wing within state prisons to monitor illicit activities and enhance internal security.\n• Major Highlights & Figures: The specialized wing will focus on intelligence gathering, curbing the use of contraband, and preventing organized crime networks operating from behind bars.\n• Significance / Impact: This move is expected to tighten overall prison administration, curb gangster syndicates, and improve operational transparency.\n• Exam Point: State prison reforms and internal intelligence mechanisms are crucial topics for HSSC and HCS security modules.\n• Additional Facts:\n➤ Prisons is a State List subject under the Seventh Schedule of the Constitution of India.\n➤ The Model Prison Manual 2016, prepared by the Ministry of Home Affairs, guides jail reforms across Indian states.\n➤ Haryana jails department operates under the administrative control of the Home Department of Haryana.\n• Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.indiabudget.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: हरियाणा सरकार ने राज्य की जेलों में अवैध गतिविधियों पर नजर रखने और आंतरिक सुरक्षा को मजबूत करने के लिए एक समर्पित सुरक्षा और खुफिया विंग स्थापित करने की योजना बनाई है।\n• प्रमुख तथ्य व आँकड़े: यह विशेष विंग खुफिया जानकारी जुटाने, प्रतिबंधित वस्तुओं के उपयोग पर अंकुश लगाने और जेलों से संचालित होने वाले संगठित अपराध नेटवर्क को रोकने पर ध्यान केंद्रित करेगी।\n• महत्व व प्रभाव: इस कदम से कुल मिलाकर जेल प्रशासन के सख्त होने, गैंगस्टर सिंडिकेट पर लगाम कसने और परिचालन पारदर्शिता में सुधार होने की उम्मीद है।\n• परीक्षा बिंदु: HSSC और HCS सुरक्षा मॉड्यूल के लिए राज्य जेल सुधार और आंतरिक खुफिया तंत्र महत्वपूर्ण विषय हैं।\n• अतिरिक्त तथ्य:\n➤ भारतीय संविधान की सातवीं अनुसूची के तहत 'जेल' राज्य सूची (State List) का विषय है।\n➤ केंद्रीय गृह मंत्रालय द्वारा तैयार मॉडल जेल मैनुअल 2016, भारतीय राज्यों में जेल सुधारों का मार्गदर्शन करता है।\n➤ हरियाणा जेल विभाग, हरियाणा के गृह विभाग के प्रशासनिक नियंत्रण के तहत काम करता है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.indiabudget.gov.in/",
+      "lang_hi": "हरियाणा की जेलों में सुरक्षा और खुफिया विंग स्थापित करने की योजना",
+      "additional_facts": [
+        "Prisons is a State List subject under the Seventh Schedule of the Constitution of India.",
+        "The Model Prison Manual 2016, prepared by the Ministry of Home Affairs, guides jail reforms across Indian states.",
+        "Haryana jails department operates under the administrative control of the Home Department of Haryana."
+      ],
+      "additional_facts_hi": [
+        "भारतीय संविधान की सातवीं अनुसूची के तहत 'जेल' राज्य सूची (State List) का विषय है।",
+        "केंद्रीय गृह मंत्रालय द्वारा तैयार मॉडल जेल मैनुअल 2016, भारतीय राज्यों में जेल सुधारों का मार्गदर्शन करता है।",
+        "हरियाणा जेल विभाग, हरियाणा के गृह विभाग के प्रशासनिक नियंत्रण के तहत काम करता है।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://prharyana.gov.in/",
+        "https://www.indiabudget.gov.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "prharyana.gov.in",
+        "indiabudget.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "prharyana.gov.in",
+          "label": "www.prharyana.gov.in",
+          "url": "https://prharyana.gov.in/"
+        },
+        {
+          "domain": "indiabudget.gov.in",
+          "label": "www.indiabudget.gov.in",
+          "url": "https://www.indiabudget.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.indiabudget.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.indiabudget.gov.in/"
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "Haryana",
+      "category": "Infrastructure",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Bhambhoor-Salarpur Channel Work to Begin in April 2027",
+      "title_hi": "भम्हूर-सलारपुर चैनल का निर्माण कार्य अप्रैल 2027 में शुरू होगा",
+      "details": "• Key Event / Context: The Haryana state minister announced that the construction work for the much-awaited Bhambhoor-Salarpur channel will officially commence in April 2027.\n• Major Highlights & Figures: The project is designed to augment irrigation facilities and ensure reliable water supply to agricultural fields in the designated command area.\n• Significance / Impact: It will directly benefit local farmers by resolving water scarcity issues and boosting crop productivity in the region.\n• Exam Point: Canal network expansions and irrigation projects in Haryana are frequently tested in state-level competitive exams.\n• Additional Facts:\n➤ Haryana has a network of extensive canal systems, predominantly fed by the Western Yamuna Canal and Bhakra Canal networks.\n➤ The Bhakra Nangal Project is a major multi-purpose river valley project that significantly benefits Haryana's agricultural irrigation.\n➤ Micro-irrigation and canal lining projects in Haryana are frequently supported by schemes like the Pradhan Mantri Krishi Sinchayee Yojana (PMKSY).\n• Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: हरियाणा के राज्य मंत्री ने घोषणा की है कि बहुप्रतीक्षित भम्हूर-सलारपुर चैनल का निर्माण कार्य आधिकारिक तौर पर अप्रैल 2027 में शुरू होगा।\n• प्रमुख तथ्य व आँकड़े: इस परियोजना को सिंचाई सुविधाओं को बढ़ाने और नामित कमांड क्षेत्र में कृषि खेतों को विश्वसनीय जल आपूर्ति सुनिश्चित करने के लिए डिज़ाइन किया गया है।\n• महत्व व प्रभाव: यह जल की कमी की समस्याओं को हल करके और क्षेत्र में फसल उत्पादकता को बढ़ाकर सीधे स्थानीय किसानों को लाभान्वित करेगा।\n• परीक्षा बिंदु: हरियाणा में नहर नेटवर्क का विस्तार और सिंचाई परियोजनाएं राज्य स्तरीय प्रतियोगी परीक्षाओं में अक्सर पूछी जाती हैं।\n• अतिरिक्त तथ्य:\n➤ हरियाणा में व्यापक नहर नेटवर्क है, जो मुख्य रूप से पश्चिमी यमुना नहर और भाखड़ा नहर नेटवर्क से पोषित होता है।\n➤ भाखड़ा नांगल परियोजना एक प्रमुख बहुउद्देशीय नदी घाटी परियोजना है जो हरियाणा की कृषि सिंचाई को काफी लाभ पहुंचाती है।\n➤ हरियाणा में सूक्ष्म सिंचाई और नहर लाइनिंग परियोजनाओं को अक्सर प्रधानमंत्री कृषि सिंचाई योजना (PMKSY) जैसी योजनाओं का समर्थन मिलता है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
+      "lang_hi": "भम्हूर-सलारपुर चैनल का निर्माण कार्य अप्रैल 2027 में शुरू होगा",
+      "additional_facts": [
+        "Haryana has a network of extensive canal systems, predominantly fed by the Western Yamuna Canal and Bhakra Canal networks.",
+        "The Bhakra Nangal Project is a major multi-purpose river valley project that significantly benefits Haryana's agricultural irrigation.",
+        "Micro-irrigation and canal lining projects in Haryana are frequently supported by schemes like the Pradhan Mantri Krishi Sinchayee Yojana (PMKSY)."
+      ],
+      "additional_facts_hi": [
+        "हरियाणा में व्यापक नहर नेटवर्क है, जो मुख्य रूप से पश्चिमी यमुना नहर और भाखड़ा नहर नेटवर्क से पोषित होता है।",
+        "भाखड़ा नांगल परियोजना एक प्रमुख बहुउद्देशीय नदी घाटी परियोजना है जो हरियाणा की कृषि सिंचाई को काफी लाभ पहुंचाती है।",
+        "हरियाणा में सूक्ष्म सिंचाई और नहर लाइनिंग परियोजनाओं को अक्सर प्रधानमंत्री कृषि सिंचाई योजना (PMKSY) जैसी योजनाओं का समर्थन मिलता है।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://prharyana.gov.in/",
+        "https://agriwelfare.gov.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "prharyana.gov.in",
+        "agriwelfare.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "prharyana.gov.in",
+          "label": "www.prharyana.gov.in",
+          "url": "https://prharyana.gov.in/"
+        },
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/"
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Economy & Transport",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Union Cabinet Approves Integrated Transport and Logistics Authority",
+      "title_hi": "केंद्रीय मंत्रिमंडल ने एकीकृत परिवहन और लॉजिस्टिक्स प्राधिकरण को मंजूरी दी",
+      "details": "• Key Event / Context: The Union Cabinet has officially approved the establishment of an Integrated Transport and Logistics Authority to streamline freight movement and multimodal logistics across the country.\n• Major Highlights & Figures: The initiative aims to lower logistics costs, improve supply chain efficiency, and integrate road, rail, and port networks under a unified framework.\n• Significance / Impact: It aligns with national logistics policies to enhance India's global competitiveness in manufacturing and international trade.\n• Exam Point: UPSC and SSC aspirants must note key institutional reforms under national logistics development frameworks.\n• Additional Facts:\n➤ PM GatiShakti National Master Plan was launched to integrate multimodal infrastructure connectivity across various economic zones.\n➤ The National Logistics Policy (NLP) aims to reduce India's logistics cost to single digits by improving efficiency and reducing transit time.\n➤ Multimodal Logistics Parks (MMLPs) are being developed across the country under the Bharatmala Pariyojana to streamline freight movement.\n• Official Website: https://www.commerce.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: केंद्रीय मंत्रिमंडल ने देश भर में माल ढुलाई और मल्टीमॉडल लॉजिस्टिक्स को सुव्यवस्थित करने के लिए एक एकीकृत परिवहन और लॉजिस्टिक्स प्राधिकरण की स्थापना को आधिकारिक तौर पर मंजूरी दे दी है।\n• प्रमुख तथ्य व आँकड़े: इस पहल का उद्देश्य लॉजिस्टिक्स लागत को कम करना, आपूर्ति श्रृंखला दक्षता में सुधार करना और एक एकीकृत ढांचे के तहत सड़क, रेल और बंदरगाह नेटवर्क को एकीकृत करना है।\n• महत्व व प्रभाव: यह विनिर्माण और अंतरराष्ट्रीय व्यापार में भारत की वैश्विक प्रतिस्पर्धा को बढ़ाने के लिए राष्ट्रीय लॉजिस्टिक्स नीतियों के अनुरूप है।\n• परीक्षा बिंदु: UPSC और SSC के उम्मीदवारों को राष्ट्रीय लॉजिस्टिक्स विकास फ्रेमवर्क के तहत प्रमुख संस्थागत सुधारों को नोट करना चाहिए।\n• अतिरिक्त तथ्य:\n➤ विभिन्न आर्थिक क्षेत्रों में मल्टीमॉडल बुनियादी ढांचा कनेक्टिविटी को एकीकृत करने के लिए पीएम गति शक्ति राष्ट्रीय मास्टर प्लान शुरू किया गया था।\n➤ राष्ट्रीय लॉजिस्टिक्स नीति (NLP) का उद्देश्य दक्षता में सुधार और पारगमन समय को कम करके भारत की लॉजिस्टिक्स लागत को सिंगल डिजिट में लाना है।\n➤ माल ढुलाई को सुव्यवस्थित करने के लिए भारतमाला परियोजना के तहत देश भर में मल्टीमॉडल लॉजिस्टिक्स पार्क (MMLPs) विकसित किए जा रहे हैं।\n• आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "केंद्रीय मंत्रिमंडल ने एकीकृत परिवहन और लॉजिस्टिक्स प्राधिकरण को मंजूरी दी",
+      "additional_facts": [
+        "PM GatiShakti National Master Plan was launched to integrate multimodal infrastructure connectivity across various economic zones.",
+        "The National Logistics Policy (NLP) aims to reduce India's logistics cost to single digits by improving efficiency and reducing transit time.",
+        "Multimodal Logistics Parks (MMLPs) are being developed across the country under the Bharatmala Pariyojana to streamline freight movement."
+      ],
+      "additional_facts_hi": [
+        "विभिन्न आर्थिक क्षेत्रों में मल्टीमॉडल बुनियादी ढांचा कनेक्टिविटी को एकीकृत करने के लिए पीएम गति शक्ति राष्ट्रीय मास्टर प्लान शुरू किया गया था।",
+        "राष्ट्रीय लॉजिस्टिक्स नीति (NLP) का उद्देश्य दक्षता में सुधार और पारगमन समय को कम करके भारत की लॉजिस्टिक्स लागत को सिंगल डिजिट में लाना है।",
+        "माल ढुलाई को सुव्यवस्थित करने के लिए भारतमाला परियोजना के तहत देश भर में मल्टीमॉडल लॉजिस्टिक्स पार्क (MMLPs) विकसित किए जा रहे हैं।"
+      ],
+      "official_source_url": "https://www.commerce.gov.in/",
+      "official_source_domain": "commerce.gov.in",
+      "official_source_urls": [
+        "https://www.commerce.gov.in/",
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "commerce.gov.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.commerce.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Infrastructure",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Cabinet Approves Kanpur Metro Corridor-3 Expansion",
+      "title_hi": "मंत्रिमंडल ने कानपुर मेट्रो कॉरिडोर-3 के विस्तार को मंजूरी दी",
+      "details": "• Key Event / Context: The Union Cabinet has cleared the expansion project for Kanpur Metro Corridor-3 to improve urban mass transit options in Uttar Pradesh.\n• Major Highlights & Figures: The expansion project covers major arterial routes to reduce traffic congestion and provide seamless connectivity to commuters.\n• Significance / Impact: Enhances urban mobility, promotes eco-friendly public transport, and spurs economic activity along the transit corridors.\n• Exam Point: Important urban development projects and metro expansions are key questions for competitive exams like SSC and banking tests.\n• Additional Facts:\n➤ Kanpur Metro is implemented by the Uttar Pradesh Metro Rail Corporation (UPMRC), a joint venture between the Central and State governments.\n➤ The Metro Rail (Operation and Maintenance) Act, 2002 governs the operation and maintenance of metro rail networks in India.\n➤ Urban transport projects in India often receive financial backing and technical assistance from multilateral lending agencies like the European Investment Bank (EIB).\n• Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: केंद्रीय मंत्रिमंडल ने उत्तर प्रदेश में शहरी मास रैपिड ट्रांसपोर्ट विकल्पों में सुधार के लिए कानपुर मेट्रो कॉरिडोर-3 के विस्तार परियोजना को हरी झंडी दे दी है।\n• प्रमुख तथ्य व आँकड़े: विस्तार परियोजना यातायात की भीड़ को कम करने और यात्रियों को निर्बाध कनेक्टिविटी प्रदान करने के लिए प्रमुख धमनी मार्गों को कवर करती है।\n• महत्व व प्रभाव: शहरी गतिशीलता को बढ़ाता है, पर्यावरण के अनुकूल सार्वजनिक परिवहन को बढ़ावा देता है और पारगमन गलियारों के साथ आर्थिक गतिविधि को गति देता है।\n• परीक्षा बिंदु: महत्वपूर्ण शहरी विकास परियोजनाएं और मेट्रो विस्तार SSC और बैंकिंग परीक्षाओं जैसी प्रतियोगी परीक्षाओं के लिए मुख्य प्रश्न हैं।\n• अतिरिक्त तथ्य:\n➤ कानपुर मेट्रो को उत्तर प्रदेश मेट्रो रेल कॉरपोरेशन (UPMRC) द्वारा क्रियान्वित किया जाता है, जो केंद्र और राज्य सरकारों का एक संयुक्त उपक्रम है।\n➤ मेट्रो रेल (संचालन और रखरखाव) अधिनियम, 2002 भारत में मेट्रो रेल नेटवर्क के संचालन और रखरखाव को नियंत्रित करता है।\n➤ भारत में शहरी परिवहन परियोजनाओं को अक्सर यूरोपीय निवेश बैंक (EIB) जैसी बहुपक्षीय ऋण देने वाली एजेंसियों से वित्तीय सहायता और तकनीकी सहायता मिलती है।\n• आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "मंत्रिमंडल ने कानपुर मेट्रो कॉरिडोर-3 के विस्तार को मंजूरी दी",
+      "additional_facts": [
+        "Kanpur Metro is implemented by the Uttar Pradesh Metro Rail Corporation (UPMRC), a joint venture between the Central and State governments.",
+        "The Metro Rail (Operation and Maintenance) Act, 2002 governs the operation and maintenance of metro rail networks in India.",
+        "Urban transport projects in India often receive financial backing and technical assistance from multilateral lending agencies like the European Investment Bank (EIB)."
+      ],
+      "additional_facts_hi": [
+        "कानपुर मेट्रो को उत्तर प्रदेश मेट्रो रेल कॉरपोरेशन (UPMRC) द्वारा क्रियान्वित किया जाता है, जो केंद्र और राज्य सरकारों का एक संयुक्त उपक्रम है।",
+        "मेट्रो रेल (संचालन और रखरखाव) अधिनियम, 2002 भारत में मेट्रो रेल नेटवर्क के संचालन और रखरखाव को नियंत्रित करता है।",
+        "भारत में शहरी परिवहन परियोजनाओं को अक्सर यूरोपीय निवेश बैंक (EIB) जैसी बहुपक्षीय ऋण देने वाली एजेंसियों से वित्तीय सहायता और तकनीकी सहायता मिलती है।"
+      ],
+      "official_source_url": "https://www.rbi.org.in/",
+      "official_source_domain": "rbi.org.in",
+      "official_source_urls": [
+        "https://www.rbi.org.in/",
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "rbi.org.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Environment & Heritage",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Sarnath Declared India's 45th UNESCO World Heritage Site",
+      "title_hi": "सारनाथ भारत का 45वां यूनेस्को विश्व धरोहर स्थल घोषित",
+      "details": "• Key Event / Context: Sarnath, the revered Buddhist pilgrimage site where Gautam Buddha delivered his first sermon, has officially been designated as India's 45th UNESCO World Heritage Site.\n• Major Highlights & Figures: Along with Sarnath's recognition, traditional Henna practices also received global cultural heritage recognition during the session.\n• Significance / Impact: Boosts international tourism, preserves ancient Buddhist architecture, and elevates India's global cultural footprint.\n• Exam Point: UNESCO World Heritage Sites additions, art, and culture form vital portions of UPSC, SSC, and state civil services syllabi.\n• Additional Facts:\n➤ Sarnath, originally known as Mrigadava, is where Gautama Buddha delivered his first sermon, famously known as Dhammacakkappavattana Sutta.\n➤ The Lion Capital of Ashoka discovered at Sarnath has been adopted as the National Emblem of India.\n➤ UNESCO World Heritage Sites in India are categorized under cultural, natural, and mixed types, overseen by the Archaeological Survey of India (ASI).\n• Official Website: https://moef.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: भगवान बुद्ध द्वारा अपना पहला उपदेश देने वाले पूज्य बौद्ध तीर्थ स्थल सारनाथ को आधिकारिक तौर पर भारत का 45वां यूनेस्को विश्व धरोहर स्थल नामित किया गया है।\n• प्रमुख तथ्य व आँकड़े: सारनाथ की मान्यता के साथ-साथ, पारंपरिक मेहंदी प्रथाओं को भी सत्र के दौरान वैश्विक सांस्कृतिक विरासत की मान्यता प्राप्त हुई।\n• महत्व व प्रभाव: अंतरराष्ट्रीय पर्यटन को बढ़ावा देता है, प्राचीन बौद्ध वास्तुकला का संरक्षण करता है और भारत के वैश्विक सांस्कृतिक पदचिह्न को ऊंचा उठाता है।\n• परीक्षा बिंदु: यूनेस्को विश्व धरोहर स्थलों के संवर्द्धन, कला और संस्कृति UPSC, SSC और राज्य सिविल सेवा पाठ्यक्रम के महत्वपूर्ण हिस्से हैं।\n• अतिरिक्त तथ्य:\n➤ सारनाथ, जिसे मूल रूप से मृगदाव के नाम से जाना जाता है, वह स्थान है जहाँ गौतम बुद्ध ने अपना पहला उपदेश दिया था, जिसे धम्मचक्कप्पवत्तन सुत्त के रूप में जाना जाता है।\n➤ सारनाथ में खोजे गए अशोक के सिंह स्तंभ को भारत के राष्ट्रीय प्रतीक के रूप में अपनाया गया है।\n➤ भारत में यूनेस्को विश्व धरोहर स्थलों को सांस्कृतिक, प्राकृतिक और मिश्रित प्रकारों के तहत वर्गीकृत किया गया है, जिनकी देखरेख भारतीय पुरातत्व सर्वेक्षण (ASI) द्वारा की जाती है।\n• आधिकारिक वेबसाइट: https://moef.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "सारनाथ भारत का 45वां यूनेस्को विश्व धरोहर स्थल घोषित",
+      "additional_facts": [
+        "Sarnath, originally known as Mrigadava, is where Gautama Buddha delivered his first sermon, famously known as Dhammacakkappavattana Sutta.",
+        "The Lion Capital of Ashoka discovered at Sarnath has been adopted as the National Emblem of India.",
+        "UNESCO World Heritage Sites in India are categorized under cultural, natural, and mixed types, overseen by the Archaeological Survey of India (ASI)."
+      ],
+      "additional_facts_hi": [
+        "सारनाथ, जिसे मूल रूप से मृगदाव के नाम से जाना जाता है, वह स्थान है जहाँ गौतम बुद्ध ने अपना पहला उपदेश दिया था, जिसे धम्मचक्कप्पवत्तन सुत्त के रूप में जाना जाता है।",
+        "सारनाथ में खोजे गए अशोक के सिंह स्तंभ को भारत के राष्ट्रीय प्रतीक के रूप में अपनाया गया है।",
+        "भारत में यूनेस्को विश्व धरोहर स्थलों को सांस्कृतिक, प्राकृतिक और मिश्रित प्रकारों के तहत वर्गीकृत किया गया है, जिनकी देखरेख भारतीय पुरातत्व सर्वेक्षण (ASI) द्वारा की जाती है।"
+      ],
+      "official_source_url": "https://moef.gov.in/",
+      "official_source_domain": "moef.gov.in",
+      "official_source_urls": [
+        "https://moef.gov.in/",
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "moef.gov.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://moef.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2"
     },
     {
       "date": "17 Dec 2026",
@@ -7199,6 +7645,58 @@
       "merged_updated": true
     },
     {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Governance & Legislation",
+      "source_badge": "LONG_FORM",
+      "is_long_form": true,
+      "title": "Parliamentary Winter Session 2026: Legislative Agenda and Economic Reforms",
+      "title_hi": "संसदीय शीतकालीन सत्र 2026: विधायी एजेंडा और आर्थिक सुधार",
+      "details": "• Background & Context: The Winter Session of Parliament is scheduled from December 21 to December 30, 2026. The session is critical for passing key government bills and addressing economic policy adjustments.\n• Key Provisions & Legislative Agenda: The government has listed six major bills. A significant focus is on the Anti-Doping Bill to align national sports standards with global WADA requirements. Additionally, three GST-related measures are proposed to amend the Central, Integrated, and Territory tax laws, incorporating recommendations from the October GST Council meeting. A new bill is also slated to align public sector bank governance with international standards.\n• Institutional & Legal Linkages: The session will also address the Delimitation Bill, which has faced legal scrutiny in the Supreme Court. The Karnataka legislature is simultaneously convening a special session to discuss state identity and the implications of the central Delimitation Bill.\n• Additional Points: The session will include discussions on spending proposals and supplementary demands for grants. The government aims to streamline financial oversight and regulatory frameworks across banking and taxation sectors.\n• Exam Perspective: Focus on the constitutional provisions for GST amendments, the role of the GST Council, and the legal challenges surrounding the Delimitation Act. Understand the significance of the Anti-Doping Bill in the context of India's international sporting commitments.\n• Official Website: https://sansad.in/ls, https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• पृष्ठभूमि एवं संदर्भ: संसद का शीतकालीन सत्र 21 दिसंबर से 30 दिसंबर 2026 तक निर्धारित है। यह सत्र प्रमुख सरकारी विधेयकों को पारित करने और आर्थिक नीतिगत समायोजन के लिए अत्यंत महत्वपूर्ण है।\n• प्रमुख प्रावधान एवं विधायी एजेंडा: सरकार ने छह प्रमुख विधेयकों को सूचीबद्ध किया है। एक महत्वपूर्ण ध्यान 'एंटी-डोपिंग बिल' पर है ताकि राष्ट्रीय खेल मानकों को वैश्विक वाडा (WADA) आवश्यकताओं के अनुरूप बनाया जा सके। इसके अतिरिक्त, तीन जीएसटी-संबंधित उपाय प्रस्तावित हैं जो केंद्रीय, एकीकृत और क्षेत्रीय कर कानूनों में संशोधन करेंगे, जिसमें अक्टूबर की जीएसटी परिषद की सिफारिशों को शामिल किया जाएगा। सार्वजनिक क्षेत्र के बैंकों के शासन को अंतरराष्ट्रीय मानकों के अनुरूप बनाने के लिए भी एक नया विधेयक पेश किया जाएगा।\n• संस्थागत एवं कानूनी आयाम: यह सत्र परिसीमन विधेयक (Delimitation Bill) पर भी चर्चा करेगा, जिसे सुप्रीम कोर्ट में कानूनी चुनौतियों का सामना करना पड़ा है। कर्नाटक विधानसभा भी राज्य की पहचान और केंद्रीय परिसीमन विधेयक के निहितार्थों पर चर्चा करने के लिए एक विशेष सत्र बुला रही है।\n• अतिरिक्त बिंदु: सत्र में व्यय प्रस्ताव और अनुदान की अनुपूरक मांगों पर चर्चा शामिल होगी। सरकार का लक्ष्य बैंकिंग और कराधान क्षेत्रों में वित्तीय निगरानी और नियामक ढांचे को सुव्यवस्थित करना है।\n• परीक्षा दृष्टिकोण: जीएसटी संशोधनों के लिए संवैधानिक प्रावधानों, जीएसटी परिषद की भूमिका और परिसीमन अधिनियम के आसपास की कानूनी चुनौतियों पर ध्यान दें। भारत की अंतरराष्ट्रीय खेल प्रतिबद्धताओं के संदर्भ में एंटी-डोपिंग बिल के महत्व को समझें।\n• आधिकारिक वेबसाइट: https://sansad.in/ls, https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "lang_hi": "संसदीय शीतकालीन सत्र 2026: विधायी एजेंडा और आर्थिक सुधार",
+      "official_source_url": "https://sansad.in/ls",
+      "official_source_domain": "sansad.in",
+      "official_source_urls": [
+        "https://sansad.in/ls",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/"
+      ],
+      "official_source_domains": [
+        "sansad.in",
+        "pib.gov.in",
+        "yas.gov.in",
+        "kheloindia.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "sansad.in",
+          "label": "www.sansad.in",
+          "url": "https://sansad.in/ls"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://sansad.in/ls, https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://sansad.in/ls, https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/"
+    },
+    {
       "date": "17 Dec 2026",
       "region": "India",
       "category": "Science & Technology",
@@ -9476,6 +9974,171 @@
     }
   ],
   "pib_items": [
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Governance & Digital Technology",
+      "source_badge": "PIB",
+      "is_pib": true,
+      "title": "Empowering Governance Through Digital Public Infrastructure Expansion",
+      "title_hi": "डिजिटल सार्वजनिक अवसंरचना विस्तार के माध्यम से शासन को सशक्त बनाना",
+      "details": "• Key Event / Context: The Ministry of Electronics and Information Technology (MeitY) highlighted the progressive growth of India's Digital Public Infrastructure (DPI) in enhancing public service delivery.\n• Major Highlights & Figures: Aadhaar authentication has crossed tens of billions of transactions, while Aadhaar-enabled Payment System (AePS) continues to drive financial inclusion in rural areas. India Stack components, including DigiLocker, UPI, and UMANG, have streamlined citizen-centric governance.\n• Significance / Impact: Digital infrastructure promotes transparency, eliminates leakages in Direct Benefit Transfer (DBT) schemes, and empowers local governance through real-time data access.\n• Exam Point: Important for UPSC GS-II (e-Governance) and GS-III (Digital Economy). Key concepts include DPI (Digital Public Infrastructure), India Stack, Aadhaar-enabled Payment System (AePS), and UMANG application.\n• Additional Facts:\n➤ The Unique Identification Authority of India (UIDAI) is a statutory authority established on 28 January 2009 under the jurisdiction of the Ministry of Electronics and Information Technology (MeitY) by the Aadhaar Act 2016.\n➤ The India Stack is a set of open APIs and digital public goods that aim to unlock the economic primitives of identity, data, and payments at population scale in India.\n➤ The UMANG (Unified Mobile Application for New-age Governance) app was developed by the Ministry of Electronics and Information Technology (MeitY) and National e-Governance Division (NeGD) to drive mobile governance in India.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) ने सार्वजनिक सेवा वितरण में सुधार के लिए भारत के डिजिटल पब्लिक इंफ्रास्ट्रक्चर (DPI) की वृद्धि को रेखांकित किया।\n• प्रमुख तथ्य व आँकड़े: आधार प्रमाणीकरण ने अरबों लेनदेन पार कर लिए हैं, जबकि AePS ग्रामीण क्षेत्रों में वित्तीय समावेशन को बढ़ावा दे रहा है। डिजिलॉकर, UPI और उमंग (UMANG) सहित इंडिया स्टैक घटकों ने सुशासन को गति दी है।\n• महत्व व प्रभाव: डिजिटल बुनियादी ढांचा पारदर्शिता को बढ़ावा देता है, प्रत्यक्ष लाभ अंतरण (DBT) योजनाओं में रिसाव को समाप्त करता है और वास्तविक समय के डेटा पहुंच के माध्यम से स्थानीय शासन को सशक्त बनाता है।\n• परीक्षा बिंदु: UPSC GS-II (ई-गवर्नेंस) और GS-III (डिजिटल अर्थव्यवस्था) के लिए महत्वपूर्ण। प्रमुख अवधारणाओं में DPI, इंडिया स्टैक, AePS और उमंग ऐप शामिल हैं।\n• अतिरिक्त तथ्य:\n➤ भारतीय विशिष्ट पहचान प्राधिकरण (UIDAI) की स्थापना आधार अधिनियम 2016 के तहत इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) के प्रशासनिक नियंत्रण में 28 जनवरी 2009 को की गई थी।\n➤ इंडिया स्टैक ओपन एपीआई और डिजिटल सार्वजनिक वस्तुओं का एक ऐसा सेट है जिसका उद्देश्य भारत में पहचान, डेटा और भुगतान के बुनियादी आर्थिक घटकों को बड़े पैमाने पर सक्षम बनाना है।\n➤ उमंग (UMANG) ऐप को इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) और राष्ट्रीय ई-गवर्नेंस डिवीजन (NeGD) द्वारा भारत में मोबाइल गवर्नेंस को बढ़ावा देने के लिए विकसित किया गया था।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
+      "lang_hi": "डिजिटल सार्वजनिक अवसंरचना विस्तार के माध्यम से शासन को सशक्त बनाना",
+      "additional_facts": [
+        "The Unique Identification Authority of India (UIDAI) is a statutory authority established on 28 January 2009 under the jurisdiction of the Ministry of Electronics and Information Technology (MeitY) by the Aadhaar Act 2016.",
+        "The India Stack is a set of open APIs and digital public goods that aim to unlock the economic primitives of identity, data, and payments at population scale in India.",
+        "The UMANG (Unified Mobile Application for New-age Governance) app was developed by the Ministry of Electronics and Information Technology (MeitY) and National e-Governance Division (NeGD) to drive mobile governance in India."
+      ],
+      "additional_facts_hi": [
+        "भारतीय विशिष्ट पहचान प्राधिकरण (UIDAI) की स्थापना आधार अधिनियम 2016 के तहत इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) के प्रशासनिक नियंत्रण में 28 जनवरी 2009 को की गई थी।",
+        "इंडिया स्टैक ओपन एपीआई और डिजिटल सार्वजनिक वस्तुओं का एक ऐसा सेट है जिसका उद्देश्य भारत में पहचान, डेटा और भुगतान के बुनियादी आर्थिक घटकों को बड़े पैमाने पर सक्षम बनाना है।",
+        "उमंग (UMANG) ऐप को इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) और राष्ट्रीय ई-गवर्नेंस डिवीजन (NeGD) द्वारा भारत में मोबाइल गवर्नेंस को बढ़ावा देने के लिए विकसित किया गया था।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://dbtindia.gov.in/",
+        "https://www.meity.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "dbtindia.gov.in",
+        "meity.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "dbtindia.gov.in",
+          "label": "www.dbtindia.gov.in",
+          "url": "https://dbtindia.gov.in/"
+        },
+        {
+          "domain": "meity.gov.in",
+          "label": "www.meity.gov.in",
+          "url": "https://www.meity.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/"
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Infrastructure & Economy",
+      "source_badge": "PIB",
+      "is_pib": true,
+      "title": "India's Infrastructure Transformation: Moving From Connectivity to Capacity",
+      "title_hi": "भारत का अवसंरचनात्मक परिवर्तन: कनेक्टिविटी से क्षमता निर्माण की ओर",
+      "details": "• Key Event / Context: A comprehensive review of National Infrastructure Pipeline (NIP) and PM Gati Shakti National Master Plan underscored India's transition from basic multimodal connectivity to high-capacity industrial corridors.\n• Major Highlights & Figures: Over 10,000 km of expressways integrated with PM Gati Shakti spatial mapping; Dedicated Freight Corridors (DFCs) achieving over 90% operationalization, drastically reducing logistics turnaround time.\n• Significance / Impact: Shift from simple connectivity to capacity building lowers overall logistics costs from ~14% of GDP to targets near 8-9%, boosting India's global manufacturing competitiveness.\n• Exam Point: Relevant for UPSC GS-III (Infrastructure: Roads, Railways, Ports) and State PCS exams. Key terms: PM Gati Shakti, Logistics Performance Index (LPI), and National Infrastructure Pipeline (NIP).\n• Additional Facts:\n➤ PM Gati Shakti National Master Plan, launched in October 2021, integrates the infrastructure planning of 16 ministries including Railways and Roadways for synchronized project implementation.\n➤ The National Infrastructure Pipeline (NIP) was launched in 2019 to provide world-class infrastructure across India and improve the quality of life for all citizens.\n➤ Dedicated Freight Corridor Corporation of India Limited (DFCCIL) is a Public Sector Undertaking under the Ministry of Railways tasked with planning, construction, and operation of Dedicated Freight Corridors.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.niti.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: राष्ट्रीय अवसंरचना पाइपलाइन (NIP) और पीएम गति शक्ति राष्ट्रीय मास्टर प्लान की समीक्षा में भारत के बुनियादी मल्टीमॉडल कनेक्टिविटी से उच्च क्षमता वाले औद्योगिक गलियारों की ओर बढ़ने पर जोर दिया गया।\n• प्रमुख तथ्य व आँकड़े: पीएम गति शक्ति मैपिंग के साथ 10,000 से अधिक किलोमीटर एक्सप्रेसवे एकीकृत; समर्पित माल ढुलाई गलियारे (DFC) 90% से अधिक चालू, जिससे लॉजिस्टिक्स समय में भारी कमी आई है।\n• महत्व व प्रभाव: क्षमता निर्माण पर ध्यान केंद्रित करने से लॉजिस्टिक्स लागत को जीडीपी के ~14% से घटाकर 8-9% तक लाने में मदद मिलेगी, जिससे भारतीय विनिर्माण क्षेत्र की वैश्विक प्रतिस्पर्धात्मकता बढ़ेगी।\n• परीक्षा बिंदु: UPSC GS-III (अवसंरचना) और राज्य PCS परीक्षाओं के लिए प्रासंगिक। मुख्य अवधारणाएं: पीएम गति शक्ति, लॉजिस्टिक्स प्रदर्शन सूचकांक (LPI), DFC।\n• अतिरिक्त तथ्य:\n➤ अक्टूबर 2021 में शुरू किए गए पीएम गति शक्ति राष्ट्रीय मास्टर प्लान में रेलवे और सड़क मार्ग सहित 16 मंत्रालयों की बुनियादी ढांचा योजनाओं को समन्वित परियोजना कार्यान्वयन के लिए एकीकृत किया गया है।\n➤ राष्ट्रीय अवसंरचना पाइपलाइन (NIP) को 2019 में देश भर में विश्व स्तरीय बुनियादी ढांचा प्रदान करने और सभी नागरिकों के जीवन स्तर में सुधार करने के लिए शुरू किया गया था।\n➤ डेडिकेटेड फ्रेट कॉरिडोर कॉरपोरेशन ऑफ इंडिया लिमिटेड (DFCCIL) रेल मंत्रालय के तहत एक सार्वजनिक क्षेत्र का उपक्रम है जो समर्पित माल ढुलाई गलियारों की योजना, निर्माण और संचालन के लिए जिम्मेदार है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.niti.gov.in/",
+      "lang_hi": "भारत का अवसंरचनात्मक परिवर्तन: कनेक्टिविटी से क्षमता निर्माण की ओर",
+      "additional_facts": [
+        "PM Gati Shakti National Master Plan, launched in October 2021, integrates the infrastructure planning of 16 ministries including Railways and Roadways for synchronized project implementation.",
+        "The National Infrastructure Pipeline (NIP) was launched in 2019 to provide world-class infrastructure across India and improve the quality of life for all citizens.",
+        "Dedicated Freight Corridor Corporation of India Limited (DFCCIL) is a Public Sector Undertaking under the Ministry of Railways tasked with planning, construction, and operation of Dedicated Freight Corridors."
+      ],
+      "additional_facts_hi": [
+        "अक्टूबर 2021 में शुरू किए गए पीएम गति शक्ति राष्ट्रीय मास्टर प्लान में रेलवे और सड़क मार्ग सहित 16 मंत्रालयों की बुनियादी ढांचा योजनाओं को समन्वित परियोजना कार्यान्वयन के लिए एकीकृत किया गया है।",
+        "राष्ट्रीय अवसंरचना पाइपलाइन (NIP) को 2019 में देश भर में विश्व स्तरीय बुनियादी ढांचा प्रदान करने और सभी नागरिकों के जीवन स्तर में सुधार करने के लिए शुरू किया गया था।",
+        "डेडिकेटेड फ्रेट कॉरिडोर कॉरपोरेशन ऑफ इंडिया लिमिटेड (DFCCIL) रेल मंत्रालय के तहत एक सार्वजनिक क्षेत्र का उपक्रम है जो समर्पित माल ढुलाई गलियारों की योजना, निर्माण और संचालन के लिए जिम्मेदार है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.education.gov.in/",
+        "https://www.niti.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "education.gov.in",
+        "niti.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "niti.gov.in",
+          "label": "www.niti.gov.in",
+          "url": "https://www.niti.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.niti.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.niti.gov.in/"
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Sports & Youth Affairs",
+      "source_badge": "PIB",
+      "is_pib": true,
+      "title": "Roadmap and Preparations for the 2026 Asian Games",
+      "title_hi": "एशियाई खेल 2026 के लिए रोडमैप और तैयारियां",
+      "details": "• Key Event / Context: The Ministry of Youth Affairs and Sports outlined target preparations, financial allocations, and high-performance training camps for Indian athletes gearing up for the 20th Asian Games (Aichi-Nagoya 2026).\n• Major Highlights & Figures: Extension of Target Olympic Podium Scheme (TOPS) support to over 300 elite athletes; integration of scientific sports analytics and international exposure trips.\n• Significance / Impact: Building on the record medal tally of the 2022 Hangzhou Asian Games, the initiative aims to consolidate India's sporting prowess in Asia ahead of the 2028 Los Angeles Olympics.\n• Exam Point: Important for SSC CGL, Railways (RRB), and State Exams under Sports Awareness. Key topics: TOPS scheme, Asian Games 2026 host city (Aichi-Nagoya, Japan), Sports Authority of India (SAI).\n• Additional Facts:\n➤ The Target Olympic Podium Scheme (TOPS) was launched under the National Sports Development Fund (NSDF) by the Ministry of Youth Affairs and Sports in 2014 to provide financial assistance and customized training to elite athletes.\n➤ The Asian Games, recognized by the International Olympic Committee (IOC), are the second largest multi-sport event after the Olympic Games, held every four years.\n➤ The Sports Authority of India (SAI) was established in 1984 by the Ministry of Youth Affairs and Sports to promote sports excellence and maintain sports infrastructure in India.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: युवा कार्यक्रम और खेल मंत्रालय ने 20वें एशियाई खेलों (आईची-नागोया 2026) की तैयारी कर रहे भारतीय एथलीटों के लिए वित्तीय आवंटन और उच्च प्रदर्शन प्रशिक्षण शिविरों के रोडमैप की घोषणा की।\n• प्रमुख तथ्य व आँकड़े: 300 से अधिक विशिष्ट एथलीटों के लिए टारगेट ओलंपिक पोडियम स्कीम (TOPS) का विस्तार; खेल विश्लेषण और अंतरराष्ट्रीय एक्सपोजर दौरों का एकीकरण।\n• महत्व व प्रभाव: 2022 हांग्झू एशियाई खेलों के रिकॉर्ड पदक प्रदर्शन को आगे बढ़ाते हुए, यह पहल 2028 लॉस एंजिल्स ओलंपिक से पहले भारत की खेल क्षमता को मजबूत करती है।\n• परीक्षा बिंदु: SSC, रेलवे और राज्य स्तरीय परीक्षाओं के खेल अनुभाग के लिए महत्वपूर्ण। मुख्य बिंदु: TOPS योजना, 2026 एशियाई खेल मेजबान (आईची-नागोया, जापान), भारतीय खेल प्राधिकरण (SAI)।\n• अतिरिक्त तथ्य:\n➤ टारगेट ओलंपिक पोडियम स्कीम (TOPS) की शुरुआत युवा मामलों और खेल मंत्रालय द्वारा राष्ट्रीय खेल विकास कोष (NSDF) के तहत 2014 में विशिष्ट एथलीटों को वित्तीय सहायता और अनुकूलित प्रशिक्षण प्रदान करने के लिए की गई थी।\n➤ अंतर्राष्ट्रीय ओलंपिक समिति (IOC) द्वारा मान्यता प्राप्त एशियाई खेल, ओलंपिक खेलों के बाद दूसरा सबसे बड़ा बहु-खेल आयोजन है, जो हर चार साल में आयोजित किया जाता है।\n➤ भारतीय खेल प्राधिकरण (SAI) की स्थापना युवा कार्यक्रम और खेल मंत्रालय द्वारा 1984 में भारत में खेल उत्कृष्टता को बढ़ावा देने और खेल बुनियादी ढांचे के रखरखाव के लिए की गई थी।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "lang_hi": "एशियाई खेल 2026 के लिए रोडमैप और तैयारियां",
+      "additional_facts": [
+        "The Target Olympic Podium Scheme (TOPS) was launched under the National Sports Development Fund (NSDF) by the Ministry of Youth Affairs and Sports in 2014 to provide financial assistance and customized training to elite athletes.",
+        "The Asian Games, recognized by the International Olympic Committee (IOC), are the second largest multi-sport event after the Olympic Games, held every four years.",
+        "The Sports Authority of India (SAI) was established in 1984 by the Ministry of Youth Affairs and Sports to promote sports excellence and maintain sports infrastructure in India."
+      ],
+      "additional_facts_hi": [
+        "टारगेट ओलंपिक पोडियम स्कीम (TOPS) की शुरुआत युवा मामलों और खेल मंत्रालय द्वारा राष्ट्रीय खेल विकास कोष (NSDF) के तहत 2014 में विशिष्ट एथलीटों को वित्तीय सहायता और अनुकूलित प्रशिक्षण प्रदान करने के लिए की गई थी।",
+        "अंतर्राष्ट्रीय ओलंपिक समिति (IOC) द्वारा मान्यता प्राप्त एशियाई खेल, ओलंपिक खेलों के बाद दूसरा सबसे बड़ा बहु-खेल आयोजन है, जो हर चार साल में आयोजित किया जाता है।",
+        "भारतीय खेल प्राधिकरण (SAI) की स्थापना युवा कार्यक्रम और खेल मंत्रालय द्वारा 1984 में भारत में खेल उत्कृष्टता को बढ़ावा देने और खेल बुनियादी ढांचे के रखरखाव के लिए की गई थी।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "yas.gov.in",
+        "kheloindia.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/"
+    },
     {
       "date": "17 Dec 2026",
       "region": "India",
