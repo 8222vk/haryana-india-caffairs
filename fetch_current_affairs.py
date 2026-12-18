@@ -55,7 +55,8 @@ INTERNAL_STAT_RSS_QUERIES = [
     "RBI bulletin monetary policy liquidity inflation India",
     "Haryana Economic Survey Statistical Abstract GSDP",
     "India agricultural production MSP trade export statistics",
-    "India health education survey census report",
+    "India health education survey census report SRS NFHS",
+    "NITI Aayog index ranking report Haryana India",
 ]
 
 OFFICIAL_DOMAINS = (
@@ -164,20 +165,22 @@ SPECIFICITY_PATTERNS = {
         "principal secretary", "प्रधान सचिव", "reshuffle", "फेरबदल",
         "narayanan", "नारायणन", "rakesh gupta", "राकेश गुप्ता",
         "appointed", "नियुक्त", "director general", "महानिदेशक", "chairman", "अध्यक्ष",
+        "chairperson", "vice chancellor", "कुलपति", "president",
     ),
     "sports": (
         "olympic", "ओलंपिक", "paralympic", "पैराओलंपिक", "gold", "silver", "bronze",
         "स्वर्ण", "रजत", "कांस्य", "medal", "पदक", "championship", "grand slam",
-        "commonwealth", "asian games", "world cup",
+        "commonwealth", "asian games", "world cup", "diamond league", "wrestling", "boxing",
+        "shooting", "athletics", "badminton", "kabaddi",
     ),
     "award": (
         "award", "पुरस्कार", "padma", "पद्म", "nobel", "नोबेल", "akademi", "अकादमी",
         "bharat ratna", "भारत रत्न", "khel ratna", "खेल रत्न", "jnanpith", "ज्ञानपीठ",
-        "saraswati samman", "सरस्वती सम्मान",
+        "saraswati samman", "सरस्वती सम्मान", "magasaysay", "मैग्सेसे", "oscar", "ऑस्कर",
     ),
     "scheme_bill": (
         "scheme", "योजना", "bill", "विधेयक", "act", "अधिनियम", "amendment", "संशोधन",
-        "yojana", "mission", "मिशन",
+        "yojana", "mission", "मिशन", "portal", "पोर्टल", "chatbot", "चैटबॉट",
     ),
 }
 
@@ -322,6 +325,10 @@ def parse_ist_timestamp(ts_value) -> datetime | None:
 
 
 def compute_incremental_since_dt(prev_data: dict, now_ist: datetime) -> tuple[datetime | None, int, bool]:
+    force_backfill = os.environ.get("FORCE_BACKFILL_WINDOW", "").strip().lower() in ("1", "true", "yes")
+    if force_backfill:
+        return None, 168, True
+
     anchor = (
         parse_ist_timestamp(prev_data.get("last_successful_run_ist"))
         or parse_ist_timestamp(prev_data.get("last_updated_ist"))
@@ -899,7 +906,7 @@ HI: • मुख्य बिंदु / संदर्भ: ... / • प्�
 
 STRICT RULES:
 - ~110–145 words total across all 4 bullets (max ~35–40 words per bullet).
-- Return AT MOST 3 major, high-value items in 'additional_facts' and 'additional_facts_hi' (include exact departments/vibhags, post/designation names, cadres/batches, sports events/medals, figures, or statutes; no generic filler).
+- Return AT MOST 3 major, high-value items in 'additional_facts' and 'additional_facts_hi' (include exact departments/vibhags, post/designation names, cadres/batches, village/district, sports events/medals/scores, figures, or statutes; no generic filler).
 - Do NOT include '• Additional Facts:' / '• अतिरिक्त तथ्य:' or '• Official Website:' / '• आधिकारिक वेबसाइट:' inside 'details' or 'details_hi'.
 
 TILE:
@@ -1126,10 +1133,10 @@ def backfill_short_notes_additional_facts(short_notes: list[dict], call_gemini_f
         ]
         prompt = f"""
 For each Q&A item below, provide UP TO 2 major, specific exam facts in English ("additional_facts") and Hindi ("additional_facts_hi").
-- For appointments/transfers/reshuffles, ALWAYS include exact department/vibhag, exact post/designation name, and cadre/batch (e.g., S. Narayanan IFoS 1997 = Principal Secretary, Youth Empowerment & Entrepreneurship vs. Dr. Rakesh Gupta IAS 1997 = Principal Secretary to the CM) so there is zero confusion.
-- For sports, ALWAYS include the exact event/discipline, medal, score/distance, and edition/year.
-- For schemes/awards/indices, include ministry/body, year/edition, outlay/rank, or Haryana static-current anchor.
-- Do NOT write generic filler statements, bullet symbols, or labels inside the strings.
+- Appointments/transfers/boards: ALWAYS include exact department/vibhag, post/designation name, cadre/batch, and predecessor if relevant.
+- Sports: ALWAYS include exact event/discipline, medal, score/distance, venue, and edition/year.
+- Schemes/awards/indices/budgets: Include ministry/body, year/edition, outlay/rank, previous-year comparison, or Haryana static-current anchor.
+- Never write generic filler statements, bullet symbols, or labels inside the strings.
 Output ONLY a valid JSON array:
 [{{"idx": 0, "additional_facts": ["..."], "additional_facts_hi": ["..."]}}]
 
@@ -1166,7 +1173,7 @@ def enrich_tiles_with_additional_facts(tiles: list[dict], call_gemini_fn) -> lis
         ]
         enrich_prompt = f"""
 For each tile below, provide UP TO 3 major, high-value exam facts in English ("additional_facts") and Hindi ("additional_facts_hi").
-- Prioritize exact departments/vibhags, post/designation names, officer cadres/batches, sports events/medals/distances, major figures, base years, statutes/articles, committees, and key outcomes.
+- Prioritize exact departments/vibhags, post/designation names, officer cadres/batches, village/district, sports events/medals/distances, major figures, base years, statutes/articles, committees, and key outcomes.
 - For appointments/reshuffles, explicitly distinguish department-specific roles from Principal Secretary to the CM.
 - Do NOT include leading labels or bullets inside the strings.
 Output ONLY a valid JSON array:
@@ -1222,11 +1229,15 @@ def needs_universal_specificity(record: dict) -> bool:
     if any(k in blob for k in SPECIFICITY_PATTERNS["sports"]):
         has_event = any(w in blob for w in (
             "javelin", "shooting", "wrestling", "boxing", "hockey", "badminton",
-            "archery", "weightlifting", "athletics", "throw", "pistol", "rifle",
-            "भाला", "शूटिंग", "कुश्ती", "मुक्केबाजी", "हॉकी", "बैडमिंटन", "तीरंदाजी", "भारोत्तोलन",
+            "archery", "weightlifting", "athletics", "throw", "pistol", "rifle", "kabaddi",
+            "भाला", "शूटिंग", "कुश्ती", "मुक्केबाजी", "हॉकी", "बैडमिंटन", "तीरंदाजी", "भारोत्तोलन", "कबड्डी",
         ))
-        has_medal = any(w in blob for w in ("gold", "silver", "bronze", "स्वर्ण", "रजत", "कांस्य"))
+        has_medal = any(w in blob for w in ("gold", "silver", "bronze", "winner", "title", "स्वर्ण", "रजत", "कांस्य", "विजेता"))
         if not (has_event and has_medal):
+            return True
+
+    if any(k in blob for k in SPECIFICITY_PATTERNS["award"]):
+        if not re.search(r"\b20\d{2}\b", blob):
             return True
 
     return False
@@ -1261,9 +1272,9 @@ def enforce_universal_specificity(records: list[dict], call_gemini_fn, is_qa: bo
         prompt = f"""
 Rewrite the records below so every single record is factually accurate and completely unambiguous for competitive exams.
 Rules:
-- Appointments/Reshuffles: ALWAYS include Officer + cadre/batch (if known) + EXACT post/designation name + EXACT department/vibhag/ministry/office (e.g., S. Narayanan IFoS 1997 = Principal Secretary, Youth Empowerment & Entrepreneurship; Dr. Rakesh Gupta IAS 1997 = Principal Secretary to CM).
-- Sports: ALWAYS include Athlete/Team + EXACT event/sport/weight category + EXACT medal/result (Gold/Silver/Bronze) + score/distance (if known) + Edition/City/Year (e.g., Neeraj Chopra won Gold in Tokyo 2020 Javelin Throw and Silver in Paris 2024 Men's Javelin Throw, 89.45m).
-- Schemes/Awards/Indices/Budgets: Include exact ministry/conferring body, edition/year, rank/outlay/base year, and key distinguishing facts.
+- Appointments/Reshuffles/Boards: ALWAYS include Officer + cadre/batch (if known) + EXACT post/designation name + EXACT department/vibhag/ministry/office (e.g., S. Narayanan IFoS 1997 = Principal Secretary, Youth Empowerment & Entrepreneurship; Dr. Rakesh Gupta IAS 1997 = Principal Secretary to CM).
+- Sports: ALWAYS include Athlete/Team + district/origin (if Haryana) + EXACT event/sport/weight category + EXACT medal/result (Gold/Silver/Bronze) + score/distance (if known) + Edition/City/Year.
+- Schemes/Awards/Indices/Budgets: Include exact ministry/conferring body, edition/year, rank/outlay/base year, target deadline, and key distinguishing facts.
 - For Q&A (is_qa={str(is_qa).lower()}): keep exact qualifying details in BOTH question/answer and up to 2 concrete additional_facts (no generic filler).
 - For Detailed/Long Form: keep standard 4-bullet structure (Detailed) with max 3 concrete additional_facts.
 Return ONLY a valid JSON array of objects with "idx" and the updated fields.
@@ -1348,17 +1359,20 @@ def build_short_notes_prompt(
     target_count: int = 70, incremental_note: str = "",
 ) -> str:
     return f"""
-Role: Competitive Exam Current Affairs Question-Answer Compiler (HSSC, HCS, SSC, Railways, Defence & UPSC style).
+Role: Competitive Exam Current Affairs Question-Answer Compiler (HSSC, HCS, SSC, Railways, Defence & UPSC style — matching top Hindi/English exam PDFs).
 Active Section Window: {win_start} to {win_end}.
 {incremental_note}
 
 RULES:
-- Convert every high-yield exam fact from the raw headlines, major newspapers, AND the detailed/standard tiles below into crisp, self-contained **Q&A pairs** (`question`, `question_hi`, `answer`, `answer_hi`).
-- UNIVERSAL EXAM SPECIFICITY RULE:
-  * Appointments/Reshuffles/Boards/Commissions: Always include exact person name + cadre/batch (if known) + EXACT post/designation name + EXACT department/vibhag/ministry/office (distinguish department-specific Principal Secretaries from Principal Secretary to CM).
-  * Sports: Always include Athlete/Team + exact sport/event/category + exact medal/result + score/distance + edition/year.
-  * Statistics, Budgets, Schemes, Awards & Indices: Generate Q&A pairs for exact figures, percentages, outlays, ranks, base years (e.g., GDP/IIP 2022–23), Ramsar/Tiger Reserve counts, GI tags, and Haryana static-current bridges (districts, mandals, institutes).
-- For EVERY Q&A item, include UP TO 2 major, specific **`additional_facts`** (EN) and **`additional_facts_hi`** (HI) with comparative/historical anchors—never generic filler.
+- Convert every high-yield exam fact — both BIG national events and SMALL state/district-level events — from the raw headlines, newspapers, AND detailed tiles below into crisp, self-contained **Q&A pairs** (`question`, `question_hi`, `answer`, `answer_hi`).
+- QUESTION VARIETY (mirroring exam PDFs):
+  * Who / Appointments / Boards: exact name + cadre/batch + post/designation + department/vibhag + predecessor.
+  * Where / Infrastructure & Firsts: exact district/village + acreage/capacity/cost (e.g., first in India/Haryana).
+  * How Much / Policy & Rules: exact outlay, subsidy, quorum %, income limit, target deadline year, base year.
+  * What Rank / Reports: publishing agency + rank/score + previous-year rank comparison.
+  * Sports: athlete + district/state + tournament + edition/host + weight/event category + medal + score/distance.
+  * Awards, Culture, Books, Days & Portals: conferring body, edition, theme, partner country/state, author, app/chatbot department.
+- For EVERY Q&A item, include UP TO 2 major, specific **`additional_facts`** (EN) and **`additional_facts_hi`** (HI) with comparative/historical/static-current anchors—never generic filler.
 - Avoid duplicate questions on the same topic; no job/recruitment notices, no crime/accidents, no political speeches, no coaching/Telegram promos, and no URLs inside fields.
 - Aim for up to {target_count}+ distinct Q&A items across Haryana and National/International GS.
 
@@ -1405,11 +1419,11 @@ Active Section Window: {win_start} to {win_end}.
 {incremental_note}
 
 RULES:
-- Include every distinct, verified current event from the supplied headlines (aim for {target_items}+ items on full runs; NO upper cap). Do NOT create duplicate tiles for the same topic.
+- Include every distinct, verified current event (both major national events and smaller Haryana district/institutional updates) from the supplied headlines (aim for {target_items}+ items on full runs; NO upper cap). Do NOT create duplicate tiles for the same topic.
 - Use 4 "• " bullet points with clear topic labels in EN and HI (~110–145 words total across all 4 bullets):
   EN: • Key Event / Context: ... / • Major Highlights & Figures: ... / • Significance / Impact: ... / • Exam Point: ...
   HI: • मुख्य बिंदु / संदर्भ: ... / • प्रमुख तथ्य व आँकड़े: ... / • महत्व व प्रभाव: ... / • परीक्षा बिंदु: ...
-- Include exact departments/vibhags, post/designation names, cadres/batches, sports events/medals/distances, outlays, ranks, base years, and statutory/constitutional anchors.
+- Include exact departments/vibhags, post/designation names, cadres/batches, village/district, acreage/cost/outlay, sports events/medals/distances, ranks, base years, and statutory/constitutional anchors.
 - Clean headings WITHOUT dates inside "title" or "title_hi". No job/recruitment notices, no MCQs/Q&A, no crime/accidents, and no coaching/Telegram promos.
 
 HARYANA HEADLINES:
@@ -1439,13 +1453,13 @@ def build_long_form_prompt(
     incremental_note: str = "",
 ) -> str:
     return f"""
-Role: Comprehensive Long-Form Current Affairs & GS Compiler inspired by Union/State Budgets, Grand Slams, Major Summits, and Flagship Exam Compilations.
+Role: Comprehensive Long-Form Current Affairs & GS Compiler inspired by Union/State Budgets (Pariksha Prahar), Grand Slams, Award Compilations (Pariksha Bindu), and Major Summits.
 Active Section Window (Rolling 1 Month): {win_start} to {win_end}.
 {incremental_note}
 
 STRICT SELECTIVITY & UNLIMITED LENGTH RULE:
-- Include ONLY major, data-heavy, multi-dimensional topics that contain far too much information to fit in a Standard Detailed tile.
-- NO upper word limit: write exhaustive, deeply structured exam notes across distinct category/aspect bullets (exact departments/posts/cadres, key figures/shares, medal/award breakdowns, constitutional/statutory linkages) plus Additional Points and Exam Perspective ('परीक्षा दृष्टिकोण').
+- Include ONLY major, data-heavy, multi-dimensional topics that contain far too much information to fit in a Standard Detailed tile (e.g., Budgets, major FTAs, flagship schemes, Grand Slams, multi-category awards, Ramsar/UNESCO compilations, major state/national summits).
+- NO upper word limit: write exhaustive, deeply structured exam notes across distinct category/aspect bullets (exact departments/posts/cadres, key figures/shares/outlays, medal/award/winner breakdowns with states & scores, constitutional/statutory linkages) plus Additional Points and Exam Perspective ('परीक्षा दृष्टिकोण').
 - Do NOT repeat the same topic in multiple tiles.
 
 1. Each item MUST contain:
@@ -1584,27 +1598,29 @@ def main():
 
     haryana_queries = [
         "Haryana government scheme OR Haryana cabinet OR Nayab Singh Saini OR Haryana budget",
-        "Haryana appointment OR Chief Secretary Haryana OR Anurag Rastogi OR HSSC OR Haryana High Court",
-        "Haryana sports medal OR Haryana athlete OR Kurukshetra OR Gita Mahotsav OR Gurugram",
-        "Haryana AI mission OR Haryana drone OR hydrogen train OR Haryana infrastructure IMT",
-        "Haryana agriculture MSP OR Bhavantar Bharpai OR Aravalli Haryana OR wetland Haryana",
-        "Haryana university OR scholarship OR hospital OR TB OR HIV OR police OR panchayat",
+        "Haryana appointment OR Chief Secretary Haryana OR Anurag Rastogi OR HSSC OR HPSC OR Haryana board chairman",
+        "Haryana sports medal OR Haryana athlete OR Kurukshetra OR Gita Mahotsav OR Surajkund OR Gurugram",
+        "Haryana AI mission OR Haryana drone OR hydrogen train OR Haryana infrastructure IMT OR portal app",
+        "Haryana agriculture MSP OR Bhavantar Bharpai OR Aravalli Haryana OR wetland Haryana OR Kalesar",
+        "Haryana university OR scholarship OR hospital OR TB OR HIV OR police OR panchayat OR municipal",
+        "Haryana award OR Padma OR Vigyan Ratna OR film festival OR mountaineer OR swimmer",
     ]
     india_queries = [
         "India Union Cabinet scheme OR government policy OR welfare scheme India",
         "Supreme Court judgment OR Parliament bill OR Constitutional amendment OR Election Commission India",
         "RBI monetary policy OR India GDP growth OR GST collection OR banking finance India",
         "ISRO space mission OR DRDO missile test OR Indian Navy Army Air Force exercise",
-        "India science technology OR AI mission OR biotechnology OR health discovery India",
+        "India science technology OR AI mission OR biotechnology OR health discovery OR portal chatbot",
         "India environment OR Ramsar site OR tiger reserve OR UNESCO heritage site India",
-        "India geography river dam project OR national park OR infrastructure expressway",
-        "India art culture OR GI tag OR festival OR books authors awards honours",
+        "India geography river dam project OR national park OR infrastructure expressway OR tunnel",
+        "India art culture OR GI tag OR festival OR books authors awards honours Padma",
         "India international summit OR bilateral MoU OR global index ranking OR important day theme",
+        "India sports championship OR Grand Slam OR World Cup OR Commonwealth OR Asian Games medal",
     ] + INTERNAL_STAT_RSS_QUERIES
     pib_queries = [
         "site:pib.gov.in Press Information Bureau India",
         "PIB release India ministry scheme cabinet mission",
-        "PIB Press Information Bureau environment science economy agriculture culture",
+        "PIB Press Information Bureau environment science economy agriculture culture sports",
     ]
 
     discovered_official_urls: dict[str, list[str]] = {}
@@ -1869,7 +1885,7 @@ def main():
         new_pib_raw = enrich_tiles_with_additional_facts(new_pib_raw, call_gemini_json)
         for p_row in new_pib_raw:
             raw_url = p_row.pop("_raw_official_url", "")
-            p_cands = [raw_url, "[https://pib.gov.in/](https://pib.gov.in/)"] if raw_url else ["[https://pib.gov.in/](https://pib.gov.in/)"]
+            p_cands = [raw_url, "https://pib.gov.in/"] if raw_url else ["https://pib.gov.in/"]
             p_cands.extend(match_candidate_official_urls(p_row["title"], discovered_official_urls))
             verified_pib = attach_official_source_fields(p_row, candidate_urls=p_cands, search_if_missing=True, max_links=3)
             new_pib_final.append(cross_verify_item_across_sources(verified_pib, verification_index))
@@ -1937,6 +1953,7 @@ def main():
     pib_stats = summarize_verification(final_pib_items)
 
     print(
+        f"Mode={'BOOTSTRAP' if is_initial_bootstrap else 'INCREMENTAL'} | "
         f"Saved {len(clean_short_notes)} Q&A items, "
         f"{len(final_ca_items)} Detailed CA tiles (verified links: {ca_stats['verified']}/{ca_stats['total']}, cross-verified: {ca_stats['cross_verified']}), "
         f"{len(final_long_form_items)} Long Form tiles ({long_form_window_label}, verified links: {lf_stats['verified']}/{lf_stats['total']}, cross-verified: {lf_stats['cross_verified']}), "
