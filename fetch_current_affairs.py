@@ -134,18 +134,6 @@ ERROR_PAGE_MARKERS = (
     "under construction", "service unavailable", "access denied",
 )
 
-OTHER_POST_SECTION_MARKERS = (
-    "related updates", "related posts", "related jobs", "latest jobs",
-    "upcoming last date", "you may also like", "popular posts", "trending",
-    "more jobs", "recent posts", "check all latest sarkari job",
-    "sarkari jobcity is not a government website",
-)
-
-NOISE_ATTR_MARKERS = (
-    "sidebar", "widget", "related", "footer", "header",
-    "nav", "menu", "comments", "author-box", "breadcrumb",
-)
-
 _URL_VERIFY_CACHE: dict[str, str] = {}
 
 
@@ -186,9 +174,15 @@ def is_candidate_same_topic(title_a: str, title_b: str, details_a: str = "", det
     return False
 
 
-def strip_official_and_additional(details_text: str) -> str:
+def strip_official_line(details_text: str) -> str:
     text = (details_text or "").strip()
     text = re.split(r"\n•\s*(?:Official Website|आधिकारिक वेबसाइट)\s*:", text, maxsplit=1)[0].strip()
+    return text
+
+
+def strip_official_and_additional(details_text: str) -> str:
+    text = strip_official_line(details_text)
+    text = re.split(r"\n•\s*(?:Additional Facts?|अतिरिक्त तथ्य)\s*:", text, maxsplit=1)[0].strip()
     return text
 
 
@@ -289,8 +283,6 @@ def is_official_url(url: str) -> bool:
         host = (parsed.netloc or "").lower().split(":")[0]
         if not host or any(b in host for b in BLOCKED_REDIRECT_HOSTS):
             return False
-        if "sarkarijobcity.com" in host:
-            return False
         return any(host == d.lstrip(".") or host.endswith(d) for d in OFFICIAL_DOMAINS)
     except Exception:
         return False
@@ -353,42 +345,6 @@ def resolve_working_official_url(
 
     _URL_VERIFY_CACHE[cache_key] = ""
     return ""
-
-
-def _is_inside_noise_or_other_post(el) -> bool:
-    curr = el
-    for _ in range(7):
-        if not curr or getattr(curr, "name", None) is None:
-            break
-        attrs_blob = " ".join([
-            str(curr.get("id", "")),
-            " ".join(
-                curr.get("class", [])
-                if isinstance(curr.get("class"), list)
-                else [str(curr.get("class", ""))]
-            ),
-        ]).lower()
-        if any(m in attrs_blob for m in NOISE_ATTR_MARKERS):
-            return True
-        if curr.name in ("div", "section", "aside", "ul", "ol"):
-            heading = curr.find(["h2", "h3", "h4"])
-            if heading:
-                h_text = " ".join(heading.get_text(" ", strip=True).split()).lower()
-                if any(m in h_text for m in OTHER_POST_SECTION_MARKERS):
-                    return True
-        curr = curr.parent
-    return False
-
-
-def get_specific_post_container(soup: BeautifulSoup):
-    for selector in (
-        "article", ".entry-content", ".post-content",
-        ".article-content", ".single-post-content", "main",
-    ):
-        found = soup.select_one(selector)
-        if found and len(found.get_text(" ", strip=True)) > 150:
-            return found
-    return soup
 
 
 def fallback_official_portals(item: dict, max_links: int = 3) -> list[str]:
@@ -494,7 +450,7 @@ def search_official_urls_via_rss(query_text: str, max_links: int = 3) -> list[st
 def append_official_websites_to_details(
     details_text: str, urls: list[str], heading_label: str, max_links: int = 3
 ) -> str:
-    base = strip_official_and_additional(details_text)
+    base = strip_official_line(details_text)
     if not urls:
         return base
     clean_urls = [u for u in (normalize_url(x) for x in urls[:max_links]) if u]
@@ -677,36 +633,6 @@ def match_candidate_official_urls(title: str, discovered_map: dict[str, list[str
     return matched[:6]
 
 
-def search_google_for_exam_date(title: str) -> str:
-    clean_title = re.sub(r"\s+", " ", (title or "")).strip()
-    if not clean_title:
-        return ""
-    queries = [
-        f'"{clean_title[:75]}" exam date',
-        f"{clean_title[:65]} exam date admit card",
-    ]
-    snippets = []
-    seen = set()
-    for q in queries:
-        try:
-            encoded_q = urllib.parse.quote(q)
-            url = f"https://news.google.com/rss/search?q={encoded_q}&hl=en-IN&gl=IN&ceid=IN:en"
-            feed = feedparser.parse(url)
-            for entry in feed.entries[:4]:
-                pub = (entry.get("published") or "").strip()
-                t = (entry.get("title") or "").strip()
-                desc = BeautifulSoup(entry.get("summary") or "", "html.parser").get_text(" ", strip=True)[:220]
-                line = f"[{pub}] {t} - {desc}"
-                if line not in seen:
-                    seen.add(line)
-                    snippets.append(line)
-        except Exception:
-            continue
-        if len(snippets) >= 4:
-            break
-    return " | ".join(snippets[:4])
-
-
 def parse_dd_mmm_yyyy(date_text: str):
     if not date_text or str(date_text).strip().lower() in ("not specified", "n/a", "none", ""):
         return None
@@ -716,18 +642,6 @@ def parse_dd_mmm_yyyy(date_text: str):
         except ValueError:
             continue
     return None
-
-
-def format_exam_date_display(start_dt, end_dt, raw_str: str) -> str:
-    if start_dt and end_dt:
-        if start_dt == end_dt:
-            return start_dt.strftime("%d %b %Y")
-        return f"{start_dt.strftime('%d %b %Y')} to {end_dt.strftime('%d %b %Y')}"
-    if start_dt:
-        return start_dt.strftime("%d %b %Y")
-    if end_dt:
-        return end_dt.strftime("%d %b %Y")
-    return raw_str.strip() if raw_str else "Not specified"
 
 
 def is_within_window(item_date_str: str, start_dt, end_dt) -> bool:
@@ -811,19 +725,26 @@ def merge_same_topic_tiles(
         length_rule = (
             "Write an exhaustive, multi-category Long Form note with NO upper word limit."
             if is_long_form
-            else "Keep the exact 4-bullet Standard Notes structure ('• Key Event / Context:', '• Major Highlights & Figures:', '• Significance / Impact:', '• Exam Point:') in EN and HI."
+            else (
+                "Keep the exact 4-bullet Standard Notes structure ('• Key Event / Context:', "
+                "'• Major Highlights & Figures:', '• Significance / Impact:', '• Exam Point:') in EN and HI. "
+                "Synthesize and condense overlapping details cleanly so the merged tile stays roughly the SAME size "
+                "as a normal detailed tile (or only slightly larger — NEVER double in length). "
+                "Return AT MOST 3 distinct, non-repetitive items in 'additional_facts' and 'additional_facts_hi'. "
+                "Do NOT include '• Additional Facts:' / '• अतिरिक्त तथ्य:' or '• Official Website:' / '• आधिकारिक वेबसाइट:' inside 'details' or 'details_hi'."
+            )
         )
         merge_prompt = f"""
 You are merging two Current Affairs tiles about the SAME topic into ONE unified, non-repetitive tile.
-Combine ALL unique facts, figures, dates, names, provisions, and exam points from BOTH the PREVIOUS tile and the NEW tile.
+Combine ALL unique facts, figures, dates, names, provisions, and exam points from BOTH the PREVIOUS tile and the NEW tile without repeating overlapping sentences.
 Do NOT drop important facts from either tile. Do NOT include "Official Website" lines (the script adds them).
 {length_rule}
 
 PREVIOUS TILE:
-{json.dumps({"title": prev_t.get("title", ""), "title_hi": prev_t.get("title_hi", ""), "details": strip_official_and_additional(prev_t.get("details", "")), "details_hi": strip_official_and_additional(prev_t.get("details_hi", "")), "additional_facts": prev_t.get("additional_facts", []), "additional_facts_hi": prev_t.get("additional_facts_hi", [])}, ensure_ascii=False)}
+{json.dumps({"title": prev_t.get("title", ""), "title_hi": prev_t.get("title_hi", ""), "details": strip_official_and_additional(prev_t.get("details", "")), "details_hi": strip_official_and_additional(prev_t.get("details_hi", "")), "additional_facts": (prev_t.get("additional_facts") or [])[:3], "additional_facts_hi": (prev_t.get("additional_facts_hi") or [])[:3]}, ensure_ascii=False)}
 
 NEW TILE:
-{json.dumps({"title": new_t.get("title", ""), "title_hi": new_t.get("title_hi", ""), "details": strip_official_and_additional(new_t.get("details", "")), "details_hi": strip_official_and_additional(new_t.get("details_hi", "")), "additional_facts": new_t.get("additional_facts", []), "additional_facts_hi": new_t.get("additional_facts_hi", [])}, ensure_ascii=False)}
+{json.dumps({"title": new_t.get("title", ""), "title_hi": new_t.get("title_hi", ""), "details": strip_official_and_additional(new_t.get("details", "")), "details_hi": strip_official_and_additional(new_t.get("details_hi", "")), "additional_facts": (new_t.get("additional_facts") or [])[:3], "additional_facts_hi": (new_t.get("additional_facts_hi") or [])[:3]}, ensure_ascii=False)}
 
 Return ONLY a valid JSON array with 1 object:
 [
@@ -847,13 +768,13 @@ Return ONLY a valid JSON array with 1 object:
             add_en = normalize_additional_facts(
                 merged_raw.get("additional_facts") or (prev_t.get("additional_facts", []) + new_t.get("additional_facts", [])),
                 max_facts=3,
-            )
+            )[:3]
             add_hi = normalize_additional_facts(
                 merged_raw.get("additional_facts_hi") or (prev_t.get("additional_facts_hi", []) + new_t.get("additional_facts_hi", [])),
                 max_facts=3,
-            )
-            det_en = str(merged_raw.get("details", "")).strip() or new_t.get("details", "")
-            det_hi = str(merged_raw.get("details_hi", "")).strip() or new_t.get("details_hi", "")
+            )[:3]
+            det_en = strip_official_and_additional(str(merged_raw.get("details", "")).strip() or new_t.get("details", ""))
+            det_hi = strip_official_and_additional(str(merged_raw.get("details_hi", "")).strip() or new_t.get("details_hi", ""))
             if not is_long_form:
                 det_en = append_additional_facts_to_details(det_en, add_en, "Additional Facts", max_facts=3)
                 det_hi = append_additional_facts_to_details(det_hi, add_hi, "अतिरिक्त तथ्य", max_facts=3)
@@ -1058,118 +979,6 @@ def build_short_notes_disclaimer(short_notes: list[dict]) -> tuple[list[dict], l
         f"आधिकारिक वेबसाइटें: {inline_sites_str}."
     )
     return unique_links, unique_urls, disclaimer_en, disclaimer_hi
-
-
-def scrape_sarkari_job_city_candidates() -> list[dict]:
-    base_url = "https://sarkarijobcity.com/"
-    urls_to_check = [
-        "https://sarkarijobcity.com/",
-        "https://sarkarijobcity.com/latest-jobs/",
-        "https://sarkarijobcity.com/admit-card/",
-        "https://sarkarijobcity.com/result/",
-        "https://sarkarijobcity.com/answer-key/",
-        "https://sarkarijobcity.com/admission/",
-    ]
-    candidates = []
-    seen_links = set()
-
-    for page_url in urls_to_check:
-        try:
-            resp = requests.get(page_url, headers=HEADERS, timeout=12)
-            resp.raise_for_status()
-            soup = BeautifulSoup(resp.text, "html.parser")
-            for a in soup.find_all("a", href=True):
-                if _is_inside_noise_or_other_post(a):
-                    continue
-                title = " ".join(a.get_text(" ", strip=True).split())
-                href = urllib.parse.urljoin(base_url, a["href"].strip())
-                if not href.startswith("https://sarkarijobcity.com/"):
-                    continue
-                if any(skip in href for skip in ["/category/", "/tag/", "/page/", "/author/", "#"]):
-                    continue
-                if len(title) < 10 or href in seen_links:
-                    continue
-                parent_text = " ".join(a.parent.get_text(" ", strip=True).split()) if a.parent else title
-                seen_links.add(href)
-                candidates.append({
-                    "title": title,
-                    "url": href,
-                    "section_hint": page_url,
-                    "context": parent_text[:450],
-                })
-        except Exception as e:
-            print(f"Warning scraping {page_url}: {e}")
-
-    return candidates[:35]
-
-
-def enrich_sarkari_job_city_details(job_candidates: list[dict]) -> list[dict]:
-    enriched = []
-    date_keywords = (
-        r"(?:start date|starting date|apply online|last date|closing date|end date|"
-        r"exam date|examination date|admit card|result date|answer key|admission|post date|published|"
-        r"आवेदन शुरू|अंतिम तिथि|परीक्षा तिथि|एडमिट कार्ड|रिजल्ट|आंसर की)"
-    )
-
-    for item in job_candidates[:25]:
-        url = item["url"]
-        page_snippet = item["context"]
-        extracted_links = [url]
-        clickable_urls: list[str] = []
-
-        if url.startswith("http"):
-            try:
-                r = requests.get(url, headers=HEADERS, timeout=10)
-                r.raise_for_status()
-                s = BeautifulSoup(r.text, "html.parser")
-                post_container = get_specific_post_container(s)
-                post_text = " ".join(post_container.get_text(" ", strip=True).split())
-                matches = re.findall(
-                    rf".{{0,120}}{date_keywords}.{{0,120}}",
-                    post_text,
-                    flags=re.IGNORECASE,
-                )
-
-                for a in post_container.find_all("a", href=True):
-                    if _is_inside_noise_or_other_post(a):
-                        continue
-                    raw_href = a["href"].strip()
-                    if not raw_href or raw_href.startswith("#") or raw_href.lower().startswith(("javascript:", "mailto:", "tel:")):
-                        continue
-                    full_href = normalize_url(urllib.parse.urljoin(url, raw_href))
-                    link_label = " ".join(a.get_text(" ", strip=True).split()).lower()
-                    if full_href.startswith("http"):
-                        if is_official_url(full_href) and full_href not in clickable_urls:
-                            clickable_urls.append(full_href)
-                        if any(
-                            k in link_label or k in full_href.lower()
-                            for k in ["admit", "result", "answer", "key", "apply", "admission", "notification", "official"]
-                        ):
-                            if full_href not in extracted_links:
-                                extracted_links.append(full_href)
-
-                page_snippet = " | ".join(matches[:8])[:1200] if matches else post_text[:800]
-            except Exception:
-                pass
-
-        verified_clickable_links: list[str] = []
-        for cand in clickable_urls:
-            working = resolve_working_official_url(cand, allow_403_waf=True)
-            if working and working not in verified_clickable_links:
-                verified_clickable_links.append(working)
-                if len(verified_clickable_links) >= 3:
-                    break
-
-        enriched.append({
-            "title": item["title"],
-            "url": url,
-            "clickable_official_links": verified_clickable_links,
-            "official_links": verified_clickable_links,
-            "related_links": extracted_links[:8],
-            "section_hint": item.get("section_hint", ""),
-            "snippet": page_snippet,
-        })
-    return enriched
 
 
 def build_short_notes_prompt(
@@ -1437,13 +1246,6 @@ def main():
         discovered_official_urls.update(d)
 
     total_new_headlines = h_count + i_count + p_count + np_count
-
-    raw_sarkari_items = enrich_sarkari_job_city_details(scrape_sarkari_job_city_candidates())
-    sarkari_clickable_by_url = {
-        str(it.get("url", "")).strip(): it.get("clickable_official_links", [])
-        for it in raw_sarkari_items
-        if it.get("url")
-    }
 
     api_key = os.environ.get("GEMINI_API_KEY")
     if not api_key:
@@ -1736,248 +1538,15 @@ def main():
             "items": final_pib_items,
         }, f, ensure_ascii=False, indent=2)
 
-    # --- JOBS SECTION (ONLY ITEMS WITH A VERIFIED CLICKABLE OFFICIAL WEBSITE) ---
-    jobs_prompt = f"""
-Today's Date (IST): {today_str}
-
-Extract structured entries from the sarkarijobcity.com candidate data below.
-Each candidate has already been scoped to its own specific post area (excluding related/latest posts and sidebars), and "clickable_official_links" contains ONLY verified clickable <a href> official links from that specific post's area.
-
-Classify each entry into one of:
-- "job": Government job / recruitment notice
-- "admission": Admission exam (such as MBBS, NEET, JRF, CSIR NET, CUET, JEE, B.Ed, university/college entrance, etc.)
-- "admit_card": Admit card announcement
-- "result": Exam result announcement
-- "answer_key": Exam answer key announcement
-
-For each entry, return:
-- "entry_type": "job" | "admission" | "admit_card" | "result" | "answer_key"
-- "title": Exact exam / job / admission heading matching that post
-- "start_date": Application start date strictly in "DD MMM YYYY" format (or "Not specified")
-- "last_date": Application last date strictly in "DD MMM YYYY" format (or "Not specified")
-- "exam_start_date": Single exam date or first day of exam strictly in "DD MMM YYYY" format found in the candidate data (or "Not specified")
-- "exam_end_date": Last day of exam strictly in "DD MMM YYYY" format found in the candidate data (same as exam_start_date if single day, or "Not specified")
-- "announced_date": Date the admit card / notice was posted or announced strictly in "DD MMM YYYY" format (default to "{today_str}" if newly announced and exact date not stated)
-- "release_date": Date result or answer key was declared/released strictly in "DD MMM YYYY" format (default to "{today_str}" if newly released today and exact date not stated)
-- "official_source_url": Official clickable URL strictly from that item's own "clickable_official_links" (or "" if empty)
-- "url": Exact URL from that item's own "url" field in candidate data
-- "admit_card_url": Specific URL for admit card if available in that item's data (else empty string)
-- "result_url": Specific URL for result if available in that item's data (else empty string)
-- "answer_key_url": Specific URL for answer key if available in that item's data (else empty string)
-
-Rules:
-- Use ONLY exact URLs from that item's own "clickable_official_links" list.
-- Output ONLY a valid JSON array.
-
-CANDIDATE DATA:
-{json.dumps(raw_sarkari_items, ensure_ascii=False)}
-"""
-
-    raw_extracted = call_gemini_json(jobs_prompt) or []
-
-    missing_exam_indices = [
-        idx for idx, entry in enumerate(raw_extracted)
-        if not parse_dd_mmm_yyyy(entry.get("exam_start_date", "")) and str(entry.get("title", "")).strip()
-    ]
-
-    if missing_exam_indices:
-        search_payload = [
-            {
-                "idx": idx,
-                "title": str(raw_extracted[idx].get("title", "")).strip(),
-                "google_search_results": search_google_for_exam_date(str(raw_extracted[idx].get("title", "")).strip()),
-            }
-            for idx in missing_exam_indices[:15]
-        ]
-
-        fallback_prompt = f"""
-Today's Date (IST): {today_str}
-
-For each item below, the exam date was not found on the job page. Inspect the google_search_results snippets and extract the exam date if clearly stated.
-Return ONLY a valid JSON array:
-[
-  {{
-    "idx": 0,
-    "exam_start_date": "DD MMM YYYY or Not specified",
-    "exam_end_date": "DD MMM YYYY or Not specified"
-  }}
-]
-
-ITEMS:
-{json.dumps(search_payload, ensure_ascii=False)}
-"""
-        fallback_dates = call_gemini_json(fallback_prompt) or []
-        for fb in fallback_dates:
-            if isinstance(fb, dict) and "idx" in fb:
-                f_idx = fb["idx"]
-                if 0 <= f_idx < len(raw_extracted):
-                    ex_s = str(fb.get("exam_start_date", "")).strip()
-                    ex_e = str(fb.get("exam_end_date", "")).strip()
-                    if parse_dd_mmm_yyyy(ex_s):
-                        raw_extracted[f_idx]["exam_start_date"] = ex_s
-                    if parse_dd_mmm_yyyy(ex_e):
-                        raw_extracted[f_idx]["exam_end_date"] = ex_e
-
-    current_jobs = []
-    upcoming_jobs = []
-    admit_cards = []
-    results = []
-    answer_keys = []
-    admissions = []
-    skipped_missing_official = 0
-
-    for entry in raw_extracted:
-        etype = str(entry.get("entry_type", "job")).strip().lower()
-        title = str(entry.get("title", "")).strip()
-        item_url = str(entry.get("url", "")).strip()
-        if not title or not item_url or item_url not in sarkari_clickable_by_url:
-            continue
-
-        verified_clickable = sarkari_clickable_by_url.get(item_url, [])
-        if not verified_clickable:
-            skipped_missing_official += 1
-            continue
-
-        final_off_url = ""
-        llm_off_url = normalize_url(str(entry.get("official_source_url", "")).strip())
-        if llm_off_url and llm_off_url in verified_clickable:
-            final_off_url = llm_off_url
-        else:
-            final_off_url = verified_clickable[0]
-
-        if not final_off_url:
-            skipped_missing_official += 1
-            continue
-
-        off_domain = get_domain_label(final_off_url)
-
-        s_dt = parse_dd_mmm_yyyy(entry.get("start_date", ""))
-        l_dt = parse_dd_mmm_yyyy(entry.get("last_date", ""))
-        ex_start_dt = parse_dd_mmm_yyyy(entry.get("exam_start_date", ""))
-        ex_end_dt = parse_dd_mmm_yyyy(entry.get("exam_end_date", "")) or ex_start_dt
-        ann_dt = parse_dd_mmm_yyyy(entry.get("announced_date", "")) or today_date
-        rel_dt = parse_dd_mmm_yyyy(entry.get("release_date", "")) or today_date
-
-        admit_url = str(entry.get("admit_card_url", "")).strip() or item_url
-        res_url = str(entry.get("result_url", "")).strip() or item_url
-        ans_url = str(entry.get("answer_key_url", "")).strip() or item_url
-
-        exam_date_label = format_exam_date_display(
-            ex_start_dt,
-            ex_end_dt,
-            str(entry.get("exam_start_date", "")),
-        )
-
-        if ex_end_dt:
-            admit_card_active = today_date <= ex_end_dt
-        else:
-            admit_age_days = (today_date - ann_dt).days
-            admit_card_active = (ann_dt <= today_date) and (0 <= admit_age_days <= 10)
-
-        age_days = (today_date - rel_dt).days
-        result_or_key_active = (rel_dt <= today_date) and (0 <= age_days <= 10)
-
-        base_record = {
-            "title": title,
-            "entry_type": etype,
-            "start_date": s_dt.strftime("%d %b %Y") if s_dt else "Not specified",
-            "last_date": l_dt.strftime("%d %b %Y") if l_dt else "Not specified",
-            "exam_date": exam_date_label,
-            "exam_start_date": ex_start_dt.strftime("%d %b %Y") if ex_start_dt else "Not specified",
-            "exam_end_date": ex_end_dt.strftime("%d %b %Y") if ex_end_dt else "Not specified",
-            "announced_date": ann_dt.strftime("%d %b %Y"),
-            "release_date": rel_dt.strftime("%d %b %Y"),
-            "url": item_url,
-            "reference_url": item_url,
-            "reference_label": "Summary / sarkarijobcity.com",
-            "reference_label_hi": "सारांश / sarkarijobcity.com",
-            "official_source_url": final_off_url,
-            "official_source_domain": off_domain,
-            "official_source_label_clean": format_display_site(off_domain),
-            "official_source_verified": True,
-            "official_source_mode": "clickable_official_link",
-            "requires_official_source": True,
-            "official_source_label": f"Official Source: {off_domain}",
-            "official_source_label_hi": f"आधिकारिक स्रोत: {off_domain}",
-            "admit_card_url": admit_url if admit_card_active else "",
-            "admit_card_active": admit_card_active,
-            "result_url": res_url if result_or_key_active else "",
-            "result_active": result_or_key_active,
-            "answer_key_url": ans_url if result_or_key_active else "",
-            "answer_key_active": result_or_key_active,
-        }
-
-        if etype == "admission":
-            if l_dt and l_dt < today_date:
-                continue
-            admissions.append(base_record)
-            continue
-
-        if etype == "admit_card":
-            if admit_card_active:
-                admit_cards.append(base_record)
-            continue
-
-        if etype == "result":
-            if result_or_key_active:
-                results.append(base_record)
-            continue
-
-        if etype == "answer_key":
-            if result_or_key_active:
-                answer_keys.append(base_record)
-            continue
-
-        if l_dt and l_dt < today_date:
-            continue
-
-        job_record = dict(base_record)
-        if s_dt and s_dt > today_date:
-            job_record["status"] = "upcoming"
-            upcoming_jobs.append(job_record)
-        else:
-            job_record["status"] = "current"
-            current_jobs.append(job_record)
-
-    all_active_and_upcoming = current_jobs + upcoming_jobs
-
-    jobs_output = {
-        "last_successful_run_ist": now_iso_ist,
-        "last_updated_ist": now_display_ist,
-        "source": "[https://sarkarijobcity.com/](https://sarkarijobcity.com/)",
-        "total_count": len(all_active_and_upcoming),
-        "current_count": len(current_jobs),
-        "upcoming_count": len(upcoming_jobs),
-        "admit_card_count": len(admit_cards),
-        "result_count": len(results),
-        "answer_key_count": len(answer_keys),
-        "admission_count": len(admissions),
-        "skipped_without_official_link": skipped_missing_official,
-        "jobs": all_active_and_upcoming,
-        "current_jobs": current_jobs,
-        "upcoming_jobs": upcoming_jobs,
-        "admit_cards": admit_cards,
-        "results": results,
-        "answer_keys": answer_keys,
-        "admissions": admissions,
-    }
-
-    with open("jobs.json", "w", encoding="utf-8") as f:
-        json.dump(jobs_output, f, ensure_ascii=False, indent=2)
-
     ca_stats = summarize_verification(final_ca_items)
     lf_stats = summarize_verification(final_long_form_items)
     pib_stats = summarize_verification(final_pib_items)
-    job_stats = summarize_verification(all_active_and_upcoming)
 
     print(
         f"Saved {len(clean_short_notes)} Short Q&A (up to 2 additional facts each, disclaimer sites: {len(short_notes_official_links)}), "
         f"{len(final_ca_items)} Standard CA tiles (verified links: {ca_stats['verified']}/{ca_stats['total']}), "
         f"{len(final_long_form_items)} Long Form tiles ({long_form_window_label}, verified links: {lf_stats['verified']}/{lf_stats['total']}), "
-        f"{len(final_pib_items)} PIB tiles (verified links: {pib_stats['verified']}/{pib_stats['total']}), "
-        f"{len(current_jobs)} current jobs, {len(upcoming_jobs)} upcoming jobs (verified links: {job_stats['verified']}/{job_stats['total']}), "
-        f"{len(admit_cards)} admit cards, {len(results)} results, {len(answer_keys)} answer keys, "
-        f"{len(admissions)} admissions (skipped {skipped_missing_official} items without a clickable official link in the post area)."
+        f"{len(final_pib_items)} PIB tiles (verified links: {pib_stats['verified']}/{pib_stats['total']})."
     )
 
 
