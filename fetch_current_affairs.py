@@ -23,6 +23,7 @@ HEADERS = {
 
 DIRECT_NEWS_RSS_FEEDS = [
     ("PIB India", "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"),
+    ("PIB Press Releases", "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1"),
     ("The Hindu National", "https://www.thehindu.com/news/national/feeder/default.rss"),
     ("The Hindu Economy", "https://www.thehindu.com/business/Economy/feeder/default.rss"),
     ("The Hindu Sci-Tech", "https://www.thehindu.com/sci-tech/feeder/default.rss"),
@@ -34,6 +35,18 @@ DIRECT_NEWS_RSS_FEEDS = [
     ("Economic Times Economy", "https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms"),
     ("DD News National", "https://ddnews.gov.in/en/feed/"),
     ("AIR News India", "https://newsonair.gov.in/RSS/national.xml"),
+]
+
+ADDITIONAL_VERIFICATION_RSS_FEEDS = [
+    ("PIB Releases R1", "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=1"),
+    ("PIB Releases R3", "https://pib.gov.in/RssMain.aspx?ModId=6&Lang=1&Regid=3"),
+    ("DD News", "https://ddnews.gov.in/en/feed/"),
+    ("AIR News", "https://newsonair.gov.in/RSS/national.xml"),
+    ("The Hindu", "https://www.thehindu.com/news/national/feeder/default.rss"),
+    ("Indian Express", "https://indianexpress.com/section/india/feed/"),
+    ("LiveMint", "https://www.livemint.com/rss/economy"),
+    ("Economic Times", "https://economictimes.indiatimes.com/news/economy/rssfeeds/1373380680.cms"),
+    ("Tribune Haryana", "https://www.tribuneindia.com/rss/feed?catId=42"),
 ]
 
 OFFICIAL_DOMAINS = (
@@ -134,7 +147,6 @@ ERROR_PAGE_MARKERS = (
     "under construction", "service unavailable", "access denied",
 )
 
-# Standard Detailed Tile size thresholds
 MAX_DETAILED_BULLETS = 4
 MAX_WORDS_PER_EN_BULLET = 42
 MAX_WORDS_PER_HI_BULLET = 45
@@ -208,15 +220,9 @@ def count_arrow_bullets(details_text: str) -> int:
 
 
 def is_tile_oversized_or_dirty(tile: dict) -> bool:
-    """
-    Returns True ONLY if a retained Detailed/PIB tile is oversized, has duplicated
-    Additional Facts blocks, more than 3 additional points, or missing body bullets.
-    Tiles that already resemble a standard Detailed tile return False and stay untouched.
-    """
     det_en = tile.get("details", "") or ""
     det_hi = tile.get("details_hi", "") or ""
 
-    # Duplicate Additional Facts blocks or > 3 arrow lines
     if count_additional_fact_headers(det_en) > 1 or count_additional_fact_headers(det_hi) > 1:
         return True
     if count_arrow_bullets(det_en) > MAX_ADDITIONAL_FACTS or count_arrow_bullets(det_hi) > MAX_ADDITIONAL_FACTS:
@@ -245,7 +251,6 @@ def is_tile_oversized_or_dirty(tile: dict) -> bool:
 
 
 def enforce_detailed_tile_cap(details_text: str, max_bullets: int = 4, max_words_per_bullet: int = 42) -> str:
-    """Hard safety cap so merged or resized Detailed tiles stay close to standard single-tile length."""
     cleaned = strip_official_and_additional(details_text)
     lines = [ln.strip() for ln in cleaned.splitlines() if ln.strip()]
     out = []
@@ -523,6 +528,56 @@ def search_official_urls_via_rss(query_text: str, max_links: int = 3) -> list[st
     return found_urls
 
 
+def collect_additional_verification_index(
+    since_dt: datetime | None = None, now_ist: datetime | None = None
+) -> dict[str, list[str]]:
+    """Builds a topic-token -> list[source_name] index across secondary RSS feeds."""
+    index: dict[str, list[str]] = {}
+    for source_name, feed_url in ADDITIONAL_VERIFICATION_RSS_FEEDS:
+        try:
+            feed = feedparser.parse(feed_url)
+        except Exception:
+            continue
+        for entry in feed.entries[:30]:
+            if since_dt is not None and now_ist is not None:
+                if not rss_entry_in_since_dt(entry, since_dt, now_ist):
+                    continue
+            title = (entry.get("title") or "").strip()
+            summary = BeautifulSoup(entry.get("summary") or entry.get("description") or "", "html.parser").get_text(" ", strip=True)
+            tokens = topic_tokens(f"{title} {summary[:160]}")
+            for tok in tokens:
+                bucket = index.setdefault(tok, [])
+                if source_name not in bucket:
+                    bucket.append(source_name)
+    return index
+
+
+def cross_verify_item_across_sources(
+    item: dict, verification_index: dict[str, list[str]]
+) -> dict:
+    updated = dict(item)
+    text_for_match = " ".join([
+        str(updated.get("title", "")),
+        str(updated.get("question", "")),
+        str(updated.get("answer", "")),
+        str(updated.get("details", ""))[:240],
+    ])
+    tokens = topic_tokens(text_for_match)
+    source_hits: dict[str, int] = {}
+    for tok in tokens:
+        for src in verification_index.get(tok, []):
+            source_hits[src] = source_hits.get(src, 0) + 1
+
+    corroborating = [
+        src for src, hits in sorted(source_hits.items(), key=lambda x: (-x[1], x[0]))
+        if hits >= 2
+    ][:4]
+    updated["verified_sources"] = corroborating
+    updated["source_verification_count"] = len(corroborating)
+    updated["cross_verified"] = len(corroborating) >= 2
+    return updated
+
+
 def append_official_websites_to_details(
     details_text: str, urls: list[str], heading_label: str, max_links: int = 3
 ) -> str:
@@ -728,10 +783,6 @@ def is_within_window(item_date_str: str, start_dt, end_dt) -> bool:
 
 
 def sort_latest_first(records: list[dict], fallback_date) -> list[dict]:
-    """
-    Sorts newest date first. On the same date, newly added or merged/updated tiles
-    appear before older previous tiles.
-    """
     return sorted(
         records,
         key=lambda r: (
@@ -778,13 +829,6 @@ def append_additional_facts_to_details(
 
 
 def normalize_oversized_existing_tiles(tiles: list[dict], call_gemini_fn, max_links: int = 3) -> list[dict]:
-    """
-    Inspects previously stored Detailed/PIB tiles:
-    - If a tile already resembles a standard Detailed tile (<=4 bullets, within word cap,
-      <=3 unique additional facts, no duplicate Additional Facts block), leaves it AS IS.
-    - If a tile is oversized or has duplicated/extra Additional Facts, condenses it cleanly
-      down to standard Detailed size with max 3 additional facts.
-    """
     result = []
     for tile in tiles:
         if not is_tile_oversized_or_dirty(tile):
@@ -796,9 +840,6 @@ def normalize_oversized_existing_tiles(tiles: list[dict], call_gemini_fn, max_li
         existing_facts_en = normalize_additional_facts(tile.get("additional_facts", []), max_facts=MAX_ADDITIONAL_FACTS)
         existing_facts_hi = normalize_additional_facts(tile.get("additional_facts_hi", []), max_facts=MAX_ADDITIONAL_FACTS)
 
-        # If the ONLY issue was duplicated Additional Facts blocks / >3 facts, fix locally without LLM rewrite
-        temp_en = body_en
-        temp_hi = body_hi
         only_facts_dirty = (
             len(body_en.split()) <= MAX_TOTAL_EN_WORDS
             and len(body_hi.split()) <= MAX_TOTAL_HI_WORDS
@@ -809,8 +850,8 @@ def normalize_oversized_existing_tiles(tiles: list[dict], call_gemini_fn, max_li
             t_copy = dict(tile)
             t_copy["additional_facts"] = existing_facts_en[:MAX_ADDITIONAL_FACTS]
             t_copy["additional_facts_hi"] = existing_facts_hi[:MAX_ADDITIONAL_FACTS]
-            t_copy["details"] = append_additional_facts_to_details(temp_en, t_copy["additional_facts"], "Additional Facts", MAX_ADDITIONAL_FACTS)
-            t_copy["details_hi"] = append_additional_facts_to_details(temp_hi, t_copy["additional_facts_hi"], "अतिरिक्त तथ्य", MAX_ADDITIONAL_FACTS)
+            t_copy["details"] = append_additional_facts_to_details(body_en, t_copy["additional_facts"], "Additional Facts", MAX_ADDITIONAL_FACTS)
+            t_copy["details_hi"] = append_additional_facts_to_details(body_hi, t_copy["additional_facts_hi"], "अतिरिक्त तथ्य", MAX_ADDITIONAL_FACTS)
             result.append(attach_official_source_fields(t_copy, candidate_urls=t_copy.get("official_source_urls"), search_if_missing=False, max_links=max_links))
             continue
 
@@ -822,7 +863,7 @@ HI: • मुख्य बिंदु / संदर्भ: ... / • प्�
 
 STRICT RULES:
 - ~110–145 words total across all 4 bullets (max ~35–40 words per bullet).
-- Return AT MOST 3 short, distinct items in 'additional_facts' and 'additional_facts_hi'.
+- Return AT MOST 3 major, high-value items in 'additional_facts' and 'additional_facts_hi' (include exact departments, designations/cadres, figures, or statutes; no generic filler).
 - Do NOT include '• Additional Facts:' / '• अतिरिक्त तथ्य:' or '• Official Website:' / '• आधिकारिक वेबसाइट:' inside 'details' or 'details_hi'.
 
 TILE:
@@ -903,15 +944,13 @@ def merge_same_topic_tiles(
                 "'• Major Highlights & Figures:', '• Significance / Impact:', '• Exam Point:') in EN and HI. "
                 "STRICT SIZE LIMIT: Rewrite and condense concisely so the ENTIRE merged tile is roughly the SAME length "
                 "as ONE normal detailed tile (~110–145 words total across all 4 bullets; max ~35–40 words per bullet). "
-                "Do NOT concatenate both tiles' paragraphs. "
-                "Return AT MOST 3 short, distinct items in 'additional_facts' and 'additional_facts_hi'. "
+                "Return AT MOST 3 major, specific items in 'additional_facts' and 'additional_facts_hi' (include exact departments, cadres, figures, and statutes; never generic filler). "
                 "NEVER include '• Additional Facts:' / '• अतिरिक्त तथ्य:' or '• Official Website:' / '• आधिकारिक वेबसाइट:' inside 'details' or 'details_hi'."
             )
         )
         merge_prompt = f"""
 You are merging two Current Affairs tiles about the SAME topic into ONE unified, non-repetitive tile.
-Combine ALL unique facts, figures, dates, names, provisions, and exam points from BOTH the PREVIOUS tile and the NEW tile without repeating overlapping sentences.
-Do NOT include "Official Website" lines (the script adds them).
+Combine ALL unique facts, figures, dates, exact departments, designations/cadres, provisions, and exam points from BOTH tiles without repeating overlapping sentences.
 {length_rule}
 
 PREVIOUS TILE:
@@ -1050,8 +1089,9 @@ def backfill_short_notes_additional_facts(short_notes: list[dict], call_gemini_f
             for idx, sn in chunk
         ]
         prompt = f"""
-For each Q&A item below, provide UP TO 2 concise, exam-useful static GS reference facts in English ("additional_facts") and Hindi ("additional_facts_hi").
-Do NOT include bullet symbols or labels inside the strings.
+For each Q&A item below, provide UP TO 2 major, specific exam facts in English ("additional_facts") and Hindi ("additional_facts_hi").
+- For appointments/transfers/reshuffles, ALWAYS include the exact department, ministry, or office and cadre/batch (e.g., Youth Empowerment & Entrepreneurship vs. Principal Secretary to the CM) so there is no confusion.
+- Do NOT write generic filler statements, bullet symbols, or labels inside the strings.
 Output ONLY a valid JSON array:
 [{{"idx": 0, "additional_facts": ["..."], "additional_facts_hi": ["..."]}}]
 
@@ -1087,8 +1127,10 @@ def enrich_tiles_with_additional_facts(tiles: list[dict], call_gemini_fn) -> lis
             for i, t in enumerate(chunk)
         ]
         enrich_prompt = f"""
-For each tile below, provide UP TO 3 detailed, exam-useful static GS reference facts in English ("additional_facts") and Hindi ("additional_facts_hi") related to the topic, institutions, laws, constitutional provisions, geography, history, or schemes mentioned in that tile.
-Do NOT include leading labels or bullets inside the strings.
+For each tile below, provide UP TO 3 major, high-value exam facts in English ("additional_facts") and Hindi ("additional_facts_hi").
+- Prioritize major figures, exact departments/ministries, officer cadres/batches, statutes/articles, committees, and key outcomes.
+- For appointments/reshuffles, explicitly distinguish department-specific roles from Principal Secretary to the CM.
+- Do NOT include leading labels or bullets inside the strings.
 Output ONLY a valid JSON array:
 [{{"idx": 0, "additional_facts": [], "additional_facts_hi": []}}]
 
@@ -1187,9 +1229,9 @@ Active Section Window: {win_start} to {win_end}.
 
 RULES:
 - Convert every high-yield exam fact from the raw headlines, major newspapers, AND the detailed/standard tiles below into crisp, self-contained **Q&A pairs** (`question`, `question_hi`, `answer`, `answer_hi`).
-- For EVERY Q&A item, also include UP TO 2 concise, high-value static GS **`additional_facts`** (EN) and **`additional_facts_hi`** (HI).
-- Avoid duplicate questions on the same topic; combine facts cleanly.
-- No job/recruitment notices, no crime/accidents, no political speeches, and no URLs inside `question`/`answer`/`additional_facts`.
+- APPOINTMENT / RESHUFFLE SPECIFICITY: Always include the exact department, ministry, or office and cadre/batch in appointments or transfers (e.g., distinguish department-specific Principal Secretaries from Principal Secretary to the CM).
+- For EVERY Q&A item, include UP TO 2 major, specific **`additional_facts`** (EN) and **`additional_facts_hi`** (HI) with concrete figures, departments, or related facts—never generic filler.
+- Avoid duplicate questions on the same topic; no job/recruitment notices, no crime/accidents, no political speeches, and no URLs inside fields.
 - Aim for up to {target_count}+ distinct Q&A items across Haryana and National/International GS.
 
 RAW HARYANA HEADLINES:
@@ -1217,8 +1259,8 @@ Output ONLY a valid JSON array:
     "question_hi": "हिंदी में स्पष्ट व परीक्षा-उपयोगी प्रश्न?",
     "answer": "Concise, exact factual answer in English.",
     "answer_hi": "हिंदी में सटीक व संक्षिप्त उत्तर।",
-    "additional_facts": ["Fact 1", "Fact 2"],
-    "additional_facts_hi": ["तथ्य 1", "तथ्य 2"],
+    "additional_facts": ["Major Fact 1", "Major Fact 2"],
+    "additional_facts_hi": ["प्रमुख तथ्य 1", "प्रमुख तथ्य 2"],
     "official_source_url": ""
   }}
 ]
@@ -1239,7 +1281,7 @@ RULES:
 - Use 4 "• " bullet points with clear topic labels in EN and HI (~110–145 words total across all 4 bullets):
   EN: • Key Event / Context: ... / • Major Highlights & Figures: ... / • Significance / Impact: ... / • Exam Point: ...
   HI: • मुख्य बिंदु / संदर्भ: ... / • प्रमुख तथ्य व आँकड़े: ... / • महत्व व प्रभाव: ... / • परीक्षा बिंदु: ...
-- Clean headings WITHOUT dates inside "title" or "title_hi". No job/recruitment notices, no MCQs/Q&A, no crime/accidents.
+- Include exact departments, ministries, and designations/cadres on appointments. Clean headings WITHOUT dates inside "title" or "title_hi". No job/recruitment notices, no MCQs/Q&A, no crime/accidents.
 
 HARYANA HEADLINES:
 {h_text or "- None"}
@@ -1356,8 +1398,14 @@ def format_detailed_tiles_for_short_notes(tiles: list[dict], limit: int = 85) ->
 
 def summarize_verification(records: list[dict]) -> dict[str, int]:
     verified = sum(1 for r in records if r.get("official_source_verified"))
+    cross_verified = sum(1 for r in records if r.get("cross_verified"))
     total = len(records)
-    return {"verified": verified, "fallback_or_default": total - verified, "total": total}
+    return {
+        "verified": verified,
+        "cross_verified": cross_verified,
+        "fallback_or_default": total - verified,
+        "total": total,
+    }
 
 
 def main():
@@ -1438,6 +1486,7 @@ def main():
     for d in (h_urls, i_urls, p_urls, np_urls):
         discovered_official_urls.update(d)
 
+    verification_index = collect_additional_verification_index(since_dt=since_dt, now_ist=now_ist)
     total_new_headlines = h_count + i_count + p_count + np_count
 
     api_key = os.environ.get("GEMINI_API_KEY")
@@ -1474,7 +1523,7 @@ def main():
                         break
         return None
 
-    # --- STANDARD DETAILED NOTES: DEDUPE, RESIZE ONLY OVERSIZED, LEAVE NORMAL TILES UNTOUCHED ---
+    # --- STANDARD DETAILED NOTES ---
     retained_standard_items = normalize_oversized_existing_tiles(
         retained_standard_items, call_gemini_json, max_links=3
     )
@@ -1513,19 +1562,19 @@ def main():
             raw_url = row.pop("_raw_official_url", "")
             cands = [raw_url] if raw_url else []
             cands.extend(match_candidate_official_urls(row["title"], discovered_official_urls))
-            new_standard_final.append(
-                attach_official_source_fields(row, candidate_urls=cands, search_if_missing=True, max_links=3)
-            )
+            verified_row = attach_official_source_fields(row, candidate_urls=cands, search_if_missing=True, max_links=3)
+            new_standard_final.append(cross_verify_item_across_sources(verified_row, verification_index))
 
     merged_ca_items = merge_same_topic_tiles(
         retained_standard_items, new_standard_final, today_str, call_gemini_json, max_links=3, is_long_form=False
     )
+    final_ca_items = [cross_verify_item_across_sources(t, verification_index) for t in merged_ca_items]
     final_ca_items = sort_latest_first(
-        self_dedupe_existing_tiles(merged_ca_items, today_str, call_gemini_json, max_links=3, is_long_form=False),
+        self_dedupe_existing_tiles(final_ca_items, today_str, call_gemini_json, max_links=3, is_long_form=False),
         today_date,
     )
 
-    # --- Q&A (SHORT NOTES): UP TO 2 ADDITIONAL FACTS, NEWEST FIRST ---
+    # --- Q&A (SHORT NOTES) ---
     new_short_notes: list[dict] = []
     if total_new_headlines > 0 or len(new_standard_final) > 0:
         tiles_ref = format_detailed_tiles_for_short_notes(
@@ -1555,7 +1604,7 @@ def main():
                 {"question": sn_q, "answer": sn_a, "region": sn_region, "category": sn.get("category", "")},
                 candidate_urls=cands, search_if_missing=False, max_links=2,
             )
-            new_short_notes.append({
+            sn_record = cross_verify_item_across_sources({
                 "date": sn_date,
                 "region": sn_region,
                 "category": str(sn.get("category", "Exam Q&A")).strip(),
@@ -1569,7 +1618,8 @@ def main():
                 "additional_facts_hi": add_hi,
                 "_internal_official_urls": resolved_sn_urls,
                 "_is_new_or_updated": True,
-            })
+            }, verification_index)
+            new_short_notes.append(sn_record)
 
     merged_short_notes = merge_same_topic_short_notes(retained_short_notes, new_short_notes, today_str)
     all_short_notes = backfill_short_notes_additional_facts(
@@ -1594,11 +1644,13 @@ def main():
             "text_hi": sn.get("question_hi", ""),
             "additional_facts": (sn.get("additional_facts") or [])[:2],
             "additional_facts_hi": (sn.get("additional_facts_hi") or [])[:2],
+            "verified_sources": sn.get("verified_sources", []),
+            "cross_verified": bool(sn.get("cross_verified", False)),
         }
         for sn in all_short_notes
     ]
 
-    # --- LONG FORM NOTES (SELECTIVE, NO WORD LIMIT, MERGED & NEWEST FIRST) ---
+    # --- LONG FORM NOTES ---
     new_long_form_final: list[dict] = []
     if is_initial_bootstrap:
         haryana_lf_src, h30_urls, _ = get_combined_rss(haryana_queries, window_days=30, max_per_query=95)
@@ -1638,19 +1690,19 @@ def main():
                 "lang_hi": str(lf.get("title_hi", "")).strip(),
                 "_is_new_or_updated": True,
             }
-            new_long_form_final.append(
-                attach_official_source_fields(lf_record, candidate_urls=cands, search_if_missing=True, max_links=4)
-            )
+            verified_lf = attach_official_source_fields(lf_record, candidate_urls=cands, search_if_missing=True, max_links=4)
+            new_long_form_final.append(cross_verify_item_across_sources(verified_lf, verification_index))
 
     merged_lf_items = merge_same_topic_tiles(
         retained_long_form_items, new_long_form_final, today_str, call_gemini_json, max_links=4, is_long_form=True
     )
+    final_long_form_items = [cross_verify_item_across_sources(t, verification_index) for t in merged_lf_items]
     final_long_form_items = sort_latest_first(
-        self_dedupe_existing_tiles(merged_lf_items, today_str, call_gemini_json, max_links=4, is_long_form=True),
+        self_dedupe_existing_tiles(final_long_form_items, today_str, call_gemini_json, max_links=4, is_long_form=True),
         today_date,
     )
 
-    # --- PIB TILES: RESIZE ONLY OVERSIZED, MERGE, NEWEST FIRST ---
+    # --- PIB TILES ---
     retained_pib_items = normalize_oversized_existing_tiles(
         retained_pib_items, call_gemini_json, max_links=3
     )
@@ -1687,15 +1739,15 @@ def main():
             raw_url = p_row.pop("_raw_official_url", "")
             p_cands = [raw_url, "[https://pib.gov.in/](https://pib.gov.in/)"] if raw_url else ["[https://pib.gov.in/](https://pib.gov.in/)"]
             p_cands.extend(match_candidate_official_urls(p_row["title"], discovered_official_urls))
-            new_pib_final.append(
-                attach_official_source_fields(p_row, candidate_urls=p_cands, search_if_missing=True, max_links=3)
-            )
+            verified_pib = attach_official_source_fields(p_row, candidate_urls=p_cands, search_if_missing=True, max_links=3)
+            new_pib_final.append(cross_verify_item_across_sources(verified_pib, verification_index))
 
     merged_pib_items = merge_same_topic_tiles(
         retained_pib_items, new_pib_final, today_str, call_gemini_json, max_links=3, is_long_form=False
     )
+    final_pib_items = [cross_verify_item_across_sources(t, verification_index) for t in merged_pib_items]
     final_pib_items = sort_latest_first(
-        self_dedupe_existing_tiles(merged_pib_items, today_str, call_gemini_json, max_links=3, is_long_form=False),
+        self_dedupe_existing_tiles(final_pib_items, today_str, call_gemini_json, max_links=3, is_long_form=False),
         today_date,
     )
 
@@ -1752,10 +1804,10 @@ def main():
     pib_stats = summarize_verification(final_pib_items)
 
     print(
-        f"Saved {len(clean_short_notes)} Q&A items (up to 2 additional facts each, disclaimer sites: {len(short_notes_official_links)}), "
-        f"{len(final_ca_items)} Detailed CA tiles (verified links: {ca_stats['verified']}/{ca_stats['total']}), "
-        f"{len(final_long_form_items)} Long Form tiles ({long_form_window_label}, verified links: {lf_stats['verified']}/{lf_stats['total']}), "
-        f"{len(final_pib_items)} PIB tiles (verified links: {pib_stats['verified']}/{pib_stats['total']})."
+        f"Saved {len(clean_short_notes)} Q&A items, "
+        f"{len(final_ca_items)} Detailed CA tiles (verified links: {ca_stats['verified']}/{ca_stats['total']}, cross-verified: {ca_stats['cross_verified']}), "
+        f"{len(final_long_form_items)} Long Form tiles (verified links: {lf_stats['verified']}/{lf_stats['total']}, cross-verified: {lf_stats['cross_verified']}), "
+        f"{len(final_pib_items)} PIB tiles (verified links: {pib_stats['verified']}/{pib_stats['total']}, cross-verified: {pib_stats['cross_verified']})."
     )
 
 
