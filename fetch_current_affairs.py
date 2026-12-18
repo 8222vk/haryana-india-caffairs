@@ -134,6 +134,14 @@ ERROR_PAGE_MARKERS = (
     "under construction", "service unavailable", "access denied",
 )
 
+# Standard Detailed Tile size thresholds
+MAX_DETAILED_BULLETS = 4
+MAX_WORDS_PER_EN_BULLET = 42
+MAX_WORDS_PER_HI_BULLET = 45
+MAX_TOTAL_EN_WORDS = 165
+MAX_TOTAL_HI_WORDS = 185
+MAX_ADDITIONAL_FACTS = 3
+
 _URL_VERIFY_CACHE: dict[str, str] = {}
 
 
@@ -191,8 +199,53 @@ def strip_official_and_additional(details_text: str) -> str:
     return text
 
 
+def count_additional_fact_headers(details_text: str) -> int:
+    return len(re.findall(r"•\s*(?:Additional\s*Facts?|अतिरिक्त\s*तथ्य)\s*:", details_text or "", flags=re.IGNORECASE))
+
+
+def count_arrow_bullets(details_text: str) -> int:
+    return len(re.findall(r"(?:^|\n)\s*➤", details_text or ""))
+
+
+def is_tile_oversized_or_dirty(tile: dict) -> bool:
+    """
+    Returns True ONLY if a retained Detailed/PIB tile is oversized, has duplicated
+    Additional Facts blocks, more than 3 additional points, or missing body bullets.
+    Tiles that already resemble a standard Detailed tile return False and stay untouched.
+    """
+    det_en = tile.get("details", "") or ""
+    det_hi = tile.get("details_hi", "") or ""
+
+    # Duplicate Additional Facts blocks or > 3 arrow lines
+    if count_additional_fact_headers(det_en) > 1 or count_additional_fact_headers(det_hi) > 1:
+        return True
+    if count_arrow_bullets(det_en) > MAX_ADDITIONAL_FACTS or count_arrow_bullets(det_hi) > MAX_ADDITIONAL_FACTS:
+        return True
+    if len(tile.get("additional_facts") or []) > MAX_ADDITIONAL_FACTS:
+        return True
+    if len(tile.get("additional_facts_hi") or []) > MAX_ADDITIONAL_FACTS:
+        return True
+
+    body_en = strip_official_and_additional(det_en)
+    body_hi = strip_official_and_additional(det_hi)
+
+    en_bullets = [ln.strip() for ln in body_en.splitlines() if ln.strip().startswith("•")]
+    hi_bullets = [ln.strip() for ln in body_hi.splitlines() if ln.strip().startswith("•")]
+
+    if len(en_bullets) > MAX_DETAILED_BULLETS or len(hi_bullets) > MAX_DETAILED_BULLETS:
+        return True
+    if any(len(b.split()) > MAX_WORDS_PER_EN_BULLET for b in en_bullets):
+        return True
+    if any(len(b.split()) > MAX_WORDS_PER_HI_BULLET for b in hi_bullets):
+        return True
+    if len(body_en.split()) > MAX_TOTAL_EN_WORDS or len(body_hi.split()) > MAX_TOTAL_HI_WORDS:
+        return True
+
+    return False
+
+
 def enforce_detailed_tile_cap(details_text: str, max_bullets: int = 4, max_words_per_bullet: int = 42) -> str:
-    """Keeps merged Detailed tiles close to standard single-tile length."""
+    """Hard safety cap so merged or resized Detailed tiles stay close to standard single-tile length."""
     cleaned = strip_official_and_additional(details_text)
     lines = [ln.strip() for ln in cleaned.splitlines() if ln.strip()]
     out = []
@@ -674,15 +727,22 @@ def is_within_window(item_date_str: str, start_dt, end_dt) -> bool:
     return start_dt <= parsed <= end_dt
 
 
-def sort_by_date_desc(records: list[dict], fallback_date) -> list[dict]:
+def sort_latest_first(records: list[dict], fallback_date) -> list[dict]:
+    """
+    Sorts newest date first. On the same date, newly added or merged/updated tiles
+    appear before older previous tiles.
+    """
     return sorted(
         records,
-        key=lambda r: parse_dd_mmm_yyyy(r.get("date", "")) or fallback_date,
+        key=lambda r: (
+            parse_dd_mmm_yyyy(r.get("date", "")) or fallback_date,
+            1 if r.get("_is_new_or_updated") or r.get("merged_updated") else 0,
+        ),
         reverse=True,
     )
 
 
-def normalize_additional_facts(raw_facts, max_facts: int = 3) -> list[str]:
+def normalize_additional_facts(raw_facts, max_facts: int = MAX_ADDITIONAL_FACTS) -> list[str]:
     if not isinstance(raw_facts, list):
         return []
     cleaned = []
@@ -706,7 +766,7 @@ def normalize_additional_facts(raw_facts, max_facts: int = 3) -> list[str]:
 
 
 def append_additional_facts_to_details(
-    details_text: str, facts_list: list[str], heading_label: str, max_facts: int = 3
+    details_text: str, facts_list: list[str], heading_label: str, max_facts: int = MAX_ADDITIONAL_FACTS
 ) -> str:
     base = strip_official_and_additional(details_text)
     trimmed = (facts_list or [])[:max_facts]
@@ -715,6 +775,96 @@ def append_additional_facts_to_details(
     lines = [f"• {heading_label}:"] + [f"➤ {fact}" for fact in trimmed]
     block = "\n".join(lines)
     return f"{base}\n{block}" if base else block
+
+
+def normalize_oversized_existing_tiles(tiles: list[dict], call_gemini_fn, max_links: int = 3) -> list[dict]:
+    """
+    Inspects previously stored Detailed/PIB tiles:
+    - If a tile already resembles a standard Detailed tile (<=4 bullets, within word cap,
+      <=3 unique additional facts, no duplicate Additional Facts block), leaves it AS IS.
+    - If a tile is oversized or has duplicated/extra Additional Facts, condenses it cleanly
+      down to standard Detailed size with max 3 additional facts.
+    """
+    result = []
+    for tile in tiles:
+        if not is_tile_oversized_or_dirty(tile):
+            result.append(tile)
+            continue
+
+        body_en = strip_official_and_additional(tile.get("details", ""))
+        body_hi = strip_official_and_additional(tile.get("details_hi", ""))
+        existing_facts_en = normalize_additional_facts(tile.get("additional_facts", []), max_facts=MAX_ADDITIONAL_FACTS)
+        existing_facts_hi = normalize_additional_facts(tile.get("additional_facts_hi", []), max_facts=MAX_ADDITIONAL_FACTS)
+
+        # If the ONLY issue was duplicated Additional Facts blocks / >3 facts, fix locally without LLM rewrite
+        temp_en = body_en
+        temp_hi = body_hi
+        only_facts_dirty = (
+            len(body_en.split()) <= MAX_TOTAL_EN_WORDS
+            and len(body_hi.split()) <= MAX_TOTAL_HI_WORDS
+            and all(len(ln.split()) <= MAX_WORDS_PER_EN_BULLET for ln in body_en.splitlines() if ln.strip().startswith("•"))
+            and all(len(ln.split()) <= MAX_WORDS_PER_HI_BULLET for ln in body_hi.splitlines() if ln.strip().startswith("•"))
+        )
+        if only_facts_dirty:
+            t_copy = dict(tile)
+            t_copy["additional_facts"] = existing_facts_en[:MAX_ADDITIONAL_FACTS]
+            t_copy["additional_facts_hi"] = existing_facts_hi[:MAX_ADDITIONAL_FACTS]
+            t_copy["details"] = append_additional_facts_to_details(temp_en, t_copy["additional_facts"], "Additional Facts", MAX_ADDITIONAL_FACTS)
+            t_copy["details_hi"] = append_additional_facts_to_details(temp_hi, t_copy["additional_facts_hi"], "अतिरिक्त तथ्य", MAX_ADDITIONAL_FACTS)
+            result.append(attach_official_source_fields(t_copy, candidate_urls=t_copy.get("official_source_urls"), search_if_missing=False, max_links=max_links))
+            continue
+
+        resize_prompt = f"""
+Condense this oversized Detailed Current Affairs tile so it matches the size of a normal standard Detailed tile.
+Keep the exact 4-bullet structure in EN and HI:
+EN: • Key Event / Context: ... / • Major Highlights & Figures: ... / • Significance / Impact: ... / • Exam Point: ...
+HI: • मुख्य बिंदु / संदर्भ: ... / • प्रमुख तथ्य व आँकड़े: ... / • महत्व व प्रभाव: ... / • परीक्षा बिंदु: ...
+
+STRICT RULES:
+- ~110–145 words total across all 4 bullets (max ~35–40 words per bullet).
+- Return AT MOST 3 short, distinct items in 'additional_facts' and 'additional_facts_hi'.
+- Do NOT include '• Additional Facts:' / '• अतिरिक्त तथ्य:' or '• Official Website:' / '• आधिकारिक वेबसाइट:' inside 'details' or 'details_hi'.
+
+TILE:
+{json.dumps({"title": tile.get("title", ""), "title_hi": tile.get("title_hi", ""), "details": body_en, "details_hi": body_hi, "additional_facts": existing_facts_en, "additional_facts_hi": existing_facts_hi}, ensure_ascii=False)}
+
+Return ONLY a valid JSON array with 1 object:
+[
+  {{
+    "title": "...",
+    "title_hi": "...",
+    "details": "...",
+    "details_hi": "...",
+    "additional_facts": ["..."],
+    "additional_facts_hi": ["..."]
+  }}
+]
+"""
+        res = call_gemini_fn(resize_prompt) or []
+        t_copy = dict(tile)
+        if res and isinstance(res[0], dict):
+            r = res[0]
+            add_en = normalize_additional_facts(r.get("additional_facts") or existing_facts_en, max_facts=MAX_ADDITIONAL_FACTS)[:MAX_ADDITIONAL_FACTS]
+            add_hi = normalize_additional_facts(r.get("additional_facts_hi") or existing_facts_hi, max_facts=MAX_ADDITIONAL_FACTS)[:MAX_ADDITIONAL_FACTS]
+            det_en = enforce_detailed_tile_cap(str(r.get("details", body_en)).strip(), MAX_DETAILED_BULLETS, MAX_WORDS_PER_EN_BULLET)
+            det_hi = enforce_detailed_tile_cap(str(r.get("details_hi", body_hi)).strip(), MAX_DETAILED_BULLETS, MAX_WORDS_PER_HI_BULLET)
+            t_copy["title"] = str(r.get("title", t_copy.get("title", ""))).strip()
+            t_copy["title_hi"] = str(r.get("title_hi", t_copy.get("title_hi", ""))).strip()
+            t_copy["lang_hi"] = t_copy["title_hi"]
+            t_copy["additional_facts"] = add_en
+            t_copy["additional_facts_hi"] = add_hi
+            t_copy["details"] = append_additional_facts_to_details(det_en, add_en, "Additional Facts", MAX_ADDITIONAL_FACTS)
+            t_copy["details_hi"] = append_additional_facts_to_details(det_hi, add_hi, "अतिरिक्त तथ्य", MAX_ADDITIONAL_FACTS)
+        else:
+            det_en = enforce_detailed_tile_cap(body_en, MAX_DETAILED_BULLETS, MAX_WORDS_PER_EN_BULLET)
+            det_hi = enforce_detailed_tile_cap(body_hi, MAX_DETAILED_BULLETS, MAX_WORDS_PER_HI_BULLET)
+            t_copy["additional_facts"] = existing_facts_en[:MAX_ADDITIONAL_FACTS]
+            t_copy["additional_facts_hi"] = existing_facts_hi[:MAX_ADDITIONAL_FACTS]
+            t_copy["details"] = append_additional_facts_to_details(det_en, t_copy["additional_facts"], "Additional Facts", MAX_ADDITIONAL_FACTS)
+            t_copy["details_hi"] = append_additional_facts_to_details(det_hi, t_copy["additional_facts_hi"], "अतिरिक्त तथ्य", MAX_ADDITIONAL_FACTS)
+
+        result.append(attach_official_source_fields(t_copy, candidate_urls=t_copy.get("official_source_urls"), search_if_missing=False, max_links=max_links))
+    return result
 
 
 def merge_same_topic_tiles(
@@ -752,7 +902,7 @@ def merge_same_topic_tiles(
                 "Keep the exact 4-bullet Standard Notes structure ('• Key Event / Context:', "
                 "'• Major Highlights & Figures:', '• Significance / Impact:', '• Exam Point:') in EN and HI. "
                 "STRICT SIZE LIMIT: Rewrite and condense concisely so the ENTIRE merged tile is roughly the SAME length "
-                "as ONE normal detailed tile (~110–145 words total across all 4 bullets; max ~35 words per bullet). "
+                "as ONE normal detailed tile (~110–145 words total across all 4 bullets; max ~35–40 words per bullet). "
                 "Do NOT concatenate both tiles' paragraphs. "
                 "Return AT MOST 3 short, distinct items in 'additional_facts' and 'additional_facts_hi'. "
                 "NEVER include '• Additional Facts:' / '• अतिरिक्त तथ्य:' or '• Official Website:' / '• आधिकारिक वेबसाइट:' inside 'details' or 'details_hi'."
@@ -761,7 +911,7 @@ def merge_same_topic_tiles(
         merge_prompt = f"""
 You are merging two Current Affairs tiles about the SAME topic into ONE unified, non-repetitive tile.
 Combine ALL unique facts, figures, dates, names, provisions, and exam points from BOTH the PREVIOUS tile and the NEW tile without repeating overlapping sentences.
-Do NOT drop important facts from either tile. Do NOT include "Official Website" lines (the script adds them).
+Do NOT include "Official Website" lines (the script adds them).
 {length_rule}
 
 PREVIOUS TILE:
@@ -792,22 +942,22 @@ Return ONLY a valid JSON array with 1 object:
             add_en = normalize_additional_facts(
                 merged_raw.get("additional_facts")
                 or (prev_t.get("additional_facts", []) + new_t.get("additional_facts", [])),
-                max_facts=3,
-            )[:3]
+                max_facts=MAX_ADDITIONAL_FACTS,
+            )[:MAX_ADDITIONAL_FACTS]
             add_hi = normalize_additional_facts(
                 merged_raw.get("additional_facts_hi")
                 or (prev_t.get("additional_facts_hi", []) + new_t.get("additional_facts_hi", [])),
-                max_facts=3,
-            )[:3]
+                max_facts=MAX_ADDITIONAL_FACTS,
+            )[:MAX_ADDITIONAL_FACTS]
 
             det_en = strip_official_and_additional(str(merged_raw.get("details", "")).strip() or new_t.get("details", ""))
             det_hi = strip_official_and_additional(str(merged_raw.get("details_hi", "")).strip() or new_t.get("details_hi", ""))
 
             if not is_long_form:
-                det_en = enforce_detailed_tile_cap(det_en, max_bullets=4, max_words_per_bullet=42)
-                det_hi = enforce_detailed_tile_cap(det_hi, max_bullets=4, max_words_per_bullet=45)
-                det_en = append_additional_facts_to_details(det_en, add_en, "Additional Facts", max_facts=3)
-                det_hi = append_additional_facts_to_details(det_hi, add_hi, "अतिरिक्त तथ्य", max_facts=3)
+                det_en = enforce_detailed_tile_cap(det_en, MAX_DETAILED_BULLETS, MAX_WORDS_PER_EN_BULLET)
+                det_hi = enforce_detailed_tile_cap(det_hi, MAX_DETAILED_BULLETS, MAX_WORDS_PER_HI_BULLET)
+                det_en = append_additional_facts_to_details(det_en, add_en, "Additional Facts", MAX_ADDITIONAL_FACTS)
+                det_hi = append_additional_facts_to_details(det_hi, add_hi, "अतिरिक्त तथ्य", MAX_ADDITIONAL_FACTS)
 
             merged_tile = dict(prev_t)
             merged_tile.update({
@@ -820,6 +970,7 @@ Return ONLY a valid JSON array with 1 object:
                 "additional_facts": add_en,
                 "additional_facts_hi": add_hi,
                 "merged_updated": True,
+                "_is_new_or_updated": True,
             })
             working_existing[match_idx] = attach_official_source_fields(
                 merged_tile, candidate_urls=combined_urls, search_if_missing=False, max_links=max_links
@@ -875,10 +1026,13 @@ def merge_same_topic_short_notes(
                 "text_hi": nn.get("question_hi", ex.get("question_hi", "")),
                 "additional_facts": merged_facts_en,
                 "additional_facts_hi": merged_facts_hi,
+                "_is_new_or_updated": True,
             })
             working[match_idx] = updated
         else:
-            working.append(nn)
+            nn_copy = dict(nn)
+            nn_copy["_is_new_or_updated"] = True
+            working.append(nn_copy)
     return working
 
 
@@ -945,26 +1099,35 @@ TILES:
         for entry in res:
             if isinstance(entry, dict) and "idx" in entry:
                 facts_by_idx[entry["idx"]] = {
-                    "en": normalize_additional_facts(entry.get("additional_facts", []), max_facts=3),
-                    "hi": normalize_additional_facts(entry.get("additional_facts_hi", []), max_facts=3),
+                    "en": normalize_additional_facts(entry.get("additional_facts", []), max_facts=MAX_ADDITIONAL_FACTS),
+                    "hi": normalize_additional_facts(entry.get("additional_facts_hi", []), max_facts=MAX_ADDITIONAL_FACTS),
                 }
 
     updated_tiles = []
     for idx, tile in enumerate(tiles):
         tile_copy = dict(tile)
         found = facts_by_idx.get(idx, {"en": [], "hi": []})
-        facts_en = found["en"][:3]
-        facts_hi = found["hi"][:3]
+        facts_en = found["en"][:MAX_ADDITIONAL_FACTS]
+        facts_hi = found["hi"][:MAX_ADDITIONAL_FACTS]
         tile_copy["additional_facts"] = facts_en
         tile_copy["additional_facts_hi"] = facts_hi
         tile_copy["details"] = append_additional_facts_to_details(
-            tile_copy.get("details", ""), facts_en, "Additional Facts", max_facts=3
+            tile_copy.get("details", ""), facts_en, "Additional Facts", max_facts=MAX_ADDITIONAL_FACTS
         )
         tile_copy["details_hi"] = append_additional_facts_to_details(
-            tile_copy.get("details_hi", ""), facts_hi, "अतिरिक्त तथ्य", max_facts=3
+            tile_copy.get("details_hi", ""), facts_hi, "अतिरिक्त तथ्य", max_facts=MAX_ADDITIONAL_FACTS
         )
         updated_tiles.append(tile_copy)
     return updated_tiles
+
+
+def strip_internal_flags(records: list[dict]) -> list[dict]:
+    cleaned = []
+    for r in records:
+        rc = dict(r)
+        rc.pop("_is_new_or_updated", None)
+        cleaned.append(rc)
+    return cleaned
 
 
 def build_short_notes_disclaimer(short_notes: list[dict]) -> tuple[list[dict], list[str], str, str]:
@@ -999,14 +1162,15 @@ def build_short_notes_disclaimer(short_notes: list[dict]) -> tuple[list[dict], l
 
     inline_sites_str = ", ".join(item["label"] for item in unique_links)
     disclaimer_en = (
-        "Disclaimer: This is an independent educational app for competitive exam preparation and is not a government app. "
-        "Short Notes contain exam-oriented question-answer pairs compiled into their best-fitting categories. "
-        f"Official websites for verification: {inline_sites_str}."
+        "Disclaimer: This is not a government app and does not represent any government body. "
+        "It is made strictly for educational purposes. Always verify government schemes, dates, and "
+        "information through official government websites. We provide some official government website links "
+        f"for verification ({inline_sites_str}), and you can also verify independently on other official government websites."
     )
     disclaimer_hi = (
-        "अस्वीकरण: यह एक स्वतंत्र शैक्षिक ऐप है और यह सरकारी ऐप नहीं है। "
-        "संक्षिप्त नोट्स प्रतियोगी परीक्षाओं की तैयारी के लिए तैयार किए गए प्रश्न-उत्तर हैं, जिनकी आधिकारिक पुष्टि संबंधित सरकारी पोर्टल पर करें। "
-        f"आधिकारिक वेबसाइटें: {inline_sites_str}."
+        "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था का प्रतिनिधित्व नहीं करता है। "
+        "यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट से पुष्टि करें। "
+        f"सुविधा के लिए हम कुछ आधिकारिक सरकारी वेबसाइट लिंक देते हैं ({inline_sites_str}), और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं पुष्टि कर सकते हैं।"
     )
     return unique_links, unique_urls, disclaimer_en, disclaimer_hi
 
@@ -1022,8 +1186,8 @@ Active Section Window: {win_start} to {win_end}.
 {incremental_note}
 
 RULES:
-- Convert every high-yield exam fact from the raw headlines, major newspapers, AND the detailed/standard tiles below into crisp, self-contained **Short Question & Answer pairs** (`question`, `question_hi`, `answer`, `answer_hi`).
-- For EVERY Q&A item, also include UP TO 2 concise, high-value static GS **`additional_facts`** (EN) and **`additional_facts_hi`** (HI) (displayed only when the user turns ON the 'A' toggle).
+- Convert every high-yield exam fact from the raw headlines, major newspapers, AND the detailed/standard tiles below into crisp, self-contained **Q&A pairs** (`question`, `question_hi`, `answer`, `answer_hi`).
+- For EVERY Q&A item, also include UP TO 2 concise, high-value static GS **`additional_facts`** (EN) and **`additional_facts_hi`** (HI).
 - Avoid duplicate questions on the same topic; combine facts cleanly.
 - No job/recruitment notices, no crime/accidents, no political speeches, and no URLs inside `question`/`answer`/`additional_facts`.
 - Aim for up to {target_count}+ distinct Q&A items across Haryana and National/International GS.
@@ -1072,7 +1236,7 @@ Active Section Window: {win_start} to {win_end}.
 
 RULES:
 - Include every distinct, verified current event from the supplied headlines (aim for {target_items}+ items on full runs; NO upper cap). Do NOT create duplicate tiles for the same topic.
-- Use 4 "• " bullet points with clear topic labels in EN and HI:
+- Use 4 "• " bullet points with clear topic labels in EN and HI (~110–145 words total across all 4 bullets):
   EN: • Key Event / Context: ... / • Major Highlights & Figures: ... / • Significance / Impact: ... / • Exam Point: ...
   HI: • मुख्य बिंदु / संदर्भ: ... / • प्रमुख तथ्य व आँकड़े: ... / • महत्व व प्रभाव: ... / • परीक्षा बिंदु: ...
 - Clean headings WITHOUT dates inside "title" or "title_hi". No job/recruitment notices, no MCQs/Q&A, no crime/accidents.
@@ -1109,9 +1273,8 @@ Active Section Window (Rolling 1 Month): {win_start} to {win_end}.
 {incremental_note}
 
 STRICT SELECTIVITY & UNLIMITED LENGTH RULE:
-- Do NOT include every news topic in Long Form! Include ONLY major, data-heavy, multi-dimensional topics that contain far too much information to fit in a Standard Notes tile and are critical from an exam perspective (e.g., Union/State Budgets, major FTAs, flagship multi-component schemes, Grand Slams & major championships, major award lists, Ramsar/UNESCO/environment compilations, major summits).
-- Skip routine, minor, or single-fact news updates here.
-- NO upper word limit: write exhaustive, deeply structured exam notes that are MANY TIMES larger and richer than Standard Notes, separated across distinct category/aspect bullets plus Additional Points and Exam Perspective ('परीक्षा दृष्टिकोण').
+- Include ONLY major, data-heavy, multi-dimensional topics that contain far too much information to fit in a Standard Detailed tile.
+- NO upper word limit: write exhaustive, deeply structured exam notes across distinct category/aspect bullets plus Additional Points and Exam Perspective ('परीक्षा दृष्टिकोण').
 - Do NOT repeat the same topic in multiple tiles.
 
 1. Each item MUST contain:
@@ -1155,7 +1318,7 @@ Role: Official PIB Exam Notes Compiler for UPSC, SSC, Railways, and State PCS/HS
 Active Section Window: {win_start} to {win_end}.
 {incremental_note}
 
-Generate comprehensive PIB tiles in the exact same 4-bullet structure as Standard Notes with "PIB" badge and NO upper word limit.
+Generate concise PIB tiles in the exact same 4-bullet structure as Standard Detailed Notes (~110–145 words total across all 4 bullets) with "PIB" badge.
 PIB HEADLINES:
 {p_text or "- None"}
 
@@ -1311,7 +1474,11 @@ def main():
                         break
         return None
 
-    # --- STANDARD NOTES WITH SMART SAME-TOPIC MERGE & EXISTING DEDUP ---
+    # --- STANDARD DETAILED NOTES: DEDUPE, RESIZE ONLY OVERSIZED, LEAVE NORMAL TILES UNTOUCHED ---
+    retained_standard_items = normalize_oversized_existing_tiles(
+        retained_standard_items, call_gemini_json, max_links=3
+    )
+
     new_standard_final: list[dict] = []
     if (h_count + i_count + np_count) > 0:
         combined_india_src = "\n".join(filter(None, [india_news, newspaper_news]))
@@ -1338,6 +1505,7 @@ def main():
                 "details_hi": str(item.get("details_hi", "")).strip(),
                 "lang_hi": str(item.get("title_hi", "")).strip(),
                 "_raw_official_url": str(item.get("official_source_url", "")).strip(),
+                "_is_new_or_updated": True,
             })
 
         new_standard_raw = enrich_tiles_with_additional_facts(new_standard_raw, call_gemini_json)
@@ -1352,12 +1520,12 @@ def main():
     merged_ca_items = merge_same_topic_tiles(
         retained_standard_items, new_standard_final, today_str, call_gemini_json, max_links=3, is_long_form=False
     )
-    final_ca_items = sort_by_date_desc(
+    final_ca_items = sort_latest_first(
         self_dedupe_existing_tiles(merged_ca_items, today_str, call_gemini_json, max_links=3, is_long_form=False),
         today_date,
     )
 
-    # --- SHORT NOTES Q&A (UP TO 2 ADDITIONAL FACTS, MERGED & BACKFILLED) ---
+    # --- Q&A (SHORT NOTES): UP TO 2 ADDITIONAL FACTS, NEWEST FIRST ---
     new_short_notes: list[dict] = []
     if total_new_headlines > 0 or len(new_standard_final) > 0:
         tiles_ref = format_detailed_tiles_for_short_notes(
@@ -1400,11 +1568,12 @@ def main():
                 "additional_facts": add_en,
                 "additional_facts_hi": add_hi,
                 "_internal_official_urls": resolved_sn_urls,
+                "_is_new_or_updated": True,
             })
 
     merged_short_notes = merge_same_topic_short_notes(retained_short_notes, new_short_notes, today_str)
     all_short_notes = backfill_short_notes_additional_facts(
-        sort_by_date_desc(merged_short_notes, today_date),
+        sort_latest_first(merged_short_notes, today_date),
         call_gemini_json,
     )
     (
@@ -1429,7 +1598,7 @@ def main():
         for sn in all_short_notes
     ]
 
-    # --- LONG FORM NOTES (SELECTIVE, NO WORD LIMIT, MERGED & DEDUPED) ---
+    # --- LONG FORM NOTES (SELECTIVE, NO WORD LIMIT, MERGED & NEWEST FIRST) ---
     new_long_form_final: list[dict] = []
     if is_initial_bootstrap:
         haryana_lf_src, h30_urls, _ = get_combined_rss(haryana_queries, window_days=30, max_per_query=95)
@@ -1467,6 +1636,7 @@ def main():
                 "details": str(lf.get("details", "")).strip(),
                 "details_hi": str(lf.get("details_hi", "")).strip(),
                 "lang_hi": str(lf.get("title_hi", "")).strip(),
+                "_is_new_or_updated": True,
             }
             new_long_form_final.append(
                 attach_official_source_fields(lf_record, candidate_urls=cands, search_if_missing=True, max_links=4)
@@ -1475,12 +1645,16 @@ def main():
     merged_lf_items = merge_same_topic_tiles(
         retained_long_form_items, new_long_form_final, today_str, call_gemini_json, max_links=4, is_long_form=True
     )
-    final_long_form_items = sort_by_date_desc(
+    final_long_form_items = sort_latest_first(
         self_dedupe_existing_tiles(merged_lf_items, today_str, call_gemini_json, max_links=4, is_long_form=True),
         today_date,
     )
 
-    # --- PIB TILES WITH SMART SAME-TOPIC MERGE ---
+    # --- PIB TILES: RESIZE ONLY OVERSIZED, MERGE, NEWEST FIRST ---
+    retained_pib_items = normalize_oversized_existing_tiles(
+        retained_pib_items, call_gemini_json, max_links=3
+    )
+
     new_pib_final: list[dict] = []
     if p_count > 0:
         raw_pib_items = call_gemini_json(
@@ -1506,6 +1680,7 @@ def main():
                 "details_hi": str(p_item.get("details_hi", "")).strip(),
                 "lang_hi": str(p_item.get("title_hi", "")).strip(),
                 "_raw_official_url": str(p_item.get("official_source_url", "")).strip(),
+                "_is_new_or_updated": True,
             })
         new_pib_raw = enrich_tiles_with_additional_facts(new_pib_raw, call_gemini_json)
         for p_row in new_pib_raw:
@@ -1519,10 +1694,14 @@ def main():
     merged_pib_items = merge_same_topic_tiles(
         retained_pib_items, new_pib_final, today_str, call_gemini_json, max_links=3, is_long_form=False
     )
-    final_pib_items = sort_by_date_desc(
+    final_pib_items = sort_latest_first(
         self_dedupe_existing_tiles(merged_pib_items, today_str, call_gemini_json, max_links=3, is_long_form=False),
         today_date,
     )
+
+    final_ca_items = strip_internal_flags(final_ca_items)
+    final_long_form_items = strip_internal_flags(final_long_form_items)
+    final_pib_items = strip_internal_flags(final_pib_items)
 
     short_notes_window_label = f"{start_date_1w} to {end_date}"
     long_form_window_label = f"{start_date_1m} to {end_date}"
@@ -1538,8 +1717,8 @@ def main():
         "long_form_window": long_form_window_label,
         "pib_window": short_notes_window_label,
         "short_notes_mode": "qa",
-        "short_notes_description": f"1-Week Exam Q&A Short Notes ({short_notes_window_label}): Tap 'A' beside the language toggle to show or hide answers & additional facts.",
-        "short_notes_description_hi": f"1-सप्ताह परीक्षा प्रश्न-उत्तर संक्षिप्त नोट्स ({short_notes_window_label}): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
+        "short_notes_description": f"1-Week Exam Q&A ({short_notes_window_label}): Tap 'A' beside the language toggle to show or hide answers & additional facts.",
+        "short_notes_description_hi": f"1-सप्ताह परीक्षा प्रश्न-उत्तर ({short_notes_window_label}): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
         "minimum_count": min_tiles,
         "minimum_short_notes_count": min_short_notes,
         "short_notes_count": len(clean_short_notes),
@@ -1573,8 +1752,8 @@ def main():
     pib_stats = summarize_verification(final_pib_items)
 
     print(
-        f"Saved {len(clean_short_notes)} Short Q&A (up to 2 additional facts each, disclaimer sites: {len(short_notes_official_links)}), "
-        f"{len(final_ca_items)} Standard CA tiles (verified links: {ca_stats['verified']}/{ca_stats['total']}), "
+        f"Saved {len(clean_short_notes)} Q&A items (up to 2 additional facts each, disclaimer sites: {len(short_notes_official_links)}), "
+        f"{len(final_ca_items)} Detailed CA tiles (verified links: {ca_stats['verified']}/{ca_stats['total']}), "
         f"{len(final_long_form_items)} Long Form tiles ({long_form_window_label}, verified links: {lf_stats['verified']}/{lf_stats['total']}), "
         f"{len(final_pib_items)} PIB tiles (verified links: {pib_stats['verified']}/{pib_stats['total']})."
     )
