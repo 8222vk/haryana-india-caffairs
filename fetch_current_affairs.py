@@ -191,6 +191,26 @@ ERROR_PAGE_MARKERS = (
     "under construction", "service unavailable", "access denied",
 )
 
+SPECIFICITY_PATTERNS = {
+    "appointment": (
+        "principal secretary", "प्रधान सचिव", "reshuffle", "फेरबदल",
+        "narayanan", "नारायणन", "rakesh gupta", "राकेश गुप्ता", "appointed", "नियुक्त",
+    ),
+    "sports": (
+        "olympic", "ओलंपिक", "paralympic", "पैराओलंपिक", "gold", "silver", "bronze",
+        "स्वर्ण", "रजत", "कांस्य", "medal", "पदक", "championship", "grand slam",
+        "commonwealth", "asian games", "world cup",
+    ),
+    "award": (
+        "award", "पुरस्कार", "padma", "पद्म", "nobel", "नोबेल", "akademi", "अकादमी",
+        "bharat ratna", "भारत रत्न", "khel ratna", "खेल रत्न",
+    ),
+    "scheme_bill": (
+        "scheme", "योजना", "bill", "विधेयक", "act", "अधिनियम", "amendment", "संशोधन",
+        "yojana", "mission", "मिशन",
+    ),
+}
+
 MAX_DETAILED_BULLETS = 4
 MAX_WORDS_PER_EN_BULLET = 42
 MAX_WORDS_PER_HI_BULLET = 45
@@ -986,7 +1006,7 @@ HI: • मुख्य बिंदु / संदर्भ: ... / • प्�
 
 STRICT RULES:
 - ~110–145 words total across all 4 bullets (max ~35–40 words per bullet).
-- Return AT MOST 3 major, high-value items in 'additional_facts' and 'additional_facts_hi' (include exact departments, designations/cadres, figures, or statutes; no generic filler).
+- Return AT MOST 3 major, high-value items in 'additional_facts' and 'additional_facts_hi' (include exact departments, designations/cadres, sports events/medals, figures, or statutes; no generic filler).
 - Do NOT include '• Additional Facts:' / '• अतिरिक्त तथ्य:' or '• Official Website:' / '• आधिकारिक वेबसाइट:' inside 'details' or 'details_hi'.
 
 TILE:
@@ -1073,7 +1093,7 @@ def merge_same_topic_tiles(
         )
         merge_prompt = f"""
 You are merging two Current Affairs tiles about the SAME topic into ONE unified, non-repetitive tile.
-Combine ALL unique facts, figures, dates, exact departments, designations/cadres, provisions, and exam points from BOTH tiles without repeating overlapping sentences.
+Combine ALL unique facts, figures, dates, exact departments, designations/cadres, sports events/medals, provisions, and exam points from BOTH tiles without repeating overlapping sentences.
 {length_rule}
 
 PREVIOUS TILE:
@@ -1214,6 +1234,7 @@ def backfill_short_notes_additional_facts(short_notes: list[dict], call_gemini_f
         prompt = f"""
 For each Q&A item below, provide UP TO 2 major, specific exam facts in English ("additional_facts") and Hindi ("additional_facts_hi").
 - For appointments/transfers/reshuffles, ALWAYS include the exact department, ministry, or office and cadre/batch (e.g., Youth Empowerment & Entrepreneurship vs. Principal Secretary to the CM) so there is no confusion.
+- For sports, ALWAYS include the exact event/discipline, medal, score/distance, and edition/year.
 - Do NOT write generic filler statements, bullet symbols, or labels inside the strings.
 Output ONLY a valid JSON array:
 [{{"idx": 0, "additional_facts": ["..."], "additional_facts_hi": ["..."]}}]
@@ -1251,7 +1272,7 @@ def enrich_tiles_with_additional_facts(tiles: list[dict], call_gemini_fn) -> lis
         ]
         enrich_prompt = f"""
 For each tile below, provide UP TO 3 major, high-value exam facts in English ("additional_facts") and Hindi ("additional_facts_hi").
-- Prioritize major figures, exact departments/ministries, officer cadres/batches, statutes/articles, committees, and key outcomes.
+- Prioritize major figures, exact departments/ministries, officer cadres/batches, sports events/medals/distances, statutes/articles, committees, and key outcomes.
 - For appointments/reshuffles, explicitly distinguish department-specific roles from Principal Secretary to the CM.
 - Do NOT include leading labels or bullets inside the strings.
 Output ONLY a valid JSON array:
@@ -1284,6 +1305,94 @@ TILES:
         )
         updated_tiles.append(tile_copy)
     return updated_tiles
+
+
+def needs_universal_specificity(record: dict) -> bool:
+    blob = " ".join([
+        str(record.get("title", "")),
+        str(record.get("title_hi", "")),
+        str(record.get("question", "")),
+        str(record.get("question_hi", "")),
+        str(record.get("answer", "")),
+        str(record.get("answer_hi", "")),
+        str(record.get("details", "")),
+        str(record.get("details_hi", "")),
+    ]).lower()
+
+    if any(k in blob for k in SPECIFICITY_PATTERNS["appointment"]):
+        if "narayanan" in blob or "नारायणन" in blob:
+            return "youth empowerment" not in blob and "युवा सशक्तिकरण" not in blob
+        if "rakesh gupta" in blob or "राकेश गुप्ता" in blob:
+            return "finance" not in blob and "वित्त" not in blob and "health" not in blob
+
+    if any(k in blob for k in SPECIFICITY_PATTERNS["sports"]):
+        has_event = any(w in blob for w in (
+            "javelin", "shooting", "wrestling", "boxing", "hockey", "badminton",
+            "archery", "weightlifting", "athletics", "throw", "pistol", "rifle",
+            "भाला", "शूटिंग", "कुश्ती", "मुक्केबाजी", "हॉकी", "बैडमिंटन", "तीरंदाजी", "भारोत्तोलन",
+        ))
+        has_medal = any(w in blob for w in ("gold", "silver", "bronze", "स्वर्ण", "रजत", "कांस्य"))
+        if not (has_event and has_medal):
+            return True
+
+    return False
+
+
+def enforce_universal_specificity(records: list[dict], call_gemini_fn, is_qa: bool = False) -> list[dict]:
+    targets = [(i, r) for i, r in enumerate(records) if needs_universal_specificity(r)]
+    if not targets:
+        return records
+
+    updated = [dict(r) for r in records]
+    batch_size = 20
+    for start in range(0, len(targets), batch_size):
+        chunk = targets[start:start + batch_size]
+        payload = [
+            {
+                "idx": i,
+                "category": r.get("category", ""),
+                "question": r.get("question", ""),
+                "question_hi": r.get("question_hi", ""),
+                "answer": r.get("answer", ""),
+                "answer_hi": r.get("answer_hi", ""),
+                "title": r.get("title", ""),
+                "title_hi": r.get("title_hi", ""),
+                "details": r.get("details", ""),
+                "details_hi": r.get("details_hi", ""),
+                "additional_facts": r.get("additional_facts", []),
+                "additional_facts_hi": r.get("additional_facts_hi", []),
+            }
+            for i, r in chunk
+        ]
+        prompt = f"""
+Rewrite the records below so every single record is factually accurate and completely unambiguous for competitive exams.
+Rules:
+- Sports: ALWAYS include Athlete + EXACT event/sport/weight category + EXACT medal (Gold/Silver/Bronze) + score/distance (if known) + Edition/City/Year. Double-check medal accuracy (e.g., Neeraj Chopra won Gold in Tokyo 2020 Javelin Throw and Silver in Paris 2024 Men's Javelin Throw, 89.45m).
+- Appointments/Reshuffles: ALWAYS include Officer + cadre/batch (if known) + EXACT department/ministry/office (e.g., S. Narayanan IFoS 1997 = Principal Secretary, Youth Empowerment & Entrepreneurship; Dr. Rakesh Gupta IAS 1997 = Principal Secretary to CM).
+- Schemes/Awards/Indices: Include exact ministry/conferring body, edition/year, rank/outlay, and key distinguishing facts.
+- For Q&A (is_qa={str(is_qa).lower()}): keep exact qualifying details in BOTH question/answer and up to 2 concrete additional_facts (no generic filler).
+- For Detailed/Long Form: keep standard 4-bullet structure (Detailed) with max 3 concrete additional_facts.
+Return ONLY a valid JSON array of objects with "idx" and the updated fields.
+
+RECORDS:
+{json.dumps(payload, ensure_ascii=False)}
+"""
+        res = call_gemini_fn(prompt) or []
+        for entry in res:
+            if isinstance(entry, dict) and isinstance(entry.get("idx"), int):
+                i = entry["idx"]
+                if 0 <= i < len(updated):
+                    for k in (
+                        "question", "question_hi", "answer", "answer_hi",
+                        "title", "title_hi", "details", "details_hi",
+                        "additional_facts", "additional_facts_hi",
+                    ):
+                        if k in entry and entry[k]:
+                            updated[i][k] = entry[k]
+                    if is_qa and updated[i].get("question"):
+                        updated[i]["text"] = updated[i]["question"]
+                        updated[i]["text_hi"] = updated[i].get("question_hi", "")
+    return updated
 
 
 def strip_internal_flags(records: list[dict]) -> list[dict]:
@@ -1325,24 +1434,53 @@ def build_short_notes_disclaimer(short_notes: list[dict]) -> tuple[list[dict], l
                     "domain": host, "label": format_display_site(host), "url": default_u
                 })
 
-    inline_sites_str = ", ".join(item["label"] for item in unique_links)
     disclaimer_en = (
         "Disclaimer: This is not a government app and does not represent any government body. "
         "It is made strictly for educational purposes. Always verify government schemes, dates, and "
         "information through official government websites. We provide some official government website links "
-        f"for verification ({inline_sites_str}), and you can also verify independently on other official government websites."
+        "for verification, and you can also verify independently on other official government websites."
     )
     disclaimer_hi = (
         "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था का प्रतिनिधित्व नहीं करता है। "
         "यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट से पुष्टि करें। "
-        f"सुविधा के लिए हम कुछ आधिकारिक सरकारी वेबसाइट लिंक देते हैं ({inline_sites_str}), और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं पुष्टि कर सकते हैं।"
+        "सुविधा के लिए हम कुछ आधिकारिक सरकारी वेबसाइट लिंक देते हैं, और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं पुष्टि कर सकते हैं।"
     )
     return unique_links, unique_urls, disclaimer_en, disclaimer_hi
+
+
+def format_detailed_tiles_for_short_notes(tiles: list[dict], limit: int = 85) -> str:
+    lines = []
+    for t in tiles[:limit]:
+        dt = str(t.get("date", "")).strip()
+        reg = str(t.get("region", "")).strip()
+        cat = str(t.get("category", "")).strip()
+        title_en = str(t.get("title", "")).strip()
+        title_hi = str(t.get("title_hi", "")).strip()
+        det_en = re.sub(r"\s+", " ", strip_official_and_additional(t.get("details", ""))).strip()[:260]
+        det_hi = re.sub(r"\s+", " ", strip_official_and_additional(t.get("details_hi", ""))).strip()[:260]
+        lines.append(f"- [{dt} | {reg} | {cat}] EN: {title_en} — {det_en} | HI: {title_hi} — {det_hi}")
+    return "\n".join(lines)
+
+
+def format_statistical_items_for_short_notes(stat_items: list[dict], limit: int = 35) -> str:
+    lines = []
+    for s in stat_items[:limit]:
+        dt = str(s.get("date", "")).strip()
+        reg = str(s.get("region", "")).strip()
+        dom = str(s.get("domain", "")).strip()
+        title_en = str(s.get("title", "")).strip()
+        title_hi = str(s.get("title_hi", "")).strip()
+        metrics = ", ".join(s.get("key_metrics") or [])
+        lines.append(
+            f"- [{dt} | {reg} | {dom}] EN: {title_en} | Metrics: {metrics} | HI: {title_hi}"
+        )
+    return "\n".join(lines)
 
 
 def build_short_notes_prompt(
     win_start: str, win_end: str, h_text: str, i_text: str, p_text: str,
     newspaper_text: str, detailed_reference_text: str = "",
+    statistical_reference_text: str = "",
     target_count: int = 70, incremental_note: str = "",
 ) -> str:
     return f"""
@@ -1352,8 +1490,12 @@ Active Section Window: {win_start} to {win_end}.
 
 RULES:
 - Convert every high-yield exam fact from the raw headlines, major newspapers, AND the detailed/standard tiles below into crisp, self-contained **Q&A pairs** (`question`, `question_hi`, `answer`, `answer_hi`).
-- APPOINTMENT / RESHUFFLE SPECIFICITY: Always include the exact department, ministry, or office and cadre/batch in appointments or transfers (e.g., distinguish department-specific Principal Secretaries from Principal Secretary to the CM).
-- For EVERY Q&A item, include UP TO 2 major, specific **`additional_facts`** (EN) and **`additional_facts_hi`** (HI) with concrete figures, departments, or related facts—never generic filler.
+- STATISTICAL DATA Q&A RULE: Generate dedicated exam Q&A pairs from the STATISTICAL DATA REFERENCE below covering exact figures, percentages, ranks, outlays, base years, and survey/report names (e.g., GDP/GSDP growth, CPI/IIP, budget share, crop output, census/demographic ratios, district counts). Clearly state the reference period, region (Haryana/India), and department/agency in both question and answer.
+- UNIVERSAL EXAM SPECIFICITY RULE:
+  * Appointments/Reshuffles: Always include exact department/ministry/office and cadre/batch (e.g., distinguish department-specific Principal Secretaries from Principal Secretary to the CM).
+  * Sports: Always include Athlete + exact sport/event/category + exact medal (Gold/Silver/Bronze) + score/distance + edition/year.
+  * Schemes/Awards/Indices: Include exact ministry/body, edition/year, rank/outlay, and key distinguishing facts.
+- For EVERY Q&A item, include UP TO 2 major, specific **`additional_facts`** (EN) and **`additional_facts_hi`** (HI)—never generic filler.
 - Avoid duplicate questions on the same topic; no job/recruitment notices, no crime/accidents, no political speeches, and no URLs inside fields.
 - Aim for up to {target_count}+ distinct Q&A items across Haryana and National/International GS.
 
@@ -1371,6 +1513,9 @@ OFFICIAL & NEWSPAPER RSS HEADLINES:
 
 DETAILED / STANDARD TILES REFERENCE:
 {detailed_reference_text or "- None"}
+
+STATISTICAL DATA REFERENCE:
+{statistical_reference_text or "- None"}
 
 Output ONLY a valid JSON array:
 [
@@ -1404,7 +1549,7 @@ RULES:
 - Use 4 "• " bullet points with clear topic labels in EN and HI (~110–145 words total across all 4 bullets):
   EN: • Key Event / Context: ... / • Major Highlights & Figures: ... / • Significance / Impact: ... / • Exam Point: ...
   HI: • मुख्य बिंदु / संदर्भ: ... / • प्रमुख तथ्य व आँकड़े: ... / • महत्व व प्रभाव: ... / • परीक्षा बिंदु: ...
-- Include exact departments, ministries, and designations/cadres on appointments. Clean headings WITHOUT dates inside "title" or "title_hi". No job/recruitment notices, no MCQs/Q&A, no crime/accidents.
+- Include exact departments, ministries, designations/cadres, and sports events/medals/distances. Clean headings WITHOUT dates inside "title" or "title_hi". No job/recruitment notices, no MCQs/Q&A, no crime/accidents.
 
 HARYANA HEADLINES:
 {h_text or "- None"}
@@ -1503,20 +1648,6 @@ Output ONLY a valid JSON array:
   }}
 ]
 """
-
-
-def format_detailed_tiles_for_short_notes(tiles: list[dict], limit: int = 85) -> str:
-    lines = []
-    for t in tiles[:limit]:
-        dt = str(t.get("date", "")).strip()
-        reg = str(t.get("region", "")).strip()
-        cat = str(t.get("category", "")).strip()
-        title_en = str(t.get("title", "")).strip()
-        title_hi = str(t.get("title_hi", "")).strip()
-        det_en = re.sub(r"\s+", " ", strip_official_and_additional(t.get("details", ""))).strip()[:260]
-        det_hi = re.sub(r"\s+", " ", strip_official_and_additional(t.get("details_hi", ""))).strip()[:260]
-        lines.append(f"- [{dt} | {reg} | {cat}] EN: {title_en} — {det_en} | HI: {title_hi} — {det_hi}")
-    return "\n".join(lines)
 
 
 def summarize_verification(records: list[dict]) -> dict[str, int]:
@@ -1692,21 +1823,30 @@ def main():
         retained_standard_items, new_standard_final, today_str, call_gemini_json, max_links=3, is_long_form=False
     )
     final_ca_items = [cross_verify_item_across_sources(t, verification_index) for t in merged_ca_items]
+    final_ca_items = enforce_universal_specificity(final_ca_items, call_gemini_json, is_qa=False)
     final_ca_items = sort_latest_first(
         self_dedupe_existing_tiles(final_ca_items, today_str, call_gemini_json, max_links=3, is_long_form=False),
         today_date,
     )
 
+    now_iso_ist = now_ist.isoformat()
+    now_display_ist = now_ist.strftime("%d %b %Y, %I:%M %p IST")
+    draft_statistical_items = build_statistical_records(final_ca_items, retained_pib_items, now_display_ist)
+
     # --- Q&A (SHORT NOTES) ---
     new_short_notes: list[dict] = []
-    if total_new_headlines > 0 or len(new_standard_final) > 0:
+    if total_new_headlines > 0 or len(new_standard_final) > 0 or len(draft_statistical_items) > 0:
         tiles_ref = format_detailed_tiles_for_short_notes(
             new_standard_final if new_standard_final else final_ca_items, limit=85
         )
+        stats_ref = format_statistical_items_for_short_notes(draft_statistical_items, limit=35)
         raw_short_notes = call_gemini_json(
             build_short_notes_prompt(
                 start_date_1w, end_date, haryana_news, india_news, pib_news, newspaper_news,
-                detailed_reference_text=tiles_ref, target_count=min_short_notes, incremental_note=incremental_prompt_note,
+                detailed_reference_text=tiles_ref,
+                statistical_reference_text=stats_ref,
+                target_count=min_short_notes,
+                incremental_note=incremental_prompt_note,
             )
         ) or []
         for sn in raw_short_notes:
@@ -1749,6 +1889,7 @@ def main():
         sort_latest_first(merged_short_notes, today_date),
         call_gemini_json,
     )
+    all_short_notes = enforce_universal_specificity(all_short_notes, call_gemini_json, is_qa=True)
     (
         short_notes_official_links, short_notes_official_urls,
         short_notes_disclaimer, short_notes_disclaimer_hi,
@@ -1820,6 +1961,7 @@ def main():
         retained_long_form_items, new_long_form_final, today_str, call_gemini_json, max_links=4, is_long_form=True
     )
     final_long_form_items = [cross_verify_item_across_sources(t, verification_index) for t in merged_lf_items]
+    final_long_form_items = enforce_universal_specificity(final_long_form_items, call_gemini_json, is_qa=False)
     final_long_form_items = sort_latest_first(
         self_dedupe_existing_tiles(final_long_form_items, today_str, call_gemini_json, max_links=4, is_long_form=True),
         today_date,
@@ -1869,6 +2011,7 @@ def main():
         retained_pib_items, new_pib_final, today_str, call_gemini_json, max_links=3, is_long_form=False
     )
     final_pib_items = [cross_verify_item_across_sources(t, verification_index) for t in merged_pib_items]
+    final_pib_items = enforce_universal_specificity(final_pib_items, call_gemini_json, is_qa=False)
     final_pib_items = sort_latest_first(
         self_dedupe_existing_tiles(final_pib_items, today_str, call_gemini_json, max_links=3, is_long_form=False),
         today_date,
@@ -1880,8 +2023,6 @@ def main():
 
     short_notes_window_label = f"{start_date_1w} to {end_date}"
     long_form_window_label = f"{start_date_1m} to {end_date}"
-    now_iso_ist = now_ist.isoformat()
-    now_display_ist = now_ist.strftime("%d %b %Y, %I:%M %p IST")
 
     statistical_items = build_statistical_records(final_ca_items, final_pib_items, now_display_ist)
 
