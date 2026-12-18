@@ -1,20 +1,20 @@
 {
-  "last_successful_run_ist": "2026-12-18T19:01:03.604109+05:30",
-  "last_updated_ist": "18 Dec 2026, 07:01 PM IST",
+  "last_successful_run_ist": "2026-12-19T00:00:46.974390+05:30",
+  "last_updated_ist": "19 Dec 2026, 12:00 AM IST",
   "incremental_lookback_hours": 6,
-  "window": "11 Dec 2026 to 18 Dec 2026",
-  "short_notes_window": "11 Dec 2026 to 18 Dec 2026",
-  "long_form_window": "18 Nov 2026 to 18 Dec 2026",
-  "pib_window": "11 Dec 2026 to 18 Dec 2026",
+  "window": "12 Dec 2026 to 19 Dec 2026",
+  "short_notes_window": "12 Dec 2026 to 19 Dec 2026",
+  "long_form_window": "19 Nov 2026 to 19 Dec 2026",
+  "pib_window": "12 Dec 2026 to 19 Dec 2026",
   "short_notes_mode": "qa",
-  "short_notes_description": "1-Week Exam Q&A (11 Dec 2026 to 18 Dec 2026): Tap 'A' beside the language toggle to show or hide answers & additional facts.",
-  "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (11 Dec 2026 to 18 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
+  "short_notes_description": "1-Week Exam Q&A (12 Dec 2026 to 19 Dec 2026): Tap 'A' beside the language toggle to show or hide answers & additional facts.",
+  "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (12 Dec 2026 to 19 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 30,
-  "total_count": 26,
-  "long_form_count": 10,
-  "pib_count": 12,
+  "short_notes_count": 35,
+  "total_count": 32,
+  "long_form_count": 12,
+  "pib_count": 13,
   "short_notes_official_links": [
     {
       "domain": "haryana.gov.in",
@@ -27,9 +27,14 @@
       "url": "https://prharyana.gov.in/"
     },
     {
-      "domain": "education.gov.in",
-      "label": "www.education.gov.in",
-      "url": "https://www.education.gov.in/"
+      "domain": "dbtindia.gov.in",
+      "label": "www.dbtindia.gov.in",
+      "url": "https://dbtindia.gov.in/"
+    },
+    {
+      "domain": "meity.gov.in",
+      "label": "www.meity.gov.in",
+      "url": "https://www.meity.gov.in/"
     },
     {
       "domain": "pib.gov.in",
@@ -42,14 +47,14 @@
       "url": "https://www.india.gov.in/"
     },
     {
-      "domain": "dbtindia.gov.in",
-      "label": "www.dbtindia.gov.in",
-      "url": "https://dbtindia.gov.in/"
+      "domain": "yas.gov.in",
+      "label": "www.yas.gov.in",
+      "url": "http://yas.gov.in/"
     },
     {
-      "domain": "meity.gov.in",
-      "label": "www.meity.gov.in",
-      "url": "https://www.meity.gov.in/"
+      "domain": "kheloindia.gov.in",
+      "label": "www.kheloindia.gov.in",
+      "url": "https://www.kheloindia.gov.in/"
     },
     {
       "domain": "mod.gov.in",
@@ -62,14 +67,14 @@
       "url": "https://www.drdo.gov.in/"
     },
     {
-      "domain": "yas.gov.in",
-      "label": "www.yas.gov.in",
-      "url": "http://yas.gov.in/"
+      "domain": "rbi.org.in",
+      "label": "www.rbi.org.in",
+      "url": "https://www.rbi.org.in/"
     },
     {
-      "domain": "kheloindia.gov.in",
-      "label": "www.kheloindia.gov.in",
-      "url": "https://www.kheloindia.gov.in/"
+      "domain": "education.gov.in",
+      "label": "www.education.gov.in",
+      "url": "https://www.education.gov.in/"
     },
     {
       "domain": "main.sci.gov.in",
@@ -90,40 +95,168 @@
       "domain": "mospi.gov.in",
       "label": "www.mospi.gov.in",
       "url": "https://www.mospi.gov.in/"
-    },
-    {
-      "domain": "csharyana.gov.in",
-      "label": "www.csharyana.gov.in",
-      "url": "https://csharyana.gov.in/"
-    },
-    {
-      "domain": "haryanaassembly.gov.in",
-      "label": "www.haryanaassembly.gov.in",
-      "url": "https://haryanaassembly.gov.in/"
     }
   ],
   "short_notes_official_urls": [
     "https://www.haryana.gov.in",
     "https://prharyana.gov.in/",
-    "https://www.education.gov.in/",
-    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-    "https://www.india.gov.in/",
     "https://dbtindia.gov.in/",
     "https://www.meity.gov.in/",
-    "https://www.mod.gov.in/",
-    "https://www.drdo.gov.in/",
+    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+    "https://www.india.gov.in/",
     "http://yas.gov.in/",
     "https://www.kheloindia.gov.in/",
+    "https://www.mod.gov.in/",
+    "https://www.drdo.gov.in/",
+    "https://www.rbi.org.in/",
+    "https://www.education.gov.in/",
     "https://main.sci.gov.in/",
     "https://moef.gov.in/",
     "https://www.commerce.gov.in/",
-    "https://www.mospi.gov.in/",
-    "https://csharyana.gov.in/",
-    "https://haryanaassembly.gov.in/"
+    "https://www.mospi.gov.in/"
   ],
   "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body, ministry, or official authority. It is made only for educational purposes. Always verify government schemes, policies, dates, and information through official government websites. We provide some links so you can verify information, and you can also verify information from other official government websites on your own.",
   "short_notes_disclaimer_hi": "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था, मंत्रालय या आधिकारिक प्राधिकरण का प्रतिनिधित्व नहीं करता है। यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, नीतियों, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट के माध्यम से पुष्टि करें। सुविधा के लिए हम कुछ लिंक देते हैं, और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं जानकारी सत्यापित कर सकते हैं।",
   "short_notes": [
+    {
+      "date": "18 Dec 2026",
+      "region": "Haryana",
+      "category": "Skill Development",
+      "question": "Which tripartite agreement was signed on 18 December 2026 to boost the Kurukshetra ITI Cluster with an outlay of ₹320 crore?",
+      "question_hi": "18 दिसंबर 2026 को कुरुक्षेत्र आईटीआई क्लस्टर को बढ़ावा देने के लिए 320 करोड़ रुपये के परिव्यय के साथ किस त्रिपक्षीय समझौते पर हस्ताक्षर किए गए?",
+      "answer": "The PM-SETU initiative agreement signed between the Ministry of Skill Development and Entrepreneurship (MSDE), the Haryana Government, and Jindal Naveen Avsar.",
+      "answer_hi": "कौशल विकास और उद्यमिता मंत्रालय (MSDE), हरियाणा सरकार और जिंदल नवीन अवसर के बीच हस्ताक्षरित पीएम-सेतु (PM-SETU) पहल समझौता।",
+      "text": "Which tripartite agreement was signed on 18 December 2026 to boost the Kurukshetra ITI Cluster with an outlay of ₹320 crore?",
+      "text_hi": "18 दिसंबर 2026 को कुरुक्षेत्र आईटीआई क्लस्टर को बढ़ावा देने के लिए 320 करोड़ रुपये के परिव्यय के साथ किस त्रिपक्षीय समझौते पर हस्ताक्षर किए गए?",
+      "additional_facts": [
+        "PM-SETU aims to modernize industrial training infrastructure to meet industry 4.0 standards.",
+        "The project focuses on enhancing the employability of youth in the Kurukshetra region."
+      ],
+      "additional_facts_hi": [
+        "पीएम-सेतु का उद्देश्य उद्योग 4.0 मानकों को पूरा करने के लिए औद्योगिक प्रशिक्षण बुनियादी ढांचे का आधुनिकीकरण करना है।",
+        "यह परियोजना कुरुक्षेत्र क्षेत्र में युवाओं की रोजगार क्षमता बढ़ाने पर केंद्रित है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Technology",
+      "question": "Which pillar of the Second Phase of the Semicon India Programme (Semicon 2.0) was launched by Union Minister Ashwini Vaishnaw on 18 December 2026?",
+      "question_hi": "केंद्रीय मंत्री अश्विनी वैष्णव द्वारा 18 दिसंबर 2026 को सेमीकंडक्टर इंडिया प्रोग्राम (सेमीकंडक्टर 2.0) के दूसरे चरण के किस स्तंभ (पिलर) का शुभारंभ किया गया?",
+      "answer": "Pillar 1 (Design).",
+      "answer_hi": "पिलर 1 (डिजाइन)।",
+      "text": "Which pillar of the Second Phase of the Semicon India Programme (Semicon 2.0) was launched by Union Minister Ashwini Vaishnaw on 18 December 2026?",
+      "text_hi": "केंद्रीय मंत्री अश्विनी वैष्णव द्वारा 18 दिसंबर 2026 को सेमीकंडक्टर इंडिया प्रोग्राम (सेमीकंडक्टर 2.0) के दूसरे चरण के किस स्तंभ (पिलर) का शुभारंभ किया गया?",
+      "additional_facts": [
+        "Semicon 2.0 aims to establish India as a global top-five chipmaker within the next 10 years.",
+        "The program focuses on incentivizing domestic design and manufacturing of semiconductor chips."
+      ],
+      "additional_facts_hi": [
+        "सेमीकंडक्टर 2.0 का लक्ष्य अगले 10 वर्षों के भीतर भारत को दुनिया के शीर्ष पांच चिप निर्माताओं में स्थापित करना है।",
+        "यह कार्यक्रम सेमीकंडक्टर चिप्स के घरेलू डिजाइन और विनिर्माण को प्रोत्साहित करने पर केंद्रित है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Infrastructure",
+      "question": "What is the total loan amount signed between the Government of India and JICA for the Delhi Metro Phase 5A project?",
+      "question_hi": "दिल्ली मेट्रो चरण 5ए परियोजना के लिए भारत सरकार और जिकाइ (JICA) के बीच हस्ताक्षरित कुल ऋण राशि कितनी है?",
+      "answer": "₹6,624 crore.",
+      "answer_hi": "6,624 करोड़ रुपये।",
+      "text": "What is the total loan amount signed between the Government of India and JICA for the Delhi Metro Phase 5A project?",
+      "text_hi": "दिल्ली मेट्रो चरण 5ए परियोजना के लिए भारत सरकार और जिकाइ (JICA) के बीच हस्ताक्षरित कुल ऋण राशि कितनी है?",
+      "additional_facts": [
+        "This is the first loan agreement signed for the Phase 5A expansion of the Delhi Metro network.",
+        "JICA (Japan International Cooperation Agency) has been a long-term funding partner for Delhi Metro projects since Phase 1."
+      ],
+      "additional_facts_hi": [
+        "यह दिल्ली मेट्रो नेटवर्क के चरण 5ए विस्तार के लिए हस्ताक्षरित पहला ऋण समझौता है।",
+        "जिका (जापान इंटरनेशनल कोऑपरेशन एजेंसी) चरण 1 से ही दिल्ली मेट्रो परियोजनाओं के लिए दीर्घकालिक वित्त पोषण भागीदार रही है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "question": "Which country did India face in the semi-finals before securing its maiden bronze medal at the World Squash Team Championships in Cairo?",
+      "question_hi": "काहिरा में विश्व स्क्वैश टीम चैंपियनशिप में अपना पहला कांस्य पदक हासिल करने से पहले भारत ने सेमीफाइनल में किस देश का सामना किया था?",
+      "answer": "India secured the bronze medal at the World Squash Team Championships in Cairo after a 1-2 semi-final loss against France.",
+      "answer_hi": "भारत ने फ्रांस के खिलाफ 1-2 से सेमीफाइनल में हारने के बाद काहिरा में विश्व स्क्वैश टीम चैंपियनशिप में कांस्य पदक हासिल किया।",
+      "text": "Which country did India face in the semi-finals before securing its maiden bronze medal at the World Squash Team Championships in Cairo?",
+      "text_hi": "काहिरा में विश्व स्क्वैश टीम चैंपियनशिप में अपना पहला कांस्य पदक हासिल करने से पहले भारत ने सेमीफाइनल में किस देश का सामना किया था?",
+      "additional_facts": [
+        "Velavan Senthilkumar won his match against Baptiste Masotti during the semi-final tie at the World Squash Team Championships in Cairo.",
+        "This marks the first-ever medal for India in the history of the World Squash Team Championships."
+      ],
+      "additional_facts_hi": [
+        "वेलवन सेंथिलकुमार ने काहिरा में विश्व स्क्वैश टीम चैंपियनशिप के सेमीफाइनल मुकाबले के दौरान बैप्टिस्ट मासोटी के खिलाफ अपना मैच जीता।",
+        "यह विश्व स्क्वैश टीम चैंपियनशिप के इतिहास में भारत के लिए पहला पदक है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Defense & Security",
+      "question": "In a joint operation with the Mauritius Coast Guard, how much worth of contraband was seized by the Indian Navy on 18 December 2026?",
+      "question_hi": "18 दिसंबर 2026 को मॉरीशस तटरक्षक बल के साथ एक संयुक्त अभियान में भारतीय नौसेना द्वारा कितने मूल्य की अवैध सामग्री जब्त की गई?",
+      "answer": "₹540 crore (360 kg of crystal methamphetamine).",
+      "answer_hi": "540 करोड़ रुपये (360 किलोग्राम क्रिस्टल मेथामफेटामाइन)।",
+      "text": "In a joint operation with the Mauritius Coast Guard, how much worth of contraband was seized by the Indian Navy on 18 December 2026?",
+      "text_hi": "18 दिसंबर 2026 को मॉरीशस तटरक्षक बल के साथ एक संयुक्त अभियान में भारतीय नौसेना द्वारा कितने मूल्य की अवैध सामग्री जब्त की गई?",
+      "additional_facts": [
+        "The operation involved the interception of a dhow in the Indian Ocean.",
+        "Nine crew members from Iran and Pakistan were apprehended during the operation."
+      ],
+      "additional_facts_hi": [
+        "इस अभियान में हिंद महासागर में एक नौका (dhow) को रोका गया।",
+        "अभियान के दौरान ईरान और पाकिस्तान के नौ चालक दल के सदस्यों को पकड़ा गया।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Economy",
+      "question": "What was the outcome of the RBI Monetary Policy Committee (MPC) meeting regarding the repo rate hike, as per the minutes released on 18 December 2026?",
+      "question_hi": "18 दिसंबर 2026 को जारी मिनट्स के अनुसार, रेपो रेट में वृद्धि के संबंध में आरबीआई मौद्रिक नीति समिति (MPC) की बैठक का परिणाम क्या रहा?",
+      "answer": "A 5-1 majority vote in favor of a 50-basis-point (bps) rate hike.",
+      "answer_hi": "50 आधार अंकों (bps) की दर वृद्धि के पक्ष में 5-1 से बहुमत का मतदान।",
+      "text": "What was the outcome of the RBI Monetary Policy Committee (MPC) meeting regarding the repo rate hike, as per the minutes released on 18 December 2026?",
+      "text_hi": "18 दिसंबर 2026 को जारी मिनट्स के अनुसार, रेपो रेट में वृद्धि के संबंध में आरबीआई मौद्रिक नीति समिति (MPC) की बैठक का परिणाम क्या रहा?",
+      "additional_facts": [
+        "The hike was driven by resilient growth and broadening price pressures.",
+        "Inflation is projected to remain around 6% for the next three quarters."
+      ],
+      "additional_facts_hi": [
+        "यह वृद्धि लचीले विकास और व्यापक होते मूल्य दबावों के कारण की गई।",
+        "मुद्रास्फीति के अगले तीन तिमाहियों तक 6% के आसपास रहने का अनुमान है।"
+      ],
+      "verified_sources": [
+        "LiveMint",
+        "The Hindu"
+      ],
+      "cross_verified": true
+    },
     {
       "date": "18 Dec 2026",
       "region": "Haryana",
@@ -787,52 +920,29 @@
         "LiveMint"
       ],
       "cross_verified": true
-    },
-    {
-      "date": "11 Dec 2026",
-      "region": "Haryana",
-      "category": "Appointments",
-      "question": "Who has been appointed as the Principal Secretary to Haryana Chief Minister Nayab Singh Saini?",
-      "question_hi": "हरियाणा के मुख्यमंत्री नायब सिंह सैनी के प्रधान सचिव के रूप में किसे नियुक्त किया गया है?",
-      "answer": "Dr. Rakesh Gupta, a 1997-batch Indian Administrative Service (IAS) officer of the Haryana cadre, has been appointed as the Principal Secretary to Haryana Chief Minister Nayab Singh Saini.",
-      "answer_hi": "हरियाणा कैडर के 1997 बैच के भारतीय प्रशासनिक सेवा (IAS) अधिकारी डॉ. राकेश गुप्ता को हरियाणा के मुख्यमंत्री नायब सिंह सैनी का प्रधान सचिव नियुक्त किया गया है।",
-      "text": "Who has been appointed as the Principal Secretary to Haryana Chief Minister Nayab Singh Saini?",
-      "text_hi": "हरियाणा के मुख्यमंत्री नायब सिंह सैनी के प्रधान सचिव के रूप में किसे नियुक्त किया गया है?",
-      "additional_facts": [
-        "Dr. Rakesh Gupta is an Indian Administrative Service (IAS) officer belonging to the 1997 batch of the Haryana cadre.",
-        "His appointment is part of the administrative reshuffle within the Chief Minister's Office (CMO) in Haryana."
-      ],
-      "additional_facts_hi": [
-        "डॉ. राकेश गुप्ता हरियाणा कैडर के 1997 बैच के भारतीय प्रशासनिक सेवा (IAS) अधिकारी हैं।",
-        "उनकी नियुक्ति हरियाणा में मुख्यमंत्री कार्यालय (CMO) के भीतर प्रशासनिक फेरबदल का हिस्सा है।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
     }
   ],
   "items": [
     {
-      "date": "18 Dec 2026",
+      "date": "19 Dec 2026",
       "region": "India",
       "category": "Disasters & Safety",
       "source_badge": "CA",
       "is_pib": false,
       "title": "Centre Forms High-Level Panel to Probe Chinakuri Coal Mine Blast",
       "title_hi": "चिनकुरी कोयला खदान विस्फोट की जांच के लिए केंद्र ने उच्च स्तरीय पैनल का गठन किया",
-      "details": "• Event Date & Context: 18 Dec 2026 — Key Event / Context: The Central Government has constituted a high-level inquiry committee to investigate the devastating coal mine blast at Chinakuri, West Bengal.\n• Major Highlights & Figures: The death toll has reached 42, with 20 workers still trapped 116 hours post-explosion; intense search and rescue operations are ongoing.\n• Significance / Impact: The tragedy highlights critical lapses in industrial safety standards, regulatory oversight, and the urgent need for enhanced disaster response in subterranean mining.\n• Exam Point: The incident falls under the purview of the Directorate General of Mines Safety (DGMS) and the Mines Act, 1952.\n• Additional Facts:\n➤ The coal mine blast tragedy in Chinakuri, West Bengal resulted in 42 deaths with 20 workers trapped 116 hours post-explosion.\n➤ The incident is administered under the Directorate General of Mines Safety (DGMS).\n➤ Operations and investigations are governed by the Mines Act, 1952.\n• Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 18 Dec 2026 — मुख्य बिंदु / संदर्भ: केंद्र सरकार ने पश्चिम बंगाल के चिनकुरी में हुए विनाशकारी कोयला खदान विस्फोट की जांच के लिए एक उच्च स्तरीय जांच समिति का गठन किया है।\n• प्रमुख तथ्य व आँकड़े: मृतकों की संख्या 42 हो गई है, और विस्फोट के 116 घंटे बाद भी 20 श्रमिक फंसे हुए हैं; बचाव अभियान जारी है।\n• महत्व व प्रभाव: इस त्रासदी ने औद्योगिक सुरक्षा मानकों, विनियामक निगरानी और भूमिगत खनन में बेहतर आपदा प्रतिक्रिया की आवश्यकता पर गंभीर चिंताएं बढ़ाई हैं।\n• परीक्षा बिंदु: यह घटना खान सुरक्षा महानिदेशालय (DGMS) और खान अधिनियम, 1952 के दायरे में आती है।\n• अतिरिक्त तथ्य:\n➤ पश्चिम बंगाल के चिनकुरी में खदान विस्फोट त्रासदी में 42 मौतें हुईं तथा विस्फोट के 116 घंटे बाद 20 श्रमिक फंसे रहे।\n➤ यह घटना खान सुरक्षा महानिदेशालय (DGMS) के अंतर्गत प्रशासित है।\n➤ संचालन और जांच खान अधिनियम, 1952 द्वारा शासित हैं।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details": "• Event Date & Context: 18 Dec 2026 — The Central Government constituted a high-level inquiry committee to investigate the Chinakuri coal mine blast in West Bengal, where rescue operations briefly resumed after a 12-hour halt due to ventilation fan repairs.\n• Major Highlights & Figures: The death toll reached 42 after search teams located six additional bodies, with 20 workers remaining trapped 116 hours post-explosion; intense rescue operations are ongoing.\n• Significance / Impact: The tragedy highlights critical industrial safety lapses and persistent underground mining hazard risks requiring stringent regulatory oversight and enhanced disaster response.\n• Exam Point: Governed by the Directorate General of Mines Safety (DGMS) guidelines and statutory safety provisions under the Mines Act, 1952.\n• Additional Facts:\n➤ Rescue operations faced a 12-hour halt due to ventilation fan repairs before resuming at the Chinakuri coal mine.\n➤ The coal mine blast tragedy in Chinakuri, West Bengal resulted in 42 deaths with 20 workers trapped 116 hours post-explosion.\n➤ Investigations and operations are governed by the Directorate General of Mines Safety (DGMS) and the Mines Act, 1952.\n• Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 18 Dec 2026 — केंद्र सरकार ने पश्चिम बंगाल के चिनकुरी कोयला खदान विस्फोट की जांच के लिए उच्च स्तरीय समिति का गठन किया, जहाँ वेंटिलेशन फैन की मरम्मत के कारण 12 घंटे की रोक के बाद बचाव अभियान फिर.\n• प्रमुख तथ्य व आँकड़े: खोज दलों द्वारा छह और शव मिलने से मृतकों की संख्या 42 हो गई, और विस्फोट के 116 घंटे बाद भी 20 श्रमिक फंसे हुए हैं; बचाव अभियान जारी है।\n• महत्व व प्रभाव: इस त्रासदी ने औद्योगिक सुरक्षा चूकों और भूमिगत खनन जोखिमों को उजागर किया है, जिसके लिए कड़े विनियामक निरीक्षण और बेहतर आपदा प्रतिक्रिया की आवश्यकता है।\n• परीक्षा बिंदु: खान सुरक्षा महानिदेशालय (DGMS) दिशानिर्देशों और खान अधिनियम, 1952 के वैधानिक सुरक्षा प्रावधानों के दायरे में आता है।\n• अतिरिक्त तथ्य:\n➤ चिनकुरी कोयला खदान में वेंटिलेशन फैन की मरम्मत के कारण बचाव अभियान को 12 घंटे की रोक का सामना करना पड़ा।\n➤ पश्चिम बंगाल के चिनकुरी में खदान विस्फोट त्रासदी में 42 मौतें हुईं तथा विस्फोट के 116 घंटे बाद 20 श्रमिक फंसे रहे।\n➤ जांच और संचालन खान सुरक्षा महानिदेशालय (DGMS) और खान अधिनियम, 1952 द्वारा शासित हैं।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "lang_hi": "चिनकुरी कोयला खदान विस्फोट की जांच के लिए केंद्र ने उच्च स्तरीय पैनल का गठन किया",
       "additional_facts": [
+        "Rescue operations faced a 12-hour halt due to ventilation fan repairs before resuming at the Chinakuri coal mine.",
         "The coal mine blast tragedy in Chinakuri, West Bengal resulted in 42 deaths with 20 workers trapped 116 hours post-explosion.",
-        "The incident is administered under the Directorate General of Mines Safety (DGMS).",
-        "Operations and investigations are governed by the Mines Act, 1952."
+        "Investigations and operations are governed by the Directorate General of Mines Safety (DGMS) and the Mines Act, 1952."
       ],
       "additional_facts_hi": [
+        "चिनकुरी कोयला खदान में वेंटिलेशन फैन की मरम्मत के कारण बचाव अभियान को 12 घंटे की रोक का सामना करना पड़ा।",
         "पश्चिम बंगाल के चिनकुरी में खदान विस्फोट त्रासदी में 42 मौतें हुईं तथा विस्फोट के 116 घंटे बाद 20 श्रमिक फंसे रहे।",
-        "यह घटना खान सुरक्षा महानिदेशालय (DGMS) के अंतर्गत प्रशासित है।",
-        "संचालन और जांच खान अधिनियम, 1952 द्वारा शासित हैं।"
+        "जांच और संचालन खान सुरक्षा महानिदेशालय (DGMS) और खान अधिनियम, 1952 द्वारा शासित हैं।"
       ],
       "official_source_url": "https://indiacode.gov.in/",
       "official_source_domain": "indiacode.gov.in",
@@ -926,10 +1036,431 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "Haryana",
+      "category": "Governance & Administration",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Haryana Reshuffles Six IAS Officers Amid Administrative Overhaul",
+      "title_hi": "प्रशासनिक फेरबदल के तहत हरियाणा में छह आईएएस अधिकारियों के तबादले",
+      "details": "• Event Date & Context: 18 Dec 2026 — The Haryana government executed a major bureaucratic reshuffle involving six senior Indian Administrative Service (IAS) officers across key departments.\n• Major Highlights & Figures: Senior IAS officer Munish Sharma caught widespread attention after being transferred twice within a span of 24 hours during this administrative realignment.\n• Significance / Impact: Such frequent and immediate reassignments underline the state government's dynamic administrative restructuring to plug governance gaps and optimize field implementation.\n• Exam Point: IAS cadre controls and state-level civil service placements are regulated under Article 312 of the Indian Constitution, overseen by the Department of Personnel and Training (DoPT).\n• Additional Facts:\n➤ Six senior Indian Administrative Service (IAS) officers were transferred in the Haryana government administrative overhaul.\n➤ Senior IAS officer Munish Sharma was transferred twice within 24 hours.\n➤ IAS cadre controls and placements are regulated under Article 312 of the Indian Constitution and overseen by the Department of Personnel and Training (DoPT).\n• Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 18 Dec 2026 — हरियाणा सरकार ने प्रमुख विभागों में छह वरिष्ठ भारतीय प्रशासनिक सेवा (IAS) अधिकारियों के तबादले के साथ एक प्रशासनिक फेरबदल किया।\n• प्रमुख तथ्य व आँकड़े: वरिष्ठ आईएएस अधिकारी मुनिश शर्मा उस समय चर्चा में आए जब इस प्रशासनिक फेरबदल के दौरान उनका 24 घंटे के भीतर दो बार तबादला किया गया।\n• महत्व व प्रभाव: इस तरह के तीव्र पुनर्गठन प्रशासनिक अंतराल को पाटने और मैदानी स्तर पर सरकारी योजनाओं के क्रियान्वयन को बेहतर बनाने के राज्य सरकार के प्रयासों को दर्शाते हैं।\n• परीक्षा बिंदु: आईएएस संवर्ग और राज्य-स्तरीय सिविल सेवा नियुक्तियाँ भारतीय संविधान के अनुच्छेद 312 के अंतर्गत आती हैं, जिनका नियंत्रण कार्मिक एवं प्रशिक्षण विभाग (DoPT) द्वारा किया जाता है।\n• अतिरिक्त तथ्य:\n➤ हरियाणा सरकार के प्रशासनिक फेरबदल में छह वरिष्ठ भारतीय प्रशासनिक सेवा (IAS) अधिकारियों के तबादले किए गए।\n➤ वरिष्ठ आईएएस अधिकारी मुनिश शर्मा का 24 घंटे के भीतर दो बार तबादला किया गया।\n➤ आईएएस संवर्ग और नियुक्तियाँ भारतीय संविधान के अनुच्छेद 312 के अंतर्गत आती हैं, जिनका नियंत्रण कार्मिक एवं प्रशिक्षण विभाग (DoPT) द्वारा किया जाता है।\n• आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in",
+      "lang_hi": "प्रशासनिक फेरबदल के तहत हरियाणा में छह आईएएस अधिकारियों के तबादले",
+      "additional_facts": [
+        "Six senior Indian Administrative Service (IAS) officers were transferred in the Haryana government administrative overhaul.",
+        "Senior IAS officer Munish Sharma was transferred twice within 24 hours.",
+        "IAS cadre controls and placements are regulated under Article 312 of the Indian Constitution and overseen by the Department of Personnel and Training (DoPT)."
+      ],
+      "additional_facts_hi": [
+        "हरियाणा सरकार के प्रशासनिक फेरबदल में छह वरिष्ठ भारतीय प्रशासनिक सेवा (IAS) अधिकारियों के तबादले किए गए।",
+        "वरिष्ठ आईएएस अधिकारी मुनिश शर्मा का 24 घंटे के भीतर दो बार तबादला किया गया।",
+        "आईएएस संवर्ग और नियुक्तियाँ भारतीय संविधान के अनुच्छेद 312 के अंतर्गत आती हैं, जिनका नियंत्रण कार्मिक एवं प्रशिक्षण विभाग (DoPT) द्वारा किया जाता है।"
+      ],
+      "official_source_url": "https://csharyana.gov.in/",
+      "official_source_domain": "csharyana.gov.in",
+      "official_source_urls": [
+        "https://csharyana.gov.in/",
+        "https://haryanaassembly.gov.in/",
+        "https://www.haryana.gov.in"
+      ],
+      "official_source_domains": [
+        "csharyana.gov.in",
+        "haryanaassembly.gov.in",
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "csharyana.gov.in",
+          "label": "www.csharyana.gov.in",
+          "url": "https://csharyana.gov.in/"
+        },
+        {
+          "domain": "haryanaassembly.gov.in",
+          "label": "www.haryanaassembly.gov.in",
+          "url": "https://haryanaassembly.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "Haryana",
+      "category": "Skill Development & Infrastructure",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Kurukshetra ITI Cluster Secures Rs 320 Crore PM-SETU Tripartite Agreement",
+      "title_hi": "कुरुक्षेत्र आईटीआई क्लस्टर के लिए 320 करोड़ रुपये के पीएम-सेतु त्रिपक्षीय समझौते पर हस्ताक्षर",
+      "details": "• Event Date & Context: 18 Dec 2026 — Under the PM-SETU initiative, a landmark tripartite agreement worth ₹320 crore was signed among the Ministry of Skill Development and Entrepreneurship (MSDE), the Haryana Government, and Jindal Naveen Avsar.\n• Major Highlights & Figures: The project entails a financial outlay of ₹320 crore aimed at upgrading and transforming the Kurukshetra Industrial Training Institute (ITI) Cluster into a state-of-the-art technical hub.\n• Significance / Impact: The collaboration bridges the gap between industry requirements and vocational training, equipping local youth with modern technical skills for enhanced employability.\n• Exam Point: PM-SETU (Prime Minister's Skill Education and Training Upgradation) is anchored by MSDE to modernize industrial training institutes across India through public-private partnerships.\n• Additional Facts:\n➤ A tripartite agreement worth 320 crore rupees was signed under the PM-SETU initiative among MSDE, the Haryana Government, and Jindal Naveen Avsar.\n➤ The project upgrades the Kurukshetra Industrial Training Institute (ITI) Cluster into a state-of-the-art technical hub.\n➤ PM-SETU (Prime Minister's Skill Education and Training Upgradation) is anchored by the Ministry of Skill Development and Entrepreneurship (MSDE).\n• Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 18 Dec 2026 — पीएम-सेतु पहल के तहत, कौशल विकास और उद्यमिता मंत्रालय (MSDE), हरियाणा सरकार और जिंदल नवीन अवसर के बीच ₹320 करोड़ के एक त्रिपक्षीय समझौते पर हस्ताक्षर किए गए।\n• प्रमुख तथ्य व आँकड़े: इस परियोजना में कुरुक्षेत्र औद्योगिक प्रशिक्षण संस्थान (ITI) क्लस्टर को अत्याधुनिक तकनीकी केंद्र में बदलने के लिए ₹320 करोड़ का वित्तीय परिव्यय शामिल है।\n• महत्व व प्रभाव: यह सहयोग उद्योग की आवश्यकताओं और व्यावसायिक प्रशिक्षण के बीच की खाई को पाटेगा, जिससे स्थानीय युवाओं को बेहतर रोजगार क्षमता के लिए आधुनिक तकनीकी कौशल प्राप्त होगा।\n• परीक्षा बिंदु: पीएम-सेतु (प्रधानमंत्री कौशल शिक्षा और प्रशिक्षण उन्नयन) सार्वजनिक-निजी भागीदारी के माध्यम से भारत भर के औद्योगिक प्रशिक्षण संस्थानों को आधुनिक बनाने के लिए MSDE द्वारा संचालित है।\n• अतिरिक्त तथ्य:\n➤ पीएम-सेतु पहल के तहत MSDE, हरियाणा सरकार और जिंदल नवीन अवसर के बीच 320 करोड़ रुपये के त्रिपक्षीय समझौते पर हस्ताक्षर किए गए।\n➤ इस परियोजना के तहत कुरुक्षेत्र औद्योगिक प्रशिक्षण संस्थान (ITI) क्लस्टर को अत्याधुनिक तकनीकी केंद्र में बदला जाएगा।\n➤ पीएम-सेतु (प्रधानमंत्री कौशल शिक्षा और प्रशिक्षण उन्नयन) कौशल विकास और उद्यमिता मंत्रालय (MSDE) द्वारा संचालित है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
+      "lang_hi": "कुरुक्षेत्र आईटीआई क्लस्टर के लिए 320 करोड़ रुपये के पीएम-सेतु त्रिपक्षीय समझौते पर हस्ताक्षर",
+      "additional_facts": [
+        "A tripartite agreement worth 320 crore rupees was signed under the PM-SETU initiative among MSDE, the Haryana Government, and Jindal Naveen Avsar.",
+        "The project upgrades the Kurukshetra Industrial Training Institute (ITI) Cluster into a state-of-the-art technical hub.",
+        "PM-SETU (Prime Minister's Skill Education and Training Upgradation) is anchored by the Ministry of Skill Development and Entrepreneurship (MSDE)."
+      ],
+      "additional_facts_hi": [
+        "पीएम-सेतु पहल के तहत MSDE, हरियाणा सरकार और जिंदल नवीन अवसर के बीच 320 करोड़ रुपये के त्रिपक्षीय समझौते पर हस्ताक्षर किए गए।",
+        "इस परियोजना के तहत कुरुक्षेत्र औद्योगिक प्रशिक्षण संस्थान (ITI) क्लस्टर को अत्याधुनिक तकनीकी केंद्र में बदला जाएगा।",
+        "पीएम-सेतु (प्रधानमंत्री कौशल शिक्षा और प्रशिक्षण उन्नयन) कौशल विकास और उद्यमिता मंत्रालय (MSDE) द्वारा संचालित है।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://prharyana.gov.in/",
+        "https://www.education.gov.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "prharyana.gov.in",
+        "education.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "prharyana.gov.in",
+          "label": "www.prharyana.gov.in",
+          "url": "https://prharyana.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Technology & Economy",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Government Launches Pillar 1 of Semicon India Programme 2.0",
+      "title_hi": "सरकार ने सेमीकंडक्टर इंडिया प्रोग्राम 2.0 के तहत पिलर 1 (डिजाइन) का शुभारंभ किया",
+      "details": "• Event Date & Context: 18 Dec 2026 — Union Minister Ashwini Vaishnaw officially launched Pillar 1 (Design) under the Second Phase of the Semicon India Programme (Semicon 2.0) to propel domestic electronics manufacturing.\n• Major Highlights & Figures: Under Semicon 2.0, India has set a strategic roadmap to position itself among the global top-five chipmaker nations within the next 10 years.\n• Significance / Impact: The focus on indigenous chip design reduces import dependencies, fosters local intellectual property, and establishes India as a trusted node in the global semiconductor supply chain.\n• Exam Point: The Semicon India Programme is spearheaded by the Ministry of Electronics and Information Technology (MeitY) under the Atmanirbhar Bharat framework.\n• Additional Facts:\n➤ Union Minister Ashwini Vaishnaw launched Pillar 1 (Design) under the Second Phase of the Semicon India Programme (Semicon 2.0).\n➤ India set a strategic roadmap to position itself among the global top-five chipmaker nations within 10 years under Semicon 2.0.\n➤ The programme is spearheaded by the Ministry of Electronics and Information Technology (MeitY) under Atmanirbhar Bharat.\n• Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 18 Dec 2026 — केंद्रीय मंत्री अश्विनी वैष्णव ने घरेलू इलेक्ट्रॉनिक्स विनिर्माण को गति देने के लिए सेमीकंडक्टर इंडिया प्रोग्राम (सेमीकंडक्टर 2.0) के दूसरे चरण के तहत पिलर 1 (डिजाइन) का आधिकारिक शुभारंभ किया।\n• प्रमुख तथ्य व आँकड़े: सेमीकंडक्टर 2.0 के तहत, भारत ने अगले 10 वर्षों के भीतर खुद को वैश्विक शीर्ष-पांच चिपमेकर देशों में स्थापित करने का रणनीतिक रोडमैप तैयार किया है।\n• महत्व व प्रभाव: स्वदेशी चिप डिजाइन पर यह ध्यान आयात पर निर्भरता को कम करता है, स्थानीय बौद्धिक संपदा को बढ़ावा देता है और वैश्विक सेमीकंडक्टर आपूर्ति श्रृंखला में भारत को एक विश्वसनीय केंद्र बनाता है।\n• परीक्षा बिंदु: सेमीकंडक्टर इंडिया प्रोग्राम इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) द्वारा आत्मनिर्भर भारत ढांचे के तहत संचालित किया जाता है।\n• अतिरिक्त तथ्य:\n➤ केंद्रीय मंत्री अश्विनी वैष्णव ने सेमीकंडक्टर इंडिया प्रोग्राम (सेमीकंडक्टर 2.0) के दूसरे चरण के तहत पिलर 1 (डिजाइन) का शुभारंभ किया।\n➤ सेमीकंडक्टर 2.0 के तहत भारत ने अगले 10 वर्षों में वैश्विक शीर्ष-पांच चिपमेकर देशों में शामिल होने का रोडमैप तैयार किया है।\n➤ यह कार्यक्रम आत्मनिर्भर भारत के तहत इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) द्वारा संचालित है।\n• आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
+      "lang_hi": "सरकार ने सेमीकंडक्टर इंडिया प्रोग्राम 2.0 के तहत पिलर 1 (डिजाइन) का शुभारंभ किया",
+      "additional_facts": [
+        "Union Minister Ashwini Vaishnaw launched Pillar 1 (Design) under the Second Phase of the Semicon India Programme (Semicon 2.0).",
+        "India set a strategic roadmap to position itself among the global top-five chipmaker nations within 10 years under Semicon 2.0.",
+        "The programme is spearheaded by the Ministry of Electronics and Information Technology (MeitY) under Atmanirbhar Bharat."
+      ],
+      "additional_facts_hi": [
+        "केंद्रीय मंत्री अश्विनी वैष्णव ने सेमीकंडक्टर इंडिया प्रोग्राम (सेमीकंडक्टर 2.0) के दूसरे चरण के तहत पिलर 1 (डिजाइन) का शुभारंभ किया।",
+        "सेमीकंडक्टर 2.0 के तहत भारत ने अगले 10 वर्षों में वैश्विक शीर्ष-पांच चिपमेकर देशों में शामिल होने का रोडमैप तैयार किया है।",
+        "यह कार्यक्रम आत्मनिर्भर भारत के तहत इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) द्वारा संचालित है।"
+      ],
+      "official_source_url": "https://dbtindia.gov.in/",
+      "official_source_domain": "dbtindia.gov.in",
+      "official_source_urls": [
+        "https://dbtindia.gov.in/",
+        "https://www.meity.gov.in/",
+        "https://www.dst.gov.in/"
+      ],
+      "official_source_domains": [
+        "dbtindia.gov.in",
+        "meity.gov.in",
+        "dst.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "dbtindia.gov.in",
+          "label": "www.dbtindia.gov.in",
+          "url": "https://dbtindia.gov.in/"
+        },
+        {
+          "domain": "meity.gov.in",
+          "label": "www.meity.gov.in",
+          "url": "https://www.meity.gov.in/"
+        },
+        {
+          "domain": "dst.gov.in",
+          "label": "www.dst.gov.in",
+          "url": "https://www.dst.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Infrastructure & Transport",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "India and JICA Sign Rs 6,624 Crore Loan Pact for Delhi Metro Phase 5A",
+      "title_hi": "भारत और जिकाइ ने दिल्ली मेट्रो चरण 5ए के लिए 6,624 करोड़ रुपये के ऋण समझौते पर हस्ताक्षर किए",
+      "details": "• Event Date & Context: 18 Dec 2026 — The Government of India and the Japan International Cooperation Agency (JICA) signed the first loan agreement amounting to ₹6,624 crore for Delhi Metro Phase 5A.\n• Major Highlights & Figures: The substantial financial package of ₹6,624 crore will fund network expansion and infrastructure enhancements for the upcoming Phase 5A corridors.\n• Significance / Impact: The project will significantly ease urban mobility, reduce carbon emissions, and strengthen public transportation connectivity across the National Capital Region (NCR).\n• Exam Point: JICA ODA (Official Development Assistance) loans are long-term, low-interest financial instruments utilized extensively for India’s high-capacity urban transit systems.\n• Additional Facts:\n➤ The Government of India and JICA signed a loan agreement amounting to 6,624 crore rupees for Delhi Metro Phase 5A.\n➤ The financial package funds network expansion and infrastructure enhancements for Phase 5A corridors.\n➤ JICA ODA (Official Development Assistance) loans are long-term, low-interest financial instruments utilized for urban transit systems.\n• Official Website: https://www.greentribunal.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 18 Dec 2026 — भारत सरकार और जापान इंटरनेशनल कोऑपरेशन एजेंसी (JICA) ने दिल्ली मेट्रो चरण 5ए के लिए ₹6,624 करोड़ के पहले ऋण समझौते पर हस्ताक्षर किए।\n• प्रमुख तथ्य व आँकड़े: ₹6,624 करोड़ का यह पर्याप्त वित्तीय पैकेज आगामी चरण 5ए कॉरिडोर के लिए नेटवर्क विस्तार और बुनियादी ढांचे के उन्नयन को वित्तपोषित करेगा।\n• महत्व व प्रभाव: यह परियोजना शहरी गतिशीलता को आसान बनाएगी, कार्बन उत्सर्जन को कम करेगी और राष्ट्रीय राजधानी क्षेत्र (NCR) में सार्वजनिक परिवहन कनेक्टिविटी को मजबूत करेगी।\n• परीक्षा बिंदु: JICA ODA (आधिकारिक विकास सहायता) ऋण दीर्घकालिक, कम ब्याज वाले वित्तीय साधन हैं जिनका उपयोग भारत की उच्च-क्षमता वाली शहरी पारगमन प्रणालियों के लिए बड़े पैमाने पर किया जाता है।\n• अतिरिक्त तथ्य:\n➤ भारत सरकार और जापान इंटरनेशनल कोऑपरेशन एजेंसी (JICA) ने दिल्ली मेट्रो चरण 5ए के लिए 6,624 करोड़ रुपये के ऋण समझौते पर हस्ताक्षर किए।\n➤ यह वित्तीय पैकेज चरण 5ए कॉरिडोर के नेटवर्क विस्तार और बुनियादी ढांचे के उन्नयन को वित्तपोषित करेगा।\n➤ JICA ODA (आधिकारिक विकास सहायता) ऋण शहरी पारगमन प्रणालियों के लिए उपयोग किए जाने वाले दीर्घकालिक, कम ब्याज वाले वित्तीय साधन हैं।\n• आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "भारत और जिकाइ ने दिल्ली मेट्रो चरण 5ए के लिए 6,624 करोड़ रुपये के ऋण समझौते पर हस्ताक्षर किए",
+      "additional_facts": [
+        "The Government of India and JICA signed a loan agreement amounting to 6,624 crore rupees for Delhi Metro Phase 5A.",
+        "The financial package funds network expansion and infrastructure enhancements for Phase 5A corridors.",
+        "JICA ODA (Official Development Assistance) loans are long-term, low-interest financial instruments utilized for urban transit systems."
+      ],
+      "additional_facts_hi": [
+        "भारत सरकार और जापान इंटरनेशनल कोऑपरेशन एजेंसी (JICA) ने दिल्ली मेट्रो चरण 5ए के लिए 6,624 करोड़ रुपये के ऋण समझौते पर हस्ताक्षर किए।",
+        "यह वित्तीय पैकेज चरण 5ए कॉरिडोर के नेटवर्क विस्तार और बुनियादी ढांचे के उन्नयन को वित्तपोषित करेगा।",
+        "JICA ODA (आधिकारिक विकास सहायता) ऋण शहरी पारगमन प्रणालियों के लिए उपयोग किए जाने वाले दीर्घकालिक, कम ब्याज वाले वित्तीय साधन हैं।"
+      ],
+      "official_source_url": "https://www.greentribunal.gov.in/",
+      "official_source_domain": "greentribunal.gov.in",
+      "official_source_urls": [
+        "https://www.greentribunal.gov.in/",
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "greentribunal.gov.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "greentribunal.gov.in",
+          "label": "www.greentribunal.gov.in",
+          "url": "https://www.greentribunal.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Defense & Security",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Indian Navy and Mauritius Coast Guard Seize Rs 540 Crore Drugs at Sea",
+      "title_hi": "भारतीय नौसेना और मॉरीशस तटरक्षक बल ने समुद्र में 540 करोड़ रुपये के ड्रग्स पकड़े",
+      "details": "• Event Date & Context: 18 Dec 2026 — In a high-seas joint operation, the Indian Navy and the Mauritius Coast Guard successfully intercepted a dhow and seized contraband worth ₹540 crore.\n• Major Highlights & Figures: The operation led to the seizure of 360 kg of crystal methamphetamine and the apprehension of nine crew members belonging to Pakistan and Iran, marking Mauritius's largest maritime drug haul.\n• Significance / Impact: This successful interdiction underscores the robust maritime security cooperation under SAGAR (Security and Growth for All in the Region) vision in the Indian Ocean.\n• Exam Point: The Indian Navy's P-8I long-range maritime reconnaissance aircraft played a pivotal tracking role, operating under international maritime law conventions (UNCLOS).\n• Additional Facts:\n➤ The Indian Navy and Mauritius Coast Guard intercepted a dhow and seized contraband worth 540 crore rupees.\n➤ The operation led to the seizure of 360 kg of crystal methamphetamine and apprehension of nine crew members from Pakistan and Iran.\n➤ The Indian Navy's P-8I long-range maritime reconnaissance aircraft operated under UNCLOS conventions.\n• Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 18 Dec 2026 — एक उच्च समुद्र संयुक्त अभियान में, भारतीय नौसेना और मॉरीशस तटरक्षक बल ने सफलतापूर्वक एक नौका को रोका और ₹540 करोड़ की अवैध सामग्री जब्त की।\n• प्रमुख तथ्य व आँकड़े: इस अभियान के तहत 360 किलोग्राम क्रिस्टल मेथामफेटामाइन जब्त किया गया और पाकिस्तान तथा ईरान के नौ चालक दल के सदस्यों को पकड़ा गया, जो मॉरीशस का अब तक का सबसे बड़ा समुद्री ड्रग्स जखीरा है।\n• महत्व व प्रभाव: यह सफल अवरोधन हिंद महासागर में 'सागर' (क्षेत्र में सभी के लिए सुरक्षा और विकास) दृष्टिकोण के तहत मजबूत समुद्री सुरक्षा सहयोग को रेखांकित करता है।\n• परीक्षा बिंदु: भारतीय नौसेना के P-8I लंबी दूरी के समुद्री टोही विमान ने संयुक्त राष्ट्र समुद्री कानून सम्मेलन (UNCLOS) के तहत काम करते हुए एक महत्वपूर्ण ट्रैकिंग भूमिका निभाई।\n• अतिरिक्त तथ्य:\n➤ भारतीय नौसेना और मॉरीशस तटरक्षक बल ने एक नौका को रोककर 540 करोड़ रुपये की अवैध सामग्री जब्त की।\n➤ इस अभियान में 360 किलोग्राम क्रिस्टल मेथामफेटामाइन जब्त किया गया और पाकिस्तान तथा ईरान के नौ चालक दल के सदस्य पकड़े गए।\n➤ भारतीय नौसेना के P-8I लंबी दूरी के समुद्री टोही विमान ने संयुक्त राष्ट्र समुद्री कानून सम्मेलन (UNCLOS) के तहत भूमिका निभाई।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "भारतीय नौसेना और मॉरीशस तटरक्षक बल ने समुद्र में 540 करोड़ रुपये के ड्रग्स पकड़े",
+      "additional_facts": [
+        "The Indian Navy and Mauritius Coast Guard intercepted a dhow and seized contraband worth 540 crore rupees.",
+        "The operation led to the seizure of 360 kg of crystal methamphetamine and apprehension of nine crew members from Pakistan and Iran.",
+        "The Indian Navy's P-8I long-range maritime reconnaissance aircraft operated under UNCLOS conventions."
+      ],
+      "additional_facts_hi": [
+        "भारतीय नौसेना और मॉरीशस तटरक्षक बल ने एक नौका को रोककर 540 करोड़ रुपये की अवैध सामग्री जब्त की।",
+        "इस अभियान में 360 किलोग्राम क्रिस्टल मेथामफेटामाइन जब्त किया गया और पाकिस्तान तथा ईरान के नौ चालक दल के सदस्य पकड़े गए।",
+        "भारतीय नौसेना के P-8I लंबी दूरी के समुद्री टोही विमान ने संयुक्त राष्ट्र समुद्री कानून सम्मेलन (UNCLOS) के तहत भूमिका निभाई।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.drdo.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "drdo.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "RBI MPC Minutes Reveal 5-1 Majority Vote for 50-Bps Rate Hike",
+      "title_hi": "आरबीआई एमपीसी की बैठकों के मिनट्स में 50 आधार अंकों की दर वृद्धि के लिए 5-1 बहुमत से मतदान का खुलासा",
+      "details": "• Event Date & Context: 18 Dec 2026 — The Reserve Bank of India (RBI) released the Monetary Policy Committee (MPC) minutes, detailing a 5-1 majority vote favoring a 50-basis-point (bps) repo rate hike.\n• Major Highlights & Figures: Governor Sanjay Malhotra and panel members highlighted persistent inflation risks hovering near 6% across upcoming quarters, driving the decision to aggressively tighten liquidity.\n• Significance / Impact: The decisive tightening stance aims to anchor inflation expectations, maintain macroeconomic stability, and counter broadening domestic price pressures.\n• Exam Point: Under Section 45ZB of the Reserve Bank of India Act, 1934, the six-member MPC is statutorily mandated to maintain retail inflation targets within the 4% (+/- 2%) band.\n• Additional Facts:\n➤ The RBI Monetary Policy Committee (MPC) minutes detailed a 5-1 majority vote for a 50-basis-point repo rate hike.\n➤ Governor Sanjay Malhotra and panel members cited persistent inflation risks hovering near 6%.\n➤ Under Section 45ZB of the Reserve Bank of India Act, 1934, the six-member MPC maintains inflation targets within the 4% (+/- 2%) band.\n• Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 18 Dec 2026 — भारतीय रिजर्व बैंक (RBI) ने मौद्रिक नीति समिति (MPC) की बैठक के मिनट्स जारी किए, जिसमें रेपो रेट में 50 आधार अंकों (bps) की वृद्धि के पक्ष में 5-1 के बहुमत से मतदान का विवरण दिया गया है।\n• प्रमुख तथ्य व आँकड़े: गवर्नर संजय Malhotra और पैनल के सदस्यों ने आगामी तिमाहियों में 6% के आसपास बने रहने वाले लगातार मुद्रास्फीति जोखिमों पर प्रकाश डाला, जिसके कारण आक्रामक रूप से तरलता को कड़ा करने का निर्णय लिया गया।\n• महत्व व प्रभाव: इस निर्णायक मौद्रिक सख्ती का उद्देश्य मुद्रास्फीति की उम्मीदों को स्थिर करना, व्यापक आर्थिक स्थिरता बनाए रखना और घरेलू मूल्य दबावों का मुकाबला करना है।\n• परीक्षा बिंदु: भारतीय रिजर्व बैंक अधिनियम, 1934 की धारा 45ZB के तहत, छह सदस्यीय MPC वैधानिक रूप से खुदरा मुद्रास्फीति के लक्ष्यों को 4% (+/- 2%) के दायरे में बनाए रखने के लिए बाध्य है।\n• अतिरिक्त तथ्य:\n➤ आरबीआई मौद्रिक नीति समिति (MPC) की बैठकों के मिनट्स में रेपो रेट में 50 आधार अंकों की वृद्धि के लिए 5-1 बहुमत से मतदान का खुलासा हुआ।\n➤ गवर्नर संजय मल्होत्रा और पैनल के सदस्यों ने 6% के आसपास बने रहने वाले मुद्रास्फीति जोखिमों का हवाला दिया।\n➤ भारतीय रिजर्व बैंक अधिनियम, 1934 की धारा 45ZB के तहत, छह सदस्यीय MPC मुद्रास्फीति लक्ष्यों को 4% (+/- 2%) के दायरे में रखती है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
+      "lang_hi": "आरबीआई एमपीसी की बैठकों के मिनट्स में 50 आधार अंकों की दर वृद्धि के लिए 5-1 बहुमत से मतदान का खुलासा",
+      "additional_facts": [
+        "The RBI Monetary Policy Committee (MPC) minutes detailed a 5-1 majority vote for a 50-basis-point repo rate hike.",
+        "Governor Sanjay Malhotra and panel members cited persistent inflation risks hovering near 6%.",
+        "Under Section 45ZB of the Reserve Bank of India Act, 1934, the six-member MPC maintains inflation targets within the 4% (+/- 2%) band."
+      ],
+      "additional_facts_hi": [
+        "आरबीआई मौद्रिक नीति समिति (MPC) की बैठकों के मिनट्स में रेपो रेट में 50 आधार अंकों की वृद्धि के लिए 5-1 बहुमत से मतदान का खुलासा हुआ।",
+        "गवर्नर संजय मल्होत्रा और पैनल के सदस्यों ने 6% के आसपास बने रहने वाले मुद्रास्फीति जोखिमों का हवाला दिया।",
+        "भारतीय रिजर्व बैंक अधिनियम, 1934 की धारा 45ZB के तहत, छह सदस्यीय MPC मुद्रास्फीति लक्ष्यों को 4% (+/- 2%) के दायरे में रखती है।"
+      ],
+      "official_source_url": "https://www.education.gov.in/",
+      "official_source_domain": "education.gov.in",
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://www.rbi.org.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "education.gov.in",
+        "rbi.org.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "LiveMint",
+        "The Hindu"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "India Scripts History with Maiden Bronze Medal at World Squash Team Championships",
+      "title_hi": "भारत ने विश्व स्क्वैश टीम चैंपियनशिप में पहला कांस्य पदक जीतकर रचा इतिहास",
+      "details": "• Event Date & Context: 18 Dec 2026 — India achieved a historic milestone by securing its maiden bronze medal at the World Squash Team Championships held in Cairo, Egypt.\n• Major Highlights & Figures: Despite a valiant 1-2 semi-final loss to higher-ranked France, Velavan Senthilkumar secured a stellar win (8-11, 11-9, 11-6, 11-4) over Baptiste Masotti to propel India onto the podium.\n• Significance / Impact: This podium finish marks a watershed moment for Indian squash, elevating the nation's global stature as the sport prepares for major multi-discipline events.\n• Exam Point: The World Squash Team Championships are governed by the World Squash Federation (WSF), with India emerging as a powerhouse in Asian and international squash circuits.",
+      "details_hi": "• घटना तिथि व संदर्भ: 18 Dec 2026 — भारत ने काहिरा, मिस्र में आयोजित विश्व स्क्वैश टीम चैंपियनशिप में अपना पहला कांस्य पदक हासिल करके एक ऐतिहासिक मील का पत्थर छुआ।\n• प्रमुख तथ्य व आँकड़े: उच्च रैंकिंग वाले फ्रांस से सेमीफाइनल में 1-2 से हारने के बावजूद, वेलवन सेंथिलकुमार ने बैप्टिस्ट मासोटी पर शानदार जीत (8-11, 11-9, 11-6, 11-4) दर्ज कर भारत को पोडियम तक पहुँचाया।\n• महत्व व प्रभाव: यह पोडियम फिनिश भारतीय स्क्वैश के लिए एक महत्वपूर्ण मोड़ है, जो बहु-विषयक प्रतियोगिताओं से पहले वैश्विक स्तर पर देश की स्थिति को मजबूत करता है।\n• परीक्षा बिंदु: विश्व स्क्वैश टीम चैंपियनशिप विश्व स्क्वैश महासंघ (WSF) द्वारा नियंत्रित की जाती है, जिसमें भारत एशियाई और अंतरराष्ट्रीय स्क्वैश सर्किट में एक उभरती हुई ताकत है।",
+      "lang_hi": "भारत ने विश्व स्क्वैश टीम चैंपियनशिप में पहला कांस्य पदक जीतकर रचा इतिहास",
+      "additional_facts": [
+        "India secured its maiden bronze medal at the World Squash Team Championships held in Cairo, Egypt.",
+        "Velavan Senthilkumar secured a win of 8-11, 11-9, 11-6, 11-4 over Baptiste Masotti after a 1-2 semi-final loss to France.",
+        "The World Squash Team Championships are governed by the World Squash Federation (WSF)."
+      ],
+      "additional_facts_hi": [
+        "भारत ने काहिरा, मिस्र में आयोजित विश्व स्क्वैश टीम चैंपियनशिप में अपना पहला कांस्य पदक हासिल किया।",
+        "फ्रांस से सेमीफाइनल में हारने के बाद वेलवन सेंथिलकुमार ने बैप्टिस्ट मासोटी को 8-11, 11-9, 11-6, 11-4 से हराया।",
+        "विश्व स्क्वैश टीम चैंपियनशिप विश्व स्क्वैश महासंघ (WSF) द्वारा नियंत्रित की जाती है।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "18 Dec 2026",
@@ -985,66 +1516,6 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
-    },
-    {
-      "date": "18 Dec 2026",
-      "region": "India",
-      "category": "Disaster Management & Safety",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Rescue Operations Resume at Chinakuri Mine Following Ventilation Repairs",
-      "title_hi": "वेंटिलेशन मरम्मत के बाद चिनकुरी खदान में बचाव अभियान पुनः शुरू",
-      "details": "• Event Date & Context: 18 Dec 2026 — Rescue operations resumed after a 12-hour halt due to ventilation fan repair at the disaster-hit Chinakuri coal mine.\n• Major Highlights & Figures: Search teams located six additional bodies, bringing the total death toll from the mine explosion to 42.\n• Significance / Impact: Highlights the persistent occupational safety and hazard risks prevalent in underground mining sectors requiring stringent regulatory oversight.\n• Exam Point: Directorate General of Mines Safety (DGMS) guidelines and Mines Act, 1952 statutory safety provisions.\n• Additional Facts:\n➤ Search teams located six additional bodies, bringing the total death toll from the mine explosion to 42.\n➤ Rescue operations faced a 12-hour halt due to ventilation fan repairs at the disaster-hit Chinakuri coal mine.\n➤ The incident is governed by the statutory safety provisions of the Mines Act, 1952 and Directorate General of Mines Safety (DGMS) guidelines.\n• Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 18 Dec 2026 — आपदा प्रभावित चिनकुरी कोयला खदान में वेंटिलेशन फैन की मरम्मत के कारण 12 घंटे की रोक के बाद बचाव अभियान फिर से शुरू हुआ।\n• प्रमुख तथ्य व आँकड़े: खोज दलों ने छह और शवों का पता लगाया, जिससे खदान विस्फोट से मरने वालों की कुल संख्या बढ़कर 42 हो गई।\n• महत्व व प्रभाव: भूमिगत खनन क्षेत्रों में प्रचलित निरंतर व्यावसायिक सुरक्षा और जोखिमों को उजागर करता है जिसके लिए कड़े विनियामक निरीक्षण की आवश्यकता होती है।\n• परीक्षा बिंदु: खान सुरक्षा महानिदेशालय (DGMS) दिशानिर्देश और खान अधिनियम, 1952 के अंतर्गत वैधानिक सुरक्षा प्रावधान।\n• अतिरिक्त तथ्य:\n➤ खोज दलों ने छह और शवों का पता लगाया, जिससे खदान विस्फोट से मरने वालों की कुल संख्या बढ़कर 42 हो गई।\n➤ आपदा प्रभावित चिनकुरी कोयला खदान में वेंटिलेशन फैन की मरम्मत के कारण बचाव अभियान को 12 घंटे की रोक का सामना करना पड़ा।\n➤ यह घटना खान अधिनियम, 1952 के वैधानिक सुरक्षा प्रावधानों और खान सुरक्षा महानिदेशालय (DGMS) के दिशानिर्देशों द्वारा शासित है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
-      "lang_hi": "वेंटिलेशन मरम्मत के बाद चिनकुरी खदान में बचाव अभियान पुनः शुरू",
-      "additional_facts": [
-        "Search teams located six additional bodies, bringing the total death toll from the mine explosion to 42.",
-        "Rescue operations faced a 12-hour halt due to ventilation fan repairs at the disaster-hit Chinakuri coal mine.",
-        "The incident is governed by the statutory safety provisions of the Mines Act, 1952 and Directorate General of Mines Safety (DGMS) guidelines."
-      ],
-      "additional_facts_hi": [
-        "खोज दलों ने छह और शवों का पता लगाया, जिससे खदान विस्फोट से मरने वालों की कुल संख्या बढ़कर 42 हो गई।",
-        "आपदा प्रभावित चिनकुरी कोयला खदान में वेंटिलेशन फैन की मरम्मत के कारण बचाव अभियान को 12 घंटे की रोक का सामना करना पड़ा।",
-        "यह घटना खान अधिनियम, 1952 के वैधानिक सुरक्षा प्रावधानों और खान सुरक्षा महानिदेशालय (DGMS) के दिशानिर्देशों द्वारा शासित है।"
-      ],
-      "official_source_url": "https://www.mod.gov.in/",
-      "official_source_domain": "mod.gov.in",
-      "official_source_urls": [
-        "https://www.mod.gov.in/",
-        "https://www.drdo.gov.in/",
-        "https://indiacode.gov.in"
-      ],
-      "official_source_domains": [
-        "mod.gov.in",
-        "drdo.gov.in",
-        "indiacode.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "mod.gov.in",
-          "label": "www.mod.gov.in",
-          "url": "https://www.mod.gov.in/"
-        },
-        {
-          "domain": "drdo.gov.in",
-          "label": "www.drdo.gov.in",
-          "url": "https://www.drdo.gov.in/"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
         "The Hindu"
       ],
@@ -1405,8 +1876,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -1643,8 +2116,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.education.gov.in/, https://www.drdo.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/, https://www.drdo.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -1701,8 +2176,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -1819,8 +2296,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -1933,8 +2412,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -1991,8 +2472,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://main.sci.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://main.sci.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -2169,8 +2652,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -2227,8 +2712,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -2285,8 +2772,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -2414,6 +2903,120 @@
         "खतरनाक भूमिगत परिस्थितियों में बचाव कार्यों में सहायता के लिए राष्ट्रीय आपदा मोचन बल (NDRF) और स्थानीय प्रशासन की विशेष इकाइयों को तैनात किया गया था।"
       ],
       "merged_updated": true
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Economy & Technology",
+      "source_badge": "LONG_FORM",
+      "is_long_form": true,
+      "title": "Semicon India Programme 2.0: Launch of Design Pillar",
+      "title_hi": "सेमीकॉन इंडिया कार्यक्रम 2.0: डिज़ाइन पिलर का शुभारंभ",
+      "details": "• Event Date & Context: 18 Dec 2026 — Key Event: Union Minister Shri Ashwini Vaishnaw officially launched 'Pillar 1 (Design)' under the second phase of the Semicon India Programme (Semicon 2.0).\n• Strategic Objective: The initiative aims to position India as a global top-five chipmaker within the next 10 years by fostering a robust domestic semiconductor ecosystem.\n• Semicon 2.0 Focus: The second phase expands beyond basic manufacturing to prioritize chip design, R&D, and indigenous intellectual property (IP) creation.\n• Policy Linkage: This follows the success of the initial Semicon India Programme, which attracted global investments and established foundational infrastructure for semiconductor fabrication and assembly (ATMP).\n• Economic Impact: By focusing on the 'Design' pillar, India intends to move up the semiconductor value chain, reducing reliance on imported designs and creating high-value jobs for engineers and researchers.\n• Additional Points: The government is actively incentivizing private sector participation through fiscal support and infrastructure development to ensure India becomes a critical node in the global semiconductor supply chain.\n• Exam Perspective: Focus on the shift from 'Assembly' to 'Design' in India's semiconductor strategy, the role of the Ministry of Electronics and Information Technology (MeitY), and the long-term goal of achieving 'Atmanirbhar' in critical electronic components.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://dbtindia.gov.in/, https://www.dst.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 18 Dec 2026 — प्रमुख घटना: केंद्रीय मंत्री श्री अश्विनी वैष्णव ने सेमीकॉन इंडिया कार्यक्रम (सेमीकॉन 2.0) के दूसरे चरण के तहत 'पिलर 1 (डिज़ाइन)' का आधिकारिक शुभारंभ किया।\n• रणनीतिक उद्देश्य: इस पहल का लक्ष्य अगले 10 वर्षों के भीतर भारत को वैश्विक स्तर पर शीर्ष पांच चिप निर्माताओं में शामिल करना है, जिसके लिए एक मजबूत घरेलू सेमीकंडक्टर पारिस्थितिकी तंत्र को बढ़ावा दिया जा रहा है।\n• सेमीकॉन 2.0 का फोकस: दूसरा चरण बुनियादी विनिर्माण से आगे बढ़कर चिप डिज़ाइन, अनुसंधान एवं विकास (R&D) और स्वदेशी बौद्धिक संपदा (IP) निर्माण को प्राथमिकता देता है।\n• नीतिगत संबंध: यह सेमीकॉन इंडिया कार्यक्रम के पहले चरण की सफलता के बाद आया है, जिसने वैश्विक निवेश को आकर्षित किया और सेमीकंडक्टर निर्माण तथा असेंबली (ATMP) के लिए बुनियादी ढांचा स्थापित किया।\n• आर्थिक प्रभाव: 'डिज़ाइन' पिलर पर ध्यान केंद्रित करके, भारत सेमीकंडक्टर मूल्य श्रृंखला में ऊपर उठने, आयातित डिज़ाइनों पर निर्भरता कम करने और इंजीनियरों व शोधकर्ताओं के लिए उच्च-मूल्य वाली नौकरियां पैदा करने का इरादा रखता है।\n• अतिरिक्त बिंदु: सरकार राजकोषीय सहायता और बुनियादी ढांचे के विकास के माध्यम से निजी क्षेत्र की भागीदारी को सक्रिय रूप से प्रोत्साहित कर रही है ताकि यह सुनिश्चित हो सके कि भारत वैश्विक सेमीकंडक्टर आपूर्ति श्रृंखला में एक महत्वपूर्ण केंद्र बन सके।\n• परीक्षा दृष्टिकोण: भारत की सेमीकंडक्टर रणनीति में 'असेंबली' से 'डिज़ाइन' की ओर बदलाव, इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) की भूमिका, और महत्वपूर्ण इलेक्ट्रॉनिक घटकों में 'आत्मनिर्भर' बनने के दीर्घकालिक लक्ष्य पर ध्यान दें।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://dbtindia.gov.in/, https://www.dst.gov.in/",
+      "lang_hi": "सेमीकॉन इंडिया कार्यक्रम 2.0: डिज़ाइन पिलर का शुभारंभ",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.meity.gov.in/",
+        "https://dbtindia.gov.in/",
+        "https://www.dst.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "meity.gov.in",
+        "dbtindia.gov.in",
+        "dst.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "meity.gov.in",
+          "label": "www.meity.gov.in",
+          "url": "https://www.meity.gov.in/"
+        },
+        {
+          "domain": "dbtindia.gov.in",
+          "label": "www.dbtindia.gov.in",
+          "url": "https://dbtindia.gov.in/"
+        },
+        {
+          "domain": "dst.gov.in",
+          "label": "www.dst.gov.in",
+          "url": "https://www.dst.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://dbtindia.gov.in/, https://www.dst.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://dbtindia.gov.in/, https://www.dst.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Defense & Security",
+      "source_badge": "LONG_FORM",
+      "is_long_form": true,
+      "title": "Ministry of Defence Contracts for GSAT-7C and Varunastra Torpedoes",
+      "title_hi": "रक्षा मंत्रालय द्वारा GSAT-7C और वरुणास्त्र टॉरपीडो के लिए अनुबंध",
+      "details": "• Event Date & Context: 18 Dec 2026 — Key Event: The Ministry of Defence (MoD) signed contracts worth ₹4,106 crore to enhance India's maritime and communication capabilities.\n• Key Components: The deal includes the procurement of the GSAT-7C communication satellite and the induction of Varunastra Heavy Weight Torpedoes.\n• GSAT-7C Significance: This dedicated military communication satellite is designed to provide secure, real-time connectivity for the Indian Air Force and Navy, enhancing network-centric warfare capabilities.\n• Varunastra Torpedoes: These are indigenous, ship-launched, electrically-propelled, anti-submarine torpedoes. They feature advanced guidance systems and are capable of tracking and destroying enemy submarines in deep and shallow waters.\n• Strategic Context: The procurement aligns with the 'Atmanirbhar Bharat' initiative, reducing dependency on foreign defense imports and boosting the indigenous defense manufacturing sector (DRDO-led technology).\n• Additional Points: The integration of these assets will significantly bolster India's surveillance and strike capabilities in the Indian Ocean Region (IOR).\n• Exam Perspective: Note the strategic importance of indigenous defense technology, the role of DRDO in developing underwater weapons, and the impact of space-based assets on national security.\n• Official Website: https://www.mod.gov.in/, https://www.isro.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 18 Dec 2026 — प्रमुख घटना: रक्षा मंत्रालय (MoD) ने भारत की समुद्री और संचार क्षमताओं को बढ़ाने के लिए ₹4,106 करोड़ के अनुबंधों पर हस्ताक्षर किए।\n• प्रमुख घटक: इस सौदे में GSAT-7C संचार उपग्रह की खरीद और वरुणास्त्र हैवी वेट टॉरपीडो का समावेश शामिल है।\n• GSAT-7C का महत्व: यह समर्पित सैन्य संचार उपग्रह भारतीय वायु सेना और नौसेना के लिए सुरक्षित, वास्तविक समय की कनेक्टिविटी प्रदान करने के लिए डिज़ाइन किया गया है, जो नेटवर्क-केंद्रित युद्ध क्षमताओं को बढ़ाता है।\n• वरुणास्त्र टॉरपीडो: ये स्वदेशी, जहाज से लॉन्च किए जाने वाले, विद्युत-चालित, पनडुब्बी-रोधी टॉरपीडो हैं। इनमें उन्नत मार्गदर्शन प्रणाली है और ये गहरे व उथले पानी में दुश्मन की पनडुब्बियों को ट्रैक करने और नष्ट करने में सक्षम हैं।\n• रणनीतिक संदर्भ: यह खरीद 'आत्मनिर्भर भारत' पहल के अनुरूप है, जो विदेशी रक्षा आयात पर निर्भरता को कम करती है और स्वदेशी रक्षा विनिर्माण क्षेत्र (DRDO-नेतृत्व वाली तकनीक) को बढ़ावा देती है।\n• अतिरिक्त बिंदु: इन संपत्तियों का एकीकरण हिंद महासागर क्षेत्र (IOR) में भारत की निगरानी और स्ट्राइक क्षमताओं को काफी मजबूत करेगा।\n• परीक्षा दृष्टिकोण: स्वदेशी रक्षा तकनीक के रणनीतिक महत्व, पानी के नीचे के हथियारों को विकसित करने में DRDO की भूमिका, और राष्ट्रीय सुरक्षा पर अंतरिक्ष-आधारित संपत्तियों के प्रभाव को नोट करें।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.isro.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "रक्षा मंत्रालय द्वारा GSAT-7C और वरुणास्त्र टॉरपीडो के लिए अनुबंध",
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.isro.gov.in/",
+        "https://www.drdo.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "isro.gov.in",
+        "drdo.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "isro.gov.in",
+          "label": "www.isro.gov.in",
+          "url": "https://www.isro.gov.in/"
+        },
+        {
+          "domain": "drdo.gov.in",
+          "label": "www.drdo.gov.in",
+          "url": "https://www.drdo.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.isro.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.isro.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "18 Dec 2026",
@@ -2692,8 +3295,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.dst.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.dst.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -2804,8 +3409,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -2916,12 +3523,74 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     }
   ],
   "pib_items": [
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Technology & Electronics",
+      "source_badge": "PIB",
+      "is_pib": true,
+      "title": "Launch of Pillar 1 (Design) under Semicon India Programme 2.0",
+      "title_hi": "सेमीकॉन इंडिया कार्यक्रम 2.0 के तहत पिलर 1 (डिजाइन) का शुभारंभ",
+      "details": "• Event Date & Context: 18 Dec 2026 — Key Event / Context: Union Minister Shri Ashwini Vaishnaw officially launched Pillar 1 (Design) under the second phase of the Semicon India Programme (Semicon 2.0) to bolster domestic chip design capabilities.\n• Major Highlights & Figures: The initiative focuses on incentivizing local design houses and startups to create Intellectual Property (IP) cores and System-on-Chips (SoCs) to reduce import dependency.\n• Significance / Impact: This move aims to position India as a global hub for semiconductor design, fostering innovation and creating a robust ecosystem for high-end electronics manufacturing.\n• Exam Point: Semicon India Programme 2.0 is a strategic government push to achieve self-reliance in the semiconductor value chain, specifically targeting the design-led manufacturing segment.\n• Additional Facts:\n➤ Union Minister Shri Ashwini Vaishnaw officially launched Pillar 1 (Design) under Semicon India Programme 2.0.\n➤ The initiative incentivizes local design houses and startups to create Intellectual Property (IP) cores and System-on-Chips (SoCs).\n➤ The programme aims to position India as a global hub for semiconductor design and reduce import dependency.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 18 Dec 2026 — मुख्य बिंदु / संदर्भ: केंद्रीय मंत्री श्री अश्विनी वैष्णव ने घरेलू चिप डिजाइन क्षमताओं को मजबूत करने के लिए सेमीकॉन इंडिया कार्यक्रम (सेमीकॉन 2.0) के दूसरे चरण के तहत पिलर 1 (डिजाइन) का शुभारंभ किया।\n• प्रमुख तथ्य व आँकड़े: यह पहल स्थानीय डिजाइन हाउसों और स्टार्टअप्स को आईपी कोर और सिस्टम-ऑन-चिप (SoC) बनाने के लिए प्रोत्साहित करने पर केंद्रित है ताकि आयात पर निर्भरता कम हो सके।\n• महत्व व प्रभाव: इसका उद्देश्य भारत को सेमीकंडक्टर डिजाइन के लिए एक वैश्विक केंद्र के रूप में स्थापित करना और उच्च-स्तरीय इलेक्ट्रॉनिक्स विनिर्माण के लिए एक मजबूत पारिस्थितिकी तंत्र को बढ़ावा देना है।\n• परीक्षा बिंदु: सेमीकॉन इंडिया कार्यक्रम 2.0 सेमीकंडक्टर मूल्य श्रृंखला में आत्मनिर्भरता प्राप्त करने के लिए सरकार का एक रणनीतिक प्रयास है, जो विशेष रूप से डिजाइन-आधारित विनिर्माण खंड को लक्षित करता है।\n• अतिरिक्त तथ्य:\n➤ केंद्रीय मंत्री श्री अश्विनी वैष्णव ने सेमीकॉन इंडिया कार्यक्रम 2.0 के तहत पिलर 1 (डिजाइन) का शुभारंभ किया।\n➤ यह पहल स्थानीय डिजाइन हाउसों और स्टार्टअप्स को आईपी कोर और सिस्टम-ऑन-चिप (SoC) बनाने के लिए प्रोत्साहित करती है।\n➤ इस कार्यक्रम का उद्देश्य भारत को सेमीकंडक्टर डिजाइन का वैश्विक केंद्र बनाना और आयात पर निर्भरता कम करना है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
+      "lang_hi": "सेमीकॉन इंडिया कार्यक्रम 2.0 के तहत पिलर 1 (डिजाइन) का शुभारंभ",
+      "additional_facts": [
+        "Union Minister Shri Ashwini Vaishnaw officially launched Pillar 1 (Design) under Semicon India Programme 2.0.",
+        "The initiative incentivizes local design houses and startups to create Intellectual Property (IP) cores and System-on-Chips (SoCs).",
+        "The programme aims to position India as a global hub for semiconductor design and reduce import dependency."
+      ],
+      "additional_facts_hi": [
+        "केंद्रीय मंत्री श्री अश्विनी वैष्णव ने सेमीकॉन इंडिया कार्यक्रम 2.0 के तहत पिलर 1 (डिजाइन) का शुभारंभ किया।",
+        "यह पहल स्थानीय डिजाइन हाउसों और स्टार्टअप्स को आईपी कोर और सिस्टम-ऑन-चिप (SoC) बनाने के लिए प्रोत्साहित करती है।",
+        "इस कार्यक्रम का उद्देश्य भारत को सेमीकंडक्टर डिजाइन का वैश्विक केंद्र बनाना और आयात पर निर्भरता कम करना है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://dbtindia.gov.in/",
+        "https://www.meity.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "dbtindia.gov.in",
+        "meity.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "dbtindia.gov.in",
+          "label": "www.dbtindia.gov.in",
+          "url": "https://dbtindia.gov.in/"
+        },
+        {
+          "domain": "meity.gov.in",
+          "label": "www.meity.gov.in",
+          "url": "https://www.meity.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
     {
       "date": "18 Dec 2026",
       "region": "India",
@@ -2976,8 +3645,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.drdo.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.drdo.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -3093,10 +3764,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "18 Dec 2026",
@@ -3150,8 +3822,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -3206,8 +3880,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -3262,8 +3938,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -3318,8 +3996,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -3436,8 +4116,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.indiabudget.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -3494,10 +4176,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3614,8 +4294,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     }
   ]
