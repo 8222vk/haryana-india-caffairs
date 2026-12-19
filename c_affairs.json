@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-19T12:00:44.525180+05:30",
-  "last_updated_ist": "19 Dec 2026, 12:00 PM IST",
+  "last_successful_run_ist": "2026-12-19T16:26:41.950253+05:30",
+  "last_updated_ist": "19 Dec 2026, 04:26 PM IST",
   "incremental_lookback_hours": 6,
   "window": "12 Dec 2026 to 19 Dec 2026",
   "short_notes_window": "12 Dec 2026 to 19 Dec 2026",
@@ -11,15 +11,15 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (12 Dec 2026 to 19 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 61,
-  "total_count": 43,
-  "long_form_count": 20,
-  "pib_count": 14,
+  "short_notes_count": 65,
+  "total_count": 45,
+  "long_form_count": 21,
+  "pib_count": 15,
   "short_notes_official_links": [
     {
-      "domain": "commerce.gov.in",
-      "label": "www.commerce.gov.in",
-      "url": "https://www.commerce.gov.in/"
+      "domain": "indiacode.gov.in",
+      "label": "www.indiacode.gov.in",
+      "url": "https://indiacode.gov.in"
     },
     {
       "domain": "pib.gov.in",
@@ -27,34 +27,9 @@
       "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
     },
     {
-      "domain": "sci.gov.in",
-      "label": "www.sci.gov.in",
-      "url": "https://www.sci.gov.in/"
-    },
-    {
-      "domain": "indiacode.gov.in",
-      "label": "www.indiacode.gov.in",
-      "url": "https://indiacode.gov.in"
-    },
-    {
-      "domain": "education.gov.in",
-      "label": "www.education.gov.in",
-      "url": "https://www.education.gov.in/"
-    },
-    {
-      "domain": "rbi.org.in",
-      "label": "www.rbi.org.in",
-      "url": "https://www.rbi.org.in/"
-    },
-    {
       "domain": "haryana.gov.in",
       "label": "www.haryana.gov.in",
       "url": "https://www.haryana.gov.in"
-    },
-    {
-      "domain": "moef.gov.in",
-      "label": "www.moef.gov.in",
-      "url": "https://moef.gov.in/"
     },
     {
       "domain": "meity.gov.in",
@@ -67,34 +42,9 @@
       "url": "https://www.dst.gov.in/"
     },
     {
-      "domain": "mohfw.gov.in",
-      "label": "www.mohfw.gov.in",
-      "url": "https://www.mohfw.gov.in/"
-    },
-    {
-      "domain": "icmr.gov.in",
-      "label": "www.icmr.gov.in",
-      "url": "https://www.icmr.gov.in/"
-    },
-    {
-      "domain": "india.gov.in",
-      "label": "www.india.gov.in",
-      "url": "https://www.india.gov.in/"
-    },
-    {
-      "domain": "csharyana.gov.in",
-      "label": "www.csharyana.gov.in",
-      "url": "https://csharyana.gov.in/"
-    },
-    {
-      "domain": "haryanaassembly.gov.in",
-      "label": "www.haryanaassembly.gov.in",
-      "url": "https://haryanaassembly.gov.in/"
-    },
-    {
-      "domain": "mod.gov.in",
-      "label": "www.mod.gov.in",
-      "url": "https://www.mod.gov.in/"
+      "domain": "rbi.org.in",
+      "label": "www.rbi.org.in",
+      "url": "https://www.rbi.org.in/"
     },
     {
       "domain": "yas.gov.in",
@@ -105,31 +55,318 @@
       "domain": "kheloindia.gov.in",
       "label": "www.kheloindia.gov.in",
       "url": "https://www.kheloindia.gov.in/"
+    },
+    {
+      "domain": "india.gov.in",
+      "label": "www.india.gov.in",
+      "url": "https://www.india.gov.in/"
+    },
+    {
+      "domain": "mospi.gov.in",
+      "label": "www.mospi.gov.in",
+      "url": "https://www.mospi.gov.in/"
+    },
+    {
+      "domain": "mod.gov.in",
+      "label": "www.mod.gov.in",
+      "url": "https://www.mod.gov.in/"
+    },
+    {
+      "domain": "commerce.gov.in",
+      "label": "www.commerce.gov.in",
+      "url": "https://www.commerce.gov.in/"
+    },
+    {
+      "domain": "sci.gov.in",
+      "label": "www.sci.gov.in",
+      "url": "https://www.sci.gov.in/"
+    },
+    {
+      "domain": "education.gov.in",
+      "label": "www.education.gov.in",
+      "url": "https://www.education.gov.in/"
+    },
+    {
+      "domain": "moef.gov.in",
+      "label": "www.moef.gov.in",
+      "url": "https://moef.gov.in/"
+    },
+    {
+      "domain": "mohfw.gov.in",
+      "label": "www.mohfw.gov.in",
+      "url": "https://www.mohfw.gov.in/"
+    },
+    {
+      "domain": "icmr.gov.in",
+      "label": "www.icmr.gov.in",
+      "url": "https://www.icmr.gov.in/"
+    },
+    {
+      "domain": "csharyana.gov.in",
+      "label": "www.csharyana.gov.in",
+      "url": "https://csharyana.gov.in/"
+    },
+    {
+      "domain": "haryanaassembly.gov.in",
+      "label": "www.haryanaassembly.gov.in",
+      "url": "https://haryanaassembly.gov.in/"
     }
   ],
   "short_notes_official_urls": [
-    "https://www.commerce.gov.in/",
-    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-    "https://www.sci.gov.in/",
     "https://indiacode.gov.in",
-    "https://www.education.gov.in/",
-    "https://www.rbi.org.in/",
+    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
     "https://www.haryana.gov.in",
-    "https://moef.gov.in/",
     "https://www.meity.gov.in/",
     "https://www.dst.gov.in/",
+    "https://www.rbi.org.in/",
+    "http://yas.gov.in/",
+    "https://www.kheloindia.gov.in/",
+    "https://www.india.gov.in/",
+    "https://www.mospi.gov.in/",
+    "https://www.mod.gov.in/",
+    "https://www.commerce.gov.in/",
+    "https://www.sci.gov.in/",
+    "https://www.education.gov.in/",
+    "https://moef.gov.in/",
     "https://www.mohfw.gov.in/",
     "https://www.icmr.gov.in/",
-    "https://www.india.gov.in/",
     "https://csharyana.gov.in/",
-    "https://haryanaassembly.gov.in/",
-    "https://www.mod.gov.in/",
-    "http://yas.gov.in/",
-    "https://www.kheloindia.gov.in/"
+    "https://haryanaassembly.gov.in/"
   ],
   "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body, ministry, or official authority. It is made only for educational purposes. Always verify government schemes, policies, dates, and information through official government websites. We provide some links so you can verify information, and you can also verify information from other official government websites on your own.",
   "short_notes_disclaimer_hi": "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था, मंत्रालय या आधिकारिक प्राधिकरण का प्रतिनिधित्व नहीं करता है। यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, नीतियों, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट के माध्यम से पुष्टि करें। सुविधा के लिए हम कुछ लिंक देते हैं, और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं जानकारी सत्यापित कर सकते हैं।",
   "short_notes": [
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Governance & Welfare",
+      "question": "Approximately how many Aadhaar numbers of deceased individuals have been deactivated by the Unique Identification Authority of India (UIDAI) to prevent identity fraud?",
+      "question_hi": "भारतीय विशिष्ट पहचान प्राधिकरण (UIDAI) द्वारा पहचान धोखाधड़ी को रोकने के लिए लगभग कितने मृत व्यक्तियों के आधार नंबर निष्क्रिय कर दिए गए हैं?",
+      "answer": "Over 3 crore",
+      "answer_hi": "3 करोड़ से अधिक",
+      "text": "Approximately how many Aadhaar numbers of deceased individuals have been deactivated by the Unique Identification Authority of India (UIDAI) to prevent identity fraud?",
+      "text_hi": "भारतीय विशिष्ट पहचान प्राधिकरण (UIDAI) द्वारा पहचान धोखाधड़ी को रोकने के लिए लगभग कितने मृत व्यक्तियों के आधार नंबर निष्क्रिय कर दिए गए हैं?",
+      "additional_facts": [
+        "UIDAI has urged citizens to use the myAadhaar portal to report deaths of family members to keep records updated.",
+        "Deactivated Aadhaar numbers of deceased persons will never be reassigned to any other individual to maintain absolute security."
+      ],
+      "additional_facts_hi": [
+        "UIDAI ने नागरिकों से आग्रह किया है कि वे रिकॉर्ड को अद्यतन रखने के लिए परिवार के सदस्यों की मृत्यु की रिपोर्ट करने के लिए myAadhaar पोर्टल का उपयोग करें।",
+        "पूर्ण सुरक्षा बनाए रखने के लिए मृत व्यक्तियों के निष्क्रिय आधार नंबरों को कभी भी किसी अन्य व्यक्ति को पुनः आवंटित नहीं किया जाएगा।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "Haryana",
+      "category": "Law & Order",
+      "question": "Which notorious gang's three shooters involved in the Rohtak Milan Dhaba murder case were arrested by the Delhi Police Special Cell from Tripura on 19 December 2026?",
+      "question_hi": "19 दिसंबर 2026 को दिल्ली पुलिस स्पेशल सेल ने रोहतक मिलन ढाबा हत्याकांड में शामिल किस कुख्यात गैंग के तीन शूटरों को त्रिपुरा से गिरफ्तार किया?",
+      "answer": "Himanshu Bhau gang",
+      "answer_hi": "हिमांशु भाऊ गैंग",
+      "text": "Which notorious gang's three shooters involved in the Rohtak Milan Dhaba murder case were arrested by the Delhi Police Special Cell from Tripura on 19 December 2026?",
+      "text_hi": "19 दिसंबर 2026 को दिल्ली पुलिस स्पेशल सेल ने रोहतक मिलन ढाबा हत्याकांड में शामिल किस कुख्यात गैंग के तीन शूटरों को त्रिपुरा से गिरफ्तार किया?",
+      "additional_facts": [
+        "The arrest was made following a coordinated inter-state intelligence operation tracked by the Delhi Police Special Cell.",
+        "The Rohtak Milan Dhaba shooting case had sparked major outrage over law and order concerns in Haryana."
+      ],
+      "additional_facts_hi": [
+        "यह गिरफ्तारी दिल्ली पुलिस स्पेशल सेल द्वारा संचालित एक समन्वित अंतर-राज्यीय खुफिया अभियान के बाद की गई।",
+        "रोहतक मिलन ढाबा गोलीबारी मामले ने हरियाणा में कानून-व्यवस्था की चिंताओं को लेकर बड़ा आक्रोश पैदा किया था।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Technology & Defense",
+      "question": "Which semiconductor design initiative was launched by Union Minister Ashwini Vaishnaw with a target to onboard 200 chip design companies in December 2026?",
+      "question_hi": "केंद्रीय मंत्री अश्विनी वैष्णव द्वारा दिसंबर 2026 में 200 चिप डिज़ाइन कंपनियों को शामिल करने के लक्ष्य के साथ कौन सी सेमीकंडक्टर डिज़ाइन पहल शुरू की गई?",
+      "answer": "Semicon 2.0 Design Pillar",
+      "answer_hi": "सेमिकॉन 2.0 डिज़ाइन पिलर",
+      "text": "Which semiconductor design initiative was launched by Union Minister Ashwini Vaishnaw with a target to onboard 200 chip design companies in December 2026?",
+      "text_hi": "केंद्रीय मंत्री अश्विनी वैष्णव द्वारा दिसंबर 2026 में 200 चिप डिज़ाइन कंपनियों को शामिल करने के लक्ष्य के साथ कौन सी सेमीकंडक्टर डिज़ाइन पहल शुरू की गई?",
+      "additional_facts": [
+        "During the launch, the Minister also showcased one of India's smallest LED driver chips measuring just 0.98 sq mm.",
+        "The initiative aims to position India as a global hub for semiconductor manufacturing, innovation, and indigenous chip designing."
+      ],
+      "additional_facts_hi": [
+        "लॉन्च के दौरान, मंत्री ने भारत के सबसे छोटे एलईडी ड्राइवर चिप्स में से एक को भी प्रदर्शित किया जिसका माप केवल 0.98 वर्ग मिमी है।",
+        "इस पहल का उद्देश्य भारत को सेमीकंडक्टर विनिर्माण, नवाचार और स्वदेशी चिप डिजाइनिंग के लिए एक वैश्विक केंद्र के रूप में स्थापित करना है।"
+      ],
+      "verified_sources": [],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Infrastructure",
+      "question": "How much financial loan agreement was signed with Japan for three Delhi Metro extensions, as reported in December 2026?",
+      "question_hi": "दिसंबर 2026 में आई रिपोर्ट के अनुसार, दिल्ली मेट्रो के तीन विस्तार कार्यों के लिए जापान के साथ कितने करोड़ रुपये के ऋण समझौते पर हस्ताक्षर किए गए?",
+      "answer": "₹6,624 crore",
+      "answer_hi": "₹6,624 करोड़",
+      "text": "How much financial loan agreement was signed with Japan for three Delhi Metro extensions, as reported in December 2026?",
+      "text_hi": "दिसंबर 2026 में आई रिपोर्ट के अनुसार, दिल्ली मेट्रो के तीन विस्तार कार्यों के लिए जापान के साथ कितने करोड़ रुपये के ऋण समझौते पर हस्ताक्षर किए गए?",
+      "additional_facts": [
+        "The funding aims to significantly enhance urban mass rapid transit capacity and ease commuter connectivity across the National Capital Region.",
+        "Japan International Cooperation Agency (JICA) has historically been a major financial partner for metro rail projects in India."
+      ],
+      "additional_facts_hi": [
+        "इस फंडिंग का उद्देश्य राष्ट्रीय राजधानी क्षेत्र में शहरी मास रैपिड ट्रांजिट क्षमता को महत्वपूर्ण रूप से बढ़ाना और यात्री कनेक्टिविटी को आसान बनाना है।",
+        "जापान इंटरनेशनल कोऑपरेशन एजेंसी (JICA) ऐतिहासिक रूप से भारत में मेट्रो रेल परियोजनाओं के लिए एक प्रमुख वित्तीय भागीदार रही है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "question": "Which historic medal did the Indian men's squash team secure at the World Squash Team Championships 2026, marking a first in the country's sporting history?",
+      "question_hi": "भारतीय पुरुष स्क्वैश टीम ने विश्व स्क्वैश टीम चैंपियनशिप 2026 में कौन सा ऐतिहासिक पदक जीता, जो देश के खेल इतिहास में पहली बार हुआ है?",
+      "answer": "Maiden Bronze medal at the WSF Men's World Team Squash Championships 2026",
+      "answer_hi": "डब्ल्यूएसएफ पुरुष विश्व टीम स्क्वैश चैंपियनशिप 2026 में पहला कांस्य पदक",
+      "text": "Which historic medal did the Indian men's squash team secure at the World Squash Team Championships 2026, marking a first in the country's sporting history?",
+      "text_hi": "भारतीय पुरुष स्क्वैश टीम ने विश्व स्क्वैश टीम चैंपियनशिप 2026 में कौन सा ऐतिहासिक पदक जीता, जो देश के खेल इतिहास में पहली बार हुआ है?",
+      "additional_facts": [
+        "The Indian men's squash team secured the bronze medal at the 2026 World Squash Team Championships held in New Zealand.",
+        "The squad featured top-ranked Indian players including Abhay Singh and Saurav Ghosal."
+      ],
+      "additional_facts_hi": [
+        "भारतीय पुरुष स्क्वैश टीम ने न्यूजीलैंड में आयोजित विश्व स्क्वैश टीम चैंपियनशिप 2026 में कांस्य पदक हासिल किया।",
+        "इस टीम में अभय सिंह और सौरव घोषाल सहित शीर्ष रैंकिंग वाले भारतीय खिलाड़ी शामिल थे।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Economy",
+      "question": "What is the revised benchmark repo rate announced by the Reserve Bank of India (RBI) Monetary Policy Committee (MPC) in its December 2026 review meeting?",
+      "question_hi": "भारतीय रिजर्व बैंक (RBI) की मौद्रिक नीति समिति (MPC) द्वारा दिसंबर 2026 की समीक्षा बैठक में घोषित संशोधित बेंचमार्क रेपो रेट क्या है?",
+      "answer": "6.0 percent",
+      "answer_hi": "6.0 प्रतिशत",
+      "text": "What is the revised benchmark repo rate announced by the Reserve Bank of India (RBI) Monetary Policy Committee (MPC) in its December 2026 review meeting?",
+      "text_hi": "भारतीय रिजर्व बैंक (RBI) की मौद्रिक नीति समिति (MPC) द्वारा दिसंबर 2026 की समीक्षा बैठक में घोषित संशोधित बेंचमार्क रेपो रेट क्या है?",
+      "additional_facts": [
+        "The MPC voted with a 5-1 majority in favor of a calibrated tightening stance to address persistent inflationary pressures.",
+        "This policy rate hike marks a proactive central bank response to anchor inflation expectations amidst global economic cues."
+      ],
+      "additional_facts_hi": [
+        "एमपीसी ने लगातार बने हुए महंगाई के दबाव से निपटने के लिए कैलिब्रेटेड सख्ती के रुख के पक्ष में 5-1 के बहुमत से मतदान किया।",
+        "यह नीतिगत दर वृद्धि वैश्विक आर्थिक संकेतों के बीच मुद्रास्फीति की उम्मीदों को नियंत्रित करने के लिए केंद्रीय बैंक की एक सक्रिय प्रतिक्रिया को दर्शाती है।"
+      ],
+      "verified_sources": [
+        "LiveMint",
+        "The Hindu"
+      ],
+      "cross_verified": true
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "Haryana",
+      "category": "Sports",
+      "question": "Who has been named as the marquee icon player for the Kurukshetra Knights squad for Kabaddi Champions League Season 2 announced in December 2026?",
+      "question_hi": "दिसंबर 2026 में घोषित कबड्डी चैंपियंस लीग सीजन 2 के लिए कुरुक्षेत्र नाइट्स टीम का प्रमुख आइकॉन खिलाड़ी किसे नामित किया गया है?",
+      "answer": "Naveen Goyat (originating from Haryana)",
+      "answer_hi": "नवीन गोयत (हरियाणा से संबंधित)",
+      "text": "Who has been named as the marquee icon player for the Kurukshetra Knights squad for Kabaddi Champions League Season 2 announced in December 2026?",
+      "text_hi": "दिसंबर 2026 में घोषित कबड्डी चैंपियंस लीग सीजन 2 के लिए कुरुक्षेत्र नाइट्स टीम का प्रमुख आइकॉन खिलाड़ी किसे नामित किया गया है?",
+      "additional_facts": [
+        "Naveen Goyat is a premier professional kabaddi player renowned for his raiding prowess in elite leagues.",
+        "The Kabaddi Champions League Season 2 auction and squad announcements took place in December 2026."
+      ],
+      "additional_facts_hi": [
+        "नवीन गोयत एक प्रमुख पेशेवर कबड्डी खिलाड़ी हैं जो एलीट लीग में अपनी रेडिंग दक्षता के लिए जाने जाते हैं।",
+        "कबड्डी चैंपियंस लीग सीजन 2 की नीलामी और टीम की घोषणा दिसंबर 2026 में हुई थी।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Law & Judiciary",
+      "question": "Which court ordered the Delhi Police to register an FIR against Sonia Gandhi regarding her pre-citizenship voter list entry row in December 2026?",
+      "question_hi": "दिसंबर 2026 में किस अदालत ने दिल्ली पुलिस को सोनिया गांधी के नागरिकता-पूर्व मतदाता सूची प्रविष्टि विवाद पर एफआईआर दर्ज करने का आदेश दिया?",
+      "answer": "Rouse Avenue Court",
+      "answer_hi": "राऊज एवेन्यू कोर्ट",
+      "text": "Which court ordered the Delhi Police to register an FIR against Sonia Gandhi regarding her pre-citizenship voter list entry row in December 2026?",
+      "text_hi": "दिसंबर 2026 में किस अदालत ने दिल्ली पुलिस को सोनिया गांधी के नागरिकता-पूर्व मतदाता सूची प्रविष्टि विवाद पर एफआईआर दर्ज करने का आदेश दिया?",
+      "additional_facts": [
+        "The complaint alleged that her name was included in the electoral rolls in 1980, prior to acquiring Indian citizenship in 1983.",
+        "The legal proceedings stem from a petition filed by advocate Vikas Tripathi."
+      ],
+      "additional_facts_hi": [
+        "शिकायत में आरोप लगाया गया था कि 1983 में भारतीय नागरिकता प्राप्त करने से पहले, 1980 में उनका नाम मतदाता सूची में शामिल किया गया था।",
+        "यह कानूनी कार्रवाई अधिवक्ता विकास त्रिपाठी द्वारा दायर एक याचिका से उत्पन्न हुई है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "question": "According to SBI Research reports released in December 2026, what is India's projected GDP growth rate for the financial year FY27?",
+      "question_hi": "दिसंबर 2026 में जारी एसबीआई रिसर्च की रिपोर्ट के अनुसार, वित्तीय वर्ष FY27 के लिए भारत की अनुमानित जीडीपी विकास दर क्या है?",
+      "answer": "7.7 percent",
+      "answer_hi": "7.7 प्रतिशत",
+      "text": "According to SBI Research reports released in December 2026, what is India's projected GDP growth rate for the financial year FY27?",
+      "text_hi": "दिसंबर 2026 में जारी एसबीआई रिसर्च की रिपोर्ट के अनुसार, वित्तीय वर्ष FY27 के लिए भारत की अनुमानित जीडीपी विकास दर क्या है?",
+      "additional_facts": [
+        "SBI Research projected that the RBI is likely to hold repo rates steady until the presentation of the Union Budget.",
+        "India's macroeconomic fundamentals remain resilient despite global trade headwinds and tightening monetary policies."
+      ],
+      "additional_facts_hi": [
+        "एसबीआई रिसर्च ने अनुमान लगाया है कि आरबीआई केंद्रीय बजट पेश होने तक रेपो रेट को स्थिर रख सकता है।",
+        "वैश्विक व्यापार संबंधी बाधाओं और मौद्रिक नीतियों में कसावट के बावजूद भारत के व्यापक आर्थिक फंडामेंटल्स लचीले बने हुए हैं।"
+      ],
+      "verified_sources": [
+        "Economic Times",
+        "LiveMint",
+        "The Hindu"
+      ],
+      "cross_verified": true
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Defence & Security",
+      "question": "Which public sector shipyard secured a major order to build three Next-Generation Corvettes for the Indian Navy in December 2026?",
+      "question_hi": "किस सार्वजनिक क्षेत्र के शिपयार्ड ने दिसंबर 2026 में भारतीय नौसेना के लिए तीन अगली पीढ़ी के कार्वेट (Next-Generation Corvettes) बनाने का एक बड़ा ऑर्डर हासिल किया?",
+      "answer": "Goa Shipyard Limited (GSL)",
+      "answer_hi": "गोवा शिपयार्ड लिमिटेड (GSL)",
+      "text": "Which public sector shipyard secured a major order to build three Next-Generation Corvettes for the Indian Navy in December 2026?",
+      "text_hi": "किस सार्वजनिक क्षेत्र के शिपयार्ड ने दिसंबर 2026 में भारतीय नौसेना के लिए तीन अगली पीढ़ी के कार्वेट (Next-Generation Corvettes) बनाने का एक बड़ा ऑर्डर हासिल किया?",
+      "additional_facts": [
+        "This naval acquisition contract significantly boosts the 'Aatmanirbhar Bharat' initiative in indigenous defense manufacturing.",
+        "Next-Generation Corvettes will feature advanced stealth capabilities, modern sensors, and high firepower for maritime security."
+      ],
+      "additional_facts_hi": [
+        "यह नौसेना अधिग्रहण अनुबंध स्वदेशी रक्षा विनिर्माण में 'आत्मनिर्भर भारत' पहल को काफी बढ़ावा देता है।",
+        "अगली पीढ़ी के कार्वेट में समुद्री सुरक्षा के लिए उन्नत स्टील्थ क्षमताएं, आधुनिक सेंसर और उच्च मारक क्षमता होगी।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
     {
       "date": "19 Dec 2026",
       "region": "India",
@@ -181,29 +418,6 @@
     {
       "date": "19 Dec 2026",
       "region": "India",
-      "category": "Governance & Welfare",
-      "question": "How many Aadhaar numbers of deceased persons have been deactivated by the Unique Identification Authority of India (UIDAI) to prevent identity fraud?",
-      "question_hi": "पहचान की धोखाधड़ी को रोकने के लिए भारतीय विशिष्ट पहचान प्राधिकरण (UIDAI) द्वारा मृत व्यक्तियों के कितने आधार नंबरों को निष्क्रिय कर दिया गया है?",
-      "answer": "Over 3 crore Aadhaar numbers.",
-      "answer_hi": "3 करोड़ से अधिक आधार नंबर।",
-      "text": "How many Aadhaar numbers of deceased persons have been deactivated by the Unique Identification Authority of India (UIDAI) to prevent identity fraud?",
-      "text_hi": "पहचान की धोखाधड़ी को रोकने के लिए भारतीय विशिष्ट पहचान प्राधिकरण (UIDAI) द्वारा मृत व्यक्तियों के कितने आधार नंबरों को निष्क्रिय कर दिया गया है?",
-      "additional_facts": [
-        "The deactivated Aadhaar numbers will never be assigned to any other individual.",
-        "This measure prevents unauthorized use of Aadhaar credentials to access welfare benefits and other services."
-      ],
-      "additional_facts_hi": [
-        "निष्क्रिय किए गए आधार नंबर कभी भी किसी अन्य व्यक्ति को नहीं सौंपे जाएंगे।",
-        "यह उपाय कल्याणकारी योजनाओं और अन्य सेवाओं तक पहुँचने के लिए आधार विवरण के अनधिकृत उपयोग को रोकता है।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
-    },
-    {
-      "date": "19 Dec 2026",
-      "region": "India",
       "category": "Economy & Banking",
       "question": "According to a Morgan Stanley report, the Eighth Pay Commission may raise the government salary and pension bill by up to what percentage of GDP?",
       "question_hi": "मॉर्गन स्टेनली की रिपोर्ट के अनुसार, आठवां वेतन आयोग सरकारी वेतन और पेंशन बिल को सकल घरेलू उत्पाद (GDP) के कितने प्रतिशत तक बढ़ा सकता है?",
@@ -221,29 +435,6 @@
       ],
       "verified_sources": [
         "Economic Times"
-      ],
-      "cross_verified": false
-    },
-    {
-      "date": "19 Dec 2026",
-      "region": "Haryana",
-      "category": "Law & Order",
-      "question": "Which police unit made a major breakthrough by arresting three wanted shooters linked to the Rohtak Milan Dhaba murders from Tripura?",
-      "question_hi": "किस पुलिस इकाई ने त्रिपुरा से रोहतक मिलन ढाबा हत्या मामले में जुड़े तीन वांछित शूटरों को गिरफ्तार करके एक बड़ी सफलता हासिल की है?",
-      "answer": "Delhi Police Special Cell",
-      "answer_hi": "दिल्ली पुलिस स्पेशल सेल",
-      "text": "Which police unit made a major breakthrough by arresting three wanted shooters linked to the Rohtak Milan Dhaba murders from Tripura?",
-      "text_hi": "किस पुलिस इकाई ने त्रिपुरा से रोहतक मिलन ढाबा हत्या मामले में जुड़े तीन वांछित शूटरों को गिरफ्तार करके एक बड़ी सफलता हासिल की है?",
-      "additional_facts": [
-        "The arrested shooters had links to multiple Delhi and Haryana killings.",
-        "The operation involved coordinated tracking across state borders leading to Tripura."
-      ],
-      "additional_facts_hi": [
-        "गिरफ्तार किए गए शूटरों के दिल्ली और हरियाणा में कई हत्याओं से तार जुड़े थे।",
-        "इस अभियान में त्रिपुरा तक राज्यों की सीमाओं के पार समन्वित ट्रैकिंग शामिल थी।"
-      ],
-      "verified_sources": [
-        "The Hindu"
       ],
       "cross_verified": false
     },
@@ -570,27 +761,6 @@
     {
       "date": "19 Dec 2026",
       "region": "India",
-      "category": "Technology & Defense",
-      "question": "Which Union Minister showcased a tiny indigenous LED driver chip measuring just 0.98 square millimetres as a milestone in India's domestic semiconductor ecosystem?",
-      "question_hi": "किस केंद्रीय मंत्री ने भारत के घरेलू सेमीकंडक्टर इकोसिस्टम में एक मील के पत्थर के रूप में मात्र 0.98 वर्ग मिलीमीटर आकार के एक छोटे स्वदेशी एलईडी ड्राइवर चिप का प्रदर्शन किया?",
-      "answer": "Union Minister Ashwini Vaishnaw showcased the 0.98 sq mm indigenous LED driver chip along with unveiling Semicon 2.0.",
-      "answer_hi": "केंद्रीय मंत्री अश्विनी वैष्णव ने सेमिकॉन 2.0 का अनावरण करते हुए 0.98 वर्ग मिमी के स्वदेशी एलईडी ड्राइवर चिप का प्रदर्शन किया।",
-      "text": "Which Union Minister showcased a tiny indigenous LED driver chip measuring just 0.98 square millimetres as a milestone in India's domestic semiconductor ecosystem?",
-      "text_hi": "किस केंद्रीय मंत्री ने भारत के घरेलू सेमीकंडक्टर इकोसिस्टम में एक मील के पत्थर के रूप में मात्र 0.98 वर्ग मिलीमीटर आकार के एक छोटे स्वदेशी एलईडी ड्राइवर चिप का प्रदर्शन किया?",
-      "additional_facts": [
-        "The tiny LED driver chip manages LED power for illumination, brightness control, and night-lamp use.",
-        "This launch marks another step forward in expanding India's domestic chip manufacturing and semiconductor ecosystem."
-      ],
-      "additional_facts_hi": [
-        "यह छोटा एलईडी ड्राइवर चिप रोशनी, ब्राइटनेस कंट्रोल और नाइट-लैंप उपयोग के लिए एलईडी पावर का प्रबंधन करता है।",
-        "यह लॉन्च भारत के घरेलू चिप निर्माण और सेमीकंडक्टर इकोसिस्टम के विस्तार में एक और कदम आगे बढ़ाता है।"
-      ],
-      "verified_sources": [],
-      "cross_verified": false
-    },
-    {
-      "date": "19 Dec 2026",
-      "region": "India",
       "category": "International Relations & Sanctions",
       "question": "Which two Indian companies and their officials were targeted under U.S. Iran-related sanctions as part of Operation Economic Outcast?",
       "question_hi": "'ऑपरेशन इकोनॉमिक आउटकास्ट' के तहत ईरान से जुड़े अमेरिकी प्रतिबंधों में किन दो भारतीय कंपनियों और उनके अधिकारियों को निशाना बनाया गया?",
@@ -843,52 +1013,6 @@
     {
       "date": "18 Dec 2026",
       "region": "India",
-      "category": "Infrastructure",
-      "question": "What is the total loan amount signed between the Government of India and JICA for the Delhi Metro Phase 5A project?",
-      "question_hi": "दिल्ली मेट्रो चरण 5ए परियोजना के लिए भारत सरकार और जिकाइ (JICA) के बीच हस्ताक्षरित कुल ऋण राशि कितनी है?",
-      "answer": "₹6,624 crore.",
-      "answer_hi": "6,624 करोड़ रुपये।",
-      "text": "What is the total loan amount signed between the Government of India and JICA for the Delhi Metro Phase 5A project?",
-      "text_hi": "दिल्ली मेट्रो चरण 5ए परियोजना के लिए भारत सरकार और जिकाइ (JICA) के बीच हस्ताक्षरित कुल ऋण राशि कितनी है?",
-      "additional_facts": [
-        "This is the first loan agreement signed for the Phase 5A expansion of the Delhi Metro network.",
-        "JICA (Japan International Cooperation Agency) has been a long-term funding partner for Delhi Metro projects since Phase 1."
-      ],
-      "additional_facts_hi": [
-        "यह दिल्ली मेट्रो नेटवर्क के चरण 5ए विस्तार के लिए हस्ताक्षरित पहला ऋण समझौता है।",
-        "जिका (जापान इंटरनेशनल कोऑपरेशन एजेंसी) चरण 1 से ही दिल्ली मेट्रो परियोजनाओं के लिए दीर्घकालिक वित्त पोषण भागीदार रही है।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
-    },
-    {
-      "date": "18 Dec 2026",
-      "region": "India",
-      "category": "Sports",
-      "question": "Which country did India face in the semi-finals before securing its maiden bronze medal at the 2024 WSF World Squash Team Championships in Cairo, Egypt?",
-      "question_hi": "काहिरा, मिस्र में आयोजित 2024 WSF विश्व स्क्वैश टीम चैंपियनशिप में अपना पहला कांस्य पदक हासिल करने से पहले भारत ने सेमीफाइनल में किस देश का सामना किया था?",
-      "answer": "India secured the historic bronze medal at the 2024 WSF World Squash Team Championships held in Cairo, Egypt, after a 1-2 semi-final loss against France.",
-      "answer_hi": "भारत ने काहिरा, मिस्र में आयोजित 2024 WSF विश्व स्क्वैश टीम चैंपियनशिप के सेमीफाइनल में फ्रांस के खिलाफ 1-2 से हारने के बाद ऐतिहासिक कांस्य पदक हासिल किया।",
-      "text": "Which country did India face in the semi-finals before securing its maiden bronze medal at the 2024 WSF World Squash Team Championships in Cairo, Egypt?",
-      "text_hi": "काहिरा, मिस्र में आयोजित 2024 WSF विश्व स्क्वैश टीम चैंपियनशिप में अपना पहला कांस्य पदक हासिल करने से पहले भारत ने सेमीफाइनल में किस देश का सामना किया था?",
-      "additional_facts": [
-        "Velavan Senthilkumar won his match against Baptiste Masotti (11-9, 4-11, 11-8, 11-7) during the semi-final tie at the 2024 WSF World Squash Team Championships in Cairo, Egypt.",
-        "This marks the first-ever medal for India in the history of the WSF World Squash Team Championships."
-      ],
-      "additional_facts_hi": [
-        "वेलवन सेंथिलकुमार ने काहिरा, मिस्र में आयोजित 2024 WSF विश्व स्क्वैश टीम चैंपियनशिप के सेमीफाइनल मुकाबले के दौरान बैप्टिस्ट मासोटी के खिलाफ अपना मैच (11-9, 4-11, 11-8, 11-7) जीता।",
-        "यह WSF विश्व स्क्वैश टीम चैंपियनशिप के इतिहास में भारत के लिए पहला पदक है।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
-    },
-    {
-      "date": "18 Dec 2026",
-      "region": "India",
       "category": "Defense & Security",
       "question": "In a joint operation with the Mauritius Coast Guard, how much worth of contraband was seized by the Indian Navy on 18 December 2026?",
       "question_hi": "18 दिसंबर 2026 को मॉरीशस तटरक्षक बल के साथ एक संयुक्त अभियान में भारतीय नौसेना द्वारा कितने मूल्य की अवैध सामग्री जब्त की गई?",
@@ -908,30 +1032,6 @@
         "The Hindu"
       ],
       "cross_verified": false
-    },
-    {
-      "date": "18 Dec 2026",
-      "region": "India",
-      "category": "Economy",
-      "question": "What was the outcome of the RBI Monetary Policy Committee (MPC) meeting regarding the repo rate hike, as per the minutes released on 18 December 2026?",
-      "question_hi": "18 दिसंबर 2026 को जारी मिनट्स के अनुसार, रेपो रेट में वृद्धि के संबंध में आरबीआई मौद्रिक नीति समिति (MPC) की बैठक का परिणाम क्या रहा?",
-      "answer": "A 5-1 majority vote in favor of a 50-basis-point (bps) rate hike.",
-      "answer_hi": "50 आधार अंकों (bps) की दर वृद्धि के पक्ष में 5-1 से बहुमत का मतदान।",
-      "text": "What was the outcome of the RBI Monetary Policy Committee (MPC) meeting regarding the repo rate hike, as per the minutes released on 18 December 2026?",
-      "text_hi": "18 दिसंबर 2026 को जारी मिनट्स के अनुसार, रेपो रेट में वृद्धि के संबंध में आरबीआई मौद्रिक नीति समिति (MPC) की बैठक का परिणाम क्या रहा?",
-      "additional_facts": [
-        "The hike was driven by resilient growth and broadening price pressures.",
-        "Inflation is projected to remain around 6% for the next three quarters."
-      ],
-      "additional_facts_hi": [
-        "यह वृद्धि लचीले विकास और व्यापक होते मूल्य दबावों के कारण की गई।",
-        "मुद्रास्फीति के अगले तीन तिमाहियों तक 6% के आसपास रहने का अनुमान है।"
-      ],
-      "verified_sources": [
-        "LiveMint",
-        "The Hindu"
-      ],
-      "cross_verified": true
     },
     {
       "date": "18 Dec 2026",
@@ -1583,11 +1683,10 @@
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "merged_updated": true
     },
     {
@@ -1645,12 +1744,255 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "RBI MPC Minutes and December 2026 Review Reveal 5-1 Majority Vote for 50-Bps Repo Rate Hike to 6 Percent",
+      "title_hi": "आरबीआई एमपीसी मिनट्स और दिसंबर 2026 समीक्षा बैठक में 50 आधार अंकों की वृद्धि के साथ रेपो रेट 6 प्रतिशत करने का खुलासा",
+      "details": "• Event Date & Context: 18-19 Dec 2026 — The Reserve Bank of India released Monetary Policy Committee minutes and review outcomes detailing a decisive 5-1 majority vote for a 50-basis-point benchmark repo rate hike to 6.0%.\n• Major Highlights & Figures: Governor Sanjay Malhotra and panel members cited persistent inflation risks hovering near 6% across upcoming quarters, driving aggressive calibrated tightening and robust policy response.\n• Significance / Impact: This tightening aims to anchor inflation expectations and maintain macroeconomic stability, while SBI Research projects the RBI will likely maintain a rate status quo until the Union Budget 2027-28.\n• Exam Point: Under Section 45ZB of the RBI Act, 1934, the six-member MPC is statutorily mandated to maintain retail inflation within the 4% (+/- 2%) target band.\n• Additional Facts:\n➤ Governor Sanjay Malhotra and panel members cited persistent inflation risks near 6%.\n➤ SBI Research projects a rate status quo until the Union Budget 2027-28.\n➤ Section 45ZB of the RBI Act, 1934 governs the six-member MPC retail inflation mandate.\n• Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 18-19 Dec 2026 — भारतीय रिजर्व बैंक ने मौद्रिक नीति समिति के मिनट्स और समीक्षा परिणाम जारी किए, जिसमें 5-1 के बहुमत से बेंचमार्क रेपो रेट को 50 आधार अंक बढ़ाकर 6.0% करने का निर्णय लिया गया।\n• प्रमुख तथ्य व आँकड़े: गवर्नर संजय मल्होत्रा और पैनल सदस्यों ने आगामी तिमाहियों में 6% के करीब मंडराते मुद्रास्फीति जोखिमों का हवाला दिया, जिससे आक्रामक कैलिब्रेटेड सख्ती को बढ़ावा मिला।\n• महत्व व प्रभाव: इस सख्ती का उद्देश्य मुद्रास्फीति उम्मीदों और आर्थिक स्थिरता को बनाए रखना है, जबकि एसबीआई रिसर्च का अनुमान है कि आरबीआई आगामी केंद्रीय बजट 2027-28 तक दरों में यथास्थिति रखेगा।\n• परीक्षा बिंदु: आरबीआई अधिनियम, 1934 की धारा 45ZB के तहत, छह सदस्यीय एमपीसी खुदरा मुद्रास्फीति को 4% (+/- 2%) के दायरे में रखने के लिए वैधानिक रूप से बाध्य है।\n• अतिरिक्त तथ्य:\n➤ गवर्नर संजय मल्होत्रा और पैनल सदस्यों ने 6% के करीब मुद्रास्फीति जोखिमों का हवाला दिया।\n➤ एसबीआई रिसर्च के अनुसार केंद्रीय बजट 2027-28 तक दरों में यथास्थिति रहने की संभावना है।\n➤ आरबीआई अधिनियम 1934 की धारा 45ZB छह सदस्यीय एमपीसी को 4% (+/- 2%) मुद्रास्फीति लक्ष्य का अधिकार देती है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "lang_hi": "आरबीआई एमपीसी मिनट्स और दिसंबर 2026 समीक्षा बैठक में 50 आधार अंकों की वृद्धि के साथ रेपो रेट 6 प्रतिशत करने का खुलासा",
+      "additional_facts": [
+        "Governor Sanjay Malhotra and panel members cited persistent inflation risks near 6%.",
+        "SBI Research projects a rate status quo until the Union Budget 2027-28.",
+        "Section 45ZB of the RBI Act, 1934 governs the six-member MPC retail inflation mandate."
+      ],
+      "additional_facts_hi": [
+        "गवर्नर संजय मल्होत्रा और पैनल सदस्यों ने 6% के करीब मुद्रास्फीति जोखिमों का हवाला दिया।",
+        "एसबीआई रिसर्च के अनुसार केंद्रीय बजट 2027-28 तक दरों में यथास्थिति रहने की संभावना है।",
+        "आरबीआई अधिनियम 1934 की धारा 45ZB छह सदस्यीय एमपीसी को 4% (+/- 2%) मुद्रास्फीति लक्ष्य का अधिकार देती है।"
+      ],
+      "official_source_url": "https://www.education.gov.in/",
+      "official_source_domain": "education.gov.in",
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://www.rbi.org.in/",
+        "https://indiacode.gov.in/"
+      ],
+      "official_source_domains": [
+        "education.gov.in",
+        "rbi.org.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "verified_sources": [
+        "LiveMint",
+        "Economic Times",
+        "The Hindu"
+      ],
+      "source_verification_count": 3,
       "cross_verified": true,
       "merged_updated": true
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "India Men's Squash Team Scripts History with Maiden Bronze at World Championships",
+      "title_hi": "भारतीय पुरुष स्क्वैश टीम ने विश्व चैंपियनशिप में पहला कांस्य पदक जीतकर रचा इतिहास",
+      "details": "• Event Date & Context: December 2026 — The Indian men's squash team secured a historic maiden bronze medal at the World Squash Team Championships held in Cairo, Egypt.\n• Major Highlights & Figures: Despite a valiant 1-2 semi-final loss to France, Velavan Senthilkumar defeated Baptiste Masotti (8-11, 11-9, 11-6, 11-4), backed by standout player Abhay Singh.\n• Significance / Impact: This landmark podium finish heralds a new era for Indian racquet sports, boosting confidence ahead of multi-discipline events including the LA 2028 Olympic cycle.\n• Exam Point: Governed by the World Squash Federation (WSF), this marks India's first-ever team medal at the Men's World Squash Team Championships.\n• Additional Facts:\n➤ India secured its maiden bronze medal at the World Squash Team Championships 2026 in Cairo, Egypt.\n➤ Velavan Senthilkumar won 8-11, 11-9, 11-6, 11-4 against Baptiste Masotti, alongside player Abhay Singh.\n➤ The tournament is governed by the World Squash Federation (WSF) and boosts the LA 2028 Olympic cycle preparation.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: दिसंबर 2026 — भारतीय पुरुष स्क्वैश टीम ने काहिरा, मिस्र में आयोजित विश्व स्क्वैश टीम चैंपियनशिप में अपना पहला ऐतिहासिक कांस्य पदक जीता।\n• प्रमुख तथ्य व आँकड़े: फ्रांस से 1-2 से सेमीफाइनल हारने के बावजूद, वेलवन सेंथिलकुमार ने बैप्टिस्ट मासोटी को (8-11, 11-9, 11-6, 11-4) से हराया, जिसमें अभय सिंह का भी सहयोग रहा।\n• महत्व व प्रभाव: यह उपलब्धि भारतीय स्क्वैश के लिए एक नया मोड़ है, जो LA 2028 ओलंपिक चक्र सहित बहु-विषयक प्रतियोगिताओं के लिए देश की तैयारी को मजबूत करती है।\n• परीक्षा बिंदु: विश्व स्क्वैश महासंघ (WSF) द्वारा शासित इस चैंपियनशिप में भारत का यह पहला पुरुष टीम पदक है।\n• अतिरिक्त तथ्य:\n➤ भारत ने दिसंबर 2026 में काहिरा, मिस्र में विश्व स्क्वैश टीम चैंपियनशिप में पहला कांस्य पदक जीता।\n➤ वेलवन सेंथिलकुमार ने बैप्टिस्ट मासोटी को 8-11, 11-9, 11-6, 11-4 से हराया, जिसमें अभय सिंह भी शामिल रहे।\n➤ यह प्रतियोगिता विश्व स्क्वैश महासंघ (WSF) द्वारा शासित है और LA 2028 ओलंपिक की तैयारी में मदद करती है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
+      "lang_hi": "भारतीय पुरुष स्क्वैश टीम ने विश्व चैंपियनशिप में पहला कांस्य पदक जीतकर रचा इतिहास",
+      "additional_facts": [
+        "India secured its maiden bronze medal at the World Squash Team Championships 2026 in Cairo, Egypt.",
+        "Velavan Senthilkumar won 8-11, 11-9, 11-6, 11-4 against Baptiste Masotti, alongside player Abhay Singh.",
+        "The tournament is governed by the World Squash Federation (WSF) and boosts the LA 2028 Olympic cycle preparation."
+      ],
+      "additional_facts_hi": [
+        "भारत ने दिसंबर 2026 में काहिरा, मिस्र में विश्व स्क्वैश टीम चैंपियनशिप में पहला कांस्य पदक जीता।",
+        "वेलवन सेंथिलकुमार ने बैप्टिस्ट मासोटी को 8-11, 11-9, 11-6, 11-4 से हराया, जिसमें अभय सिंह भी शामिल रहे।",
+        "यह प्रतियोगिता विश्व स्क्वैश महासंघ (WSF) द्वारा शासित है और LA 2028 ओलंपिक की तैयारी में मदद करती है।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://indiacode.gov.in/"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "Haryana",
+      "category": "Law & Order",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Delhi Police Special Cell Arrests Three Shooters Linked to Himanshu Bhau Gang in Tripura",
+      "title_hi": "दिल्ली पुलिस स्पेशल सेल ने त्रिपुरा से हिमांशु भाऊ गैंग से जुड़े तीन शूटरों को किया गिरफ्तार",
+      "details": "• Event Date & Context: 19 Dec 2026 — The Delhi Police Special Cell successfully apprehended three contract killers linked to the notorious Himanshu Bhau gang from Tripura in connection with the high-profile Rohtak Milan Dhaba murder case.\n• Major Highlights & Figures: The inter-state operation neutralized key operatives involved in the violent Rohtak shooting spree, recovering sophisticated firearms and ammunition from the suspects during the raid in the northeastern state.\n• Significance / Impact: The swift coordinated crackdown across state lines highlights the efficacy of multi-state intelligence networks in dismantling organized crime syndicates operating out of Haryana.\n• Exam Point: Rohtak Milan Dhaba shooting case investigation involves the active collaboration of Delhi Police Special Cell and Haryana Police against the Himanshu Bhau gang.\n• Additional Facts:\n➤ The Delhi Police Special Cell and Haryana Police conducted the inter-state operation in Tripura.\n➤ The operation was related to the high-profile Rohtak Milan Dhaba murder case.\n➤ The suspects apprehended were contract killers linked to the Himanshu Bhau gang.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — दिल्ली पुलिस स्पेशल सेल ने बहुचर्चित रोहतक मिलन ढाबा गोलीबारी और हत्या मामले में कार्रवाई करते हुए त्रिपुरा से कुख्यात हिमांशु भाऊ गैंग से जुड़े तीन शूटरों को धर दबोचा।\n• प्रमुख तथ्य व आँकड़े: अंतर-राज्यीय अभियान के तहत पूर्वोत्तर राज्य में छापेमारी कर अपराधियों के पास से अत्याधुनिक हथियार और भारी मात्रा में कारतूस बरामद किए गए।\n• महत्व व प्रभाव: राज्यों की पुलिस के बीच बेहतर तालमेल और खुफिया तंत्र की मजबूती से हरियाणा में सक्रिय संगठित अपराध सिंडिकेट्स पर नकेल कसने में मदद मिलती है।\n• परीक्षा बिंदु: रोहतक मिलन ढाबा हत्याकांड की जांच और हिमांशु भाऊ गैंग के खिलाफ कार्रवाई में दिल्ली पुलिस स्पेशल सेल की प्रमुख भूमिका रही है।\n• अतिरिक्त तथ्य:\n➤ दिल्ली पुलिस स्पेशल सेल और हरियाणा पुलिस ने त्रिपुरा में अंतर-राज्यीय अभियान चलाया।\n➤ यह कार्रवाई बहुचर्चित रोहतक मिलन ढाबा हत्याकांड के सिलसिले में की गई।\n➤ गिरफ्तार किए गए शूटर कुख्यात हिमांशु भाऊ गैंग से जुड़े हुए थे।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "lang_hi": "दिल्ली पुलिस स्पेशल सेल ने त्रिपुरा से हिमांशु भाऊ गैंग से जुड़े तीन शूटरों को किया गिरफ्तार",
+      "additional_facts": [
+        "The Delhi Police Special Cell and Haryana Police conducted the inter-state operation in Tripura.",
+        "The operation was related to the high-profile Rohtak Milan Dhaba murder case.",
+        "The suspects apprehended were contract killers linked to the Himanshu Bhau gang."
+      ],
+      "additional_facts_hi": [
+        "दिल्ली पुलिस स्पेशल सेल और हरियाणा पुलिस ने त्रिपुरा में अंतर-राज्यीय अभियान चलाया।",
+        "यह कार्रवाई बहुचर्चित रोहतक मिलन ढाबा हत्याकांड के सिलसिले में की गई।",
+        "गिरफ्तार किए गए शूटर कुख्यात हिमांशु भाऊ गैंग से जुड़े हुए थे।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.haryana.gov.in"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "Haryana",
+      "category": "Sports",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Naveen Goyat Named Icon Player for Kurukshetra Knights in Kabaddi Champions League Season 2",
+      "title_hi": "कबड्डी चैंपियंस लीग सीजन 2 के लिए नवीन गोयत को कुरुक्षेत्र नाइट्स का प्रमुख खिलाड़ी बनाया गया",
+      "details": "• Event Date & Context: 19 Dec 2026 — Star raider Naveen Goyat (originating from Haryana) has been officially unveiled as the marquee player leading the Kurukshetra Knights squad for the upcoming Kabaddi Champions League Season 2.\n• Major Highlights & Figures: The tournament organizers confirmed the franchise rosters, with Goyat expected to spearhead the raiding department for the Kurukshetra-based team, bringing elite Pro Kabaddi League experience to the regional circuit.\n• Significance / Impact: His leadership is anticipated to boost the competitive profile of the tournament and inspire regional youth participation in professional contact sports across Haryana.\n• Exam Point: Naveen Goyat (Haryana) headlines the Kurukshetra Knights franchise as the icon player in Season 2 of the Kabaddi Champions League.\n• Additional Facts:\n➤ Naveen Goyat from Haryana was named the marquee/icon player for the Kurukshetra Knights.\n➤ The appointment is for Season 2 of the Kabaddi Champions League.\n➤ He brings elite Pro Kabaddi League experience to the regional franchise.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — हरियाणा के स्टार रेडर नवीन गोयत को आगामी कबड्डी चैंपियंस लीग सीजन 2 के लिए कुरुक्षेत्र नाइट्स टीम का मुख्य और मार्की खिलाड़ी घोषित किया गया है।\n• प्रमुख तथ्य व आँकड़े: टूर्नामेंट आयोजकों द्वारा जारी स्क्वाड के अनुसार, नवीन गोयत कुरुक्षेत्र फ्रेंचाइजी के रेडिंग विभाग की कमान संभालेंगे, जिससे टीम को उच्च स्तरीय पेशेवर अनुभव मिलेगा।\n• महत्व व प्रभाव: उनके जुड़ने से स्थानीय स्तर पर कबड्डी के इस बहुप्रतीक्षित टूर्नामेंट का रोमांच बढ़ेगा और हरियाणा के युवाओं को पेशेवर खेलों से जुड़ने की प्रेरणा मिलेगी।\n• परीक्षा बिंदु: कबड्डी चैंपियंस लीग सीजन 2 में नवीन गोयत कुरुक्षेत्र नाइट्स टीम का नेतृत्व कर रहे हैं।\n• अतिरिक्त तथ्य:\n➤ हरियाणा के नवीन गोयत को कुरुक्षेत्र नाइट्स का प्रमुख खिलाड़ी घोषित किया गया।\n➤ यह नियुक्ति कबड्डी चैंपियंस लीग सीजन 2 के लिए की गई है।\n➤ वह क्षेत्रीय फ्रेंचाइजी को प्रो कबड्डी लीग का उच्च स्तरीय अनुभव प्रदान करेंगे।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "lang_hi": "कबड्डी चैंपियंस लीग सीजन 2 के लिए नवीन गोयत को कुरुक्षेत्र नाइट्स का प्रमुख खिलाड़ी बनाया गया",
+      "additional_facts": [
+        "Naveen Goyat from Haryana was named the marquee/icon player for the Kurukshetra Knights.",
+        "The appointment is for Season 2 of the Kabaddi Champions League.",
+        "He brings elite Pro Kabaddi League experience to the regional franchise."
+      ],
+      "additional_facts_hi": [
+        "हरियाणा के नवीन गोयत को कुरुक्षेत्र नाइट्स का प्रमुख खिलाड़ी घोषित किया गया।",
+        "यह नियुक्ति कबड्डी चैंपियंस लीग सीजन 2 के लिए की गई है।",
+        "वह क्षेत्रीय फ्रेंचाइजी को प्रो कबड्डी लीग का उच्च स्तरीय अनुभव प्रदान करेंगे।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.haryana.gov.in"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "19 Dec 2026",
@@ -2006,10 +2348,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.mohfw.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -2067,11 +2407,10 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "19 Dec 2026",
@@ -2127,10 +2466,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -2245,10 +2582,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -2366,7 +2701,7 @@
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "LiveMint"
       ],
       "source_verification_count": 1,
       "cross_verified": false
@@ -2485,10 +2820,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://highcourtchd.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://highcourtchd.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -2718,10 +3051,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -2838,130 +3169,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
-    },
-    {
-      "date": "18 Dec 2026",
-      "region": "India",
-      "category": "Economy & Banking",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "RBI MPC Minutes Reveal 5-1 Majority Vote for 50-Bps Rate Hike",
-      "title_hi": "आरबीआई एमपीसी की बैठकों के मिनट्स में 50 आधार अंकों की दर वृद्धि के लिए 5-1 बहुमत से मतदान का खुलासा",
-      "details": "• Event Date & Context: 18 Dec 2026 — The Reserve Bank of India released Monetary Policy Committee minutes detailing a 5-1 majority vote for a 50-basis-point repo rate hike.\n• Major Highlights & Figures: Governor Sanjay Malhotra and panel members cited persistent inflation risks hovering near 6% across upcoming quarters, driving aggressive liquidity tightening.\n• Significance / Impact: This decisive tightening aims to anchor inflation expectations, maintain macroeconomic stability, and counter broadening domestic price pressures.\n• Exam Point: Under Section 45ZB of the RBI Act, 1934, the six-member MPC is statutorily mandated to maintain retail inflation within the 4% (+/- 2%) band.\n• Additional Facts:\n➤ RBI MPC minutes detailed a 5-1 majority vote for a 50-basis-point repo rate hike.\n➤ Governor Sanjay Malhotra and panel members cited persistent inflation risks near 6%.\n➤ Section 45ZB of the RBI Act, 1934 governs the six-member MPC retail inflation mandate of 4% (+/- 2%).\n• Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 18 Dec 2026 — भारतीय रिजर्व बैंक ने मौद्रिक नीति समिति के मिनट्स जारी किए, जिसमें रेपो रेट में 50 आधार अंकों की वृद्धि के लिए 5-1 बहुमत का खुलासा हुआ।\n• प्रमुख तथ्य व आँकड़े: गवर्नर संजय मल्होत्रा और पैनल सदस्यों ने 6% के करीब मंडराते मुद्रास्फीति जोखिमों का हवाला दिया, जिससे आक्रामक तरलता सख्ती को बढ़ावा मिला।\n• महत्व व प्रभाव: इस सख्ती का उद्देश्य मुद्रास्फीति उम्मीदों को स्थिर करना, व्यापक आर्थिक स्थिरता बनाए रखना और घरेलू मूल्य दबावों का मुकाबला करना है।\n• परीक्षा बिंदु: आरबीआई अधिनियम, 1934 की धारा 45ZB के तहत, छह सदस्यीय एमपीसी खुदरा मुद्रास्फीति को 4% (+/- 2%) के दायरे में रखने के लिए वैधानिक रूप से बाध्य है।\n• अतिरिक्त तथ्य:\n➤ आरबीआई एमपीसी मिनट्स में 50 आधार अंकों की रेपो रेट वृद्धि के लिए 5-1 बहुमत का खुलासा हुआ।\n➤ गवर्नर संजय मल्होत्रा और पैनल सदस्यों ने 6% के करीब मुद्रास्फीति जोखिमों का हवाला दिया।\n➤ आरबीआई अधिनियम 1934 की धारा 45ZB छह सदस्यीय एमपीसी को 4% (+/- 2%) मुद्रास्फीति लक्ष्य का अधिकार देती है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
-      "lang_hi": "आरबीआई एमपीसी की बैठकों के मिनट्स में 50 आधार अंकों की दर वृद्धि के लिए 5-1 बहुमत से मतदान का खुलासा",
-      "additional_facts": [
-        "RBI MPC minutes detailed a 5-1 majority vote for a 50-basis-point repo rate hike.",
-        "Governor Sanjay Malhotra and panel members cited persistent inflation risks near 6%.",
-        "Section 45ZB of the RBI Act, 1934 governs the six-member MPC retail inflation mandate of 4% (+/- 2%)."
-      ],
-      "additional_facts_hi": [
-        "आरबीआई एमपीसी मिनट्स में 50 आधार अंकों की रेपो रेट वृद्धि के लिए 5-1 बहुमत का खुलासा हुआ।",
-        "गवर्नर संजय मल्होत्रा और पैनल सदस्यों ने 6% के करीब मुद्रास्फीति जोखिमों का हवाला दिया।",
-        "आरबीआई अधिनियम 1934 की धारा 45ZB छह सदस्यीय एमपीसी को 4% (+/- 2%) मुद्रास्फीति लक्ष्य का अधिकार देती है।"
-      ],
-      "official_source_url": "https://www.education.gov.in/",
-      "official_source_domain": "education.gov.in",
-      "official_source_urls": [
-        "https://www.education.gov.in/",
-        "https://www.rbi.org.in/",
-        "https://indiacode.gov.in/"
-      ],
-      "official_source_domains": [
-        "education.gov.in",
-        "rbi.org.in",
-        "indiacode.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "education.gov.in",
-          "label": "www.education.gov.in",
-          "url": "https://www.education.gov.in/"
-        },
-        {
-          "domain": "rbi.org.in",
-          "label": "www.rbi.org.in",
-          "url": "https://www.rbi.org.in/"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
-    },
-    {
-      "date": "18 Dec 2026",
-      "region": "India",
-      "category": "Sports",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "India Scripts History with Maiden Bronze Medal at World Squash Team Championships",
-      "title_hi": "भारत ने विश्व स्क्वैश टीम चैंपियनशिप में पहला कांस्य पदक जीतकर रचा इतिहास",
-      "details": "• Event Date & Context: December 2026 — India achieved a historic milestone by securing its maiden bronze medal at the World Squash Team Championships held in Cairo, Egypt.\n• Major Highlights & Figures: Despite a valiant 1-2 semi-final loss to higher-ranked France, Indian athlete Velavan Senthilkumar secured a stellar win (8-11, 11-9, 11-6, 11-4) over Baptiste Masotti to propel India onto the podium.\n• Significance / Impact: This podium finish marks a watershed moment for Indian squash, elevating the nation's global stature as the sport prepares for major multi-discipline events.\n• Exam Point: The World Squash Team Championships are governed by the World Squash Federation (WSF), with India emerging as a competitive force in international squash circuits.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: दिसंबर 2026 — भारत ने काहिरा, मिस्र में आयोजित विश्व स्क्वैश टीम चैंपियनशिप में अपना पहला कांस्य पदक हासिल करके एक ऐतिहासिक मील का पत्थर छुआ।\n• प्रमुख तथ्य व आँकड़े: उच्च रैंकिंग वाले फ्रांस से सेमीफाइनल में 1-2 से हारने के बावजूद, भारतीय एथलीट वेलवन सेंथिलकुमार ने बैप्टिस्ट मासोटी पर शानदार जीत (8-11, 11-9, 11-6, 11-4) दर्ज कर भारत को पोडियम तक पहुँचाया।\n• महत्व व प्रभाव: यह पोडियम फिनिश भारतीय स्क्वैश के लिए एक महत्वपूर्ण मोड़ है, जो बहु-विषयक प्रतियोगिताओं से पहले वैश्विक स्तर पर देश की स्थिति को मजबूत करता है।\n• परीक्षा बिंदु: विश्व स्क्वैश टीम चैंपियनशिप विश्व स्क्वैश महासंघ (WSF) द्वारा नियंत्रित की जाती है, जिसमें भारत अंतरराष्ट्रीय स्क्वैश सर्किट में एक प्रतिस्पर्धी शक्ति के रूप में उभरा है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "lang_hi": "भारत ने विश्व स्क्वैश टीम चैंपियनशिप में पहला कांस्य पदक जीतकर रचा इतिहास",
-      "additional_facts": [
-        "India secured its maiden bronze medal at the World Squash Team Championships held in Cairo, Egypt in December 2026.",
-        "Velavan Senthilkumar secured a win of 8-11, 11-9, 11-6, 11-4 over Baptiste Masotti after a 1-2 semi-final loss to France.",
-        "The World Squash Team Championships are governed by the World Squash Federation (WSF)."
-      ],
-      "additional_facts_hi": [
-        "भारत ने दिसंबर 2026 में काहिरा, मिस्र में आयोजित विश्व स्क्वैश टीम चैंपियनशिप में अपना पहला कांस्य पदक हासिल किया।",
-        "फ्रांस से सेमीफाइनल में हारने के बाद वेलवन सेंथिलकुमार ने बैप्टिस्ट मासोटी को 8-11, 11-9, 11-6, 11-4 से हराया।",
-        "विश्व स्क्वैश टीम चैंपियनशिप विश्व स्क्वैश महासंघ (WSF) द्वारा नियंत्रित की जाती है।"
-      ],
-      "official_source_url": "http://yas.gov.in/",
-      "official_source_domain": "yas.gov.in",
-      "official_source_urls": [
-        "http://yas.gov.in/",
-        "https://www.kheloindia.gov.in/",
-        "https://indiacode.gov.in"
-      ],
-      "official_source_domains": [
-        "yas.gov.in",
-        "kheloindia.gov.in",
-        "indiacode.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "yas.gov.in",
-          "label": "www.yas.gov.in",
-          "url": "http://yas.gov.in/"
-        },
-        {
-          "domain": "kheloindia.gov.in",
-          "label": "www.kheloindia.gov.in",
-          "url": "https://www.kheloindia.gov.in/"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3671,10 +3880,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4029,10 +4236,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4097,6 +4302,57 @@
     }
   ],
   "long_form_items": [
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Defense & Security",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Goa Shipyard Limited Secures Major Contract to Construct Three Next-Generation Corvettes for the Indian Navy",
+      "title_hi": "गोवा शिपyard लिमिटेड ने भारतीय नौसेना के लिए तीन अगली पीढ़ी की कोरवेट के निर्माण हेतु प्रमुख अनुबंध प्राप्त किया",
+      "details": "• Key Event Date & Context: On 19 Dec 2026, Goa Shipyard Limited (GSL) officially secured a landmark shipbuilding order to construct three Next-Generation Corvettes (NGC) for the Indian Navy, significantly boosting indigenous defense manufacturing and naval combat readiness.\n• Key Provisions, Outlays & Technical Specifications: The multi-crore contract involves building advanced, heavily armed, and stealth-configured surface combatants equipped with state-of-the-art indigenous sensors, anti-surface warfare (ASW) suites, anti-ship missiles, and modern electronic warfare systems. These corvettes are designed to operate across diverse maritime terrains in the Indo-Pacific region.\n• Institutional & Strategic Linkages: This procurement aligns with the Ministry of Defence’s 'Aatmanirbhar Bharat' (Self-Reliant India) and 'Make in India' mandates, reducing foreign dependency in defense production and strengthening Public Sector Undertakings (PSUs) like GSL.\n• Regional & Sectoral Impact: The deal reinforces India's shipbuilding ecosystem, generating high-end engineering employment, stimulating MSME defense component suppliers, and enhancing the Indian Navy's blue-water projection capabilities against emerging geopolitical challenges.\n• Additional Points: GSL has a proven track record of delivering specialized patrol vessels, anti-submarine warfare shallow water craft (ASW-SWC), and landing craft utilities to the Indian Navy and friendly foreign countries.\n• Exam Perspective: Essential for UPSC Civil Services and CDS/NDA exams under 'Defense Acquisitions', 'Indigenization of Defense Production', and 'Naval Fleet Expansion'.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
+      "details_hi": "• प्रमुख घटना तिथि व संदर्भ: 19 दिसंबर 2026 को गोवा शिपयार्ड लिमिटेड (GSL) ने भारतीय नौसेना के लिए तीन अगली पीढ़ी की कोरवेट (NGC) के निर्माण हेतु एक महत्वपूर्ण पोत-निर्माण अनुबंध प्राप्त किया, जिससे स्वदेशी रक्षा विनिर्माण और नौसैनिक युद्धक क्षमताओं को बड़ा बढ़ावा मिला है।\n• प्रमुख प्रावधान, परिव्यय एवं तकनीकी विशिष्टियाँ: इस बहु-करोड़ अनुबंध में उन्नत, भारी हथियारों से लैस और स्टील्थ-कॉन्फ़िगरेशन वाले सतही युद्धपोतों का निर्माण शामिल है, जो अत्याधुनिक स्वदेशी सेंसर, पनडुब्बी रोधी युद्ध (ASW) सूट, एंटी-शिप मिसाइल और आधुनिक इलेक्ट्रॉनिक युद्ध प्रणालियों से लैस होंगे।\n• संस्थागत व रणनीतिक आयाम: यह अनुबंध रक्षा मंत्रालय के 'आत्मनिर्भर भारत' और 'मेक इन इंडिया' अभियानों के अनुरूप है, जिससे रक्षा उत्पादन में विदेशी निर्भरता कम होगी और सार्वजनिक क्षेत्र के उपक्रमों (PSUs) को मजबूती मिलेगी।\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: इस समझौते से भारत के जहाज निर्माण पारिस्थितिकी तंत्र को मजबूती मिलेगी, उच्च-स्तरीय इंजीनियरिंग रोजगार सृजित होंगे और भारतीय नौसेना की ब्लू-वाटर प्रक्षेपण क्षमता में वृद्धि होगी।\n• अतिरिक्त बिंदु: GSL के पास भारतीय नौसेना और मित्र विदेशी देशों को विशेष गश्ती जहाजों और पनडुब्बी रोधी युद्धक नौकाओं की आपूर्ति करने का एक मजबूत ट्रैक रिकॉर्ड रहा है।\n• परीक्षा दृष्टिकोण: यूपीएससी सिविल सेवा और सीडीएस/एनडीए परीक्षाओं के लिए 'रक्षा अधिग्रहण', 'रक्षा उत्पादन का स्वदेशीकरण' और 'नौसैनिक बेड़े के विस्तार' के अंतर्गत अत्यंत उपयोगी।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
+      "lang_hi": "गोवा शिपyard लिमिटेड ने भारतीय नौसेना के लिए तीन अगली पीढ़ी की कोरवेट के निर्माण हेतु प्रमुख अनुबंध प्राप्त किया",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.mod.gov.in/",
+        "https://www.greentribunal.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "mod.gov.in",
+        "greentribunal.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "greentribunal.gov.in",
+          "label": "www.greentribunal.gov.in",
+          "url": "https://www.greentribunal.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false
+    },
     {
       "date": "19 Dec 2026",
       "region": "India",
@@ -4193,11 +4449,10 @@
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://sansad.in/ls, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://sansad.in/ls, https://www.mod.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false
     },
     {
@@ -4295,10 +4550,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.dst.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.dst.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false
     },
@@ -4608,10 +4861,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://dbtindia.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://dbtindia.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false
     },
@@ -4659,10 +4910,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.isro.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.isro.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false
     },
@@ -4812,10 +5061,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/, https://www.indiabudget.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false
     },
@@ -4913,10 +5160,11 @@
       "official_source_label": "Official Website: https://www.dst.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.dst.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "verified_sources": [
+        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false
     },
     {
@@ -5128,6 +5376,66 @@
     {
       "date": "19 Dec 2026",
       "region": "India",
+      "category": "Governance",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "NITI Aayog National Workshop on Leadership as a Mission",
+      "title_hi": "नीति आयोग 'लीडरशिप एज ए मिशन' पर राष्ट्रीय कार्यशाला",
+      "details": "• Event Date & Context: 19 Dec 2026 — • Key Event: NITI Aayog organized the first National Workshop on “Leadership as a Mission” to mark 25 years of Prime Minister Shri Narendra Modi’s tenure as Head of Government.\n• Major Highlights: The workshop focused on governance models, administrative reforms, and the evolution of public service delivery under the PM’s leadership since his time as Chief Minister.\n• Significance: It aimed to synthesize best practices in leadership and institutional capacity building to align with the vision of Viksit Bharat @2047.\n• Exam Point: NITI Aayog acts as the premier policy think tank of the Government of India, providing directional and policy inputs for national development.\n• Additional Facts:\n➤ NITI Aayog organized the first National Workshop on Leadership as a Mission to mark 25 years of Prime Minister Shri Narendra Modi's tenure as Head of Government.\n➤ The workshop focused on governance models, administrative reforms, and public service delivery to align with the vision of Viksit Bharat @2047.\n➤ NITI Aayog serves as the premier policy think tank of the Government of India for national development.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.niti.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — • मुख्य बिंदु: नीति आयोग ने प्रधानमंत्री श्री नरेंद्र मोदी के सरकार प्रमुख के रूप में 25 वर्ष पूरे होने पर 'लीडरशिप एज ए मिशन' पर पहली राष्ट्रीय कार्यशाला आयोजित की।\n• प्रमुख तथ्य: कार्यशाला में शासन मॉडल, प्रशासनिक सुधार और प्रधानमंत्री के नेतृत्व में सार्वजनिक सेवा वितरण के विकास पर चर्चा की गई।\n• महत्व: इसका उद्देश्य विकसित भारत @2047 के दृष्टिकोण के अनुरूप नेतृत्व और संस्थागत क्षमता निर्माण में सर्वोत्तम प्रथाओं को एकीकृत करना है।\n• परीक्षा बिंदु: नीति आयोग भारत सरकार का प्रमुख नीति थिंक टैंक है, जो राष्ट्रीय विकास के लिए दिशात्मक और नीतिगत इनपुट प्रदान करता है।\n• अतिरिक्त तथ्य:\n➤ नीति आयोग ने प्रधानमंत्री श्री नरेंद्र मोदी के सरकार प्रमुख के रूप में 25 वर्ष पूरे होने पर 'लीडरशिप एज ए मिशन' पर पहली राष्ट्रीय कार्यशाला आयोजित की।\n➤ कार्यशाला का मुख्य उद्देश्य विकसित भारत @2047 के दृष्टिकोण के अनुरूप शासन मॉडल, प्रशासनिक सुधार और सार्वजनिक सेवा वितरण पर चर्चा करना था।\n➤ नीति आयोग भारत सरकार का प्रमुख नीति थिंक टैंक है जो राष्ट्रीय विकास के लिए नीतिगत इनपुट प्रदान करता है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.niti.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "नीति आयोग 'लीडरशिप एज ए मिशन' पर राष्ट्रीय कार्यशाला",
+      "additional_facts": [
+        "NITI Aayog organized the first National Workshop on Leadership as a Mission to mark 25 years of Prime Minister Shri Narendra Modi's tenure as Head of Government.",
+        "The workshop focused on governance models, administrative reforms, and public service delivery to align with the vision of Viksit Bharat @2047.",
+        "NITI Aayog serves as the premier policy think tank of the Government of India for national development."
+      ],
+      "additional_facts_hi": [
+        "नीति आयोग ने प्रधानमंत्री श्री नरेंद्र मोदी के सरकार प्रमुख के रूप में 25 वर्ष पूरे होने पर 'लीडरशिप एज ए मिशन' पर पहली राष्ट्रीय कार्यशाला आयोजित की।",
+        "कार्यशाला का मुख्य उद्देश्य विकसित भारत @2047 के दृष्टिकोण के अनुरूप शासन मॉडल, प्रशासनिक सुधार और सार्वजनिक सेवा वितरण पर चर्चा करना था।",
+        "नीति आयोग भारत सरकार का प्रमुख नीति थिंक टैंक है जो राष्ट्रीय विकास के लिए नीतिगत इनपुट प्रदान करता है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.niti.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "niti.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "niti.gov.in",
+          "label": "www.niti.gov.in",
+          "url": "https://www.niti.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.niti.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.niti.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
       "category": "Infrastructure & Railways",
       "source_badge": "CA",
       "is_pib": false,
@@ -5232,10 +5540,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5454,10 +5760,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5512,10 +5816,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
