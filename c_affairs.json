@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-19T10:07:29.209233+05:30",
-  "last_updated_ist": "19 Dec 2026, 10:07 AM IST",
+  "last_successful_run_ist": "2026-12-19T12:00:44.525180+05:30",
+  "last_updated_ist": "19 Dec 2026, 12:00 PM IST",
   "incremental_lookback_hours": 6,
   "window": "12 Dec 2026 to 19 Dec 2026",
   "short_notes_window": "12 Dec 2026 to 19 Dec 2026",
@@ -11,25 +11,15 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (12 Dec 2026 to 19 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 53,
+  "short_notes_count": 61,
   "total_count": 43,
-  "long_form_count": 19,
+  "long_form_count": 20,
   "pib_count": 14,
   "short_notes_official_links": [
     {
-      "domain": "mohfw.gov.in",
-      "label": "www.mohfw.gov.in",
-      "url": "https://www.mohfw.gov.in/"
-    },
-    {
-      "domain": "icmr.gov.in",
-      "label": "www.icmr.gov.in",
-      "url": "https://www.icmr.gov.in/"
-    },
-    {
-      "domain": "indiacode.gov.in",
-      "label": "www.indiacode.gov.in",
-      "url": "https://indiacode.gov.in"
+      "domain": "commerce.gov.in",
+      "label": "www.commerce.gov.in",
+      "url": "https://www.commerce.gov.in/"
     },
     {
       "domain": "pib.gov.in",
@@ -37,9 +27,19 @@
       "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
     },
     {
-      "domain": "india.gov.in",
-      "label": "www.india.gov.in",
-      "url": "https://www.india.gov.in/"
+      "domain": "sci.gov.in",
+      "label": "www.sci.gov.in",
+      "url": "https://www.sci.gov.in/"
+    },
+    {
+      "domain": "indiacode.gov.in",
+      "label": "www.indiacode.gov.in",
+      "url": "https://indiacode.gov.in"
+    },
+    {
+      "domain": "education.gov.in",
+      "label": "www.education.gov.in",
+      "url": "https://www.education.gov.in/"
     },
     {
       "domain": "rbi.org.in",
@@ -47,14 +47,14 @@
       "url": "https://www.rbi.org.in/"
     },
     {
-      "domain": "csharyana.gov.in",
-      "label": "www.csharyana.gov.in",
-      "url": "https://csharyana.gov.in/"
+      "domain": "haryana.gov.in",
+      "label": "www.haryana.gov.in",
+      "url": "https://www.haryana.gov.in"
     },
     {
-      "domain": "haryanaassembly.gov.in",
-      "label": "www.haryanaassembly.gov.in",
-      "url": "https://haryanaassembly.gov.in/"
+      "domain": "moef.gov.in",
+      "label": "www.moef.gov.in",
+      "url": "https://moef.gov.in/"
     },
     {
       "domain": "meity.gov.in",
@@ -67,24 +67,34 @@
       "url": "https://www.dst.gov.in/"
     },
     {
+      "domain": "mohfw.gov.in",
+      "label": "www.mohfw.gov.in",
+      "url": "https://www.mohfw.gov.in/"
+    },
+    {
+      "domain": "icmr.gov.in",
+      "label": "www.icmr.gov.in",
+      "url": "https://www.icmr.gov.in/"
+    },
+    {
+      "domain": "india.gov.in",
+      "label": "www.india.gov.in",
+      "url": "https://www.india.gov.in/"
+    },
+    {
+      "domain": "csharyana.gov.in",
+      "label": "www.csharyana.gov.in",
+      "url": "https://csharyana.gov.in/"
+    },
+    {
+      "domain": "haryanaassembly.gov.in",
+      "label": "www.haryanaassembly.gov.in",
+      "url": "https://haryanaassembly.gov.in/"
+    },
+    {
       "domain": "mod.gov.in",
       "label": "www.mod.gov.in",
       "url": "https://www.mod.gov.in/"
-    },
-    {
-      "domain": "haryana.gov.in",
-      "label": "www.haryana.gov.in",
-      "url": "https://www.haryana.gov.in"
-    },
-    {
-      "domain": "sci.gov.in",
-      "label": "www.sci.gov.in",
-      "url": "https://www.sci.gov.in/"
-    },
-    {
-      "domain": "education.gov.in",
-      "label": "www.education.gov.in",
-      "url": "https://www.education.gov.in/"
     },
     {
       "domain": "yas.gov.in",
@@ -95,47 +105,240 @@
       "domain": "kheloindia.gov.in",
       "label": "www.kheloindia.gov.in",
       "url": "https://www.kheloindia.gov.in/"
-    },
-    {
-      "domain": "moef.gov.in",
-      "label": "www.moef.gov.in",
-      "url": "https://moef.gov.in/"
-    },
-    {
-      "domain": "commerce.gov.in",
-      "label": "www.commerce.gov.in",
-      "url": "https://www.commerce.gov.in/"
-    },
-    {
-      "domain": "mospi.gov.in",
-      "label": "www.mospi.gov.in",
-      "url": "https://www.mospi.gov.in/"
     }
   ],
   "short_notes_official_urls": [
-    "https://www.mohfw.gov.in/",
-    "https://www.icmr.gov.in/",
-    "https://indiacode.gov.in",
+    "https://www.commerce.gov.in/",
     "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-    "https://www.india.gov.in/",
+    "https://www.sci.gov.in/",
+    "https://indiacode.gov.in",
+    "https://www.education.gov.in/",
     "https://www.rbi.org.in/",
-    "https://csharyana.gov.in/",
-    "https://haryanaassembly.gov.in/",
+    "https://www.haryana.gov.in",
+    "https://moef.gov.in/",
     "https://www.meity.gov.in/",
     "https://www.dst.gov.in/",
+    "https://www.mohfw.gov.in/",
+    "https://www.icmr.gov.in/",
+    "https://www.india.gov.in/",
+    "https://csharyana.gov.in/",
+    "https://haryanaassembly.gov.in/",
     "https://www.mod.gov.in/",
-    "https://www.haryana.gov.in",
-    "https://www.sci.gov.in/",
-    "https://www.education.gov.in/",
     "http://yas.gov.in/",
-    "https://www.kheloindia.gov.in/",
-    "https://moef.gov.in/",
-    "https://www.commerce.gov.in/",
-    "https://www.mospi.gov.in/"
+    "https://www.kheloindia.gov.in/"
   ],
   "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body, ministry, or official authority. It is made only for educational purposes. Always verify government schemes, policies, dates, and information through official government websites. We provide some links so you can verify information, and you can also verify information from other official government websites on your own.",
   "short_notes_disclaimer_hi": "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था, मंत्रालय या आधिकारिक प्राधिकरण का प्रतिनिधित्व नहीं करता है। यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, नीतियों, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट के माध्यम से पुष्टि करें। सुविधा के लिए हम कुछ लिंक देते हैं, और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं जानकारी सत्यापित कर सकते हैं।",
   "short_notes": [
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "International Relations",
+      "question": "How many EU bank branches has India agreed to allow over a four-year period under the Free Trade Agreement (FTA) framework?",
+      "question_hi": "मुक्त व्यापार समझौते (FTA) के ढांचे के तहत भारत ने चार वर्ष की अवधि में यूरोपीय संघ (EU) की कितनी बैंक शाखाओं को अनुमति देने पर सहमति व्यक्त की है?",
+      "answer": "15 EU bank branches over four years.",
+      "answer_hi": "चार वर्षों में 15 यूरोपीय संघ बैंक शाखाएँ।",
+      "text": "How many EU bank branches has India agreed to allow over a four-year period under the Free Trade Agreement (FTA) framework?",
+      "text_hi": "मुक्त व्यापार समझौते (FTA) के ढांचे के तहत भारत ने चार वर्ष की अवधि में यूरोपीय संघ (EU) की कितनी बैंक शाखाओं को अनुमति देने पर सहमति व्यक्त की है?",
+      "additional_facts": [
+        "In return, Indian payment firms can enter Europe, building on India's strength in UPI.",
+        "The reciprocal agreement aims to deepen financial integration between India and the European Union."
+      ],
+      "additional_facts_hi": [
+        "इसके बदले में, भारतीय भुगतान कंपनियाँ यूपीआई (UPI) में भारत की ताकत के आधार पर यूरोप में प्रवेश कर सकती हैं।",
+        "इस पारस्परिक समझौते का उद्देश्य भारत और यूरोपीय संघ के बीच वित्तीय एकीकरण को गहरा करना है।"
+      ],
+      "verified_sources": [
+        "Economic Times",
+        "LiveMint",
+        "The Hindu"
+      ],
+      "cross_verified": true
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Governance & Administration",
+      "question": "Which former Supreme Court judge is heading the grievance committee reviewing candidate complaints regarding CLAT 2027 marks calculation and exam centre irregularities?",
+      "question_hi": "CLAT 2027 के अंकों की गणना और परीक्षा केंद्र की अनियमितताओं से संबंधित उम्मीदवारों की शिकायतों की समीक्षा करने वाली शिकायत समिति की अध्यक्षता कौन से पूर्व सर्वोच्च न्यायालय के न्यायाधीश कर रहे हैं?",
+      "answer": "Justice M.R. Shah",
+      "answer_hi": "न्यायमूर्ति एम.आर. शाह",
+      "text": "Which former Supreme Court judge is heading the grievance committee reviewing candidate complaints regarding CLAT 2027 marks calculation and exam centre irregularities?",
+      "text_hi": "CLAT 2027 के अंकों की गणना और परीक्षा केंद्र की अनियमितताओं से संबंधित उम्मीदवारों की शिकायतों की समीक्षा करने वाली शिकायत समिति की अध्यक्षता कौन से पूर्व सर्वोच्च न्यायालय के न्यायाधीश कर रहे हैं?",
+      "additional_facts": [
+        "Candidates demanded a re-test following allegations of answer key errors in CLAT 2027.",
+        "The grievance redressal portal for candidates was kept open till December 24."
+      ],
+      "additional_facts_hi": [
+        "CLAT 2027 में उत्तर कुंजी (answer key) में त्रुटियों के आरोपों के बाद उम्मीदवारों ने पुन: परीक्षा (re-test) की मांग की।",
+        "उम्मीदवारों के लिए शिकायत निवारण पोर्टल 24 दिसंबर तक खुला रखा गया था।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Governance & Welfare",
+      "question": "How many Aadhaar numbers of deceased persons have been deactivated by the Unique Identification Authority of India (UIDAI) to prevent identity fraud?",
+      "question_hi": "पहचान की धोखाधड़ी को रोकने के लिए भारतीय विशिष्ट पहचान प्राधिकरण (UIDAI) द्वारा मृत व्यक्तियों के कितने आधार नंबरों को निष्क्रिय कर दिया गया है?",
+      "answer": "Over 3 crore Aadhaar numbers.",
+      "answer_hi": "3 करोड़ से अधिक आधार नंबर।",
+      "text": "How many Aadhaar numbers of deceased persons have been deactivated by the Unique Identification Authority of India (UIDAI) to prevent identity fraud?",
+      "text_hi": "पहचान की धोखाधड़ी को रोकने के लिए भारतीय विशिष्ट पहचान प्राधिकरण (UIDAI) द्वारा मृत व्यक्तियों के कितने आधार नंबरों को निष्क्रिय कर दिया गया है?",
+      "additional_facts": [
+        "The deactivated Aadhaar numbers will never be assigned to any other individual.",
+        "This measure prevents unauthorized use of Aadhaar credentials to access welfare benefits and other services."
+      ],
+      "additional_facts_hi": [
+        "निष्क्रिय किए गए आधार नंबर कभी भी किसी अन्य व्यक्ति को नहीं सौंपे जाएंगे।",
+        "यह उपाय कल्याणकारी योजनाओं और अन्य सेवाओं तक पहुँचने के लिए आधार विवरण के अनधिकृत उपयोग को रोकता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "question": "According to a Morgan Stanley report, the Eighth Pay Commission may raise the government salary and pension bill by up to what percentage of GDP?",
+      "question_hi": "मॉर्गन स्टेनली की रिपोर्ट के अनुसार, आठवां वेतन आयोग सरकारी वेतन और पेंशन बिल को सकल घरेलू उत्पाद (GDP) के कितने प्रतिशत तक बढ़ा सकता है?",
+      "answer": "Up to 1% of GDP.",
+      "answer_hi": "जीडीपी के 1% तक।",
+      "text": "According to a Morgan Stanley report, the Eighth Pay Commission may raise the government salary and pension bill by up to what percentage of GDP?",
+      "text_hi": "मॉर्गन स्टेनली की रिपोर्ट के अनुसार, आठवां वेतन आयोग सरकारी वेतन और पेंशन बिल को सकल घरेलू उत्पाद (GDP) के कितने प्रतिशत तक बढ़ा सकता है?",
+      "additional_facts": [
+        "The pay revisions are expected to increase central wages and pensions mainly through arrears.",
+        "Panel recommendations for 4.85 million central government employees and 6.87 million pensioners are due in 2027."
+      ],
+      "additional_facts_hi": [
+        "वेतन संशोधनों से मुख्य रूप से एरियर के माध्यम से केंद्रीय वेतन और पेंशन में वृद्धि होने की उम्मीद है।",
+        "48.5 लाख केंद्रीय कर्मचारियों और 68.7 लाख पेंशनभोगियों के लिए पैनल की सिफारिशें 2027 में आनी हैं।"
+      ],
+      "verified_sources": [
+        "Economic Times"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "Haryana",
+      "category": "Law & Order",
+      "question": "Which police unit made a major breakthrough by arresting three wanted shooters linked to the Rohtak Milan Dhaba murders from Tripura?",
+      "question_hi": "किस पुलिस इकाई ने त्रिपुरा से रोहतक मिलन ढाबा हत्या मामले में जुड़े तीन वांछित शूटरों को गिरफ्तार करके एक बड़ी सफलता हासिल की है?",
+      "answer": "Delhi Police Special Cell",
+      "answer_hi": "दिल्ली पुलिस स्पेशल सेल",
+      "text": "Which police unit made a major breakthrough by arresting three wanted shooters linked to the Rohtak Milan Dhaba murders from Tripura?",
+      "text_hi": "किस पुलिस इकाई ने त्रिपुरा से रोहतक मिलन ढाबा हत्या मामले में जुड़े तीन वांछित शूटरों को गिरफ्तार करके एक बड़ी सफलता हासिल की है?",
+      "additional_facts": [
+        "The arrested shooters had links to multiple Delhi and Haryana killings.",
+        "The operation involved coordinated tracking across state borders leading to Tripura."
+      ],
+      "additional_facts_hi": [
+        "गिरफ्तार किए गए शूटरों के दिल्ली और हरियाणा में कई हत्याओं से तार जुड़े थे।",
+        "इस अभियान में त्रिपुरा तक राज्यों की सीमाओं के पार समन्वित ट्रैकिंग शामिल थी।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Environment & Ecology",
+      "question": "An injured wild goat of which endangered species was recently spotted close to the fenced Line of Control (LoC) near Silikot village in Baramulla's Uri?",
+      "question_hi": "बारामूला के उरी में सिलिककोट गांव के पास नियंत्रण रेखा (LoC) के पास किस लुप्तप्राय प्रजाति की एक घायल जंगली बकरी को हाल ही में देखा गया?",
+      "answer": "Kashmir markhor",
+      "answer_hi": "कश्मीरी मारखोर",
+      "text": "An injured wild goat of which endangered species was recently spotted close to the fenced Line of Control (LoC) near Silikot village in Baramulla's Uri?",
+      "text_hi": "बारामूला के उरी में सिलिककोट गांव के पास नियंत्रण रेखा (LoC) के पास किस लुप्तप्राय प्रजाति की एक घायल जंगली बकरी को हाल ही में देखा गया?",
+      "additional_facts": [
+        "The spotting brought the spotlight back on its divided habitat near the LoC.",
+        "The Border Police Post near the LoC informed the wildlife department about the injured animal."
+      ],
+      "additional_facts_hi": [
+        "इस देखे जाने से नियंत्रण रेखा के पास इसके विभाजित आवास पर फिर से ध्यान केंद्रित हुआ है।",
+        "नियंत्रण रेखा के पास की सीमा पुलिस चौकी ने वन्यजीव विभाग को घायल जानवर के बारे में सूचित किया था।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Awards & Personalities",
+      "question": "Who is the President of the Indian Society for Mathematical Modelling and Computer Simulation (ISMMACS) who observed that AI and large language models are rooted in mathematics?",
+      "question_hi": "इंडियन सोसाइटी फॉर मैथमेटिकल मॉडलिंग एंड कंप्यूटर सिमुलेशन (ISMMACS) के अध्यक्ष कौन हैं जिन्होंने टिप्पणी की कि एआई (AI) और बड़े भाषा मॉडल गणित पर आधारित हैं?",
+      "answer": "B. V. Rathish Kumar",
+      "answer_hi": "बी. वी. रातीश कुमार",
+      "text": "Who is the President of the Indian Society for Mathematical Modelling and Computer Simulation (ISMMACS) who observed that AI and large language models are rooted in mathematics?",
+      "text_hi": "इंडियन सोसाइटी फॉर मैथमेटिकल मॉडलिंग एंड कंप्यूटर सिमुलेशन (ISMMACS) के अध्यक्ष कौन हैं जिन्होंने टिप्पणी की कि एआई (AI) और बड़े भाषा मॉडल गणित पर आधारित हैं?",
+      "additional_facts": [
+        "He noted that emerging fields like reduced-order modelling are fundamentally rooted in mathematics.",
+        "His remarks were made at a technical event highlighting mathematical applications in technological innovation."
+      ],
+      "additional_facts_hi": [
+        "उन्होंने उल्लेख किया कि रिड्यूस्ड-ऑर्डर मॉडलिंग जैसे उभरते हुए क्षेत्र मौलिक रूप से गणित में निहित हैं।",
+        "उनकी यह टिप्पणी तकनीकी नवाचार में गणितीय अनुप्रयोगों को उजागर करने वाले एक तकनीकी कार्यक्रम में आई।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Education & Institutions",
+      "question": "Where is the Phule, Ambedkar Centre for Philosophical and English Training (PACKPET) located, which combines education with social transformation?",
+      "question_hi": "फुले, अम्बेडकर सेंटर फॉर फिलॉसॉफिकल एंड इंग्लिश ट्रेनिंग (PACKPET) कहाँ स्थित है, जो शिक्षा को सामाजिक परिवर्तन के साथ जोड़ता है?",
+      "answer": "Tellapur in Sangareddy district (Telangana)",
+      "answer_hi": "संगारेड्डी जिले का तेल्लापुर (तेलंगाना)",
+      "text": "Where is the Phule, Ambedkar Centre for Philosophical and English Training (PACKPET) located, which combines education with social transformation?",
+      "text_hi": "फुले, अम्बेडकर सेंटर फॉर फिलॉसॉफिकल एंड इंग्लिश ट्रेनिंग (PACKPET) कहाँ स्थित है, जो शिक्षा को सामाजिक परिवर्तन के साथ जोड़ता है?",
+      "additional_facts": [
+        "PACKPET is an unusual institution focused on philosophical and English training.",
+        "It promotes the ideas of Mahatma Phule and Dr. B.R. Ambedkar."
+      ],
+      "additional_facts_hi": [
+        "PACKPET एक असाधारण संस्थान है जो दार्शनिक और अंग्रेजी प्रशिक्षण पर केंद्रित है।",
+        "यह महात्मा फुले और डॉ. बी.आर. अम्बेडकर के विचारों को बढ़ावा देता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Health & Safety",
+      "question": "The Food and Drug Administration (FDA) intensified a crackdown leading to the closure of over 40 eateries in which major Indian city?",
+      "question_hi": "खाद्य एवं औषधि प्रशासन (FDA) ने किस प्रमुख भारतीय शहर में 40 से अधिक भोजनालयों को बंद करने की कार्रवाई तेज कर दी है?",
+      "answer": "Mumbai",
+      "answer_hi": "मुंबई",
+      "text": "The Food and Drug Administration (FDA) intensified a crackdown leading to the closure of over 40 eateries in which major Indian city?",
+      "text_hi": "खाद्य एवं औषधि प्रशासन (FDA) ने किस प्रमुख भारतीय शहर में 40 से अधिक भोजनालयों को बंद करने की कार्रवाई तेज कर दी है?",
+      "additional_facts": [
+        "Restaurants including MH99 Burger, Chinese Wok, and Five Spice China Box were shut down.",
+        "The crackdown was carried out under the provisions of the Food Safety and Standards Act."
+      ],
+      "additional_facts_hi": [
+        "एमएच99 बर्गर, चाइनीज वॉक और फाइव स्पाइस चाइना बॉक्स सहित कई रेस्तरां बंद कर दिए गए।",
+        "यह कार्रवाई खाद्य सुरक्षा और मानक अधिनियम (Food Safety and Standards Act) के प्रावधानों के तहत की गई।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
     {
       "date": "19 Dec 2026",
       "region": "India",
@@ -666,16 +869,16 @@
       "category": "Sports",
       "question": "Which country did India face in the semi-finals before securing its maiden bronze medal at the 2024 WSF World Squash Team Championships in Cairo, Egypt?",
       "question_hi": "काहिरा, मिस्र में आयोजित 2024 WSF विश्व स्क्वैश टीम चैंपियनशिप में अपना पहला कांस्य पदक हासिल करने से पहले भारत ने सेमीफाइनल में किस देश का सामना किया था?",
-      "answer": "India secured the historic bronze medal at the WSF World Squash Team Championships in Cairo, Egypt (2024 edition) after a 1-2 semi-final loss against France.",
+      "answer": "India secured the historic bronze medal at the 2024 WSF World Squash Team Championships held in Cairo, Egypt, after a 1-2 semi-final loss against France.",
       "answer_hi": "भारत ने काहिरा, मिस्र में आयोजित 2024 WSF विश्व स्क्वैश टीम चैंपियनशिप के सेमीफाइनल में फ्रांस के खिलाफ 1-2 से हारने के बाद ऐतिहासिक कांस्य पदक हासिल किया।",
       "text": "Which country did India face in the semi-finals before securing its maiden bronze medal at the 2024 WSF World Squash Team Championships in Cairo, Egypt?",
       "text_hi": "काहिरा, मिस्र में आयोजित 2024 WSF विश्व स्क्वैश टीम चैंपियनशिप में अपना पहला कांस्य पदक हासिल करने से पहले भारत ने सेमीफाइनल में किस देश का सामना किया था?",
       "additional_facts": [
-        "Velavan Senthilkumar won his match against Baptiste Masotti (11-9, 4-11, 11-8, 11-7) during the semi-final tie at the 2024 WSF World Squash Team Championships in Cairo.",
+        "Velavan Senthilkumar won his match against Baptiste Masotti (11-9, 4-11, 11-8, 11-7) during the semi-final tie at the 2024 WSF World Squash Team Championships in Cairo, Egypt.",
         "This marks the first-ever medal for India in the history of the WSF World Squash Team Championships."
       ],
       "additional_facts_hi": [
-        "वेलवन सेंथिलकुमार ने काहिरा में आयोजित 2024 WSF विश्व स्क्वैश टीम चैंपियनशिप के सेमीफाइनल मुकाबले के दौरान बैप्टिस्ट मासोटी के खिलाफ अपना मैच (11-9, 4-11, 11-8, 11-7) जीता।",
+        "वेलवन सेंथिलकुमार ने काहिरा, मिस्र में आयोजित 2024 WSF विश्व स्क्वैश टीम चैंपियनशिप के सेमीफाइनल मुकाबले के दौरान बैप्टिस्ट मासोटी के खिलाफ अपना मैच (11-9, 4-11, 11-8, 11-7) जीता।",
         "यह WSF विश्व स्क्वैश टीम चैंपियनशिप के इतिहास में भारत के लिए पहला पदक है।"
       ],
       "verified_sources": [
@@ -1252,31 +1455,6 @@
       "cross_verified": true
     },
     {
-      "date": "17 Dec 2026",
-      "region": "India",
-      "category": "International Relations",
-      "question": "What is the significance of the India-EU Free Trade Agreement (FTA) signed in Brussels?",
-      "question_hi": "ब्रुसेल्स में हस्ताक्षरित भारत-यूरोपीय संघ मुक्त व्यापार समझौते (FTA) का क्या महत्व है?",
-      "answer": "The deal covers nearly 2 billion people and 25% of global GDP, with immediate duty-free access for many Indian exports.",
-      "answer_hi": "यह समझौता लगभग 2 अरब लोगों और वैश्विक जीडीपी के 25% को कवर करता है, जिसमें कई भारतीय निर्यात के लिए तत्काल शुल्क-मुक्त पहुंच शामिल है।",
-      "text": "What is the significance of the India-EU Free Trade Agreement (FTA) signed in Brussels?",
-      "text_hi": "ब्रुसेल्स में हस्ताक्षरित भारत-यूरोपीय संघ मुक्त व्यापार समझौते (FTA) का क्या महत्व है?",
-      "additional_facts": [
-        "The agreement aims to reduce dependence on China and the US for trade.",
-        "Negotiations for this deal had been ongoing for nearly 20 years before being concluded."
-      ],
-      "additional_facts_hi": [
-        "इस समझौते का उद्देश्य व्यापार के लिए चीन और अमेरिका पर निर्भरता को कम करना है।",
-        "इस सौदे के लिए बातचीत लगभग 20 वर्षों से चल रही थी।"
-      ],
-      "verified_sources": [
-        "Economic Times",
-        "LiveMint",
-        "The Hindu"
-      ],
-      "cross_verified": true
-    },
-    {
       "date": "16 Dec 2026",
       "region": "Haryana",
       "category": "Agriculture",
@@ -1405,10 +1583,11 @@
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true
     },
     {
@@ -1417,20 +1596,20 @@
       "category": "Legal & Judicial",
       "source_badge": "CA",
       "is_pib": false,
-      "title": "Supreme Court Directs Voter Welfare, BCCI Tenure Extension, and Judicial Discipline in Bihar",
-      "title_hi": "उच्चतम न्यायालय ने मतदाता कल्याण, बीसीसीआई कार्यकाल विस्तार और बिहार में न्यायिक अनुशासन पर निर्देश दिए",
-      "details": "• Event Date & Context: 18-19 Dec 2026 — A Supreme Court Bench headed by CJI Surya Kant addressed voter list revisions in West Bengal, service pensions, BCCI tenure extensions, and took strict action against a Bihar judicial magistrate for defying a.\n• Major Highlights & Figures: Revised 2026 guidelines require 10 years of active Bar standing for Senior Advocates. Both wives of a deceased employee share terminal benefits. Vice-President Rajiv Shukla continues, and the magistrate must personally pay a ₹1 lakh penalty and.\n• Significance / Impact: These measures protect socioeconomic entitlements, ensure equitable financial relief, maintain sports administrative continuity, and reinforce institutional accountability and judicial discipline.\n• Exam Point: Senior Advocates are under Advocates Act Sections 16 & 23, family pensions under CCS Rules, sports bodies under Lodha Committee, and Article 141 makes Supreme Court rulings binding on all Indian courts.\n• Additional Facts:\n➤ The Supreme Court Bench addressing these matters was headed by Chief Justice of India Surya Kant.\n➤ Revised 2026 guidelines require a mandatory minimum of ten years of active standing at the Bar for Senior Advocate eligibility.\n➤ The Supreme Court ordered the judicial magistrate in Bihar to personally pay a penalty of 1 lakh rupees and undergo training.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "details_hi": "• घटना तिथि व संदर्भ: 18-19 Dec 2026 — मुख्य न्यायाधीश सूर्यकांत की अध्यक्षता वाली सुप्रीम कोर्ट पीठ ने पश्चिम बंगाल में मतदाता सूची संशोधन, सेवा पेंशन, बीसीसीआई कार्यकाल विस्तार और जमानत आदेश की अवहेलना करने पर बिहार के मजिस्ट्रेट पर कार्रवाई की।\n• प्रमुख तथ्य व आँकड़े: संशोधित 2026 दिशानिर्देशों के तहत वरिष्ठ अधिवक्ता के लिए 10 वर्ष की वकालत अनिवार्य है। दिवंगत कर्मचारी की दोनों पत्नियाँ टर्मिनल लाभ साझा करेंगी। उपाध्यक्ष राजीव शुक्ला बने रहेंगे, और मजिस्ट्रेट को ₹1 लाख जुर्माना व प्रशिक्षण का निर्देश दिया.\n• महत्व व प्रभाव: ये उपाय सामाजिक-आर्थिक अधिकारों की रक्षा करते हैं, न्यायसंगत राहत सुनिश्चित करते हैं, खेल प्रशासनिक निरंतरता बनाए रखते हैं, और संस्थागत जवाबदेही व न्यायिक अनुशासन को मजबूत करते हैं।\n• परीक्षा बिंदु: वरिष्ठ अधिवक्ता अधिवक्ता अधिनियम धारा 16 व 23, पारिवारिक पेंशन CCS नियम, खेल निकाय लोढ़ा समिति और अनुच्छेद 141 सुप्रीम कोर्ट के आदेशों को सभी अदालतों पर बाध्यकारी बनाता है।\n• अतिरिक्त तथ्य:\n➤ इन मामलों की सुनवाई करने वाली उच्चतम न्यायालय की पीठ की अध्यक्षता भारत के मुख्य न्यायाधीश सूर्यकांत ने की।\n➤ संशोधित 2026 दिशानिर्देशों के तहत वरिष्ठ अधिवक्ता पदनाम के लिए बार में न्यूनतम दस साल की सक्रिय वकालत होना अनिवार्य है।\n➤ उच्चतम न्यायालय ने बिहार के न्यायिक मजिस्ट्रेट को व्यक्तिगत रूप से 1 लाख रुपये का जुर्माना अदा करने और प्रशिक्षण लेने का आदेश दिया।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "lang_hi": "उच्चतम न्यायालय ने मतदाता कल्याण, बीसीसीआई कार्यकाल विस्तार और बिहार में न्यायिक अनुशासन पर निर्देश दिए",
+      "title": "Supreme Court Directs Voter Welfare, BCCI Tenure, Judicial Discipline, and Halts Highway Tolls",
+      "title_hi": "उच्चतम न्यायालय ने मतदाता कल्याण, बीसीसीआई कार्यकाल, न्यायिक अनुशासन और राजमार्ग टोल पर निर्देश दिए",
+      "details": "• Event Date & Context: 18-19 Dec 2026 — A Supreme Court Bench headed by CJI Surya Kant addressed voter list revisions, BCCI tenure extensions, Bihar judicial defiance, and suspended toll collections on incomplete national highways.\n• Major Highlights & Figures: Revised 2026 guidelines require 10 years' Bar standing for Senior Advocates. VP Rajiv Shukla continues in BCCI. Bihar magistrate faces ₹1 lakh penalty. Tolls capped at 20% on substandard plazas like Lakhanpur and Bann.\n• Significance / Impact: These measures protect socioeconomic entitlements, ensure equitable relief, maintain sports continuity, enforce judicial discipline, and safeguard commuters from paying full user fees for substandard infrastructure.\n• Exam Point: Senior Advocates are under Advocates Act Sections 16 & 23, sports bodies under Lodha Committee, Article 141 makes rulings binding, and NHAI operates under the Ministry of Road Transport and Highways.\n• Additional Facts:\n➤ The Supreme Court Bench addressing these matters was headed by Chief Justice of India Surya Kant.\n➤ The apex court upheld temporary restrictive orders capping tolls at 20 percent on affected plazas such as Lakhanpur and Bann.\n➤ The National Highways Authority of India (NHAI) operates under the Ministry of Road Transport and Highways, Government of India.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 18-19 Dec 2026 — मुख्य न्यायाधीश सूर्यकांत की पीठ ने मतदाता सूची संशोधन, बीसीसीआई कार्यकाल, बिहार न्यायिक अनुशासन और अधूरे राष्ट्रीय राजमार्गों पर टोल वसूली रोकने के निर्देश दिए।\n• प्रमुख तथ्य व आँकड़े: संशोधित 2026 दिशानिर्देशों के तहत वरिष्ठ अधिवक्ता के लिए 10 वर्ष की वकालत अनिवार्य है। राजीव Shukla बीसीसीआई में बने रहेंगे। मजिस्ट्रेट पर ₹1 लाख जुर्माना लगा। लखनपुर और बान जैसे प्लाजा पर टोल 20% सीमित किया गया।\n• महत्व व प्रभाव: ये उपाय सामाजिक अधिकारों की रक्षा करते हैं, खेल निरंतरता बनाए रखते हैं, न्यायिक अनुशासन को सुदृढ़ करते हैं, और यात्रियों को घटिया बुनियादी ढांचे के लिए पूरा शुल्क चुकाने से बचाते हैं।\n• परीक्षा बिंदु: वरिष्ठ अधिवक्ता अधिवक्ता अधिनियम धारा 16 व 23, खेल निकाय लोढ़ा समिति, अनुच्छेद 141 rulings को बाध्यकारी बनाता है, और NHAI सड़क परिवहन मंत्रालय के अधीन है।\n• अतिरिक्त तथ्य:\n➤ इन मामलों की सुनवाई करने वाली उच्चतम न्यायालय की पीठ की अध्यक्षता भारत के मुख्य न्यायाधीश सूर्यकांत ने की।\n➤ शीर्ष अदालत ने लखनपुर और बान जैसे प्रभावित प्लाजा पर टोल को 20 प्रतिशत तक सीमित करने वाले अंतरिम आदेशों को बरकरार रखा।\n➤ भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI) सड़क परिवहन और राजमार्ग मंत्रालय, भारत सरकार के अधीन कार्य करता है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "उच्चतम न्यायालय ने मतदाता कल्याण, बीसीसीआई कार्यकाल, न्यायिक अनुशासन और राजमार्ग टोल पर निर्देश दिए",
       "additional_facts": [
         "The Supreme Court Bench addressing these matters was headed by Chief Justice of India Surya Kant.",
-        "Revised 2026 guidelines require a mandatory minimum of ten years of active standing at the Bar for Senior Advocate eligibility.",
-        "The Supreme Court ordered the judicial magistrate in Bihar to personally pay a penalty of 1 lakh rupees and undergo training."
+        "The apex court upheld temporary restrictive orders capping tolls at 20 percent on affected plazas such as Lakhanpur and Bann.",
+        "The National Highways Authority of India (NHAI) operates under the Ministry of Road Transport and Highways, Government of India."
       ],
       "additional_facts_hi": [
         "इन मामलों की सुनवाई करने वाली उच्चतम न्यायालय की पीठ की अध्यक्षता भारत के मुख्य न्यायाधीश सूर्यकांत ने की।",
-        "संशोधित 2026 दिशानिर्देशों के तहत वरिष्ठ अधिवक्ता पदनाम के लिए बार में न्यूनतम दस साल की सक्रिय वकालत होना अनिवार्य है।",
-        "उच्चतम न्यायालय ने बिहार के न्यायिक मजिस्ट्रेट को व्यक्तिगत रूप से 1 लाख रुपये का जुर्माना अदा करने और प्रशिक्षण लेने का आदेश दिया।"
+        "शीर्ष अदालत ने लखनपुर और बान जैसे प्रभावित प्लाजा पर टोल को 20 प्रतिशत तक सीमित करने वाले अंतरिम आदेशों को बरकरार रखा।",
+        "भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI) सड़क परिवहन और राजमार्ग मंत्रालय, भारत सरकार के अधीन कार्य करता है।"
       ],
       "official_source_url": "https://www.education.gov.in/",
       "official_source_domain": "education.gov.in",
@@ -1466,11 +1645,72 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
+        "The Hindu",
+        "Economic Times"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true,
+      "merged_updated": true
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "India and EU FTA Provisions for Bank Branches",
+      "title_hi": "भारत और यूरोपीय संघ मुक्त व्यापार समझौता बैंक शाखा प्रावधान",
+      "details": "• Event Date & Context: 19 Dec 2026 — India and the European Union have agreed under a Free Trade Agreement (FTA) framework to allow the establishment of 15 EU bank branches over a span of four years.\n• Major Highlights & Figures: As part of the reciprocal arrangement, Indian payment firms will gain entry into European markets, leveraging India's global leadership and strength in the Unified Payments Interface (UPI).\n• Significance / Impact: This bilateral financial pact deepens economic integration between India and European nations, expanding global market access for indigenous Indian digital payment infrastructure.\n• Exam Point: Bilateral trade agreements, cross-border payment expansion via UPI, and financial sector liberalization under FTAs.\n• Additional Facts:\n➤ India and the European Union agreed under an FTA framework to allow 15 EU bank branches over a span of four years.\n➤ The reciprocal arrangement provides Indian payment firms entry into European markets, leveraging the Unified Payments Interface (UPI).\n➤ The bilateral financial pact deepens economic integration and expands global market access for Indian digital payment infrastructure.\n• Official Website: https://www.greentribunal.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — भारत और यूरोपीय संघ (EU) ने मुक्त व्यापार समझौते (FTA) के तहत चार वर्षों में 15 यूरोपीय संघ बैंक शाखाओं की स्थापना की अनुमति देने पर सहमति व्यक्त की है।\n• प्रमुख तथ्य व आँकड़े: पारस्परिक व्यवस्था के हिस्से के रूप में, भारतीय भुगतान फर्मों को यूरोपीय बाजारों में प्रवेश मिलेगा, जिससे यूनिफाइड पेमेंट इंटरफेस (UPI) में भारत की ताकत का विस्तार होगा।\n• महत्व व प्रभाव: यह द्विपक्षीय वित्तीय समझौता भारत और यूरोपीय देशों के बीच आर्थिक एकीकरण को गहरा करता है, और स्वदेशी डिजिटल भुगतान बुनियादी ढांचे के लिए वैश्विक बाजार पहुंच का विस्तार करता है।\n• परीक्षा बिंदु: द्विपक्षीय व्यापार समझौते, UPI के माध्यम से सीमा पार भुगतान का विस्तार, और FTA के तहत वित्तीय क्षेत्र का उदारीकरण।\n• अतिरिक्त तथ्य:\n➤ भारत और यूरोपीय संघ ने मुक्त व्यापार समझौते (FTA) के तहत चार वर्षों में 15 यूरोपीय संघ बैंक शाखाओं की स्थापना की अनुमति दी है।\n➤ पारस्परिक व्यवस्था के तहत भारतीय भुगतान फर्मों को यूरोपीय बाजारों में प्रवेश मिलेगा, जिससे UPI की ताकत का विस्तार होगा।\n➤ यह द्विपक्षीय वित्तीय समझौता आर्थिक एकीकरण को गहरा करता है और भारतीय डिजिटल भुगतान बुनियादी ढांचे के लिए वैश्विक बाजार पहुंच का विस्तार करता है।\n• आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
+      "lang_hi": "भारत और यूरोपीय संघ मुक्त व्यापार समझौता बैंक शाखा प्रावधान",
+      "additional_facts": [
+        "India and the European Union agreed under an FTA framework to allow 15 EU bank branches over a span of four years.",
+        "The reciprocal arrangement provides Indian payment firms entry into European markets, leveraging the Unified Payments Interface (UPI).",
+        "The bilateral financial pact deepens economic integration and expands global market access for Indian digital payment infrastructure."
+      ],
+      "additional_facts_hi": [
+        "भारत और यूरोपीय संघ ने मुक्त व्यापार समझौते (FTA) के तहत चार वर्षों में 15 यूरोपीय संघ बैंक शाखाओं की स्थापना की अनुमति दी है।",
+        "पारस्परिक व्यवस्था के तहत भारतीय भुगतान फर्मों को यूरोपीय बाजारों में प्रवेश मिलेगा, जिससे UPI की ताकत का विस्तार होगा।",
+        "यह द्विपक्षीय वित्तीय समझौता आर्थिक एकीकरण को गहरा करता है और भारतीय डिजिटल भुगतान बुनियादी ढांचे के लिए वैश्विक बाजार पहुंच का विस्तार करता है।"
+      ],
+      "official_source_url": "https://www.greentribunal.gov.in/",
+      "official_source_domain": "greentribunal.gov.in",
+      "official_source_urls": [
+        "https://www.greentribunal.gov.in/",
+        "https://www.commerce.gov.in/",
+        "https://www.rbi.org.in/"
+      ],
+      "official_source_domains": [
+        "greentribunal.gov.in",
+        "commerce.gov.in",
+        "rbi.org.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "greentribunal.gov.in",
+          "label": "www.greentribunal.gov.in",
+          "url": "https://www.greentribunal.gov.in/"
+        },
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
+      "verified_sources": [
         "The Hindu"
       ],
       "source_verification_count": 1,
-      "cross_verified": false,
-      "merged_updated": true
+      "cross_verified": false
     },
     {
       "date": "19 Dec 2026",
@@ -1540,8 +1780,8 @@
       "is_pib": false,
       "title": "Revolutionary Socialist Party Expanding Base in Keralam",
       "title_hi": "केरल में रिवोल्यूशनरी सोशलिस्ट पार्टी अपने आधार का विस्तार कर रही है",
-      "details": "• Event Date & Context: 19 Dec 2026 — The Revolutionary Socialist Party (RSP), historically rooted in Travancore with a primary stronghold in Kollam and secondary pockets in Thiruvananthapuram, is actively strategizing an electoral comeback by capitalizing on Left discontent.\n• Major Highlights & Figures: Party leadership notes that RSP's organizational reach now extends well beyond southern Keralam as it attempts to broaden its regional support base.\n• Significance / Impact: The political maneuver highlights shifting dynamics within the regional left-of-centre political spectrum and attempts by smaller constituents to consolidate independent vote banks.\n• Exam Point: Regional political parties, their historical strongholds, and coalition dynamics in Southern India are key topics for Indian Polity and State elections.\n• Additional Facts:\n➤ The Revolutionary Socialist Party (RSP) has historical strongholds rooted in Travancore, primarily in Kollam.\n➤ Secondary organizational pockets of the RSP are located in Thiruvananthapuram.\n➤ The party is attempting an electoral comeback by capitalizing on Left discontent and expanding beyond southern Keralam.\n• Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — रिवोल्यूशनरी सोशलिस्ट पार्टी (RSP), जो ऐतिहासिक रूप से कोल्लम में अपने प्राथमिक गढ़ और तिरुवनंतपुरम में द्वितीयक जेब के साथ त्रावणकोर में निहित है, वाम असंतोष का लाभ उठाकर चुनावी वापसी की सक्रिय रूप से रणनीति बना रही है।\n• प्रमुख तथ्य व आँकड़े: पार्टी नेतृत्व का उल्लेख है कि RSP की संगठनात्मक पहुंच अब दक्षिणी केरल से काफी आगे तक फैल गई है क्योंकि यह अपने क्षेत्रीय समर्थन आधार को व्यापक बनाने का प्रयास कर रही है।\n• महत्व व प्रभाव: यह राजनीतिक पैंतरेबाज़ी क्षेत्रीय वाम-मध्य राजनीतिक स्पेक्ट्रम के भीतर बदलती गतिशीलता और छोटे घटकों द्वारा स्वतंत्र वोट बैंकों को समेकित करने के प्रयासों को उजागर करती है।\n• परीक्षा बिंदु: क्षेत्रीय राजनीतिक दल, उनके ऐतिहासिक गढ़ और दक्षिण भारत में गठबंधन की गतिशीलता भारतीय राजव्यवस्था और राज्य चुनावों के लिए महत्वपूर्ण विषय हैं।\n• अतिरिक्त तथ्य:\n➤ रिवोल्यूशनरी सोशलिस्ट पार्टी (RSP) के ऐतिहासिक गढ़ त्रावणकोर में निहित हैं, जिसका मुख्य केंद्र कोल्लम है।\n➤ RSP की दूसरी संगठनात्मक जेबें तिरुवनंतपुरम में स्थित हैं।\n➤ पार्टी वामपंथी असंतोष का लाभ उठाकर और दक्षिणी केरल से बाहर विस्तार करके चुनावी वापसी का प्रयास कर रही है।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details": "• Event Date & Context: 19 Dec 2026 — The Revolutionary Socialist Party (RSP), historically rooted in Travancore with a stronghold in Kollam, is strategizing an electoral comeback by capitalizing on Left discontent.\n• Major Highlights & Figures: Party leadership confirmed that RSP's organizational reach now extends beyond southern Keralam, aiming to broaden its regional support base and independent vote bank.\n• Significance / Impact: This political maneuver highlights shifting dynamics within the regional left-of-centre spectrum and smaller constituents striving for independent electoral consolidation.\n• Exam Point: Regional political parties, historical strongholds, and coalition dynamics in Southern India are vital topics for Indian Polity and State elections.\n• Additional Facts:\n➤ The Revolutionary Socialist Party (RSP) has historical strongholds rooted in Travancore, primarily in Kollam.\n➤ Secondary organizational pockets of the RSP are located in Thiruvananthapuram.\n➤ The party is attempting an electoral comeback by capitalizing on Left discontent and expanding beyond southern Keralam.\n• Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — रिवोल्यूशनरी सोशलिस्ट पार्टी (RSP), जो ऐतिहासिक रूप से कोल्लम गढ़ के साथ त्रावणकोर में निहित है, वाम असंतोष का लाभ उठाकर चुनावी वापसी की रणनीति बना रही है।\n• प्रमुख तथ्य व आँकड़े: पार्टी नेतृत्व ने पुष्टि की कि RSP की संगठनात्मक पहुंच दक्षिणी केरल से आगे बढ़ गई है, जिसका उद्देश्य क्षेत्रीय समर्थन आधार को व्यापक बनाना है।\n• महत्व व प्रभाव: यह राजनीतिक पैंतरेबाज़ी क्षेत्रीय वाम-मध्य स्पेक्ट्रम में बदलती गतिशीलता और छोटे घटकों द्वारा स्वतंत्र चुनावी समेकन के प्रयासों को उजागर करती है।\n• परीक्षा बिंदु: क्षेत्रीय राजनीतिक दल, ऐतिहासिक गढ़ और दक्षिण भारत में गठबंधन की गतिशीलता भारतीय राजव्यवस्था और राज्य चुनावों के लिए महत्वपूर्ण विषय हैं।\n• अतिरिक्त तथ्य:\n➤ रिवोल्यूशनरी सोशलिस्ट पार्टी (RSP) के ऐतिहासिक गढ़ त्रावणकोर में निहित हैं, जिसका मुख्य केंद्र कोल्लम है।\n➤ RSP की दूसरी संगठनात्मक जेबें तिरुवनंतपुरम में स्थित हैं।\n➤ पार्टी वामपंथी असंतोष का लाभ उठाकर और दक्षिणी केरल से बाहर विस्तार करके चुनावी वापसी का प्रयास कर रही है।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "lang_hi": "केरल में रिवोल्यूशनरी सोशलिस्ट पार्टी अपने आधार का विस्तार कर रही है",
       "additional_facts": [
         "The Revolutionary Socialist Party (RSP) has historical strongholds rooted in Travancore, primarily in Kollam.",
@@ -1553,10 +1793,10 @@
         "RSP की दूसरी संगठनात्मक जेबें तिरुवनंतपुरम में स्थित हैं।",
         "पार्टी वामपंथी असंतोष का लाभ उठाकर और दक्षिणी केरल से बाहर विस्तार करके चुनावी वापसी का प्रयास कर रही है।"
       ],
-      "official_source_url": "https://indiacode.gov.in",
+      "official_source_url": "https://indiacode.gov.in/",
       "official_source_domain": "indiacode.gov.in",
       "official_source_urls": [
-        "https://indiacode.gov.in",
+        "https://indiacode.gov.in/",
         "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
         "https://www.india.gov.in/"
       ],
@@ -1569,7 +1809,7 @@
         {
           "domain": "indiacode.gov.in",
           "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
+          "url": "https://indiacode.gov.in/"
         },
         {
           "domain": "pib.gov.in",
@@ -1583,9 +1823,9 @@
         }
       ],
       "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
         "The Hindu"
       ],
@@ -1600,25 +1840,25 @@
       "is_pib": false,
       "title": "Police Investigation into Oocyte Donation Case Involves Financial Audits",
       "title_hi": "ओसाइट दान मामले में पुलिस जांच में वित्तीय ऑडिट शामिल",
-      "details": "• Event Date & Context: 19 Dec 2026 — Police investigating an oocyte donation case have widened their probe to examine hotel stays in Gachibowli and Madhapur alongside investigating a ₹61.83-crore investment and related financial transactions.\n• Major Highlights & Figures: Investigators are scrutinizing suspicious money trails and examining alleged assistance provided to absconding accused individuals in the high-profile medical fraud and regulatory violation case.\n• Significance / Impact: The case sheds light on illegal medical practices, commercial surrogacy/donation malpractices, and the enforcement of biomedical ethics and financial regulations.\n• Exam Point: Medical ethics, regulatory frameworks governing reproductive technology, and financial fraud investigations are relevant for public administration and law enforcement modules.\n• Additional Facts:\n➤ Police investigating an oocyte donation case examined hotel stays in Gachibowli and Madhapur.\n➤ The probe involves a high-profile ₹61.83-crore investment and related financial transactions.\n➤ The case centers on medical fraud, commercial surrogacy malpractices, and biomedical regulatory violations.\n• Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — ओसाइट दान मामले की जांच कर रही पुलिस ने ₹61.83-करोड़ के निवेश और संबंधित वित्तीय लेनदेन की जांच करने के साथ-साथ गाचीबोवली और मधापुर में होटल में ठहरने की जांच के लिए अपनी जांच का दायरा बढ़ा दिया है।\n• प्रमुख तथ्य व आँकड़े: जांचकर्ता संदिग्ध मनी ट्रेल की जांच कर रहे हैं और हाई-प्रोफाइल मेडिकल धोखाधड़ी और नियामक उल्लंघन मामले में फरार आरोपियों को प्रदान की गई कथित सहायता की जांच कर रहे हैं।\n• महत्व व प्रभाव: यह मामला अवैध चिकित्सा प्रथाओं, व्यावसायिक सेरोगेसी/दान कदाचार और बायोमेडिकल नैतिकता और वित्तीय नियमों के प्रवर्तन पर प्रकाश डालता है।\n• परीक्षा बिंदु: चिकित्सा नैतिकता, प्रजनन तकनीक को नियंत्रित करने वाले नियामक ढांचे, और वित्तीय धोखाधड़ी की जांच लोक प्रशासन और कानून प्रवर्तन मॉड्यूल के लिए प्रासंगिक हैं।\n• अतिरिक्त तथ्य:\n➤ ओसाइट दान मामले की जांच कर रही पुलिस ने गाचीबोवली और मधापुर में होटल में ठहरने की जांच की।\n➤ इस जांच में ₹61.83-करोड़ का उच्च-प्रोफाइल निवेश और संबंधित वित्तीय लेनदेन शामिल हैं।\n➤ यह मामला चिकित्सा धोखाधड़ी, व्यावसायिक सेरोगेसी कदाचार और बायोमेडिकल नियामक उल्लंघनों पर केंद्रित है।\n• आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
+      "details": "• Event Date & Context: 19 Dec 2026 — Police probing an oocyte donation case expanded investigations into hotel stays in Gachibowli and Madhapur alongside a ₹61.83-crore financial transaction audit.\n• Major Highlights & Figures: Investigators are scrutinizing suspicious money trails and examining alleged assistance provided to absconding accused individuals in this high-profile medical fraud case.\n• Significance / Impact: The case highlights illegal medical practices, commercial surrogacy malpractices, and the enforcement of biomedical ethics and financial regulations.\n• Exam Point: Medical ethics, reproductive technology regulations, and financial fraud investigations are crucial for public administration and law enforcement modules.\n• Additional Facts:\n➤ Police probing the oocyte donation case examined hotel stays in Gachibowli and Madhapur.\n➤ The investigation involves a ₹61.83-crore financial transaction audit and suspicious money trails.\n➤ The case focuses on high-profile medical fraud, commercial surrogacy, and regulatory violations.\n• Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — ओसाइट दान मामले की जांच कर रही पुलिस ने ₹61.83-करोड़ के वित्तीय लेनदेन ऑडिट के साथ गाचीबोवली और मधापुर में होटल में ठहरने की जांच का दायरा बढ़ाया।\n• प्रमुख तथ्य व आँकड़े: जांचकर्ता संदिग्ध मनी ट्रेल की जांच कर रहे हैं और इस हाई-प्रोफाइल मेडिकल धोखाधड़ी मामले में फरार आरोपियों को मिली कथित सहायता की जांच कर रहे हैं।\n• महत्व व प्रभाव: यह मामला अवैध चिकित्सा प्रथाओं, व्यावसायिक सेरोगेसी कदाचार और बायोमेडिकल नैतिकता व वित्तीय नियमों के प्रवर्तन पर प्रकाश डालता है।\n• परीक्षा बिंदु: चिकित्सा नैतिकता, प्रजनन तकनीक नियमन और वित्तीय धोखाधड़ी जांच लोक प्रशासन और कानून प्रवर्तन मॉड्यूल के लिए महत्वपूर्ण हैं।\n• अतिरिक्त तथ्य:\n➤ ओसाइट दान मामले की जांच कर रही पुलिस ने गाचीबोवली और मधापुर में होटल में ठहरने की जांच की।\n➤ इस जांच में ₹61.83-करोड़ का वित्तीय लेनदेन ऑडिट और संदिग्ध मनी ट्रेल शामिल हैं।\n➤ यह मामला हाई-प्रोफाइल मेडिकल धोखाधड़ी, व्यावसायिक सेरोगेसी और नियामक उल्लंघनों पर केंद्रित है।\n• आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in/",
       "lang_hi": "ओसाइट दान मामले में पुलिस जांच में वित्तीय ऑडिट शामिल",
       "additional_facts": [
-        "Police investigating an oocyte donation case examined hotel stays in Gachibowli and Madhapur.",
-        "The probe involves a high-profile ₹61.83-crore investment and related financial transactions.",
-        "The case centers on medical fraud, commercial surrogacy malpractices, and biomedical regulatory violations."
+        "Police probing the oocyte donation case examined hotel stays in Gachibowli and Madhapur.",
+        "The investigation involves a ₹61.83-crore financial transaction audit and suspicious money trails.",
+        "The case focuses on high-profile medical fraud, commercial surrogacy, and regulatory violations."
       ],
       "additional_facts_hi": [
         "ओसाइट दान मामले की जांच कर रही पुलिस ने गाचीबोवली और मधापुर में होटल में ठहरने की जांच की।",
-        "इस जांच में ₹61.83-करोड़ का उच्च-प्रोफाइल निवेश और संबंधित वित्तीय लेनदेन शामिल हैं।",
-        "यह मामला चिकित्सा धोखाधड़ी, व्यावसायिक सेरोगेसी कदाचार और बायोमेडिकल नियामक उल्लंघनों पर केंद्रित है।"
+        "इस जांच में ₹61.83-करोड़ का वित्तीय लेनदेन ऑडिट और संदिग्ध मनी ट्रेल शामिल हैं।",
+        "यह मामला हाई-प्रोफाइल मेडिकल धोखाधड़ी, व्यावसायिक सेरोगेसी और नियामक उल्लंघनों पर केंद्रित है।"
       ],
       "official_source_url": "https://www.mohfw.gov.in/",
       "official_source_domain": "mohfw.gov.in",
       "official_source_urls": [
         "https://www.mohfw.gov.in/",
         "https://www.icmr.gov.in/",
-        "https://indiacode.gov.in"
+        "https://indiacode.gov.in/"
       ],
       "official_source_domains": [
         "mohfw.gov.in",
@@ -1639,13 +1879,13 @@
         {
           "domain": "indiacode.gov.in",
           "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
+          "url": "https://indiacode.gov.in/"
         }
       ],
       "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in/",
       "verified_sources": [
         "The Hindu"
       ],
@@ -1660,23 +1900,23 @@
       "is_pib": false,
       "title": "Search Operations and Body Recovery Continue in West Bengal Mine Explosion",
       "title_hi": "पश्चिम बंगाल खदान विस्फोट में तलाश अभियान और शव बरामदगी जारी",
-      "details": "• Event Date & Context: 19 Dec 2026 — Rescue teams in West Bengal have successfully recovered 34 bodies out of 42 following a major mine explosion, while operations continue to reach areas where more workers are feared trapped.\n• Major Highlights & Figures: Out of the 42 casualties accounted for, 34 bodies have been retrieved while specialized teams work to locate and extract the remaining eight bodies located inside the hazardous mine shafts.\n• Significance / Impact: The disaster highlights critical safety protocols, industrial accident management, and labour safety compliance in underground mining operations across the country.\n• Exam Point: Industrial safety regulations, Mine Safety Acts, and disaster management protocols are vital topics for competitive examinations.\n• Additional Facts:\n➤ Rescue teams in West Bengal recovered 34 bodies out of 42 following a major mine explosion.\n➤ Operations are underway to locate and extract the remaining 8 trapped workers from hazardous mine shafts.\n➤ The incident highlights critical safety protocols and industrial accident management in underground mining.\n• Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — पश्चिम बंगाल में एक बड़े खदान विस्फोट के बाद बचाव दल ने 42 में से 34 शवों को सफलतापूर्वक बरामद कर लिया है, जबकि उन क्षेत्रों तक पहुँचने के लिए अभियान जारी है जहाँ और अधिक श्रमिकों के फंसे होने की आशंका है।\n• प्रमुख तथ्य व आँकड़े: 42 हताहतों में से 34 शवों को निकाला जा चुका है, जबकि विशेष टीमें खतरनाक खदान की शाफ्ट के अंदर स्थित शेष आठ शवों का पता लगाने और उन्हें निकालने के लिए काम कर रही हैं।\n• महत्व व प्रभाव: यह आपदा देश भर में भूमिगत खनन कार्यों में महत्वपूर्ण सुरक्षा प्रोटोकॉल, औद्योगिक दुर्घटना प्रबंधन और श्रम सुरक्षा अनुपालन को उजागर करती है।\n• परीक्षा बिंदु: औद्योगिक सुरक्षा नियम, खदान सुरक्षा अधिनियम, और आपदा प्रबंधन प्रोटोकॉल प्रतियोगी परीक्षाओं के लिए महत्वपूर्ण विषय हैं।\n• अतिरिक्त तथ्य:\n➤ पश्चिम बंगाल में एक बड़े खदान विस्फोट के बाद बचाव दल ने 42 में से 34 शव बरामद किए।\n➤ खतरनाक खदान शाफ्ट से शेष 8 फंसे हुए श्रमिकों का पता लगाने और उन्हें निकालने के लिए अभियान जारी है।\n➤ यह घटना भूमिगत खनन में महत्वपूर्ण सुरक्षा प्रोटोकॉल और औद्योगिक दुर्घटना प्रबंधन को उजागर करती है।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details": "• Event Date & Context: 19 Dec 2026 — Rescue teams in West Bengal recovered 34 bodies following a major mine explosion, while operations continue for remaining trapped workers.\n• Major Highlights & Figures: Out of 42 casualties, 34 bodies have been retrieved, while specialized teams work to extract the remaining eight bodies from hazardous mine shafts.\n• Significance / Impact: The disaster highlights critical safety protocols, industrial accident management, and labour safety compliance in underground mining operations across the country.\n• Exam Point: Industrial safety regulations, Mine Safety Acts, and disaster management protocols are vital topics for competitive examinations.\n• Additional Facts:\n➤ Rescue teams in West Bengal recovered 34 bodies out of 42 following the mine explosion.\n➤ Operations continue to extract the remaining 8 trapped workers from hazardous mine shafts.\n➤ The incident underscores critical safety protocols and labour compliance in underground mining.\n• Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — पश्चिम बंगाल में एक बड़े खदान विस्फोट के बाद बचाव दल ने 34 शव बरामद किए, जबकि शेष फंसे श्रमिकों के लिए अभियान जारी है।\n• प्रमुख तथ्य व आँकड़े: 42 हताहतों में से 34 शव निकाले जा चुके हैं, और विशेष टीमें खतरनाक खदान शाफ्ट से शेष आठ शवों को निकालने में जुटी हैं।\n• महत्व व प्रभाव: यह आपदा देश भर में भूमिगत खनन कार्यों में महत्वपूर्ण सुरक्षा प्रोटोकॉल, औद्योगिक दुर्घटना प्रबंधन और श्रम सुरक्षा अनुपालन को उजागर करती है।\n• परीक्षा बिंदु: औद्योगिक सुरक्षा नियम, खदान सुरक्षा अधिनियम, और आपदा प्रबंधन प्रोटोकॉल प्रतियोगी परीक्षाओं के लिए महत्वपूर्ण विषय हैं।\n• अतिरिक्त तथ्य:\n➤ पश्चिम बंगाल में खदान विस्फोट के बाद बचाव दल ने 42 में से 34 शव बरामद किए।\n➤ खतरनाक खदान शाफ्ट से शेष 8 फंसे श्रमिकों को निकालने के लिए अभियान जारी है।\n➤ यह घटना भूमिगत खनन में महत्वपूर्ण सुरक्षा प्रोटोकॉल और श्रम अनुपालन को रेखांकित करती है।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "lang_hi": "पश्चिम बंगाल खदान विस्फोट में तलाश अभियान और शव बरामदगी जारी",
       "additional_facts": [
-        "Rescue teams in West Bengal recovered 34 bodies out of 42 following a major mine explosion.",
-        "Operations are underway to locate and extract the remaining 8 trapped workers from hazardous mine shafts.",
-        "The incident highlights critical safety protocols and industrial accident management in underground mining."
+        "Rescue teams in West Bengal recovered 34 bodies out of 42 following the mine explosion.",
+        "Operations continue to extract the remaining 8 trapped workers from hazardous mine shafts.",
+        "The incident underscores critical safety protocols and labour compliance in underground mining."
       ],
       "additional_facts_hi": [
-        "पश्चिम बंगाल में एक बड़े खदान विस्फोट के बाद बचाव दल ने 42 में से 34 शव बरामद किए।",
-        "खतरनाक खदान शाफ्ट से शेष 8 फंसे हुए श्रमिकों का पता लगाने और उन्हें निकालने के लिए अभियान जारी है।",
-        "यह घटना भूमिगत खनन में महत्वपूर्ण सुरक्षा प्रोटोकॉल और औद्योगिक दुर्घटना प्रबंधन को उजागर करती है।"
+        "पश्चिम बंगाल में खदान विस्फोट के बाद बचाव दल ने 42 में से 34 शव बरामद किए।",
+        "खतरनाक खदान शाफ्ट से शेष 8 फंसे श्रमिकों को निकालने के लिए अभियान जारी है।",
+        "यह घटना भूमिगत खनन में महत्वपूर्ण सुरक्षा प्रोटोकॉल और श्रम अनुपालन को रेखांकित करती है।"
       ],
-      "official_source_url": "https://indiacode.gov.in",
+      "official_source_url": "https://indiacode.gov.in/",
       "official_source_domain": "indiacode.gov.in",
       "official_source_urls": [
-        "https://indiacode.gov.in",
+        "https://indiacode.gov.in/",
         "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
         "https://www.india.gov.in/"
       ],
@@ -1689,7 +1929,7 @@
         {
           "domain": "indiacode.gov.in",
           "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
+          "url": "https://indiacode.gov.in/"
         },
         {
           "domain": "pib.gov.in",
@@ -1703,9 +1943,9 @@
         }
       ],
       "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
         "The Hindu"
       ],
@@ -1827,10 +2067,11 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "19 Dec 2026",
@@ -1840,23 +2081,23 @@
       "is_pib": false,
       "title": "Director Leo Thaddeus Discusses 'Chevittorma' at IFFK 2026",
       "title_hi": "निर्देशक लियो थैडियस ने IFFK 2026 में 'चेविट्टोरमा' पर चर्चा की",
-      "details": "• Event Date & Context: 19 Dec 2026 — Director Leo Thaddeus highlighted the humanist politics of his film 'Chevittorma', which was screened in the International Competition category at the International Film Festival of Kerala (IFFK) 2026.\n• Major Highlights & Figures: The movie stars Dileesh Pothan as Varkichan, an aging planter whose family confronts his final days while a deathbed companion, Theresia, navigates thematic elements of guidance to the afterlife.\n• Significance / Impact: International film festivals serve as premier cultural platforms for showcasing regional Indian art-house cinema with distinct humanist and philosophical narratives.\n• Exam Point: Prestigious national/international film festivals (such as IFFK), notable Indian directors, and contemporary regional cinema are relevant for art and culture sections.\n• Additional Facts:\n➤ Director Leo Thaddeus discussed his film 'Chevittorma' at the International Film Festival of Kerala (IFFK) 2026.\n➤ The film was screened in the International Competition category at IFFK 2026.\n➤ The movie stars Dileesh Pothan as Varkichan, an aging planter, alongside Theresia.\n• Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — निर्देशक लियो थैडियस ने अपनी फिल्म 'चेविट्टोरमा' की मानवतावादी राजनीति पर प्रकाश डाला, जिसे केरल अंतर्राष्ट्रीय फिल्म महोत्सव (IFFK) 2026 में अंतर्राष्ट्रीय प्रतियोगिता श्रेणी में प्रदर्शित किया गया था।\n• प्रमुख तथ्य व आँकड़े: फिल्म में दिलीप पोथन ने वर्किचन के रूप में अभिनय किया है, जो एक उम्रदराज बागवान है जिसका परिवार उसके अंतिम दिनों का सामना करता है जबकि मृत्युशय्या की साथी थेरेसिया, परलोक के मार्गदर्शन के विषयगत तत्वों को नेविगेट करती है।\n• महत्व व प्रभाव: अंतर्राष्ट्रीय फिल्म महोत्सव विशिष्ट मानवतावादी और दार्शनिक आख्यानों के साथ क्षेत्रीय भारतीय कला-गृह सिनेमा को प्रदर्शित करने के लिए प्रमुख सांस्कृतिक मंच के रूप में कार्य करते हैं।\n• परीक्षा बिंदु: प्रतिष्ठित राष्ट्रीय/अंतर्राष्ट्रीय फिल्म महोत्सव (जैसे IFFK), उल्लेखनीय भारतीय निर्देशक, और समकालीन क्षेत्रीय सिनेमा कला और संस्कृति अनुभागों के लिए प्रासंगिक हैं।\n• अतिरिक्त तथ्य:\n➤ निर्देशक लियो थैडियस ने केरल अंतर्राष्ट्रीय फिल्म महोत्सव (IFFK) 2026 में अपनी फिल्म 'चेविट्टोरमा' पर चर्चा की।\n➤ फिल्म को IFFK 2026 में अंतर्राष्ट्रीय प्रतियोगिता श्रेणी में प्रदर्शित किया गया था।\n➤ फिल्म में दिलीप पोथन ने एक उम्रदराज बागवान वर्किचन की भूमिका निभाई है, जिसमें उनके साथ थेरेसिया भी हैं।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details": "• Event Date & Context: 19 Dec 2026 — Director Leo Thaddeus discussed the humanist politics of his film 'Chevittorma' screened in the International Competition category at IFFK 2026.\n• Major Highlights & Figures: The movie stars Dileesh Pothan as Varkichan, an aging planter whose family confronts his final days, alongside deathbed companion Theresia.\n• Significance / Impact: International festivals act as premier cultural platforms to showcase regional Indian art-house cinema featuring distinct philosophical narratives.\n• Exam Point: Prestigious film festivals like IFFK, notable Indian directors, and contemporary regional cinema are important for culture sections.\n• Additional Facts:\n➤ Director Leo Thaddeus discussed 'Chevittorma' at IFFK 2026.\n➤ The film was screened in the International Competition category.\n➤ The movie stars Dileesh Pothan as Varkichan, an aging planter.\n• Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — निर्देशक लियो थैडियस ने IFFK 2026 की अंतर्राष्ट्रीय प्रतियोगिता श्रेणी में प्रदर्शित अपनी फिल्म 'चेविट्टोरमा' की मानवतावादी राजनीति पर चर्चा की।\n• प्रमुख तथ्य व आँकड़े: फिल्म में दिलीप पोथन ने वर्किचन नामक उम्रदराज बागवान की भूमिका निभाई है, जिसका परिवार उसके अंतिम दिनों का सामना करता है।\n• महत्व व प्रभाव: अंतर्राष्ट्रीय फिल्म महोत्सव दार्शनिक आख्यानों वाले क्षेत्रीय भारतीय कला-गृह सिनेमा को प्रदर्शित करने के प्रमुख सांस्कृतिक मंच हैं।\n• परीक्षा बिंदु: IFFK जैसे प्रतिष्ठित फिल्म महोत्सव, उल्लेखनीय भारतीय निर्देशक और समकालीन क्षेत्रीय सिनेमा संस्कृति अनुभाग के लिए महत्वपूर्ण हैं।\n• अतिरिक्त तथ्य:\n➤ निर्देशक लियो थैडियस ने IFFK 2026 में 'चेविट्टोरमा' पर चर्चा की।\n➤ फिल्म को अंतर्राष्ट्रीय प्रतियोगिता श्रेणी में प्रदर्शित किया गया था।\n➤ फिल्म में दिलीप पोथन ने उम्रदराज बागवान वर्किचन की भूमिका निभाई है।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "lang_hi": "निर्देशक लियो थैडियस ने IFFK 2026 में 'चेविट्टोरमा' पर चर्चा की",
       "additional_facts": [
-        "Director Leo Thaddeus discussed his film 'Chevittorma' at the International Film Festival of Kerala (IFFK) 2026.",
-        "The film was screened in the International Competition category at IFFK 2026.",
-        "The movie stars Dileesh Pothan as Varkichan, an aging planter, alongside Theresia."
+        "Director Leo Thaddeus discussed 'Chevittorma' at IFFK 2026.",
+        "The film was screened in the International Competition category.",
+        "The movie stars Dileesh Pothan as Varkichan, an aging planter."
       ],
       "additional_facts_hi": [
-        "निर्देशक लियो थैडियस ने केरल अंतर्राष्ट्रीय फिल्म महोत्सव (IFFK) 2026 में अपनी फिल्म 'चेविट्टोरमा' पर चर्चा की।",
-        "फिल्म को IFFK 2026 में अंतर्राष्ट्रीय प्रतियोगिता श्रेणी में प्रदर्शित किया गया था।",
-        "फिल्म में दिलीप पोथन ने एक उम्रदराज बागवान वर्किचन की भूमिका निभाई है, जिसमें उनके साथ थेरेसिया भी हैं।"
+        "निर्देशक लियो थैडियस ने IFFK 2026 में 'चेविट्टोरमा' पर चर्चा की।",
+        "फिल्म को अंतर्राष्ट्रीय प्रतियोगिता श्रेणी में प्रदर्शित किया गया था।",
+        "फिल्म में दिलीप पोथन ने उम्रदराज बागवान वर्किचन की भूमिका निभाई है।"
       ],
-      "official_source_url": "https://indiacode.gov.in",
+      "official_source_url": "https://indiacode.gov.in/",
       "official_source_domain": "indiacode.gov.in",
       "official_source_urls": [
-        "https://indiacode.gov.in",
+        "https://indiacode.gov.in/",
         "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
         "https://www.india.gov.in/"
       ],
@@ -1869,7 +2110,7 @@
         {
           "domain": "indiacode.gov.in",
           "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
+          "url": "https://indiacode.gov.in/"
         },
         {
           "domain": "pib.gov.in",
@@ -1883,9 +2124,9 @@
         }
       ],
       "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
         "The Hindu"
       ],
@@ -1900,25 +2141,23 @@
       "is_pib": false,
       "title": "Amit Shah Vows Detection and Deportation of Infiltrators and Electoral Roll Purification",
       "title_hi": "अमित शाह ने घुसपैठियों की पहचान, निर्वासन और मतदाता सूची शुद्धिकरण का संकल्प लिया",
-      "details": "• Event Date & Context: 19 Dec 2026 — Union Home Minister Amit Shah, addressing the World Hindu Congress in Mumbai, stated the government's firm resolve to detect and deport every infiltrator and delete their names from electoral rolls.\n• Major Highlights & Figures: The Home Minister emphasized that foreign nationals must not be allowed to undermine or influence India's democratic process by illegally featuring in the voter lists.\n• Significance / Impact: The policy stance underscores national security priorities, border management, and the integrity of the country's electoral democracy.\n• Exam Point: Citizenship laws, electoral reforms, voter list verification protocols, and internal security policies are core topics for Polity and Current Affairs.\n• Additional Facts:\n➤ Union Home Minister Amit Shah addressed the World Hindu Congress in Mumbai on 19 Dec 2026.\n➤ The Home Minister emphasized the detection and deportation of every infiltrator.\n➤ The policy stance stresses deleting names of foreign nationals from electoral rolls to safeguard democratic integrity.\n• Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — केंद्रीय गृह मंत्री अमित शाह ने मुंबई में विश्व हिंदू कांग्रेस को संबोधित करते हुए हर घुसपैठिए की पहचान करने और उन्हें देश से बाहर निकालने तथा मतदाता सूचियों से उनके नाम हटाने के सरकार के दृढ़ संकल्प को व्यक्त किया।\n• प्रमुख तथ्य व आँकड़े: गृह मंत्री ने इस बात पर जोर दिया कि विदेशी नागरिकों को मतदाता सूचियों में अवैध रूप से शामिल होकर भारत की लोकतांत्रिक प्रक्रिया को कमजोर या प्रभावित करने की अनुमति नहीं दी जानी चाहिए।\n• महत्व व प्रभाव: यह नीतिगत रुख राष्ट्रीय सुरक्षा प्राथमिकताओं, सीमा प्रबंधन और देश के चुनावी लोकतंत्र की अखंडता को रेखांकित करता है।\n• परीक्षा बिंदु: नागरिकता कानून, चुनावी सुधार, मतदाता सूची सत्यापन प्रोटोकॉल, और आंतरिक सुरक्षा नीतियां राजव्यवस्था और करेंट अफेयर्स के मूल विषय हैं।\n• अतिरिक्त तथ्य:\n➤ केंद्रीय गृह मंत्री अमित शाह ने 19 Dec 2026 को मुंबई में विश्व हिंदू कांग्रेस को संबोधित किया।\n➤ गृह मंत्री ने हर घुसपैठिए की पहचान करने और उन्हें देश से बाहर निकालने पर जोर दिया।\n➤ यह नीतिगत रुख लोकतांत्रिक अखंडता की रक्षा के लिए मतदाता सूचियों से विदेशी नागरिकों के नाम हटाने पर बल देता है।\n• आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
+      "details": "• Event Date & Context: 19 Dec 2026 — Union Home Minister Amit Shah addressed the World Hindu Congress in Mumbai, vowing to detect and deport all infiltrators.\n• Major Highlights & Figures: The Home Minister emphasized that foreign nationals must be removed from electoral lists to protect India's democratic process.\n• Significance / Impact: The decisive stance reinforces national security, strict border management, and the absolute integrity of India's electoral democracy.\n• Exam Point: Citizenship laws, electoral reforms, voter verification protocols, and internal security policies are core topics for Polity.\n• Additional Facts:\n➤ Union Home Minister Amit Shah spoke at the World Hindu Congress in Mumbai on 19 Dec 2026.\n➤ The initiative focuses on detecting infiltrators and removing foreign names from voter rolls.\n• Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — केंद्रीय गृह मंत्री अमित शाह ने मुंबई में विश्व हिंदू कांग्रेस को संबोधित करते हुए सभी घुसपैठियों को पहचानने और बाहर करने का संकल्प लिया।\n• प्रमुख तथ्य व आँकड़े: गृह मंत्री ने जोर दिया कि भारत की लोकतांत्रिक प्रक्रिया की रक्षा के लिए विदेशी नागरिकों को मतदाता सूचियों से हटाया जाना चाहिए।\n• महत्व व प्रभाव: यह निर्णय राष्ट्रीय सुरक्षा, सख्त सीमा प्रबंधन और चुनावी लोकतंत्र की अखंडता को मजबूत करता है।\n• परीक्षा बिंदु: नागरिकता कानून, चुनावी सुधार, मतदाता सत्यापन प्रोटोकॉल और आंतरिक सुरक्षा नीतियां राजव्यवस्था के लिए महत्वपूर्ण विषय हैं।\n• अतिरिक्त तथ्य:\n➤ केंद्रीय गृह मंत्री अमित शाह ने 19 Dec 2026 को मुंबई में विश्व हिंदू कांग्रेस को संबोधित किया।\n➤ इस पहल का उद्देश्य घुसपैठियों का पता लगाना और मतदाता सूचियों से विदेशी नाम हटाना है।\n• आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in/",
       "lang_hi": "अमित शाह ने घुसपैठियों की पहचान, निर्वासन और मतदाता सूची शुद्धिकरण का संकल्प लिया",
       "additional_facts": [
-        "Union Home Minister Amit Shah addressed the World Hindu Congress in Mumbai on 19 Dec 2026.",
-        "The Home Minister emphasized the detection and deportation of every infiltrator.",
-        "The policy stance stresses deleting names of foreign nationals from electoral rolls to safeguard democratic integrity."
+        "Union Home Minister Amit Shah spoke at the World Hindu Congress in Mumbai on 19 Dec 2026.",
+        "The initiative focuses on detecting infiltrators and removing foreign names from voter rolls."
       ],
       "additional_facts_hi": [
         "केंद्रीय गृह मंत्री अमित शाह ने 19 Dec 2026 को मुंबई में विश्व हिंदू कांग्रेस को संबोधित किया।",
-        "गृह मंत्री ने हर घुसपैठिए की पहचान करने और उन्हें देश से बाहर निकालने पर जोर दिया।",
-        "यह नीतिगत रुख लोकतांत्रिक अखंडता की रक्षा के लिए मतदाता सूचियों से विदेशी नागरिकों के नाम हटाने पर बल देता है।"
+        "इस पहल का उद्देश्य घुसपैठियों का पता लगाना और मतदाता सूचियों से विदेशी नाम हटाना है।"
       ],
       "official_source_url": "https://www.meity.gov.in/",
       "official_source_domain": "meity.gov.in",
       "official_source_urls": [
         "https://www.meity.gov.in/",
         "https://www.dst.gov.in/",
-        "https://indiacode.gov.in"
+        "https://indiacode.gov.in/"
       ],
       "official_source_domains": [
         "meity.gov.in",
@@ -1939,13 +2178,13 @@
         {
           "domain": "indiacode.gov.in",
           "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
+          "url": "https://indiacode.gov.in/"
         }
       ],
       "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in/",
       "verified_sources": [
         "The Hindu"
       ],
@@ -1960,25 +2199,25 @@
       "is_pib": false,
       "title": "Second Google Engineer Resigns Publicly Over Rapid AI Development Concerns",
       "title_hi": "तेजी से AI विकास की चिंताओं के बीच दूसरे Google इंजीनियर ने सार्वजनिक रूप से इस्तीफा दिया",
-      "details": "• Event Date & Context: 19 Dec 2026 — In a notable tech-sector development, Google engineer Neel Nanda publicly resigned on X, expressing deep concerns that artificial intelligence development is progressing at an unsafe pace.\n• Major Highlights & Figures: Nanda stated that AI is advancing too fast and emphasized the urgent need to slow development down while accelerating safety research to buy critical time for humanity.\n• Significance / Impact: The resignation highlights growing ethical dilemmas, safety debates, and internal dissent within Big Tech companies regarding Artificial General Intelligence (AGI) and uncontrolled automation.\n• Exam Point: Artificial intelligence ethics, safety protocols, technological governance, and debates surrounding AI regulation are critical topics in Science & Tech sections.\n• Additional Facts:\n➤ Google engineer Neel Nanda publicly resigned on X on 19 Dec 2026.\n➤ He resigned due to deep concerns regarding the unsafe and rapid pace of artificial intelligence development.\n➤ Nanda emphasized the urgent need to slow AI development down and accelerate safety research.\n• Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — तकनीकी क्षेत्र के एक उल्लेखनीय विकास में, Google के इंजीनियर नील नंदा ने X पर सार्वजनिक रूप से इस्तीफा दे दिया, जिसमें उन्होंने गहरी चिंता व्यक्त की कि कृत्रिम बुद्धिमत्ता का विकास असुरक्षित गति से आगे बढ़ रहा है।\n• प्रमुख तथ्य व आँकड़े: नंदा ने कहा कि AI बहुत तेजी से आगे बढ़ रहा है और मानवता के लिए महत्वपूर्ण समय खरीदने के लिए सुरक्षा अनुसंधान में तेजी लाते हुए विकास को धीमी करने की तत्काल आवश्यकता पर जोर दिया।\n• महत्व व प्रभाव: यह इस्तीफा आर्टिफिशियल जनरल इंटेलिजेंस (AGI) और अनियंत्रित स्वचालन के संबंध में बड़ी तकनीकी कंपनियों के भीतर बढ़ती नैतिक दुविधाओं, सुरक्षा बहसों और आंतरिक असंतोष को उजागर करता है।\n• परीक्षा बिंदु: आर्टिफिशियल इंटेलिजेंस नैतिकता, सुरक्षा प्रोटोकॉल, तकनीकी शासन, और AI विनियमन के आसपास की बहसें विज्ञान और प्रौद्योगिकी अनुभागों में महत्वपूर्ण विषय हैं।\n• अतिरिक्त तथ्य:\n➤ Google के इंजीनियर नील नंदा ने 19 Dec 2026 को X पर सार्वजनिक रूप से इस्तीफा दे दिया।\n➤ उन्होंने कृत्रिम बुद्धिमत्ता के विकास की असुरक्षित और तीव्र गति के संबंध में गहरी चिंताओं के कारण इस्तीफा दिया।\n➤ नंदा ने AI विकास को धीमा करने और सुरक्षा अनुसंधान में तेजी लाने की तत्काल आवश्यकता पर जोर दिया।\n• आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
+      "details": "• Event Date & Context: 19 Dec 2026 — Google engineer Neel Nanda publicly resigned on X, expressing deep concerns over the unsafe and rapid pace of artificial intelligence development.\n• Major Highlights & Figures: Nanda stated that AI is advancing too fast and stressed the urgent need to slow development down while accelerating safety research for humanity.\n• Significance / Impact: The resignation underscores growing ethical dilemmas, safety debates, and internal dissent within Big Tech regarding Artificial General Intelligence and uncontrolled automation.\n• Exam Point: AI ethics, safety protocols, technological governance, and regulation are critical topics in Science & Tech.\n• Additional Facts:\n➤ Google engineer Neel Nanda resigned publicly on X on 19 Dec 2026.\n➤ He stepped down due to concerns over the unsafe pace of AI development.\n➤ Nanda emphasized accelerating safety research and slowing down AI advancement.\n• Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — Google इंजीनियर नील नंदा ने X पर सार्वजनिक रूप से इस्तीफा दिया, जिसमें कृत्रिम बुद्धिमत्ता के विकास की असुरक्षित गति पर गहरी चिंता व्यक्त की गई।\n• प्रमुख तथ्य व आँकड़े: नंदा ने कहा कि AI बहुत तेजी से आगे बढ़ रहा है और मानवता के लिए सुरक्षा अनुसंधान तेज करते हुए विकास धीमा करने की आवश्यकता है।\n• महत्व व प्रभाव: यह इस्तीफा बड़ी तकनीकी कंपनियों के भीतर AGI और अनियंत्रित स्वचालन को लेकर बढ़ती नैतिक दुविधाओं और आंतरिक असंतोष को उजागर करता है।\n• परीक्षा बिंदु: AI नैतिकता, सुरक्षा प्रोटोकॉल, तकनीकी शासन और विनियमन विज्ञान एवं प्रौद्योगिकी अनुभाग में महत्वपूर्ण विषय हैं।\n• अतिरिक्त तथ्य:\n➤ Google इंजीनियर नील नंदा ने 19 Dec 2026 को X पर इस्तीफा दिया।\n➤ उन्होंने AI विकास की असुरक्षित गति को लेकर इस्तीफा दिया।\n➤ नंदा ने सुरक्षा अनुसंधान तेज करने और AI विकास धीमा करने पर जोर दिया।\n• आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in/",
       "lang_hi": "तेजी से AI विकास की चिंताओं के बीच दूसरे Google इंजीनियर ने सार्वजनिक रूप से इस्तीफा दिया",
       "additional_facts": [
-        "Google engineer Neel Nanda publicly resigned on X on 19 Dec 2026.",
-        "He resigned due to deep concerns regarding the unsafe and rapid pace of artificial intelligence development.",
-        "Nanda emphasized the urgent need to slow AI development down and accelerate safety research."
+        "Google engineer Neel Nanda resigned publicly on X on 19 Dec 2026.",
+        "He stepped down due to concerns over the unsafe pace of AI development.",
+        "Nanda emphasized accelerating safety research and slowing down AI advancement."
       ],
       "additional_facts_hi": [
-        "Google के इंजीनियर नील नंदा ने 19 Dec 2026 को X पर सार्वजनिक रूप से इस्तीफा दे दिया।",
-        "उन्होंने कृत्रिम बुद्धिमत्ता के विकास की असुरक्षित और तीव्र गति के संबंध में गहरी चिंताओं के कारण इस्तीफा दिया।",
-        "नंदा ने AI विकास को धीमा करने और सुरक्षा अनुसंधान में तेजी लाने की तत्काल आवश्यकता पर जोर दिया।"
+        "Google इंजीनियर नील नंदा ने 19 Dec 2026 को X पर इस्तीफा दिया।",
+        "उन्होंने AI विकास की असुरक्षित गति को लेकर इस्तीफा दिया।",
+        "नंदा ने सुरक्षा अनुसंधान तेज करने और AI विकास धीमा करने पर जोर दिया।"
       ],
       "official_source_url": "https://www.meity.gov.in/",
       "official_source_domain": "meity.gov.in",
       "official_source_urls": [
         "https://www.meity.gov.in/",
         "https://www.dst.gov.in/",
-        "https://indiacode.gov.in"
+        "https://indiacode.gov.in/"
       ],
       "official_source_domains": [
         "meity.gov.in",
@@ -1999,15 +2238,17 @@
         {
           "domain": "indiacode.gov.in",
           "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
+          "url": "https://indiacode.gov.in/"
         }
       ],
       "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -2064,8 +2305,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -2122,8 +2365,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -2240,8 +2485,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://highcourtchd.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://highcourtchd.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -2305,57 +2552,6 @@
       "cross_verified": false
     },
     {
-      "date": "19 Dec 2026",
-      "region": "India",
-      "category": "Judiciary & Legal",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Supreme Court Rules Out Toll Collection on Incomplete and Shoddy Highways",
-      "title_hi": "सुच्रीम कोर्ट ने अधूरे और खराब राष्ट्रीय राजमार्गों पर टोल वसूली रोकने का निर्देश दिया",
-      "details": "• Event Date & Context: 19 Dec 2026 — In a landmark ruling, the Supreme Court of India ordered the immediate suspension of toll collections on national highway stretches that remain incomplete or poorly maintained.\n• Major Highlights & Figures: The apex court upheld temporary restrictive orders capping tolls at 20 percent on affected plazas such as Lakhanpur and Bann, emphasizing that toll fees are strictly compensations for proper construction and upkeep.\n• Significance / Impact: This ruling protects commuters from paying full user fees for substandard infrastructure, holding highway authorities and concessionaires strictly accountable for project delivery timelines.\n• Exam Point: The National Highways Authority of India (NHAI) operates under the Ministry of Road Transport and Highways, Government of India.\n• Additional Facts:\n➤ The Supreme Court ordered the immediate suspension of toll collections on incomplete and poorly maintained national highways on 19 Dec 2026.\n➤ The apex court upheld temporary restrictive orders capping tolls at 20 percent on affected plazas such as Lakhanpur and Bann.\n➤ The National Highways Authority of India (NHAI) operates under the Ministry of Road Transport and Highways, Government of India.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — एक ऐतिहासिक फैसले में, भारत के सर्वोच्च न्यायालय ने उन राष्ट्रीय राजमार्गों पर टोल वसूली को तुरंत निलंबित करने का आदेश दिया जो अधूरे हैं या जिनकी स्थिति खराब है।\n• प्रमुख तथ्य व आँकड़े: शीर्ष अदालत ने लखनपुर और बान जैसे प्रभावित प्लाजा पर टोल को 20 प्रतिशत तक सीमित करने वाले अंतरिम आदेशों को बरकरार रखा, यह रेखांकित करते हुए कि टोल शुल्क उचित निर्माण और रखरखाव के लिए मुआवजा है।\n• महत्व व प्रभाव: यह फैसला यात्रियों को घटिया बुनियादी ढांचे के लिए पूरा उपयोगकर्ता शुल्क चुकाने से बचाता है, और राजमार्ग प्राधिकरणों तथा रियायतग्राहियों को जवाबदेह बनाता है।\n• परीक्षा बिंदु: भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI) सड़क परिवहन और राजमार्ग मंत्रालय, भारत सरकार के अधीन कार्य करता है।\n• अतिरिक्त तथ्य:\n➤ सर्वोच्च न्यायालय ने 19 Dec 2026 को अधूरे और खराब राष्ट्रीय राजमार्गों पर टोल वसूली को तुरंत निलंबित करने का आदेश दिया।\n➤ शीर्ष अदालत ने लखनपुर और बान जैसे प्रभावित प्लाजा पर टोल को 20 प्रतिशत तक सीमित करने वाले अंतरिम आदेशों को बरकरार रखा।\n➤ भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI) सड़क परिवहन और राजमार्ग मंत्रालय, भारत सरकार के अधीन कार्य करता है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in",
-      "lang_hi": "सुच्रीम कोर्ट ने अधूरे और खराब राष्ट्रीय राजमार्गों पर टोल वसूली रोकने का निर्देश दिया",
-      "additional_facts": [
-        "The Supreme Court ordered the immediate suspension of toll collections on incomplete and poorly maintained national highways on 19 Dec 2026.",
-        "The apex court upheld temporary restrictive orders capping tolls at 20 percent on affected plazas such as Lakhanpur and Bann.",
-        "The National Highways Authority of India (NHAI) operates under the Ministry of Road Transport and Highways, Government of India."
-      ],
-      "additional_facts_hi": [
-        "सर्वोच्च न्यायालय ने 19 Dec 2026 को अधूरे और खराब राष्ट्रीय राजमार्गों पर टोल वसूली को तुरंत निलंबित करने का आदेश दिया।",
-        "शीर्ष अदालत ने लखनपुर और बान जैसे प्रभावित प्लाजा पर टोल को 20 प्रतिशत तक सीमित करने वाले अंतरिम आदेशों को बरकरार रखा।",
-        "भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI) सड़क परिवहन और राजमार्ग मंत्रालय, भारत सरकार के अधीन कार्य करता है।"
-      ],
-      "official_source_url": "https://www.education.gov.in/",
-      "official_source_domain": "education.gov.in",
-      "official_source_urls": [
-        "https://www.education.gov.in/",
-        "https://indiacode.gov.in"
-      ],
-      "official_source_domains": [
-        "education.gov.in",
-        "indiacode.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "education.gov.in",
-          "label": "www.education.gov.in",
-          "url": "https://www.education.gov.in/"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://main.sci.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://main.sci.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
-      "cross_verified": false
-    },
-    {
       "date": "18 Dec 2026",
       "region": "Haryana",
       "category": "Governance & Administration",
@@ -2409,8 +2605,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -2520,8 +2718,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -2638,8 +2838,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -2696,8 +2898,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -2867,8 +3071,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -2925,8 +3131,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.rbi.org.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -3103,8 +3311,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -3161,8 +3371,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -3219,8 +3431,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -3277,8 +3491,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -3335,8 +3551,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.education.gov.in/, https://www.drdo.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/, https://www.drdo.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -3393,8 +3611,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -3451,8 +3671,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -3507,8 +3729,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -3745,8 +3969,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -3803,8 +4029,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -3861,12 +4089,65 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     }
   ],
   "long_form_items": [
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Economy & Trade",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "India-EU Free Trade Agreement Framework and Financial Services Integration",
+      "title_hi": "भारत-यूरोपीय संघ मुक्त व्यापार समझौता ढांचा और वित्तीय सेवा एकीकरण",
+      "details": "• Key Event Date(s) & Timeline: Announced and structured around December 2026, marking a critical milestone in bilateral economic relations between India and the European Union.\n• Key Provisions, Figures & Category Breakdown: Under the terms of the emerging Free Trade Agreement (FTA), India has agreed to allow the establishment of 15 European Union bank branches over a phased four-year period. In a reciprocal strategic move, Indian payment and financial technology firms are granted pathways to enter the European market, capitalizing heavily on India's global leadership and technological strength in the Unified Payments Interface (UPI).\n• Background & Context: The negotiations balance European banking expansion into South Asia with India's persistent demands for digital financial service penetration and high-tech payment infrastructure deployment in Western markets.\n• Institutional, Policy & Legal Linkages: Aligns with RBI regulatory frameworks for foreign bank branches in India, FEMA guidelines, and cross-border digital trade agreements under WTO frameworks.\n• Regional & Sectoral Impact: Expected to boost bilateral banking investments, streamline cross-border remittances, lower transaction costs for trade, and provide robust institutional backing to Indian fintech enterprises across European jurisdictions.\n• Additional Points: The integration underscores the shift from traditional goods-based FTAs to high-value digital service and banking reciprocity.\n• Exam Perspective: Essential for UPSC Civil Services Mains (GS Paper III - International Relations, Bilateral Groupings, Agreements involving India and/or affecting India's interests). Focus on UPI globalization and banking sector reforms.\n• Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
+      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: दिसंबर 2026 के दौरान घोषित, जो भारत और यूरोपीय संघ के बीच द्विपक्षीय आर्थिक संबंधों में एक महत्वपूर्ण मील का पत्थर है।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: उभरते हुए मुक्त व्यापार समझौते (FTA) के तहत, भारत चार साल की चरणबद्ध अवधि में 15 यूरोपीय संघ के बैंक शाखाओं की स्थापना की अनुमति देने पर सहमत हुआ है। इसके बदले में एक रणनीतिक और पारस्परिक कदम के रूप में, भारतीय भुगतान और वित्तीय प्रौद्योगिकी फर्मों को यूरोपीय बाजार में प्रवेश करने का मार्ग मिल गया है, जो यूनिफाइड पेमेंट्स इंटरफेस (UPI) में भारत की वैश्विक ताकत और तकनीकी विशेषज्ञता पर आधारित है।\n• पृष्ठभूमि एवं संदर्भ: यह समझौता दक्षिण एशिया में यूरोपीय बैंकिंग के विस्तार और पश्चिमी बाजारों में भारत की डिजिटल वित्तीय सेवा पहुंच एवं यूपीआई अवसंरचना की मांग के बीच संतुलन स्थापित करता है।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: यह भारत में विदेशी बैंक शाखाओं के लिए आरबीआई के विनियामक ढांचे, फेमा (FEMA) दिशा-निर्देशों और डब्ल्यूटीओ (WTO) के तहत सीमा पार डिजिटल व्यापार समझौतों के अनुरूप है।\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: इससे द्विपक्षीय बैंकिंग निवेश को बढ़ावा मिलने, सीमा पार प्रेषण (remittances) को सुव्यवस्थित करने, व्यापार के लिए लेनदेन लागत कम होने और पूरे यूरोपीय क्षेत्रों में भारतीय फिनटेक उद्यमों को मजबूत संस्थागत समर्थन मिलने की उम्मीद है।\n• अतिरिक्त बिंदु: यह एकीकरण पारंपरिक वस्तुओं आधारित एफटीए से उच्च मूल्य वाली डिजिटल सेवा और बैंकिंग पारस्परिकता की ओर बदलाव को रेखांकित करता है।\n• परीक्षा दृष्टिकोण: यूपीएससी सिविल सेवा मुख्य परीक्षा (सामान्य अध्ययन प्रश्नपत्र III - अंतर्राष्ट्रीय संबंध, द्विपक्षीय समूह, भारत से जुड़े समझौते) के लिए अत्यंत महत्वपूर्ण। UPI के वैश्विक प्रसार और बैंकिंग क्षेत्र के सुधारों पर ध्यान केंद्रित करें।\n• आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
+      "lang_hi": "भारत-यूरोपीय संघ मुक्त व्यापार समझौता ढांचा और वित्तीय सेवा एकीकरण",
+      "official_source_url": "https://www.commerce.gov.in/",
+      "official_source_domain": "commerce.gov.in",
+      "official_source_urls": [
+        "https://www.commerce.gov.in/",
+        "https://www.rbi.org.in/",
+        "https://www.greentribunal.gov.in/"
+      ],
+      "official_source_domains": [
+        "commerce.gov.in",
+        "rbi.org.in",
+        "greentribunal.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "greentribunal.gov.in",
+          "label": "www.greentribunal.gov.in",
+          "url": "https://www.greentribunal.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false
+    },
     {
       "date": "19 Dec 2026",
       "region": "India",
@@ -3912,10 +4193,11 @@
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://sansad.in/ls, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://sansad.in/ls, https://www.mod.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false
     },
     {
@@ -4013,8 +4295,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.dst.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.dst.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false
     },
@@ -4062,8 +4346,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false
     },
@@ -4220,8 +4506,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://nhai.gov.in/, https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://nhai.gov.in/, https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false
     },
@@ -4269,8 +4557,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.doj.gov.in/, https://www.greentribunal.gov.in/, https://main.sci.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.doj.gov.in/, https://www.greentribunal.gov.in/, https://main.sci.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false
     },
@@ -4318,8 +4608,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://dbtindia.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://dbtindia.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false
     },
@@ -4367,8 +4659,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.isro.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.isro.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false
     },
@@ -4416,8 +4710,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://chennaicorporation.gov.in/, https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://chennaicorporation.gov.in/, https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false
     },
@@ -4465,8 +4761,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://uidai.gov.in/hi, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://uidai.gov.in/hi, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false
     },
@@ -4514,8 +4812,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/, https://www.indiabudget.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false
     },
@@ -4612,8 +4912,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.dst.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.dst.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false
     },
@@ -4712,8 +5014,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false
     },
@@ -4761,8 +5065,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false
     },
@@ -4810,8 +5116,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false
     }
@@ -4924,8 +5232,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -4982,8 +5292,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.drdo.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.drdo.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5033,8 +5345,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5089,8 +5403,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5138,8 +5454,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5194,8 +5512,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5306,8 +5626,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5424,8 +5746,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.indiabudget.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5482,8 +5806,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5540,8 +5866,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.drdo.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.drdo.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5598,8 +5926,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     }
   ]
