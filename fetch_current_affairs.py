@@ -1369,6 +1369,105 @@ def ensure_event_date_key_point(record: dict, fallback_date: str) -> dict:
     return updated
 
 
+
+DEVANAGARI_RE = re.compile(r"[ऀ-ॿ]")
+
+
+def has_hindi_text(text: str) -> bool:
+    return bool(text and len(DEVANAGARI_RE.findall(text)) >= 3)
+
+
+def repair_missing_hindi_short_notes(short_notes: list[dict], call_gemini_fn) -> list[dict]:
+    """Fix existing or newly generated Q&A items that have missing/empty Hindi questions or answers."""
+    if not short_notes:
+        return short_notes
+    targets = []
+    for idx, sn in enumerate(short_notes):
+        q_en = (sn.get("question") or "").strip()
+        q_hi = (sn.get("question_hi") or "").strip()
+        a_en = (sn.get("answer") or "").strip()
+        a_hi = (sn.get("answer_hi") or "").strip()
+        if (q_en and not has_hindi_text(q_hi)) or (a_en and not has_hindi_text(a_hi)):
+            targets.append((idx, sn))
+
+    if not targets:
+        updated = []
+        for sn in short_notes:
+            sc = dict(sn)
+            if sc.get("question_hi"):
+                sc["text_hi"] = sc["question_hi"]
+            updated.append(sc)
+        return updated
+
+    updated = [dict(sn) for sn in short_notes]
+    batch_size = 15
+    for start in range(0, len(targets), batch_size):
+        chunk = targets[start:start + batch_size]
+        payload = [
+            {
+                "idx": idx,
+                "question": sn.get("question", ""),
+                "question_hi": sn.get("question_hi", ""),
+                "answer": sn.get("answer", ""),
+                "answer_hi": sn.get("answer_hi", ""),
+            }
+            for idx, sn in chunk
+        ]
+        prompt = f"""
+Translate the missing Hindi fields accurately for competitive exam Q&A (HSSC, HCS, SSC, UPSC style).
+Rules:
+- If "question_hi" is empty or non-Hindi, provide natural, accurate Hindi in "question_hi".
+- If "answer_hi" is empty or non-Hindi, provide concise, accurate Hindi in "answer_hi".
+- Keep numbers, dates, names, acts, and abbreviations accurate.
+Return ONLY a valid JSON array:
+[{{"idx": 0, "question_hi": "...", "answer_hi": "..."}}]
+
+ITEMS:
+{json.dumps(payload, ensure_ascii=False)}
+"""
+        res = call_gemini_fn(prompt) or []
+        for entry in res:
+            if isinstance(entry, dict) and isinstance(entry.get("idx"), int):
+                i = entry["idx"]
+                if 0 <= i < len(updated):
+                    q_hi_new = re.sub(r"\s+", " ", str(entry.get("question_hi") or "")).strip()
+                    a_hi_new = re.sub(r"\s+", " ", str(entry.get("answer_hi") or "")).strip()
+                    if has_hindi_text(q_hi_new) and not has_hindi_text(updated[i].get("question_hi", "")):
+                        updated[i]["question_hi"] = q_hi_new
+                    if has_hindi_text(a_hi_new) and not has_hindi_text(updated[i].get("answer_hi", "")):
+                        updated[i]["answer_hi"] = a_hi_new
+
+    for sc in updated:
+        if sc.get("question_hi"):
+            sc["text_hi"] = sc["question_hi"]
+    return updated
+
+
+def sanitize_pib_records(records: list[dict]) -> list[dict]:
+    """Keep pib.gov.in verification URLs while removing visible 'PIB' badge text and dead domains."""
+    cleaned = []
+    for r in records:
+        rc = dict(r)
+        rc["source_badge"] = "CA"
+        rc["is_pib"] = False
+        urls = [u for u in (rc.get("official_source_urls") or []) if get_domain_label(u) not in DEAD_OFFICIAL_HOSTS]
+        if not urls:
+            urls = ["https://pib.gov.in/"]
+        links = [
+            {"domain": get_domain_label(u), "label": format_display_site(u), "url": u}
+            for u in urls[:3]
+        ]
+        rc["official_source_urls"] = urls[:3]
+        rc["official_source_domains"] = [get_domain_label(u) for u in urls[:3]]
+        rc["official_source_links"] = links
+        rc["official_source_url"] = urls[0]
+        rc["official_source_domain"] = get_domain_label(urls[0])
+        rc["details"] = append_official_websites_to_details(rc.get("details", ""), urls[:3], "Official Website", max_links=3)
+        rc["details_hi"] = append_official_websites_to_details(rc.get("details_hi", ""), urls[:3], "आधिकारिक वेबसाइट", max_links=3)
+        cleaned.append(rc)
+    return cleaned
+
+
 def strip_internal_flags(records: list[dict]) -> list[dict]:
     cleaned = []
     for r in records:
@@ -1846,6 +1945,7 @@ def main():
         call_gemini_json,
     )
     all_short_notes = enforce_universal_specificity(all_short_notes, call_gemini_json, is_qa=True)
+    all_short_notes = repair_missing_hindi_short_notes(all_short_notes, call_gemini_json)
     (
         short_notes_official_links, short_notes_official_urls,
         short_notes_disclaimer, short_notes_disclaimer_hi,
@@ -1910,7 +2010,7 @@ def main():
                 "lang_hi": str(lf.get("title_hi", "")).strip(),
                 "_is_new_or_updated": True,
             }
-            verified_lf = attach_official_source_fields(lf_record, candidate_urls=cands, search_if_missing=True, max_links=4)
+            verified_lf = attach_official_source_fields(lf_record, candidate_urls=cands, search_if_missing=True, max_links=3)
             if not is_placeholder_record(verified_lf):
                 new_long_form_final.append(cross_verify_item_across_sources(verified_lf, verification_index))
 
@@ -1978,6 +2078,10 @@ def main():
     final_ca_items = [ensure_event_date_key_point(t, today_str) for t in final_ca_items]
     final_long_form_items = [ensure_event_date_key_point(t, today_str) for t in final_long_form_items]
     final_pib_items = [ensure_event_date_key_point(t, today_str) for t in final_pib_items]
+
+    final_ca_items = sanitize_pib_records(final_ca_items)
+    final_long_form_items = sanitize_pib_records(final_long_form_items)
+    final_pib_items = sanitize_pib_records(final_pib_items)
 
     final_ca_items = strip_internal_flags(final_ca_items)
     final_long_form_items = strip_internal_flags(final_long_form_items)
