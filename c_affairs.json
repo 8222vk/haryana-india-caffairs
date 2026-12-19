@@ -1,31 +1,21 @@
 {
-  "last_successful_run_ist": "2026-12-19T18:00:45.107565+05:30",
-  "last_updated_ist": "19 Dec 2026, 06:00 PM IST",
+  "last_successful_run_ist": "2026-12-20T00:00:41.563201+05:30",
+  "last_updated_ist": "20 Dec 2026, 12:00 AM IST",
   "incremental_lookback_hours": 6,
-  "window": "12 Dec 2026 to 19 Dec 2026",
-  "short_notes_window": "12 Dec 2026 to 19 Dec 2026",
-  "long_form_window": "19 Nov 2026 to 19 Dec 2026",
-  "pib_window": "12 Dec 2026 to 19 Dec 2026",
+  "window": "13 Dec 2026 to 20 Dec 2026",
+  "short_notes_window": "13 Dec 2026 to 20 Dec 2026",
+  "long_form_window": "20 Nov 2026 to 20 Dec 2026",
+  "pib_window": "13 Dec 2026 to 20 Dec 2026",
   "short_notes_mode": "qa",
-  "short_notes_description": "1-Week Exam Q&A (12 Dec 2026 to 19 Dec 2026): Tap 'A' beside the language toggle to show or hide answers & additional facts.",
-  "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (12 Dec 2026 to 19 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
+  "short_notes_description": "1-Week Exam Q&A (13 Dec 2026 to 20 Dec 2026): Tap 'A' beside the language toggle to show or hide answers & additional facts.",
+  "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (13 Dec 2026 to 20 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 72,
-  "total_count": 48,
-  "long_form_count": 22,
-  "pib_count": 16,
+  "short_notes_count": 77,
+  "total_count": 55,
+  "long_form_count": 24,
+  "pib_count": 17,
   "short_notes_official_links": [
-    {
-      "domain": "yas.gov.in",
-      "label": "www.yas.gov.in",
-      "url": "http://yas.gov.in/"
-    },
-    {
-      "domain": "kheloindia.gov.in",
-      "label": "www.kheloindia.gov.in",
-      "url": "https://www.kheloindia.gov.in/"
-    },
     {
       "domain": "haryana.gov.in",
       "label": "www.haryana.gov.in",
@@ -52,6 +42,26 @@
       "url": "https://www.india.gov.in/"
     },
     {
+      "domain": "commerce.gov.in",
+      "label": "www.commerce.gov.in",
+      "url": "https://www.commerce.gov.in/"
+    },
+    {
+      "domain": "rbi.org.in",
+      "label": "www.rbi.org.in",
+      "url": "https://www.rbi.org.in/"
+    },
+    {
+      "domain": "yas.gov.in",
+      "label": "www.yas.gov.in",
+      "url": "http://yas.gov.in/"
+    },
+    {
+      "domain": "kheloindia.gov.in",
+      "label": "www.kheloindia.gov.in",
+      "url": "https://www.kheloindia.gov.in/"
+    },
+    {
       "domain": "meity.gov.in",
       "label": "www.meity.gov.in",
       "url": "https://www.meity.gov.in/"
@@ -67,11 +77,6 @@
       "url": "https://indiacode.gov.in"
     },
     {
-      "domain": "rbi.org.in",
-      "label": "www.rbi.org.in",
-      "url": "https://www.rbi.org.in/"
-    },
-    {
       "domain": "mospi.gov.in",
       "label": "www.mospi.gov.in",
       "url": "https://www.mospi.gov.in/"
@@ -80,11 +85,6 @@
       "domain": "mod.gov.in",
       "label": "www.mod.gov.in",
       "url": "https://www.mod.gov.in/"
-    },
-    {
-      "domain": "commerce.gov.in",
-      "label": "www.commerce.gov.in",
-      "url": "https://www.commerce.gov.in/"
     },
     {
       "domain": "sci.gov.in",
@@ -113,20 +113,20 @@
     }
   ],
   "short_notes_official_urls": [
-    "http://yas.gov.in/",
-    "https://www.kheloindia.gov.in/",
     "https://www.haryana.gov.in",
     "https://csharyana.gov.in/",
     "https://haryanaassembly.gov.in/",
     "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
     "https://www.india.gov.in/",
+    "https://www.commerce.gov.in/",
+    "https://www.rbi.org.in/",
+    "http://yas.gov.in/",
+    "https://www.kheloindia.gov.in/",
     "https://www.meity.gov.in/",
     "https://www.dst.gov.in/",
     "https://indiacode.gov.in",
-    "https://www.rbi.org.in/",
     "https://www.mospi.gov.in/",
     "https://www.mod.gov.in/",
-    "https://www.commerce.gov.in/",
     "https://www.sci.gov.in/",
     "https://www.education.gov.in/",
     "https://moef.gov.in/",
@@ -136,6 +136,142 @@
   "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body, ministry, or official authority. It is made only for educational purposes. Always verify government schemes, policies, dates, and information through official government websites. We provide some links so you can verify information, and you can also verify information from other official government websites on your own.",
   "short_notes_disclaimer_hi": "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था, मंत्रालय या आधिकारिक प्राधिकरण का प्रतिनिधित्व नहीं करता है। यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, नीतियों, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट के माध्यम से पुष्टि करें। सुविधा के लिए हम कुछ लिंक देते हैं, और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं जानकारी सत्यापित कर सकते हैं।",
   "short_notes": [
+    {
+      "date": "20 Dec 2026",
+      "region": "Haryana",
+      "category": "Law & Order",
+      "question": "In which city were the three suspects wanted in the Rohtak dhaba killings arrested by the Delhi Police?",
+      "question_hi": "रोहतक ढाबा हत्याकांड में वांछित तीन संदिग्धों को दिल्ली पुलिस ने किस शहर से गिरफ्तार किया?",
+      "answer": "Agartala, Tripura.",
+      "answer_hi": "अगरतला, त्रिपुरा।",
+      "text": "In which city were the three suspects wanted in the Rohtak dhaba killings arrested by the Delhi Police?",
+      "text_hi": "रोहतक ढाबा हत्याकांड में वांछित तीन संदिग्धों को दिल्ली पुलिस ने किस शहर से गिरफ्तार किया?",
+      "additional_facts": [
+        "The arrest was the result of a joint interstate operation conducted by the Delhi Police.",
+        "The suspects were tracked using technical surveillance."
+      ],
+      "additional_facts_hi": [
+        "यह गिरफ्तारी दिल्ली पुलिस द्वारा चलाए गए एक संयुक्त अंतर-राज्यीय अभियान का परिणाम थी।",
+        "संदिग्धों को तकनीकी निगरानी का उपयोग करके ट्रैक किया गया था।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "Haryana",
+      "category": "Administration",
+      "question": "How many IAS officers were reshuffled by the Haryana government in the administrative shake-up on December 19, 2026?",
+      "question_hi": "19 दिसंबर 2026 को हरियाणा सरकार द्वारा किए गए प्रशासनिक फेरबदल में कितने आईएएस अधिकारियों का तबादला किया गया?",
+      "answer": "Six IAS officers.",
+      "answer_hi": "छह आईएएस अधिकारी।",
+      "text": "How many IAS officers were reshuffled by the Haryana government in the administrative shake-up on December 19, 2026?",
+      "text_hi": "19 दिसंबर 2026 को हरियाणा सरकार द्वारा किए गए प्रशासनिक फेरबदल में कितने आईएएस अधिकारियों का तबादला किया गया?",
+      "additional_facts": [
+        "The reshuffle was conducted to streamline administrative functioning across various state departments.",
+        "The orders were issued by the Chief Secretary's office."
+      ],
+      "additional_facts_hi": [
+        "यह फेरबदल विभिन्न राज्य विभागों में प्रशासनिक कार्यप्रणाली को सुव्यवस्थित करने के लिए किया गया था।",
+        "आदेश मुख्य सचिव कार्यालय द्वारा जारी किए गए थे।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Heritage",
+      "question": "Which site was officially declared as India's 45th UNESCO World Heritage Site on December 19, 2026?",
+      "question_hi": "19 दिसंबर 2026 को किस स्थल को आधिकारिक तौर पर भारत का 45वां यूनेस्को विश्व धरोहर स्थल घोषित किया गया?",
+      "answer": "Sarnath.",
+      "answer_hi": "सारनाथ।",
+      "text": "Which site was officially declared as India's 45th UNESCO World Heritage Site on December 19, 2026?",
+      "text_hi": "19 दिसंबर 2026 को किस स्थल को आधिकारिक तौर पर भारत का 45वां यूनेस्को विश्व धरोहर स्थल घोषित किया गया?",
+      "additional_facts": [
+        "Sarnath is historically significant as the place where Gautama Buddha first taught the Dharma.",
+        "Along with this, indigenous henna traditions also received global recognition."
+      ],
+      "additional_facts_hi": [
+        "सारनाथ ऐतिहासिक रूप से उस स्थान के रूप में महत्वपूर्ण है जहां गौतम बुद्ध ने पहली बार धर्म का उपदेश दिया था।",
+        "इसके साथ ही, स्वदेशी मेहंदी परंपराओं को भी वैश्विक मान्यता मिली है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Banking & Economy",
+      "question": "What is the export credit growth target set by the Union Ministry of Finance for Public Sector Banks (PSBs) to be achieved by March 2027?",
+      "question_hi": "केंद्रीय वित्त मंत्रालय द्वारा सार्वजनिक क्षेत्र के बैंकों (PSBs) के लिए मार्च 2027 तक हासिल करने हेतु निर्यात ऋण वृद्धि का क्या लक्ष्य निर्धारित किया गया है?",
+      "answer": "20%.",
+      "answer_hi": "20%.",
+      "text": "What is the export credit growth target set by the Union Ministry of Finance for Public Sector Banks (PSBs) to be achieved by March 2027?",
+      "text_hi": "केंद्रीय वित्त मंत्रालय द्वारा सार्वजनिक क्षेत्र के बैंकों (PSBs) के लिए मार्च 2027 तक हासिल करने हेतु निर्यात ऋण वृद्धि का क्या लक्ष्य निर्धारित किया गया है?",
+      "additional_facts": [
+        "The target is part of a policy directive to boost India's export sector.",
+        "Public Sector Banks are expected to align their credit disbursal strategies to meet this goal."
+      ],
+      "additional_facts_hi": [
+        "यह लक्ष्य भारत के निर्यात क्षेत्र को बढ़ावा देने के लिए एक नीतिगत निर्देश का हिस्सा है।",
+        "सार्वजनिक क्षेत्र के बैंकों से इस लक्ष्य को पूरा करने के लिए अपनी ऋण वितरण रणनीतियों को संरेखित करने की अपेक्षा की जाती है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "question": "How many total medals did the Indian contingent win at the 12th Commonwealth Karate Championship 2026 held in Glasgow, Scotland?",
+      "question_hi": "ग्लासगो, स्कॉटलैंड में आयोजित 12वीं कॉमनवेल्थ कराटे चैंपियनशिप 2026 में भारतीय दल ने कुल कितने पदक जीते?",
+      "answer": "30 medals.",
+      "answer_hi": "30 पदक।",
+      "text": "How many total medals did the Indian contingent win at the 12th Commonwealth Karate Championship 2026 held in Glasgow, Scotland?",
+      "text_hi": "ग्लासगो, स्कॉटलैंड में आयोजित 12वीं कॉमनवेल्थ कराटे चैंपियनशिप 2026 में भारतीय दल ने कुल कितने पदक जीते?",
+      "additional_facts": [
+        "The contingent's performance at the 12th Commonwealth Karate Championship 2026 in Glasgow was facilitated by Xtreme Martial Arts India.",
+        "The 12th Commonwealth Karate Championship 2026 featured competitive martial arts athletes across multiple weight and age categories representing Commonwealth nations."
+      ],
+      "additional_facts_hi": [
+        "ग्लासगो में आयोजित 12वीं कॉमनवेल्थ कराटे चैंपियनशिप 2026 में भारतीय दल का प्रतिनिधित्व एक्सट्रीम मार्शल आर्ट्स इंडिया के माध्यम से किया गया।",
+        "12वीं कॉमनवेल्थ कराटे चैंपियनशिप 2026 में कॉमनवेल्थ देशों के विभिन्न भार और आयु वर्गों के एथलीटों ने भाग लिया।"
+      ],
+      "verified_sources": [],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "Haryana",
+      "category": "Governance",
+      "question": "The Haryana Information Commission ordered a probe into an RTI response delay of how many years by Bhiwani Municipal Corporation officials?",
+      "question_hi": "हरियाणा सूचना आयोग ने भिवानी नगर निगम के अधिकारियों द्वारा आरटीआई जवाब में कितने वर्षों की देरी की जांच के आदेश दिए?",
+      "answer": "8 years.",
+      "answer_hi": "8 वर्ष।",
+      "text": "The Haryana Information Commission ordered a probe into an RTI response delay of how many years by Bhiwani Municipal Corporation officials?",
+      "text_hi": "हरियाणा सूचना आयोग ने भिवानी नगर निगम के अधिकारियों द्वारा आरटीआई जवाब में कितने वर्षों की देरी की जांच के आदेश दिए?",
+      "additional_facts": [
+        "The commission ordered a high-level inquiry due to the inordinate delay.",
+        "The RTI Act mandates responses within a specific statutory time frame."
+      ],
+      "additional_facts_hi": [
+        "आयोग ने अत्यधिक देरी के कारण उच्च स्तरीय जांच के आदेश दिए।",
+        "आरटीआई अधिनियम एक विशिष्ट वैधानिक समय सीमा के भीतर जवाब देना अनिवार्य बनाता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
     {
       "date": "19 Dec 2026",
       "region": "Haryana",
@@ -322,29 +458,6 @@
     },
     {
       "date": "19 Dec 2026",
-      "region": "Haryana",
-      "category": "Law & Order",
-      "question": "Which notorious gang's three shooters involved in the Rohtak Milan Dhaba murder case were arrested by the Delhi Police Special Cell from Tripura on 19 December 2026?",
-      "question_hi": "19 दिसंबर 2026 को दिल्ली पुलिस स्पेशल सेल ने रोहतक मिलन ढाबा हत्याकांड में शामिल किस कुख्यात गैंग के तीन शूटरों को त्रिपुरा से गिरफ्तार किया?",
-      "answer": "Himanshu Bhau gang",
-      "answer_hi": "हिमांशु भाऊ गैंग",
-      "text": "Which notorious gang's three shooters involved in the Rohtak Milan Dhaba murder case were arrested by the Delhi Police Special Cell from Tripura on 19 December 2026?",
-      "text_hi": "19 दिसंबर 2026 को दिल्ली पुलिस स्पेशल सेल ने रोहतक मिलन ढाबा हत्याकांड में शामिल किस कुख्यात गैंग के तीन शूटरों को त्रिपुरा से गिरफ्तार किया?",
-      "additional_facts": [
-        "The arrest was made following a coordinated inter-state intelligence operation tracked by the Delhi Police Special Cell.",
-        "The Rohtak Milan Dhaba shooting case had sparked major outrage over law and order concerns in Haryana."
-      ],
-      "additional_facts_hi": [
-        "यह गिरफ्तारी दिल्ली पुलिस स्पेशल सेल द्वारा संचालित एक समन्वित अंतर-राज्यीय खुफिया अभियान के बाद की गई।",
-        "रोहतक मिलन ढाबा गोलीबारी मामले ने हरियाणा में कानून-व्यवस्था की चिंताओं को लेकर बड़ा आक्रोश पैदा किया था।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
-    },
-    {
-      "date": "19 Dec 2026",
       "region": "India",
       "category": "Technology & Defense",
       "question": "Which semiconductor design initiative was launched by Union Minister Ashwini Vaishnaw with a target to onboard 200 chip design companies in December 2026?",
@@ -391,19 +504,19 @@
       "date": "19 Dec 2026",
       "region": "India",
       "category": "Sports",
-      "question": "Which historic medal did the Indian men's squash team secure at the WSF Men's World Team Squash Championships 2026, marking a first in the country's sporting history?",
-      "question_hi": "भारतीय पुरुष स्क्वैश टीम ने डब्ल्यूएसएफ पुरुष विश्व टीम स्क्वैश चैंपियनशिप 2026 में कौन सा ऐतिहासिक पदक जीता, जो देश के खेल इतिहास में पहली बार हुआ है?",
-      "answer": "Maiden Bronze medal at the WSF Men's World Team Squash Championships 2026",
-      "answer_hi": "डब्ल्यूएसएफ पुरुष विश्व टीम स्क्वैश चैंपियनशिप 2026 में पहला कांस्य पदक",
-      "text": "Which historic medal did the Indian men's squash team secure at the WSF Men's World Team Squash Championships 2026, marking a first in the country's sporting history?",
-      "text_hi": "भारतीय पुरुष स्क्वैश टीम ने डब्ल्यूएसएफ पुरुष विश्व टीम स्क्वैश चैंपियनशिप 2026 में कौन सा ऐतिहासिक पदक जीता, जो देश के खेल इतिहास में पहली बार हुआ है?",
+      "question": "Which historic medal did the Indian men's squash team secure at the WSF Men's World Team Squash Championships 2026 held in Tauranga, New Zealand, marking a first in the country's sporting history?",
+      "question_hi": "टौरंगा, न्यूजीलैंड में आयोजित डब्ल्यूएसएफ पुरुष विश्व टीम स्क्वैश चैंपियनशिप 2026 में भारतीय पुरुष स्क्वैश टीम ने कौन सा ऐतिहासिक पदक जीता, जो देश के खेल इतिहास में पहली बार हुआ है?",
+      "answer": "Maiden Bronze medal at the WSF Men's World Team Squash Championships 2026.",
+      "answer_hi": "डब्ल्यूएसएफ पुरुष विश्व टीम स्क्वैश चैंपियनशिप 2026 में पहला कांस्य पदक।",
+      "text": "Which historic medal did the Indian men's squash team secure at the WSF Men's World Team Squash Championships 2026 held in Tauranga, New Zealand, marking a first in the country's sporting history?",
+      "text_hi": "टौरंगा, न्यूजीलैंड में आयोजित डब्ल्यूएसएफ पुरुष विश्व टीम स्क्वैश चैंपियनशिप 2026 में भारतीय पुरुष स्क्वैश टीम ने कौन सा ऐतिहासिक पदक जीता, जो देश के खेल इतिहास में पहली बार हुआ है?",
       "additional_facts": [
-        "The Indian men's squash team secured the bronze medal at the 2026 WSF Men's World Team Squash Championships held in Tauranga, New Zealand.",
-        "The historic squad featured leading Indian players including Abhay Singh and veteran Saurav Ghosal."
+        "The Indian men's squash team secured the historic bronze medal at the 2026 WSF Men's World Team Squash Championships held in Tauranga, New Zealand.",
+        "The squad included leading Indian squash players Abhay Singh and veteran Saurav Ghosal."
       ],
       "additional_facts_hi": [
-        "भारतीय पुरुष स्क्वैश टीम ने टौरंगा, न्यूजीलैंड में आयोजित डब्ल्यूएसएफ पुरुष विश्व टीम स्क्वैश चैंपियनशिप 2026 में कांस्य पदक हासिल किया।",
-        "इस ऐतिहासिक टीम में अभय सिंह और दिग्गज सौरव घोषाल सहित प्रमुख भारतीय खिलाड़ी शामिल थे।"
+        "भारतीय पुरुष स्क्वैश टीम ने टौरंगा, न्यूजीलैंड में आयोजित डब्ल्यूएसएफ पुरुष विश्व टीम स्क्वैश चैंपियनशिप 2026 में ऐतिहासिक कांस्य पदक हासिल किया।",
+        "इस स्क्वैश टीम में प्रमुख भारतीय खिलाड़ी अभय सिंह और दिग्गज सौरव घोषाल शामिल थे।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -438,19 +551,19 @@
       "date": "19 Dec 2026",
       "region": "Haryana",
       "category": "Sports",
-      "question": "Who has been named as the marquee icon player for the Kurukshetra Knights squad for Kabaddi Champions League Season 2 announced in December 2026?",
-      "question_hi": "दिसंबर 2026 में घोषित कबड्डी चैंपियंस लीग सीजन 2 के लिए कुरुक्षेत्र नाइट्स टीम का प्रमुख आइकॉन खिलाड़ी किसे नामित किया गया है?",
-      "answer": "Naveen Goyat (originating from Haryana)",
-      "answer_hi": "नवीन गोयत (हरियाणा से संबंधित)",
-      "text": "Who has been named as the marquee icon player for the Kurukshetra Knights squad for Kabaddi Champions League Season 2 announced in December 2026?",
-      "text_hi": "दिसंबर 2026 में घोषित कबड्डी चैंपियंस लीग सीजन 2 के लिए कुरुक्षेत्र नाइट्स टीम का प्रमुख आइकॉन खिलाड़ी किसे नामित किया गया है?",
+      "question": "Who has been named as the marquee icon player originating from Haryana for the Kurukshetra Knights squad for Kabaddi Champions League Season 2 announced in December 2026?",
+      "question_hi": "दिसंबर 2026 में घोषित कबड्डी चैंपियंस लीग सीजन 2 के लिए हरियाणा से संबंधित कुरुक्षेत्र नाइट्स टीम का प्रमुख आइकॉन खिलाड़ी किसे नामित किया गया है?",
+      "answer": "Naveen Goyat, a professional kabaddi player originating from Haryana.",
+      "answer_hi": "नवीन गोयत, हरियाणा से संबंधित एक पेशेवर कबड्डी खिलाड़ी।",
+      "text": "Who has been named as the marquee icon player originating from Haryana for the Kurukshetra Knights squad for Kabaddi Champions League Season 2 announced in December 2026?",
+      "text_hi": "दिसंबर 2026 में घोषित कबड्डी चैंपियंस लीग सीजन 2 के लिए हरियाणा से संबंधित कुरुक्षेत्र नाइट्स टीम का प्रमुख आइकॉन खिलाड़ी किसे नामित किया गया है?",
       "additional_facts": [
-        "Naveen Goyat is a premier professional kabaddi player originating from Haryana, renowned for his exceptional raiding skills in elite competitions.",
-        "The Kabaddi Champions League Season 2 squad announcements and player drafts were officially finalized in December 2026."
+        "Naveen Goyat is a premier professional kabaddi player native to Haryana, recognized for his elite raiding performances.",
+        "The Kurukshetra Knights squad selections and marquee player announcements for Kabaddi Champions League Season 2 were finalized in December 2026."
       ],
       "additional_facts_hi": [
-        "नवीन गोयत हरियाणा से संबंधित एक प्रमुख पेशेवर कबड्डी खिलाड़ी हैं, जो एलीट प्रतियोगिताओं में अपनी असाधारण रेडिंग कौशल के लिए जाने जाते हैं।",
-        "कबड्डी चैंपियंस लीग सीजन 2 के लिए टीम की घोषणा और खिलाड़ी चयन प्रक्रिया दिसंबर 2026 में आधिकारिक रूप से पूरी की गई थी।"
+        "नवीन गोयत हरियाणा के एक प्रमुख पेशेवर कबड्डी खिलाड़ी हैं, जिन्हें उनकी एलीट रेडिंग प्रदर्शन के लिए जाना जाता है।",
+        "कबड्डी चैंपियंस लीग सीजन 2 के लिए कुरुक्षेत्र नाइट्स टीम के चयन और आइकॉन खिलाड़ियों की घोषणा दिसंबर 2026 में की गई थी।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -1790,6 +1903,189 @@
   ],
   "items": [
     {
+      "date": "20 Dec 2026",
+      "region": "Haryana",
+      "category": "Law & Order",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Delhi Police Special Cell Arrests Three Shooters Linked to Himanshu Bhau Gang in Tripura",
+      "title_hi": "दिल्ली पुलिस स्पेशल सेल ने त्रिपुरा से हिमांशु भाऊ गैंग के शूटरों को किया गिरफ्तार",
+      "details": "• Event Date & Context: 19 Dec 2026 — In a joint inter-state operation, the Delhi Police Special Cell and Haryana Police tracked and arrested three contract killers linked to the Himanshu Bhau gang from Agartala, Tripura.\n• Major Highlights & Figures: The operation solved the Rohtak Milan Dhaba murder case, recovering sophisticated firearms, ammunition, and using advanced technical surveillance to nab the fugitives.\n• Significance / Impact: This swift coordinated crackdown marks a major breakthrough in dismantling violent inter-state organized crime syndicates operating across the National Capital Region and Haryana.\n• Exam Point: Inter-state criminal apprehension coordination is facilitated via joint police operations and the National Crime Records Bureau (NCRB) database networks.\n• Additional Facts:\n➤ The Delhi Police Special Cell and Haryana Police conducted the joint operation in Agartala, Tripura.\n➤ The operation successfully resolved the high-profile Rohtak Milan Dhaba murder case involving the Himanshu Bhau gang.\n➤ Inter-state criminal coordination utilizes the National Crime Records Bureau (NCRB) database network.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — एक संयुक्त अंतर-राज्यीय अभियान में दिल्ली पुलिस स्पेशल सेल और हरियाणा पुलिस ने त्रिपुरा के अगरतला से हिमांशु भाऊ गैंग से जुड़े तीन शूटरों को गिरफ्तार किया।\n• प्रमुख तथ्य व आँकड़े: रोहतक मिलन ढाबा हत्याकांड को सुलझाते हुए अत्याधुनिक हथियार और कारतूस बरामद किए गए, तथा तकनीकी निगरानी का उपयोग किया गया।\n• महत्व व प्रभाव: यह त्वरित कार्रवाई राष्ट्रीय राजधानी क्षेत्र और हरियाणा में सक्रिय हिंसक अंतर-राज्यीय आपराधिक सिंडिकेट्स को तोड़ने में एक बड़ी सफलता है।\n• परीक्षा बिंदु: अंतर-राज्यीय आपराधिक समन्वय संयुक्त अभियानों और राष्ट्रीय अपराध रिकॉर्ड ब्यूरो (NCRB) डेटाबेस नेटवर्क के माध्यम से किया जाता है।\n• अतिरिक्त तथ्य:\n➤ दिल्ली पुलिस स्पेशल सेल और हरियाणा पुलिस ने त्रिपुरा के अगरतला में संयुक्त अभियान चलाया।\n➤ इस कार्रवाई से हिमांशु भाऊ गैंग से जुड़े बहुचर्चित रोहतक मिलन ढाबा हत्याकांड को सुलझा लिया गया।\n➤ अंतर-राज्यीय आपराधिक समन्वय में राष्ट्रीय अपराध रिकॉर्ड ब्यूरो (NCRB) डेटाबेस नेटवर्क का उपयोग किया जाता है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
+      "lang_hi": "दिल्ली पुलिस स्पेशल सेल ने त्रिपुरा से हिमांशु भाऊ गैंग के शूटरों को किया गिरफ्तार",
+      "additional_facts": [
+        "The Delhi Police Special Cell and Haryana Police conducted the joint operation in Agartala, Tripura.",
+        "The operation successfully resolved the high-profile Rohtak Milan Dhaba murder case involving the Himanshu Bhau gang.",
+        "Inter-state criminal coordination utilizes the National Crime Records Bureau (NCRB) database network."
+      ],
+      "additional_facts_hi": [
+        "दिल्ली पुलिस स्पेशल सेल और हरियाणा पुलिस ने त्रिपुरा के अगरतला में संयुक्त अभियान चलाया।",
+        "इस कार्रवाई से हिमांशु भाऊ गैंग से जुड़े बहुचर्चित रोहतक मिलन ढाबा हत्याकांड को सुलझा लिया गया।",
+        "अंतर-राज्यीय आपराधिक समन्वय में राष्ट्रीय अपराध रिकॉर्ड ब्यूरो (NCRB) डेटाबेस नेटवर्क का उपयोग किया जाता है।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.haryana.gov.in/"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Government to Table FDI Bill and Sets 20% Export Credit Growth for Public Sector Banks",
+      "title_hi": "सरकार सार्वजनिक क्षेत्र के बैंकों में FDI विधेयक और 20% निर्यात ऋण वृद्धि लक्ष्य निर्धारित करेगी",
+      "details": "• Event Date & Context: 19 Dec 2026 — The Central Government announced plans to introduce a legislative Bill raising the Foreign Direct Investment (FDI) limit in public sector banks during the Winter Session, alongside the Ministry of Finance setting a 20%.\n• Major Highlights & Figures: The banking legislation is part of an agenda with six other Bills, drawing sharp opposition criticism as a privatization prelude, while the export credit directive aims to bolster export-oriented MSMEs.\n• Significance / Impact: Raising the FDI ceiling attracts foreign capital while sparking debates on state-owned bank autonomy; meanwhile, timely credit availability insulates domestic exporters from global liquidity tightening and expands export volume.\n• Exam Point: Foreign Direct Investment policies, banking sector reforms, and export credit under RBI's priority sector lending (PSL) guidelines are high-yield areas for UPSC and SSC exams.\n• Additional Facts:\n➤ The Central Government announced plans to introduce a Bill raising the FDI limit in public sector banks during the Winter Session.\n➤ The Union Ministry of Finance set a 20% export credit growth target for Public Sector Banks (PSBs) by March 2027.\n➤ Export credit in India falls under priority sector lending (PSL) guidelines regulated by the Reserve Bank of India.\n• Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — केंद्र सरकार ने शीतकालीन सत्र के दौरान सार्वजनिक क्षेत्र के बैंकों में FDI सीमा बढ़ाने वाला विधेयक पेश करने की घोषणा की, साथ ही वित्त मंत्रालय ने मार्च 2027 तक PSBs के लिए 20% निर्यात ऋण.\n• प्रमुख तथ्य व आँकड़े: यह बैंकिंग कानून छह अन्य विधेयकों के एजेंडे का हिस्सा है जिसे विपक्ष ने निजीकरण की प्रस्तावना कहा, जबकि निर्यात ऋण निर्देश का उद्देश्य निर्यात-उन्मुख MSMEs को मजबूत करना है।\n• महत्व व प्रभाव: FDI सीमा बढ़ाने से विदेशी पूंजी आकर्षित होती है और स्वायत्तता पर बहस छिड़ती है; वहीं पर्याप्त ऋण उपलब्धता से घरेलू निर्यातक वैश्विक तरलता दबाव से सुरक्षित रहते हैं।\n• परीक्षा बिंदु: प्रत्यक्ष विदेशी निवेश नीतियां, बैंकिंग सुधार, और RBI के प्राथमिकता प्राप्त क्षेत्र ऋण (PSL) दिशानिर्देशों के तहत निर्यात ऋण UPSC और SSC परीक्षाओं के लिए महत्वपूर्ण हैं।\n• अतिरिक्त तथ्य:\n➤ केंद्र सरकार ने शीतकालीन सत्र के दौरान सार्वजनिक क्षेत्र के बैंकों में FDI सीमा बढ़ाने वाला विधेयक पेश करने की योजना की घोषणा की।\n➤ केंद्रीय वित्त मंत्रालय ने मार्च 2027 तक सार्वजनिक क्षेत्र के बैंकों (PSBs) के लिए 20% निर्यात ऋण वृद्धि लक्ष्य निर्धारित किया।\n➤ भारत में निर्यात ऋण भारतीय रिजर्व बैंक द्वारा विनियमित प्राथमिकता प्राप्त क्षेत्र ऋण (PSL) दिशानिर्देशों के अंतर्गत आता है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "lang_hi": "सरकार सार्वजनिक क्षेत्र के बैंकों में FDI विधेयक और 20% निर्यात ऋण वृद्धि लक्ष्य निर्धारित करेगी",
+      "additional_facts": [
+        "The Central Government announced plans to introduce a Bill raising the FDI limit in public sector banks during the Winter Session.",
+        "The Union Ministry of Finance set a 20% export credit growth target for Public Sector Banks (PSBs) by March 2027.",
+        "Export credit in India falls under priority sector lending (PSL) guidelines regulated by the Reserve Bank of India."
+      ],
+      "additional_facts_hi": [
+        "केंद्र सरकार ने शीतकालीन सत्र के दौरान सार्वजनिक क्षेत्र के बैंकों में FDI सीमा बढ़ाने वाला विधेयक पेश करने की योजना की घोषणा की।",
+        "केंद्रीय वित्त मंत्रालय ने मार्च 2027 तक सार्वजनिक क्षेत्र के बैंकों (PSBs) के लिए 20% निर्यात ऋण वृद्धि लक्ष्य निर्धारित किया।",
+        "भारत में निर्यात ऋण भारतीय रिजर्व बैंक द्वारा विनियमित प्राथमिकता प्राप्त क्षेत्र ऋण (PSL) दिशानिर्देशों के अंतर्गत आता है।"
+      ],
+      "official_source_url": "https://www.education.gov.in/",
+      "official_source_domain": "education.gov.in",
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://www.rbi.org.in/",
+        "https://indiacode.gov.in/"
+      ],
+      "official_source_domains": [
+        "education.gov.in",
+        "rbi.org.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "Haryana",
+      "category": "Governance & Administration",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Haryana Reshuffles Six IAS Officers Amid Major Administrative Shake-up",
+      "title_hi": "हरियाणा प्रशासनिक फेरबदल के तहत छह आईएएस अधिकारियों के तबादले",
+      "details": "• Event Date & Context: 18–19 Dec 2026 — The Haryana government executed a bureaucratic reshuffle involving six senior Indian Administrative Service (IAS) officers across key state departments.\n• Major Highlights & Figures: Senior IAS officer Munish Sharma caught attention after being transferred twice within 24 hours, while orders were issued by the Chief Secretary's office.\n• Significance / Impact: This targeted restructuring optimizes field implementation, improves governance delivery, and plugs procedural bottlenecks across administrative units.\n• Exam Point: IAS cadre controls are regulated under Article 312 of the Constitution, and transfers are governed by the All India Services (Cadre) Rules, 1954 via DoPT.\n• Additional Facts:\n➤ Six senior Indian Administrative Service (IAS) officers were transferred in the Haryana government administrative overhaul.\n➤ Senior IAS officer Munish Sharma was transferred twice within 24 hours.\n➤ State cadre management is governed under the All India Services (Cadre) Rules, 1954 and Article 312 of the Constitution.\n• Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 18–19 Dec 2026 — हरियाणा सरकार ने प्रमुख विभागों में छह वरिष्ठ भारतीय प्रशासनिक सेवा (IAS) अधिकारियों के तबादले के साथ प्रशासनिक फेरबदल किया।\n• प्रमुख तथ्य व आँकड़े: वरिष्ठ आईएएस अधिकारी मुनिश शर्मा का 24 घंटे के भीतर दो बार तबादला हुआ, और ये आदेश मुख्य सचिव कार्यालय द्वारा जारी किए गए।\n• महत्व व प्रभाव: इस पुनर्गठन का उद्देश्य मैदानी स्तर पर क्रियान्वयन सुधारना, शासन वितरण बेहतर करना और प्रशासनिक बाधाओं को दूर करना है।\n• परीक्षा बिंदु: आईएएस संवर्ग नियंत्रण संविधान के अनुच्छेद 312 के अंतर्गत है, और तबादले DoPT के तहत अखिल भारतीय सेवा (संवर्ग) नियम, 1954 से शासित होते हैं।\n• अतिरिक्त तथ्य:\n➤ हरियाणा सरकार के प्रशासनिक फेरबदल में छह वरिष्ठ भारतीय प्रशासनिक सेवा (IAS) अधिकारियों के तबादले किए गए।\n➤ वरिष्ठ आईएएस अधिकारी मुनिश शर्मा का 24 घंटे के भीतर दो बार तबादला किया गया।\n➤ संवर्ग प्रबंधन अखिल भारतीय सेवा (संवर्ग) नियम, 1954 और संविधान के अनुच्छेद 312 के तहत संचालित होता है।\n• आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
+      "lang_hi": "हरियाणा प्रशासनिक फेरबदल के तहत छह आईएएस अधिकारियों के तबादले",
+      "additional_facts": [
+        "Six senior Indian Administrative Service (IAS) officers were transferred in the Haryana government administrative overhaul.",
+        "Senior IAS officer Munish Sharma was transferred twice within 24 hours.",
+        "State cadre management is governed under the All India Services (Cadre) Rules, 1954 and Article 312 of the Constitution."
+      ],
+      "additional_facts_hi": [
+        "हरियाणा सरकार के प्रशासनिक फेरबदल में छह वरिष्ठ भारतीय प्रशासनिक सेवा (IAS) अधिकारियों के तबादले किए गए।",
+        "वरिष्ठ आईएएस अधिकारी मुनिश शर्मा का 24 घंटे के भीतर दो बार तबादला किया गया।",
+        "संवर्ग प्रबंधन अखिल भारतीय सेवा (संवर्ग) नियम, 1954 और संविधान के अनुच्छेद 312 के तहत संचालित होता है।"
+      ],
+      "official_source_url": "https://csharyana.gov.in/",
+      "official_source_domain": "csharyana.gov.in",
+      "official_source_urls": [
+        "https://csharyana.gov.in/",
+        "https://haryanaassembly.gov.in/",
+        "https://www.haryana.gov.in/"
+      ],
+      "official_source_domains": [
+        "csharyana.gov.in",
+        "haryanaassembly.gov.in",
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "csharyana.gov.in",
+          "label": "www.csharyana.gov.in",
+          "url": "https://csharyana.gov.in/"
+        },
+        {
+          "domain": "haryanaassembly.gov.in",
+          "label": "www.haryanaassembly.gov.in",
+          "url": "https://haryanaassembly.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
       "date": "19 Dec 2026",
       "region": "India",
       "category": "Disasters & Safety",
@@ -2026,10 +2322,404 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "Haryana",
+      "category": "Culture & Heritage",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Chief Minister Nayab Singh Saini Addresses International Gita Mahotsav",
+      "title_hi": "मुख्यमंत्री नायब सिंह Saini ने अंतर्राष्ट्रीय गीता महोत्सव को संबोधित किया",
+      "details": "• Event Date & Context: 19 Dec 2026 — Haryana Chief Minister Nayab Singh Saini addressed the ongoing International Gita Mahotsav, emphasizing the timeless eternal values enshrined in the holy scripture.\n• Major Highlights & Figures: CM Saini stated that the profound wisdom imparted by Lord Krishna in the Bhagavad Gita serves as an ultimate guiding light and key to achieving global peace and harmony.\n• Significance / Impact: The Mahotsav continues to project Kurukshetra as a major global spiritual and cultural tourism hub, drawing international scholars, tourists, and spiritual seekers.\n• Exam Point: The International Gita Mahotsav is annually organized by the Kurukshetra Development Board (KDB) in Kurukshetra, Haryana, promoting Vedic philosophy and tourism.\n• Additional Facts:\n➤ Chief Minister Nayab Singh Saini addressed the International Gita Mahotsav on 19 Dec 2026.\n➤ The International Gita Mahotsav is annually organized in Kurukshetra, Haryana.\n➤ The event is organized by the Kurukshetra Development Board (KDB) to promote Vedic philosophy and tourism.\n• Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — हरियाणा के मुख्यमंत्री नायब सिंह सैनी ने अंतर्राष्ट्रीय गीता महोत्सव को संबोधित करते हुए पवित्र ग्रंथ में निहित शाश्वत मूल्यों पर प्रकाश डाला।\n• प्रमुख तथ्य व आँकड़े: सीएम सैनी ने कहा कि भगवद्गीता में भगवान कृष्ण द्वारा दिया गया ज्ञान वैश्विक शांति और सद्भाव प्राप्त करने की कुंजी है।\n• महत्व व प्रभाव: यह महोत्सव कुरुक्षेत्र को एक प्रमुख वैश्विक आध्यात्मिक और सांस्कृतिक पर्यटन केंद्र के रूप में स्थापित करता है।\n• परीक्षा बिंदु: अंतर्राष्ट्रीय गीता महोत्सव प्रतिवर्ष कुरुक्षेत्र विकास बोर्ड (KDB) द्वारा कुरुक्षेत्र, हरियाणा में आयोजित किया जाता है।\n• अतिरिक्त तथ्य:\n➤ मुख्यमंत्री नायब सिंह सैनी ने 19 दिसंबर 2026 को अंतर्राष्ट्रीय गीता महोत्सव को संबोधित किया।\n➤ अंतर्राष्ट्रीय गीता महोत्सव प्रतिवर्ष हरियाणा के कुरुक्षेत्र में आयोजित किया जाता है।\n➤ यह आयोजन वैदिक दर्शन और पर्यटन को बढ़ावा देने के लिए कुरुक्षेत्र विकास बोर्ड (KDB) द्वारा किया जाता है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "lang_hi": "मुख्यमंत्री नायब सिंह Saini ने अंतर्राष्ट्रीय गीता महोत्सव को संबोधित किया",
+      "additional_facts": [
+        "Chief Minister Nayab Singh Saini addressed the International Gita Mahotsav on 19 Dec 2026.",
+        "The International Gita Mahotsav is annually organized in Kurukshetra, Haryana.",
+        "The event is organized by the Kurukshetra Development Board (KDB) to promote Vedic philosophy and tourism."
+      ],
+      "additional_facts_hi": [
+        "मुख्यमंत्री नायब सिंह सैनी ने 19 दिसंबर 2026 को अंतर्राष्ट्रीय गीता महोत्सव को संबोधित किया।",
+        "अंतर्राष्ट्रीय गीता महोत्सव प्रतिवर्ष हरियाणा के कुरुक्षेत्र में आयोजित किया जाता है।",
+        "यह आयोजन वैदिक दर्शन और पर्यटन को बढ़ावा देने के लिए कुरुक्षेत्र विकास बोर्ड (KDB) द्वारा किया जाता है।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "Haryana",
+      "category": "Law & Order",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Inter-State Heroin Smuggling Racket Busted Across Delhi-NCR and Haryana",
+      "title_hi": "दिल्ली-NCR और हरियाणा में सक्रिय अंतर-राज्यीय हेरोइन तस्करी रैकेट का भंडाफोड़",
+      "details": "• Event Date & Context: 19 Dec 2026 — Law enforcement agencies apprehended four individuals linked to a major inter-state drug syndicate spanning across Delhi-NCR and Haryana, seizing substantial contraband.\n• Major Highlights & Figures: Authorities recovered 1.3 kilograms of high-grade heroin from the possession of the accused during targeted raids conducted as part of anti-narcotics drives.\n• Significance / Impact: Dismantling this trafficking nexus severely curtails the supply chains of illegal narcotics flowing into youth pockets and educational hubs across the northern region.\n• Exam Point: Narcotic drug enforcement in India is legally mandated under the Narcotic Drugs and Psychotropic Substances (NDPS) Act, 1985, enforced by NCB and state police forces.\n• Additional Facts:\n➤ Law enforcement agencies apprehended four individuals and seized 1.3 kg of high-grade heroin on 19 Dec 2026.\n➤ The inter-state drug smuggling syndicate operated across Delhi-NCR and Haryana.\n➤ Narcotic drug enforcement in India is legally mandated under the Narcotic Drugs and Psychotropic Substances (NDPS) Act, 1985.\n• Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — कानून प्रवर्तन एजेंसियों ने दिल्ली-NCR और हरियाणा में फैले एक बड़े अंतर-राज्यीय ड्रग सिंडिकेट से जुड़े चार लोगों को गिरफ्तार किया और भारी मात्रा में नशीला पदार्थ जब्त किया।\n• प्रमुख तथ्य व आँकड़े: मादक पदार्थों के खिलाफ चलाए गए अभियानों के तहत की गई छापेमारी में आरोपियों के कब्जे से 1.3 किलोग्राम उच्च गुणवत्ता वाली हेरोइन बरामद की गई।\n• महत्व व प्रभाव: इस तस्करी नेक्सस को ध्वस्त करने से उत्तरी क्षेत्र के युवाओं और शैक्षणिक केंद्रों में अवैध नशीلي दवाओं की आपूर्ति श्रृंखला पर अंकुश लगा है।\n• परीक्षा बिंदु: भारत में स्वापक औषधि प्रवर्तन एनडीपीएस अधिनियम, 1985 (NDPS Act) के तहत किया जाता है।\n• अतिरिक्त तथ्य:\n➤ कानून प्रवर्तन एजेंसियों ने 19 दिसंबर 2026 को चार लोगों को गिरफ्तार किया और 1.3 किलोग्राम उच्च गुणवत्ता वाली हेरोइन जब्त की।\n➤ यह अंतर-राज्यीय ड्रग सिंडिकेट दिल्ली-NCR और हरियाणा में फैला हुआ था।\n➤ भारत में स्वापक औषधि प्रवर्तन एनडीपीएस अधिनियम, 1985 (NDPS Act) के तहत किया जाता है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
+      "lang_hi": "दिल्ली-NCR और हरियाणा में सक्रिय अंतर-राज्यीय हेरोइन तस्करी रैकेट का भंडाफोड़",
+      "additional_facts": [
+        "Law enforcement agencies apprehended four individuals and seized 1.3 kg of high-grade heroin on 19 Dec 2026.",
+        "The inter-state drug smuggling syndicate operated across Delhi-NCR and Haryana.",
+        "Narcotic drug enforcement in India is legally mandated under the Narcotic Drugs and Psychotropic Substances (NDPS) Act, 1985."
+      ],
+      "additional_facts_hi": [
+        "कानून प्रवर्तन एजेंसियों ने 19 दिसंबर 2026 को चार लोगों को गिरफ्तार किया और 1.3 किलोग्राम उच्च गुणवत्ता वाली हेरोइन जब्त की।",
+        "यह अंतर-राज्यीय ड्रग सिंडिकेट दिल्ली-NCR और हरियाणा में फैला हुआ था।",
+        "भारत में स्वापक औषधि प्रवर्तन एनडीपीएस अधिनियम, 1985 (NDPS Act) के तहत किया जाता है।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://www.education.gov.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "education.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "Haryana",
+      "category": "Governance & RTI",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Haryana Information Commission Orders Probe Into Eight-Year RTI Delay",
+      "title_hi": "हरियाणा सूचना आयोग ने आरटीआई में 8 साल की देरी की जांच के आदेश दिए",
+      "details": "• Event Date & Context: 19 Dec 2026 — The Haryana Information Commission (HIC) has ordered a rigorous high-level inquiry into an inordinate eight-year delay in responding to an RTI application by Bhiwani Municipal Corporation officials.\n• Major Highlights & Figures: The transparency panel noted grave administrative apathy and dereliction of duty by municipal functionaries in processing public information requests under statutory timelines.\n• Significance / Impact: The strict punitive stance reinforces the sanctity of the Right to Information Act, penalizing bureaucratic stonewalling and administrative lethargy at local civic bodies.\n• Exam Point: The Right to Information (RTI) Act was enacted by the Parliament of India in October 2005, mandating timely disclosure of information by public authorities.\n• Additional Facts:\n➤ The Haryana Information Commission (HIC) ordered a high-level inquiry into an eight-year RTI delay on 19 Dec 2026.\n➤ The inquiry involves Bhiwani Municipal Corporation officials for dereliction of duty.\n➤ The Right to Information (RTI) Act was enacted by the Parliament of India in October 2005.\n• Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — हरियाणा सूचना आयोग (HIC) ने भवानी नगर निगम (MC) अधिकारियों द्वारा एक आरटीआई आवेदन के जवाब में 8 साल की अत्यधिक देरी की उच्च स्तरीय जांच के आदेश दिए हैं।\n• प्रमुख तथ्य व आँकड़े: पारदर्शिता पैनल ने वैधानिक समय सीमा के तहत सार्वजनिक सूचना अनुरोधों को संसाधित करने में नगर निगम के अधिकारियों द्वारा गंभीर प्रशासनिक उदासीनता और कर्तव्य की अवहेलना पर संज्ञान लिया।\n• महत्व व प्रभाव: इस सख्त रुख से सूचना का अधिकार अधिनियम की गरिमा मजबूत होती है और स्थानीय निकायों में नौकरशाही की सुस्ती पर लगाम लगती है।\n• परीक्षा बिंदु: सूचना का अधिकार (RTI) अधिनियम भारत की संसद द्वारा अक्टूबर 2005 में अधिनियमित किया गया था।\n• अतिरिक्त तथ्य:\n➤ हरियाणा सूचना आयोग (HIC) ने 19 दिसंबर 2026 को आरटीआई में 8 साल की देरी की उच्च स्तरीय जांच के आदेश दिए।\n➤ यह जांच भवानी नगर निगम अधिकारियों द्वारा कर्तव्य की अवहेलना से संबंधित है।\n➤ सूचना का अधिकार (RTI) अधिनियम भारत की संसद द्वारा अक्टूबर 2005 में अधिनियमित किया गया था।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "lang_hi": "हरियाणा सूचना आयोग ने आरटीआई में 8 साल की देरी की जांच के आदेश दिए",
+      "additional_facts": [
+        "The Haryana Information Commission (HIC) ordered a high-level inquiry into an eight-year RTI delay on 19 Dec 2026.",
+        "The inquiry involves Bhiwani Municipal Corporation officials for dereliction of duty.",
+        "The Right to Information (RTI) Act was enacted by the Parliament of India in October 2005."
+      ],
+      "additional_facts_hi": [
+        "हरियाणा सूचना आयोग (HIC) ने 19 दिसंबर 2026 को आरटीआई में 8 साल की देरी की उच्च स्तरीय जांच के आदेश दिए।",
+        "यह जांच भवानी नगर निगम अधिकारियों द्वारा कर्तव्य की अवहेलना से संबंधित है।",
+        "सूचना का अधिकार (RTI) अधिनियम भारत की संसद द्वारा अक्टूबर 2005 में अधिनियमित किया गया था।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Banking & Economy",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "RBI Governor Urges Universal Financial Inclusion for Unbanked Sections",
+      "title_hi": "RBI गवर्नर ने बैंकविहीन वर्गों के लिए सार्वभौमिक वित्तीय समावेशन पर जोर दिया",
+      "details": "• Event Date & Context: 19 Dec 2026 — Reserve Bank of India (RBI) Governor emphasized the critical necessity of bringing populations still outside the formal banking, insurance, and pension systems into the financial mainstream.\n• Major Highlights & Figures: The central bank underscored that grassroots financial penetration across underserved demographics is vital for achieving inclusive and sustainable national economic growth targets.\n• Significance / Impact: Expanding institutional banking networks to remote areas safeguards vulnerable households from predatory informal lending and builds robust social security nets.\n• Exam Point: The Reserve Bank of India (RBI) was established on April 1, 1935, under the Reserve Bank of India Act, 1934, and nationalized in 1949.\n• Additional Facts:\n➤ The Reserve Bank of India (RBI) Governor emphasized universal financial inclusion for unbanked sections on 19 Dec 2026.\n➤ The Reserve Bank of India was established on April 1, 1935.\n➤ RBI was set up under the Reserve Bank of India Act, 1934 and nationalized in 1949.\n• Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — भारतीय रिजर्व बैंक (RBI) के गवर्नर ने औपचारिक बैंकिंग, बीमा और पेंशन प्रणालियों से बाहर की आबादी को वित्तीय मुख्यधारा में लाने की अत्यधिक आवश्यकता पर बल दिया।\n• प्रमुख तथ्य व आँकड़े: केंद्रीय बैंक ने रेखांकित किया कि वंचित जनसांख्यिकी के बीच जमीनी स्तर पर वित्तीय पहुंच समावेशी और टिकाऊ राष्ट्रीय आर्थिक विकास लक्ष्यों को प्राप्त करने के लिए महत्वपूर्ण है।\n• महत्व व प्रभाव: दूरदराज के क्षेत्रों में संस्थागत बैंकिंग नेटवर्क का विस्तार कमजोर परिवारों को अनौपचारिक ऋण से बचाता है।\n• परीक्षा बिंदु: भारतीय रिजर्व बैंक (RBI) की स्थापना 1 अप्रैल 1935 को भारतीय रिजर्व बैंक अधिनियम, 1934 के तहत की गई थी।\n• अतिरिक्त तथ्य:\n➤ भारतीय रिजर्व बैंक (RBI) के गवर्नर ने 19 दिसंबर 2026 को बैंकविहीन वर्गों के लिए सार्वभौमिक वित्तीय समावेशन पर जोर दिया।\n➤ भारतीय रिजर्व बैंक की स्थापना 1 अप्रैल 1935 को हुई थी।\n➤ RBI की स्थापना भारतीय रिजर्व बैंक अधिनियम, 1934 के तहत की गई थी और इसका राष्ट्रीयकरण 1949 में हुआ था।\n• आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "RBI गवर्नर ने बैंकविहीन वर्गों के लिए सार्वभौमिक वित्तीय समावेशन पर जोर दिया",
+      "additional_facts": [
+        "The Reserve Bank of India (RBI) Governor emphasized universal financial inclusion for unbanked sections on 19 Dec 2026.",
+        "The Reserve Bank of India was established on April 1, 1935.",
+        "RBI was set up under the Reserve Bank of India Act, 1934 and nationalized in 1949."
+      ],
+      "additional_facts_hi": [
+        "भारतीय रिजर्व बैंक (RBI) के गवर्नर ने 19 दिसंबर 2026 को बैंकविहीन वर्गों के लिए सार्वभौमिक वित्तीय समावेशन पर जोर दिया।",
+        "भारतीय रिजर्व बैंक की स्थापना 1 अप्रैल 1935 को हुई थी।",
+        "RBI की स्थापना भारतीय रिजर्व बैंक अधिनियम, 1934 के तहत की गई थी और इसका राष्ट्रीयकरण 1949 में हुआ था।"
+      ],
+      "official_source_url": "https://www.rbi.org.in/",
+      "official_source_domain": "rbi.org.in",
+      "official_source_urls": [
+        "https://www.rbi.org.in/",
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "rbi.org.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Environment & Heritage",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Sarnath Declared India's 45th UNESCO World Heritage Site",
+      "title_hi": "सारनाथ भारत का 45वां UNESCO विश्व धरोहर स्थल घोषित",
+      "details": "• Event Date & Context: 19 Dec 2026 — In a momentous cultural milestone, Sarnath has officially been inscribed as India's 45th UNESCO World Heritage Site, alongside international recognition for indigenous henna traditions.\n• Major Highlights & Figures: Sarnath, renowned globally as the hallowed site where Gautam Buddha delivered his first sermon, received this prestigious designation for its unmatched archaeological and historical significance.\n• Significance / Impact: The global heritage tag will boost international Buddhist tourism circuits, stimulate local heritage conservation funding, and project India's soft power worldwide.\n• Exam Point: UNESCO (United Nations Educational, Scientific and Cultural Organization) World Heritage Sites in India are managed by the Archaeological Survey of India (ASI) under the Ministry of Culture.\n• Additional Facts:\n➤ Sarnath was officially inscribed as India's 45th UNESCO World Heritage Site on 19 Dec 2026.\n➤ Sarnath is internationally renowned as the site where Gautam Buddha delivered his first sermon.\n➤ UNESCO World Heritage Sites in India are managed by the Archaeological Survey of India (ASI) under the Ministry of Culture.\n• Official Website: https://www.mod.gov.in/, https://moef.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — एक महत्वपूर्ण सांस्कृतिक उपलब्धि के तहत, सारनाथ को आधिकारिक तौर पर भारत का 45वां यूनेस्को (UNESCO) विश्व धरोहर स्थल घोषित किया गया है, साथ ही स्वदेशी मेहंदी परंपराओं को भी वैश्विक मान्यता मिली है।\n• प्रमुख तथ्य व आँकड़े: गौतम बुद्ध द्वारा अपना पहला उपदेश देने वाले पवित्र स्थल के रूप में विश्व प्रसिद्ध सारनाथ को इसके बेजोड़ पुरातात्विक और ऐतिहासिक महत्व के लिए यह प्रतिष्ठित दर्जा मिला है।\n• महत्व व प्रभाव: इस वैश्विक धरोहर टैग से अंतर्राष्ट्रीय बौद्ध पर्यटन सर्किट को बढ़ावा मिलेगा और स्थानीय विरासत संरक्षण निधि को प्रोत्साहन मिलेगा।\n• परीक्षा बिंदु: भारत में यूनेस्को विश्व धरोहर स्थलों का प्रबंधन संस्कृति मंत्रालय के तहत भारतीय पुरातत्व सर्वेक्षण (ASI) द्वारा किया जाता है।\n• अतिरिक्त तथ्य:\n➤ सारनाथ को 19 दिसंबर 2026 को आधिकारिक तौर पर भारत का 45वां यूनेस्को (UNESCO) विश्व धरोहर स्थल घोषित किया गया।\n➤ सारनाथ वह पवित्र स्थल है जहां गौतम बुद्ध ने अपना पहला उपदेश दिया था।\n➤ भारत में यूनेस्को विश्व धरोहर स्थलों का प्रबंधन संस्कृति मंत्रालय के तहत भारतीय पुरातत्व सर्वेक्षण (ASI) द्वारा किया जाता है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://moef.gov.in/",
+      "lang_hi": "सारनाथ भारत का 45वां UNESCO विश्व धरोहर स्थल घोषित",
+      "additional_facts": [
+        "Sarnath was officially inscribed as India's 45th UNESCO World Heritage Site on 19 Dec 2026.",
+        "Sarnath is internationally renowned as the site where Gautam Buddha delivered his first sermon.",
+        "UNESCO World Heritage Sites in India are managed by the Archaeological Survey of India (ASI) under the Ministry of Culture."
+      ],
+      "additional_facts_hi": [
+        "सारनाथ को 19 दिसंबर 2026 को आधिकारिक तौर पर भारत का 45वां यूनेस्को (UNESCO) विश्व धरोहर स्थल घोषित किया गया।",
+        "सारनाथ वह पवित्र स्थल है जहां गौतम बुद्ध ने अपना पहला उपदेश दिया था।",
+        "भारत में यूनेस्को विश्व धरोहर स्थलों का प्रबंधन संस्कृति मंत्रालय के तहत भारतीय पुरातत्व सर्वेक्षण (ASI) द्वारा किया जाता है।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://moef.gov.in/"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "moef.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://moef.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://moef.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Law & Justice",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Delhi Police Registers FIR Against Sonia Gandhi Over 1980 Voter List Entry",
+      "title_hi": "1980 की मतदाता सूची प्रविष्टि को लेकर दिल्ली पुलिस ने सोनिया गांधी के खिलाफ एफआईआर दर्ज की",
+      "details": "• Event Date & Context: 19 Dec 2026 — Complying with a local court's judicial directives, the Delhi Police registered an FIR against senior political leader Sonia Gandhi regarding her electoral roll inclusion in 1980.\n• Major Highlights & Figures: The complaint alleges that her name figured in the New Delhi electoral rolls three years prior to her formally acquiring Indian citizenship status in 1983.\n• Significance / Impact: The case initiates a high-stakes judicial scrutiny concerning statutory compliance under citizenship and representation of the people legal frameworks in India.\n• Exam Point: Indian citizenship acquisition for foreign nationals is governed primarily by Section 5 of the Citizenship Act, 1955, while electoral rolls are regulated under the Representation of the People Act, 1950.\n• Additional Facts:\n➤ Delhi Police registered an FIR against Sonia Gandhi on 19 Dec 2026, complying with a local court's judicial directives.\n➤ The case relates to her electoral roll inclusion in New Delhi in 1980 prior to acquiring Indian citizenship in 1983.\n➤ Indian citizenship acquisition for foreign nationals is governed by Section 5 of the Citizenship Act, 1955.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — एक स्थानीय अदालत के न्यायिक निर्देशों का पालन करते हुए, दिल्ली पुलिस ने वरिष्ठ राजनीतिक नेता सोनिया गांधी के खिलाफ 1980 में मतदाता सूची में नाम शामिल होने के संबंध में एफआईआर दर्ज की है।\n• प्रमुख तथ्य व आँकड़े: शिकायत में आरोप लगाया गया है कि 1983 में औपचारिक रूप से भारतीय नागरिकता प्राप्त करने से तीन साल पहले नई दिल्ली की मतदाता सूची में उनका नाम आया था।\n• महत्व व प्रभाव: यह मामला भारत में नागरिकता और जनप्रतिनिधित्व कानूनी ढाबे के तहत वैधानिक अनुपालन से जुड़ी उच्च-स्तरीय न्यायिक जांच शुरू करता है।\n• परीक्षा बिंदु: विदेशी नागरिकों के लिए भारतीय नागरिकता का अधिग्रहण मुख्य रूप से नागरिकता अधिनियम, 1955 की धारा 5 द्वारा शासित होता है।\n• अतिरिक्त तथ्य:\n➤ दिल्ली पुलिस ने 19 दिसंबर 2026 को एक स्थानीय अदालत के न्यायिक निर्देशों का पालन करते हुए सोनिया गांधी के खिलाफ एफआईआर दर्ज की।\n➤ यह मामला 1983 में नागरिकता प्राप्त करने से पहले 1980 में नई दिल्ली की मतदाता सूची में नाम होने से संबंधित है।\n➤ विदेशी नागरिकों के लिए भारतीय नागरिकता का अधिग्रहण नागरिकता अधिनियम, 1955 की धारा 5 द्वारा शासित होता है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "1980 की मतदाता सूची प्रविष्टि को लेकर दिल्ली पुलिस ने सोनिया गांधी के खिलाफ एफआईआर दर्ज की",
+      "additional_facts": [
+        "Delhi Police registered an FIR against Sonia Gandhi on 19 Dec 2026, complying with a local court's judicial directives.",
+        "The case relates to her electoral roll inclusion in New Delhi in 1980 prior to acquiring Indian citizenship in 1983.",
+        "Indian citizenship acquisition for foreign nationals is governed by Section 5 of the Citizenship Act, 1955."
+      ],
+      "additional_facts_hi": [
+        "दिल्ली पुलिस ने 19 दिसंबर 2026 को एक स्थानीय अदालत के न्यायिक निर्देशों का पालन करते हुए सोनिया गांधी के खिलाफ एफआईआर दर्ज की।",
+        "यह मामला 1983 में नागरिकता प्राप्त करने से पहले 1980 में नई दिल्ली की मतदाता सूची में नाम होने से संबंधित है।",
+        "विदेशी नागरिकों के लिए भारतीय नागरिकता का अधिग्रहण नागरिकता अधिनियम, 1955 की धारा 5 द्वारा शासित होता है।"
+      ],
+      "official_source_url": "https://www.education.gov.in/",
+      "official_source_domain": "education.gov.in",
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "education.gov.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Xtreme Martial Arts India Triumphs with 30 Medals at Commonwealth Karate Championship",
+      "title_hi": "एक्सट्रीम मार्शल आर्ट्स इंडिया ने कॉमनवेल्थ कराटे चैंपियनशिप में 30 पदक जीते",
+      "details": "• Event Date & Context: 19 Dec 2026 — Xtreme Martial Arts India created sports history by bagging an impressive haul of 30 medals at the 12th Commonwealth Karate Championship 2026 held in Glasgow.\n• Major Highlights & Figures: Indian contingent athletes delivered stellar combat performances across multiple weight classes and age categories against elite international competitors.\n• Significance / Impact: The historic international medal sweep highlights the rising prowess of Indian martial arts practitioners on global multi-sport platforms.\n• Exam Point: The Commonwealth Karate Championships are officially sanctioned events affiliated with the World Karate Federation (WKF) and Commonwealth Karate Federation.\n• Additional Facts:\n➤ Xtreme Martial Arts India won 30 medals at the 12th Commonwealth Karate Championship 2026.\n➤ The championship was held in Glasgow on 19 Dec 2026.\n➤ Commonwealth Karate Championships are officially sanctioned events affiliated with the World Karate Federation (WKF).\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — एक्सट्रीम मार्शल आर्ट्स इंडिया ने ग्लासगो में आयोजित 12वीं कॉमनवेल्थ कराटे चैंपियनशिप 2026 में 30 पदक जीतकर खेल इतिहास रचा।\n• प्रमुख तथ्य व आँकड़े: भारतीय दल के एथलीटों ने विशिष्ट अंतरराष्ट्रीय प्रतिस्पर्धियों के खिलाफ कई भार वर्ग और आयु श्रेणियों में उत्कृष्ट प्रदर्शन किया।\n• महत्व व प्रभाव: यह ऐतिहासिक अंतरराष्ट्रीय पदक जीत वैश्विक बहु-खेल मंचों पर भारतीय मार्शल आर्ट्स के बढ़ते कौशल को उजागर करती है।\n• परीक्षा बिंदु: कॉमनवेल्थ कराटे चैंपियनशिप विश्व कराटे महासंघ (WKF) से संबद्ध आधिकारिक तौर पर स्वीकृत कार्यक्रम हैं।\n• अतिरिक्त तथ्य:\n➤ एक्सट्रीम मार्शल आर्ट्स इंडिया ने 12वीं कॉमनवेल्थ कराटे चैंपियनशिप 2026 में 30 पदक जीते।\n➤ यह चैंपियनशिप 19 दिसंबर 2026 को ग्लासगो में आयोजित की गई थी।\n➤ कॉमनवेल्थ कराटे चैंपियनशिप विश्व कराटे महासंघ (WKF) से संबद्ध आधिकारिक तौर पर स्वीकृत कार्यक्रम हैं।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "एक्सट्रीम मार्शल आर्ट्स इंडिया ने कॉमनवेल्थ कराटे चैंपियनशिप में 30 पदक जीते",
+      "additional_facts": [
+        "Xtreme Martial Arts India won 30 medals at the 12th Commonwealth Karate Championship 2026.",
+        "The championship was held in Glasgow on 19 Dec 2026.",
+        "Commonwealth Karate Championships are officially sanctioned events affiliated with the World Karate Federation (WKF)."
+      ],
+      "additional_facts_hi": [
+        "एक्सट्रीम मार्शल आर्ट्स इंडिया ने 12वीं कॉमनवेल्थ कराटे चैंपियनशिप 2026 में 30 पदक जीते।",
+        "यह चैंपियनशिप 19 दिसंबर 2026 को ग्लासगो में आयोजित की गई थी।",
+        "कॉमनवेल्थ कराटे चैंपियनशिप विश्व कराटे महासंघ (WKF) से संबद्ध आधिकारिक तौर पर स्वीकृत कार्यक्रम हैं।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "19 Dec 2026",
@@ -2205,66 +2895,6 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
-    },
-    {
-      "date": "19 Dec 2026",
-      "region": "Haryana",
-      "category": "Law & Order",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Delhi Police Special Cell Arrests Three Shooters Linked to Himanshu Bhau Gang in Tripura",
-      "title_hi": "दिल्ली पुलिस स्पेशल सेल ने त्रिपुरा से हिमांशु भाऊ गैंग से जुड़े तीन शूटरों को किया गिरफ्तार",
-      "details": "• Event Date & Context: 19 Dec 2026 — The Delhi Police Special Cell successfully apprehended three contract killers linked to the notorious Himanshu Bhau gang from Tripura in connection with the high-profile Rohtak Milan Dhaba murder case.\n• Major Highlights & Figures: The inter-state operation neutralized key operatives involved in the violent Rohtak shooting spree, recovering sophisticated firearms and ammunition from the suspects during the raid in the northeastern state.\n• Significance / Impact: The swift coordinated crackdown across state lines highlights the efficacy of multi-state intelligence networks in dismantling organized crime syndicates operating out of Haryana.\n• Exam Point: Rohtak Milan Dhaba shooting case investigation involves the active collaboration of Delhi Police Special Cell and Haryana Police against the Himanshu Bhau gang.\n• Additional Facts:\n➤ The Delhi Police Special Cell and Haryana Police conducted the inter-state operation in Tripura.\n➤ The operation was related to the high-profile Rohtak Milan Dhaba murder case.\n➤ The suspects apprehended were contract killers linked to the Himanshu Bhau gang.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — दिल्ली पुलिस स्पेशल सेल ने बहुचर्चित रोहतक मिलन ढाबा गोलीबारी और हत्या मामले में कार्रवाई करते हुए त्रिपुरा से कुख्यात हिमांशु भाऊ गैंग से जुड़े तीन शूटरों को धर दबोचा।\n• प्रमुख तथ्य व आँकड़े: अंतर-राज्यीय अभियान के तहत पूर्वोत्तर राज्य में छापेमारी कर अपराधियों के पास से अत्याधुनिक हथियार और भारी मात्रा में कारतूस बरामद किए गए।\n• महत्व व प्रभाव: राज्यों की पुलिस के बीच बेहतर तालमेल और खुफिया तंत्र की मजबूती से हरियाणा में सक्रिय संगठित अपराध सिंडिकेट्स पर नकेल कसने में मदद मिलती है।\n• परीक्षा बिंदु: रोहतक मिलन ढाबा हत्याकांड की जांच और हिमांशु भाऊ गैंग के खिलाफ कार्रवाई में दिल्ली पुलिस स्पेशल सेल की प्रमुख भूमिका रही है।\n• अतिरिक्त तथ्य:\n➤ दिल्ली पुलिस स्पेशल सेल और हरियाणा पुलिस ने त्रिपुरा में अंतर-राज्यीय अभियान चलाया।\n➤ यह कार्रवाई बहुचर्चित रोहतक मिलन ढाबा हत्याकांड के सिलसिले में की गई।\n➤ गिरफ्तार किए गए शूटर कुख्यात हिमांशु भाऊ गैंग से जुड़े हुए थे।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
-      "lang_hi": "दिल्ली पुलिस स्पेशल सेल ने त्रिपुरा से हिमांशु भाऊ गैंग से जुड़े तीन शूटरों को किया गिरफ्तार",
-      "additional_facts": [
-        "The Delhi Police Special Cell and Haryana Police conducted the inter-state operation in Tripura.",
-        "The operation was related to the high-profile Rohtak Milan Dhaba murder case.",
-        "The suspects apprehended were contract killers linked to the Himanshu Bhau gang."
-      ],
-      "additional_facts_hi": [
-        "दिल्ली पुलिस स्पेशल सेल और हरियाणा पुलिस ने त्रिपुरा में अंतर-राज्यीय अभियान चलाया।",
-        "यह कार्रवाई बहुचर्चित रोहतक मिलन ढाबा हत्याकांड के सिलसिले में की गई।",
-        "गिरफ्तार किए गए शूटर कुख्यात हिमांशु भाऊ गैंग से जुड़े हुए थे।"
-      ],
-      "official_source_url": "http://yas.gov.in/",
-      "official_source_domain": "yas.gov.in",
-      "official_source_urls": [
-        "http://yas.gov.in/",
-        "https://www.kheloindia.gov.in/",
-        "https://www.haryana.gov.in"
-      ],
-      "official_source_domains": [
-        "yas.gov.in",
-        "kheloindia.gov.in",
-        "haryana.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "yas.gov.in",
-          "label": "www.yas.gov.in",
-          "url": "http://yas.gov.in/"
-        },
-        {
-          "domain": "kheloindia.gov.in",
-          "label": "www.kheloindia.gov.in",
-          "url": "https://www.kheloindia.gov.in/"
-        },
-        {
-          "domain": "haryana.gov.in",
-          "label": "www.haryana.gov.in",
-          "url": "https://www.haryana.gov.in"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "verified_sources": [
         "The Hindu"
       ],
@@ -2694,66 +3324,6 @@
     {
       "date": "19 Dec 2026",
       "region": "India",
-      "category": "Economy & Banking",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Government to Table Bill Raising FDI Limit in Public Sector Banks",
-      "title_hi": "सरकार सार्वजनिक क्षेत्र के बैंकों में एफडीआई सीमा बढ़ाने वाला विधेयक पेश करेगी",
-      "details": "• Event Date & Context: 19 Dec 2026 — The Central Government announced plans to introduce a legislative Bill aimed at raising the Foreign Direct Investment (FDI) limit in public sector banks during the upcoming Winter Session of Parliament.\n• Major Highlights & Figures: The proposed banking legislation is part of a legislative agenda featuring six other Bills, drawing sharp political reactions with opposition parties like Congress terming it a prelude to privatization.\n• Significance / Impact: Raising the FDI ceiling in state-owned banks is a major economic policy shift intended to attract foreign capital, though it triggers intense debates on public sector autonomy and banking sector reforms.\n• Exam Point: Foreign Direct Investment policies, banking sector reforms, and parliamentary legislative procedures are high-yield areas for UPSC and SSC exams.\n• Additional Facts:\n➤ The Central Government announced plans to introduce a Bill raising the FDI limit in public sector banks during the Winter Session.\n➤ The proposed banking legislation is part of an agenda featuring six other Bills.\n➤ Opposition parties like the Congress termed the move a prelude to the privatization of state-owned banks.\n• Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — केंद्र सरकार ने संसद के आगामी शीतकालीन सत्र के दौरान सार्वजनिक क्षेत्र के बैंकों में प्रत्यक्ष विदेशी निवेश (FDI) सीमा को बढ़ाने के उद्देश्य से एक विधायी विधेयक पेश करने की योजना की घोषणा की।\n• प्रमुख तथ्य व आँकड़े: प्रस्तावित बैंकिंग कानून छह अन्य विधेयकों वाली विधायी एजेंडे का हिस्सा है, जिससे कांग्रेस जैसे विपक्षी दलों द्वारा इसे निजीकरण की प्रस्तावना करार देने के साथ तीखी राजनीतिक प्रतिक्रियाएं मिल रही हैं।\n• महत्व व प्रभाव: सरकारी बैंकों में FDI की सीमा बढ़ाना विदेशी पूंजी आकर्षित करने के लिए एक प्रमुख आर्थिक नीतिगत बदलाव है, हालांकि यह सार्वजनिक क्षेत्र की स्वायत्तता और बैंकिंग क्षेत्र के सुधारों पर तीव्र बहस को जन्म देता है।\n• परीक्षा बिंदु: प्रत्यक्ष विदेशी निवेश नीतियां, बैंकिंग क्षेत्र के सुधार, और संसदीय विधायी प्रक्रियाएं UPSC और SSC परीक्षाओं के लिए उच्च-उपज वाले क्षेत्र हैं।\n• अतिरिक्त तथ्य:\n➤ केंद्र सरकार ने शीतकालीन सत्र के दौरान सार्वजनिक क्षेत्र के बैंकों में FDI सीमा बढ़ाने वाला विधेयक पेश करने की योजना की घोषणा की।\n➤ प्रस्तावित बैंकिंग कानून छह अन्य विधेयकों वाले एजेंडे का हिस्सा है।\n➤ कांग्रेस जैसे विपक्षी दलों ने इस कदम को सरकारी बैंकों के निजीकरण की प्रस्तावना करार दिया।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "lang_hi": "सरकार सार्वजनिक क्षेत्र के बैंकों में एफडीआई सीमा बढ़ाने वाला विधेयक पेश करेगी",
-      "additional_facts": [
-        "The Central Government announced plans to introduce a Bill raising the FDI limit in public sector banks during the Winter Session.",
-        "The proposed banking legislation is part of an agenda featuring six other Bills.",
-        "Opposition parties like the Congress termed the move a prelude to the privatization of state-owned banks."
-      ],
-      "additional_facts_hi": [
-        "केंद्र सरकार ने शीतकालीन सत्र के दौरान सार्वजनिक क्षेत्र के बैंकों में FDI सीमा बढ़ाने वाला विधेयक पेश करने की योजना की घोषणा की।",
-        "प्रस्तावित बैंकिंग कानून छह अन्य विधेयकों वाले एजेंडे का हिस्सा है।",
-        "कांग्रेस जैसे विपक्षी दलों ने इस कदम को सरकारी बैंकों के निजीकरण की प्रस्तावना करार दिया।"
-      ],
-      "official_source_url": "https://www.education.gov.in/",
-      "official_source_domain": "education.gov.in",
-      "official_source_urls": [
-        "https://www.education.gov.in/",
-        "https://www.rbi.org.in/",
-        "https://indiacode.gov.in"
-      ],
-      "official_source_domains": [
-        "education.gov.in",
-        "rbi.org.in",
-        "indiacode.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "education.gov.in",
-          "label": "www.education.gov.in",
-          "url": "https://www.education.gov.in/"
-        },
-        {
-          "domain": "rbi.org.in",
-          "label": "www.rbi.org.in",
-          "url": "https://www.rbi.org.in/"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
-    },
-    {
-      "date": "19 Dec 2026",
-      "region": "India",
       "category": "Arts & Culture",
       "source_badge": "CA",
       "is_pib": false,
@@ -2923,8 +3493,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -3230,66 +3802,6 @@
     {
       "date": "18 Dec 2026",
       "region": "Haryana",
-      "category": "Governance & Administration",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Haryana Reshuffles Six IAS Officers Amid Administrative Overhaul",
-      "title_hi": "प्रशासनिक फेरबदल के तहत हरियाणा में छह आईएएस अधिकारियों के तबादले",
-      "details": "• Event Date & Context: 18 Dec 2026 — The Haryana government executed a major bureaucratic reshuffle involving six senior Indian Administrative Service (IAS) officers across key departments.\n• Major Highlights & Figures: Senior IAS officer Munish Sharma caught widespread attention after being transferred twice within a span of 24 hours during this administrative realignment.\n• Significance / Impact: Such frequent and immediate reassignments underline the state government's dynamic administrative restructuring to plug governance gaps and optimize field implementation.\n• Exam Point: IAS cadre controls and state-level civil service placements are regulated under Article 312 of the Indian Constitution, overseen by the Department of Personnel and Training (DoPT).\n• Additional Facts:\n➤ Six senior Indian Administrative Service (IAS) officers were transferred in the Haryana government administrative overhaul.\n➤ Senior IAS officer Munish Sharma was transferred twice within 24 hours.\n➤ IAS cadre controls and placements are regulated under Article 312 of the Indian Constitution and overseen by the Department of Personnel and Training (DoPT).\n• Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 18 Dec 2026 — हरियाणा सरकार ने प्रमुख विभागों में छह वरिष्ठ भारतीय प्रशासनिक सेवा (IAS) अधिकारियों के तबादले के साथ एक प्रशासनिक फेरबदल किया।\n• प्रमुख तथ्य व आँकड़े: वरिष्ठ आईएएस अधिकारी मुनिश शर्मा उस समय चर्चा में आए जब इस प्रशासनिक फेरबदल के दौरान उनका 24 घंटे के भीतर दो बार तबादला किया गया।\n• महत्व व प्रभाव: इस तरह के तीव्र पुनर्गठन प्रशासनिक अंतराल को पाटने और मैदानी स्तर पर सरकारी योजनाओं के क्रियान्वयन को बेहतर बनाने के राज्य सरकार के प्रयासों को दर्शाते हैं।\n• परीक्षा बिंदु: आईएएस संवर्ग और राज्य-स्तरीय सिविल सेवा नियुक्तियाँ भारतीय संविधान के अनुच्छेद 312 के अंतर्गत आती हैं, जिनका नियंत्रण कार्मिक एवं प्रशिक्षण विभाग (DoPT) द्वारा किया जाता है।\n• अतिरिक्त तथ्य:\n➤ हरियाणा सरकार के प्रशासनिक फेरबदल में छह वरिष्ठ भारतीय प्रशासनिक सेवा (IAS) अधिकारियों के तबादले किए गए।\n➤ वरिष्ठ आईएएस अधिकारी मुनिश शर्मा का 24 घंटे के भीतर दो बार तबादला किया गया।\n➤ आईएएस संवर्ग और नियुक्तियाँ भारतीय संविधान के अनुच्छेद 312 के अंतर्गत आती हैं, जिनका नियंत्रण कार्मिक एवं प्रशिक्षण विभाग (DoPT) द्वारा किया जाता है।\n• आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in",
-      "lang_hi": "प्रशासनिक फेरबदल के तहत हरियाणा में छह आईएएस अधिकारियों के तबादले",
-      "additional_facts": [
-        "Six senior Indian Administrative Service (IAS) officers were transferred in the Haryana government administrative overhaul.",
-        "Senior IAS officer Munish Sharma was transferred twice within 24 hours.",
-        "IAS cadre controls and placements are regulated under Article 312 of the Indian Constitution and overseen by the Department of Personnel and Training (DoPT)."
-      ],
-      "additional_facts_hi": [
-        "हरियाणा सरकार के प्रशासनिक फेरबदल में छह वरिष्ठ भारतीय प्रशासनिक सेवा (IAS) अधिकारियों के तबादले किए गए।",
-        "वरिष्ठ आईएएस अधिकारी मुनिश शर्मा का 24 घंटे के भीतर दो बार तबादला किया गया।",
-        "आईएएस संवर्ग और नियुक्तियाँ भारतीय संविधान के अनुच्छेद 312 के अंतर्गत आती हैं, जिनका नियंत्रण कार्मिक एवं प्रशिक्षण विभाग (DoPT) द्वारा किया जाता है।"
-      ],
-      "official_source_url": "https://csharyana.gov.in/",
-      "official_source_domain": "csharyana.gov.in",
-      "official_source_urls": [
-        "https://csharyana.gov.in/",
-        "https://haryanaassembly.gov.in/",
-        "https://www.haryana.gov.in"
-      ],
-      "official_source_domains": [
-        "csharyana.gov.in",
-        "haryanaassembly.gov.in",
-        "haryana.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "csharyana.gov.in",
-          "label": "www.csharyana.gov.in",
-          "url": "https://csharyana.gov.in/"
-        },
-        {
-          "domain": "haryanaassembly.gov.in",
-          "label": "www.haryanaassembly.gov.in",
-          "url": "https://haryanaassembly.gov.in/"
-        },
-        {
-          "domain": "haryana.gov.in",
-          "label": "www.haryana.gov.in",
-          "url": "https://www.haryana.gov.in"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
-    },
-    {
-      "date": "18 Dec 2026",
-      "region": "Haryana",
       "category": "Skill Development & Infrastructure",
       "source_badge": "CA",
       "is_pib": false,
@@ -3394,8 +3906,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -4225,8 +4739,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -4521,8 +5037,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -4647,6 +5165,108 @@
     }
   ],
   "long_form_items": [
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Art, Culture & Heritage / UNESCO",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Sarnath Declared India's 45th UNESCO World Heritage Site alongside Global Recognition for Henna Traditions",
+      "title_hi": "सारनाथ को भारत का 45वां यूनेस्को विश्व धरोहर स्थल घोषित किया गया और मेहंदी परंपराओं को वैश्विक मान्यता मिली",
+      "details": "• Key Event Date(s) & Timeline: Officially announced on 19 December 2026, marking a monumental leap for India's archaeological preservation and intangible cultural heritage.\n• Background & Context: Sarnath, located near Varanasi in Uttar Pradesh, is universally revered as the sacred site where Gautama Buddha delivered his first sermon—known as the 'Dhammacakkappavattana Sutta'—to his five disciples. The new inscription adds immense global value to India’s ancient Buddhist circuit.\n• Key Provisions, Figures & Category Breakdown: Sarnath becomes India's 45th property to earn the prestigious UNESCO World Heritage designation. Alongside tangible heritage, India's rich indigenous 'Henna' (Mehendi) traditions received global recognition under UNESCO's cultural preservation paradigms, celebrating centuries-old ethnic craftsmanship, medicinal uses, and celebratory artistry.\n• Institutional, Policy & Legal Linkages: Archaeological Survey of India (ASI) spearheaded the dossier preparation in coordination with the Ministry of Culture and UNESCO World Heritage Centre. Enhanced funding and statutory buffer zone protections under the Ancient Monuments and Archaeological Sites and Remains (AMASR) Act will apply automatically to Sarnath.\n• Regional & Sectoral Impact: Expected to catalyze high-value cultural tourism in Uttar Pradesh, generate localized employment in hospitality and heritage conservation, and boost international Buddhist pilgrimage circuits.\n• Additional Points: Sarnath features the iconic Ashoka Pillar, the capital of which has been adopted as the National Emblem of India, featuring the Satyameva Jayate motto and the Dharmachakra.\n• Exam Perspective: Essential for UPSC Prelims (Art & Culture, UNESCO sites in India) and Mains GS Paper I (Indian Heritage & Culture). Focus on Buddhist history, Ashokan architecture, and criteria for UNESCO World Heritage inscriptions.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: 19 दिसंबर 2026 को आधिकारिक रूप से घोषित, जो भारत के पुरातात्विक संरक्षण और अमूर्त सांस्कृतिक विरासत के लिए एक ऐतिहासिक मील का पत्थर है।\n• पृष्ठभूमि एवं संदर्भ: उत्तर प्रदेश में वाराणसी के पास स्थित सारनाथ को उस पवित्र स्थल के रूप में पूजा जाता है जहाँ गौतम बुद्ध ने अपने पाँच शिष्यों को अपना पहला उपदेश दिया था— जिसे 'धम्मचक्कप्पवत्तन सुत्त' कहा जाता है।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: सारनाथ यूनेस्को विश्व धरोहर का दर्जा प्राप्त करने वाला भारत का 45वां स्थल बन गया है। इसके साथ ही, भारत की पारंपरिक 'मेहंदी' (Henna) कला को यूनेस्को के सांस्कृतिक संरक्षण ढांचे के तहत वैश्विक मान्यता प्राप्त हुई, जो सदियों पुरानी शिल्प कौशल और सांस्कृतिक परंपराओं का उत्सव है।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: भारतीय पुरातत्व सर्वेक्षण (ASI) ने संस्कृति मंत्रालय के समन्वय से डोजियर तैयार किया। प्राचीन स्मारक और पुरातत्व स्थल एवं अवशेष (AMASR) अधिनियम के तहत वैधानिक बफर जोन सुरक्षा लागू होगी।\n• क्षेत्रीय एवं sector प्रभाव: उत्तर प्रदेश में सांस्कृतिक पर्यटन को बढ़ावा मिलेगा, आतिथ्य और संरक्षण क्षेत्रों में रोजगार के नए अवसर सृजित होंगे।\n• अतिरिक्त बिंदु: सारनाथ में प्रसिद्ध अशोक स्तंभ स्थित है, जिसके शीर्ष को भारत के राष्ट्रीय प्रतीक के रूप में अपनाया गया है।\n• परीक्षा दृष्टिकोण: यूपीएससी प्रारंभिक परीक्षा (कला और संस्कृति, यूनेस्को स्थल) और मुख्य परीक्षा (GS पेपर I - भारतीय विरासत) के लिए अत्यंत महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "lang_hi": "सारनाथ को भारत का 45वां यूनेस्को विश्व धरोहर स्थल घोषित किया गया और मेहंदी परंपराओं को वैश्विक मान्यता मिली",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "yas.gov.in",
+        "kheloindia.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Economy & Trade / Banking",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Finance Ministry Sets 20% Export Credit Growth Target for Public Sector Banks by March 2027",
+      "title_hi": "वित्त मंत्रालय ने मार्च 2027 तक सार्वजनिक क्षेत्र के बैंकों के लिए 20% निर्यात ऋण वृद्धि का लक्ष्य निर्धारित किया",
+      "details": "• Key Event Date(s) & Timeline: Policy directive announced on 19 December 2026, setting a strict execution horizon through the end of the fiscal year ending March 2027.\n• Background & Context: Aimed at boosting India's merchandise and services exports against global trade headwinds, the Ministry of Finance has stepped up credit support mechanisms to ensure liquidity availability for exporters, especially MSMEs.\n• Key Provisions, Figures & Category Breakdown: Public Sector Banks (PSBs) have been mandated to achieve a robust 20% year-on-year growth in export credit deployment by March 2027. The framework encompasses pre-shipment and post-shipment credit lines in both rupees and foreign currencies at competitive interest rates.\n• Institutional, Policy & Legal Linkages: Spearheaded by the Department of Financial Services (DFS), Ministry of Finance, in close alignment with the Reserve Bank of India (RBI) guidelines on priority sector lending and export financing structures.\n• Regional & Sectoral Impact: Direct benefit to labor-intensive export sectors including textiles, gems and jewellery, engineering goods, marine products, and electronics, reinforcing India's foreign exchange reserves and trade balance.\n• Additional Points: Complements the extant Interest Equalization Scheme and Export Credit Guarantee Corporation (ECGC) frameworks to mitigate risks for lending institutions.\n• Exam Perspective: Crucial for UPSC Prelims (Banking, RBI, Export Credit) and Mains GS Paper III (Indian Economy, Export promotion, Banking sector reforms).\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, https://www.indiabudget.gov.in/",
+      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: 19 दिसंबर 2026 को घोषित नीतिगत निर्देश, जो मार्च 2027 तक के वित्तीय वर्ष के लिए लक्षित है।\n• पृष्ठभूमि एवं संदर्भ: वैश्विक व्यापारिक बाधाओं के बीच भारत के माल और सेवा निर्यात को बढ़ावा देने के लिए वित्त मंत्रालय ने निर्यातकों, विशेषकर एमएसएमई के लिए तरलता सुनिश्चित करने हेतु ऋण सहायता बढ़ाई है।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: सार्वजनिक क्षेत्र के बैंकों (PSB) को मार्च 2027 तक निर्यात ऋण वितरण में 20% की वार्षिक वृद्धि हासिल करने का निर्देश दिया गया है। इसमें पूर्व-पोषण और पश्चात-पोषण ऋण शामिल हैं।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: वित्त मंत्रालय के वित्तीय सेवा विभाग (DFS) द्वारा भारतीय रिजर्व बैंक (RBI) के दिशानिर्देशों के समन्वय में संचालित।\n• क्षेत्रीय एवं sector प्रभाव: वस्त्र, रत्न और आभूषण, इंजीनियरिंग सामान और इलेक्ट्रॉनिक्स जैसे श्रम-प्रधान निर्यात क्षेत्रों को सीधा लाभ।\n• अतिरिक्त बिंदु: ब्याज समकारी योजना (Interest Equalization Scheme) और ईसीजीसी (ECGC) के साथ पूरक भूमिका निभाता है।\n• परीक्षा दृष्टिकोण: यूपीएससी प्रारंभिक परीक्षा और मुख्य परीक्षा (GS पेपर III - भारतीय अर्थव्यवस्था और बैंकिंग क्षेत्र सुधार) के लिए उपयोगी।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, https://www.indiabudget.gov.in/",
+      "lang_hi": "वित्त मंत्रालय ने मार्च 2027 तक सार्वजनिक क्षेत्र के बैंकों के लिए 20% निर्यात ऋण वृद्धि का लक्ष्य निर्धारित किया",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.commerce.gov.in/",
+        "https://www.indiabudget.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "commerce.gov.in",
+        "indiabudget.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        },
+        {
+          "domain": "indiabudget.gov.in",
+          "label": "www.indiabudget.gov.in",
+          "url": "https://www.indiabudget.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, https://www.indiabudget.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, https://www.indiabudget.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false
+    },
     {
       "date": "19 Dec 2026",
       "region": "India",
@@ -4793,8 +5413,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false
     },
@@ -4995,8 +5617,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false
     },
@@ -5457,10 +6081,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/, https://www.indiabudget.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false
     },
@@ -5508,8 +6130,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false
     },
@@ -5557,10 +6181,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.dst.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.dst.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false
     },
@@ -5710,8 +6332,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false
     },
@@ -5771,13 +6395,133 @@
     {
       "date": "19 Dec 2026",
       "region": "India",
+      "category": "Governance & Rural Development",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "IHM Lucknow Promotes Varanasi Culinary Heritage",
+      "title_hi": "आईएचएम लखनऊ ने वाराणसी की पाक विरासत को बढ़ावा दिया",
+      "details": "• Event Date & Context: 19 Dec 2026 — • Context: The Institute of Hotel Management (IHM) Lucknow organized a specialized event to showcase and preserve the traditional culinary heritage of Varanasi.\n• Major Highlights & Figures: The event featured live demonstrations of ancient recipes, regional ingredients, and traditional cooking techniques native to the cultural capital of India.\n• Significance / Impact: This initiative aims to integrate local gastronomy into the tourism circuit, boosting regional identity and supporting local culinary artisans.\n• Exam Point: IHM operates under the Ministry of Tourism, Government of India, focusing on hospitality education and cultural promotion.\n• Additional Facts:\n➤ IHM Lucknow operates directly under the aegis of the Ministry of Tourism, Government of India.\n➤ The event focused on showcasing ancient recipes and traditional cooking techniques native to Varanasi.\n➤ The primary objective of the initiative is to integrate local gastronomy into the state tourism circuit.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — आईएचएम लखनऊ ने वाराणसी की पारंपरिक पाक विरासत को प्रदर्शित करने और संरक्षित करने के लिए एक विशेष कार्यक्रम आयोजित किया।\n• प्रमुख तथ्य व आँकड़े: कार्यक्रम में प्राचीन व्यंजनों, क्षेत्रीय सामग्रियों और वाराणसी की पारंपरिक खाना पकाने की तकनीकों का प्रदर्शन किया गया।\n• महत्व व प्रभाव: इसका उद्देश्य स्थानीय व्यंजनों को पर्यटन सर्किट में एकीकृत करना और स्थानीय कारीगरों को समर्थन देना है।\n• परीक्षा बिंदु: आईएचएम पर्यटन मंत्रालय के अंतर्गत कार्य करता है, जो आतिथ्य शिक्षा और सांस्कृतिक संवर्धन पर केंद्रित है।\n• अतिरिक्त तथ्य:\n➤ आईएचएम लखनऊ सीधे भारत सरकार के पर्यटन मंत्रालय के अंतर्गत कार्य करता है।\n➤ इस कार्यक्रम का मुख्य फोकस वाराणसी के प्राचीन व्यंजनों और पारंपरिक खाना पकाने की तकनीकों को प्रदर्शित करना था।\n➤ इस पहल का प्राथमिक उद्देश्य स्थानीय व्यंजनों को राज्य के पर्यटन सर्किट में एकीकृत करना है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "lang_hi": "आईएचएम लखनऊ ने वाराणसी की पाक विरासत को बढ़ावा दिया",
+      "additional_facts": [
+        "IHM Lucknow operates directly under the aegis of the Ministry of Tourism, Government of India.",
+        "The event focused on showcasing ancient recipes and traditional cooking techniques native to Varanasi.",
+        "The primary objective of the initiative is to integrate local gastronomy into the state tourism circuit."
+      ],
+      "additional_facts_hi": [
+        "आईएचएम लखनऊ सीधे भारत सरकार के पर्यटन मंत्रालय के अंतर्गत कार्य करता है।",
+        "इस कार्यक्रम का मुख्य फोकस वाराणसी के प्राचीन व्यंजनों और पारंपरिक खाना पकाने की तकनीकों को प्रदर्शित करना था।",
+        "इस पहल का प्राथमिक उद्देश्य स्थानीय व्यंजनों को राज्य के पर्यटन सर्किट में एकीकृत करना है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.mohfw.gov.in/",
+        "https://www.icmr.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "mohfw.gov.in",
+        "icmr.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        },
+        {
+          "domain": "icmr.gov.in",
+          "label": "www.icmr.gov.in",
+          "url": "https://www.icmr.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Science & Technology",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Lok Sabha Speaker on Scientific Ethics",
+      "title_hi": "लोकसभा अध्यक्ष ने वैज्ञानिक नैतिकता पर जोर दिया",
+      "details": "• Event Date & Context: 19 Dec 2026 — • Context: The Lok Sabha Speaker emphasized the necessity of aligning scientific advancement with ethical responsibility during a recent parliamentary address.\n• Major Highlights & Figures: The address highlighted that technological progress must serve humanity while adhering to moral frameworks and societal values.\n• Significance / Impact: This call to action aims to guide policymakers in drafting regulations that balance innovation with human rights and ethical safety standards.\n• Exam Point: The Speaker of the Lok Sabha is the constitutional head of the lower house, responsible for maintaining decorum and guiding legislative discourse.\n• Additional Facts:\n➤ The Lok Sabha Speaker stressed the crucial need to align scientific advancement with moral and ethical responsibilities.\n➤ The parliamentary address underscored that technological progress must strictly serve humanity while adhering to societal values.\n➤ The Speaker of the Lok Sabha serves as the constitutional head of the lower house and maintains parliamentary decorum.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — लोकसभा अध्यक्ष ने हाल ही में वैज्ञानिक प्रगति को नैतिक जिम्मेदारी के साथ संरेखित करने की आवश्यकता पर बल दिया।\n• प्रमुख तथ्य व आँकड़े: संबोधन में कहा गया कि तकनीकी प्रगति को नैतिक ढांचे और सामाजिक मूल्यों का पालन करते हुए मानवता की सेवा करनी चाहिए।\n• महत्व व प्रभाव: यह आह्वान नीति निर्माताओं को नवाचार और सुरक्षा के बीच संतुलन बनाने वाले नियम बनाने में मार्गदर्शन करेगा।\n• परीक्षा बिंदु: लोकसभा अध्यक्ष निचले सदन के संवैधानिक प्रमुख होते हैं, जो विधायी चर्चाओं का मार्गदर्शन करते हैं।\n• अतिरिक्त तथ्य:\n➤ लोकसभा अध्यक्ष ने वैज्ञानिक प्रगति को नैतिक जिम्मेदारियों के साथ संरेखित करने की महत्वपूर्ण आवश्यकता पर जोर दिया।\n➤ संसदीय संबोधन में रेखांकित किया गया कि तकनीकी प्रगति को सामाजिक मूल्यों का पालन करते हुए मानवता की सेवा करनी चाहिए।\n➤ लोकसभा अध्यक्ष निचले सदन के संवैधानिक प्रमुख के रूप में कार्य करते हैं और विधायी गरिमा बनाए रखते हैं।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "लोकसभा अध्यक्ष ने वैज्ञानिक नैतिकता पर जोर दिया",
+      "additional_facts": [
+        "The Lok Sabha Speaker stressed the crucial need to align scientific advancement with moral and ethical responsibilities.",
+        "The parliamentary address underscored that technological progress must strictly serve humanity while adhering to societal values.",
+        "The Speaker of the Lok Sabha serves as the constitutional head of the lower house and maintains parliamentary decorum."
+      ],
+      "additional_facts_hi": [
+        "लोकसभा अध्यक्ष ने वैज्ञानिक प्रगति को नैतिक जिम्मेदारियों के साथ संरेखित करने की महत्वपूर्ण आवश्यकता पर जोर दिया।",
+        "संसदीय संबोधन में रेखांकित किया गया कि तकनीकी प्रगति को सामाजिक मूल्यों का पालन करते हुए मानवता की सेवा करनी चाहिए।",
+        "लोकसभा अध्यक्ष निचले सदन के संवैधानिक प्रमुख के रूप में कार्य करते हैं और विधायी गरिमा बनाए रखते हैं।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "education.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
       "category": "International Relations",
       "source_badge": "CA",
       "is_pib": false,
       "title": "Prime Minister Narendra Modi Congratulates Roosevelt Skerrit on Re-election as Prime Minister of Dominica",
       "title_hi": "प्रधानमंत्री नरेंद्र मोदी ने डोमिनिका के प्रधानमंत्री के रूप में रूजवेल्ट स्केरिट के पुनः निर्वाचन पर बधाई दी",
-      "details": "• Event Date & Context: 19 Dec 2026 — • Key Event: Prime Minister of India Narendra Modi extended formal congratulations to Roosevelt Skerrit following his successful re-election as the Prime Minister of the Commonwealth of Dominica.\n• Major Highlights: The communication emphasized the strengthening of bilateral ties, development partnership, and the shared commitment to democratic values between India and the Commonwealth of Dominica.\n• Significance: This diplomatic gesture reaffirms India’s 'Global South' outreach and its focus on fostering robust diplomatic and economic cooperation with Caribbean nations.\n• Exam Point: The Commonwealth of Dominica is an island nation in the Lesser Antilles region of the Caribbean Sea and a key member of the Caribbean Community (CARICOM).\n• Additional Facts:\n➤ Roosevelt Skerrit assumed office as the Prime Minister of the Commonwealth of Dominica.\n➤ Dominica is a member of the Caribbean Community (CARICOM).\n➤ The diplomatic communication highlights India's foreign policy focus on Global South outreach.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — • मुख्य बिंदु: भारत के प्रधानमंत्री नरेंद्र मोदी ने डोमिनिका राष्ट्रमंडल के प्रधानमंत्री के रूप में रूजवेल्ट स्केरिट के सफल पुनः निर्वाचन पर उन्हें औपचारिक बधाई दी।\n• प्रमुख तथ्य: इस संवाद में भारत और डोमिनिका राष्ट्रमंडल के बीच द्विपक्षीय संबंधों को मजबूत करने, विकास साझेदारी और लोकतांत्रिक मूल्यों के प्रति साझा प्रतिबद्धता पर जोर दिया गया।\n• महत्व: यह राजनयिक कदम भारत की 'ग्लोबल साउथ' पहुंच और कैरेबियाई देशों के साथ मजबूत राजनयिक व आर्थिक सहयोग को बढ़ावा देने पर केंद्रित है।\n• परीक्षा बिंदु: डोमिनिका राष्ट्रमंडल कैरिबियन सागर के लेसर एंटीलिज क्षेत्र में स्थित एक द्वीप राष्ट्र है और कैरेबियाई समुदाय (CARICOM) का एक प्रमुख सदस्य है।\n• अतिरिक्त तथ्य:\n➤ रूजवेल्ट स्केरिट ने डोमिनिका राष्ट्रमंडल के प्रधानमंत्री के रूप में पदभार संभाला है।\n➤ डोमिनिका कैरेबियाई समुदाय (CARICOM) का एक सदस्य है।\n➤ यह राजनयिक संवाद कैरेबियाई देशों के प्रति भारत की ग्लोबल साउथ पहुंच पर केंद्रित है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details": "• Event Date & Context: 19 December 2026 — • Key Event: Prime Minister of India Narendra Modi extended formal congratulations to Roosevelt Skerrit following his successful re-election as the Prime Minister of the Commonwealth of Dominica.\n• Major Highlights: The communication emphasized the strengthening of bilateral ties, development partnership, and the shared commitment to democratic values between India and the Commonwealth of Dominica.\n• Significance: This diplomatic gesture reaffirms India’s 'Global South' outreach and its focus on fostering robust diplomatic and economic cooperation with Caribbean nations.\n• Exam Point: The Commonwealth of Dominica is an island nation in the Lesser Antilles region of the Caribbean Sea and a key member of the Caribbean Community (CARICOM).\n• Additional Facts:\n➤ Roosevelt Skerrit assumed office as the Prime Minister of the Commonwealth of Dominica.\n➤ Dominica is a member of the Caribbean Community (CARICOM).\n➤ The diplomatic communication highlights India's foreign policy focus on Global South outreach.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 दिसंबर 2026 — • मुख्य बिंदु: भारत के प्रधानमंत्री नरेंद्र मोदी ने डोमिनिका राष्ट्रमंडल के प्रधानमंत्री के रूप में रूजवेल्ट स्केरिट के सफल पुनः निर्वाचन पर उन्हें औपचारिक बधाई दी।\n• प्रमुख तथ्य: इस संवाद में भारत और डोमिनिका राष्ट्रमंडल के बीच द्विपक्षीय संबंधों को मजबूत करने, विकास साझेदारी और लोकतांत्रिक मूल्यों के प्रति साझा प्रतिबद्धता पर जोर दिया गया।\n• महत्व: यह राजनयिक कदम भारत की 'ग्लोबल साउथ' पहुंच और कैरेबियाई देशों के साथ मजबूत राजनयिक व आर्थिक सहयोग को बढ़ावा देने पर केंद्रित है।\n• परीक्षा बिंदु: डोमिनिका राष्ट्रमंडल कैरिबियन सागर के लेसर एंटीलिज क्षेत्र में स्थित एक द्वीप राष्ट्र है और कैरेबियाई समुदाय (CARICOM) का एक प्रमुख सदस्य है।\n• अतिरिक्त तथ्य:\n➤ रूजवेल्ट स्केरिट ने डोमिनिका राष्ट्रमंडल के प्रधानमंत्री के रूप में पदभार संभाला है।\n➤ डोमिनिका कैरेबियाई समुदाय (CARICOM) का एक सदस्य है।\n➤ यह राजनयिक संवाद कैरेबियाई देशों के प्रति भारत की ग्लोबल साउथ पहुंच पर केंद्रित है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "lang_hi": "प्रधानमंत्री ने रूजवेल्ट स्केरिट को पुनः निर्वाचन पर बधाई दी",
       "additional_facts": [
         "Roosevelt Skerrit assumed office as the Prime Minister of the Commonwealth of Dominica.",
@@ -6164,10 +6908,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6273,8 +7015,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6387,8 +7131,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6505,8 +7251,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.indiabudget.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6627,64 +7375,6 @@
         "The Hindu"
       ],
       "source_verification_count": 1,
-      "cross_verified": false
-    },
-    {
-      "date": "12 Dec 2026",
-      "region": "India",
-      "category": "Economy & Trade",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "India and Canada Successfully Conclude Negotiations for Comprehensive Economic Partnership Agreement",
-      "title_hi": "भारत और कनाडा ने व्यापक आर्थिक भागीदारी समझौते के लिए सफलतापूर्वक वार्ता पूरी की",
-      "details": "• Event Date & Context: 12 Dec 2026 — Context: India and Canada officially concluded comprehensive negotiations for the bilateral Comprehensive Economic Partnership Agreement (CEPA).\n• Major Highlights & Figures: The agreement paves the way for enhanced tariff reductions, market access, and bilateral trade expansion across multiple merchandise and service sectors.\n• Significance / Impact: It is expected to significantly boost bilateral economic cooperation, investment flows, and supply chain resilience between the two partner nations.\n• Exam Point: CEPA negotiations concluded successfully between India and Canada to deepen bilateral trade ties.\n• Additional Facts:\n➤ Comprehensive Economic Partnership Agreement (CEPA) negotiations concluded successfully.\n➤ Involves India and Canada.\n➤ Aims to enhance tariff reductions, market access, and bilateral trade expansion.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 12 Dec 2026 — संदर्भ: भारत और कनाडा ने द्विपक्षीय व्यापक आर्थिक भागीदारी समझौते (CEPA) के लिए व्यापक वार्ता सफलतापूर्वक पूरी की।\n• प्रमुख तथ्य व आँकड़े: यह समझौता कई वस्तुओं और सेवा क्षेत्रों में बेहतर टैरिफ में कटौती, बाजार पहुंच और द्विपक्षीय व्यापार विस्तार का मार्ग प्रशस्त करता है।\n• महत्व / प्रभाव: इससे दोनों साझीदार देशों के बीच द्विपक्षीय आर्थिक सहयोग, निवेश प्रवाह और आपूर्ति श्रृंखला लचीलेपन में उल्लेखनीय वृद्धि होने की उम्मीद है।\n• परीक्षा बिंदु: द्विपक्षीय व्यापार संबंधों को गहरा करने के लिए भारत और कनाडा के बीच CEPA वार्ता सफलतापूर्वक संपन्न हुई।\n• अतिरिक्त तथ्य:\n➤ व्यापक आर्थिक भागीदारी समझौते (CEPA) की वार्ता सफलतापूर्वक संपन्न हुई।\n➤ भारत और कनाडा के बीच संबंधित है।\n➤ टैरिफ में कटौती, बाजार पहुंच और द्विपक्षीय व्यापार विस्तार को बढ़ाना उद्देश्य है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "lang_hi": "भारत और कनाडा ने व्यापक आर्थिक भागीदारी समझौते के लिए सफलतापूर्वक वार्ता पूरी की",
-      "additional_facts": [
-        "Comprehensive Economic Partnership Agreement (CEPA) negotiations concluded successfully.",
-        "Involves India and Canada.",
-        "Aims to enhance tariff reductions, market access, and bilateral trade expansion."
-      ],
-      "additional_facts_hi": [
-        "व्यापक आर्थिक भागीदारी समझौते (CEPA) की वार्ता सफलतापूर्वक संपन्न हुई।",
-        "भारत और कनाडा के बीच संबंधित है।",
-        "टैरिफ में कटौती, बाजार पहुंच और द्विपक्षीय व्यापार विस्तार को बढ़ाना उद्देश्य है।"
-      ],
-      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "official_source_domain": "pib.gov.in",
-      "official_source_urls": [
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-        "http://yas.gov.in/",
-        "https://www.kheloindia.gov.in/"
-      ],
-      "official_source_domains": [
-        "pib.gov.in",
-        "yas.gov.in",
-        "kheloindia.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "pib.gov.in",
-          "label": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        },
-        {
-          "domain": "yas.gov.in",
-          "label": "www.yas.gov.in",
-          "url": "http://yas.gov.in/"
-        },
-        {
-          "domain": "kheloindia.gov.in",
-          "label": "www.kheloindia.gov.in",
-          "url": "https://www.kheloindia.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
       "cross_verified": false
     }
   ]
