@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-19T16:26:41.950253+05:30",
-  "last_updated_ist": "19 Dec 2026, 04:26 PM IST",
+  "last_successful_run_ist": "2026-12-19T18:00:45.107565+05:30",
+  "last_updated_ist": "19 Dec 2026, 06:00 PM IST",
   "incremental_lookback_hours": 6,
   "window": "12 Dec 2026 to 19 Dec 2026",
   "short_notes_window": "12 Dec 2026 to 19 Dec 2026",
@@ -11,15 +11,35 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (12 Dec 2026 to 19 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 65,
-  "total_count": 45,
-  "long_form_count": 21,
-  "pib_count": 15,
+  "short_notes_count": 72,
+  "total_count": 48,
+  "long_form_count": 22,
+  "pib_count": 16,
   "short_notes_official_links": [
     {
-      "domain": "indiacode.gov.in",
-      "label": "www.indiacode.gov.in",
-      "url": "https://indiacode.gov.in"
+      "domain": "yas.gov.in",
+      "label": "www.yas.gov.in",
+      "url": "http://yas.gov.in/"
+    },
+    {
+      "domain": "kheloindia.gov.in",
+      "label": "www.kheloindia.gov.in",
+      "url": "https://www.kheloindia.gov.in/"
+    },
+    {
+      "domain": "haryana.gov.in",
+      "label": "www.haryana.gov.in",
+      "url": "https://www.haryana.gov.in"
+    },
+    {
+      "domain": "csharyana.gov.in",
+      "label": "www.csharyana.gov.in",
+      "url": "https://csharyana.gov.in/"
+    },
+    {
+      "domain": "haryanaassembly.gov.in",
+      "label": "www.haryanaassembly.gov.in",
+      "url": "https://haryanaassembly.gov.in/"
     },
     {
       "domain": "pib.gov.in",
@@ -27,9 +47,9 @@
       "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
     },
     {
-      "domain": "haryana.gov.in",
-      "label": "www.haryana.gov.in",
-      "url": "https://www.haryana.gov.in"
+      "domain": "india.gov.in",
+      "label": "www.india.gov.in",
+      "url": "https://www.india.gov.in/"
     },
     {
       "domain": "meity.gov.in",
@@ -42,24 +62,14 @@
       "url": "https://www.dst.gov.in/"
     },
     {
+      "domain": "indiacode.gov.in",
+      "label": "www.indiacode.gov.in",
+      "url": "https://indiacode.gov.in"
+    },
+    {
       "domain": "rbi.org.in",
       "label": "www.rbi.org.in",
       "url": "https://www.rbi.org.in/"
-    },
-    {
-      "domain": "yas.gov.in",
-      "label": "www.yas.gov.in",
-      "url": "http://yas.gov.in/"
-    },
-    {
-      "domain": "kheloindia.gov.in",
-      "label": "www.kheloindia.gov.in",
-      "url": "https://www.kheloindia.gov.in/"
-    },
-    {
-      "domain": "india.gov.in",
-      "label": "www.india.gov.in",
-      "url": "https://www.india.gov.in/"
     },
     {
       "domain": "mospi.gov.in",
@@ -100,28 +110,20 @@
       "domain": "icmr.gov.in",
       "label": "www.icmr.gov.in",
       "url": "https://www.icmr.gov.in/"
-    },
-    {
-      "domain": "csharyana.gov.in",
-      "label": "www.csharyana.gov.in",
-      "url": "https://csharyana.gov.in/"
-    },
-    {
-      "domain": "haryanaassembly.gov.in",
-      "label": "www.haryanaassembly.gov.in",
-      "url": "https://haryanaassembly.gov.in/"
     }
   ],
   "short_notes_official_urls": [
-    "https://indiacode.gov.in",
-    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-    "https://www.haryana.gov.in",
-    "https://www.meity.gov.in/",
-    "https://www.dst.gov.in/",
-    "https://www.rbi.org.in/",
     "http://yas.gov.in/",
     "https://www.kheloindia.gov.in/",
+    "https://www.haryana.gov.in",
+    "https://csharyana.gov.in/",
+    "https://haryanaassembly.gov.in/",
+    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
     "https://www.india.gov.in/",
+    "https://www.meity.gov.in/",
+    "https://www.dst.gov.in/",
+    "https://indiacode.gov.in",
+    "https://www.rbi.org.in/",
     "https://www.mospi.gov.in/",
     "https://www.mod.gov.in/",
     "https://www.commerce.gov.in/",
@@ -129,13 +131,172 @@
     "https://www.education.gov.in/",
     "https://moef.gov.in/",
     "https://www.mohfw.gov.in/",
-    "https://www.icmr.gov.in/",
-    "https://csharyana.gov.in/",
-    "https://haryanaassembly.gov.in/"
+    "https://www.icmr.gov.in/"
   ],
   "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body, ministry, or official authority. It is made only for educational purposes. Always verify government schemes, policies, dates, and information through official government websites. We provide some links so you can verify information, and you can also verify information from other official government websites on your own.",
   "short_notes_disclaimer_hi": "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था, मंत्रालय या आधिकारिक प्राधिकरण का प्रतिनिधित्व नहीं करता है। यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, नीतियों, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट के माध्यम से पुष्टि करें। सुविधा के लिए हम कुछ लिंक देते हैं, और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं जानकारी सत्यापित कर सकते हैं।",
   "short_notes": [
+    {
+      "date": "19 Dec 2026",
+      "region": "Haryana",
+      "category": "Education & Infrastructure",
+      "question": "Which jail in Haryana is planning to introduce a 3-year computer engineering diploma for its inmates?",
+      "question_hi": "हरियाणा की किस जेल में कैदियों के लिए 3 वर्षीय कंप्यूटर इंजीनियरिंग डिप्लोमा शुरू करने की योजना बनाई गई है?",
+      "answer": "Gurugram jail",
+      "answer_hi": "गुरुग्राम जेल",
+      "text": "Which jail in Haryana is planning to introduce a 3-year computer engineering diploma for its inmates?",
+      "text_hi": "हरियाणा की किस जेल में कैदियों के लिए 3 वर्षीय कंप्यूटर इंजीनियरिंग डिप्लोमा शुरू करने की योजना बनाई गई है?",
+      "additional_facts": [
+        "The initiative aims to rehabilitate inmates through skill development.",
+        "Technical education inside prisons helps reduce recidivism rates."
+      ],
+      "additional_facts_hi": [
+        "इस पहल का उद्देश्य कौशल विकास के माध्यम से कैदियों का पुनर्वास करना है।",
+        "जेलों के भीतर तकनीकी शिक्षा पुनरावृत्ति (अपराध की ओर लौटने) की दरों को कम करने में मदद करती है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "Haryana",
+      "category": "Political Events",
+      "question": "Which neighboring state's governance and unfulfilled promises were criticized by Haryana Chief Minister Nayab Singh Saini on 19 December 2026?",
+      "question_hi": "19 दिसंबर 2026 को हरियाणा के मुख्यमंत्री नायब सिंह सैनी ने किस पड़ोसी राज्य के शासन और अधूरे वादों की आलोचना की?",
+      "answer": "Punjab (governed by AAP)",
+      "answer_hi": "पंजाब (आप द्वारा शासित)",
+      "text": "Which neighboring state's governance and unfulfilled promises were criticized by Haryana Chief Minister Nayab Singh Saini on 19 December 2026?",
+      "text_hi": "19 दिसंबर 2026 को हरियाणा के मुख्यमंत्री नायब सिंह सैनी ने किस पड़ोसी राज्य के शासन और अधूरे वादों की आलोचना की?",
+      "additional_facts": [
+        "CM Nayab Singh Saini stated that poll promises including 25 lakh jobs and MSP crop procurement remained unfulfilled.",
+        "The remarks were highlighted during political addresses in December 2026."
+      ],
+      "additional_facts_hi": [
+        "मुख्यमंत्री नायब सिंह सैनी ने कहा कि 25 लाख नौकरियां और एमएसपी पर फसल खरीद सहित चुनाव वादे पूरे नहीं हुए हैं।",
+        "दिसंबर 2026 के दौरान राजनीतिक संबोधनों में इन टिप्पणियों को प्रमुखता से रखा गया।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Appointments",
+      "question": "Who has been appointed as the next Chief Secretary of Tamil Nadu in December 2026?",
+      "question_hi": "दिसंबर 2026 में तमिलनाडु के अगले मुख्य सचिव के रूप में किसे नियुक्त किया गया है?",
+      "answer": "M.A. Siddique",
+      "answer_hi": "एम.ए. सिद्दीकी",
+      "text": "Who has been appointed as the next Chief Secretary of Tamil Nadu in December 2026?",
+      "text_hi": "दिसंबर 2026 में तमिलनाडु के अगले मुख्य सचिव के रूप में किसे नियुक्त किया गया है?",
+      "additional_facts": [
+        "He will hold his current portfolios including Additional Chief Secretary (Finance) and Vigilance Commissioner until February 28, 2027.",
+        "He succeeds the previous incumbent in the top administrative post of the state."
+      ],
+      "additional_facts_hi": [
+        "वह 28 फरवरी 2027 तक अतिरिक्त मुख्य सचिव (वित्त) और सतर्कता आयुक्त सहित अपने वर्तमान कार्यभार को संभालेंगे।",
+        "वह राज्य के शीर्ष प्रशासनिक पद पर पूर्व पदाधिकारी के उत्तराधिकारी बने हैं।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Public Infrastructure",
+      "question": "What is the targeted deadline year for achieving zero road fatalities under Kerala's newly launched 'Jeeva-Suyathra Mission'?",
+      "question_hi": "केरल द्वारा हाल ही में शुरू किए गए 'जीवा-सुयात्रा मिशन' के तहत शून्य सड़क दुर्घटना मृत्यु दर प्राप्त करने का लक्ष्य वर्ष क्या है?",
+      "answer": "Year 2047",
+      "answer_hi": "वर्ष 2047",
+      "text": "What is the targeted deadline year for achieving zero road fatalities under Kerala's newly launched 'Jeeva-Suyathra Mission'?",
+      "text_hi": "केरल द्वारा हाल ही में शुरू किए गए 'जीवा-सुयात्रा मिशन' के तहत शून्य सड़क दुर्घटना मृत्यु दर प्राप्त करने का लक्ष्य वर्ष क्या है?",
+      "additional_facts": [
+        "The mission calls for boosting emergency care and coordinated response among health, transport, police, and local bodies.",
+        "It focuses on creating safer roads across the state with a long-term vision."
+      ],
+      "additional_facts_hi": [
+        "यह मिशन स्वास्थ्य, परिवहन, पुलिस और स्थानीय निकायों के बीच आपातकालीन देखभाल और समन्वित प्रतिक्रिया को बढ़ावा देने का आह्वान करता है।",
+        "यह दीर्घकालिक दृष्टिकोण के साथ पूरे राज्य में सुरक्षित सड़कों के निर्माण पर केंद्रित है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Security & Law",
+      "question": "How many Jaish-e-Mohammad (JeM) associates were apprehended in Pulwama, Jammu & Kashmir, under the UAPA on 19 December 2026?",
+      "question_hi": "19 दिसंबर 2026 को जम्मू-कश्मीर के पुलवामा में UAPA के तहत कितने जैश-ए-मोहम्मद (JeM) सहयोगियों को गिरफ्तार किया गया?",
+      "answer": "Four associates",
+      "answer_hi": "चार सहयोगी",
+      "text": "How many Jaish-e-Mohammad (JeM) associates were apprehended in Pulwama, Jammu & Kashmir, under the UAPA on 19 December 2026?",
+      "text_hi": "19 दिसंबर 2026 को जम्मू-कश्मीर के पुलवामा में UAPA के तहत कितने जैश-ए-मोहम्मद (JeM) सहयोगियों को गिरफ्तार किया गया?",
+      "additional_facts": [
+        "Security forces recovered two AK rifles, four magazines, 119 rounds of ammunition, and four China-made hand grenades.",
+        "The suspects included three men and one woman from various localities in Pulwama."
+      ],
+      "additional_facts_hi": [
+        "सुरक्षा बलों ने दो AK राइफल, चार मैगजीन, 119 राउंड गोला-बारूद और चार चीन निर्मित हैंड ग्रेनेड बरामद किए।",
+        "संदिग्धों में पुलवामा के विभिन्न इलाकों के तीन पुरुष और एक महिला शामिल थे।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Culture & Heritage",
+      "question": "Which martyr's ancestral place, Paruthipattu, was honored by Avadi by naming a park after him on Vijay Diwas?",
+      "question_hi": "विजय दिवस पर अवादी द्वारा किस शहीद की जन्मस्थली परूथिपट्टू में एक पार्क का नाम उनके नाम पर रखा गया?",
+      "answer": "Major Mukund Varadarajan",
+      "answer_hi": "मेजर मुकुंद वरदराजन",
+      "text": "Which martyr's ancestral place, Paruthipattu, was honored by Avadi by naming a park after him on Vijay Diwas?",
+      "text_hi": "विजय दिवस पर अवादी द्वारा किस शहीद की जन्मस्थली परूथिपट्टू में एक पार्क का नाम उनके नाम पर रखा गया?",
+      "additional_facts": [
+        "Vijay Diwas is commemorated annually to honor the valor of Indian armed forces.",
+        "Major Mukund Varadarajan was an Ashok Chakra recipient posthumously."
+      ],
+      "additional_facts_hi": [
+        "भारतीय सशस्त्र बलों के वीरता को सम्मानित करने के लिए प्रतिवर्ष विजय दिवस मनाया जाता है।",
+        "मेजर मुकुंद वरदराजन मरणोपरांत अशोक चक्र से सम्मानित थे।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Judiciary & Rights",
+      "question": "Which High Court recently ordered the allocation of 79 grounds and 1,800 sq.ft. of land in Chennai city as a burial ground for Muslims due to space scarcity?",
+      "question_hi": "किस उच्च न्यायालय ने हाल ही में चेन्नई शहर में मुसलमानों के लिए दफन भूमि के रूप में 79 ग्राउंड और 1,800 वर्ग फीट भूमि के आवंटन का आदेश दिया है?",
+      "answer": "Madras High Court",
+      "answer_hi": "मद्रास उच्च न्यायालय",
+      "text": "Which High Court recently ordered the allocation of 79 grounds and 1,800 sq.ft. of land in Chennai city as a burial ground for Muslims due to space scarcity?",
+      "text_hi": "किस उच्च न्यायालय ने हाल ही में चेन्नई शहर में मुसलमानों के लिए दफन भूमि के रूप में 79 ग्राउंड और 1,800 वर्ग फीट भूमि के आवंटन का आदेश दिया है?",
+      "additional_facts": [
+        "Justice N. Anand Venkatesh issued the directive noting difficulties faced by the community in finding burial spaces.",
+        "The designated land is situated in the heart of Chennai city."
+      ],
+      "additional_facts_hi": [
+        "न्यायमूर्ति एन. आनंद वेंकटेश ने समुदाय द्वारा दफन स्थान खोजने में आ रही कठिनाइयों को ध्यान में रखते हुए यह निर्देश जारी किया।",
+        "निर्दिष्ट भूमि चेन्नई शहर के केंद्र में स्थित है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
     {
       "date": "19 Dec 2026",
       "region": "India",
@@ -230,19 +391,19 @@
       "date": "19 Dec 2026",
       "region": "India",
       "category": "Sports",
-      "question": "Which historic medal did the Indian men's squash team secure at the World Squash Team Championships 2026, marking a first in the country's sporting history?",
-      "question_hi": "भारतीय पुरुष स्क्वैश टीम ने विश्व स्क्वैश टीम चैंपियनशिप 2026 में कौन सा ऐतिहासिक पदक जीता, जो देश के खेल इतिहास में पहली बार हुआ है?",
+      "question": "Which historic medal did the Indian men's squash team secure at the WSF Men's World Team Squash Championships 2026, marking a first in the country's sporting history?",
+      "question_hi": "भारतीय पुरुष स्क्वैश टीम ने डब्ल्यूएसएफ पुरुष विश्व टीम स्क्वैश चैंपियनशिप 2026 में कौन सा ऐतिहासिक पदक जीता, जो देश के खेल इतिहास में पहली बार हुआ है?",
       "answer": "Maiden Bronze medal at the WSF Men's World Team Squash Championships 2026",
       "answer_hi": "डब्ल्यूएसएफ पुरुष विश्व टीम स्क्वैश चैंपियनशिप 2026 में पहला कांस्य पदक",
-      "text": "Which historic medal did the Indian men's squash team secure at the World Squash Team Championships 2026, marking a first in the country's sporting history?",
-      "text_hi": "भारतीय पुरुष स्क्वैश टीम ने विश्व स्क्वैश टीम चैंपियनशिप 2026 में कौन सा ऐतिहासिक पदक जीता, जो देश के खेल इतिहास में पहली बार हुआ है?",
+      "text": "Which historic medal did the Indian men's squash team secure at the WSF Men's World Team Squash Championships 2026, marking a first in the country's sporting history?",
+      "text_hi": "भारतीय पुरुष स्क्वैश टीम ने डब्ल्यूएसएफ पुरुष विश्व टीम स्क्वैश चैंपियनशिप 2026 में कौन सा ऐतिहासिक पदक जीता, जो देश के खेल इतिहास में पहली बार हुआ है?",
       "additional_facts": [
-        "The Indian men's squash team secured the bronze medal at the 2026 World Squash Team Championships held in New Zealand.",
-        "The squad featured top-ranked Indian players including Abhay Singh and Saurav Ghosal."
+        "The Indian men's squash team secured the bronze medal at the 2026 WSF Men's World Team Squash Championships held in Tauranga, New Zealand.",
+        "The historic squad featured leading Indian players including Abhay Singh and veteran Saurav Ghosal."
       ],
       "additional_facts_hi": [
-        "भारतीय पुरुष स्क्वैश टीम ने न्यूजीलैंड में आयोजित विश्व स्क्वैश टीम चैंपियनशिप 2026 में कांस्य पदक हासिल किया।",
-        "इस टीम में अभय सिंह और सौरव घोषाल सहित शीर्ष रैंकिंग वाले भारतीय खिलाड़ी शामिल थे।"
+        "भारतीय पुरुष स्क्वैश टीम ने टौरंगा, न्यूजीलैंड में आयोजित डब्ल्यूएसएफ पुरुष विश्व टीम स्क्वैश चैंपियनशिप 2026 में कांस्य पदक हासिल किया।",
+        "इस ऐतिहासिक टीम में अभय सिंह और दिग्गज सौरव घोषाल सहित प्रमुख भारतीय खिलाड़ी शामिल थे।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -284,12 +445,12 @@
       "text": "Who has been named as the marquee icon player for the Kurukshetra Knights squad for Kabaddi Champions League Season 2 announced in December 2026?",
       "text_hi": "दिसंबर 2026 में घोषित कबड्डी चैंपियंस लीग सीजन 2 के लिए कुरुक्षेत्र नाइट्स टीम का प्रमुख आइकॉन खिलाड़ी किसे नामित किया गया है?",
       "additional_facts": [
-        "Naveen Goyat is a premier professional kabaddi player renowned for his raiding prowess in elite leagues.",
-        "The Kabaddi Champions League Season 2 auction and squad announcements took place in December 2026."
+        "Naveen Goyat is a premier professional kabaddi player originating from Haryana, renowned for his exceptional raiding skills in elite competitions.",
+        "The Kabaddi Champions League Season 2 squad announcements and player drafts were officially finalized in December 2026."
       ],
       "additional_facts_hi": [
-        "नवीन गोयत एक प्रमुख पेशेवर कबड्डी खिलाड़ी हैं जो एलीट लीग में अपनी रेडिंग दक्षता के लिए जाने जाते हैं।",
-        "कबड्डी चैंपियंस लीग सीजन 2 की नीलामी और टीम की घोषणा दिसंबर 2026 में हुई थी।"
+        "नवीन गोयत हरियाणा से संबंधित एक प्रमुख पेशेवर कबड्डी खिलाड़ी हैं, जो एलीट प्रतियोगिताओं में अपनी असाधारण रेडिंग कौशल के लिए जाने जाते हैं।",
+        "कबड्डी चैंपियंस लीग सीजन 2 के लिए टीम की घोषणा और खिलाड़ी चयन प्रक्रिया दिसंबर 2026 में आधिकारिक रूप से पूरी की गई थी।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -1805,12 +1966,10 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "verified_sources": [
-        "LiveMint",
-        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 3,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "merged_updated": true
     },
     {
@@ -1867,12 +2026,190 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Security & Law",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "JeM Associates Arrested in Pulwama",
+      "title_hi": "पुलवामा में जैश-ए-मोहम्मद के चार सहयोगी गिरफ्तार",
+      "details": "• Event Date & Context: 19 Dec 2026 — Four associates of the Jaish-e-Mohammad (JeM) terror outfit were apprehended in Pulwama, Jammu & Kashmir, under the UAPA.\n• Major Highlights & Figures: Recoveries include two AK rifles, four magazines, 119 rounds of ammunition, two pistols, three pistol magazines, 29 rounds of 9mm ammo, and four Chinese-made hand grenades.\n• Significance / Impact: The arrest disrupts local terror support networks and prevents potential militant activities in the region.\n• Exam Point: The Unlawful Activities (Prevention) Act (UAPA) is the primary anti-terror legislation in India, amended in 2019 to allow the designation of individuals as terrorists.\n• Additional Facts:\n➤ Four associates of the Jaish-e-Mohammad terror outfit were apprehended in Pulwama, Jammu and Kashmir on 19 Dec 2026.\n➤ The arrests were made under the Unlawful Activities Prevention Act.\n➤ Recoveries included two AK rifles, four magazines, 119 rounds of ammunition, two pistols, three pistol magazines, 29 rounds of 9mm ammo, and four Chinese-made hand grenades.\n• Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — जम्मू-कश्मीर के पुलवामा में जैश-ए-मोहम्मद (JeM) के चार सहयोगियों को UAPA के तहत गिरफ्तार किया गया।\n• प्रमुख तथ्य व आँकड़े: बरामदगी में दो AK राइफल, चार मैगजीन, 119 राउंड गोला-बारूद, दो पिस्तौल, तीन पिस्तौल मैगजीन और चार चीनी निर्मित हैंड ग्रेनेड शामिल हैं।\n• महत्व व प्रभाव: यह गिरफ्तारी स्थानीय आतंकी नेटवर्क को बाधित करती है और क्षेत्र में संभावित आतंकी गतिविधियों को रोकती है।\n• परीक्षा बिंदु: गैरकानूनी गतिविधियां (रोकथाम) अधिनियम (UAPA) भारत का मुख्य आतंकवाद विरोधी कानून है, जिसे 2019 में व्यक्तियों को आतंकवादी के रूप में नामित करने की अनुमति देने के लिए संशोधित किया गया था।\n• अतिरिक्त तथ्य:\n➤ 19 Dec 2026 को जम्मू-कश्मीर के पुलवामा में जैश-ए-मोहम्मद आतंकवादी संगठन के चार सहयोगियों को गिरफ्तार किया गया।\n➤ यह गिरफ्तारियां गैरकानूनी गतिविधियां रोकथाम अधिनियम के तहत की गईं।\n➤ बरामदगी में दो AK राइफल, चार मैगजीन, 119 राउंड गोला-बारूद, दो पिस्तौल, तीन पिस्तौल मैगजीन और चार चीनी निर्मित हैंड ग्रेनेड शामिल थे।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "lang_hi": "पुलवामा में जैश-ए-मोहम्मद के चार सहयोगी गिरफ्तार",
+      "additional_facts": [
+        "Four associates of the Jaish-e-Mohammad terror outfit were apprehended in Pulwama, Jammu and Kashmir on 19 Dec 2026.",
+        "The arrests were made under the Unlawful Activities Prevention Act.",
+        "Recoveries included two AK rifles, four magazines, 119 rounds of ammunition, two pistols, three pistol magazines, 29 rounds of 9mm ammo, and four Chinese-made hand grenades."
+      ],
+      "additional_facts_hi": [
+        "19 Dec 2026 को जम्मू-कश्मीर के पुलवामा में जैश-ए-मोहम्मद आतंकवादी संगठन के चार सहयोगियों को गिरफ्तार किया गया।",
+        "यह गिरफ्तारियां गैरकानूनी गतिविधियां रोकथाम अधिनियम के तहत की गईं।",
+        "बरामदगी में दो AK राइफल, चार मैगजीन, 119 राउंड गोला-बारूद, दो पिस्तौल, तीन पिस्तौल मैगजीन और चार चीनी निर्मित हैंड ग्रेनेड शामिल थे।"
+      ],
+      "official_source_url": "https://indiacode.gov.in",
+      "official_source_domain": "indiacode.gov.in",
+      "official_source_urls": [
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.india.gov.in/"
+      ],
+      "official_source_domains": [
+        "indiacode.gov.in",
+        "pib.gov.in",
+        "india.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
         "The Hindu"
       ],
       "source_verification_count": 1,
-      "cross_verified": false,
-      "merged_updated": true
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Governance & Administration",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Appointment of New Chief Secretary of Tamil Nadu",
+      "title_hi": "तमिलनाडु के नए मुख्य सचिव की नियुक्ति",
+      "details": "• Event Date & Context: 19 Dec 2026 — M.A. Siddique has been appointed as the next Chief Secretary of Tamil Nadu.\n• Major Highlights & Figures: Siddique will retain his current roles as Additional Chief Secretary (Finance), Vigilance Commissioner, and Commissioner for Administrative Reforms until 28 Feb 2027.\n• Significance / Impact: This ensures continuity in the state's financial and administrative oversight during the transition period.\n• Exam Point: The Chief Secretary is the senior-most civil servant in a state, acting as the principal advisor to the Chief Minister and the administrative head of the state secretariat.\n• Additional Facts:\n➤ M.A. Siddique was appointed as the new Chief Secretary of Tamil Nadu on 19 Dec 2026.\n➤ He will retain his current roles as Additional Chief Secretary of Finance, Vigilance Commissioner, and Commissioner for Administrative Reforms until 28 Feb 2027.\n➤ The Chief Secretary serves as the senior-most civil servant and principal advisor to the Chief Minister in the state administration.\n• Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — एम.ए. सिद्दीकी को तमिलनाडु का अगला मुख्य सचिव नियुक्त किया गया है।\n• प्रमुख तथ्य व आँकड़े: सिद्दीकी 28 फरवरी 2027 तक अतिरिक्त मुख्य सचिव (वित्त), सतर्कता आयुक्त और प्रशासनिक सुधार आयुक्त के रूप में अपने वर्तमान कार्यभार को भी संभालेंगे।\n• महत्व व प्रभाव: यह परिवर्तन के दौरान राज्य के वित्तीय और प्रशासनिक पर्यवेक्षण में निरंतरता सुनिश्चित करता है।\n• परीक्षा बिंदु: मुख्य सचिव राज्य का सबसे वरिष्ठ सिविल सेवक होता है, जो मुख्यमंत्री के प्रधान सलाहकार और राज्य सचिवालय के प्रशासनिक प्रमुख के रूप में कार्य करता है।\n• अतिरिक्त तथ्य:\n➤ 19 Dec 2026 को एम.ए. सिद्दीकी को तमिलनाडु का नया मुख्य सचिव नियुक्त किया गया।\n➤ वे 28 फरवरी 2027 तक अतिरिक्त मुख्य सचिव (वित्त), सतर्कता आयुक्त और प्रशासनिक सुधार आयुक्त के रूप में अपने वर्तमान कार्यभार को भी संभालेंगे।\n➤ मुख्य सचिव राज्य प्रशासन में सबसे वरिष्ठ सिविल सेवक और मुख्यमंत्री के प्रधान सलाहकार के रूप में कार्य करता है।\n• आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "तमिलनाडु के नए मुख्य सचिव की नियुक्ति",
+      "additional_facts": [
+        "M.A. Siddique was appointed as the new Chief Secretary of Tamil Nadu on 19 Dec 2026.",
+        "He will retain his current roles as Additional Chief Secretary of Finance, Vigilance Commissioner, and Commissioner for Administrative Reforms until 28 Feb 2027.",
+        "The Chief Secretary serves as the senior-most civil servant and principal advisor to the Chief Minister in the state administration."
+      ],
+      "additional_facts_hi": [
+        "19 Dec 2026 को एम.ए. सिद्दीकी को तमिलनाडु का नया मुख्य सचिव नियुक्त किया गया।",
+        "वे 28 फरवरी 2027 तक अतिरिक्त मुख्य सचिव (वित्त), सतर्कता आयुक्त और प्रशासनिक सुधार आयुक्त के रूप में अपने वर्तमान कार्यभार को भी संभालेंगे।",
+        "मुख्य सचिव राज्य प्रशासन में सबसे वरिष्ठ सिविल सेवक और मुख्यमंत्री के प्रधान सलाहकार के रूप में कार्य करता है।"
+      ],
+      "official_source_url": "https://csharyana.gov.in/",
+      "official_source_domain": "csharyana.gov.in",
+      "official_source_urls": [
+        "https://csharyana.gov.in/",
+        "https://haryanaassembly.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "csharyana.gov.in",
+        "haryanaassembly.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "csharyana.gov.in",
+          "label": "www.csharyana.gov.in",
+          "url": "https://csharyana.gov.in/"
+        },
+        {
+          "domain": "haryanaassembly.gov.in",
+          "label": "www.haryanaassembly.gov.in",
+          "url": "https://haryanaassembly.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Public Infrastructure",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Jeeva-Suyathra Mission for Road Safety",
+      "title_hi": "सड़क सुरक्षा के लिए जीवा-सुयात्रा मिशन",
+      "details": "• Event Date & Context: 19 Dec 2026 — The Kerala government launched the Jeeva-Suyathra Mission with a long-term vision for road safety.\n• Major Highlights & Figures: The mission sets a target of achieving zero road fatalities across the state by the year 2047.\n• Significance / Impact: It emphasizes a coordinated response between health, transport, police, and local bodies to enhance emergency care and road infrastructure.\n• Exam Point: Road safety is a concurrent subject under the Indian Constitution, requiring both state and central government intervention for effective policy implementation.\n• Additional Facts:\n➤ The Kerala government launched the Jeeva-Suyathra Mission on 19 Dec 2026 with a long-term vision for road safety.\n➤ The mission sets a specific target of achieving zero road fatalities across the state by the year 2047.\n➤ Road safety is classified as a concurrent subject under the Seventh Schedule of the Indian Constitution.\n• Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — केरल सरकार ने सड़क सुरक्षा के लिए दीर्घकालिक दृष्टिकोण के साथ 'जीवा-सुयात्रा मिशन' शुरू किया है।\n• प्रमुख तथ्य व आँकड़े: इस मिशन का लक्ष्य वर्ष 2047 तक पूरे राज्य में शून्य सड़क दुर्घटना मृत्यु दर प्राप्त करना है।\n• महत्व व प्रभाव: यह बेहतर आपातकालीन देखभाल और सड़क बुनियादी ढांचे के लिए स्वास्थ्य, परिवहन, पुलिस और स्थानीय निकायों के बीच समन्वित प्रतिक्रिया पर जोर देता है।\n• परीक्षा बिंदु: भारतीय संविधान के तहत सड़क सुरक्षा एक समवर्ती विषय है, जिसके लिए प्रभावी नीति कार्यान्वयन हेतु राज्य और केंद्र सरकार दोनों के हस्तक्षेप की आवश्यकता होती है।\n• अतिरिक्त तथ्य:\n➤ केरल सरकार ने सड़क सुरक्षा के दीर्घकालिक दृष्टिकोण के साथ 19 Dec 2026 को जीवा-सुयात्रा मिशन की शुरुआत की।\n➤ इस मिशन का लक्ष्य वर्ष 2047 तक पूरे राज्य में शून्य सड़क दुर्घटना मृत्यु दर प्राप्त करना है।\n➤ भारतीय संविधान की सातवीं अनुसूची के तहत सड़क सुरक्षा एक समवर्ती विषय है।\n• आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
+      "lang_hi": "सड़क सुरक्षा के लिए जीवा-सुयात्रा मिशन",
+      "additional_facts": [
+        "The Kerala government launched the Jeeva-Suyathra Mission on 19 Dec 2026 with a long-term vision for road safety.",
+        "The mission sets a specific target of achieving zero road fatalities across the state by the year 2047.",
+        "Road safety is classified as a concurrent subject under the Seventh Schedule of the Indian Constitution."
+      ],
+      "additional_facts_hi": [
+        "केरल सरकार ने सड़क सुरक्षा के दीर्घकालिक दृष्टिकोण के साथ 19 Dec 2026 को जीवा-सुयात्रा मिशन की शुरुआत की।",
+        "इस मिशन का लक्ष्य वर्ष 2047 तक पूरे राज्य में शून्य सड़क दुर्घटना मृत्यु दर प्राप्त करना है।",
+        "भारतीय संविधान की सातवीं अनुसूची के तहत सड़क सुरक्षा एक समवर्ती विषय है।"
+      ],
+      "official_source_url": "https://www.mohfw.gov.in/",
+      "official_source_domain": "mohfw.gov.in",
+      "official_source_urls": [
+        "https://www.mohfw.gov.in/",
+        "https://www.icmr.gov.in/",
+        "https://www.education.gov.in/"
+      ],
+      "official_source_domains": [
+        "mohfw.gov.in",
+        "icmr.gov.in",
+        "education.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        },
+        {
+          "domain": "icmr.gov.in",
+          "label": "www.icmr.gov.in",
+          "url": "https://www.icmr.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "19 Dec 2026",
@@ -2348,8 +2685,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.mohfw.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -2466,8 +2805,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -2701,7 +3042,7 @@
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "LiveMint"
+        "The Hindu"
       ],
       "source_verification_count": 1,
       "cross_verified": false
@@ -2820,8 +3161,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://highcourtchd.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://highcourtchd.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -3169,8 +3512,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -4176,10 +4521,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4236,8 +4579,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -4302,6 +4647,57 @@
     }
   ],
   "long_form_items": [
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Administrative & Governance / Judiciary",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Judicial Directive for FIR on Voter Roll Inclusion and Administrative Reorganisation of Bureaucracy",
+      "title_hi": "मतदाता सूची में नाम शामिल करने पर एफआईआर का न्यायिक निर्देश और नौकरशाही का प्रशासनिक पुनर्गठन",
+      "details": "• Key Event Date & Timeline: 19 December 2026 marked a major convergence of judicial orders, administrative appointments, and political controversies involving senior national leadership and state machineries across India.\n• Key Provisions, Figures & Legal Linkages: A Delhi court directed the Station House Officer (SHO) of Tughlak Road police station to register an First Information Report (FIR) and investigate allegations concerning the inclusion of Sonia Gandhi in electoral rolls prior to acquiring Indian citizenship. Simultaneously, Tamil Nadu announced the appointment of M.A. Siddique as the next Chief Secretary, who will concurrently hold portfolios as Additional Chief Secretary (Finance), Vigilance Commissioner, and Commissioner for Administrative Reforms until February 28, 2027. \n• Security & Counter-Terrorism Operations: In Jammu and Kashmir's Pulwama district, security forces arrested four Jaish-e-Mohammed (JeM) associates—comprising three men and one woman—under the Unlawful Activities (Prevention) Act (UAPA), recovering two AK rifles, four AK magazines, 119 rounds of ammunition, two pistols, three pistol magazines, 29 rounds of 9mm ammunition, and four China-made hand grenades.\n• Additional Points: Policy dialogues on district administration underscored the urgent necessity of rebalancing powers and responsibilities of District Collectors, advocating for greater financial and administrative autonomy and inter-departmental synergy. In Chennai, the Madras High Court addressed critical urban infrastructure deficits by directing the allocation of 79 grounds and 1,800 sq. ft. of land as a burial ground for Muslims facing severe space constraints.\n• Exam Perspective ('परीक्षा दृष्टिकोण'): UPSC and State Civil Services aspirants must study the statutory powers of the Chief Secretary in state administration, the legal nuances of the UAPA, 1967, the framework governing citizenship and voter registration under the Representation of the People Act, 1950, and the constitutional role of District Collectors.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.isro.gov.in/",
+      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: 19 दिसंबर 2026 को भारत भर में न्यायिक आदेशों, प्रशासनिक नियुक्तियों और राष्ट्रीय नेतृत्व से जुड़े राजनीतिक घटनाक्रमों का एक महत्वपूर्ण संयोजन देखा गया।\n• प्रमुख प्रावधान, आँकड़े एवं कानूनी आयाम: दिल्ली की एक अदालत ने तुगलक रोड पुलिस स्टेशन के एसएचओ को भारतीय नागरिकता प्राप्त करने से पहले सोनिया गांधी के मतदाता सूची में नाम शामिल करने के आरोपों की जांच करने और प्राथमिकी (FIR) दर्ज करने का निर्देश दिया। इसके साथ ही, तमिलनाडु सरकार ने एम.ए. सिद्दीकी को राज्य का अगला मुख्य सचिव नियुक्त किया, जो 28 फरवरी 2027 तक अतिरिक्त मुख्य सचिव (वित्त), सतर्कता आयुक्त और प्रशासनिक सुधार आयुक्त के रूप में अपनी वर्तमान जिम्मेदारियां भी संभालते रहेंगे।\n• सुरक्षा एवं आतंकवाद-रोधी अभियान: जम्मू-कश्मीर के पुलवामा जिले में सुरक्षा बलों ने गैरकानूनी गतिविधियां (रोकथाम) अधिनियम (UAPA) के तहत चार जैश-ए-मोहम्मद (JeM) सहयोगियों (तीन पुरुषों और एक महिला) को गिरफ्तार किया, जिनके पास से दो AK राइफलें, चार मैगजीन, 119 राउंड गोला-बारूद, दो पिस्तौल, तीन पिस्तौल मैगजीन, 29 राउंड 9mm कारतूस और चार चीन निर्मित ग्रेनेड बरामद किए गए।\n• अतिरिक्त बिंदु: जिला प्रशासन पर आयोजित नीतिगत सम्मेलनों में जिला कलेक्टरों की शक्तियों और उत्तरदायित्वों को पुनर्वितरित करने, वित्तीय व प्रशासनिक स्वायत्तता बढ़ाने तथा अंतर-विभागीय समन्वय पर जोर दिया गया। इसके अलावा, मद्रास उच्च न्यायालय ने चेन्नई में मुसलमानों के लिए दफन भूमि की गंभीर कमी को दूर करते हुए 79 ग्राउंड और 1,800 वर्ग फीट भूमि को कब्रिस्तान के रूप में उपयोग करने का आदेश दिया।\n• परीक्षा दृष्टिकोण ('परीक्षा दृष्टिकोण'): यूपीएससी और राज्य सिविल सेवा अभ्यर्थियों को राज्य प्रशासन में मुख्य सचिव की वैधानिक शक्तियों, यूएपीए (UAPA), 1967 के कानूनी प्रावधानों, जनप्रतिनिधित्व अधिनियम, 1950 के तहत नागरिकता और मतदाता पंजीकरण नियमों तथा जिला कलेक्टर की संवैधानिक भूमिका का अध्ययन करना चाहिए।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.isro.gov.in/",
+      "lang_hi": "मतदाता सूची में नाम शामिल करने पर एफआईआर का न्यायिक निर्देश और नौकरशाही का प्रशासनिक पुनर्गठन",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.india.gov.in/",
+        "https://www.isro.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "india.gov.in",
+        "isro.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
+        },
+        {
+          "domain": "isro.gov.in",
+          "label": "www.isro.gov.in",
+          "url": "https://www.isro.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.isro.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.isro.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false
+    },
     {
       "date": "19 Dec 2026",
       "region": "India",
@@ -4397,10 +4793,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false
     },
@@ -4550,8 +4944,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.dst.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.dst.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false
     },
@@ -4599,10 +4995,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false
     },
@@ -4910,8 +5304,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.isro.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.isro.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false
     },
@@ -5061,8 +5457,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/, https://www.indiabudget.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false
     },
@@ -5160,11 +5558,10 @@
       "official_source_label": "Official Website: https://www.dst.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.dst.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "verified_sources": [
-        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false
     },
     {
@@ -5313,10 +5710,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false
     },
@@ -5373,6 +5768,66 @@
     }
   ],
   "pib_items": [
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "International Relations",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Prime Minister Narendra Modi Congratulates Roosevelt Skerrit on Re-election as Prime Minister of Dominica",
+      "title_hi": "प्रधानमंत्री नरेंद्र मोदी ने डोमिनिका के प्रधानमंत्री के रूप में रूजवेल्ट स्केरिट के पुनः निर्वाचन पर बधाई दी",
+      "details": "• Event Date & Context: 19 Dec 2026 — • Key Event: Prime Minister of India Narendra Modi extended formal congratulations to Roosevelt Skerrit following his successful re-election as the Prime Minister of the Commonwealth of Dominica.\n• Major Highlights: The communication emphasized the strengthening of bilateral ties, development partnership, and the shared commitment to democratic values between India and the Commonwealth of Dominica.\n• Significance: This diplomatic gesture reaffirms India’s 'Global South' outreach and its focus on fostering robust diplomatic and economic cooperation with Caribbean nations.\n• Exam Point: The Commonwealth of Dominica is an island nation in the Lesser Antilles region of the Caribbean Sea and a key member of the Caribbean Community (CARICOM).\n• Additional Facts:\n➤ Roosevelt Skerrit assumed office as the Prime Minister of the Commonwealth of Dominica.\n➤ Dominica is a member of the Caribbean Community (CARICOM).\n➤ The diplomatic communication highlights India's foreign policy focus on Global South outreach.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — • मुख्य बिंदु: भारत के प्रधानमंत्री नरेंद्र मोदी ने डोमिनिका राष्ट्रमंडल के प्रधानमंत्री के रूप में रूजवेल्ट स्केरिट के सफल पुनः निर्वाचन पर उन्हें औपचारिक बधाई दी।\n• प्रमुख तथ्य: इस संवाद में भारत और डोमिनिका राष्ट्रमंडल के बीच द्विपक्षीय संबंधों को मजबूत करने, विकास साझेदारी और लोकतांत्रिक मूल्यों के प्रति साझा प्रतिबद्धता पर जोर दिया गया।\n• महत्व: यह राजनयिक कदम भारत की 'ग्लोबल साउथ' पहुंच और कैरेबियाई देशों के साथ मजबूत राजनयिक व आर्थिक सहयोग को बढ़ावा देने पर केंद्रित है।\n• परीक्षा बिंदु: डोमिनिका राष्ट्रमंडल कैरिबियन सागर के लेसर एंटीलिज क्षेत्र में स्थित एक द्वीप राष्ट्र है और कैरेबियाई समुदाय (CARICOM) का एक प्रमुख सदस्य है।\n• अतिरिक्त तथ्य:\n➤ रूजवेल्ट स्केरिट ने डोमिनिका राष्ट्रमंडल के प्रधानमंत्री के रूप में पदभार संभाला है।\n➤ डोमिनिका कैरेबियाई समुदाय (CARICOM) का एक सदस्य है।\n➤ यह राजनयिक संवाद कैरेबियाई देशों के प्रति भारत की ग्लोबल साउथ पहुंच पर केंद्रित है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "lang_hi": "प्रधानमंत्री ने रूजवेल्ट स्केरिट को पुनः निर्वाचन पर बधाई दी",
+      "additional_facts": [
+        "Roosevelt Skerrit assumed office as the Prime Minister of the Commonwealth of Dominica.",
+        "Dominica is a member of the Caribbean Community (CARICOM).",
+        "The diplomatic communication highlights India's foreign policy focus on Global South outreach."
+      ],
+      "additional_facts_hi": [
+        "रूजवेल्ट स्केरिट ने डोमिनिका राष्ट्रमंडल के प्रधानमंत्री के रूप में पदभार संभाला है।",
+        "डोमिनिका कैरेबियाई समुदाय (CARICOM) का एक सदस्य है।",
+        "यह राजनयिक संवाद कैरेबियाई देशों के प्रति भारत की ग्लोबल साउथ पहुंच पर केंद्रित है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "yas.gov.in",
+        "kheloindia.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
     {
       "date": "19 Dec 2026",
       "region": "India",
@@ -5760,8 +6215,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5872,8 +6329,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5928,10 +6387,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6048,10 +6505,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.indiabudget.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6228,10 +6683,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     }
   ]
