@@ -2,6 +2,7 @@ import json
 import os
 import re
 import time
+import socket
 import urllib.parse
 from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
@@ -88,7 +89,6 @@ OFFICIAL_DOMAINS = (
     "caqm.nic.in",
     "education.gov.in",
     "yas.gov.in",
-    "dbtindia.gov.in",
     "rural.nic.in",
     "labour.gov.in",
     "commerce.gov.in",
@@ -100,7 +100,6 @@ OFFICIAL_DOMAINS = (
     "mea.gov.in",
     "highcourtchd.gov.in",
     "delhihighcourt.nic.in",
-    "main.sci.gov.in",
     "greentribunal.gov.in",
     "upsc.gov.in",
     "upsconline.nic.in",
@@ -190,6 +189,41 @@ MAX_WORDS_PER_HI_BULLET = 45
 MAX_TOTAL_EN_WORDS = 165
 MAX_TOTAL_HI_WORDS = 185
 MAX_ADDITIONAL_FACTS = 3
+
+DEAD_OFFICIAL_HOSTS = (
+    "dbtindia.gov.in",
+    "main.sci.gov.in",
+)
+
+PLACEHOLDER_MARKERS = (
+    "no eligible event",
+    "no new event",
+    "no press release",
+    "requested time window",
+    "no events found",
+    "कोई योग्य घटना नहीं",
+    "निर्धारित समय सीमा के लिए",
+    "कोई नई घटना नहीं",
+)
+
+
+def is_placeholder_record(record: dict) -> bool:
+    blob = " ".join(
+        str(record.get(k, ""))
+        for k in ("title", "title_hi", "question", "question_hi", "answer", "answer_hi", "details", "details_hi")
+    ).lower()
+    return any(m in blob for m in PLACEHOLDER_MARKERS)
+
+
+def has_dns_record(host: str) -> bool:
+    clean_host = (host or "").strip().lower().split(":")[0]
+    if not clean_host or clean_host in DEAD_OFFICIAL_HOSTS:
+        return False
+    try:
+        socket.getaddrinfo(clean_host, 443, type=socket.SOCK_STREAM)
+        return True
+    except OSError:
+        return False
 
 _URL_VERIFY_CACHE: dict[str, str] = {}
 
@@ -403,7 +437,7 @@ def is_official_url(url: str) -> bool:
     try:
         parsed = urllib.parse.urlparse(u)
         host = (parsed.netloc or "").lower().split(":")[0]
-        if not host or any(b in host for b in BLOCKED_REDIRECT_HOSTS):
+        if not host or any(b in host for b in BLOCKED_REDIRECT_HOSTS) or host in DEAD_OFFICIAL_HOSTS:
             return False
         return any(host == d.lstrip(".") or host.endswith(d) for d in OFFICIAL_DOMAINS)
     except Exception:
@@ -423,6 +457,9 @@ def resolve_working_official_url(
 ) -> str:
     norm = normalize_url(url)
     if not is_official_url(norm):
+        return ""
+    host = (urllib.parse.urlparse(norm).netloc or "").lower().split(":")[0]
+    if not has_dns_record(host):
         return ""
     cache_key = f"{norm}|waf={int(allow_403_waf)}"
     if cache_key in _URL_VERIFY_CACHE:
@@ -485,13 +522,11 @@ def fallback_official_portals(item: dict, max_links: int = 3) -> list[str]:
     if "pib" in text or item.get("is_pib"):
         add("https://pib.gov.in/")
     if "agristack" in text or "kisan pehchan" in text or "bharat vistaar" in text:
-        add("https://agristack.gov.in/")
         add("https://agriwelfare.gov.in/")
     if any(k in text for k in ["khelo india", "youth affairs", "sports", "olympic", "paralympic", "wrestling", "commonwealth", "world cup", "grand slam", "cricket", "hockey", "shooting", "boxing", "ipl"]):
         add("https://yas.gov.in/")
         add("https://kheloindia.gov.in/")
     if any(k in text for k in ["biopharma", "biotechnology", "dbt", "semicon", "semiconductor", "ai ", "artificial intelligence", "quantum", "supercomputer"]):
-        add("https://dbtindia.gov.in/")
         add("https://www.meity.gov.in/")
         add("https://dst.gov.in/")
     if any(k in text for k in ["isro", "gaganyaan", "satellite", "space", "chandrayaan", "navic", "pslv", "lvm"]):
@@ -505,7 +540,7 @@ def fallback_official_portals(item: dict, max_links: int = 3) -> list[str]:
         if "ngt" in text or "green tribunal" in text:
             add("https://greentribunal.gov.in/")
         if "supreme court" in text:
-            add("https://main.sci.gov.in/")
+            add("https://www.sci.gov.in/")
         if "haryana" in text or "punjab" in text or "chandigarh" in text:
             add("https://highcourtchd.gov.in/")
     if any(k in text for k in ["vidhan sabha", "legislative assembly", "chief secretary", "principal secretary", "reshuffle", "anurag rastogi", "rakesh gupta", "narayanan"]):
@@ -677,9 +712,10 @@ def resolve_official_urls_for_item(
             break
         dom = get_domain_label(fb)
         if dom not in seen_domains:
-            working_fb = resolve_working_official_url(fb, allow_403_waf=True) or fb
-            seen_domains.add(dom)
-            chosen_urls.append(working_fb)
+            working_fb = resolve_working_official_url(fb, allow_403_waf=True)
+            if working_fb:
+                seen_domains.add(dom)
+                chosen_urls.append(working_fb)
 
     return chosen_urls[:max_links], direct_verified
 
@@ -1303,7 +1339,7 @@ RECORDS:
 
 
 def ensure_event_date_key_point(record: dict, fallback_date: str) -> dict:
-    """Ensure Detailed, Long Form, and PIB tiles explicitly include an Event Date key point in EN & HI."""
+    """Ensure Detailed and Long Form tiles explicitly include an Event Date key point without double labels."""
     updated = dict(record)
     ev_date = str(updated.get("date") or fallback_date).strip() or fallback_date
 
@@ -1313,18 +1349,20 @@ def ensure_event_date_key_point(record: dict, fallback_date: str) -> dict:
     if det_en and "event date" not in det_en.lower() and ev_date.lower() not in det_en.lower():
         if det_en.startswith("•"):
             parts = det_en.splitlines()
-            parts[0] = f"• Event Date & Context: {ev_date} — " + parts[0].lstrip("• ").strip()
+            first = re.sub(r"^•\s*(?:Key Event / Context|Event Date & Context)\s*:?\s*", "", parts[0], flags=re.IGNORECASE).strip()
+            parts[0] = f"• Event Date & Context: {ev_date} — {first}"
             det_en = "\n".join(parts)
         else:
-            det_en = f"• Event Date: {ev_date}\n{det_en}"
+            det_en = f"• Event Date & Context: {ev_date} — {det_en}"
 
     if det_hi and "घटना तिथि" not in det_hi and "तिथि" not in det_hi and ev_date.lower() not in det_hi.lower():
         if det_hi.startswith("•"):
             parts = det_hi.splitlines()
-            parts[0] = f"• घटना तिथि व संदर्भ: {ev_date} — " + parts[0].lstrip("• ").strip()
+            first = re.sub(r"^•\s*(?:मुख्य बिंदु / संदर्भ|घटना तिथि व संदर्भ)\s*:?\s*", "", parts[0], flags=re.IGNORECASE).strip()
+            parts[0] = f"• घटना तिथि व संदर्भ: {ev_date} — {first}"
             det_hi = "\n".join(parts)
         else:
-            det_hi = f"• घटना तिथि: {ev_date}\n{det_hi}"
+            det_hi = f"• घटना तिथि व संदर्भ: {ev_date} — {det_hi}"
 
     updated["details"] = det_en
     updated["details_hi"] = det_hi
@@ -1381,7 +1419,9 @@ def build_short_notes_disclaimer(short_notes: list[dict]) -> tuple[list[dict], l
         "यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, नीतियों, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट "
         "के माध्यम से पुष्टि करें। सुविधा के लिए हम कुछ लिंक देते हैं, और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं जानकारी सत्यापित कर सकते हैं।"
     )
-    return unique_links, unique_urls, disclaimer_en, disclaimer_hi
+    filtered_links = [lk for lk in unique_links if lk.get("domain") not in DEAD_OFFICIAL_HOSTS]
+    filtered_urls = [u for u in unique_urls if get_domain_label(u) not in DEAD_OFFICIAL_HOSTS]
+    return filtered_links, filtered_urls, disclaimer_en, disclaimer_hi
 
 
 def build_short_notes_prompt(
@@ -1501,7 +1541,7 @@ STRICT SELECTIVITY & UNLIMITED LENGTH RULE:
    - "title_hi": हिंदी में स्पष्ट व विस्तृत शीर्षक बिना तिथि के
    - "details": Exhaustive multi-section Long Form notes in English (NO upper word limit).
    - "details_hi": हिंदी में अत्यंत विस्तृत बहु-बिंदु लॉन्ग-फॉर्म नोट्स (कोई अधिकतम शब्द सीमा नहीं)।
-   - "official_source_urls": Array of up to 4 relevant official government/ministry/institution URLs.
+   - "official_source_urls": Array of up to 3 relevant official government/ministry/institution URLs.
 
 HARYANA HEADLINES:
 {h_text or "- None"}
@@ -1534,7 +1574,7 @@ Role: Official PIB Exam Notes Compiler for UPSC, SSC, Railways, and State PCS/HS
 Active Section Window: {win_start} to {win_end}.
 {incremental_note}
 
-Generate concise PIB tiles in the exact same 4-bullet structure as Standard Detailed Notes (~110–145 words total across all 4 bullets) with "PIB" badge. Include exact ministries, departments, designations, figures, and statutory details.
+Generate concise PIB tiles in the exact same 4-bullet structure as Standard Detailed Notes (~110–145 words total across all 4 bullets) without using "PIB" as a visible badge or category label. Include exact ministries, departments, designations, figures, and statutory details.
 PIB HEADLINES:
 {p_text or "- None"}
 
@@ -1543,11 +1583,11 @@ Output ONLY a valid JSON array:
   {{
     "date": "DD MMM YYYY",
     "region": "India",
-    "source_badge": "PIB",
+    "source_badge": "CA",
     "is_pib": true,
     "category": "Governance & Rural Development",
-    "title": "Clean PIB Topic Heading Without Date",
-    "title_hi": "बिना तिथि का स्पष्ट PIB शीर्षक",
+    "title": "Clean Topic Heading Without Date",
+    "title_hi": "बिना तिथि का स्पष्ट हिंदी शीर्षक",
     "details": "• Key Event / Context: ...\\n• Major Highlights & Figures: ...\\n• Significance / Impact: ...\\n• Exam Point: ...",
     "details_hi": "• मुख्य बिंदु / संदर्भ: ...\\n• प्रमुख तथ्य व आँकड़े: ...\\n• महत्व व प्रभाव: ...\\n• परीक्षा बिंदु: ...",
     "official_source_url": "https://pib.gov.in/"
@@ -1611,20 +1651,20 @@ def main():
 
     retained_short_notes = [
         dict(sn) for sn in prev_ca_data.get("short_notes", [])
-        if isinstance(sn, dict) and sn.get("question") and is_within_window(sn.get("date", ""), start_1w_date, today_date)
+        if isinstance(sn, dict) and sn.get("question") and not is_placeholder_record(sn) and is_within_window(sn.get("date", ""), start_1w_date, today_date)
     ]
     retained_standard_items = [
         dict(it) for it in prev_ca_data.get("items", [])
-        if isinstance(it, dict) and is_within_window(it.get("date", ""), start_1w_date, today_date)
+        if isinstance(it, dict) and not is_placeholder_record(it) and is_within_window(it.get("date", ""), start_1w_date, today_date)
     ]
     retained_long_form_items = [
         dict(lf) for lf in prev_ca_data.get("long_form_items", [])
-        if isinstance(lf, dict) and is_within_window(lf.get("date", ""), start_1m_date, today_date)
+        if isinstance(lf, dict) and not is_placeholder_record(lf) and is_within_window(lf.get("date", ""), start_1m_date, today_date)
     ]
     prev_pib_list = prev_pib_data.get("items", []) or prev_ca_data.get("pib_items", [])
     retained_pib_items = [
         dict(pb) for pb in prev_pib_list
-        if isinstance(pb, dict) and is_within_window(pb.get("date", ""), start_1w_date, today_date)
+        if isinstance(pb, dict) and not is_placeholder_record(pb) and is_within_window(pb.get("date", ""), start_1w_date, today_date)
     ]
 
     haryana_queries = [
@@ -1739,7 +1779,8 @@ def main():
             cands = [raw_url] if raw_url else []
             cands.extend(match_candidate_official_urls(row["title"], discovered_official_urls))
             verified_row = attach_official_source_fields(row, candidate_urls=cands, search_if_missing=True, max_links=3)
-            new_standard_final.append(cross_verify_item_across_sources(verified_row, verification_index))
+            if not is_placeholder_record(verified_row):
+                new_standard_final.append(cross_verify_item_across_sources(verified_row, verification_index))
 
     merged_ca_items = merge_same_topic_tiles(
         retained_standard_items, new_standard_final, today_str, call_gemini_json, max_links=3, is_long_form=False
@@ -1796,7 +1837,8 @@ def main():
                 "_internal_official_urls": resolved_sn_urls,
                 "_is_new_or_updated": True,
             }, verification_index)
-            new_short_notes.append(sn_record)
+            if not is_placeholder_record(sn_record):
+                new_short_notes.append(sn_record)
 
     merged_short_notes = merge_same_topic_short_notes(retained_short_notes, new_short_notes, today_str)
     all_short_notes = backfill_short_notes_additional_facts(
@@ -1869,15 +1911,16 @@ def main():
                 "_is_new_or_updated": True,
             }
             verified_lf = attach_official_source_fields(lf_record, candidate_urls=cands, search_if_missing=True, max_links=4)
-            new_long_form_final.append(cross_verify_item_across_sources(verified_lf, verification_index))
+            if not is_placeholder_record(verified_lf):
+                new_long_form_final.append(cross_verify_item_across_sources(verified_lf, verification_index))
 
     merged_lf_items = merge_same_topic_tiles(
-        retained_long_form_items, new_long_form_final, today_str, call_gemini_json, max_links=4, is_long_form=True
+        retained_long_form_items, new_long_form_final, today_str, call_gemini_json, max_links=3, is_long_form=True
     )
     final_long_form_items = [cross_verify_item_across_sources(t, verification_index) for t in merged_lf_items]
     final_long_form_items = enforce_universal_specificity(final_long_form_items, call_gemini_json, is_qa=False)
     final_long_form_items = sort_latest_first(
-        self_dedupe_existing_tiles(final_long_form_items, today_str, call_gemini_json, max_links=4, is_long_form=True),
+        self_dedupe_existing_tiles(final_long_form_items, today_str, call_gemini_json, max_links=3, is_long_form=True),
         today_date,
     )
 
@@ -1903,7 +1946,7 @@ def main():
                 "date": p_date_str,
                 "region": "Haryana" if str(p_item.get("region", "")).strip().lower() == "haryana" else "India",
                 "category": str(p_item.get("category", "General Studies")).strip(),
-                "source_badge": "PIB",
+                "source_badge": "CA",
                 "is_pib": True,
                 "title": p_title,
                 "title_hi": str(p_item.get("title_hi", "")).strip(),
@@ -1919,7 +1962,8 @@ def main():
             p_cands = [raw_url, "https://pib.gov.in/"] if raw_url else ["https://pib.gov.in/"]
             p_cands.extend(match_candidate_official_urls(p_row["title"], discovered_official_urls))
             verified_pib = attach_official_source_fields(p_row, candidate_urls=p_cands, search_if_missing=True, max_links=3)
-            new_pib_final.append(cross_verify_item_across_sources(verified_pib, verification_index))
+            if not is_placeholder_record(verified_pib):
+                new_pib_final.append(cross_verify_item_across_sources(verified_pib, verification_index))
 
     merged_pib_items = merge_same_topic_tiles(
         retained_pib_items, new_pib_final, today_str, call_gemini_json, max_links=3, is_long_form=False
@@ -1947,7 +1991,7 @@ def main():
     ca_output = {
         "last_successful_run_ist": now_iso_ist,
         "last_updated_ist": now_display_ist,
-        "incremental_lookback_hours": lookback_hours if not is_initial_bootstrap else 168,
+        "incremental_lookback_hours": lookback_hours if (not is_initial_bootstrap and lookback_hours) else 168,
         "window": short_notes_window_label,
         "short_notes_window": short_notes_window_label,
         "long_form_window": long_form_window_label,
