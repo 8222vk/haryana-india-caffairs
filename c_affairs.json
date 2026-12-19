@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-19T00:00:46.974390+05:30",
-  "last_updated_ist": "19 Dec 2026, 12:00 AM IST",
+  "last_successful_run_ist": "2026-12-19T06:00:44.718303+05:30",
+  "last_updated_ist": "19 Dec 2026, 06:00 AM IST",
   "incremental_lookback_hours": 6,
   "window": "12 Dec 2026 to 19 Dec 2026",
   "short_notes_window": "12 Dec 2026 to 19 Dec 2026",
@@ -11,11 +11,21 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (12 Dec 2026 to 19 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 35,
-  "total_count": 32,
-  "long_form_count": 12,
-  "pib_count": 13,
+  "short_notes_count": 39,
+  "total_count": 34,
+  "long_form_count": 14,
+  "pib_count": 14,
   "short_notes_official_links": [
+    {
+      "domain": "main.sci.gov.in",
+      "label": "www.main.sci.gov.in",
+      "url": "https://main.sci.gov.in/"
+    },
+    {
+      "domain": "pib.gov.in",
+      "label": "www.pib.gov.in",
+      "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+    },
     {
       "domain": "haryana.gov.in",
       "label": "www.haryana.gov.in",
@@ -27,6 +37,11 @@
       "url": "https://prharyana.gov.in/"
     },
     {
+      "domain": "education.gov.in",
+      "label": "www.education.gov.in",
+      "url": "https://www.education.gov.in/"
+    },
+    {
       "domain": "dbtindia.gov.in",
       "label": "www.dbtindia.gov.in",
       "url": "https://dbtindia.gov.in/"
@@ -35,11 +50,6 @@
       "domain": "meity.gov.in",
       "label": "www.meity.gov.in",
       "url": "https://www.meity.gov.in/"
-    },
-    {
-      "domain": "pib.gov.in",
-      "label": "www.pib.gov.in",
-      "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
     },
     {
       "domain": "india.gov.in",
@@ -72,16 +82,6 @@
       "url": "https://www.rbi.org.in/"
     },
     {
-      "domain": "education.gov.in",
-      "label": "www.education.gov.in",
-      "url": "https://www.education.gov.in/"
-    },
-    {
-      "domain": "main.sci.gov.in",
-      "label": "www.main.sci.gov.in",
-      "url": "https://main.sci.gov.in/"
-    },
-    {
       "domain": "moef.gov.in",
       "label": "www.moef.gov.in",
       "url": "https://moef.gov.in/"
@@ -98,19 +98,19 @@
     }
   ],
   "short_notes_official_urls": [
+    "https://main.sci.gov.in/",
+    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
     "https://www.haryana.gov.in",
     "https://prharyana.gov.in/",
+    "https://www.education.gov.in/",
     "https://dbtindia.gov.in/",
     "https://www.meity.gov.in/",
-    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
     "https://www.india.gov.in/",
     "http://yas.gov.in/",
     "https://www.kheloindia.gov.in/",
     "https://www.mod.gov.in/",
     "https://www.drdo.gov.in/",
     "https://www.rbi.org.in/",
-    "https://www.education.gov.in/",
-    "https://main.sci.gov.in/",
     "https://moef.gov.in/",
     "https://www.commerce.gov.in/",
     "https://www.mospi.gov.in/"
@@ -118,6 +118,119 @@
   "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body, ministry, or official authority. It is made only for educational purposes. Always verify government schemes, policies, dates, and information through official government websites. We provide some links so you can verify information, and you can also verify information from other official government websites on your own.",
   "short_notes_disclaimer_hi": "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था, मंत्रालय या आधिकारिक प्राधिकरण का प्रतिनिधित्व नहीं करता है। यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, नीतियों, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट के माध्यम से पुष्टि करें। सुविधा के लिए हम कुछ लिंक देते हैं, और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं जानकारी सत्यापित कर सकते हैं।",
   "short_notes": [
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Governance & Judiciary",
+      "question": "Who has been recommended by the Supreme Court Collegium, headed by Chief Justice Surya Kant, for appointment as a Supreme Court judge?",
+      "question_hi": "मुख्य न्यायाधीश सूर्यकांत की अध्यक्षता वाले सुप्रीम कोर्ट कॉलेजियम ने किसे सर्वोच्च न्यायालय के न्यायाधीश के रूप में नियुक्त करने की सिफारिश की है?",
+      "answer": "Senior Advocate and Additional Solicitor General (ASG) K.M. Nataraj",
+      "answer_hi": "वरिष्ठ अधिवक्ता और अतिरिक्त सॉलिसिटर जनरल (ASG) के.एम. नटराज",
+      "text": "Who has been recommended by the Supreme Court Collegium, headed by Chief Justice Surya Kant, for appointment as a Supreme Court judge?",
+      "text_hi": "मुख्य न्यायाधीश सूर्यकांत की अध्यक्षता वाले सुप्रीम कोर्ट कॉलेजियम ने किसे सर्वोच्च न्यायालय के न्यायाधीश के रूप में नियुक्त करने की सिफारिश की है?",
+      "additional_facts": [
+        "The recommendation was finalized by the collegium bench led by Chief Justice Surya Kant.",
+        "K.M. Nataraj has previously served extensively representing central government legal interests as ASG."
+      ],
+      "additional_facts_hi": [
+        "यह सिफारिश मुख्य न्यायाधीश सूर्यकांत की अगुवाई वाली कॉलेजियम पीठ द्वारा अंतिम रूप दी गई।",
+        "के.एम. नटराज ने पहले एएसजी के रूप में केंद्र सरकार के कानूनी हितों का बड़े पैमाने पर प्रतिनिधित्व किया है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "Haryana",
+      "category": "Infrastructure & Energy",
+      "question": "Which Union Minister inaugurated the advanced POWERGRID Data Centre at Manesar in Haryana?",
+      "question_hi": "किस केंद्रीय मंत्री ने हरियाणा के मानेसर में अत्याधुनिक पावरग्रिड डेटा सेंटर का उद्घाटन किया?",
+      "answer": "Union Minister Manohar Lal",
+      "answer_hi": "केंद्रीय मंत्री मनोहर लाल",
+      "text": "Which Union Minister inaugurated the advanced POWERGRID Data Centre at Manesar in Haryana?",
+      "text_hi": "किस केंद्रीय मंत्री ने हरियाणा के मानेसर में अत्याधुनिक पावरग्रिड डेटा सेंटर का उद्घाटन किया?",
+      "additional_facts": [
+        "The newly inaugurated facility is equipped with advanced server infrastructure designed to strengthen digital power grids.",
+        "Manesar in Gurugram district is one of Haryana's primary industrial and technological hubs."
+      ],
+      "additional_facts_hi": [
+        "इस नई सुविधा में डिजिटल पावर ग्रिड को मजबूत करने के लिए उन्नत सर्वर बुनियादी ढांचा सुसज्जित किया गया है।",
+        "गुरुग्राम जिले का मानेसर हरियाणा के प्रमुख औद्योगिक और तकनीकी केंद्रों में से एक है।"
+      ],
+      "verified_sources": [],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "Haryana",
+      "category": "Governance & Security",
+      "question": "How many cybercriminals were arrested in Haryana between January and November 2026, as informed by Chief Minister Nayab Singh Saini in the assembly?",
+      "question_hi": "मुख्यमंत्री नायब सिंह सैनी द्वारा विधानसभा में दी गई जानकारी के अनुसार, जनवरी से नवंबर 2026 के बीच हरियाणा में कुल कितने साइबर अपराधियों को गिरफ्तार किया गया?",
+      "answer": "7,184 cybercriminals",
+      "answer_hi": "7,184 साइबर अपराधी",
+      "text": "How many cybercriminals were arrested in Haryana between January and November 2026, as informed by Chief Minister Nayab Singh Saini in the assembly?",
+      "text_hi": "मुख्यमंत्री नायब सिंह सैनी द्वारा विधानसभा में दी गई जानकारी के अनुसार, जनवरी से नवंबर 2026 के बीच हरियाणा में कुल कितने साइबर अपराधियों को गिरफ्तार किया गया?",
+      "additional_facts": [
+        "The data was presented during the Haryana assembly session amid strict legislative focus on curbing digital fraud.",
+        "Haryana has expanded its cyber police station network across districts to deal with rising online financial scams."
+      ],
+      "additional_facts_hi": [
+        "यह डेटा डिजिटल धोखाधड़ी पर अंकुश लगाने के लिए कड़े विधायी फोकस के बीच हरियाणा विधानसभा सत्र के दौरान प्रस्तुत किया गया था।",
+        "बढ़ते ऑनलाइन वित्तीय घोटालों से निपटने के लिए हरियाणा ने जिलों में अपने साइबर पुलिस स्टेशन नेटवर्क का विस्तार किया है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "Haryana",
+      "category": "Health & Medical",
+      "question": "How many Advanced Life Support (ALS) ambulances is the Haryana government set to add under the Public-Private Partnership (PPP) model?",
+      "question_hi": "हरियाणा सरकार पब्लिक-प्राइवेट पार्टनरशिप (PPP) मॉडल के तहत कितनी एडवांस लाइफ सपोर्ट (ALS) एम्बुलेंस शामिल करने जा रही है?",
+      "answer": "59 ALS ambulances",
+      "answer_hi": "59 ALS एम्बुलेंस",
+      "text": "How many Advanced Life Support (ALS) ambulances is the Haryana government set to add under the Public-Private Partnership (PPP) model?",
+      "text_hi": "हरियाणा सरकार पब्लिक-प्राइवेट पार्टनरशिप (PPP) मॉडल के तहत कितनी एडवांस लाइफ सपोर्ट (ALS) एम्बुलेंस शामिल करने जा रही है?",
+      "additional_facts": [
+        "The initiative aims to significantly improve emergency trauma care response times across state highways and districts.",
+        "Charkhi Dadri medical college is also scheduled to take off soon under the state's healthcare expansion plans."
+      ],
+      "additional_facts_hi": [
+        "इस पहल का उद्देश्य राज्य के राजमार्गों और जिलों में आपातकालीन आघात देखभाल प्रतिक्रिया समय में उल्लेखनीय सुधार करना है।",
+        "राज्य की स्वास्थ्य सेवा विस्तार योजनाओं के तहत चरखी दादरी मेडिकल कॉलेज भी जल्द शुरू होने वाला है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Judiciary & Legal",
+      "question": "What major directive did the Supreme Court of India issue regarding toll collection on national highways?",
+      "question_hi": "भारत के सर्वोच्च न्यायालय ने राष्ट्रीय राजमार्गों पर टोल वसूली के संबंध में क्या प्रमुख निर्देश जारी किया?",
+      "answer": "Suspension of toll collection on incomplete, damaged, or poorly maintained national highway stretches",
+      "answer_hi": "अधूरे, क्षतिग्रस्त या खराब रखरखाव वाले राष्ट्रीय राजमार्गों पर टोल वसूली को तुरंत निलंबित करना",
+      "text": "What major directive did the Supreme Court of India issue regarding toll collection on national highways?",
+      "text_hi": "भारत के सर्वोच्च न्यायालय ने राष्ट्रीय राजमार्गों पर टोल वसूली के संबंध में क्या प्रमुख निर्देश जारी किया?",
+      "additional_facts": [
+        "The apex court upheld temporary orders setting tolls at plazas like Lakhanpur and Bann to 20 percent.",
+        "The court reiterated that toll fees legally compensate users strictly for standard construction and upkeep."
+      ],
+      "additional_facts_hi": [
+        "शीर्ष अदालत ने लखनपुर और बान जैसे टोल प्लाजा पर टोल को 20 प्रतिशत तक सीमित करने के अस्थायी आदेश को बरकरार रखा।",
+        "अदालत ने दोहराया कि टोल शुल्क कानूनी रूप से केवल मानक निर्माण और रखरखाव के लिए उपयोगकर्ताओं को मुआवजा देते हैं।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
     {
       "date": "18 Dec 2026",
       "region": "Haryana",
@@ -191,19 +304,19 @@
       "date": "18 Dec 2026",
       "region": "India",
       "category": "Sports",
-      "question": "Which country did India face in the semi-finals before securing its maiden bronze medal at the World Squash Team Championships in Cairo?",
-      "question_hi": "काहिरा में विश्व स्क्वैश टीम चैंपियनशिप में अपना पहला कांस्य पदक हासिल करने से पहले भारत ने सेमीफाइनल में किस देश का सामना किया था?",
-      "answer": "India secured the bronze medal at the World Squash Team Championships in Cairo after a 1-2 semi-final loss against France.",
-      "answer_hi": "भारत ने फ्रांस के खिलाफ 1-2 से सेमीफाइनल में हारने के बाद काहिरा में विश्व स्क्वैश टीम चैंपियनशिप में कांस्य पदक हासिल किया।",
-      "text": "Which country did India face in the semi-finals before securing its maiden bronze medal at the World Squash Team Championships in Cairo?",
-      "text_hi": "काहिरा में विश्व स्क्वैश टीम चैंपियनशिप में अपना पहला कांस्य पदक हासिल करने से पहले भारत ने सेमीफाइनल में किस देश का सामना किया था?",
+      "question": "Which country did India face in the semi-finals before securing its maiden bronze medal at the 2024 World Squash Team Championships in Cairo?",
+      "question_hi": "काहिरा में 2024 विश्व स्क्वैश टीम चैंपियनशिप में अपना पहला कांस्य पदक हासिल करने से पहले भारत ने सेमीफाइनल में किस देश का सामना किया था?",
+      "answer": "India secured the historic bronze medal at the WSF World Squash Team Championships in Cairo, Egypt (2024 edition) after a 1-2 semi-final loss against France.",
+      "answer_hi": "भारत ने काहिरा, मिस्र में आयोजित 2024 WSF विश्व स्क्वैश टीम चैंपियनशिप के सेमीफाइनल में फ्रांस के खिलाफ 1-2 से हारने के बाद ऐतिहासिक कांस्य पदक हासिल किया।",
+      "text": "Which country did India face in the semi-finals before securing its maiden bronze medal at the 2024 World Squash Team Championships in Cairo?",
+      "text_hi": "काहिरा में 2024 विश्व स्क्वैश टीम चैंपियनशिप में अपना पहला कांस्य पदक हासिल करने से पहले भारत ने सेमीफाइनल में किस देश का सामना किया था?",
       "additional_facts": [
-        "Velavan Senthilkumar won his match against Baptiste Masotti during the semi-final tie at the World Squash Team Championships in Cairo.",
-        "This marks the first-ever medal for India in the history of the World Squash Team Championships."
+        "Velavan Senthilkumar won his match against Baptiste Masotti (11-9, 4-11, 11-8, 11-7) during the semi-final tie at the WSF World Squash Team Championships in Cairo.",
+        "This marks the first-ever medal for India in the history of the WSF World Squash Team Championships."
       ],
       "additional_facts_hi": [
-        "वेलवन सेंथिलकुमार ने काहिरा में विश्व स्क्वैश टीम चैंपियनशिप के सेमीफाइनल मुकाबले के दौरान बैप्टिस्ट मासोटी के खिलाफ अपना मैच जीता।",
-        "यह विश्व स्क्वैश टीम चैंपियनशिप के इतिहास में भारत के लिए पहला पदक है।"
+        "वेलवन सेंथिलकुमार ने काहिरा में WSF विश्व स्क्वैश टीम चैंपियनशिप के सेमीफाइनल मुकाबले के दौरान बैप्टिस्ट मासोटी के खिलाफ अपना मैच (11-9, 4-11, 11-8, 11-7) जीता।",
+        "यह WSF विश्व स्क्वैश टीम चैंपियनशिप के इतिहास में भारत के लिए पहला पदक है।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -733,29 +846,6 @@
     {
       "date": "18 Dec 2026",
       "region": "India",
-      "category": "Governance & Judiciary",
-      "question": "Which Supreme Court Bench headed by the Chief Justice of India directed the West Bengal government to review its policy on welfare benefits for voters deleted during the Special Information/Intensive Revision (SIR)?",
-      "question_hi": "भारत के मुख्य न्यायाधीश की अध्यक्षता वाली किस उच्चतम न्यायालय की पीठ ने पश्चिम बंगाल सरकार को विशेष सूचना/सघन संशोधन (SIR) के दौरान हटाये गए मतदाताओं के लिए कल्याणकारी लाभों की नीति की समीक्षा करने का निर्देश दिया?",
-      "answer": "Bench headed by Chief Justice of India Surya Kant",
-      "answer_hi": "भारत के मुख्य न्यायाधीश सूर्यकांत की अध्यक्षता वाली पीठ",
-      "text": "Which Supreme Court Bench headed by the Chief Justice of India directed the West Bengal government to review its policy on welfare benefits for voters deleted during the Special Information/Intensive Revision (SIR)?",
-      "text_hi": "भारत के मुख्य न्यायाधीश की अध्यक्षता वाली किस उच्चतम न्यायालय की पीठ ने पश्चिम बंगाल सरकार को विशेष सूचना/सघन संशोधन (SIR) के दौरान हटाये गए मतदाताओं के लिए कल्याणकारी लाभों की नीति की समीक्षा करने का निर्देश दिया?",
-      "additional_facts": [
-        "The Supreme Court also asked the Election Commission to expedite the expansion of appellate tribunals.",
-        "Senior advocate Menaka Guruswamy represented aspects regarding tribunal backlogs."
-      ],
-      "additional_facts_hi": [
-        "उच्चतम न्यायालय ने चुनाव आयोग से अपीलीय न्यायाधिकरणों के विस्तार में तेजी लाने के लिए भी कहा।",
-        "वरिष्ठ अधिवक्ता मेनका गुरुस्वामी ने न्यायाधिकरण बैकलॉग से संबंधित पहलुओं का प्रतिनिधित्व किया।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
-    },
-    {
-      "date": "18 Dec 2026",
-      "region": "India",
       "category": "Governance & Corruption",
       "question": "Which Telugu Desam Party (TDP) MLA alleged a ₹20 crore Self-Help Group (SHG) loan scam involving bankers and DRDA officials targeting Scheduled Tribe members in Nellore Rural villages between 2022 and 2024?",
       "question_hi": "किस तेलुगु देशम पार्टी (TDP) के विधायक ने 2022 से 2024 के बीच नेल्लोर ग्रामीण गांवों में अनुसूचित जनजाति के सदस्यों को लक्षित करने वाले बैंकर्स और DRDA अधिकारियों से जुड़े ₹20 करोड़ के स्व-सहायता समूह (SHG) ऋण घोटाले का आरोप लगाया है?",
@@ -985,23 +1075,25 @@
       "merged_updated": true
     },
     {
-      "date": "18 Dec 2026",
+      "date": "19 Dec 2026",
       "region": "India",
       "category": "Legal & Judicial",
       "source_badge": "CA",
       "is_pib": false,
-      "title": "Supreme Court Guidelines and Eligibility for Senior Advocate Designation",
-      "title_hi": "वरिष्ठ अधिवक्ता पदनाम के लिए उच्चतम न्यायालय के दिशानिर्देश और पात्रता",
-      "details": "• Event Date & Context: 18 Dec 2026 — Key Event / Context: The Supreme Court has clarified the institutional process, procedural framework, and eligibility criteria for conferring the Senior Advocate designation.\n• Major Highlights & Figures: Under the revised 2026 guidelines, an advocate must possess a mandatory minimum of ten years of active standing at the Bar to be eligible.\n• Significance / Impact: This designation recognizes professional eminence and jurisprudence contribution while ensuring transparency, meritocracy, and standardized elevation across the judiciary.\n• Exam Point: The conferment of Senior Advocate status is regulated under Sections 16 and 23 of the Advocates Act, 1961, and Supreme Court guidelines.\n• Additional Facts:\n➤ The revised 2026 guidelines require a mandatory minimum of ten years of active standing at the Bar for eligibility.\n➤ The conferment of Senior Advocate status is regulated under Sections 16 and 23 of the Advocates Act, 1961.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "details_hi": "• घटना तिथि व संदर्भ: 18 Dec 2026 — मुख्य बिंदु / संदर्भ: उच्चतम न्यायालय ने वरिष्ठ अधिवक्ता पदनाम प्रदान करने के लिए संस्थागत प्रक्रिया, प्रक्रियात्मक ढांचे और पात्रता मानदंडों को स्पष्ट किया है।\n• प्रमुख तथ्य व आँकड़े: संशोधित 2026 दिशानिर्देशों के तहत, पात्र होने के लिए एक अधिवक्ता के पास बार में न्यूनतम दस साल की सक्रिय वकालत होना अनिवार्य है।\n• महत्व व प्रभाव: यह पदनाम न्यायपालिका में पारदर्शिता, योग्यता और मानकीकृत पदोन्नति सुनिश्चित करते हुए व्यावसायिक उत्कृष्टता और न्यायशास्त्र में योगदान को मान्यता देता है।\n• परीक्षा बिंदु: वरिष्ठ अधिवक्ता का दर्जा प्रदान करना अधिवक्ता अधिनियम, 1961 की धारा 16 और 23 तथा उच्चतम न्यायालय के दिशानिर्देशों के तहत विनियमित होता है।\n• अतिरिक्त तथ्य:\n➤ संशोधित 2026 दिशानिर्देशों के तहत पात्रता के लिए बार में न्यूनतम दस साल की सक्रिय वकालत होना अनिवार्य है।\n➤ वरिष्ठ अधिवक्ता का दर्जा प्रदान करना अधिवक्ता अधिनियम, 1961 की धारा 16 और 23 के तहत विनियमित होता है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "lang_hi": "वरिष्ठ अधिवक्ता पदनाम के लिए उच्चतम न्यायालय के दिशानिर्देश और पात्रता",
+      "title": "Supreme Court Directs Review on Voter Welfare and Issues Senior Advocate Guidelines",
+      "title_hi": "उच्चतम न्यायालय ने मतदाता कल्याण की समीक्षा का निर्देश दिया और वरिष्ठ अधिवक्ता दिशानिर्देश जारी किए",
+      "details": "• Event Date & Context: 18-19 Dec 2026 — A Supreme Court Bench headed by CJI Surya Kant addressed voter list revisions, directed West Bengal to review welfare policies for voters deleted during the Special Information Revision (SIR), and recommended ASG K.M.\n• Major Highlights & Figures: Revised 2026 guidelines mandate 10 years of active Bar standing for Senior Advocate designation; the Court directed the revisit of welfare benefits for citizens affected by electoral roll deletions during SIR.\n• Significance / Impact: These measures reinforce judicial strength, manage mounting caseloads, and protect fundamental socioeconomic entitlements of citizens affected by systemic administrative deletions in electoral rolls.\n• Exam Point: Senior Advocates are regulated under Sections 16 & 23 of the Advocates Act, 1961, Supreme Court judges under Article 124, and the Election Commission operates under Article 324.\n• Additional Facts:\n➤ The Supreme Court Bench addressing both matters was headed by Chief Justice of India Surya Kant.\n➤ The West Bengal government was directed to review welfare policies for voters deleted during the Special Information Revision (SIR).\n➤ Revised 2026 guidelines require a mandatory minimum of ten years of active standing at the Bar for Senior Advocate eligibility.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 18-19 Dec 2026 — मुख्य न्यायाधीश सूर्यकांत की अध्यक्षता वाली सुप्रीम कोर्ट पीठ ने मतदाता सूची संशोधन पर सुनवाई की, पश्चिम बंगाल को विशेष सूचना संशोधन (SIR) के दौरान हटाए गए मतदाताओं के कल्याणकारी लाभों की समीक्षा का निर्देश दिया.\n• प्रमुख तथ्य व आँकड़े: संशोधित 2026 दिशानिर्देशों के तहत वरिष्ठ अधिवक्ता पदनाम के लिए 10 वर्ष की सक्रिय बार वकालत अनिवार्य है; अदालत ने SIR में विलोपन से प्रभावित नागरिकों के कल्याणकारी लाभों पर पुनर्विचार का निर्देश दिया।\n• महत्व व प्रभाव: ये उपाय न्यायिक ताकत को मजबूत करते हैं, मामलों के बोझ को प्रबंधित करते हैं और चुनावी रोल में प्रशासनिक विलोपन से प्रभावित नागरिकों के सामाजिक-आर्थिक अधिकारों की रक्षा करते हैं।\n• परीक्षा बिंदु: वरिष्ठ अधिवक्ता अधिवक्ता अधिनियम, 1961 की धारा 16 और 23 के तहत विनियमित हैं, सर्वोच्च न्यायालय के न्यायाधीश अनुच्छेद 124 के तहत और चुनाव आयोग अनुच्छेद 324 के तहत कार्य करता है।\n• अतिरिक्त तथ्य:\n➤ दोनों मामलों की सुनवाई करने वाली उच्चतम न्यायालय की पीठ की अध्यक्षता भारत के मुख्य न्यायाधीश सूर्यकांत ने की।\n➤ पश्चिम बंगाल सरकार को विशेष सूचना संशोधन (SIR) के दौरान हटाए गए मतदाताओं के लिए कल्याणकारी नीतियों की समीक्षा करने का निर्देश दिया गया।\n➤ संशोधित 2026 दिशानिर्देशों के तहत वरिष्ठ अधिवक्ता पदनाम के लिए बार में न्यूनतम दस साल की सक्रिय वकालत होना अनिवार्य है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "उच्चतम न्यायालय ने मतदाता कल्याण की समीक्षा का निर्देश दिया और वरिष्ठ अधिवक्ता दिशानिर्देश जारी किए",
       "additional_facts": [
-        "The revised 2026 guidelines require a mandatory minimum of ten years of active standing at the Bar for eligibility.",
-        "The conferment of Senior Advocate status is regulated under Sections 16 and 23 of the Advocates Act, 1961."
+        "The Supreme Court Bench addressing both matters was headed by Chief Justice of India Surya Kant.",
+        "The West Bengal government was directed to review welfare policies for voters deleted during the Special Information Revision (SIR).",
+        "Revised 2026 guidelines require a mandatory minimum of ten years of active standing at the Bar for Senior Advocate eligibility."
       ],
       "additional_facts_hi": [
-        "संशोधित 2026 दिशानिर्देशों के तहत पात्रता के लिए बार में न्यूनतम दस साल की सक्रिय वकालत होना अनिवार्य है।",
-        "वरिष्ठ अधिवक्ता का दर्जा प्रदान करना अधिवक्ता अधिनियम, 1961 की धारा 16 और 23 के तहत विनियमित होता है।"
+        "दोनों मामलों की सुनवाई करने वाली उच्चतम न्यायालय की पीठ की अध्यक्षता भारत के मुख्य न्यायाधीश सूर्यकांत ने की।",
+        "पश्चिम बंगाल सरकार को विशेष सूचना संशोधन (SIR) के दौरान हटाए गए मतदाताओं के लिए कल्याणकारी नीतियों की समीक्षा करने का निर्देश दिया गया।",
+        "संशोधित 2026 दिशानिर्देशों के तहत वरिष्ठ अधिवक्ता पदनाम के लिए बार में न्यूनतम दस साल की सक्रिय वकालत होना अनिवार्य है।"
       ],
       "official_source_url": "https://www.education.gov.in/",
       "official_source_domain": "education.gov.in",
@@ -1042,6 +1134,186 @@
       "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "Haryana",
+      "category": "Infrastructure & Energy",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Union Minister Manohar Lal Inaugurates POWERGRID Data Centre at Manesar",
+      "title_hi": "केंद्रीय मंत्री मनोहर लाल ने मानेसर में पावरग्रिड डेटा सेंटर का उद्घाटन किया",
+      "details": "• Event Date & Context: 19 Dec 2026 — Union Minister Manohar Lal officially inaugurated the advanced POWERGRID Data Centre located in Manesar, Haryana, to strengthen digital infrastructure.\n• Major Highlights & Figures: The newly inaugurated facility is equipped with state-of-the-art server infrastructure, robust cybersecurity protocols, and energy-efficient green cooling technologies designed to handle massive data processing loads for the power sector.\n• Significance / Impact: This data center will streamline digital operations, enhance grid management efficiency, and support the digital transformation initiatives of India's power transmission systems.\n• Exam Point: Manesar in Haryana is emerging as a major industrial and technological hub, hosting key installations of central public sector enterprises like POWERGRID.\n• Additional Facts:\n➤ Union Minister Manohar Lal inaugurated the advanced POWERGRID Data Centre on 19 Dec 2026.\n➤ The new data centre facility is located in Manesar, Haryana.\n➤ The facility integrates energy-efficient green cooling technologies and robust cybersecurity protocols for the power sector.\n• Official Website: https://www.greentribunal.gov.in/, https://highcourtchd.gov.in/, https://www.haryana.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — डिजिटल बुनियादी ढांचे को मजबूत करने के लिए केंद्रीय मंत्री मनोहर लाल ने हरियाणा के मानेसर में अत्याधुनिक पावरग्रिड डेटा सेंटर का आधिकारिक उद्घाटन किया।\n• प्रमुख तथ्य व आँकड़े: इस नई सुविधा में उन्नत सर्वर बुनियादी ढांचा, मजबूत साइबर सुरक्षा प्रोटोकॉल और ऊर्जा-कुशल हरित कूलिंग तकनीक शामिल है जो पावर सेक्टर के डेटा को संभालने में सक्षम है।\n• महत्व व प्रभाव: यह डेटा सेंटर डिजिटल संचालन को सुव्यवस्थित करेगा, ग्रिड प्रबंधन दक्षता में सुधार करेगा और भारत की बिजली पारेषण प्रणालियों की डिजिटल पहलों का समर्थन करेगा।\n• परीक्षा बिंदु: हरियाणा का मानेसर एक प्रमुख औद्योगिक और तकनीकी केंद्र के रूप में उभर रहा है, जो पावरग्रिड जैसे केंद्रीय सार्वजनिक क्षेत्र के उपक्रमों के प्रमुख प्रतिष्ठानों की मेजबानी करता है।\n• अतिरिक्त तथ्य:\n➤ केंद्रीय मंत्री मनोहर लाल ने 19 Dec 2026 को उन्नत पावरग्रिड डेटा सेंटर का उद्घाटन किया।\n➤ यह नई डेटा सेंटर सुविधा हरियाणा के मानेसर में स्थित है।\n➤ इस सुविधा में पावर सेक्टर के लिए ऊर्जा-कुशल हरित कूलिंग तकनीक और मजबूत साइबर सुरक्षा प्रोटोकॉल शामिल हैं।\n• आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://highcourtchd.gov.in/, https://www.haryana.gov.in",
+      "lang_hi": "केंद्रीय मंत्री मनोहर लाल ने मानेसर में पावरग्रिड डेटा सेंटर का उद्घाटन किया",
+      "additional_facts": [
+        "Union Minister Manohar Lal inaugurated the advanced POWERGRID Data Centre on 19 Dec 2026.",
+        "The new data centre facility is located in Manesar, Haryana.",
+        "The facility integrates energy-efficient green cooling technologies and robust cybersecurity protocols for the power sector."
+      ],
+      "additional_facts_hi": [
+        "केंद्रीय मंत्री मनोहर लाल ने 19 Dec 2026 को उन्नत पावरग्रिड डेटा सेंटर का उद्घाटन किया।",
+        "यह नई डेटा सेंटर सुविधा हरियाणा के मानेसर में स्थित है।",
+        "इस सुविधा में पावर सेक्टर के लिए ऊर्जा-कुशल हरित कूलिंग तकनीक और मजबूत साइबर सुरक्षा प्रोटोकॉल शामिल हैं।"
+      ],
+      "official_source_url": "https://www.greentribunal.gov.in/",
+      "official_source_domain": "greentribunal.gov.in",
+      "official_source_urls": [
+        "https://www.greentribunal.gov.in/",
+        "https://highcourtchd.gov.in/",
+        "https://www.haryana.gov.in"
+      ],
+      "official_source_domains": [
+        "greentribunal.gov.in",
+        "highcourtchd.gov.in",
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "greentribunal.gov.in",
+          "label": "www.greentribunal.gov.in",
+          "url": "https://www.greentribunal.gov.in/"
+        },
+        {
+          "domain": "highcourtchd.gov.in",
+          "label": "www.highcourtchd.gov.in",
+          "url": "https://highcourtchd.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://highcourtchd.gov.in/, https://www.haryana.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://highcourtchd.gov.in/, https://www.haryana.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "Haryana",
+      "category": "Governance & Security",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Haryana Assembly Session Highlights Rising Cybercrime Arrests",
+      "title_hi": "हरियाणा विधानसभा सत्र में साइबर अपराध की गिरफ्तारियों पर आंकड़े प्रस्तुत",
+      "details": "• Event Date & Context: 19 Dec 2026 — During the Haryana assembly session, Chief Minister Nayab Singh Saini presented critical security statistics regarding the state's crackdown on digital fraud.\n• Major Highlights & Figures: CM Saini informed the House that a total of 7,184 cybercriminals were successfully arrested across the state between January and November 2026 under intensified police operations.\n• Significance / Impact: The massive crackdown reflects the effectiveness of specialized cyber police stations and enhanced technological tracking units deployed by the Haryana Police to protect citizens.\n• Exam Point: Chief Minister of Haryana heads the state home department, overseeing law enforcement agencies and specialized units like the Cyber Crime Branch.\n• Additional Facts:\n➤ Chief Minister Nayab Singh Saini reported that 7,184 cybercriminals were arrested between January and November 2026.\n➤ The security statistics and crackdown data were presented during the Haryana assembly session on 19 Dec 2026.\n➤ The Chief Minister of Haryana heads the state home department, overseeing law enforcement agencies and specialized cyber units.\n• Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.rbi.org.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — हरियाणा विधानसभा सत्र के दौरान, मुख्यमंत्री नायब सिंह सैनी ने राज्य में डिजिटल धोखाधड़ी के खिलाफ कार्रवाई से संबंधित महत्वपूर्ण सुरक्षा आंकड़े सदन में प्रस्तुत किए।\n• प्रमुख तथ्य व आँकड़े: सीएम सैनी ने सदन को अवगत कराया कि जनवरी से नवंबर 2026 के बीच तीव्र पुलिस अभियानों के तहत राज्य भर में कुल 7,184 साइबर अपराधियों को गिरफ्तार किया गया।\n• महत्व व प्रभाव: यह बड़ी कार्रवाई हरियाणा पुलिस द्वारा नागरिकों की सुरक्षा के लिए तैनात विशेष साइबर पुलिस स्टेशनों और उन्नत तकनीकी ट्रैकिंग इकाइयों की प्रभावशीलता को दर्शाती है।\n• परीक्षा बिंदु: हरियाणा के मुख्यमंत्री राज्य गृह विभाग के प्रमुख हैं, जो कानून प्रवर्तन एजेंसियों और साइबर क्राइम ब्रांच जैसी विशेष इकाइयों की निगरानी करते हैं।\n• अतिरिक्त तथ्य:\n➤ मुख्यमंत्री नायब सिंह सैनी ने जानकारी दी कि जनवरी से नवंबर 2026 के बीच 7,184 साइबर अपराधियों को गिरफ्तार किया गया।\n➤ सुरक्षा आंकड़े और कार्रवाई का विवरण 19 Dec 2026 को हरियाणा विधानसभा सत्र के दौरान प्रस्तुत किया गया।\n➤ हरियाणा के मुख्यमंत्री राज्य गृह, स्वास्थ्य और अन्य प्रमुख विभागों के प्रमुख हैं, जो कानून प्रवर्तन एजेंसियों की निगरानी करते हैं।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.rbi.org.in/",
+      "lang_hi": "हरियाणा विधानसभा सत्र में साइबर अपराध की गिरफ्तारियों पर आंकड़े प्रस्तुत",
+      "additional_facts": [
+        "Chief Minister Nayab Singh Saini reported that 7,184 cybercriminals were arrested between January and November 2026.",
+        "The security statistics and crackdown data were presented during the Haryana assembly session on 19 Dec 2026.",
+        "The Chief Minister of Haryana heads the state home department, overseeing law enforcement agencies and specialized cyber units."
+      ],
+      "additional_facts_hi": [
+        "मुख्यमंत्री नायब सिंह सैनी ने जानकारी दी कि जनवरी से नवंबर 2026 के बीच 7,184 साइबर अपराधियों को गिरफ्तार किया गया।",
+        "सुरक्षा आंकड़े और कार्रवाई का विवरण 19 Dec 2026 को हरियाणा विधानसभा सत्र के दौरान प्रस्तुत किया गया।",
+        "हरियाणा के मुख्यमंत्री राज्य गृह, स्वास्थ्य और अन्य प्रमुख विभागों के प्रमुख हैं, जो कानून प्रवर्तन एजेंसियों की निगरानी करते हैं।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://prharyana.gov.in/",
+        "https://www.rbi.org.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "prharyana.gov.in",
+        "rbi.org.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "prharyana.gov.in",
+          "label": "www.prharyana.gov.in",
+          "url": "https://prharyana.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.rbi.org.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.rbi.org.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Judiciary & Legal",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Supreme Court Rules Out Toll Collection on Incomplete and Shoddy Highways",
+      "title_hi": "सुच्रीम कोर्ट ने अधूरे और खराब राष्ट्रीय राजमार्गों पर टोल वसूली रोकने का निर्देश दिया",
+      "details": "• Event Date & Context: 19 Dec 2026 — In a landmark ruling, the Supreme Court of India ordered the immediate suspension of toll collections on national highway stretches that remain incomplete or poorly maintained.\n• Major Highlights & Figures: The apex court upheld temporary restrictive orders capping tolls at 20 percent on affected plazas such as Lakhanpur and Bann, emphasizing that toll fees are strictly compensations for proper construction and upkeep.\n• Significance / Impact: This ruling protects commuters from paying full user fees for substandard infrastructure, holding highway authorities and concessionaires strictly accountable for project delivery timelines.\n• Exam Point: The National Highways Authority of India (NHAI) operates under the Ministry of Road Transport and Highways, Government of India.\n• Additional Facts:\n➤ The Supreme Court ordered the immediate suspension of toll collections on incomplete and poorly maintained national highways on 19 Dec 2026.\n➤ The apex court upheld temporary restrictive orders capping tolls at 20 percent on affected plazas such as Lakhanpur and Bann.\n➤ The National Highways Authority of India (NHAI) operates under the Ministry of Road Transport and Highways, Government of India.\n• Official Website: https://main.sci.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — एक ऐतिहासिक फैसले में, भारत के सर्वोच्च न्यायालय ने उन राष्ट्रीय राजमार्गों पर टोल वसूली को तुरंत निलंबित करने का आदेश दिया जो अधूरे हैं या जिनकी स्थिति खराब है।\n• प्रमुख तथ्य व आँकड़े: शीर्ष अदालत ने लखनपुर और बान जैसे प्रभावित प्लाजा पर टोल को 20 प्रतिशत तक सीमित करने वाले अंतरिम आदेशों को बरकरार रखा, यह रेखांकित करते हुए कि टोल शुल्क उचित निर्माण और रखरखाव के लिए मुआवजा है।\n• महत्व व प्रभाव: यह फैसला यात्रियों को घटिया बुनियादी ढांचे के लिए पूरा उपयोगकर्ता शुल्क चुकाने से बचाता है, और राजमार्ग प्राधिकरणों तथा रियायतग्राहियों को जवाबदेह बनाता है।\n• परीक्षा बिंदु: भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI) सड़क परिवहन और राजमार्ग मंत्रालय, भारत सरकार के अधीन कार्य करता है।\n• अतिरिक्त तथ्य:\n➤ सर्वोच्च न्यायालय ने 19 Dec 2026 को अधूरे और खराब राष्ट्रीय राजमार्गों पर टोल वसूली को तुरंत निलंबित करने का आदेश दिया।\n➤ शीर्ष अदालत ने लखनपुर और बान जैसे प्रभावित प्लाजा पर टोल को 20 प्रतिशत तक सीमित करने वाले अंतरिम आदेशों को बरकरार रखा।\n➤ भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI) सड़क परिवहन और राजमार्ग मंत्रालय, भारत सरकार के अधीन कार्य करता है।\n• आधिकारिक वेबसाइट: https://main.sci.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "सुच्रीम कोर्ट ने अधूरे और खराब राष्ट्रीय राजमार्गों पर टोल वसूली रोकने का निर्देश दिया",
+      "additional_facts": [
+        "The Supreme Court ordered the immediate suspension of toll collections on incomplete and poorly maintained national highways on 19 Dec 2026.",
+        "The apex court upheld temporary restrictive orders capping tolls at 20 percent on affected plazas such as Lakhanpur and Bann.",
+        "The National Highways Authority of India (NHAI) operates under the Ministry of Road Transport and Highways, Government of India."
+      ],
+      "additional_facts_hi": [
+        "सर्वोच्च न्यायालय ने 19 Dec 2026 को अधूरे और खराब राष्ट्रीय राजमार्गों पर टोल वसूली को तुरंत निलंबित करने का आदेश दिया।",
+        "शीर्ष अदालत ने लखनपुर और बान जैसे प्रभावित प्लाजा पर टोल को 20 प्रतिशत तक सीमित करने वाले अंतरिम आदेशों को बरकरार रखा।",
+        "भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI) सड़क परिवहन और राजमार्ग मंत्रालय, भारत सरकार के अधीन कार्य करता है।"
+      ],
+      "official_source_url": "https://main.sci.gov.in/",
+      "official_source_domain": "main.sci.gov.in",
+      "official_source_urls": [
+        "https://main.sci.gov.in/",
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "main.sci.gov.in",
+        "education.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "main.sci.gov.in",
+          "label": "www.main.sci.gov.in",
+          "url": "https://main.sci.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://main.sci.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://main.sci.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "18 Dec 2026",
@@ -1349,25 +1621,25 @@
       "is_pib": false,
       "title": "RBI MPC Minutes Reveal 5-1 Majority Vote for 50-Bps Rate Hike",
       "title_hi": "आरबीआई एमपीसी की बैठकों के मिनट्स में 50 आधार अंकों की दर वृद्धि के लिए 5-1 बहुमत से मतदान का खुलासा",
-      "details": "• Event Date & Context: 18 Dec 2026 — The Reserve Bank of India (RBI) released the Monetary Policy Committee (MPC) minutes, detailing a 5-1 majority vote favoring a 50-basis-point (bps) repo rate hike.\n• Major Highlights & Figures: Governor Sanjay Malhotra and panel members highlighted persistent inflation risks hovering near 6% across upcoming quarters, driving the decision to aggressively tighten liquidity.\n• Significance / Impact: The decisive tightening stance aims to anchor inflation expectations, maintain macroeconomic stability, and counter broadening domestic price pressures.\n• Exam Point: Under Section 45ZB of the Reserve Bank of India Act, 1934, the six-member MPC is statutorily mandated to maintain retail inflation targets within the 4% (+/- 2%) band.\n• Additional Facts:\n➤ The RBI Monetary Policy Committee (MPC) minutes detailed a 5-1 majority vote for a 50-basis-point repo rate hike.\n➤ Governor Sanjay Malhotra and panel members cited persistent inflation risks hovering near 6%.\n➤ Under Section 45ZB of the Reserve Bank of India Act, 1934, the six-member MPC maintains inflation targets within the 4% (+/- 2%) band.\n• Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 18 Dec 2026 — भारतीय रिजर्व बैंक (RBI) ने मौद्रिक नीति समिति (MPC) की बैठक के मिनट्स जारी किए, जिसमें रेपो रेट में 50 आधार अंकों (bps) की वृद्धि के पक्ष में 5-1 के बहुमत से मतदान का विवरण दिया गया है।\n• प्रमुख तथ्य व आँकड़े: गवर्नर संजय Malhotra और पैनल के सदस्यों ने आगामी तिमाहियों में 6% के आसपास बने रहने वाले लगातार मुद्रास्फीति जोखिमों पर प्रकाश डाला, जिसके कारण आक्रामक रूप से तरलता को कड़ा करने का निर्णय लिया गया।\n• महत्व व प्रभाव: इस निर्णायक मौद्रिक सख्ती का उद्देश्य मुद्रास्फीति की उम्मीदों को स्थिर करना, व्यापक आर्थिक स्थिरता बनाए रखना और घरेलू मूल्य दबावों का मुकाबला करना है।\n• परीक्षा बिंदु: भारतीय रिजर्व बैंक अधिनियम, 1934 की धारा 45ZB के तहत, छह सदस्यीय MPC वैधानिक रूप से खुदरा मुद्रास्फीति के लक्ष्यों को 4% (+/- 2%) के दायरे में बनाए रखने के लिए बाध्य है।\n• अतिरिक्त तथ्य:\n➤ आरबीआई मौद्रिक नीति समिति (MPC) की बैठकों के मिनट्स में रेपो रेट में 50 आधार अंकों की वृद्धि के लिए 5-1 बहुमत से मतदान का खुलासा हुआ।\n➤ गवर्नर संजय मल्होत्रा और पैनल के सदस्यों ने 6% के आसपास बने रहने वाले मुद्रास्फीति जोखिमों का हवाला दिया।\n➤ भारतीय रिजर्व बैंक अधिनियम, 1934 की धारा 45ZB के तहत, छह सदस्यीय MPC मुद्रास्फीति लक्ष्यों को 4% (+/- 2%) के दायरे में रखती है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
+      "details": "• Event Date & Context: 18 Dec 2026 — The Reserve Bank of India released Monetary Policy Committee minutes detailing a 5-1 majority vote for a 50-basis-point repo rate hike.\n• Major Highlights & Figures: Governor Sanjay Malhotra and panel members cited persistent inflation risks hovering near 6% across upcoming quarters, driving aggressive liquidity tightening.\n• Significance / Impact: This decisive tightening aims to anchor inflation expectations, maintain macroeconomic stability, and counter broadening domestic price pressures.\n• Exam Point: Under Section 45ZB of the RBI Act, 1934, the six-member MPC is statutorily mandated to maintain retail inflation within the 4% (+/- 2%) band.\n• Additional Facts:\n➤ RBI MPC minutes detailed a 5-1 majority vote for a 50-basis-point repo rate hike.\n➤ Governor Sanjay Malhotra and panel members cited persistent inflation risks near 6%.\n➤ Section 45ZB of the RBI Act, 1934 governs the six-member MPC retail inflation mandate of 4% (+/- 2%).\n• Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 18 Dec 2026 — भारतीय रिजर्व बैंक ने मौद्रिक नीति समिति के मिनट्स जारी किए, जिसमें रेपो रेट में 50 आधार अंकों की वृद्धि के लिए 5-1 बहुमत का खुलासा हुआ।\n• प्रमुख तथ्य व आँकड़े: गवर्नर संजय मल्होत्रा और पैनल सदस्यों ने 6% के करीब मंडराते मुद्रास्फीति जोखिमों का हवाला दिया, जिससे आक्रामक तरलता सख्ती को बढ़ावा मिला।\n• महत्व व प्रभाव: इस सख्ती का उद्देश्य मुद्रास्फीति उम्मीदों को स्थिर करना, व्यापक आर्थिक स्थिरता बनाए रखना और घरेलू मूल्य दबावों का मुकाबला करना है।\n• परीक्षा बिंदु: आरबीआई अधिनियम, 1934 की धारा 45ZB के तहत, छह सदस्यीय एमपीसी खुदरा मुद्रास्फीति को 4% (+/- 2%) के दायरे में रखने के लिए वैधानिक रूप से बाध्य है।\n• अतिरिक्त तथ्य:\n➤ आरबीआई एमपीसी मिनट्स में 50 आधार अंकों की रेपो रेट वृद्धि के लिए 5-1 बहुमत का खुलासा हुआ।\n➤ गवर्नर संजय मल्होत्रा और पैनल सदस्यों ने 6% के करीब मुद्रास्फीति जोखिमों का हवाला दिया।\n➤ आरबीआई अधिनियम 1934 की धारा 45ZB छह सदस्यीय एमपीसी को 4% (+/- 2%) मुद्रास्फीति लक्ष्य का अधिकार देती है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "lang_hi": "आरबीआई एमपीसी की बैठकों के मिनट्स में 50 आधार अंकों की दर वृद्धि के लिए 5-1 बहुमत से मतदान का खुलासा",
       "additional_facts": [
-        "The RBI Monetary Policy Committee (MPC) minutes detailed a 5-1 majority vote for a 50-basis-point repo rate hike.",
-        "Governor Sanjay Malhotra and panel members cited persistent inflation risks hovering near 6%.",
-        "Under Section 45ZB of the Reserve Bank of India Act, 1934, the six-member MPC maintains inflation targets within the 4% (+/- 2%) band."
+        "RBI MPC minutes detailed a 5-1 majority vote for a 50-basis-point repo rate hike.",
+        "Governor Sanjay Malhotra and panel members cited persistent inflation risks near 6%.",
+        "Section 45ZB of the RBI Act, 1934 governs the six-member MPC retail inflation mandate of 4% (+/- 2%)."
       ],
       "additional_facts_hi": [
-        "आरबीआई मौद्रिक नीति समिति (MPC) की बैठकों के मिनट्स में रेपो रेट में 50 आधार अंकों की वृद्धि के लिए 5-1 बहुमत से मतदान का खुलासा हुआ।",
-        "गवर्नर संजय मल्होत्रा और पैनल के सदस्यों ने 6% के आसपास बने रहने वाले मुद्रास्फीति जोखिमों का हवाला दिया।",
-        "भारतीय रिजर्व बैंक अधिनियम, 1934 की धारा 45ZB के तहत, छह सदस्यीय MPC मुद्रास्फीति लक्ष्यों को 4% (+/- 2%) के दायरे में रखती है।"
+        "आरबीआई एमपीसी मिनट्स में 50 आधार अंकों की रेपो रेट वृद्धि के लिए 5-1 बहुमत का खुलासा हुआ।",
+        "गवर्नर संजय मल्होत्रा और पैनल सदस्यों ने 6% के करीब मुद्रास्फीति जोखिमों का हवाला दिया।",
+        "आरबीआई अधिनियम 1934 की धारा 45ZB छह सदस्यीय एमपीसी को 4% (+/- 2%) मुद्रास्फीति लक्ष्य का अधिकार देती है।"
       ],
       "official_source_url": "https://www.education.gov.in/",
       "official_source_domain": "education.gov.in",
       "official_source_urls": [
         "https://www.education.gov.in/",
         "https://www.rbi.org.in/",
-        "https://indiacode.gov.in"
+        "https://indiacode.gov.in/"
       ],
       "official_source_domains": [
         "education.gov.in",
@@ -1388,19 +1660,18 @@
         {
           "domain": "indiacode.gov.in",
           "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
+          "url": "https://indiacode.gov.in/"
         }
       ],
       "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "verified_sources": [
-        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "18 Dec 2026",
@@ -1410,16 +1681,16 @@
       "is_pib": false,
       "title": "India Scripts History with Maiden Bronze Medal at World Squash Team Championships",
       "title_hi": "भारत ने विश्व स्क्वैश टीम चैंपियनशिप में पहला कांस्य पदक जीतकर रचा इतिहास",
-      "details": "• Event Date & Context: 18 Dec 2026 — India achieved a historic milestone by securing its maiden bronze medal at the World Squash Team Championships held in Cairo, Egypt.\n• Major Highlights & Figures: Despite a valiant 1-2 semi-final loss to higher-ranked France, Velavan Senthilkumar secured a stellar win (8-11, 11-9, 11-6, 11-4) over Baptiste Masotti to propel India onto the podium.\n• Significance / Impact: This podium finish marks a watershed moment for Indian squash, elevating the nation's global stature as the sport prepares for major multi-discipline events.\n• Exam Point: The World Squash Team Championships are governed by the World Squash Federation (WSF), with India emerging as a powerhouse in Asian and international squash circuits.",
-      "details_hi": "• घटना तिथि व संदर्भ: 18 Dec 2026 — भारत ने काहिरा, मिस्र में आयोजित विश्व स्क्वैश टीम चैंपियनशिप में अपना पहला कांस्य पदक हासिल करके एक ऐतिहासिक मील का पत्थर छुआ।\n• प्रमुख तथ्य व आँकड़े: उच्च रैंकिंग वाले फ्रांस से सेमीफाइनल में 1-2 से हारने के बावजूद, वेलवन सेंथिलकुमार ने बैप्टिस्ट मासोटी पर शानदार जीत (8-11, 11-9, 11-6, 11-4) दर्ज कर भारत को पोडियम तक पहुँचाया।\n• महत्व व प्रभाव: यह पोडियम फिनिश भारतीय स्क्वैश के लिए एक महत्वपूर्ण मोड़ है, जो बहु-विषयक प्रतियोगिताओं से पहले वैश्विक स्तर पर देश की स्थिति को मजबूत करता है।\n• परीक्षा बिंदु: विश्व स्क्वैश टीम चैंपियनशिप विश्व स्क्वैश महासंघ (WSF) द्वारा नियंत्रित की जाती है, जिसमें भारत एशियाई और अंतरराष्ट्रीय स्क्वैश सर्किट में एक उभरती हुई ताकत है।",
+      "details": "• Event Date & Context: 18 Dec 2026 — India achieved a historic milestone by securing its maiden bronze medal at the World Squash Team Championships held in Cairo, Egypt.\n• Major Highlights & Figures: Despite a valiant 1-2 semi-final loss to higher-ranked France, Indian athlete Velavan Senthilkumar secured a stellar win (8-11, 11-9, 11-6, 11-4) over Baptiste Masotti to propel India onto the podium.\n• Significance / Impact: This podium finish marks a watershed moment for Indian squash, elevating the nation's global stature as the sport prepares for major multi-discipline events.\n• Exam Point: The World Squash Team Championships are governed by the World Squash Federation (WSF), with India emerging as a powerhouse in Asian and international squash circuits.",
+      "details_hi": "• घटना तिथि व संदर्भ: 18 Dec 2026 — भारत ने काहिरा, मिस्र में आयोजित विश्व स्क्वैश टीम चैंपियनशिप में अपना पहला कांस्य पदक हासिल करके एक ऐतिहासिक मील का पत्थर छुआ।\n• प्रमुख तथ्य व आँकड़े: उच्च रैंकिंग वाले फ्रांस से सेमीफाइनल में 1-2 से हारने के बावजूद, भारतीय एथलीट वेलवन सेंथिलकुमार ने बैप्टिस्ट मासोटी पर शानदार जीत (8-11, 11-9, 11-6, 11-4) दर्ज कर भारत को पोडियम तक पहुँचाया।\n• महत्व व प्रभाव: यह पोडियम फिनिश भारतीय स्क्वैश के लिए एक महत्वपूर्ण मोड़ है, जो बहु-विषयक प्रतियोगिताओं से पहले वैश्विक स्तर पर देश की स्थिति को मजबूत करता है।\n• परीक्षा बिंदु: विश्व स्क्वैश टीम चैंपियनशिप विश्व स्क्वैश महासंघ (WSF) द्वारा नियंत्रित की जाती है, जिसमें भारत एशियाई और अंतरराष्ट्रीय स्क्वैश सर्किट में एक उभरती हुई ताकत है।",
       "lang_hi": "भारत ने विश्व स्क्वैश टीम चैंपियनशिप में पहला कांस्य पदक जीतकर रचा इतिहास",
       "additional_facts": [
-        "India secured its maiden bronze medal at the World Squash Team Championships held in Cairo, Egypt.",
+        "India secured its maiden bronze medal at the World Squash Team Championships held in Cairo, Egypt in December 2026.",
         "Velavan Senthilkumar secured a win of 8-11, 11-9, 11-6, 11-4 over Baptiste Masotti after a 1-2 semi-final loss to France.",
         "The World Squash Team Championships are governed by the World Squash Federation (WSF)."
       ],
       "additional_facts_hi": [
-        "भारत ने काहिरा, मिस्र में आयोजित विश्व स्क्वैश टीम चैंपियनशिप में अपना पहला कांस्य पदक हासिल किया।",
+        "भारत ने दिसंबर 2026 में काहिरा, मिस्र में आयोजित विश्व स्क्वैश टीम चैंपियनशिप में अपना पहला कांस्य पदक हासिल किया।",
         "फ्रांस से सेमीफाइनल में हारने के बाद वेलवन सेंथिलकुमार ने बैप्टिस्ट मासोटी को 8-11, 11-9, 11-6, 11-4 से हराया।",
         "विश्व स्क्वैश टीम चैंपियनशिप विश्व स्क्वैश महासंघ (WSF) द्वारा नियंत्रित की जाती है।"
       ],
@@ -1996,10 +2267,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -2412,70 +2681,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
-    },
-    {
-      "date": "18 Dec 2026",
-      "region": "India",
-      "category": "Electoral & Voter Reforms",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Supreme Court Directs Review of Welfare Policies for Voters Deleted During SIR",
-      "title_hi": "उच्चतम न्यायालय ने एसआईआर के दौरान हटाये गए मतदाताओं के लिए कल्याणकारी नीतियों की समीक्षा का निर्देश दिया",
-      "details": "• Event Date & Context: 18 Dec 2026 — Key Event / Context: A Supreme Court Bench headed by Chief Justice of India Surya Kant addressed petitions concerning voter list revisions and associated administrative actions.\n• Major Highlights & Figures: The Bench directed the West Bengal government to revisit its policy on welfare benefits for voters whose names were deleted during the Special Information Revision (SIR).\n• Significance / Impact: The intervention seeks to protect fundamental socioeconomic entitlements of citizens affected by systemic administrative deletions in electoral rolls.\n• Exam Point: The Election Commission of India functions under Article 324 of the Constitution, overseeing superintendence, direction, and control of elections.\n• Additional Facts:\n➤ The Supreme Court Bench addressing the petitions was headed by Chief Justice of India Surya Kant.\n➤ The West Bengal government was directed to review welfare policies for voters deleted during the Special Information Revision (SIR).\n➤ The Election Commission of India functions under Article 324 of the Constitution.\n• Official Website: https://main.sci.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 18 Dec 2026 — मुख्य बिंदु / संदर्भ: भारत के मुख्य न्यायाधीश सूर्यकांत की अध्यक्षता वाली उच्चतम न्यायालय की पीठ ने मतदाता सूची संशोधन और संबंधित प्रशासनिक कार्रवाइयों से संबंधित याचिकाओं पर सुनवाई की।\n• प्रमुख तथ्य व आँकड़े: पीठ ने पश्चिम बंगाल सरकार को उन मतदाताओं के कल्याणकारी लाभों पर अपनी नीति पर पुनर्विचार करने का निर्देश दिया जिनके नाम विशेष सूचना संशोधन (SIR) के दौरान हटा दिए गए थे।\n• महत्व व प्रभाव: यह हस्तक्षेप चुनावी रोल में व्यवस्थित प्रशासनिक विलोपन से प्रभावित नागरिकों के मौलिक सामाजिक-आर्थिक अधिकारों की रक्षा करना चाहता है।\n• परीक्षा बिंदु: भारत का चुनाव आयोग संविधान के अनुच्छेद 324 के तहत कार्य करता है, जो चुनावों के अधीक्षण, निर्देशन और नियंत्रण की देखरेख करता है।\n• अतिरिक्त तथ्य:\n➤ याचिकाओं पर सुनवाई करने वाली उच्चतम न्यायालय की पीठ की अध्यक्षता भारत के मुख्य न्यायाधीश सूर्यकांत ने की।\n➤ पश्चिम बंगाल सरकार को विशेष सूचना संशोधन (SIR) के दौरान हटाए गए मतदाताओं के लिए कल्याणकारी नीतियों की समीक्षा करने का निर्देश दिया गया।\n➤ भारत का चुनाव आयोग संविधान के अनुच्छेद 324 के तहत कार्य करता है।\n• आधिकारिक वेबसाइट: https://main.sci.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
-      "lang_hi": "उच्चतम न्यायालय ने एसआईआर के दौरान हटाये गए मतदाताओं के लिए कल्याणकारी नीतियों की समीक्षा का निर्देश दिया",
-      "additional_facts": [
-        "The Supreme Court Bench addressing the petitions was headed by Chief Justice of India Surya Kant.",
-        "The West Bengal government was directed to review welfare policies for voters deleted during the Special Information Revision (SIR).",
-        "The Election Commission of India functions under Article 324 of the Constitution."
-      ],
-      "additional_facts_hi": [
-        "याचिकाओं पर सुनवाई करने वाली उच्चतम न्यायालय की पीठ की अध्यक्षता भारत के मुख्य न्यायाधीश सूर्यकांत ने की।",
-        "पश्चिम बंगाल सरकार को विशेष सूचना संशोधन (SIR) के दौरान हटाए गए मतदाताओं के लिए कल्याणकारी नीतियों की समीक्षा करने का निर्देश दिया गया।",
-        "भारत का चुनाव आयोग संविधान के अनुच्छेद 324 के तहत कार्य करता है।"
-      ],
-      "official_source_url": "https://main.sci.gov.in/",
-      "official_source_domain": "main.sci.gov.in",
-      "official_source_urls": [
-        "https://main.sci.gov.in/",
-        "https://www.education.gov.in/",
-        "https://indiacode.gov.in"
-      ],
-      "official_source_domains": [
-        "main.sci.gov.in",
-        "education.gov.in",
-        "indiacode.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "main.sci.gov.in",
-          "label": "www.main.sci.gov.in",
-          "url": "https://main.sci.gov.in/"
-        },
-        {
-          "domain": "education.gov.in",
-          "label": "www.education.gov.in",
-          "url": "https://www.education.gov.in/"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://main.sci.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://main.sci.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -2907,6 +3114,120 @@
     {
       "date": "18 Dec 2026",
       "region": "India",
+      "category": "Judiciary & Governance",
+      "source_badge": "LONG_FORM",
+      "is_long_form": true,
+      "title": "Supreme Court Directs Suspension of Toll Collection on Unfinished and Substandard National Highways",
+      "title_hi": "सुप्रीम कोर्ट का निर्देश: अधूरे और खराब राष्ट्रीय राजमार्गों पर टोल वसूली तुरंत निलंबित की जाए",
+      "details": "• Key Event Date(s) & Timeline: The landmark ruling was pronounced by the Supreme Court of India on 18 December 2026, setting a crucial precedent for consumer rights and highway infrastructure accountability.\n• Background & Context: The directive came in response to persistent public grievances, writ petitions, and systemic evaluations highlighting that commuters were being forced to pay full user fees (tolls) despite national highways remaining incomplete, severely damaged, or structurally shoddy, defying the foundational quid pro quo of toll collection.\n• Key Provisions, Figures & Category Breakdown: The apex court upheld temporary restrictive orders—such as those capping toll plazas like Lakhanpur and Bann plaza to a mere 20 percent of normal rates—and explicitly ruled that no full toll can be collected if the road is unfinished, broken, or inadequately maintained. The bench emphasized that user fees compensate directly for capital construction and continuous upkeep/maintenance.\n• Institutional, Policy & Legal Linkages: Grounded in the statutory framework of the National Highways Authority of India (NHAI) Act, 1988, and National Highways Fee (Determination of Rates and Collection) Rules, 2008. The ruling invokes Article 21 of the Constitution, linking safe and properly maintained public infrastructure to the right to life and dignified movement.\n• Regional & Sectoral Impact: Affects national highway corridors across states, forcing concessionaires and the NHAI to strictly adhere to O&M (Operation and Maintenance) benchmarks, penalizing shoddy construction, and protecting millions of motorists from unjust financial extortion.\n• Additional Points: The ruling serves as a massive check on private concessionaires who delay project execution while continuing commercial exploitation through toll booths.\n• Exam Perspective: Essential for UPSC Mains (General Studies Paper II - Polity & Governance: Statutory bodies, judicial activism, enforcement of rights; General Studies Paper III - Infrastructure: Roads, PPP models, and economic bottlenecks).\n• Official Website: https://nhai.gov.in/, https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
+      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: भारत के सर्वोच्च न्यायालय द्वारा 18 दिसंबर 2026 को यह ऐतिहासिक निर्णय सुनाया गया, जो उपभोक्ता अधिकारों और राजमार्ग बुनियादी ढांचे की जवाबदेही के लिए एक महत्वपूर्ण मिसाल कायम करता है।\n• पृष्ठभूमि एवं संदर्भ: यह निर्देश लगातार मिल रही सार्वजनिक शिकायतों और रिट याचिकाओं के जवाब में आया, जिसमें यह उजागर किया गया था कि यात्रियों को अधूरे, क्षतिग्रस्त या खराब राष्ट्रीय राजमार्गों के बावजूद पूरा यूजर फीस (टोल) देने के लिए मजबूर किया जा रहा था।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: शीर्ष अदालत ने लखनपुर और बान प्लाजा जैसे टोल प्लाजा पर सामान्य दरों के केवल 20 प्रतिशत तक शुल्क सीमित करने वाले अंतरिम आदेशों को बरकरार रखा। पीठ ने स्पष्ट किया कि यदि सड़क अधूरी, टूटी हुई या खराब रखरखाव वाली है, तो कोई भी पूरा टोल नहीं वसूला जा सकता।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: यह निर्णय भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI) अधिनियम, 1988 और राष्ट्रीय राजमार्ग शुल्क नियम, 2008 के वैधानिक ढांचे पर आधारित है। इसमें अनुच्छेद 21 का हवाला देते हुए सुरक्षित बुनियादी ढांचे को जीवन के अधिकार से जोड़ा गया है।\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: इससे देश भर के राष्ट्रीय राजमार्ग गलियारे प्रभावित होंगे, जिससे रियायतग्राहियों (concessionaires) को रखरखाव मानकों का सख्ती से पालन करने के लिए बाध्य होना पड़ेगा।\n• अतिरिक्त बिंदु: यह फैसला उन निजी ठेकेदारों पर लगाम लगाता है जो परियोजनाएं समय पर पूरी नहीं करते लेकिन टोल वसूली जारी रखते हैं।\n• परीक्षा दृष्टिकोण: यूपीएससी मुख्य परीक्षा (सामान्य अध्ययन प्रश्नपत्र II - राजव्यवस्था और शासन; सामान्य अध्ययन प्रश्नपत्र III - बुनियादी ढांचा, सड़क और आर्थिक सुधार) के लिए अत्यंत महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://nhai.gov.in/, https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
+      "lang_hi": "सुप्रीम कोर्ट का निर्देश: अधूरे और खराब राष्ट्रीय राजमार्गों पर टोल वसूली तुरंत निलंबित की जाए",
+      "official_source_url": "https://nhai.gov.in/",
+      "official_source_domain": "nhai.gov.in",
+      "official_source_urls": [
+        "https://nhai.gov.in/",
+        "https://dbtindia.gov.in/",
+        "https://www.meity.gov.in/",
+        "https://www.dst.gov.in/"
+      ],
+      "official_source_domains": [
+        "nhai.gov.in",
+        "dbtindia.gov.in",
+        "meity.gov.in",
+        "dst.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "nhai.gov.in",
+          "label": "www.nhai.gov.in",
+          "url": "https://nhai.gov.in/"
+        },
+        {
+          "domain": "dbtindia.gov.in",
+          "label": "www.dbtindia.gov.in",
+          "url": "https://dbtindia.gov.in/"
+        },
+        {
+          "domain": "meity.gov.in",
+          "label": "www.meity.gov.in",
+          "url": "https://www.meity.gov.in/"
+        },
+        {
+          "domain": "dst.gov.in",
+          "label": "www.dst.gov.in",
+          "url": "https://www.dst.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://nhai.gov.in/, https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://nhai.gov.in/, https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
+      "category": "Judiciary & Governance",
+      "source_badge": "LONG_FORM",
+      "is_long_form": true,
+      "title": "Supreme Court Collegium Recommends ASG K.M. Nataraj for Elevation as Supreme Court Judge",
+      "title_hi": "सुप्रीम कोर्ट कॉलेजियम ने अतिरिक्त सॉलिसिटर जनरल के.एम. नटराज को सर्वोच्च न्यायालय के न्यायाधीश के रूप में पदोन्नत करने की सिफारिश की",
+      "details": "• Key Event Date(s) & Timeline: The recommendation was officially finalized and published by the Supreme Court Collegium on 18 December 2026.\n• Background & Context: The development follows closely on the heels of previous high-level judicial appointments and comes under the leadership of Chief Justice of India Surya Kant, addressing vacancies within the highest judicial bench of the country.\n• Key Provisions, Figures & Category Breakdown: Senior Advocate and incumbent Additional Solicitor General (ASG) K.M. Nataraj was recommended for appointment as a Supreme Court judge, marking a direct transition from high-ranking executive legal representation to the apex judiciary.\n• Institutional, Policy & Legal Linkages: Operates under the collegium system of appointments governed by judicial precedents (Three Judges Cases) and Article 124 of the Constitution of India, which outlines the appointment procedure of Supreme Court judges by the President in consultation with the CJI.\n• Regional & Sectoral Impact: Reinforces judicial strength, reduces pendency through strengthened bench capacity, and shapes jurisprudence in constitutional, criminal, and commercial domains.\n• Additional Points: This follows the recent backing of High Court Chief Justice Ashwani Kumar Mishra's elevation, highlighting a proactive phase in filling judicial vacancies.\n• Exam Perspective: Crucial for UPSC GS Paper II (Indian Constitution - Judiciary, Appointment of Judges, Collegium System, Separation of Powers).\n• Official Website: https://www.doj.gov.in/, https://www.greentribunal.gov.in/, https://main.sci.gov.in/, https://www.education.gov.in/",
+      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: सुप्रीम कोर्ट कॉलेजियम द्वारा यह सिफारिश 18 दिसंबर 2026 को आधिकारिक रूप से अंतिम रूप दी गई और प्रकाशित की गई।\n• पृष्ठभूमि एवं संदर्भ: यह घटनाक्रम पिछले उच्च-स्तरीय न्यायिक नियुक्तियों के तुरंत बाद हुआ है और भारत के मुख्य न्यायाधीश सूर्यकांत के नेतृत्व में देश की सर्वोच्च न्यायिक पीठ में रिक्तियों को भरने के लिए उठाया गया है।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: वरिष्ठ अधिवक्ता और वर्तमान अतिरिक्त सॉलिसिटर जनरल (ASG) के.एम. नटराज को सुप्रीम कोर्ट के न्यायाधीश के रूप में नियुक्त करने की सिफारिश की गई है।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: यह नियुक्ति न्यायिक मिसालों (थ्री जजेस केस) और भारत के संविधान के अनुच्छेद 124 के तहत संचालित कॉलेजियम प्रणाली के अंतर्गत आती है।\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: इससे न्यायिक क्षमता मजबूत होगी, मुकदमों के बैकलॉग को कम करने में मदद मिलेगी और संवैधानिक व आपराधिक न्यायशास्त्र को दिशा मिलेगी।\n• अतिरिक्त बिंदु: यह निर्णय हाल ही में उच्च न्यायालय के मुख्य न्यायाधीश अश्विनी कुमार मिश्रा की पदोन्नति के बाद आया है।\n• परीक्षा दृष्टिकोण: यूपीएससी जीएस पेपर II (भारतीय संविधान - न्यायपालिका, न्यायाधीशों की नियुक्ति, कॉलेजियम प्रणाली, शक्तियों का पृथक्करण) के लिए महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://www.doj.gov.in/, https://www.greentribunal.gov.in/, https://main.sci.gov.in/, https://www.education.gov.in/",
+      "lang_hi": "सुप्रीम कोर्ट कॉलेजियम ने अतिरिक्त सॉलिसिटर जनरल के.एम. नटराज को सर्वोच्च न्यायालय के न्यायाधीश के रूप में पदोन्नत करने की सिफारिश की",
+      "official_source_url": "https://www.doj.gov.in/",
+      "official_source_domain": "doj.gov.in",
+      "official_source_urls": [
+        "https://www.doj.gov.in/",
+        "https://www.greentribunal.gov.in/",
+        "https://main.sci.gov.in/",
+        "https://www.education.gov.in/"
+      ],
+      "official_source_domains": [
+        "doj.gov.in",
+        "greentribunal.gov.in",
+        "main.sci.gov.in",
+        "education.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "doj.gov.in",
+          "label": "www.doj.gov.in",
+          "url": "https://www.doj.gov.in/"
+        },
+        {
+          "domain": "greentribunal.gov.in",
+          "label": "www.greentribunal.gov.in",
+          "url": "https://www.greentribunal.gov.in/"
+        },
+        {
+          "domain": "main.sci.gov.in",
+          "label": "www.main.sci.gov.in",
+          "url": "https://main.sci.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.doj.gov.in/, https://www.greentribunal.gov.in/, https://main.sci.gov.in/, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.doj.gov.in/, https://www.greentribunal.gov.in/, https://main.sci.gov.in/, https://www.education.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "18 Dec 2026",
+      "region": "India",
       "category": "Economy & Technology",
       "source_badge": "LONG_FORM",
       "is_long_form": true,
@@ -2955,10 +3276,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://dbtindia.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://dbtindia.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3012,10 +3331,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.isro.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.isro.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3126,10 +3443,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://uidai.gov.in/hi, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://uidai.gov.in/hi, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3183,10 +3498,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/, https://www.indiabudget.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3295,10 +3608,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.dst.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.dst.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3523,14 +3834,72 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false
+    }
+  ],
+  "pib_items": [
+    {
+      "date": "19 Dec 2026",
+      "region": "India",
+      "category": "Governance & Rural Development",
+      "source_badge": "PIB",
+      "is_pib": true,
+      "title": "No eligible events found for the specified time window",
+      "title_hi": "निर्धारित समय सीमा के लिए कोई योग्य घटना नहीं मिली",
+      "details": "• Key Event / Context: The requested time window is 19 Dec 2026, 12:00 AM IST to 06:00 AM IST.\n• Major Highlights & Figures: No PIB press releases were published within this specific 6-hour timeframe.\n• Significance / Impact: All provided headlines were published on 18 Dec 2026, falling outside the requested incremental rule.\n• Exam Point: Please adjust the time window to include the previous day's data for relevant coverage.\n• Additional Facts:\n➤ The specified time window for the PIB press releases was 19 Dec 2026 between 12:00 AM IST and 06:00 AM IST.\n➤ No press releases were published during this specific 6-hour timeframe.\n➤ Available headlines fell outside the incremental rule as they were published on 18 Dec 2026.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — मुख्य बिंदु / संदर्भ: अनुरोधित समय सीमा 19 दिसंबर 2026, सुबह 12:00 बजे से सुबह 06:00 बजे तक है।\n• प्रमुख तथ्य व आँकड़े: इस विशिष्ट 6 घंटे की समय सीमा के भीतर कोई PIB प्रेस विज्ञप्ति प्रकाशित नहीं हुई थी।\n• महत्व व प्रभाव: सभी प्रदान की गई सुर्खियाँ 18 दिसंबर 2026 को प्रकाशित हुई थीं, जो अनुरोधित वृद्धिशील नियम से बाहर हैं।\n• परीक्षा बिंदु: कृपया प्रासंगिक कवरेज के लिए पिछले दिन के डेटा को शामिल करने हेतु समय सीमा को समायोजित करें।\n• अतिरिक्त तथ्य:\n➤ पीआईबी प्रेस विज्ञप्तियों के लिए निर्धारित समय सीमा 19 दिसंबर 2026 को रात 12:00 बजे से सुबह 06:00 बजे के बीच थी।\n➤ इस विशिष्ट 6 घंटे की समयावधि के दौरान कोई भी प्रेस विज्ञप्ति प्रकाशित नहीं की गई थी।\n➤ उपलब्ध सुर्खियाँ वृद्धिशील नियम से बाहर थीं क्योंकि वे 18 दिसंबर 2026 को प्रकाशित हुई थीं।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "निर्धारित समय सीमा के लिए कोई योग्य घटना नहीं मिली",
+      "additional_facts": [
+        "The specified time window for the PIB press releases was 19 Dec 2026 between 12:00 AM IST and 06:00 AM IST.",
+        "No press releases were published during this specific 6-hour timeframe.",
+        "Available headlines fell outside the incremental rule as they were published on 18 Dec 2026."
+      ],
+      "additional_facts_hi": [
+        "पीआईबी प्रेस विज्ञप्तियों के लिए निर्धारित समय सीमा 19 दिसंबर 2026 को रात 12:00 बजे से सुबह 06:00 बजे के बीच थी।",
+        "इस विशिष्ट 6 घंटे की समयावधि के दौरान कोई भी प्रेस विज्ञप्ति प्रकाशित नहीं की गई थी।",
+        "उपलब्ध सुर्खियाँ वृद्धिशील नियम से बाहर थीं क्योंकि वे 18 दिसंबर 2026 को प्रकाशित हुई थीं।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "education.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
         "The Hindu"
       ],
       "source_verification_count": 1,
       "cross_verified": false
-    }
-  ],
-  "pib_items": [
+    },
     {
       "date": "18 Dec 2026",
       "region": "India",
@@ -3585,10 +3954,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3705,10 +4072,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3764,11 +4129,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "18 Dec 2026",
@@ -4176,8 +4540,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
