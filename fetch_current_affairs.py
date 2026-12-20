@@ -1519,6 +1519,121 @@ def sanitize_pib_records(records: list[dict]) -> list[dict]:
     return cleaned
 
 
+
+def call_gemini_grounded_json(client, models_to_try: list[str], prompt_text: str):
+    """Call Gemini with Google Search Grounding enabled to fetch complete official postings & medal rosters."""
+    for model_name in models_to_try:
+        for attempt in range(3):
+            try:
+                response = client.models.generate_content(
+                    model=model_name,
+                    contents=prompt_text,
+                    config=types.GenerateContentConfig(
+                        tools=[{"google_search": {}}],
+                        response_mime_type="application/json",
+                        temperature=0.1,
+                        max_output_tokens=16384,
+                    ),
+                )
+                raw_text = (response.text or "").strip()
+                if raw_text.startswith("```"):
+                    raw_text = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw_text, flags=re.IGNORECASE).strip()
+                parsed = json.loads(raw_text)
+                if isinstance(parsed, list) and len(parsed) > 0:
+                    return parsed
+                if isinstance(parsed, dict):
+                    return [parsed]
+                break
+            except Exception as e:
+                err_str = str(e)
+                if "404" in err_str or "NOT_FOUND" in err_str:
+                    break
+                if any(code in err_str for code in ("503", "429", "500", "504", "UNAVAILABLE")) and attempt < 2:
+                    time.sleep(3 * (attempt + 1))
+                else:
+                    break
+    return None
+
+
+def needs_full_roster_enrichment(tile: dict) -> bool:
+    """Detect high-importance tiles (postings, reshuffles, medals, awards) that lack complete lists."""
+    if not is_no_cap_tile(tile):
+        return False
+    if tile.get("roster_enriched"):
+        return False
+    det_en = (tile.get("details") or "").strip()
+    title_l = (tile.get("title") or "").lower()
+    # Trigger if it's a reshuffle/transfer or medal/championship tile that is still short (< 250 words)
+    is_roster_topic = any(
+        w in title_l
+        for w in ("reshuffle", "transfer", "posting", "ias", "hcs", "ips", "medal", "championship", "karate", "commonwealth", "asian games", "olympic", "award", "padma")
+    )
+    if is_roster_topic and len(det_en.split()) < 260:
+        return True
+    return False
+
+
+def enrich_no_cap_rosters_with_search(tiles: list[dict], client, models_to_try: list[str]) -> list[dict]:
+    """Use Google Search Grounding to expand summary postings/medal tiles into complete verified rosters (NO word cap)."""
+    if not tiles:
+        return tiles
+    updated_tiles = []
+    for tile in tiles:
+        if not needs_full_roster_enrichment(tile):
+            updated_tiles.append(tile)
+            continue
+
+        title = tile.get("title", "")
+        region = tile.get("region", "India")
+        ev_date = tile.get("date", "")
+        prompt = f"""
+Use Google Search to find the COMPLETE, official, verified details for this news item:
+Topic: {title}
+Region: {region}
+Event Date: {ev_date}
+
+CRITICAL RULES (NO WORD LIMIT — BE 100% EXHAUSTIVE):
+1. If this is an administrative reshuffle / transfer / posting order (e.g., Haryana IAS/HCS/IPS/IFoS):
+   - Find the exact order number/date (if available) and signatory.
+   - List EVERY officer in that order with: Officer Name | Cadre/Batch (if stated) | Exact New Post / Department / Additional Charge | Previous/Vice officer (if stated).
+2. If this is a sports tournament / championship / medal event:
+   - List EVERY confirmed medal winner from the source with: Player Name | Medal (Gold/Silver/Bronze) | Exact Sport / Weight or Event Category | Score/Distance (if stated) | Village/District (only if stated in source, otherwise "Not specified") | Tournament, Venue & Dates.
+   - Include medal table / overall tally if available.
+3. Never invent names, batches, villages, or medals. Only include verified facts from search results.
+4. Provide BOTH complete English ("details") and complete Hindi ("details_hi") using clean "• " bullets. Start with "• Event Date & Context: {ev_date} — ..." (EN) and "• घटना तिथि व संदर्भ: {ev_date} — ..." (HI).
+5. Return ONLY a valid JSON array with 1 object:
+[
+  {{
+    "title": "{title}",
+    "title_hi": "{tile.get('title_hi', '')}",
+    "details": "...",
+    "details_hi": "...",
+    "official_source_urls": []
+  }}
+]
+"""
+        res = call_gemini_grounded_json(client, models_to_try, prompt)
+        t_copy = dict(tile)
+        if res and isinstance(res[0], dict):
+            r = res[0]
+            new_det_en = str(r.get("details") or "").strip()
+            new_det_hi = str(r.get("details_hi") or "").strip()
+            if len(new_det_en.split()) > len((t_copy.get("details") or "").split()):
+                t_copy["title"] = str(r.get("title") or t_copy.get("title", "")).strip()
+                t_copy["title_hi"] = str(r.get("title_hi") or t_copy.get("title_hi", "")).strip()
+                t_copy["lang_hi"] = t_copy["title_hi"]
+                t_copy["details"] = new_det_en
+                t_copy["details_hi"] = new_det_hi or t_copy.get("details_hi", "")
+                t_copy["no_word_cap"] = True
+                t_copy["roster_enriched"] = True
+                extra_urls = [u for u in (r.get("official_source_urls") or []) if isinstance(u, str) and is_official_url(u)]
+                if extra_urls:
+                    merged_urls = list(dict.fromkeys((t_copy.get("official_source_urls") or []) + extra_urls))
+                    t_copy = attach_official_source_fields(t_copy, candidate_urls=merged_urls, search_if_missing=False, max_links=3)
+        updated_tiles.append(t_copy)
+    return updated_tiles
+
+
 def strip_internal_flags(records: list[dict]) -> list[dict]:
     cleaned = []
     for r in records:
@@ -2136,6 +2251,10 @@ def main():
         self_dedupe_existing_tiles(final_pib_items, today_str, call_gemini_json, max_links=3, is_long_form=False),
         today_date,
     )
+
+    # Upgrade any short summary postings/reshuffles/medal tiles into complete verified rosters via Google Search
+    final_ca_items = enrich_no_cap_rosters_with_search(final_ca_items, client, models_to_try)
+    final_long_form_items = enrich_no_cap_rosters_with_search(final_long_form_items, client, models_to_try)
 
     final_ca_items = [ensure_event_date_key_point(t, today_str) for t in final_ca_items]
     final_long_form_items = [ensure_event_date_key_point(t, today_str) for t in final_long_form_items]
