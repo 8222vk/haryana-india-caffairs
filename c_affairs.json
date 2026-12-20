@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-20T12:00:43.890172+05:30",
-  "last_updated_ist": "20 Dec 2026, 12:00 PM IST",
+  "last_successful_run_ist": "2026-12-20T12:53:14.149779+05:30",
+  "last_updated_ist": "20 Dec 2026, 12:53 PM IST",
   "incremental_lookback_hours": 6,
   "window": "13 Dec 2026 to 20 Dec 2026",
   "short_notes_window": "13 Dec 2026 to 20 Dec 2026",
@@ -11,10 +11,10 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (13 Dec 2026 to 20 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 89,
-  "total_count": 64,
-  "long_form_count": 30,
-  "pib_count": 19,
+  "short_notes_count": 93,
+  "total_count": 67,
+  "long_form_count": 32,
+  "pib_count": 20,
   "short_notes_official_links": [
     {
       "domain": "pib.gov.in",
@@ -27,24 +27,14 @@
       "url": "https://www.india.gov.in/"
     },
     {
-      "domain": "csharyana.gov.in",
-      "label": "www.csharyana.gov.in",
-      "url": "https://csharyana.gov.in/"
+      "domain": "mod.gov.in",
+      "label": "www.mod.gov.in",
+      "url": "https://www.mod.gov.in/"
     },
     {
-      "domain": "haryanaassembly.gov.in",
-      "label": "www.haryanaassembly.gov.in",
-      "url": "https://haryanaassembly.gov.in/"
-    },
-    {
-      "domain": "haryana.gov.in",
-      "label": "www.haryana.gov.in",
-      "url": "https://www.haryana.gov.in"
-    },
-    {
-      "domain": "commerce.gov.in",
-      "label": "www.commerce.gov.in",
-      "url": "https://www.commerce.gov.in/"
+      "domain": "rbi.org.in",
+      "label": "www.rbi.org.in",
+      "url": "https://www.rbi.org.in/"
     },
     {
       "domain": "indiacode.gov.in",
@@ -67,6 +57,26 @@
       "url": "https://www.kheloindia.gov.in/"
     },
     {
+      "domain": "csharyana.gov.in",
+      "label": "www.csharyana.gov.in",
+      "url": "https://csharyana.gov.in/"
+    },
+    {
+      "domain": "haryanaassembly.gov.in",
+      "label": "www.haryanaassembly.gov.in",
+      "url": "https://haryanaassembly.gov.in/"
+    },
+    {
+      "domain": "haryana.gov.in",
+      "label": "www.haryana.gov.in",
+      "url": "https://www.haryana.gov.in"
+    },
+    {
+      "domain": "commerce.gov.in",
+      "label": "www.commerce.gov.in",
+      "url": "https://www.commerce.gov.in/"
+    },
+    {
       "domain": "agriwelfare.gov.in",
       "label": "www.agriwelfare.gov.in",
       "url": "https://agriwelfare.gov.in/"
@@ -75,11 +85,6 @@
       "domain": "icar.org.in",
       "label": "www.icar.org.in",
       "url": "https://icar.org.in/"
-    },
-    {
-      "domain": "rbi.org.in",
-      "label": "www.rbi.org.in",
-      "url": "https://www.rbi.org.in/"
     },
     {
       "domain": "meity.gov.in",
@@ -95,11 +100,6 @@
       "domain": "mospi.gov.in",
       "label": "www.mospi.gov.in",
       "url": "https://www.mospi.gov.in/"
-    },
-    {
-      "domain": "mod.gov.in",
-      "label": "www.mod.gov.in",
-      "url": "https://www.mod.gov.in/"
     },
     {
       "domain": "sci.gov.in",
@@ -125,21 +125,21 @@
   "short_notes_official_urls": [
     "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
     "https://www.india.gov.in/",
-    "https://csharyana.gov.in/",
-    "https://haryanaassembly.gov.in/",
-    "https://www.haryana.gov.in",
-    "https://www.commerce.gov.in/",
+    "https://www.mod.gov.in/",
+    "https://www.rbi.org.in/",
     "https://indiacode.gov.in",
     "https://www.education.gov.in/",
     "http://yas.gov.in/",
     "https://www.kheloindia.gov.in/",
+    "https://csharyana.gov.in/",
+    "https://haryanaassembly.gov.in/",
+    "https://www.haryana.gov.in",
+    "https://www.commerce.gov.in/",
     "https://agriwelfare.gov.in/",
     "https://icar.org.in/",
-    "https://www.rbi.org.in/",
     "https://www.meity.gov.in/",
     "https://www.dst.gov.in/",
     "https://www.mospi.gov.in/",
-    "https://www.mod.gov.in/",
     "https://www.sci.gov.in/",
     "https://moef.gov.in/",
     "https://www.mohfw.gov.in/",
@@ -148,6 +148,119 @@
   "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body, ministry, or official authority. It is made only for educational purposes. Always verify government schemes, policies, dates, and information through official government websites. We provide some links so you can verify information, and you can also verify information from other official government websites on your own.",
   "short_notes_disclaimer_hi": "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था, मंत्रालय या आधिकारिक प्राधिकरण का प्रतिनिधित्व नहीं करता है। यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, नीतियों, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट के माध्यम से पुष्टि करें। सुविधा के लिए हम कुछ लिंक देते हैं, और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं जानकारी सत्यापित कर सकते हैं।",
   "short_notes": [
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Disaster & Rescue Operations",
+      "question": "In which state did a coal mine blast occur, leading to rescue operations where 34 bodies have been recovered and about 20 workers are feared trapped?",
+      "question_hi": "किस राज्य में एक कोयला खदान में विस्फोट हुआ, जिसके बाद बचाव अभियान चलाया गया और 34 शव बरामद किए जा चुके हैं तथा लगभग 20 श्रमिकों के फंसे होने की आशंका है?",
+      "answer": "West Bengal",
+      "answer_hi": "पश्चिम बंगाल",
+      "text": "In which state did a coal mine blast occur, leading to rescue operations where 34 bodies have been recovered and about 20 workers are feared trapped?",
+      "text_hi": "किस राज्य में एक कोयला खदान में विस्फोट हुआ, जिसके बाद बचाव अभियान चलाया गया और 34 शव बरामद किए जा चुके हैं तथा लगभग 20 श्रमिकों के फंसे होने की आशंका है?",
+      "additional_facts": [
+        "Rescue teams worked overnight to reach deeper areas of the mine where workers were trapped following the blast.",
+        "Opposition parties and representatives have called for special discussions regarding industrial safety and mining tragedies in ongoing parliamentary sessions."
+      ],
+      "additional_facts_hi": [
+        "खदान के उन गहरे क्षेत्रों तक पहुँचने के लिए बचाव दलों ने रातभर काम किया जहाँ विस्फोट के बाद श्रमिक फंसे हुए थे।",
+        "विपक्षी दलों और प्रतिनिधियों ने चल रहे संसदीय सत्रों में औद्योगिक सुरक्षा और खनन त्रासदियों पर विशेष चर्चा की मांग की है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "International Relations",
+      "question": "Which country's Defence Minister is scheduled to visit India on December 21-22, 2026, to hold bilateral talks with Defence Minister Rajnath Singh?",
+      "question_hi": "किस देश के रक्षा मंत्री 21-22 दिसंबर 2026 को रक्षा मंत्री राजनाथ सिंह के साथ द्विपक्षीय वार्ता करने के लिए भारत आने वाले हैं?",
+      "answer": "Egypt",
+      "answer_hi": "मिस्र (Egypt)",
+      "text": "Which country's Defence Minister is scheduled to visit India on December 21-22, 2026, to hold bilateral talks with Defence Minister Rajnath Singh?",
+      "text_hi": "किस देश के रक्षा मंत्री 21-22 दिसंबर 2026 को रक्षा मंत्री राजनाथ सिंह के साथ द्विपक्षीय वार्ता करने के लिए भारत आने वाले हैं?",
+      "additional_facts": [
+        "The visit underscores the growing momentum and commitment in India-Egypt defence cooperation.",
+        "High-level military exchanges between India and Egypt have expanded significantly in recent years, including joint exercises like Exercise Cyclone."
+      ],
+      "additional_facts_hi": [
+        "यह यात्रा भारत-मिस्र रक्षा सहयोग में बढ़ती गति और प्रतिबद्धता को रेखांकित करती है।",
+        "हाल के वर्षों में भारत और मिस्र के बीच उच्च स्तरीय सैन्य आदान-प्रदान में काफी विस्तार हुआ है, जिसमें 'अभ्यास चक्रवात' (Exercise Cyclone) जैसे संयुक्त अभ्यास शामिल हैं।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Banking & Finance",
+      "question": "Which public sector bank reported a major cyber security fraud involving ₹92 crore through 1,113 unauthorized transactions after tampering with OTP and 'maker-checker' systems?",
+      "question_hi": "किस सार्वजनिक क्षेत्र के बैंक ने ओटीपी और 'मेकर-चेकर' सिस्टम से छेड़छाड़ के बाद 1,113 अनधिकृत लेनदेन के माध्यम से ₹92 करोड़ की बड़ी साइबर सुरक्षा धोखाधड़ी की सूचना दी है?",
+      "answer": "Bank of Maharashtra",
+      "answer_hi": "बैंक ऑफ महाराष्ट्र",
+      "text": "Which public sector bank reported a major cyber security fraud involving ₹92 crore through 1,113 unauthorized transactions after tampering with OTP and 'maker-checker' systems?",
+      "text_hi": "किस सार्वजनिक क्षेत्र के बैंक ने ओटीपी और 'मेकर-चेकर' सिस्टम से छेड़छाड़ के बाद 1,113 अनधिकृत लेनदेन के माध्यम से ₹92 करोड़ की बड़ी साइबर सुरक्षा धोखाधड़ी की सूचना दी है?",
+      "additional_facts": [
+        "The illicit funds were transferred across accounts spread over 57 different banks.",
+        "The bank stated that the cyber incident is not expected to have a material impact on its overall business continuity and operations."
+      ],
+      "additional_facts_hi": [
+        "अवैध धनराशि को 57 अलग-अलग बैंकों में फैली खातों में स्थानांतरित किया गया था।",
+        "बैंक ने बयान दिया कि इस साइबर घटना से उसकी समग्र व्यावसायिक निरंतरता और संचालन पर कोई बड़ा प्रभाव पड़ने की उम्मीद नहीं है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Culture & Religion",
+      "question": "The holy gateway known as 'Paramapadhavaasal' is opened during the grand celebrations of which major auspicious festival observed at Srirangam and Vizianagaram temples?",
+      "question_hi": "श्रीरंगम और विजयनगरम मंदिरों में मनाए जाने वाले किस प्रमुख शुभ त्योहार के दौरान 'परमपदवासल' नामक पवित्र द्वार खोला जाता है?",
+      "answer": "Vaikunta Ekadasi (Mukkoti Ekadasi)",
+      "answer_hi": "वैकुंठ एकादशी (मुक्कोटी एकादशी)",
+      "text": "The holy gateway known as 'Paramapadhavaasal' is opened during the grand celebrations of which major auspicious festival observed at Srirangam and Vizianagaram temples?",
+      "text_hi": "श्रीरंगम और विजयनगरम मंदिरों में मनाए जाने वाले किस प्रमुख शुभ त्योहार के दौरान 'परमपदवासल' नामक पवित्र द्वार खोला जाता है?",
+      "additional_facts": [
+        "Thousands of devotees thronged temples to offer special prayers and pass through the holy gateway during the early hours.",
+        "Vaikunta Ekadasi is dedicated to Lord Vishnu and holds immense significance in the Vaishnavite tradition."
+      ],
+      "additional_facts_hi": [
+        "तड़के विशेष प्रार्थना करने और पवित्र द्वार से गुजरने के लिए हजारों भक्तों की भीड़ मंदिरों में उमड़ी।",
+        "वैकुंठ एकादशी भगवान विष्णु को समर्पित है और वैष्णव परंपरा में इसका अत्यधिक महत्व है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "question": "Which country won the DOTA 2 Gold medal at the IESF World Esports Championship 2026?",
+      "question_hi": "IESF विश्व ईस्पोर्ट्स चैंपियनशिप 2026 में किस देश ने DOTA 2 का स्वर्ण पदक जीता?",
+      "answer": "Indonesia",
+      "answer_hi": "इंडोनेशिया",
+      "text": "Which country won the DOTA 2 Gold medal at the IESF World Esports Championship 2026?",
+      "text_hi": "IESF विश्व ईस्पोर्ट्स चैंपियनशिप 2026 में किस देश ने DOTA 2 का स्वर्ण पदक जीता?",
+      "additional_facts": [
+        "The International Esports Federation (IESF) organizes the World Esports Championships annually across multiple competitive gaming titles.",
+        "Esports has seen a massive surge in competitive infrastructure and mainstream recognition across Southeast Asia."
+      ],
+      "additional_facts_hi": [
+        "इंटरनेशनल ईस्पोर्ट्स फेडरेशन (IESF) कई प्रतिस्पर्धी गेमिंग शीर्षकों में वार्षिक विश्व ईस्पोर्ट्स चैंपियनशिप का आयोजन करता है।",
+        "दक्षिण पूर्व एशिया में ईस्पोर्ट्स के प्रतिस्पर्धी बुनियादी ढांचे और मुख्यधारा की मान्यता में भारी वृद्धि देखी गई है।"
+      ],
+      "verified_sources": [],
+      "cross_verified": false
+    },
     {
       "date": "20 Dec 2026",
       "region": "India",
@@ -1179,29 +1292,6 @@
       "additional_facts_hi": [
         "जांचकर्ताओं ने आरोपियों से जुड़े कई होटलों की जांच के लिए अपने दायरे का विस्तार किया है।",
         "पुलिस फरार संदिग्धों को उपलब्ध कराए गए वित्तीय लेन-देन और सहायता की सक्रिय रूप से जांच कर रही है।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
-    },
-    {
-      "date": "19 Dec 2026",
-      "region": "India",
-      "category": "Disaster & Rescue Operations",
-      "question": "How many bodies were successfully recovered by rescue teams following the major mine explosion in West Bengal, out of the total 42 reported victims?",
-      "question_hi": "पश्चिम बंगाल में हुए बड़े खदान विस्फोट के बाद कुल 42 रिपोर्ट किए गए पीड़ितों में से बचाव दल द्वारा कितने शवों को सफलतापूर्वक बरामद किया गया?",
-      "answer": "34 bodies.",
-      "answer_hi": "34 शव।",
-      "text": "How many bodies were successfully recovered by rescue teams following the major mine explosion in West Bengal, out of the total 42 reported victims?",
-      "text_hi": "पश्चिम बंगाल में हुए बड़े खदान विस्फोट के बाद कुल 42 रिपोर्ट किए गए पीड़ितों में से बचाव दल द्वारा कितने शवों को सफलतापूर्वक बरामद किया गया?",
-      "additional_facts": [
-        "Search and rescue operations continue in deeper sectors of the mine where more workers are feared trapped.",
-        "Efforts are simultaneously underway to retrieve the remaining located bodies from inside the mine."
-      ],
-      "additional_facts_hi": [
-        "खदान के गहरे क्षेत्रों में तलाश और बचाव अभियान जारी है जहाँ और अधिक श्रमिकों के फंसे होने की आशंका है।",
-        "खदान के अंदर से शेष पाए गए शवों को बाहर निकालने के प्रयास भी साथ-साथ चल रहे हैं।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -2307,10 +2397,11 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true
     },
     {
@@ -2427,10 +2518,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -2488,10 +2577,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -2503,8 +2590,8 @@
       "is_pib": false,
       "title": "High-Level Panel Formed Following Fatal Methane Blast at Chinakuri Coal Mine",
       "title_hi": "चिनकुरी कोयला खदान में घातक मीथेन विस्फोट के बाद उच्च स्तरीय पैनल का गठन",
-      "details": "• Event Date & Context: 18-20 Dec 2026 — The Central Government formed a high-level inquiry committee to investigate the fatal methane gas explosion at the Chinakuri No. 3 coal mine in Asansol, West Bengal.\n• Major Highlights & Figures: The death toll reached 42, with 34 bodies recovered and 20 workers initially trapped 116 hours post-explosion; operations faced toxic gas accumulation and a 12-hour ventilation repair halt.\n• Significance / Impact: Highlights critical industrial safety lapses and severe underground mining hazards, prompting rigorous nationwide safety audits and enhanced disaster response mechanisms.\n• Exam Point: Governed by the Directorate General of Mines Safety (DGMS) under the Mines Act, 1952; Asansol in Paschim Bardhaman district is among India's earliest coal-mining belts.\n• Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 18-20 Dec 2026 — केंद्र सरकार ने पश्चिम बंगाल के आसनसोल स्थित चिनकुरी नंबर 3 कोयला खदान में घातक मीथेन विस्फोट की जांच के लिए उच्च स्तरीय समिति का गठन किया।\n• प्रमुख तथ्य व आँकड़े: मृतकों की संख्या 42 हुई, 34 शव बरामद, 20 श्रमिक 116 घंटे फंसे रहे; जहरीली गैस और वेंटिलेशन मरम्मत के कारण 12 घंटे की रोक लगी।\n• महत्व व प्रभाव: गंभीर औद्योगिक सुरक्षा चूकों को उजागर करता है, जिससे देश भर में कड़े सुरक्षा ऑडिट की आवश्यकता है।\n• परीक्षा बिंदु: खान अधिनियम, 1952 के तहत खान सुरक्षा महानिदेशालय (DGMS) द्वारा शासित; पश्चिम बर्धमान जिले का आसनसोल भारत के शुरुआती कोयला खनन बेल्टों में शामिल है।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details": "• Event Date & Context: 18-20 Dec 2026 — The Central Government formed a high-level inquiry committee to investigate the fatal methane gas explosion at the Chinakuri No. 3 coal mine in Asansol, West Bengal.\n• Major Highlights & Figures: The death toll reached 42, with 34 bodies recovered and 20 workers initially trapped for 116 hours; operations faced toxic gas accumulation and a 12-hour ventilation repair halt.\n• Significance / Impact: Highlights critical industrial safety lapses and severe underground hazards, prompting rigorous nationwide safety audits and demands for special parliamentary discussions.\n• Exam Point: Governed by the Directorate General of Mines Safety (DGMS) under the Mines Act, 1952; Asansol in Paschim Bardhaman district is among India's earliest coal-mining belts.\n• Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 18-20 Dec 2026 — केंद्र सरकार ने पश्चिम बंगाल के आसनसोल स्थित चिनकुरी नंबर 3 कोयला खदान में घातक मीथेन विस्फोट की जांच के लिए उच्च स्तरीय समिति का गठन किया।\n• प्रमुख तथ्य व आँकड़े: मृतकों की संख्या 42 हुई, 34 शव बरामद, 20 श्रमिक 116 घंटे फंसे रहे; जहरीली गैस संचय और 12 घंटे की वेंटिलेशन मरम्मत के कारण रोक लगी।\n• महत्व व प्रभाव: गंभीर औद्योगिक सुरक्षा चूकों को उजागर करता है, जिससे देश भर में कड़े सुरक्षा ऑडिट और विशेष संसदीय चर्चा की मांग उठी है।\n• परीक्षा बिंदु: खान अधिनियम, 1952 के तहत खान सुरक्षा महानिदेशालय (DGMS) द्वारा शासित; पश्चिम बर्धमान जिले का आसनसोल भारत के शुरुआती कोयला खनन बेल्टों में शामिल है।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "lang_hi": "चिनकुरी कोयला खदान में घातक मीथेन विस्फोट के बाद उच्च स्तरीय पैनल का गठन",
       "additional_facts": [
         "The Central Government constituted a high-level inquiry committee to investigate the Chinakuri No. 3 coal mine methane blast in Asansol, West Bengal.",
@@ -2611,8 +2698,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -2670,13 +2759,189 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "International Relations",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Egypt Defence Minister Visit to India",
+      "title_hi": "मिस्र के रक्षा मंत्री की भारत यात्रा",
+      "details": "• Event Date & Context: 21 Dec 2026 – 22 Dec 2026 — Egypt’s Defence Minister is scheduled to visit India to hold high-level bilateral talks with Defence Minister Rajnath Singh.\n• Major Highlights & Figures: The visit aims to strengthen the growing momentum in India-Egypt defence cooperation and expand strategic ties.\n• Significance / Impact: This visit reflects the mutual commitment of both nations to deepen their defence partnership and regional security collaboration.\n• Exam Point: India-Egypt defence cooperation is a key pillar of the strategic partnership between the two nations in the MENA region.\n• Additional Facts:\n➤ Egypt's Defence Minister is scheduled to visit India from 21 Dec to 22 Dec 2026.\n➤ Bilateral talks will be held with Indian Defence Minister Rajnath Singh to expand strategic ties.\n➤ India-Egypt defence cooperation serves as a key pillar in the MENA region.\n• Official Website: https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 21 Dec 2026 – 22 Dec 2026 — मिस्र के रक्षा मंत्री भारत की यात्रा पर आ रहे हैं, जहाँ वे रक्षा मंत्री राजनाथ सिंह के साथ द्विपक्षीय वार्ता करेंगे।\n• प्रमुख तथ्य व आँकड़े: यह यात्रा भारत-मिस्र रक्षा सहयोग में बढ़ती गति को मजबूत करने और रणनीतिक संबंधों का विस्तार करने के उद्देश्य से की जा रही है।\n• महत्व व प्रभाव: यह दोनों देशों की रक्षा साझेदारी और क्षेत्रीय सुरक्षा सहयोग को गहरा करने की प्रतिबद्धता को दर्शाता है।\n• परीक्षा बिंदु: भारत-मिस्र रक्षा सहयोग MENA क्षेत्र में दोनों देशों के बीच रणनीतिक साझेदारी का एक प्रमुख स्तंभ है।\n• अतिरिक्त तथ्य:\n➤ मिस्र के रक्षा मंत्री 21 दिसंबर से 22 दिसंबर 2026 तक भारत की यात्रा पर आने वाले हैं।\n➤ रणनीतिक संबंधों का विस्तार करने के लिए रक्षा मंत्री राजनाथ सिंह के साथ द्विपक्षीय वार्ता की जाएगी।\n➤ भारत-मिस्र रक्षा सहयोग MENA क्षेत्र में एक प्रमुख स्तंभ के रूप में कार्य करता है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
+      "lang_hi": "मिस्र के रक्षा मंत्री की भारत यात्रा",
+      "additional_facts": [
+        "Egypt's Defence Minister is scheduled to visit India from 21 Dec to 22 Dec 2026.",
+        "Bilateral talks will be held with Indian Defence Minister Rajnath Singh to expand strategic ties.",
+        "India-Egypt defence cooperation serves as a key pillar in the MENA region."
+      ],
+      "additional_facts_hi": [
+        "मिस्र के रक्षा मंत्री 21 दिसंबर से 22 दिसंबर 2026 तक भारत की यात्रा पर आने वाले हैं।",
+        "रणनीतिक संबंधों का विस्तार करने के लिए रक्षा मंत्री राजनाथ सिंह के साथ द्विपक्षीय वार्ता की जाएगी।",
+        "भारत-मिस्र रक्षा सहयोग MENA क्षेत्र में एक प्रमुख स्तंभ के रूप में कार्य करता है।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.greentribunal.gov.in/"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "greentribunal.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "greentribunal.gov.in",
+          "label": "www.greentribunal.gov.in",
+          "url": "https://www.greentribunal.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
-        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
-      "merged_updated": true
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Banking & Finance",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Bank of Maharashtra Cyber Fraud Incident",
+      "title_hi": "बैंक ऑफ महाराष्ट्र साइबर धोखाधड़ी मामला",
+      "details": "• Event Date & Context: 20 Dec 2026 — A major cyber security incident at the Bank of Maharashtra resulted in the theft of ₹92 crore through 1,113 unauthorized transactions.\n• Major Highlights & Figures: Perpetrators tampered with the OTP and ‘maker-checker’ systems to transfer funds to accounts across 57 different banks.\n• Significance / Impact: The bank has initiated remedial measures and stated that the incident is not expected to have a material impact on its overall business continuity.\n• Exam Point: The incident highlights vulnerabilities in digital banking authentication protocols like OTP and internal 'maker-checker' authorization workflows.\n• Additional Facts:\n➤ A cyber security incident at Bank of Maharashtra resulted in the theft of ₹92 crore.\n➤ Funds were illicitly transferred across 57 different banks through 1,113 unauthorized transactions.\n➤ Perpetrators tampered with digital banking OTP and 'maker-checker' authorization protocols.\n• Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — बैंक ऑफ महाराष्ट्र में एक बड़ी साइबर सुरक्षा घटना हुई, जिसमें 1,113 अनधिकृत लेनदेन के माध्यम से ₹92 करोड़ की चोरी हुई।\n• प्रमुख तथ्य व आँकड़े: अपराधियों ने ओटीपी (OTP) और 'मेकर-चेकर' सिस्टम के साथ छेड़छाड़ कर 57 अलग-अलग बैंकों के खातों में धनराशि स्थानांतरित की।\n• महत्व व प्रभाव: बैंक ने सुधारात्मक उपाय शुरू कर दिए हैं और कहा है कि इस घटना का बैंक के परिचालन पर कोई बड़ा प्रभाव पड़ने की उम्मीद नहीं है।\n• परीक्षा बिंदु: यह घटना ओटीपी और आंतरिक 'मेकर-चेकर' प्राधिकरण वर्कफ़्लो जैसे डिजिटल बैंकिंग प्रमाणीकरण प्रोटोकॉल की कमजोरियों को उजागर करती है।\n• अतिरिक्त तथ्य:\n➤ बैंक ऑफ महाराष्ट्र में हुई साइबर सुरक्षा घटना में ₹92 करोड़ की चोरी हुई।\n➤ 1,113 अनधिकृत लेनदेन के माध्यम से 57 अलग-अलग बैंकों में धन राशि स्थानांतरित की गई।\n➤ अपराधियों ने डिजिटल बैंकिंग के ओटीपी और 'मेकर-चेकर' प्राधिकरण प्रोटोकॉल के साथ छेड़छाड़ की।\n• आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "बैंक ऑफ महाराष्ट्र साइबर धोखाधड़ी मामला",
+      "additional_facts": [
+        "A cyber security incident at Bank of Maharashtra resulted in the theft of ₹92 crore.",
+        "Funds were illicitly transferred across 57 different banks through 1,113 unauthorized transactions.",
+        "Perpetrators tampered with digital banking OTP and 'maker-checker' authorization protocols."
+      ],
+      "additional_facts_hi": [
+        "बैंक ऑफ महाराष्ट्र में हुई साइबर सुरक्षा घटना में ₹92 करोड़ की चोरी हुई।",
+        "1,113 अनधिकृत लेनदेन के माध्यम से 57 अलग-अलग बैंकों में धन राशि स्थानांतरित की गई।",
+        "अपराधियों ने डिजिटल बैंकिंग के ओटीपी और 'मेकर-चेकर' प्राधिकरण प्रोटोकॉल के साथ छेड़छाड़ की।"
+      ],
+      "official_source_url": "https://www.rbi.org.in/",
+      "official_source_domain": "rbi.org.in",
+      "official_source_urls": [
+        "https://www.rbi.org.in/",
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "rbi.org.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Culture & Religion",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Vaikunta Ekadasi Celebrations",
+      "title_hi": "वैकुंठ एकादशी उत्सव",
+      "details": "• Event Date & Context: 20 Dec 2026 — Devotees gathered in large numbers at Srirangam and Vizianagaram temples to observe the auspicious occasion of Vaikunta Ekadasi.\n• Major Highlights & Figures: At Srirangam, the ‘Paramapadhavaasal’ (holy gateway) was opened, and the deity Sri Namperumal was taken in a grand procession.\n• Significance / Impact: Mukkoti Ekadasi is a significant religious event in South India, drawing thousands of pilgrims for special prayers and darshan.\n• Exam Point: Vaikunta Ekadasi is dedicated to Lord Vishnu and is believed to be the day the gates of Vaikuntha (heaven) are opened.\n• Additional Facts:\n➤ Vaikunta Ekadasi was observed with large gatherings at Srirangam and Vizianagaram temples.\n➤ The holy gateway known as 'Paramapadhavaasal' was opened during the Srirangam celebrations.\n➤ The festival is dedicated to Lord Vishnu, marking the auspicious opening of the gates of Vaikuntha.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — वैकुंठ एकादशी के शुभ अवसर पर श्रीरंगम और विजयनगरम के मंदिरों में भक्तों की भारी भीड़ उमड़ी।\n• प्रमुख तथ्य व आँकड़े: श्रीरंगम में 'परमपदवासल' (पवित्र द्वार) खोला गया और भगवान श्री नामपेरुमल को भव्य जुलूस में ले जाया गया।\n• महत्व व प्रभाव: मुक्कोटी एकादशी दक्षिण भारत में एक महत्वपूर्ण धार्मिक आयोजन है, जो विशेष प्रार्थनाओं और दर्शन के लिए हजारों तीर्थयात्रियों को आकर्षित करता है।\n• परीक्षा बिंदु: वैकुंठ एकादशी भगवान विष्णु को समर्पित है और माना जाता है कि इस दिन वैकुंठ (स्वर्ग) के द्वार खुलते हैं।\n• अतिरिक्त तथ्य:\n➤ श्रीरंगम और विजयनगरम के मंदिरों में भारी भीड़ के साथ वैकुंठ एकादशी मनाई गई।\n➤ श्रीरंगम के उत्सव के दौरान 'परमपदवासल' नामक पवित्र द्वार खोला गया।\n➤ यह त्योहार भगवान विष्णु को समर्पित है, जो वैकुंठ के द्वारों के शुभ खुलने का प्रतीक है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "वैकुंठ एकादशी उत्सव",
+      "additional_facts": [
+        "Vaikunta Ekadasi was observed with large gatherings at Srirangam and Vizianagaram temples.",
+        "The holy gateway known as 'Paramapadhavaasal' was opened during the Srirangam celebrations.",
+        "The festival is dedicated to Lord Vishnu, marking the auspicious opening of the gates of Vaikuntha."
+      ],
+      "additional_facts_hi": [
+        "श्रीरंगम और विजयनगरम के मंदिरों में भारी भीड़ के साथ वैकुंठ एकादशी मनाई गई।",
+        "श्रीरंगम के उत्सव के दौरान 'परमपदवासल' नामक पवित्र द्वार खोला गया।",
+        "यह त्योहार भगवान विष्णु को समर्पित है, जो वैकुंठ के द्वारों के शुभ खुलने का प्रतीक है।"
+      ],
+      "official_source_url": "https://www.education.gov.in/",
+      "official_source_domain": "education.gov.in",
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "education.gov.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "20 Dec 2026",
@@ -2732,10 +2997,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -2792,10 +3055,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -2852,10 +3113,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3141,7 +3400,7 @@
       "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.rbi.org.in/",
       "verified_sources": [
-        "Economic Times"
+        "The Hindu"
       ],
       "source_verification_count": 1,
       "cross_verified": false
@@ -3317,10 +3576,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3430,10 +3687,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3783,10 +4038,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3905,11 +4158,10 @@
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "19 Dec 2026",
@@ -4142,11 +4394,10 @@
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "19 Dec 2026",
@@ -4202,8 +4453,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.mohfw.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -4436,11 +4689,10 @@
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "19 Dec 2026",
@@ -4496,10 +4748,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4616,10 +4866,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://highcourtchd.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://highcourtchd.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4736,10 +4984,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -4848,10 +5094,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4908,10 +5152,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5021,10 +5263,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5081,10 +5321,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.rbi.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5141,10 +5379,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.mohfw.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5201,8 +5437,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5260,7 +5498,7 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu"
+        "LiveMint"
       ],
       "source_verification_count": 1,
       "cross_verified": false
@@ -5320,11 +5558,10 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "no_word_cap": true
     },
     {
@@ -5559,10 +5796,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5619,8 +5854,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5675,8 +5912,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -5794,10 +6033,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5854,10 +6091,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -5975,14 +6210,116 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     }
   ],
   "long_form_items": [
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Bank of Maharashtra Cyber Security Breach and Financial Fraud Analysis",
+      "title_hi": "बैंक ऑफ महाराष्ट्र साइबर सुरक्षा उल्लंघन और वित्तीय धोखाधड़ी विश्लेषण",
+      "details": "• Event Date & Context: 20 Dec 2026 — • Incident Overview: A massive cyber fraud involving the Bank of Maharashtra has resulted in the unauthorized siphoning of approximately ₹92 crore. The breach involved the manipulation of the bank's internal 'maker-checker' system and OTP authentication protocols.\n• Modus Operandi: Perpetrators bypassed standard security layers, executing 1,113 fraudulent transactions. These funds were diverted into accounts spread across 57 different banks, indicating a highly coordinated and sophisticated financial crime network.\n• Institutional Response: The bank has officially stated that it has initiated internal investigations and implemented corrective measures. Management asserts that the incident is not expected to have a material impact on the bank's overall operations or business continuity.\n• Regulatory & Security Implications: The breach highlights critical vulnerabilities in the 'maker-checker' authorization framework, which is a cornerstone of banking security. It raises questions regarding the robustness of digital infrastructure against advanced persistent threats (APTs) and the necessity for enhanced real-time transaction monitoring.\n• Exam Perspective: This case serves as a case study for banking security protocols, the role of the RBI in monitoring cyber-resilience, and the legal framework governing digital financial frauds under the IT Act and IPC.\n• Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — • घटना का अवलोकन: बैंक ऑफ महाराष्ट्र से जुड़े एक बड़े साइबर धोखाधड़ी में लगभग 92 करोड़ रुपये की अवैध निकासी हुई है। इस उल्लंघन में बैंक की आंतरिक 'मेकर-चेकर' प्रणाली और ओटीपी प्रमाणीकरण प्रोटोकॉल के साथ छेड़छाड़ की गई।\n• कार्यप्रणाली: अपराधियों ने मानक सुरक्षा परतों को दरकिनार करते हुए 1,113 धोखाधड़ी वाले लेनदेन किए। ये धनराशि 57 विभिन्न बैंकों में फैले खातों में स्थानांतरित की गई, जो एक अत्यधिक समन्वित और परिष्कृत वित्तीय अपराध नेटवर्क की ओर इशारा करती है।\n• संस्थागत प्रतिक्रिया: बैंक ने आधिकारिक तौर पर कहा है कि उसने आंतरिक जांच शुरू कर दी है और सुधारात्मक उपाय लागू किए हैं। प्रबंधन का दावा है कि इस घटना का बैंक के समग्र संचालन या व्यावसायिक निरंतरता पर कोई महत्वपूर्ण प्रभाव पड़ने की उम्मीद नहीं है।\n• नियामक और सुरक्षा निहितार्थ: यह उल्लंघन 'मेकर-चेकर' प्राधिकरण ढांचे में महत्वपूर्ण कमजोरियों को उजागर करता है, जो बैंकिंग सुरक्षा की आधारशिला है। यह उन्नत खतरों (APTs) के खिलाफ डिजिटल बुनियादी ढांचे की मजबूती और वास्तविक समय में लेनदेन की निगरानी की आवश्यकता पर सवाल उठाता है।\n• परीक्षा दृष्टिकोण: यह मामला बैंकिंग सुरक्षा प्रोटोकॉल, साइबर-लचीलेपन की निगरानी में आरबीआई की भूमिका, और आईटी अधिनियम तथा आईपीसी के तहत डिजिटल वित्तीय धोखाधड़ी को नियंत्रित करने वाले कानूनी ढांचे के लिए एक केस स्टडी के रूप में कार्य करता है।\n• आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "बैंक ऑफ महाराष्ट्र साइबर सुरक्षा उल्लंघन और वित्तीय धोखाधड़ी विश्लेषण",
+      "official_source_url": "https://www.rbi.org.in/",
+      "official_source_domain": "rbi.org.in",
+      "official_source_urls": [
+        "https://www.rbi.org.in/",
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "rbi.org.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "International Relations",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "India-Egypt Defence Cooperation and Strategic Engagement",
+      "title_hi": "भारत-मिस्र रक्षा सहयोग और रणनीतिक जुड़ाव",
+      "details": "• Event Date & Context: 20 Dec 2026 — • Diplomatic Schedule: Egypt’s Defence Minister is scheduled to visit India on December 21-22, 2026, to hold high-level bilateral talks with the Indian Defence Minister, Rajnath Singh.\n• Strategic Context: The visit is part of a broader effort to deepen the 'growing momentum' in India-Egypt defence ties. Both nations are committed to expanding cooperation in military training, joint exercises, and defence industrial collaboration.\n• Key Focus Areas: Discussions are expected to cover regional security in the Middle East and North Africa (MENA) region, maritime security in the Red Sea, and potential technology transfers in the defence manufacturing sector.\n• Bilateral Significance: Egypt remains a critical partner for India in the Arab world and Africa. Strengthening these ties is seen as a strategic move to enhance India's influence in the Indian Ocean Region (IOR) and beyond.\n• Exam Perspective: This visit is significant for understanding India's 'Look West' policy, the strategic importance of the Suez Canal, and India's growing role as a net security provider in the region.\n• Official Website: https://www.mod.gov.in/, https://www.mea.gov.in/, http://yas.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — • राजनयिक कार्यक्रम: मिस्र के रक्षा मंत्री 21-22 दिसंबर, 2026 को भारत का दौरा करेंगे, जहाँ वे भारतीय रक्षा मंत्री राजनाथ सिंह के साथ उच्च-स्तरीय द्विपक्षीय वार्ता करेंगे।\n• रणनीतिक संदर्भ: यह यात्रा भारत-मिस्र रक्षा संबंधों में 'बढ़ती गति' को गहरा करने के व्यापक प्रयास का हिस्सा है। दोनों देश सैन्य प्रशिक्षण, संयुक्त अभ्यास और रक्षा औद्योगिक सहयोग में सहयोग का विस्तार करने के लिए प्रतिबद्ध हैं।\n• प्रमुख फोकस क्षेत्र: चर्चाओं में मध्य पूर्व और उत्तरी अफ्रीका (MENA) क्षेत्र में क्षेत्रीय सुरक्षा, लाल सागर में समुद्री सुरक्षा और रक्षा विनिर्माण क्षेत्र में संभावित प्रौद्योगिकी हस्तांतरण को शामिल किए जाने की उम्मीद है।\n• द्विपक्षीय महत्व: मिस्र अरब दुनिया और अफ्रीका में भारत के लिए एक महत्वपूर्ण भागीदार बना हुआ है। इन संबंधों को मजबूत करना हिंद महासागर क्षेत्र (IOR) और उससे आगे भारत के प्रभाव को बढ़ाने के लिए एक रणनीतिक कदम के रूप में देखा जा रहा है।\n• परीक्षा दृष्टिकोण: यह यात्रा भारत की 'लुक वेस्ट' नीति, स्वेज नहर के रणनीतिक महत्व और क्षेत्र में एक शुद्ध सुरक्षा प्रदाता के रूप में भारत की बढ़ती भूमिका को समझने के लिए महत्वपूर्ण है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.mea.gov.in/, http://yas.gov.in/",
+      "lang_hi": "भारत-मिस्र रक्षा सहयोग और रणनीतिक जुड़ाव",
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.mea.gov.in/",
+        "http://yas.gov.in/"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "mea.gov.in",
+        "yas.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "mea.gov.in",
+          "label": "www.mea.gov.in",
+          "url": "https://www.mea.gov.in/"
+        },
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.mea.gov.in/, http://yas.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.mea.gov.in/, http://yas.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true
+    },
     {
       "date": "20 Dec 2026",
       "region": "India",
@@ -6027,12 +6364,9 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.greentribunal.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.greentribunal.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "Economic Times",
-        "The Hindu"
-      ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -6080,10 +6414,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.indiapost.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.indiapost.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -6096,8 +6428,8 @@
       "is_long_form": true,
       "title": "Analysis of Dowry Practices Among India's Educated Elite",
       "title_hi": "भारत के शिक्षित अभिजात वर्ग में दहेज प्रथा का विश्लेषण",
-      "details": "• Event Date & Context: 20 Dec 2026 — Context: Despite increasing literacy rates and economic modernization, the practice of dowry persists within India's educated elite, evolving from traditional demands to modern financial expectations under the purview of the Ministry of Women and Child Development (MoWCD).\n• Evolving Nature of Demands: The practice has shifted from simple gold and cash to sophisticated financial instruments. Demands now include: 1. Funding for private business ventures, 2. Clearing of high-interest student loans, 3. Down payments for luxury real estate, 4. Investment in professional certifications or overseas relocation costs.\n• Socio-Economic Drivers: The 'pricing' of grooms is directly correlated with their educational attainment and professional status. Higher professional degrees are viewed as assets that command a higher dowry value in the matrimonial market.\n• Legal Framework: The Dowry Prohibition Act, 1961 (Act No. 28 of 1961), amended in 1984 and 1986, remains the primary legislation penalizing the giving and taking of dowry, alongside Section 85 of the Bharatiya Nyaya Sanhita, 2023 (formerly Section 498A of the IPC). Official portal: https://wcd.nic.in/\n• Official Website: https://www.mod.gov.in/, https://www.mohfw.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — संदर्भ: साक्षरता दर और आर्थिक आधुनिकीकरण में वृद्धि के बावजूद, महिला एवं बाल विकास मंत्रालय (MoWCD) के दायरे में, भारत के शिक्षित अभिजात वर्ग में दहेज प्रथा बनी हुई है, जो पारंपरिक मांगों से आधुनिक वित्तीय अपेक्षाओं में बदल गई है।\n• मांगों की बदलती प्रकृति: यह प्रथा अब केवल सोने और नकदी तक सीमित नहीं है। नई मांगों में शामिल हैं: 1. निजी व्यावसायिक उपक्रमों के लिए फंडिंग, 2. उच्च-ब्याज वाले छात्र ऋणों का भुगतान, 3. लक्जरी रियल एस्टेट के लिए डाउन पेमेंट, 4. पेशेवर प्रमाणपत्रों या विदेश में स्थानांतरण लागत का खर्च।\n• सामाजिक-आर्थिक कारक: दूल्हों की 'कीमत' सीधे उनकी शैक्षिक योग्यता और पेशेवर स्थिति से जुड़ी है। उच्च पेशेवर डिग्री को ऐसी संपत्ति के रूप में देखा जाता है जो विवाह बाजार में उच्च दहेज मूल्य रखती है।\n• कानूनी ढांचा: दहेज निषेध अधिनियम, 1961 (1961 का अधिनियम संख्या 28), जिसे 1984 और 1986 में संशोधित किया गया, दहेज देने और लेने को दंडित करने वाला प्राथमिक कानून बना हुआ है, जिसके साथ भारतीय न्याय संहिता, 2023 की धारा 85 (पूर्व में आईपीसी की धारा 498ए) भी लागू होती है। आधिकारिक पोर्टल: https://wcd.nic.in/\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.mohfw.gov.in/",
+      "details": "• Event Date & Context: Published as part of ongoing socio-legal assessments overseen by the Ministry of Women and Child Development (MoWCD) regarding the persistence of dowry practices among India's educated elite.\n• Evolving Nature of Demands: The practice has shifted from traditional gold and cash to sophisticated financial instruments, including funding for private business ventures, clearing of high-interest student loans, luxury real estate down payments, and overseas relocation costs.\n• Socio-Economic Drivers: The 'pricing' of grooms correlates directly with professional status and educational attainment under the matrimonial market framework monitored by the Department of Social Justice and Empowerment.\n• Legal Framework: Governed strictly by the Dowry Prohibition Act, 1961 (Act No. 28 of 1961, as amended in 1984 and 1986) and Section 85 of the Bharatiya Nyaya Sanhita, 2023 (formerly Section 498A of the IPC). Official portal: https://wcd.nic.in/\n• Official Website: https://www.mod.gov.in/, https://www.mohfw.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: भारत के शिक्षित अभिजात वर्ग में दहेज प्रथा के बने रहने के संबंध में महिला एवं बाल विकास मंत्रालय (MoWCD) के अंतर्गत चल रहे सामाजिक-कानूनी मूल्यांकनों के हिस्से के रूप में प्रकाशित।\n• मांगों की बदलती प्रकृति: यह प्रथा पारंपरिक सोने और नकदी से बदलकर परिष्कृत वित्तीय उपकरणों, जैसे निजी व्यावसायिक उपक्रमों के लिए फंडिंग, उच्च-ब्याज वाले छात्र ऋणों का भुगतान, लक्जरी रियल एस्टेट डाउन पेमेंट, और विदेश में स्थानांतरण लागत तक पहुंच गई है।\n• सामाजिक-आर्थिक कारक: सामाजिक न्याय और अधिकारिता विभाग द्वारा निगरानी किए जाने वाले वैवाहिक बाजार ढांचे के तहत दूल्हों की 'कीमत' सीधे पेशेवर स्थिति और शैक्षिक योग्यता से जुड़ी होती है।\n• कानूनी ढांचा: दहेज निषेध अधिनियम, 1961 (1961 का अधिनियम संख्या 28, 1984 और 1986 में संशोधित) और भारतीय न्याय संहिता, 2023 की धारा 85 (पूर्व में आईपीसी की धारा 498ए) द्वारा सख्ती से शासित। आधिकारिक पोर्टल: https://wcd.nic.in/\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.mohfw.gov.in/",
       "lang_hi": "भारत के शिक्षित अभिजात वर्ग में दहेज प्रथा का विश्लेषण",
       "official_source_url": "https://www.mod.gov.in/",
       "official_source_domain": "mod.gov.in",
@@ -6125,10 +6457,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.mohfw.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "additional_facts": [
         "The Dowry Prohibition Act, 1961 (Act No. 28 of 1961) received the assent of the President on May 20, 1961, and came into force on July 1, 1961.",
@@ -6290,11 +6620,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "verified_sources": [
-        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -6342,10 +6671,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -6498,10 +6825,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -6550,12 +6875,9 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [
-        "The Hindu",
-        "Economic Times"
-      ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -6604,10 +6926,11 @@
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://sansad.in/ls, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://sansad.in/ls, https://www.mod.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -6707,10 +7030,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.dst.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.dst.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -7076,10 +7397,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.isro.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.isro.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -7232,10 +7551,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/, https://www.indiabudget.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -7284,8 +7601,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -7334,10 +7653,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.dst.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.dst.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [
-        "Economic Times"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -7490,10 +7807,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -7542,10 +7857,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -7612,6 +7925,64 @@
       "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Economy & Statistics",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Quarterly Estimates of Gross Domestic Product (Q2 2026-27)",
+      "title_hi": "सकल घरेलू उत्पाद के त्रैमासिक अनुमान (Q2 2026-27)",
+      "details": "• Event Date & Context: 20 Dec 2026 — The Ministry of Statistics and Programme Implementation (MoSPI) released the quarterly GDP estimates for the second quarter (July-September) of the financial year 2026-27.\n• Major Highlights & Figures: The data provides a comprehensive overview of sectoral performance, including Agriculture, Industry, and Services, reflecting the economic trajectory during the specified three-month period.\n• Significance / Impact: These estimates serve as a critical barometer for policymakers and investors to assess the health of the Indian economy and adjust fiscal or monetary strategies accordingly.\n• Exam Point: GDP estimates are compiled by the National Statistical Office (NSO) under MoSPI, utilizing data from various administrative sources and periodic surveys to ensure macroeconomic accuracy.\n• Additional Facts:\n➤ Released by the Ministry of Statistics and Programme Implementation (MoSPI) for the second quarter (July-September) of 2026-27.\n➤ Compiled by the National Statistical Office (NSO) under MoSPI using administrative sources and periodic surveys.\n➤ Covers sectoral performance across Agriculture, Industry, and Services to evaluate macroeconomic health.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय (MoSPI) ने वित्तीय वर्ष 2026-27 की दूसरी तिमाही (जुलाई-सितंबर) के लिए त्रैमासिक जीडीपी अनुमान जारी किए।\n• प्रमुख तथ्य व आँकड़े: यह डेटा कृषि, उद्योग और सेवा सहित क्षेत्रीय प्रदर्शन का व्यापक अवलोकन प्रदान करता है, जो निर्धारित तीन महीने की अवधि के दौरान आर्थिक प्रक्षेपवक्र को दर्शाता है।\n• महत्व व प्रभाव: ये अनुमान नीति निर्माताओं और निवेशकों के लिए भारतीय अर्थव्यवस्था के स्वास्थ्य का आकलन करने और तदनुसार राजकोषीय या मौद्रिक रणनीतियों को समायोजित करने के लिए एक महत्वपूर्ण बैरोमीटर के रूप में कार्य करते हैं।\n• परीक्षा बिंदु: जीडीपी अनुमान MoSPI के तहत राष्ट्रीय सांख्यिकी कार्यालय (NSO) द्वारा संकलित किए जाते हैं, जो व्यापक आर्थिक सटीकता सुनिश्चित करने के लिए विभिन्न प्रशासनिक स्रोतों और आवधिक सर्वेक्षणों के डेटा का उपयोग करते हैं।\n• अतिरिक्त तथ्य:\n➤ वित्तीय वर्ष 2026-27 की दूसरी तिमाही (जुलाई-सितंबर) के लिए सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय (MoSPI) द्वारा जारी किया गया।\n➤ व्यापक आर्थिक सटीकता सुनिश्चित करने के लिए MoSPI के तहत राष्ट्रीय सांख्यिकी कार्यालय (NSO) द्वारा संकलित।\n➤ आर्थिक स्वास्थ्य का मूल्यांकन करने के लिए कृषि, उद्योग और सेवा क्षेत्रों के प्रदर्शन को कवर करता है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "lang_hi": "सकल घरेलू उत्पाद के त्रैमासिक अनुमान (Q2 2026-27)",
+      "additional_facts": [
+        "Released by the Ministry of Statistics and Programme Implementation (MoSPI) for the second quarter (July-September) of 2026-27.",
+        "Compiled by the National Statistical Office (NSO) under MoSPI using administrative sources and periodic surveys.",
+        "Covers sectoral performance across Agriculture, Industry, and Services to evaluate macroeconomic health."
+      ],
+      "additional_facts_hi": [
+        "वित्तीय वर्ष 2026-27 की दूसरी तिमाही (जुलाई-सितंबर) के लिए सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय (MoSPI) द्वारा जारी किया गया।",
+        "व्यापक आर्थिक सटीकता सुनिश्चित करने के लिए MoSPI के तहत राष्ट्रीय सांख्यिकी कार्यालय (NSO) द्वारा संकलित।",
+        "आर्थिक स्वास्थ्य का मूल्यांकन करने के लिए कृषि, उद्योग और सेवा क्षेत्रों के प्रदर्शन को कवर करता है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://agriwelfare.gov.in/",
+        "https://icar.org.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "agriwelfare.gov.in",
+        "icar.org.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        },
+        {
+          "domain": "icar.org.in",
+          "label": "www.icar.org.in",
+          "url": "https://icar.org.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false
     },
     {
       "date": "20 Dec 2026",
@@ -8115,10 +8486,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -8173,8 +8542,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -8222,10 +8593,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -8280,10 +8649,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -8458,10 +8825,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -8519,7 +8884,7 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.indiabudget.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "LiveMint"
       ],
       "source_verification_count": 1,
       "cross_verified": false,
@@ -8639,10 +9004,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.drdo.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.drdo.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     }
   ]
