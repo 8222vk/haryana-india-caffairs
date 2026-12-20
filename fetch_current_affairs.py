@@ -290,7 +290,55 @@ def count_arrow_bullets(details_text: str) -> int:
     return len(re.findall(r"(?:^|\n)\s*➤", details_text or ""))
 
 
+
+NO_CAP_KEYWORDS = (
+    "medal", "medallist", "medalist", "gold", "silver", "bronze", "championship",
+    "tournament", "commonwealth", "asian games", "olympic", "paralympic", "world cup",
+    "karate", "wrestling", "boxing", "shooting", "athletics", "badminton", "squash",
+    "kabaddi", "hockey", "archery", "weightlifting", "grand slam", "khel mahakumbh",
+    "reshuffle", "transfer", "posting", "appointed", "appointment", "principal secretary",
+    "additional chief secretary", "commissioner", "director", "ias", "hcs", "ips", "ifos",
+    "padma", "award", "bharat ratna", "khel ratna", "arjuna", "budget",
+    "पदक", "स्वर्ण", "रजत", "कांस्य", "चैंपियनशिप", "तबादल", "फेरबदल", "नियुक्त", "नियुक्ति",
+    "पुरस्कार", "पद्म", "बजट",
+)
+
+
+def is_no_cap_tile(tile: dict) -> bool:
+    """Detect high-importance tiles (medals, postings/reshuffles, awards, budgets) with NO word/bullet cap."""
+    if tile.get("no_word_cap") or tile.get("is_long_form") or tile.get("is_haryana_roster"):
+        return True
+    blob = " ".join([
+        str(tile.get("title", "")),
+        str(tile.get("title_hi", "")),
+        str(tile.get("category", "")),
+        str(tile.get("details", "")),
+    ]).lower()
+    return any(k in blob for k in NO_CAP_KEYWORDS)
+
+
+def fetch_article_text(url: str, timeout: int = 8, max_chars: int = 5000) -> str:
+    """Fetch readable body text from an article URL so rosters/tables aren't lost to 260-char RSS snippets."""
+    norm = normalize_url(url)
+    if not norm:
+        return ""
+    try:
+        resp = requests.get(norm, headers=HEADERS, timeout=timeout, allow_redirects=True)
+        if resp.status_code >= 400:
+            return ""
+        soup = BeautifulSoup(resp.text, "html.parser")
+        for tag in soup(["script", "style", "nav", "header", "footer", "aside", "noscript"]):
+            tag.decompose()
+        text = re.sub(r"\s+", " ", soup.get_text(" ", strip=True)).strip()
+        return text[:max_chars]
+    except Exception:
+        return ""
+
+
 def is_tile_oversized_or_dirty(tile: dict) -> bool:
+    # NEVER truncate or shrink high-importance roster tiles (medals, postings, awards, budgets)
+    if is_no_cap_tile(tile):
+        return False
     det_en = tile.get("details", "") or ""
     det_hi = tile.get("details_hi", "") or ""
 
@@ -1071,7 +1119,8 @@ Return ONLY a valid JSON array with 1 object:
             det_en = strip_official_and_additional(str(merged_raw.get("details", "")).strip() or new_t.get("details", ""))
             det_hi = strip_official_and_additional(str(merged_raw.get("details_hi", "")).strip() or new_t.get("details_hi", ""))
 
-            if not is_long_form:
+            preserve_no_cap = is_long_form or is_no_cap_tile(prev_t) or is_no_cap_tile(new_t)
+            if not preserve_no_cap:
                 det_en = enforce_detailed_tile_cap(det_en, MAX_DETAILED_BULLETS, MAX_WORDS_PER_EN_BULLET)
                 det_hi = enforce_detailed_tile_cap(det_hi, MAX_DETAILED_BULLETS, MAX_WORDS_PER_HI_BULLET)
                 det_en = append_additional_facts_to_details(det_en, add_en, "Additional Facts", MAX_ADDITIONAL_FACTS)
@@ -1450,6 +1499,8 @@ def sanitize_pib_records(records: list[dict]) -> list[dict]:
         rc = dict(r)
         rc["source_badge"] = "CA"
         rc["is_pib"] = False
+        if is_no_cap_tile(rc):
+            rc["no_word_cap"] = True
         urls = [u for u in (rc.get("official_source_urls") or []) if get_domain_label(u) not in DEAD_OFFICIAL_HOSTS]
         if not urls:
             urls = ["https://pib.gov.in/"]
@@ -1590,7 +1641,13 @@ Active Section Window: {win_start} to {win_end}.
 
 RULES:
 - Include every distinct, verified current event (both major national events and smaller Haryana district/institutional updates) from the supplied headlines (aim for {target_items}+ items on full runs; NO upper cap). Do NOT create duplicate tiles for the same topic.
-- Use 4 "• " bullet points with clear topic labels in EN and HI (~110–145 words total across all 4 bullets):
+- For NORMAL topics, use 4 "• " bullet points (~110–145 words total).
+- **NO WORD LIMIT / NO BULLET CAP FOR HIGH-IMPORTANCE TOPICS** (sports medal winners, tournament tallies, IAS/HCS/IPS/IFoS postings & reshuffles, multi-category awards, budgets):
+  * SPORTS & MEDAL ROSTERS: List EVERY confirmed medal winner in the source with: Player Name | Medal (Gold/Silver/Bronze) | Exact Sport / Weight or Event Category | Score/Distance (if given) | Village/District (if stated in source; otherwise write 'Not specified') | Tournament, Dates & Venue.
+  * POSTINGS / RESHUFFLES: List EVERY officer in the source with: Officer Name | Cadre/Batch (if stated) | Exact New Post / Department / Additional Charge | Predecessor / Order Date.
+  * HARYANA PLAYERS EXTRA TILE: Whenever Haryana athletes win medals in a tournament, emit an ADDITIONAL dedicated tile with `region: "Haryana"`, `is_haryana_roster: true`, and title like `"Haryana Medallists Roster: <Tournament Name>"` (`"हरियाणा पदक विजेता सूची: <टूर्नामेंट>"`) listing every Haryana player's name, medal, sports category, village/district, and venue/date details.
+  * Mark such exhaustive tiles with `"no_word_cap": true`.
+- Standard bullet labels in EN and HI:
   EN: • Event Date & Context: <DD MMM YYYY or date range> — ... / • Major Highlights & Figures: ... / • Significance / Impact: ... / • Exam Point: ...
   HI: • घटना तिथि व संदर्भ: <DD MMM YYYY या अवधि> — ... / • प्रमुख तथ्य व आँकड़े: ... / • महत्व व प्रभाव: ... / • परीक्षा बिंदु: ...
 - Include exact departments/vibhags, post/designation names, cadres/batches, village/district, acreage/cost/outlay, sports events/medals/distances, ranks, base years, and statutory/constitutional anchors.
@@ -1629,7 +1686,8 @@ Active Section Window (Rolling 1 Month): {win_start} to {win_end}.
 
 STRICT SELECTIVITY & UNLIMITED LENGTH RULE:
 - Include ONLY major, data-heavy, multi-dimensional topics that contain far too much information to fit in a Standard Detailed tile (e.g., Budgets, major FTAs, flagship schemes, Grand Slams, multi-category awards, Ramsar/UNESCO compilations, major state/national summits).
-- NO upper word limit: write exhaustive, deeply structured exam notes across distinct category/aspect bullets (exact departments/posts/cadres, key figures/shares/outlays, medal/award/winner breakdowns with states & scores, constitutional/statutory linkages) plus Additional Points and Exam Perspective ('परीक्षा दृष्टिकोण').
+- **NO UPPER WORD LIMIT** for ANY medal table, tournament roster, Haryana players' breakdown (name, medal, category, village/district if in source, venue & dates), bureaucratic reshuffle/posting order (every officer, batch/cadre, exact post/department/additional charge), multi-category award list, or budget.
+- Never summarize 'several players won medals' or '6 officers transferred' when names/details appear in the headlines/context—ALWAYS list every single confirmed name and role.
 - Do NOT repeat the same topic in multiple tiles.
 
 1. Each item MUST contain:
@@ -1818,7 +1876,9 @@ def main():
                         model=model_name,
                         contents=prompt_text,
                         config=types.GenerateContentConfig(
-                            response_mime_type="application/json", temperature=0.2
+                            response_mime_type="application/json",
+                            temperature=0.2,
+                            max_output_tokens=16384,
                         ),
                     )
                     raw_text = (response.text or "").strip()
@@ -1863,6 +1923,8 @@ def main():
                 "category": str(item.get("category", "General Studies")).strip(),
                 "source_badge": "CA",
                 "is_pib": False,
+                "no_word_cap": bool(item.get("no_word_cap", False)),
+                "is_haryana_roster": bool(item.get("is_haryana_roster", False)),
                 "title": title_en,
                 "title_hi": str(item.get("title_hi", item.get("lang_hi", ""))).strip(),
                 "details": str(item.get("details", "")).strip(),
