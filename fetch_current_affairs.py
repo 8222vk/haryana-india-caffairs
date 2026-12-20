@@ -1521,7 +1521,13 @@ def sanitize_pib_records(records: list[dict]) -> list[dict]:
 
 
 def call_gemini_grounded_json(client, models_to_try: list[str], prompt_text: str):
-    """Call Gemini with Google Search Grounding enabled to fetch complete official postings & medal rosters."""
+    """
+    Two-step grounded fetch:
+    1) Call Gemini with Google Search grounding WITHOUT response_mime_type="application/json"
+       (avoids 400 INVALID_ARGUMENT / empty JSON parse failures on grounded endpoints).
+    2) Extract/normalize the grounded text into a JSON array via a clean JSON call.
+    """
+    grounded_text = ""
     for model_name in models_to_try:
         for attempt in range(3):
             try:
@@ -1530,74 +1536,148 @@ def call_gemini_grounded_json(client, models_to_try: list[str], prompt_text: str
                     contents=prompt_text,
                     config=types.GenerateContentConfig(
                         tools=[{"google_search": {}}],
-                        response_mime_type="application/json",
                         temperature=0.1,
                         max_output_tokens=16384,
                     ),
                 )
-                raw_text = (response.text or "").strip()
-                if raw_text.startswith("```"):
-                    raw_text = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw_text, flags=re.IGNORECASE).strip()
-                parsed = json.loads(raw_text)
-                if isinstance(parsed, list) and len(parsed) > 0:
-                    return parsed
-                if isinstance(parsed, dict):
-                    return [parsed]
-                break
+                txt = (response.text or "").strip()
+                if txt:
+                    grounded_text = txt
+                    print(f"[GROUNDING OK] model={model_name} chars={len(txt)}")
+                    break
             except Exception as e:
                 err_str = str(e)
+                print(f"[GROUNDING ERR] model={model_name} attempt={attempt+1}: {err_str[:220]}")
                 if "404" in err_str or "NOT_FOUND" in err_str:
                     break
                 if any(code in err_str for code in ("503", "429", "500", "504", "UNAVAILABLE")) and attempt < 2:
                     time.sleep(3 * (attempt + 1))
                 else:
                     break
+        if grounded_text:
+            break
+
+    if not grounded_text:
+        return None
+
+    # Try direct JSON parse first in case the grounded response is already JSON
+    cleaned = grounded_text
+    if cleaned.startswith("```"):
+        cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", cleaned, flags=re.IGNORECASE).strip()
+    try:
+        parsed = json.loads(cleaned)
+        if isinstance(parsed, list) and parsed:
+            return parsed
+        if isinstance(parsed, dict):
+            return [parsed]
+    except Exception:
+        pass
+
+    # Convert grounded text into strict bilingual JSON array
+    struct_prompt = f"""
+Convert the following grounded search findings into a valid JSON array with 1 object.
+Preserve EVERY officer/player name, batch/cadre, department, additional charge, medal, category, venue, date, and official .gov.in/.nic.in URL without summarizing or dropping rows.
+
+GROUNDED FINDINGS:
+{grounded_text[:14000]}
+
+Return ONLY a JSON array:
+[
+  {{
+    "title": "...",
+    "title_hi": "...",
+    "details": "...",
+    "details_hi": "...",
+    "official_source_urls": []
+  }}
+]
+"""
+    for model_name in models_to_try:
+        try:
+            resp = client.models.generate_content(
+                model=model_name,
+                contents=struct_prompt,
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    temperature=0.1,
+                    max_output_tokens=16384,
+                ),
+            )
+            raw = (resp.text or "").strip()
+            if raw.startswith("```"):
+                raw = re.sub(r"^```(?:json)?\s*|\s*```$", "", raw, flags=re.IGNORECASE).strip()
+            parsed = json.loads(raw)
+            if isinstance(parsed, list) and parsed:
+                return parsed
+            if isinstance(parsed, dict):
+                return [parsed]
+        except Exception as e:
+            print(f"[STRUCT ERR] model={model_name}: {str(e)[:180]}")
+            continue
     return None
 
 
-def needs_full_roster_enrichment(tile: dict) -> bool:
-    """Detect high-importance tiles (postings, reshuffles, medals, awards) that lack complete lists."""
+ROSTER_TRIGGER_KEYWORDS = (
+    "reshuffle", "transfer", "posting", "ias", "hcs", "ips", "ifos",
+    "medal", "medallist", "medalist", "championship", "karate", "commonwealth",
+    "asian games", "olympic", "award", "padma",
+    "तबादल", "फेरबदल", "नियुक्ति", "अधिकारी", "आईएएस", "एचसीएस", "पदक", "चैंपियनशिप",
+)
+
+
+def needs_full_roster_enrichment(tile: dict, force_recheck: bool = False) -> bool:
+    """Detect high-importance tiles (postings, reshuffles, medals, awards) that still lack full rosters."""
     if not is_no_cap_tile(tile):
         return False
-    if tile.get("roster_enriched"):
+    blob = " ".join([
+        str(tile.get("title", "")),
+        str(tile.get("title_hi", "")),
+        str(tile.get("category", "")),
+        str(tile.get("details", "")),
+        str(tile.get("details_hi", "")),
+    ]).lower()
+    is_roster_topic = any(k in blob for k in ROSTER_TRIGGER_KEYWORDS)
+    if not is_roster_topic:
         return False
     det_en = (tile.get("details") or "").strip()
-    title_l = (tile.get("title") or "").lower()
-    # Trigger if it's a reshuffle/transfer or medal/championship tile that is still short (< 250 words)
-    is_roster_topic = any(
-        w in title_l
-        for w in ("reshuffle", "transfer", "posting", "ias", "hcs", "ips", "medal", "championship", "karate", "commonwealth", "asian games", "olympic", "award", "padma")
-    )
-    if is_roster_topic and len(det_en.split()) < 260:
+    det_hi = (tile.get("details_hi") or "").strip()
+    too_short = len(det_en.split()) < 260 or len(det_hi.split()) < 260
+    if force_recheck and too_short:
         return True
-    return False
+    if tile.get("roster_enriched") and not too_short:
+        return False
+    return too_short
 
 
-def enrich_no_cap_rosters_with_search(tiles: list[dict], client, models_to_try: list[str]) -> list[dict]:
-    """Use Google Search Grounding to expand summary postings/medal tiles into complete verified rosters (NO word cap)."""
+def enrich_no_cap_rosters_with_search(
+    tiles: list[dict], client, models_to_try: list[str], force_recheck: bool = True
+) -> list[dict]:
+    """Expand summary postings/reshuffles/medal tiles into complete verified rosters (NO word cap)."""
     if not tiles:
         return tiles
     updated_tiles = []
     for tile in tiles:
-        if not needs_full_roster_enrichment(tile):
+        if not needs_full_roster_enrichment(tile, force_recheck=force_recheck):
             updated_tiles.append(tile)
             continue
 
         title = tile.get("title", "")
+        title_hi = tile.get("title_hi", "")
         region = tile.get("region", "India")
         ev_date = tile.get("date", "")
         prompt = f"""
-Use Google Search to find the COMPLETE, official, verified details for this news item:
-Topic: {title}
+Use Google Search to find the COMPLETE, official, verified roster for this news item:
+Topic (EN): {title}
+Topic (HI): {title_hi}
 Region: {region}
 Event Date: {ev_date}
 
 CRITICAL RULES (NO WORD LIMIT — BE 100% EXHAUSTIVE):
 1. If this is an administrative reshuffle / transfer / posting order (e.g., Haryana IAS/HCS/IPS/IFoS):
-   - Find the exact order number/date (if available) and signatory.
+   - Include order number(s), order date(s), and signatory if found.
    - List EVERY officer in that order with: Officer Name | Cadre/Batch (if stated) | Exact New Post / Department / Additional Charge | Previous/Vice officer (if stated).
 2. If this is a sports tournament / championship / medal event:
-   - List EVERY confirmed medal winner from the source with: Player Name | Medal (Gold/Silver/Bronze) | Exact Sport / Weight or Event Category | Score/Distance (if stated) | Village/District (only if stated in source, otherwise "Not specified") | Tournament, Venue & Dates.
+   - List EVERY confirmed medal winner with: Player Name | Medal (Gold/Silver/Bronze) | Exact Sport / Weight or Event Category | Score/Distance (if stated) | Village/District (only if stated in source, otherwise "Not specified") | Tournament, Venue & Dates.
    - Include medal table / overall tally if available.
 3. Never invent names, batches, villages, or medals. Only include verified facts from search results.
 4. Provide BOTH complete English ("details") and complete Hindi ("details_hi") using clean "• " bullets. Start with "• Event Date & Context: {ev_date} — ..." (EN) and "• घटना तिथि व संदर्भ: {ev_date} — ..." (HI).
@@ -1605,7 +1685,7 @@ CRITICAL RULES (NO WORD LIMIT — BE 100% EXHAUSTIVE):
 [
   {{
     "title": "{title}",
-    "title_hi": "{tile.get('title_hi', '')}",
+    "title_hi": "{title_hi}",
     "details": "...",
     "details_hi": "...",
     "official_source_urls": []
@@ -1618,7 +1698,9 @@ CRITICAL RULES (NO WORD LIMIT — BE 100% EXHAUSTIVE):
             r = res[0]
             new_det_en = str(r.get("details") or "").strip()
             new_det_hi = str(r.get("details_hi") or "").strip()
-            if len(new_det_en.split()) > len((t_copy.get("details") or "").split()):
+            old_len = max(len((t_copy.get("details") or "").split()), len((t_copy.get("details_hi") or "").split()))
+            new_len = max(len(new_det_en.split()), len(new_det_hi.split()))
+            if new_len > old_len and new_det_en:
                 t_copy["title"] = str(r.get("title") or t_copy.get("title", "")).strip()
                 t_copy["title_hi"] = str(r.get("title_hi") or t_copy.get("title_hi", "")).strip()
                 t_copy["lang_hi"] = t_copy["title_hi"]
@@ -1981,7 +2063,7 @@ def main():
     if not api_key:
         raise RuntimeError("GEMINI_API_KEY environment variable is not set.")
     client = genai.Client(api_key=api_key)
-    models_to_try = ["gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.6-flash"]
+    models_to_try = ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.6-flash"]
 
     def call_gemini_json(prompt_text: str):
         for model_name in models_to_try:
@@ -2325,5 +2407,36 @@ def main():
     )
 
 
+def repair_existing_json_rosters(path: str = "c_affairs.json") -> None:
+    data = load_existing_json(path)
+    if not data:
+        print(f"No JSON found at {path}")
+        return
+    api_key = os.environ.get("GEMINI_API_KEY")
+    if not api_key:
+        raise RuntimeError("GEMINI_API_KEY environment variable is not set.")
+    client = genai.Client(api_key=api_key)
+    models_to_try = ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.6-flash"]
+
+    items = enrich_no_cap_rosters_with_search(data.get("items") or [], client, models_to_try, force_recheck=True)
+    lf_items = enrich_no_cap_rosters_with_search(data.get("long_form_items") or [], client, models_to_try, force_recheck=True)
+    pib_items = enrich_no_cap_rosters_with_search(data.get("pib_items") or [], client, models_to_try, force_recheck=True)
+
+    data["items"] = sanitize_pib_records(items)
+    data["long_form_items"] = sanitize_pib_records(lf_items)
+    data["pib_items"] = sanitize_pib_records(pib_items)
+    data["total_count"] = len(data["items"])
+    data["long_form_count"] = len(data["long_form_items"])
+    data["pib_count"] = len(data["pib_items"])
+
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+    print(f"Repaired rosters in {path}")
+
+
 if __name__ == "__main__":
-    main()
+    import sys
+    if "--repair-rosters" in sys.argv:
+        repair_existing_json_rosters("c_affairs.json")
+    else:
+        main()
