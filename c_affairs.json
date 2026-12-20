@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-20T00:00:41.563201+05:30",
-  "last_updated_ist": "20 Dec 2026, 12:00 AM IST",
+  "last_successful_run_ist": "2026-12-20T06:00:43.238352+05:30",
+  "last_updated_ist": "20 Dec 2026, 06:00 AM IST",
   "incremental_lookback_hours": 6,
   "window": "13 Dec 2026 to 20 Dec 2026",
   "short_notes_window": "13 Dec 2026 to 20 Dec 2026",
@@ -11,25 +11,35 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (13 Dec 2026 to 20 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 77,
-  "total_count": 55,
-  "long_form_count": 24,
-  "pib_count": 17,
+  "short_notes_count": 83,
+  "total_count": 59,
+  "long_form_count": 25,
+  "pib_count": 18,
   "short_notes_official_links": [
+    {
+      "domain": "yas.gov.in",
+      "label": "www.yas.gov.in",
+      "url": "http://yas.gov.in/"
+    },
+    {
+      "domain": "kheloindia.gov.in",
+      "label": "www.kheloindia.gov.in",
+      "url": "https://www.kheloindia.gov.in/"
+    },
     {
       "domain": "haryana.gov.in",
       "label": "www.haryana.gov.in",
       "url": "https://www.haryana.gov.in"
     },
     {
-      "domain": "csharyana.gov.in",
-      "label": "www.csharyana.gov.in",
-      "url": "https://csharyana.gov.in/"
+      "domain": "agriwelfare.gov.in",
+      "label": "www.agriwelfare.gov.in",
+      "url": "https://agriwelfare.gov.in/"
     },
     {
-      "domain": "haryanaassembly.gov.in",
-      "label": "www.haryanaassembly.gov.in",
-      "url": "https://haryanaassembly.gov.in/"
+      "domain": "icar.org.in",
+      "label": "www.icar.org.in",
+      "url": "https://icar.org.in/"
     },
     {
       "domain": "pib.gov.in",
@@ -42,6 +52,16 @@
       "url": "https://www.india.gov.in/"
     },
     {
+      "domain": "csharyana.gov.in",
+      "label": "www.csharyana.gov.in",
+      "url": "https://csharyana.gov.in/"
+    },
+    {
+      "domain": "haryanaassembly.gov.in",
+      "label": "www.haryanaassembly.gov.in",
+      "url": "https://haryanaassembly.gov.in/"
+    },
+    {
       "domain": "commerce.gov.in",
       "label": "www.commerce.gov.in",
       "url": "https://www.commerce.gov.in/"
@@ -50,16 +70,6 @@
       "domain": "rbi.org.in",
       "label": "www.rbi.org.in",
       "url": "https://www.rbi.org.in/"
-    },
-    {
-      "domain": "yas.gov.in",
-      "label": "www.yas.gov.in",
-      "url": "http://yas.gov.in/"
-    },
-    {
-      "domain": "kheloindia.gov.in",
-      "label": "www.kheloindia.gov.in",
-      "url": "https://www.kheloindia.gov.in/"
     },
     {
       "domain": "meity.gov.in",
@@ -113,15 +123,17 @@
     }
   ],
   "short_notes_official_urls": [
-    "https://www.haryana.gov.in",
-    "https://csharyana.gov.in/",
-    "https://haryanaassembly.gov.in/",
-    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-    "https://www.india.gov.in/",
-    "https://www.commerce.gov.in/",
-    "https://www.rbi.org.in/",
     "http://yas.gov.in/",
     "https://www.kheloindia.gov.in/",
+    "https://www.haryana.gov.in",
+    "https://agriwelfare.gov.in/",
+    "https://icar.org.in/",
+    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+    "https://www.india.gov.in/",
+    "https://csharyana.gov.in/",
+    "https://haryanaassembly.gov.in/",
+    "https://www.commerce.gov.in/",
+    "https://www.rbi.org.in/",
     "https://www.meity.gov.in/",
     "https://www.dst.gov.in/",
     "https://indiacode.gov.in",
@@ -136,6 +148,167 @@
   "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body, ministry, or official authority. It is made only for educational purposes. Always verify government schemes, policies, dates, and information through official government websites. We provide some links so you can verify information, and you can also verify information from other official government websites on your own.",
   "short_notes_disclaimer_hi": "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था, मंत्रालय या आधिकारिक प्राधिकरण का प्रतिनिधित्व नहीं करता है। यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, नीतियों, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट के माध्यम से पुष्टि करें। सुविधा के लिए हम कुछ लिंक देते हैं, और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं जानकारी सत्यापित कर सकते हैं।",
   "short_notes": [
+    {
+      "date": "20 Dec 2026",
+      "region": "Haryana",
+      "category": "Education & Infrastructure",
+      "question": "Which state government recently announced a comprehensive initiative to transform its prisons into formal learning and vocational skill development centres, including computer engineering diploma programs for inmates?",
+      "question_hi": "हाल ही में किस राज्य सरकार ने अपनी जेलों को औपचारिक शिक्षा और व्यावसायिक कौशल विकास केंद्रों में बदलने की व्यापक पहल की घोषणा की है, जिसमें कैदियों के लिए कंप्यूटर इंजीनियरिंग डिप्लोमा कार्यक्रम भी शामिल हैं?",
+      "answer": "Haryana Government",
+      "answer_hi": "हरियाणा सरकार",
+      "text": "Which state government recently announced a comprehensive initiative to transform its prisons into formal learning and vocational skill development centres, including computer engineering diploma programs for inmates?",
+      "text_hi": "हाल ही में किस राज्य सरकार ने अपनी जेलों को औपचारिक शिक्षा और व्यावसायिक कौशल विकास केंद्रों में बदलने की व्यापक पहल की घोषणा की है, जिसमें कैदियों के लिए कंप्यूटर इंजीनियरिंग डिप्लोमा कार्यक्रम भी शामिल हैं?",
+      "additional_facts": [
+        "Gurugram jail inmates have been given the opportunity to pursue formal computer engineering diploma courses.",
+        "The initiative aims to improve rehabilitation outcomes and equip prisoners with marketable skills upon release."
+      ],
+      "additional_facts_hi": [
+        "गुरुग्राम जेल के कैदियों को औपचारिक कंप्यूटर इंजीनियरिंग डिप्लोमा पाठ्यक्रम करने का अवसर प्रदान किया गया है।",
+        "इस पहल का उद्देश्य सुधार के परिणामों में सुधार करना और रिहाई के बाद कैदियों को बाजार-योग्य कौशल से लैस करना है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "Haryana",
+      "category": "Health & Welfare",
+      "question": "How many tuberculosis (TB) patients have been targeted to receive nutritional support kits during their treatment course in Yamunanagar district?",
+      "question_hi": "यमुनानगर जिले में चिकित्सा उपचार के दौरान कितने क्षय रोग (टीबी) रोगियों को पोषण सहायता किट प्रदान करने का लक्ष्य रखा गया है?",
+      "answer": "Around 700 TB patients",
+      "answer_hi": "लगभग 700 टीबी रोगी",
+      "text": "How many tuberculosis (TB) patients have been targeted to receive nutritional support kits during their treatment course in Yamunanagar district?",
+      "text_hi": "यमुनानगर जिले में चिकित्सा उपचार के दौरान कितने क्षय रोग (टीबी) रोगियों को पोषण सहायता किट प्रदान करने का लक्ष्य रखा गया है?",
+      "additional_facts": [
+        "The special welfare measure has been intensified across Yamunanagar district to combat malnutrition among TB patients.",
+        "Nutritional kits are distributed to accelerate recovery and ensure complete medical adherence throughout the treatment cycle."
+      ],
+      "additional_facts_hi": [
+        "टीबी रोगियों के बीच कुपोषण से निपटने के लिए यमुनानगर जिले में विशेष कल्याणकारी उपाय तेज किए गए हैं।",
+        "स्वास्थ्य लाभ में तेजी लाने और उपचार चक्र के दौरान पूर्ण चिकित्सीय अनुपालन सुनिश्चित करने के लिए पोषण किट वितरित की जाती हैं।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "Haryana",
+      "category": "Political & Administrative",
+      "question": "Which political leader recently accused the Haryana BJP government of regional bias in implementing the medical faculty pay policy and doctor remuneration packages?",
+      "question_hi": "किस राजनीतिक नेता ने हाल ही में हरियाणा की भाजपा सरकार पर चिकित्सा संकाय वेतन नीति और डॉक्टर पारिश्रमिक पैकेज लागू करने में क्षेत्रीय पक्षपात का आरोप लगाया है?",
+      "answer": "INLD leader Sampat Singh",
+      "answer_hi": "इनेलो नेता संपत सिंह",
+      "text": "Which political leader recently accused the Haryana BJP government of regional bias in implementing the medical faculty pay policy and doctor remuneration packages?",
+      "text_hi": "किस राजनीतिक नेता ने हाल ही में हरियाणा की भाजपा सरकार पर चिकित्सा संकाय वेतन नीति और डॉक्टर पारिश्रमिक पैकेज लागू करने में क्षेत्रीय पक्षपात का आरोप लगाया है?",
+      "additional_facts": [
+        "The leader alleged that selective implementation of enhanced remuneration packages for faculty in Karnal amounts to regional favouritism.",
+        "The controversy highlights concerns over medical talent retention versus equitable public healthcare development across Haryana districts."
+      ],
+      "additional_facts_hi": [
+        "नेता ने आरोप लगाया कि करनाल में संकाय के लिए उन्नत पारिश्रमिक पैकेजों का चयनात्मक कार्यान्वयन क्षेत्रीय पक्षपात के बराबर है।",
+        "यह विवाद हरियाणा के जिलों में चिकित्सा प्रतिभा प्रतिधारण बनाम न्यायसंगत सार्वजनिक स्वास्थ्य सेवा विकास को लेकर चिंताओं को उजागर करता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Judiciary & Law",
+      "question": "What key legal principle did the Supreme Court of India clarify regarding maintenance claims arising from cohabitation arrangements?",
+      "question_hi": "भारत के सर्वोच्च न्यायालय ने सहवास व्यवस्थाओं से उत्पन्न होने वाले भत्ते (रखरखाव) के दावों के संबंध में किस प्रमुख कानूनी सिद्धांत को स्पष्ट किया है?",
+      "answer": "A brief live-in arrangement alone does not create marriage rights or support obligations, and maintenance cannot be claimed after short-lived cohabitation.",
+      "answer_hi": "केवल एक संक्षिप्त लिव-इन व्यवस्था से विवाह के अधिकार या समर्थन के दायित्व पैदा नहीं होते हैं, और अल्पकालिक सहवास के बाद भत्ते का दावा नहीं किया जा सकता है।",
+      "text": "What key legal principle did the Supreme Court of India clarify regarding maintenance claims arising from cohabitation arrangements?",
+      "text_hi": "भारत के सर्वोच्च न्यायालय ने सहवास व्यवस्थाओं से उत्पन्न होने वाले भत्ते (रखरखाव) के दावों के संबंध में किस प्रमुख कानूनी सिद्धांत को स्पष्ट किया है?",
+      "additional_facts": [
+        "The Supreme Court distinguished enduring partnerships from short-lived cohabitation while delivering this crucial judgment.",
+        "The ruling sets a definitive benchmark for statutory rights and financial obligations in domestic partnership disputes."
+      ],
+      "additional_facts_hi": [
+        "सर्वोच्च न्यायालय ने इस महत्वपूर्ण फैसले को सुनाते हुए स्थायी साझेदारियों को अल्पकालिक सहवास से अलग किया।",
+        "यह फैसला घरेलू साझेदारी विवादों में वैधानिक अधिकारों और वित्तीय दायित्वों के लिए एक निश्चित पैमाना तय करता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Economy & Agriculture",
+      "question": "By what percentage and to how many hectares had India's total Rabi crop sowing reached by December 11, 2026, amid deficient monsoon and soil moisture depletion?",
+      "question_hi": "कमजोर मानसून और मिट्टी की नमी में कमी के बीच 11 दिसंबर 2026 तक भारत में कुल रबी फसल की बुआई कितने प्रतिशत की गिरावट के साथ कितने लाख हेक्टेयर तक पहुँच गई थी?",
+      "answer": "Reached 536 lakh hectares, recording a 9% decrease compared to the previous year.",
+      "answer_hi": "536 लाख हेक्टेयर तक पहुँची, जो पिछले वर्ष की तुलना में 9% की गिरावट दर्ज करती है।",
+      "text": "By what percentage and to how many hectares had India's total Rabi crop sowing reached by December 11, 2026, amid deficient monsoon and soil moisture depletion?",
+      "text_hi": "कमजोर मानसून और मिट्टी की नमी में कमी के बीच 11 दिसंबर 2026 तक भारत में कुल रबी फसल की बुआई कितने प्रतिशत की गिरावट के साथ कितने लाख हेक्टेयर तक पहुँच गई थी?",
+      "additional_facts": [
+        "Wheat acreage across major agrarian states fell by over 11 percent due to deficient rainfall and depleted reservoir storage.",
+        "Pulses and coarse cereals also recorded significant setbacks in sowing acreage for the Rabi season."
+      ],
+      "additional_facts_hi": [
+        "अपर्याप्त वर्षा और समाप्त हो चुके जलाशय भंडारण के कारण प्रमुख कृषि राज्यों में गेहूं के रकबे में 11 प्रतिशत से अधिक की गिरावट आई।",
+        "रबी सीजन के लिए दलहन और मोटे अनाजों के बुआई क्षेत्र में भी काफी गिरावट दर्ज की गई।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Border Security",
+      "question": "Which border guarding force strongly rejected Pakistan's claim regarding an armed intruder killed along the International Border in Punjab's Ferozepur sector on December 17?",
+      "question_hi": "किस सीमा सुरक्षा बल ने 17 दिसंबर को पंजाब के फिरोजपुर सेक्टर में अंतर्राष्ट्रीय सीमा के पास मारे गए सशस्त्र घुसपैठिये के संबंध में पाकिस्तान के दावे को दृढ़ता से खारिज कर दिया?",
+      "answer": "Border Security Force (BSF)",
+      "answer_hi": "सीमा सुरक्षा बल (BSF)",
+      "text": "Which border guarding force strongly rejected Pakistan's claim regarding an armed intruder killed along the International Border in Punjab's Ferozepur sector on December 17?",
+      "text_hi": "किस सीमा सुरक्षा बल ने 17 दिसंबर को पंजाब के फिरोजपुर सेक्टर में अंतर्राष्ट्रीय सीमा के पास मारे गए सशस्त्र घुसपैठिये के संबंध में पाकिस्तान के दावे को दृढ़ता से खारिज कर दिया?",
+      "additional_facts": [
+        "The BSF stated that the intruder was armed with a weapon, ammunition, and drugs, and had opened fire first when challenged.",
+        "The incident took place along the front in Punjab's Ferozepur district during the early hours of December 17."
+      ],
+      "additional_facts_hi": [
+        "बीएसएफ ने कहा कि घुसपैठिए के पास हथियार, गोला-बारूद और ड्रग्स थे तथा चुनौती दिए जाने पर उसने पहले गोली चलाई थी।",
+        "यह घटना 17 दिसंबर के शुरुआती घंटों में पंजाब के फिरोजपुर जिले में सीमा पर हुई।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Appointments & Bureaucracy",
+      "question": "Which senior IRS officer and current Enforcement Directorate (ED) Director was recently empanelled by the Appointments Committee of the Cabinet for secretary-level posts?",
+      "question_hi": "मंत्रिमंडल की नियुक्ति समिति द्वारा हाल ही में सचिव-स्तरीय पदों के लिए किस वरिष्ठ IRS अधिकारी और वर्तमान प्रवर्तन निदेशालय (ED) निदेशक को सूचीबद्ध (इम्पैनल) किया गया है?",
+      "answer": "Rahul Navin (1993-batch IRS officer)",
+      "answer_hi": "राहुल नवीन (1993-बैच के IRS अधिकारी)",
+      "text": "Which senior IRS officer and current Enforcement Directorate (ED) Director was recently empanelled by the Appointments Committee of the Cabinet for secretary-level posts?",
+      "text_hi": "मंत्रिमंडल की नियुक्ति समिति द्वारा हाल ही में सचिव-स्तरीय पदों के लिए किस वरिष्ठ IRS अधिकारी और वर्तमान प्रवर्तन निदेशालय (ED) निदेशक को सूचीबद्ध (इम्पैनल) किया गया है?",
+      "additional_facts": [
+        "His empanelment has renewed national attention on the duration and leadership tenure of the Enforcement Directorate.",
+        "His initial two-year fixed term as ED chief concluded in August before subsequent extensions."
+      ],
+      "additional_facts_hi": [
+        "उनके इम्पैनलमेंट ने प्रवर्तन निदेशालय के कार्यकाल और नेतृत्व के कार्यकाल पर राष्ट्रीय ध्यान आकर्षित किया है।",
+        "प्रवर्तन निदेशालय प्रमुख के रूप में उनका शुरुआती दो साल का निश्चित कार्यकाल बाद के विस्तार से पहले अगस्त में समाप्त हुआ था।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
     {
       "date": "20 Dec 2026",
       "region": "Haryana",
@@ -234,17 +407,17 @@
       "category": "Sports",
       "question": "How many total medals did the Indian contingent win at the 12th Commonwealth Karate Championship 2026 held in Glasgow, Scotland?",
       "question_hi": "ग्लासगो, स्कॉटलैंड में आयोजित 12वीं कॉमनवेल्थ कराटे चैंपियनशिप 2026 में भारतीय दल ने कुल कितने पदक जीते?",
-      "answer": "30 medals.",
-      "answer_hi": "30 पदक।",
+      "answer": "30 medals (including gold, silver, and bronze medals across various weight categories).",
+      "answer_hi": "30 पदक (विभिन्न भार वर्गों में स्वर्ण, रजत और कांस्य पदक शामिल)।",
       "text": "How many total medals did the Indian contingent win at the 12th Commonwealth Karate Championship 2026 held in Glasgow, Scotland?",
       "text_hi": "ग्लासगो, स्कॉटलैंड में आयोजित 12वीं कॉमनवेल्थ कराटे चैंपियनशिप 2026 में भारतीय दल ने कुल कितने पदक जीते?",
       "additional_facts": [
-        "The contingent's performance at the 12th Commonwealth Karate Championship 2026 in Glasgow was facilitated by Xtreme Martial Arts India.",
-        "The 12th Commonwealth Karate Championship 2026 featured competitive martial arts athletes across multiple weight and age categories representing Commonwealth nations."
+        "The 12th Commonwealth Karate Championship 2026 in Glasgow, Scotland featured elite martial arts athletes competing across multiple Commonwealth weight and age categories.",
+        "The Indian contingent's participation and administrative facilitation at the 2026 Championship were coordinated via Xtreme Martial Arts India."
       ],
       "additional_facts_hi": [
-        "ग्लासगो में आयोजित 12वीं कॉमनवेल्थ कराटे चैंपियनशिप 2026 में भारतीय दल का प्रतिनिधित्व एक्सट्रीम मार्शल आर्ट्स इंडिया के माध्यम से किया गया।",
-        "12वीं कॉमनवेल्थ कराटे चैंपियनशिप 2026 में कॉमनवेल्थ देशों के विभिन्न भार और आयु वर्गों के एथलीटों ने भाग लिया।"
+        "ग्लासगो, स्कॉटलैंड में आयोजित 12वीं कॉमनवेल्थ कराटे चैंपियनशिप 2026 में कॉमनवेल्थ देशों के विभिन्न भार और आयु वर्गों के एथलीटों ने भाग लिया।",
+        "चैंपियनशिप 2026 में भारतीय दल की भागीदारी और प्रशासनिक सुविधा एक्सट्रीम मार्शल आर्ट्स इंडिया के माध्यम से समन्वित की गई थी।"
       ],
       "verified_sources": [],
       "cross_verified": false
@@ -266,29 +439,6 @@
       "additional_facts_hi": [
         "आयोग ने अत्यधिक देरी के कारण उच्च स्तरीय जांच के आदेश दिए।",
         "आरटीआई अधिनियम एक विशिष्ट वैधानिक समय सीमा के भीतर जवाब देना अनिवार्य बनाता है।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
-    },
-    {
-      "date": "19 Dec 2026",
-      "region": "Haryana",
-      "category": "Education & Infrastructure",
-      "question": "Which jail in Haryana is planning to introduce a 3-year computer engineering diploma for its inmates?",
-      "question_hi": "हरियाणा की किस जेल में कैदियों के लिए 3 वर्षीय कंप्यूटर इंजीनियरिंग डिप्लोमा शुरू करने की योजना बनाई गई है?",
-      "answer": "Gurugram jail",
-      "answer_hi": "गुरुग्राम जेल",
-      "text": "Which jail in Haryana is planning to introduce a 3-year computer engineering diploma for its inmates?",
-      "text_hi": "हरियाणा की किस जेल में कैदियों के लिए 3 वर्षीय कंप्यूटर इंजीनियरिंग डिप्लोमा शुरू करने की योजना बनाई गई है?",
-      "additional_facts": [
-        "The initiative aims to rehabilitate inmates through skill development.",
-        "Technical education inside prisons helps reduce recidivism rates."
-      ],
-      "additional_facts_hi": [
-        "इस पहल का उद्देश्य कौशल विकास के माध्यम से कैदियों का पुनर्वास करना है।",
-        "जेलों के भीतर तकनीकी शिक्षा पुनरावृत्ति (अपराध की ओर लौटने) की दरों को कम करने में मदद करती है।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -506,17 +656,17 @@
       "category": "Sports",
       "question": "Which historic medal did the Indian men's squash team secure at the WSF Men's World Team Squash Championships 2026 held in Tauranga, New Zealand, marking a first in the country's sporting history?",
       "question_hi": "टौरंगा, न्यूजीलैंड में आयोजित डब्ल्यूएसएफ पुरुष विश्व टीम स्क्वैश चैंपियनशिप 2026 में भारतीय पुरुष स्क्वैश टीम ने कौन सा ऐतिहासिक पदक जीता, जो देश के खेल इतिहास में पहली बार हुआ है?",
-      "answer": "Maiden Bronze medal at the WSF Men's World Team Squash Championships 2026.",
-      "answer_hi": "डब्ल्यूएसएफ पुरुष विश्व टीम स्क्वैश चैंपियनशिप 2026 में पहला कांस्य पदक।",
+      "answer": "Maiden Bronze medal at the WSF Men's World Team Squash Championships 2026 in Tauranga, New Zealand.",
+      "answer_hi": "टौरंगा, न्यूजीलैंड में आयोजित डब्ल्यूएसएफ पुरुष विश्व टीम स्क्वैश चैंपियनशिप 2026 में पहला कांस्य पदक।",
       "text": "Which historic medal did the Indian men's squash team secure at the WSF Men's World Team Squash Championships 2026 held in Tauranga, New Zealand, marking a first in the country's sporting history?",
       "text_hi": "टौरंगा, न्यूजीलैंड में आयोजित डब्ल्यूएसएफ पुरुष विश्व टीम स्क्वैश चैंपियनशिप 2026 में भारतीय पुरुष स्क्वैश टीम ने कौन सा ऐतिहासिक पदक जीता, जो देश के खेल इतिहास में पहली बार हुआ है?",
       "additional_facts": [
-        "The Indian men's squash team secured the historic bronze medal at the 2026 WSF Men's World Team Squash Championships held in Tauranga, New Zealand.",
-        "The squad included leading Indian squash players Abhay Singh and veteran Saurav Ghosal."
+        "The Indian men's squash team secured the historic maiden bronze medal at the 2026 WSF Men's World Team Squash Championships held in Tauranga, New Zealand.",
+        "The medal-winning national squad featured leading Indian squash players Abhay Singh and veteran Saurav Ghosal."
       ],
       "additional_facts_hi": [
-        "भारतीय पुरुष स्क्वैश टीम ने टौरंगा, न्यूजीलैंड में आयोजित डब्ल्यूएसएफ पुरुष विश्व टीम स्क्वैश चैंपियनशिप 2026 में ऐतिहासिक कांस्य पदक हासिल किया।",
-        "इस स्क्वैश टीम में प्रमुख भारतीय खिलाड़ी अभय सिंह और दिग्गज सौरव घोषाल शामिल थे।"
+        "भारतीय पुरुष स्क्वैश टीम ने टौरंगा, न्यूजीलैंड में आयोजित डब्ल्यूएसएफ पुरुष विश्व टीम स्क्वैश चैंपियनशिप 2026 में ऐतिहासिक पहला कांस्य पदक हासिल किया।",
+        "इस पदक विजेता राष्ट्रीय टीम में प्रमुख भारतीय खिलाड़ी अभय सिंह और दिग्गज सौरव घोषाल शामिल थे।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -558,12 +708,12 @@
       "text": "Who has been named as the marquee icon player originating from Haryana for the Kurukshetra Knights squad for Kabaddi Champions League Season 2 announced in December 2026?",
       "text_hi": "दिसंबर 2026 में घोषित कबड्डी चैंपियंस लीग सीजन 2 के लिए हरियाणा से संबंधित कुरुक्षेत्र नाइट्स टीम का प्रमुख आइकॉन खिलाड़ी किसे नामित किया गया है?",
       "additional_facts": [
-        "Naveen Goyat is a premier professional kabaddi player native to Haryana, recognized for his elite raiding performances.",
-        "The Kurukshetra Knights squad selections and marquee player announcements for Kabaddi Champions League Season 2 were finalized in December 2026."
+        "Naveen Goyat is a premier professional kabaddi player native to Haryana, recognized for his elite raiding performances in league tournaments.",
+        "The Kurukshetra Knights squad selections and marquee icon player announcements for Kabaddi Champions League Season 2 were officially finalized in December 2026."
       ],
       "additional_facts_hi": [
-        "नवीन गोयत हरियाणा के एक प्रमुख पेशेवर कबड्डी खिलाड़ी हैं, जिन्हें उनकी एलीट रेडिंग प्रदर्शन के लिए जाना जाता है।",
-        "कबड्डी चैंपियंस लीग सीजन 2 के लिए कुरुक्षेत्र नाइट्स टीम के चयन और आइकॉन खिलाड़ियों की घोषणा दिसंबर 2026 में की गई थी।"
+        "नवीन गोयत हरियाणा के एक प्रमुख पेशेवर कबड्डी खिलाड़ी हैं, जिन्हें लीग टूर्नामेंटों में उनके एलीट रेडिंग प्रदर्शन के लिए जाना जाता है।",
+        "कबड्डी चैंपियंस लीग सीजन 2 के लिए कुरुक्षेत्र नाइट्स टीम के चयन और आइकॉन खिलाड़ियों की घोषणा आधिकारिक तौर पर दिसंबर 2026 में की गई थी।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -2078,12 +2228,295 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Legal & Judicial",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Supreme Court Rules on Voter Welfare, BCCI, Highway Tolls, and Live-In Maintenance",
+      "title_hi": "उच्चतम न्यायालय ने मतदाता कल्याण, बीसीसीआई, राजमार्ग टोल और लिव-इन भत्ते पर फैसले दिए",
+      "details": "• Event Date & Context: 18-20 Dec 2026 — A Supreme Court Bench headed by CJI Surya Kant addressed voter list revisions, BCCI tenure, highway tolls, and legal obligations arising from brief live-in cohabitation arrangements.\n• Major Highlights & Figures: Revised guidelines require 10 years' Bar standing for Senior Advocates. VP Rajiv Shukla continues in BCCI. Bihar magistrate faces ₹1 lakh penalty, and tolls are capped at 20% on substandard plazas like Lakhanpur and Bann. The court.\n• Significance / Impact: These measures protect socioeconomic entitlements, maintain sports continuity, enforce judicial discipline, safeguard commuters from substandard infrastructure, and help family courts distinguish short-lived cohabitation.\n• Exam Point: Senior Advocates fall under Advocates Act Sections 16 & 23, Lodha Committee governs sports bodies, Article 141 makes rulings binding, and maintenance is governed under BNSS Section 144 replacing CrPC Section 125.\n• Additional Facts:\n➤ The Supreme Court Bench addressing these diverse legal matters was headed by Chief Justice of India Surya Kant.\n➤ The apex court upheld temporary restrictive orders capping tolls at 20 percent on affected plazas such as Lakhanpur and Bann.\n➤ Maintenance provisions for women are governed under Section 144 of the Bharatiya Nagarik Suraksha Sanhita (BNSS), replacing CrPC Section 125.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 18-20 Dec 2026 — मुख्य न्यायाधीश सूर्यकांत की पीठ ने मतदाता सूची, बीसीसीआई, राजमार्ग टोल और संक्षिप्त लिव-इन सहवास व्यवस्थाओं से उत्पन्न कानूनी दायित्वों पर निर्देश दिए।\n• प्रमुख तथ्य व आँकड़े: वरिष्ठ अधिवक्ता के लिए 10 वर्ष की वकालत अनिवार्य है। राजीव शुक्ल बीसीसीआई में बने रहेंगे। मजिस्ट्रेट पर ₹1 लाख जुर्माना लगा, और लखनपुर व बान प्लाजा पर टोल 20% सीमित किया गया। अदालत ने माना कि संक्षिप्त लिव-इन से.\n• महत्व व प्रभाव: ये उपाय अधिकारों की रक्षा करते हैं, खेल निरंतरता बनाए रखते हैं, न्यायिक अनुशासन सुधारते हैं, घटिया बुनियादी ढांचे के टोल से बचाते हैं, और पारिवारिक अदालतों को स्पष्ट सीमाएं देते हैं।\n• परीक्षा बिंदु: वरिष्ठ अधिवक्ता अधिवक्ता अधिनियम धारा 16 व 23, खेल निकाय लोढ़ा समिति, अनुच्छेद 141 rulings को बाध्यकारी बनाता है, और भरण-पोषण BNSS धारा 144 (तत्कालीन CrPC धारा 125) के तहत है।\n• अतिरिक्त तथ्य:\n➤ इन मामलों की सुनवाई करने वाली उच्चतम न्यायालय की पीठ की अध्यक्षता भारत के मुख्य न्यायाधीश सूर्यकांत ने की।\n➤ शीर्ष अदालत ने लखनपुर और बान जैसे प्रभावित प्लाजा पर टोल को 20 प्रतिशत तक सीमित करने वाले अंतरिम आदेशों को बरकरार रखा।\n➤ महिलाओं के लिए भरण-पोषण के प्रावधान भारतीय नागरिक सुरक्षा संहिता (BNSS) की धारा 144 के तहत शासित हैं, जो CrPC की धारा 125 का स्थान लेती है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "उच्चतम न्यायालय ने मतदाता कल्याण, बीसीसीआई, राजमार्ग टोल और लिव-इन भत्ते पर फैसले दिए",
+      "additional_facts": [
+        "The Supreme Court Bench addressing these diverse legal matters was headed by Chief Justice of India Surya Kant.",
+        "The apex court upheld temporary restrictive orders capping tolls at 20 percent on affected plazas such as Lakhanpur and Bann.",
+        "Maintenance provisions for women are governed under Section 144 of the Bharatiya Nagarik Suraksha Sanhita (BNSS), replacing CrPC Section 125."
+      ],
+      "additional_facts_hi": [
+        "इन मामलों की सुनवाई करने वाली उच्चतम न्यायालय की पीठ की अध्यक्षता भारत के मुख्य न्यायाधीश सूर्यकांत ने की।",
+        "शीर्ष अदालत ने लखनपुर और बान जैसे प्रभावित प्लाजा पर टोल को 20 प्रतिशत तक सीमित करने वाले अंतरिम आदेशों को बरकरार रखा।",
+        "महिलाओं के लिए भरण-पोषण के प्रावधान भारतीय नागरिक सुरक्षा संहिता (BNSS) की धारा 144 के तहत शासित हैं, जो CrPC की धारा 125 का स्थान लेती है।"
+      ],
+      "official_source_url": "https://www.education.gov.in/",
+      "official_source_domain": "education.gov.in",
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in/",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "education.gov.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in/"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
         "The Hindu"
       ],
       "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "Haryana",
+      "category": "Education & Social Welfare",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Haryana Jails to Transform into Learning and Skill Development Centres",
+      "title_hi": "हरियाणा की जेलें बनेंगी शिक्षण और कौशल विकास केंद्र",
+      "details": "• Event Date & Context: 20 Dec 2026 — The Haryana government has announced a comprehensive initiative to transform state prisons into centres of formal learning and vocational skill development, including specialized higher education programs.\n• Major Highlights & Figures: Inmates in Gurugram jail are now being provided opportunities to pursue advanced courses such as a computer engineering diploma alongside regular skill training modules.\n• Significance / Impact: This reformist approach aims to reduce recidivism, empower inmates with employable skills, and ensure their successful societal reintegration upon release.\n• Exam Point: Prisons fall under the State List (List II, Schedule VII) of the Indian Constitution, making prison reforms primarily a state-legislated responsibility in India.\n• Additional Facts:\n➤ Gurugram jail inmates are being provided opportunities to pursue advanced courses like computer engineering diplomas.\n➤ Prisons fall under the State List (List II, Schedule VII) of the Indian Constitution.\n➤ The initiative aims to reduce recidivism and empower inmates with employable vocational skills.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — हरियाणा सरकार ने राज्य की जेलों को औपचारिक शिक्षा और व्यावसायिक कौशल विकास केंद्रों में बदलने की एक व्यापक पहल की घोषणा की है।\n• प्रमुख तथ्य व आँकड़े: गुरुग्राम जेल के कैदियों को नियमित कौशल प्रशिक्षण मॉड्यूल के साथ-साथ कंप्यूटर इंजीनियरिंग डिप्लोमा जैसे उन्नत पाठ्यक्रमpursue करने का अवसर दिया जा रहा है।\n• महत्व व प्रभाव: इस सुधारवादी दृष्टिकोण का उद्देश्य पुनरावृत्ति (recidivism) को कम करना, कैदियों को रोजगार योग्य कौशल से लैस करना और रिहाई के बाद उनका सफल सामाजिक पुनर्ग्रहण सुनिश्चित करना है।\n• परीक्षा बिंदु: भारतीय संविधान की सातवीं अनुसूची की राज्य सूची (सूची II) के अंतर्गत जेलें आती हैं, जिससे जेल सुधार मुख्य रूप से एक राज्य-विधायी जिम्मेदारी बन जाती है।\n• अतिरिक्त तथ्य:\n➤ गुरुग्राम जेल के कैदियों को कंप्यूटर इंजीनियरिंग डिप्लोमा जैसे उन्नत पाठ्यक्रम करने का अवसर दिया जा रहा है।\n➤ भारतीय संविधान की सातवीं अनुसूची की राज्य सूची (सूची II) के अंतर्गत जेलें आती हैं।\n➤ इस पहल का उद्देश्य पुनरावृत्ति को कम करना और कैदियों को रोजगार योग्य कौशल से लैस करना है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "lang_hi": "हरियाणा की जेलें बनेंगी शिक्षण और कौशल विकास केंद्र",
+      "additional_facts": [
+        "Gurugram jail inmates are being provided opportunities to pursue advanced courses like computer engineering diplomas.",
+        "Prisons fall under the State List (List II, Schedule VII) of the Indian Constitution.",
+        "The initiative aims to reduce recidivism and empower inmates with employable vocational skills."
+      ],
+      "additional_facts_hi": [
+        "गुरुग्राम जेल के कैदियों को कंप्यूटर इंजीनियरिंग डिप्लोमा जैसे उन्नत पाठ्यक्रम करने का अवसर दिया जा रहा है।",
+        "भारतीय संविधान की सातवीं अनुसूची की राज्य सूची (सूची II) के अंतर्गत जेलें आती हैं।",
+        "इस पहल का उद्देश्य पुनरावृत्ति को कम करना और कैदियों को रोजगार योग्य कौशल से लैस करना है।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.haryana.gov.in"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "Haryana",
+      "category": "Health & Welfare",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Nutritional Support Initiative for Tuberculosis Patients in Yamunanagar",
+      "title_hi": "यमुनानगर में क्षय रोग (टीबी) रोगियों के लिए पोषण सहायता पहल",
+      "details": "• Event Date & Context: 20 Dec 2026 — To combat malnutrition among tuberculosis patients and accelerate recovery, special welfare measures have been intensified across Yamunanagar district.\n• Major Highlights & Figures: A targeted rollout has been initiated to distribute comprehensive nutritional kits to around 700 registered TB patients throughout their medical treatment cycle.\n• Significance / Impact: Nutritional support is critical in managing tuberculosis as it improves therapeutic efficacy, reduces drug-induced toxicity, and directly supports the national target of a TB-free India.\n• Exam Point: The Pradhan Mantri TB Mukt Bharat Abhiyan is a nationwide initiative operating under the National Tuberculosis Elimination Programme (NTEP) overseen by the Ministry of Health and Family Welfare.\n• Additional Facts:\n➤ Comprehensive nutritional kits are being distributed to around 700 registered TB patients in Yamunanagar district.\n➤ The Pradhan Mantri TB Mukt Bharat Abhiyan operates under the National Tuberculosis Elimination Programme (NTEP).\n➤ Nutritional support is overseen by the Ministry of Health and Family Welfare.\n• Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — यमुनानगर जिले में क्षय रोग (टीबी) रोगियों के बीच कुपोषण से निपटने और स्वास्थ्य लाभ में तेजी लाने के लिए विशेष कल्याणकारी उपाय तेज किए गए हैं।\n• प्रमुख तथ्य व आँकड़े: पूरे चिकित्सा उपचार चक्र के दौरान लगभग 700 पंजीकृत टीबी रोगियों को व्यापक पोषण किट वितरित करने के लिए एक लक्षित अभियान शुरू किया गया है।\n• महत्व व प्रभाव: टीबी के प्रबंधन में पोषण संबंधी सहायता महत्वपूर्ण है क्योंकि यह चिकित्सीय प्रभावकारिता में सुधार करती है, दवा-प्रेरित विषाक्तता को कम करती है और टीबी मुक्त भारत के राष्ट्रीय लक्ष्य का समर्थन करती है।\n• परीक्षा बिंदु: प्रधानमंत्री टीबी मुक्त भारत अभियान स्वास्थ्य और परिवार कल्याण मंत्रालय के तहत राष्ट्रीय क्षय रोग उन्मूलन कार्यक्रम (NTEP) के अंतर्गत संचालित एक राष्ट्रव्यापी पहल है।\n• अतिरिक्त तथ्य:\n➤ यमुनानगर जिले में लगभग 700 पंजीकृत टीबी रोगियों को व्यापक पोषण किट वितरित की जा रही हैं।\n➤ प्रधानमंत्री टीबी मुक्त भारत अभियान राष्ट्रीय क्षय रोग उन्मूलन कार्यक्रम (NTEP) के तहत संचालित होता है।\n➤ पोषण सहायता स्वास्थ्य और परिवार कल्याण मंत्रालय के अंतर्गत आती है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "lang_hi": "यमुनानगर में क्षय रोग (टीबी) रोगियों के लिए पोषण सहायता पहल",
+      "additional_facts": [
+        "Comprehensive nutritional kits are being distributed to around 700 registered TB patients in Yamunanagar district.",
+        "The Pradhan Mantri TB Mukt Bharat Abhiyan operates under the National Tuberculosis Elimination Programme (NTEP).",
+        "Nutritional support is overseen by the Ministry of Health and Family Welfare."
+      ],
+      "additional_facts_hi": [
+        "यमुनानगर जिले में लगभग 700 पंजीकृत टीबी रोगियों को व्यापक पोषण किट वितरित की जा रही हैं।",
+        "प्रधानमंत्री टीबी मुक्त भारत अभियान राष्ट्रीय क्षय रोग उन्मूलन कार्यक्रम (NTEP) के तहत संचालित होता है।",
+        "पोषण सहायता स्वास्थ्य और परिवार कल्याण मंत्रालय के अंतर्गत आती है।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://www.mohfw.gov.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "mohfw.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Economy & Agriculture",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Deficient Monsoon and Soil Moisture Depletion Impact Rabi Sowing Across India",
+      "title_hi": "कमजोर मानसून और मिट्टी की नमी में कमी से भारत भर में रबी की बुआई प्रभावित",
+      "details": "• Event Date & Context: 20 Dec 2026 — Recent agricultural data highlights significant weather-induced strains on the ongoing Rabi crop sowing season across major agrarian states.\n• Major Highlights & Figures: By 11 December 2026, total Rabi sowing reached 536 lakh hectares (down 9% year-on-year), with national wheat acreage dropping sharply by over 11% due to deficient rainfall and depleted water storage.\n• Significance / Impact: Such deficits in key staple crop acreages pose inflationary pressures on food grain prices and require targeted irrigation interventions by agricultural authorities.\n• Exam Point: Rabi crops in India are sown from October to December and harvested from April to June, with wheat, barley, mustard, and gram being the primary crops.\n• Additional Facts:\n➤ Total Rabi sowing reached 536 lakh hectares by 11 December 2026, showing a 9% year-on-year decline.\n➤ National wheat acreage dropped sharply by over 11% due to deficient rainfall and depleted water storage.\n➤ Rabi crops in India are sown from October to December and harvested from April to June.\n• Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.rbi.org.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — हालिया कृषि डेटा प्रमुख कृषि राज्यों में चल रहे रबी फसल बुआई के मौसम पर महत्वपूर्ण मौसम-प्रेरित दबावों को उजागर करता है।\n• प्रमुख तथ्य व आँकड़े: 11 दिसंबर 2026 तक, कुल रबी बुआई 536 लाख हेक्टेयर तक पहुँच गई (सालाना 9% की गिरावट), जिसमें कम वर्षा और जल भंडारण में कमी के कारण राष्ट्रीय गेहूं का रकबा 11% से अधिक गिर गया।\n• महत्व व प्रभाव: प्रमुख मुख्य फसलों के रकबे में इस तरह की कमी खाद्यgrain की कीमतों पर मुद्रास्फीति का दबाव डालती है और कृषि अधिकारियों द्वारा लक्षित सिंचाई हस्तक्षेप की मांग करती है।\n• परीक्षा बिंदु: भारत में रबी की फसलें अक्टूबर से दिसंबर तक बोई जाती हैं और अप्रैल से जून तक काटी जाती हैं, जिसमें गेहूं, जौ, सरसों और चना प्रमुख फसलें हैं।\n• अतिरिक्त तथ्य:\n➤ 11 दिसंबर 2026 तक कुल रबी बुआई 536 लाख हेक्टेयर तक पहुँची, जिसमें सालाना 9% की गिरावट दर्ज की गई।\n➤ कम वर्षा और जल भंडारण में कमी के कारण राष्ट्रीय गेहूं का रकबा 11% से अधिक गिर गया।\n➤ भारत में रबी की फसलें अक्टूबर से दिसंबर तक बोई जाती हैं और अप्रैल से जून तक काटी जाती हैं।\n• आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.rbi.org.in/",
+      "lang_hi": "कमजोर मानसून और मिट्टी की नमी में कमी से भारत भर में रबी की बुआई प्रभावित",
+      "additional_facts": [
+        "Total Rabi sowing reached 536 lakh hectares by 11 December 2026, showing a 9% year-on-year decline.",
+        "National wheat acreage dropped sharply by over 11% due to deficient rainfall and depleted water storage.",
+        "Rabi crops in India are sown from October to December and harvested from April to June."
+      ],
+      "additional_facts_hi": [
+        "11 दिसंबर 2026 तक कुल रबी बुआई 536 लाख हेक्टेयर तक पहुँची, जिसमें सालाना 9% की गिरावट दर्ज की गई।",
+        "कम वर्षा और जल भंडारण में कमी के कारण राष्ट्रीय गेहूं का रकबा 11% से अधिक गिर गया।",
+        "भारत में रबी की फसलें अक्टूबर से दिसंबर तक बोई जाती हैं और अप्रैल से जून तक काटी जाती हैं।"
+      ],
+      "official_source_url": "https://agriwelfare.gov.in/",
+      "official_source_domain": "agriwelfare.gov.in",
+      "official_source_urls": [
+        "https://agriwelfare.gov.in/",
+        "https://icar.org.in/",
+        "https://www.rbi.org.in/"
+      ],
+      "official_source_domains": [
+        "agriwelfare.gov.in",
+        "icar.org.in",
+        "rbi.org.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        },
+        {
+          "domain": "icar.org.in",
+          "label": "www.icar.org.in",
+          "url": "https://icar.org.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.rbi.org.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.rbi.org.in/",
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Border Security",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "BSF Challenges Pakistan’s Claim Regarding Armed Intruder in Ferozepur Sector",
+      "title_hi": "बीएसएफ ने फिरोजपुर सेक्टर में सशस्त्र घुसपैठिये के संबंध में पाकिस्तान के दावे को नकारा",
+      "details": "• Event Date & Context: 20 Dec 2026 — The Border Security Force (BSF) strongly rejected Pakistani allegations surrounding a fatal border encounter along the International Border.\n• Major Highlights & Figures: The incident occurred in the early hours of 17 December 2026 in Punjab's Ferozepur district, where BSF troops neutralized an armed intruder carrying weapons, ammunition, and narcotics.\n• Significance / Impact: This counters false propaganda and underscores the constant vigilance maintained by Indian security forces against cross-border infiltration and narco-terrorism.\n• Exam Point: The Border Security Force (BSF) functions under the administrative control of the Ministry of Home Affairs (MHA) and guards India's borders with Pakistan and Bangladesh.\n• Additional Facts:\n➤ The cross-border encounter occurred on 17 December 2026 in Punjab's Ferozepur district.\n➤ BSF troops neutralized an armed intruder carrying weapons, ammunition, and narcotics.\n➤ The Border Security Force (BSF) functions under the administrative control of the Ministry of Home Affairs (MHA).\n• Official Website: https://www.mod.gov.in/, https://www.education.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — सीमा सुरक्षा बल (BSF) ने अंतर्राष्ट्रीय सीमा पर एक घातक सीमा मुठभेड़ के आसपास पाकिस्तानी आरोपों को कड़ाई से खारिज कर दिया।\n• प्रमुख तथ्य व आँकड़े: यह घटना 17 दिसंबर 2026 के शुरुआती घंटों में पंजाब के फिरोजपुर जिले में हुई, जहाँ बीएसएफ के जवानों ने हथियार, गोला-बारूद और नशीले पदार्थ ले जा रहे एक सशस्त्र घुसपैठिये को मार गिराया।\n• महत्व व प्रभाव: यह झूठे प्रचार का मुकाबला करता है और पार-सीमा घुसपैठ तथा नार्को-आतंकवाद के खिलाफ भारतीय सुरक्षा बलों द्वारा बनाए रखी जाने वाली निरंतर सतर्कता को रेखांकित करता है।\n• परीक्षा बिंदु: सीमा सुरक्षा बल (BSF) गृह मंत्रालय (MHA) के प्रशासनिक नियंत्रण के तहत काम करता है और पाकिस्तान तथा बांग्लादेश के साथ भारत की सीमाओं की रक्षा करता है।\n• अतिरिक्त तथ्य:\n➤ यह सीमा मुठभेड़ 17 दिसंबर 2026 को पंजाब के फिरोजपुर जिले में हुई।\n➤ बीएसएफ के जवानों ने हथियार, गोला-बारूद और नशीले पदार्थ ले जा रहे एक सशस्त्र घुसपैठिये को मार गिराया।\n➤ सीमा सुरक्षा बल (BSF) गृह मंत्रालय (MHA) के प्रशासनिक नियंत्रण के तहत काम करता है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/",
+      "lang_hi": "बीएसएफ ने फिरोजपुर सेक्टर में सशस्त्र घुसपैठिये के संबंध में पाकिस्तान के दावे को नकारा",
+      "additional_facts": [
+        "The cross-border encounter occurred on 17 December 2026 in Punjab's Ferozepur district.",
+        "BSF troops neutralized an armed intruder carrying weapons, ammunition, and narcotics.",
+        "The Border Security Force (BSF) functions under the administrative control of the Ministry of Home Affairs (MHA)."
+      ],
+      "additional_facts_hi": [
+        "यह सीमा मुठभेड़ 17 दिसंबर 2026 को पंजाब के फिरोजपुर जिले में हुई।",
+        "बीएसएफ के जवानों ने हथियार, गोला-बारूद और नशीले पदार्थ ले जा रहे एक सशस्त्र घुसपैठिये को मार गिराया।",
+        "सीमा सुरक्षा बल (BSF) गृह मंत्रालय (MHA) के प्रशासनिक नियंत्रण के तहत काम करता है।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.education.gov.in/"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "education.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "19 Dec 2026",
@@ -2139,67 +2572,6 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false,
-      "merged_updated": true
-    },
-    {
-      "date": "19 Dec 2026",
-      "region": "India",
-      "category": "Legal & Judicial",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Supreme Court Directs Voter Welfare, BCCI Tenure, Judicial Discipline, and Halts Highway Tolls",
-      "title_hi": "उच्चतम न्यायालय ने मतदाता कल्याण, बीसीसीआई कार्यकाल, न्यायिक अनुशासन और राजमार्ग टोल पर निर्देश दिए",
-      "details": "• Event Date & Context: 18-19 Dec 2026 — A Supreme Court Bench headed by CJI Surya Kant addressed voter list revisions, BCCI tenure extensions, Bihar judicial defiance, and suspended toll collections on incomplete national highways.\n• Major Highlights & Figures: Revised 2026 guidelines require 10 years' Bar standing for Senior Advocates. VP Rajiv Shukla continues in BCCI. Bihar magistrate faces ₹1 lakh penalty. Tolls capped at 20% on substandard plazas like Lakhanpur and Bann.\n• Significance / Impact: These measures protect socioeconomic entitlements, ensure equitable relief, maintain sports continuity, enforce judicial discipline, and safeguard commuters from paying full user fees for substandard infrastructure.\n• Exam Point: Senior Advocates are under Advocates Act Sections 16 & 23, sports bodies under Lodha Committee, Article 141 makes rulings binding, and NHAI operates under the Ministry of Road Transport and Highways.\n• Additional Facts:\n➤ The Supreme Court Bench addressing these matters was headed by Chief Justice of India Surya Kant.\n➤ The apex court upheld temporary restrictive orders capping tolls at 20 percent on affected plazas such as Lakhanpur and Bann.\n➤ The National Highways Authority of India (NHAI) operates under the Ministry of Road Transport and Highways, Government of India.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "details_hi": "• घटना तिथि व संदर्भ: 18-19 Dec 2026 — मुख्य न्यायाधीश सूर्यकांत की पीठ ने मतदाता सूची संशोधन, बीसीसीआई कार्यकाल, बिहार न्यायिक अनुशासन और अधूरे राष्ट्रीय राजमार्गों पर टोल वसूली रोकने के निर्देश दिए।\n• प्रमुख तथ्य व आँकड़े: संशोधित 2026 दिशानिर्देशों के तहत वरिष्ठ अधिवक्ता के लिए 10 वर्ष की वकालत अनिवार्य है। राजीव Shukla बीसीसीआई में बने रहेंगे। मजिस्ट्रेट पर ₹1 लाख जुर्माना लगा। लखनपुर और बान जैसे प्लाजा पर टोल 20% सीमित किया गया।\n• महत्व व प्रभाव: ये उपाय सामाजिक अधिकारों की रक्षा करते हैं, खेल निरंतरता बनाए रखते हैं, न्यायिक अनुशासन को सुदृढ़ करते हैं, और यात्रियों को घटिया बुनियादी ढांचे के लिए पूरा शुल्क चुकाने से बचाते हैं।\n• परीक्षा बिंदु: वरिष्ठ अधिवक्ता अधिवक्ता अधिनियम धारा 16 व 23, खेल निकाय लोढ़ा समिति, अनुच्छेद 141 rulings को बाध्यकारी बनाता है, और NHAI सड़क परिवहन मंत्रालय के अधीन है।\n• अतिरिक्त तथ्य:\n➤ इन मामलों की सुनवाई करने वाली उच्चतम न्यायालय की पीठ की अध्यक्षता भारत के मुख्य न्यायाधीश सूर्यकांत ने की।\n➤ शीर्ष अदालत ने लखनपुर और बान जैसे प्रभावित प्लाजा पर टोल को 20 प्रतिशत तक सीमित करने वाले अंतरिम आदेशों को बरकरार रखा।\n➤ भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI) सड़क परिवहन और राजमार्ग मंत्रालय, भारत सरकार के अधीन कार्य करता है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "lang_hi": "उच्चतम न्यायालय ने मतदाता कल्याण, बीसीसीआई कार्यकाल, न्यायिक अनुशासन और राजमार्ग टोल पर निर्देश दिए",
-      "additional_facts": [
-        "The Supreme Court Bench addressing these matters was headed by Chief Justice of India Surya Kant.",
-        "The apex court upheld temporary restrictive orders capping tolls at 20 percent on affected plazas such as Lakhanpur and Bann.",
-        "The National Highways Authority of India (NHAI) operates under the Ministry of Road Transport and Highways, Government of India."
-      ],
-      "additional_facts_hi": [
-        "इन मामलों की सुनवाई करने वाली उच्चतम न्यायालय की पीठ की अध्यक्षता भारत के मुख्य न्यायाधीश सूर्यकांत ने की।",
-        "शीर्ष अदालत ने लखनपुर और बान जैसे प्रभावित प्लाजा पर टोल को 20 प्रतिशत तक सीमित करने वाले अंतरिम आदेशों को बरकरार रखा।",
-        "भारतीय राष्ट्रीय राजमार्ग प्राधिकरण (NHAI) सड़क परिवहन और राजमार्ग मंत्रालय, भारत सरकार के अधीन कार्य करता है।"
-      ],
-      "official_source_url": "https://www.education.gov.in/",
-      "official_source_domain": "education.gov.in",
-      "official_source_urls": [
-        "https://www.education.gov.in/",
-        "https://indiacode.gov.in/",
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-      ],
-      "official_source_domains": [
-        "education.gov.in",
-        "indiacode.gov.in",
-        "pib.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "education.gov.in",
-          "label": "www.education.gov.in",
-          "url": "https://www.education.gov.in/"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in/"
-        },
-        {
-          "domain": "pib.gov.in",
-          "label": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
         "The Hindu"
       ],
@@ -2274,9 +2646,9 @@
       "category": "Sports",
       "source_badge": "CA",
       "is_pib": false,
-      "title": "India Men's Squash Team Scripts History with Maiden Bronze at World Championships",
-      "title_hi": "भारतीय पुरुष स्क्वैश टीम ने विश्व चैंपियनशिप में पहला कांस्य पदक जीतकर रचा इतिहास",
-      "details": "• Event Date & Context: December 2026 — The Indian men's squash team secured a historic maiden bronze medal at the World Squash Team Championships held in Cairo, Egypt.\n• Major Highlights & Figures: Despite a valiant 1-2 semi-final loss to France, Velavan Senthilkumar defeated Baptiste Masotti (8-11, 11-9, 11-6, 11-4), backed by standout player Abhay Singh.\n• Significance / Impact: This landmark podium finish heralds a new era for Indian racquet sports, boosting confidence ahead of multi-discipline events including the LA 2028 Olympic cycle.\n• Exam Point: Governed by the World Squash Federation (WSF), this marks India's first-ever team medal at the Men's World Squash Team Championships.\n• Additional Facts:\n➤ India secured its maiden bronze medal at the World Squash Team Championships 2026 in Cairo, Egypt.\n➤ Velavan Senthilkumar won 8-11, 11-9, 11-6, 11-4 against Baptiste Masotti, alongside player Abhay Singh.\n➤ The tournament is governed by the World Squash Federation (WSF) and boosts the LA 2028 Olympic cycle preparation.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
+      "title": "India Men's Squash Team Scripts History with Maiden Bronze at World Squash Team Championships",
+      "title_hi": "भारतीय पुरुष स्क्वैश टीम ने विश्व स्क्वैश टीम चैंपियनशिप में पहला कांस्य पदक जीतकर रचा इतिहास",
+      "details": "• Event Date & Context: December 2026 — The Indian men's squash team secured a historic maiden bronze medal at the World Squash Team Championships held in Cairo, Egypt.\n• Major Highlights & Figures: Despite a valiant 1-2 semi-final loss to France, Velavan Senthilkumar defeated Baptiste Masotti (8-11, 11-9, 11-6, 11-4), backed by teammate Abhay Singh.\n• Significance / Impact: This landmark podium finish heralds a new era for Indian racquet sports, boosting confidence ahead of multi-discipline events including the LA 2028 Olympic cycle.\n• Exam Point: Governed by the World Squash Federation (WSF), this marks India's first-ever team medal at the Men's World Squash Team Championships.\n• Additional Facts:\n➤ India secured its maiden bronze medal at the World Squash Team Championships 2026 in Cairo, Egypt.\n➤ Velavan Senthilkumar won 8-11, 11-9, 11-6, 11-4 against Baptiste Masotti, alongside player Abhay Singh.\n➤ The tournament is governed by the World Squash Federation (WSF) and boosts the LA 2028 Olympic cycle preparation.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
       "details_hi": "• घटना तिथि व संदर्भ: दिसंबर 2026 — भारतीय पुरुष स्क्वैश टीम ने काहिरा, मिस्र में आयोजित विश्व स्क्वैश टीम चैंपियनशिप में अपना पहला ऐतिहासिक कांस्य पदक जीता।\n• प्रमुख तथ्य व आँकड़े: फ्रांस से 1-2 से सेमीफाइनल हारने के बावजूद, वेलवन सेंथिलकुमार ने बैप्टिस्ट मासोटी को (8-11, 11-9, 11-6, 11-4) से हराया, जिसमें अभय सिंह का भी सहयोग रहा।\n• महत्व व प्रभाव: यह उपलब्धि भारतीय स्क्वैश के लिए एक नया मोड़ है, जो LA 2028 ओलंपिक चक्र सहित बहु-विषयक प्रतियोगिताओं के लिए देश की तैयारी को मजबूत करती है।\n• परीक्षा बिंदु: विश्व स्क्वैश महासंघ (WSF) द्वारा शासित इस चैंपियनशिप में भारत का यह पहला पुरुष टीम पदक है।\n• अतिरिक्त तथ्य:\n➤ भारत ने दिसंबर 2026 में काहिरा, मिस्र में विश्व स्क्वैश टीम चैंपियनशिप में पहला कांस्य पदक जीता।\n➤ वेलवन सेंथिलकुमार ने बैप्टिस्ट मासोटी को 8-11, 11-9, 11-6, 11-4 से हराया, जिसमें अभय सिंह भी शामिल रहे।\n➤ यह प्रतियोगिता विश्व स्क्वैश महासंघ (WSF) द्वारा शासित है और LA 2028 ओलंपिक की तैयारी में मदद करती है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
       "lang_hi": "भारतीय पुरुष स्क्वैश टीम ने विश्व चैंपियनशिप में पहला कांस्य पदक जीतकर रचा इतिहास",
       "additional_facts": [
@@ -2429,10 +2801,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -2667,8 +3037,8 @@
       "category": "Sports",
       "source_badge": "CA",
       "is_pib": false,
-      "title": "Xtreme Martial Arts India Triumphs with 30 Medals at Commonwealth Karate Championship",
-      "title_hi": "एक्सट्रीम मार्शल आर्ट्स इंडिया ने कॉमनवेल्थ कराटे चैंपियनशिप में 30 पदक जीते",
+      "title": "Xtreme Martial Arts India Triumphs with 30 Medals at the 12th Commonwealth Karate Championship",
+      "title_hi": "एक्सट्रीम मार्शल आर्ट्स इंडिया ने 12वीं कॉमनवेल्थ कराटे चैंपियनशिप में 30 पदक जीते",
       "details": "• Event Date & Context: 19 Dec 2026 — Xtreme Martial Arts India created sports history by bagging an impressive haul of 30 medals at the 12th Commonwealth Karate Championship 2026 held in Glasgow.\n• Major Highlights & Figures: Indian contingent athletes delivered stellar combat performances across multiple weight classes and age categories against elite international competitors.\n• Significance / Impact: The historic international medal sweep highlights the rising prowess of Indian martial arts practitioners on global multi-sport platforms.\n• Exam Point: The Commonwealth Karate Championships are officially sanctioned events affiliated with the World Karate Federation (WKF) and Commonwealth Karate Federation.\n• Additional Facts:\n➤ Xtreme Martial Arts India won 30 medals at the 12th Commonwealth Karate Championship 2026.\n➤ The championship was held in Glasgow on 19 Dec 2026.\n➤ Commonwealth Karate Championships are officially sanctioned events affiliated with the World Karate Federation (WKF).\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — एक्सट्रीम मार्शल आर्ट्स इंडिया ने ग्लासगो में आयोजित 12वीं कॉमनवेल्थ कराटे चैंपियनशिप 2026 में 30 पदक जीतकर खेल इतिहास रचा।\n• प्रमुख तथ्य व आँकड़े: भारतीय दल के एथलीटों ने विशिष्ट अंतरराष्ट्रीय प्रतिस्पर्धियों के खिलाफ कई भार वर्ग और आयु श्रेणियों में उत्कृष्ट प्रदर्शन किया।\n• महत्व व प्रभाव: यह ऐतिहासिक अंतरराष्ट्रीय पदक जीत वैश्विक बहु-खेल मंचों पर भारतीय मार्शल आर्ट्स के बढ़ते कौशल को उजागर करती है।\n• परीक्षा बिंदु: कॉमनवेल्थ कराटे चैंपियनशिप विश्व कराटे महासंघ (WKF) से संबद्ध आधिकारिक तौर पर स्वीकृत कार्यक्रम हैं।\n• अतिरिक्त तथ्य:\n➤ एक्सट्रीम मार्शल आर्ट्स इंडिया ने 12वीं कॉमनवेल्थ कराटे चैंपियनशिप 2026 में 30 पदक जीते।\n➤ यह चैंपियनशिप 19 दिसंबर 2026 को ग्लासगो में आयोजित की गई थी।\n➤ कॉमनवेल्थ कराटे चैंपियनशिप विश्व कराटे महासंघ (WKF) से संबद्ध आधिकारिक तौर पर स्वीकृत कार्यक्रम हैं।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "lang_hi": "एक्सट्रीम मार्शल आर्ट्स इंडिया ने कॉमनवेल्थ कराटे चैंपियनशिप में 30 पदक जीते",
@@ -2715,10 +3085,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -2895,10 +3263,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -2909,16 +3275,16 @@
       "is_pib": false,
       "title": "Naveen Goyat Named Icon Player for Kurukshetra Knights in Kabaddi Champions League Season 2",
       "title_hi": "कबड्डी चैंपियंस लीग सीजन 2 के लिए नवीन गोयत को कुरुक्षेत्र नाइट्स का प्रमुख खिलाड़ी बनाया गया",
-      "details": "• Event Date & Context: 19 Dec 2026 — Star raider Naveen Goyat (originating from Haryana) has been officially unveiled as the marquee player leading the Kurukshetra Knights squad for the upcoming Kabaddi Champions League Season 2.\n• Major Highlights & Figures: The tournament organizers confirmed the franchise rosters, with Goyat expected to spearhead the raiding department for the Kurukshetra-based team, bringing elite Pro Kabaddi League experience to the regional circuit.\n• Significance / Impact: His leadership is anticipated to boost the competitive profile of the tournament and inspire regional youth participation in professional contact sports across Haryana.\n• Exam Point: Naveen Goyat (Haryana) headlines the Kurukshetra Knights franchise as the icon player in Season 2 of the Kabaddi Champions League.\n• Additional Facts:\n➤ Naveen Goyat from Haryana was named the marquee/icon player for the Kurukshetra Knights.\n➤ The appointment is for Season 2 of the Kabaddi Champions League.\n➤ He brings elite Pro Kabaddi League experience to the regional franchise.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — हरियाणा के स्टार रेडर नवीन गोयत को आगामी कबड्डी चैंपियंस लीग सीजन 2 के लिए कुरुक्षेत्र नाइट्स टीम का मुख्य और मार्की खिलाड़ी घोषित किया गया है।\n• प्रमुख तथ्य व आँकड़े: टूर्नामेंट आयोजकों द्वारा जारी स्क्वाड के अनुसार, नवीन गोयत कुरुक्षेत्र फ्रेंचाइजी के रेडिंग विभाग की कमान संभालेंगे, जिससे टीम को उच्च स्तरीय पेशेवर अनुभव मिलेगा।\n• महत्व व प्रभाव: उनके जुड़ने से स्थानीय स्तर पर कबड्डी के इस बहुप्रतीक्षित टूर्नामेंट का रोमांच बढ़ेगा और हरियाणा के युवाओं को पेशेवर खेलों से जुड़ने की प्रेरणा मिलेगी।\n• परीक्षा बिंदु: कबड्डी चैंपियंस लीग सीजन 2 में नवीन गोयत कुरुक्षेत्र नाइट्स टीम का नेतृत्व कर रहे हैं।\n• अतिरिक्त तथ्य:\n➤ हरियाणा के नवीन गोयत को कुरुक्षेत्र नाइट्स का प्रमुख खिलाड़ी घोषित किया गया।\n➤ यह नियुक्ति कबड्डी चैंपियंस लीग सीजन 2 के लिए की गई है।\n➤ वह क्षेत्रीय फ्रेंचाइजी को प्रो कबड्डी लीग का उच्च स्तरीय अनुभव प्रदान करेंगे।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "details": "• Event Date & Context: 19 Dec 2026 — Star raider Naveen Goyat (originating from Jind district, Haryana) has been officially unveiled as the marquee player leading the Kurukshetra Knights squad for the upcoming Kabaddi Champions League Season 2.\n• Major Highlights & Figures: The tournament organizers confirmed the franchise rosters, with Goyat expected to spearhead the raiding department for the Kurukshetra-based team, bringing elite Pro Kabaddi League experience to the regional circuit.\n• Significance / Impact: His leadership is anticipated to boost the competitive profile of the tournament and inspire regional youth participation in professional contact sports across Haryana.\n• Exam Point: Naveen Goyat (originating from Jind district, Haryana) headlines the Kurukshetra Knights franchise as the icon player in Season 2 of the Kabaddi Champions League.\n• Additional Facts:\n➤ Naveen Goyat from Jind district, Haryana was named the marquee/icon player for the Kurukshetra Knights.\n➤ The appointment is for Season 2 of the Kabaddi Champions League.\n➤ He brings elite Pro Kabaddi League experience to the regional franchise.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — हरियाणा के जींद जिले के मूल निवासी स्टार रेडर नवीन गोयत को आगामी कबड्डी चैंपियंस लीग सीजन 2 के लिए कुरुक्षेत्र नाइट्स टीम का मुख्य और मार्की खिलाड़ी घोषित किया गया है।\n• प्रमुख तथ्य व आँकड़े: टूर्नामेंट आयोजकों द्वारा जारी स्क्वाड के अनुसार, नवीन गोयत कुरुक्षेत्र फ्रेंचाइजी के रेडिंग विभाग की कमान संभालेंगे, जिससे टीम को उच्च स्तरीय पेशेवर अनुभव मिलेगा।\n• महत्व व प्रभाव: उनके जुड़ने से स्थानीय स्तर पर कबड्डी के इस बहुप्रतीक्षित टूर्नामेंट का रोमांच बढ़ेगा और हरियाणा के युवाओं को पेशेवर खेलों से जुड़ने की प्रेरणा मिलेगी।\n• परीक्षा बिंदु: कबड्डी चैंपियंस लीग सीजन 2 में हरियाणा के जींद जिले के नवीन गोयत कुरुक्षेत्र नाइट्स टीम का नेतृत्व कर रहे हैं।\n• अतिरिक्त तथ्य:\n➤ हरियाणा के जींद जिले के नवीन गोयत को कुरुक्षेत्र नाइट्स का प्रमुख खिलाड़ी घोषित किया गया।\n➤ यह नियुक्ति कबड्डी चैंपियंस लीग सीजन 2 के लिए की गई है।\n➤ वह क्षेत्रीय फ्रेंचाइजी को प्रो कबड्डी लीग का उच्च स्तरीय अनुभव प्रदान करेंगे।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "lang_hi": "कबड्डी चैंपियंस लीग सीजन 2 के लिए नवीन गोयत को कुरुक्षेत्र नाइट्स का प्रमुख खिलाड़ी बनाया गया",
       "additional_facts": [
-        "Naveen Goyat from Haryana was named the marquee/icon player for the Kurukshetra Knights.",
+        "Naveen Goyat from Jind district, Haryana was named the marquee/icon player for the Kurukshetra Knights.",
         "The appointment is for Season 2 of the Kabaddi Champions League.",
         "He brings elite Pro Kabaddi League experience to the regional franchise."
       ],
       "additional_facts_hi": [
-        "हरियाणा के नवीन गोयत को कुरुक्षेत्र नाइट्स का प्रमुख खिलाड़ी घोषित किया गया।",
+        "हरियाणा के जींद जिले के नवीन गोयत को कुरुक्षेत्र नाइट्स का प्रमुख खिलाड़ी घोषित किया गया।",
         "यह नियुक्ति कबड्डी चैंपियंस लीग सीजन 2 के लिए की गई है।",
         "वह क्षेत्रीय फ्रेंचाइजी को प्रो कबड्डी लीग का उच्च स्तरीय अनुभव प्रदान करेंगे।"
       ],
@@ -2955,10 +3321,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3135,10 +3499,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3315,10 +3677,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.mohfw.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3433,10 +3793,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3493,10 +3851,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3733,10 +4089,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://highcourtchd.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://highcourtchd.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3906,10 +4260,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4139,10 +4491,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4319,10 +4669,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4379,10 +4727,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4439,10 +4785,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4559,10 +4903,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4739,10 +5081,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4797,10 +5137,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5037,10 +5375,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5165,6 +5501,57 @@
     }
   ],
   "long_form_items": [
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Agriculture & Economy",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Rabi Season Sowing Trends and Wheat Acreage Decline",
+      "title_hi": "रबी सीजन की बुवाई के रुझान और गेहूं के रकबे में गिरावट",
+      "details": "• Event Date & Context: 20 Dec 2026 — • Current Status: As of 11 December 2026, the total area sown under Rabi crops in India stands at 536 lakh hectares, marking a 9% decline compared to the previous year.\n• Crop-Specific Data: Wheat acreage has witnessed a significant contraction of over 11%. Pulses and coarse cereals have also recorded notable setbacks in sowing coverage.\n• Primary Drivers of Decline: The shortfall is primarily attributed to a deficient monsoon season, inadequate soil moisture levels, and depleted water reserves in major reservoirs, which have constrained irrigation capabilities for the Rabi season.\n• Economic Implications: The reduction in wheat acreage poses potential risks to food security and domestic price stability, necessitating close monitoring by the Ministry of Agriculture and Farmers Welfare.\n• Institutional Linkages: Data is tracked by the Department of Agriculture and Farmers Welfare, which monitors sowing progress across states to assess potential yield impacts.\n• Exam Perspective: Candidates should focus on the correlation between monsoon performance, reservoir storage levels (monitored by CWC), and their direct impact on the Rabi crop cycle. Understand the distinction between Kharif and Rabi crops, their water requirements, and the role of MSP in incentivizing crop diversification.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — • वर्तमान स्थिति: 11 दिसंबर 2026 तक, भारत में रबी फसलों के तहत कुल बुवाई क्षेत्र 536 लाख हेक्टेयर है, जो पिछले वर्ष की तुलना में 9% की गिरावट दर्शाता है।\n• फसल-विशिष्ट डेटा: गेहूं के रकबे में 11% से अधिक की महत्वपूर्ण कमी देखी गई है। दलहन और मोटे अनाजों ने भी बुवाई कवरेज में उल्लेखनीय गिरावट दर्ज की है।\n• गिरावट के मुख्य कारण: यह कमी मुख्य रूप से मानसून की कमी, मिट्टी में नमी की अपर्याप्तता और प्रमुख जलाशयों में जल भंडार की कमी के कारण है, जिसने रबी सीजन के लिए सिंचाई क्षमता को सीमित कर दिया है।\n• आर्थिक निहितार्थ: गेहूं के रकबे में कमी खाद्य सुरक्षा और घरेलू मूल्य स्थिरता के लिए संभावित जोखिम पैदा करती है, जिसके लिए कृषि और किसान कल्याण मंत्रालय द्वारा कड़ी निगरानी की आवश्यकता है।\n• संस्थागत संबंध: डेटा कृषि और किसान कल्याण विभाग द्वारा ट्रैक किया जाता है, जो संभावित उपज प्रभावों का आकलन करने के लिए राज्यों में बुवाई की प्रगति की निगरानी करता है।\n• परीक्षा दृष्टिकोण: उम्मीदवारों को मानसून के प्रदर्शन, जलाशय भंडारण स्तर (CWC द्वारा निगरानी) और रबी फसल चक्र पर उनके प्रत्यक्ष प्रभाव के बीच संबंध पर ध्यान देना चाहिए। खरीफ और रबी फसलों के बीच अंतर, उनकी जल आवश्यकताओं और फसल विविधीकरण को प्रोत्साहित करने में एमएसपी (MSP) की भूमिका को समझें।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "lang_hi": "रबी सीजन की बुवाई के रुझान और गेहूं के रकबे में गिरावट",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://agriwelfare.gov.in/",
+        "https://icar.org.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "agriwelfare.gov.in",
+        "icar.org.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        },
+        {
+          "domain": "icar.org.in",
+          "label": "www.icar.org.in",
+          "url": "https://icar.org.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false
+    },
     {
       "date": "19 Dec 2026",
       "region": "India",
@@ -5362,10 +5749,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false
     },
@@ -5566,10 +5951,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.dst.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.dst.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false
     },
@@ -5928,10 +6311,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.isro.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.isro.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false
     },
@@ -6130,10 +6511,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false
     },
@@ -6383,15 +6762,62 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false
     }
   ],
   "pib_items": [
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Art & Culture",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Sreehari Haridas on Mockumentary Filmmaking",
+      "title_hi": "मॉक्यूमेंट्री फिल्म निर्माण पर श्रीहरि हरिदास",
+      "details": "• Event Date & Context: 20 Dec 2026 — Filmmaker Sreehari Haridas discussed the creative nuances of mockumentary storytelling and his directorial feature ‘Ajayante Maranam: Oru Case Study’ in a recent interaction.\n• Major Highlights & Figures: The discussion focused on the integration of personal influences into narrative structures, highlighting the technical challenges of maintaining realism within the mockumentary genre.\n• Significance / Impact: The session provided insights into the evolving landscape of independent Indian cinema, emphasizing how unconventional storytelling formats are gaining traction among modern audiences.\n• Exam Point: Mockumentary is a film or television subgenre in which fictional events are presented in a documentary-style format to create a satirical or comedic effect.\n• Additional Facts:\n➤ Filmmaker Sreehari Haridas discussed the creative nuances of mockumentary storytelling and his directorial feature ‘Ajayante Maranam: Oru Case Study’.\n➤ A mockumentary is a film or television subgenre in which fictional events are presented in a documentary-style format to create a satirical or comedic effect.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — फिल्म निर्माता श्रीहरि हरिदास ने मॉक्यूमेंट्री कहानी कहने की बारीकियों और अपनी फीचर फिल्म ‘अजयंते मरणम: ओरु केस स्टडी’ पर चर्चा की।\n• प्रमुख तथ्य व आँकड़े: चर्चा का केंद्र कथा संरचनाओं में व्यक्तिगत प्रभावों का एकीकरण और मॉक्यूमेंट्री शैली में यथार्थवाद बनाए रखने की तकनीकी चुनौतियां थीं।\n• महत्व व प्रभाव: यह सत्र स्वतंत्र भारतीय सिनेमा के बदलते परिदृश्य पर अंतर्दृष्टि प्रदान करता है, जो दर्शाता है कि कैसे अपरंपरागत कहानी कहने के प्रारूप आधुनिक दर्शकों के बीच लोकप्रिय हो रहे हैं।\n• परीक्षा बिंदु: मॉक्यूमेंट्री एक फिल्म या टेलीविजन उप-शैली है जिसमें काल्पनिक घटनाओं को व्यंग्यात्मक या हास्यपूर्ण प्रभाव पैदा करने के लिए वृत्तचित्र-शैली में प्रस्तुत किया जाता है।\n• अतिरिक्त तथ्य:\n➤ फिल्म निर्माता श्रीहरि हरिदास ने मॉक्यूमेंट्री कहानी कहने की बारीकियों और अपनी फीचर फिल्म ‘अजयंते मरणम: ओरु केस स्टडी’ पर चर्चा की।\n➤ मॉक्यूमेंट्री एक फिल्म या टेलीविजन उप-शैली है जिसमें काल्पनिक घटनाओं को व्यंग्यात्मक या हास्यपूर्ण प्रभाव पैदा करने के लिए वृत्तचित्र-शैली में प्रस्तुत किया जाता है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "lang_hi": "मॉक्यूमेंट्री फिल्म निर्माण पर श्रीहरि हरिदास",
+      "additional_facts": [
+        "Filmmaker Sreehari Haridas discussed the creative nuances of mockumentary storytelling and his directorial feature ‘Ajayante Maranam: Oru Case Study’.",
+        "A mockumentary is a film or television subgenre in which fictional events are presented in a documentary-style format to create a satirical or comedic effect."
+      ],
+      "additional_facts_hi": [
+        "फिल्म निर्माता श्रीहरि हरिदास ने मॉक्यूमेंट्री कहानी कहने की बारीकियों और अपनी फीचर फिल्म ‘अजयंते मरणम: ओरु केस स्टडी’ पर चर्चा की।",
+        "मॉक्यूमेंट्री एक फिल्म या टेलीविजन उप-शैली है जिसमें काल्पनिक घटनाओं को व्यंग्यात्मक या हास्यपूर्ण प्रभाव पैदा करने के लिए वृत्तचित्र-शैली में प्रस्तुत किया जाता है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.mod.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "mod.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false
+    },
     {
       "date": "19 Dec 2026",
       "region": "India",
@@ -6520,18 +6946,18 @@
       "is_pib": false,
       "title": "Prime Minister Narendra Modi Congratulates Roosevelt Skerrit on Re-election as Prime Minister of Dominica",
       "title_hi": "प्रधानमंत्री नरेंद्र मोदी ने डोमिनिका के प्रधानमंत्री के रूप में रूजवेल्ट स्केरिट के पुनः निर्वाचन पर बधाई दी",
-      "details": "• Event Date & Context: 19 December 2026 — • Key Event: Prime Minister of India Narendra Modi extended formal congratulations to Roosevelt Skerrit following his successful re-election as the Prime Minister of the Commonwealth of Dominica.\n• Major Highlights: The communication emphasized the strengthening of bilateral ties, development partnership, and the shared commitment to democratic values between India and the Commonwealth of Dominica.\n• Significance: This diplomatic gesture reaffirms India’s 'Global South' outreach and its focus on fostering robust diplomatic and economic cooperation with Caribbean nations.\n• Exam Point: The Commonwealth of Dominica is an island nation in the Lesser Antilles region of the Caribbean Sea and a key member of the Caribbean Community (CARICOM).\n• Additional Facts:\n➤ Roosevelt Skerrit assumed office as the Prime Minister of the Commonwealth of Dominica.\n➤ Dominica is a member of the Caribbean Community (CARICOM).\n➤ The diplomatic communication highlights India's foreign policy focus on Global South outreach.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 19 दिसंबर 2026 — • मुख्य बिंदु: भारत के प्रधानमंत्री नरेंद्र मोदी ने डोमिनिका राष्ट्रमंडल के प्रधानमंत्री के रूप में रूजवेल्ट स्केरिट के सफल पुनः निर्वाचन पर उन्हें औपचारिक बधाई दी।\n• प्रमुख तथ्य: इस संवाद में भारत और डोमिनिका राष्ट्रमंडल के बीच द्विपक्षीय संबंधों को मजबूत करने, विकास साझेदारी और लोकतांत्रिक मूल्यों के प्रति साझा प्रतिबद्धता पर जोर दिया गया।\n• महत्व: यह राजनयिक कदम भारत की 'ग्लोबल साउथ' पहुंच और कैरेबियाई देशों के साथ मजबूत राजनयिक व आर्थिक सहयोग को बढ़ावा देने पर केंद्रित है।\n• परीक्षा बिंदु: डोमिनिका राष्ट्रमंडल कैरिबियन सागर के लेसर एंटीलिज क्षेत्र में स्थित एक द्वीप राष्ट्र है और कैरेबियाई समुदाय (CARICOM) का एक प्रमुख सदस्य है।\n• अतिरिक्त तथ्य:\n➤ रूजवेल्ट स्केरिट ने डोमिनिका राष्ट्रमंडल के प्रधानमंत्री के रूप में पदभार संभाला है।\n➤ डोमिनिका कैरेबियाई समुदाय (CARICOM) का एक सदस्य है।\n➤ यह राजनयिक संवाद कैरेबियाई देशों के प्रति भारत की ग्लोबल साउथ पहुंच पर केंद्रित है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details": "• Event Date & Context: December 2022 — • Key Event: Prime Minister of India Narendra Modi extended formal congratulations to Roosevelt Skerrit following his party's victory in the General Elections and his continuation as the Prime Minister of the Commonwealth of Dominica.\n• Major Highlights: The communication emphasized the strengthening of bilateral ties, development partnership, and the shared commitment to democratic values between India and the Commonwealth of Dominica.\n• Significance: This diplomatic gesture reaffirms India’s 'Global South' outreach and its focus on fostering robust diplomatic and economic cooperation with Caribbean nations.\n• Exam Point: The Commonwealth of Dominica is an island nation in the Lesser Antilles region of the Caribbean Sea, with its capital at Roseau, and is a key member of the Caribbean Community (CARICOM).\n• Additional Facts:\n➤ Roosevelt Skerrit has served as the Prime Minister of the Commonwealth of Dominica since 2004.\n➤ Dominica is an island nation located in the Lesser Antilles region of the Caribbean Sea.\n➤ The diplomatic communication highlights India's foreign policy focus on Global South outreach and bilateral development partnership.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: दिसंबर 2022 — • मुख्य बिंदु: भारत के प्रधानमंत्री नरेंद्र मोदी ने आम चुनावों में जीत के बाद डोमिनिका राष्ट्रमंडल के प्रधानमंत्री के रूप में रूजवेल्ट स्केरिट के पुनः कार्यकाल संभालने पर उन्हें औपचारिक बधाई दी।\n• प्रमुख तथ्य: इस संवाद में भारत और डोमिनिका राष्ट्रमंडल के बीच द्विपक्षीय संबंधों को मजबूत करने, विकास साझेदारी और लोकतांत्रिक मूल्यों के प्रति साझा प्रतिबद्धता पर जोर दिया गया।\n• महत्व: यह राजनयिक कदम भारत की 'ग्लोबल साउथ' पहुंच और कैरेबियाई देशों के साथ मजबूत राजनयिक व आर्थिक सहयोग को बढ़ावा देने पर केंद्रित है।\n• परीक्षा बिंदु: डोमिनिका राष्ट्रमंडल कैरिबियन सागर के लेसर एंटीलिज क्षेत्र में स्थित एक द्वीप राष्ट्र है (राजधानी: रोसेउ) और कैरेबियाई समुदाय (CARICOM) का एक प्रमुख सदस्य है।\n• अतिरिक्त तथ्य:\n➤ रूजवेल्ट स्केरिट वर्ष 2004 से डोमिनिका राष्ट्रमंडल के प्रधानमंत्री के रूप में कार्यरत हैं।\n➤ डोमिनिका कैरिबियन सागर के लेसर एंटीलिज क्षेत्र में स्थित एक द्वीप राष्ट्र है।\n➤ यह राजनयिक संवाद कैरेबियाई देशों के प्रति भारत की ग्लोबल साउथ पहुंच और विकास साझेदारी पर केंद्रित है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "lang_hi": "प्रधानमंत्री ने रूजवेल्ट स्केरिट को पुनः निर्वाचन पर बधाई दी",
       "additional_facts": [
-        "Roosevelt Skerrit assumed office as the Prime Minister of the Commonwealth of Dominica.",
-        "Dominica is a member of the Caribbean Community (CARICOM).",
-        "The diplomatic communication highlights India's foreign policy focus on Global South outreach."
+        "Roosevelt Skerrit has served as the Prime Minister of the Commonwealth of Dominica since 2004.",
+        "Dominica is an island nation located in the Lesser Antilles region of the Caribbean Sea.",
+        "The diplomatic communication highlights India's foreign policy focus on Global South outreach and bilateral development partnership."
       ],
       "additional_facts_hi": [
-        "रूजवेल्ट स्केरिट ने डोमिनिका राष्ट्रमंडल के प्रधानमंत्री के रूप में पदभार संभाला है।",
-        "डोमिनिका कैरेबियाई समुदाय (CARICOM) का एक सदस्य है।",
-        "यह राजनयिक संवाद कैरेबियाई देशों के प्रति भारत की ग्लोबल साउथ पहुंच पर केंद्रित है।"
+        "रूजवेल्ट स्केरिट वर्ष 2004 से डोमिनिका राष्ट्रमंडल के प्रधानमंत्री के रूप में कार्यरत हैं।",
+        "डोमिनिका कैरिबियन सागर के लेसर एंटीलिज क्षेत्र में स्थित एक द्वीप राष्ट्र है।",
+        "यह राजनयिक संवाद कैरेबियाई देशों के प्रति भारत की ग्लोबल साउथ पहुंच और विकास साझेदारी पर केंद्रित है।"
       ],
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_domain": "pib.gov.in",
@@ -6626,10 +7052,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.niti.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.niti.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6797,10 +7221,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.drdo.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.drdo.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6957,10 +7379,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -7015,10 +7435,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -7251,10 +7669,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.indiabudget.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -7311,10 +7727,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
