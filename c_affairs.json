@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-20T12:53:14.149779+05:30",
-  "last_updated_ist": "20 Dec 2026, 12:53 PM IST",
+  "last_successful_run_ist": "2026-12-20T16:31:33.218278+05:30",
+  "last_updated_ist": "20 Dec 2026, 04:31 PM IST",
   "incremental_lookback_hours": 6,
   "window": "13 Dec 2026 to 20 Dec 2026",
   "short_notes_window": "13 Dec 2026 to 20 Dec 2026",
@@ -11,15 +11,35 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (13 Dec 2026 to 20 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 93,
-  "total_count": 67,
-  "long_form_count": 32,
-  "pib_count": 20,
+  "short_notes_count": 100,
+  "total_count": 70,
+  "long_form_count": 34,
+  "pib_count": 23,
   "short_notes_official_links": [
+    {
+      "domain": "haryana.gov.in",
+      "label": "www.haryana.gov.in",
+      "url": "https://www.haryana.gov.in"
+    },
+    {
+      "domain": "commerce.gov.in",
+      "label": "www.commerce.gov.in",
+      "url": "https://www.commerce.gov.in/"
+    },
     {
       "domain": "pib.gov.in",
       "label": "www.pib.gov.in",
       "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+    },
+    {
+      "domain": "indiacode.gov.in",
+      "label": "www.indiacode.gov.in",
+      "url": "https://indiacode.gov.in"
+    },
+    {
+      "domain": "education.gov.in",
+      "label": "www.education.gov.in",
+      "url": "https://www.education.gov.in/"
     },
     {
       "domain": "india.gov.in",
@@ -35,16 +55,6 @@
       "domain": "rbi.org.in",
       "label": "www.rbi.org.in",
       "url": "https://www.rbi.org.in/"
-    },
-    {
-      "domain": "indiacode.gov.in",
-      "label": "www.indiacode.gov.in",
-      "url": "https://indiacode.gov.in"
-    },
-    {
-      "domain": "education.gov.in",
-      "label": "www.education.gov.in",
-      "url": "https://www.education.gov.in/"
     },
     {
       "domain": "yas.gov.in",
@@ -65,16 +75,6 @@
       "domain": "haryanaassembly.gov.in",
       "label": "www.haryanaassembly.gov.in",
       "url": "https://haryanaassembly.gov.in/"
-    },
-    {
-      "domain": "haryana.gov.in",
-      "label": "www.haryana.gov.in",
-      "url": "https://www.haryana.gov.in"
-    },
-    {
-      "domain": "commerce.gov.in",
-      "label": "www.commerce.gov.in",
-      "url": "https://www.commerce.gov.in/"
     },
     {
       "domain": "agriwelfare.gov.in",
@@ -123,18 +123,18 @@
     }
   ],
   "short_notes_official_urls": [
+    "https://www.haryana.gov.in",
+    "https://www.commerce.gov.in/",
     "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+    "https://indiacode.gov.in",
+    "https://www.education.gov.in/",
     "https://www.india.gov.in/",
     "https://www.mod.gov.in/",
     "https://www.rbi.org.in/",
-    "https://indiacode.gov.in",
-    "https://www.education.gov.in/",
     "http://yas.gov.in/",
     "https://www.kheloindia.gov.in/",
     "https://csharyana.gov.in/",
     "https://haryanaassembly.gov.in/",
-    "https://www.haryana.gov.in",
-    "https://www.commerce.gov.in/",
     "https://agriwelfare.gov.in/",
     "https://icar.org.in/",
     "https://www.meity.gov.in/",
@@ -148,6 +148,166 @@
   "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body, ministry, or official authority. It is made only for educational purposes. Always verify government schemes, policies, dates, and information through official government websites. We provide some links so you can verify information, and you can also verify information from other official government websites on your own.",
   "short_notes_disclaimer_hi": "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था, मंत्रालय या आधिकारिक प्राधिकरण का प्रतिनिधित्व नहीं करता है। यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, नीतियों, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट के माध्यम से पुष्टि करें। सुविधा के लिए हम कुछ लिंक देते हैं, और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं जानकारी सत्यापित कर सकते हैं।",
   "short_notes": [
+    {
+      "date": "20 Dec 2026",
+      "region": "Haryana",
+      "category": "Culture & Tourism",
+      "question": "Which initiative has been planned by Haryana for the 48-Kos Kurukshetra Parikrama to boost religious tourism?",
+      "question_hi": "धार्मिक पर्यटन को बढ़ावा देने के लिए हरियाणा द्वारा 48-कोस कुरुक्षेत्र परिक्रमा के लिए किस योजना की योजना बनाई गई है?",
+      "answer": "Haryana has planned a global spiritual circuit for the 48-Kos Kurukshetra Parikrama.",
+      "answer_hi": "हरियाणा ने 48-कोस कुरुक्षेत्र परिक्रमा के लिए एक वैश्विक आध्यात्मिक सर्किट की योजना बनाई है।",
+      "text": "Which initiative has been planned by Haryana for the 48-Kos Kurukshetra Parikrama to boost religious tourism?",
+      "text_hi": "धार्मिक पर्यटन को बढ़ावा देने के लिए हरियाणा द्वारा 48-कोस कुरुक्षेत्र परिक्रमा के लिए किस योजना की योजना बनाई गई है?",
+      "additional_facts": [
+        "The 48-Kos Kurukshetra Parikrama covers multiple pilgrimage sites associated with the Mahabharata across districts like Kurukshetra, Kaithal, and Karnal.",
+        "Around 27,000 students recently recited Bhagavad Gita verses at Kurukshetra during the International Gita Jayanti Festival."
+      ],
+      "additional_facts_hi": [
+        "48-कोस कुरुक्षेत्र परिक्रमा कुरुक्षेत्र, कैथल और करनाल जैसे जिलों में महाभारत से जुड़े कई तीर्थ स्थलों को कवर करती है।",
+        "अंतर्राष्ट्रीय गीता जयंती महोत्सव के दौरान हाल ही में कुरुक्षेत्र में लगभग 27,000 छात्रों ने भगवद्गीता के श्लोकों का पाठ किया।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "Haryana",
+      "category": "Governance & Prisons",
+      "question": "In which Haryana district has the state administration first introduced technical education inside prisons?",
+      "question_hi": "हरियाणा प्रशासन ने सबसे पहले किस जिले में जेलों के अंदर तकनीकी शिक्षा शुरू की है?",
+      "answer": "Haryana has introduced technical education inside prisons starting with Gurugram.",
+      "answer_hi": "हरियाणा ने गुरुग्राम से शुरुआत करते हुए जेलों के अंदर तकनीकी शिक्षा शुरू की है।",
+      "text": "In which Haryana district has the state administration first introduced technical education inside prisons?",
+      "text_hi": "हरियाणा प्रशासन ने सबसे पहले किस जिले में जेलों के अंदर तकनीकी शिक्षा शुरू की है?",
+      "additional_facts": [
+        "This initiative aims to facilitate the rehabilitation and skill development of inmates.",
+        "Gurugram houses one of the prominent correctional facilities in the National Capital Region (NCR) of Haryana."
+      ],
+      "additional_facts_hi": [
+        "इस पहल का उद्देश्य कैदियों के पुनर्वास और कौशल विकास को सुगम बनाना है।",
+        "गुरुग्राम में हरियाणा के राष्ट्रीय राजधानी क्षेत्र (NCR) की प्रमुख सुधार सुविधाओं में से एक स्थित है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Economy & Trade",
+      "question": "What is the import quota and maximum duty structure fixed for European apples under the newly signed India-EU Free Trade Agreement?",
+      "question_hi": "हाल ही में हस्ताक्षरित भारत-यूरोपीय संघ मुक्त व्यापार समझौते के तहत यूरोपीय सेबों के लिए आयात कोटा और अधिकतम शुल्क संरचना क्या तय की गई है?",
+      "answer": "European apple imports are capped at 50,000 tonnes with a 20 percent duty and a Rs 80 minimum price, safeguarding domestic growers.",
+      "answer_hi": "घरेलू उत्पादकों की सुरक्षा के लिए यूरोपीय सेब के आयात को 20% शुल्क और 80 रुपये के न्यूनतम मूल्य के साथ 50,000 टन पर सीमित किया गया है।",
+      "text": "What is the import quota and maximum duty structure fixed for European apples under the newly signed India-EU Free Trade Agreement?",
+      "text_hi": "हाल ही में हस्ताक्षरित भारत-यूरोपीय संघ मुक्त व्यापार समझौते के तहत यूरोपीय सेबों के लिए आयात कोटा और अधिकतम शुल्क संरचना क्या तय की गई है?",
+      "additional_facts": [
+        "The quotas will reach 100,000 tonnes over a period of ten years.",
+        "India's domestic apple production stands at approximately 2.5 million tonnes."
+      ],
+      "additional_facts_hi": [
+        "यह कोटा दस वर्षों की अवधि में बढ़कर 100,000 टन तक पहुंच जाएगा।",
+        "भारत का घरेलू सेब उत्पादन लगभग 2.5 मिलियन टन है।"
+      ],
+      "verified_sources": [
+        "Economic Times",
+        "The Hindu"
+      ],
+      "cross_verified": true
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Parliament & Polity",
+      "question": "How many leaders and political parties attended the all-party meeting convened ahead of the Parliament Winter Session scheduled from December 21 to December 30, 2026?",
+      "question_hi": "21 दिसंबर से 30 दिसंबर 2026 तक निर्धारित संसद के शीतकालीन सत्र से पहले बुलाई गई सर्वदलीय बैठक में कितने नेताओं और राजनीतिक दलों ने भाग लिया?",
+      "answer": "A total of 51 leaders from 31 parties attended the all-party meeting in New Delhi.",
+      "answer_hi": "नई दिल्ली में आयोजित सर्वदलीय बैठक में 31 दलों के कुल 51 नेताओं ने भाग लिया।",
+      "text": "How many leaders and political parties attended the all-party meeting convened ahead of the Parliament Winter Session scheduled from December 21 to December 30, 2026?",
+      "text_hi": "21 दिसंबर से 30 दिसंबर 2026 तक निर्धारित संसद के शीतकालीन सत्र से पहले बुलाई गई सर्वदलीय बैठक में कितने नेताओं और राजनीतिक दलों ने भाग लिया?",
+      "additional_facts": [
+        "The Winter Session is scheduled to run from December 21 to December 30, 2026.",
+        "Opposition parties raised more than 50 issues, including tribal unrest in Chhattisgarh, price rise, and special investigation reports."
+      ],
+      "additional_facts_hi": [
+        "शीतकालीन सत्र 21 दिसंबर से 30 दिसंबर 2026 तक आयोजित होने निर्धारित है।",
+        "विपक्षी दलों ने छत्तीसगढ़ में आदिवासी अशांति, मूल्य वृद्धि और विशेष जांच रिपोर्ट सहित 50 से अधिक मुद्दे उठाए।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Science & Technology",
+      "question": "Which historic nuclear reactor is being commemorated for producing usable electricity from nuclear energy for the first time 75 years ago on December 20, 1951?",
+      "question_hi": "20 दिसंबर 1951 को 75 साल पहले परमाणु ऊर्जा से पहली बार उपयोगी बिजली पैदा करने के लिए किस ऐतिहासिक परमाणु रिएक्टर की वर्षगांठ मनाई जा रही है?",
+      "answer": "The Experimental Breeder Reactor-I (EBR-I) successfully generated the first usable electricity from nuclear energy.",
+      "answer_hi": "एक्सपेरिमेंटल ब्रीडर रिएक्टर-I (EBR-I) ने परमाणु ऊर्जा से पहली बार उपयोगी बिजली सफलतापूर्वक उत्पन्न की थी।",
+      "text": "Which historic nuclear reactor is being commemorated for producing usable electricity from nuclear energy for the first time 75 years ago on December 20, 1951?",
+      "text_hi": "20 दिसंबर 1951 को 75 साल पहले परमाणु ऊर्जा से पहली बार उपयोगी बिजली पैदा करने के लिए किस ऐतिहासिक परमाणु रिएक्टर की वर्षगांठ मनाई जा रही है?",
+      "additional_facts": [
+        "The milestone was achieved exactly 75 years ago on December 20, 1951.",
+        "EBR-I was originally designed and built for experimental breeding rather than commercial power generation."
+      ],
+      "additional_facts_hi": [
+        "यह मील का पत्थर ठीक 75 वर्ष पहले 20 दिसंबर 1951 को हासिल किया गया था।",
+        "EBR-I को मूल रूप से व्यावसायिक बिजली उत्पादन के बजाय प्रायोगिक प्रजनन के लिए डिजाइन और निर्मित किया गया था।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Schemes & Welfare",
+      "question": "What are the key financial assistance and power guarantees announced by the Congress party for the upcoming Punjab Assembly elections?",
+      "question_hi": "आगामी पंजाब विधानसभा चुनावों के लिए कांग्रेस पार्टी द्वारा घोषित प्रमुख वित्तीय सहायता और बिजली गारंटी क्या हैं?",
+      "answer": "Congress announced 400 units of free power, 125 days of guaranteed work, and monthly financial assistance of ₹2,100 for women (₹3,100 for SC women).",
+      "answer_hi": "कांग्रेस ने 400 यूनिट मुफ्त बिजली, 125 दिन का गारंटीकृत काम और महिलाओं के लिए 2,100 रुपये (एससी महिलाओं के लिए 3,100 रुपये) की मासिक वित्तीय सहायता की घोषणा की।",
+      "text": "What are the key financial assistance and power guarantees announced by the Congress party for the upcoming Punjab Assembly elections?",
+      "text_hi": "आगामी पंजाब विधानसभा चुनावों के लिए कांग्रेस पार्टी द्वारा घोषित प्रमुख वित्तीय सहायता और बिजली गारंटी क्या हैं?",
+      "additional_facts": [
+        "These measures form part of the five core poll guarantees unveiled for Punjab.",
+        "Mallikarjun Kharge announced the package during the campaign rollout."
+      ],
+      "additional_facts_hi": [
+        "ये उपाय पंजाब के लिए अनावरण की गई पांच मुख्य चुनावी गारंटियों का हिस्सा हैं।",
+        "मल्लिकार्जुन खर्गे ने अभियान की शुरुआत के दौरान इस पैकेज की घोषणा की।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Science & Technology",
+      "question": "Which tech giant launched 'Gemini Helium', claiming best-in-class intelligence and lower latency for high-volume workflows?",
+      "question_hi": "किस तकनीकी दिग्गज ने उच्च-वॉल्यूम वर्कफ़्लो के लिए सर्वश्रेष्ठ बुद्धि और कम विलंबता का दावा करते हुए 'जेमिनी हीलियम' लॉन्च किया है?",
+      "answer": "Google launched Gemini Helium.",
+      "answer_hi": "गूगल ने जेमिनी हीलियम लॉन्च किया है।",
+      "text": "Which tech giant launched 'Gemini Helium', claiming best-in-class intelligence and lower latency for high-volume workflows?",
+      "text_hi": "किस तकनीकी दिग्गज ने उच्च-वॉल्यूम वर्कफ़्लो के लिए सर्वश्रेष्ठ बुद्धि और कम विलंबता का दावा करते हुए 'जेमिनी हीलियम' लॉन्च किया है?",
+      "additional_facts": [
+        "Google stated that Gemini Helium delivers stronger performance with lower latency and cost compared to Gemini Hydrogen.",
+        "The update targets enterprise-scale high-volume AI processing tasks."
+      ],
+      "additional_facts_hi": [
+        "गूगल ने कहा कि जेमिनी हीलियम, जेमिनी हाइड्रोजन की तुलना में कम विलंबता और लागत के साथ मजबूत प्रदर्शन प्रदान करता है।",
+        "यह अपडेट उद्यम-स्तरीय उच्च-वॉल्यूम एआई प्रोसेसिंग कार्यों को लक्षित करता है।"
+      ],
+      "verified_sources": [],
+      "cross_verified": false
+    },
     {
       "date": "20 Dec 2026",
       "region": "India",
@@ -2397,11 +2557,10 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "merged_updated": true
     },
     {
@@ -2518,8 +2677,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -2577,8 +2738,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -2713,18 +2876,18 @@
       "is_pib": false,
       "title": "India-EU Free Trade Agreement & CII Export Projections",
       "title_hi": "भारत-यूरोपीय संघ मुक्त व्यापार समझौता और सीआईआई निर्यात अनुमान",
-      "details": "• Event Date & Context: Dec 2026 — India and the EU signed a historic Free Trade Agreement (FTA) in Brussels, while a Confederation of Indian Industry (CII) analysis highlighted massive export growth.\n• Major Highlights & Figures: The FTA covers 2 billion people and 25% of global GDP, offering 90.7% duty-free access, while CII projects $162 billion in export surges and 90 million new jobs.\n• Significance / Impact: Boosts labour-intensive sectors like textiles and leather, reduces single-market dependence, and positions India as a global manufacturing powerhouse.\n• Exam Point: CII is a non-government, not-for-profit, industry-led advocacy organization headquartered in New Delhi.\n• Additional Facts:\n➤ India and the EU signed a historic Free Trade Agreement (FTA) in Brussels covering 2 billion people and 25% of global GDP.\n➤ CII analysis projected a $162 billion surge in merchandise exports to FTA partners and 90 million new employment opportunities.\n➤ CII is a non-government, not-for-profit, industry-led advocacy organization headquartered in New Delhi.\n• Official Website: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: Dec 2026 — भारत और यूरोपीय संघ ने ब्रुसेल्स में एक ऐतिहासिक मुक्त व्यापार समझौते (FTA) पर हस्ताक्षर किए, जबकि भारतीय उद्योग परिसंघ (CII) के विश्लेषण ने भारी निर्यात वृद्धि पर प्रकाश डाला।\n• प्रमुख तथ्य व आँकड़े: यह FTA 2 अरब लोगों और 25% वैश्विक जीडीपी को कवर करता है, जिसमें 90.7% शुल्क-मुक्त पहुंच है, और CII ने 162 अरब डॉलर के निर्यात उछाल व 90 मिलियन नए रोजगार का अनुमान लगाया है।\n• महत्व व प्रभाव: कपड़ा और चमड़ा जैसे श्रम-प्रधान क्षेत्रों को बढ़ावा मिलता है, एकल बाजार पर निर्भरता कम होती है, और भारत वैश्विक विनिर्माण महाशक्ति बनता है।\n• परीक्षा बिंदु: सीआईआई एक गैर-सरकारी, गैर-लाभकारी, उद्योग-नेतृत्व वाला संगठन है जिसका मुख्यालय नई दिल्ली में है।\n• अतिरिक्त तथ्य:\n➤ भारत और यूरोपीय संघ ने ब्रुसेल्स में 2 अरब लोगों और 25% वैश्विक जीडीपी को कवर करने वाले FTA पर हस्ताक्षर किए।\n➤ CII विश्लेषण ने एफटीए भागीदारों को 162 अरब डॉलर का वस्तु निर्यात उछाल और 90 मिलियन नए रोजगार का अनुमान लगाया।\n➤ सीआईआई एक गैर-सरकारी, गैर-लाभकारी, उद्योग-नेतृत्व वाला संगठन है जिसका मुख्यालय नई दिल्ली में है।\n• आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
+      "details": "• Event Date & Context: Dec 20, 2026 — India and the EU signed a historic Free Trade Agreement in Brussels, balancing trade growth with agricultural safeguards.\n• Major Highlights & Figures: The FTA covers 2 billion people and 25% of global GDP with 90.7% duty-free access, while CII projects $162B exports and 90M jobs. Apple imports are capped at 50,000 tonnes (20% duty, Rs 80 min price), scaling.\n• Significance / Impact: Boosts labor-intensive sectors like textiles while protecting domestic farmers (2.5 million tonnes production) and reducing single-market dependence.\n• Exam Point: CII is a non-government, not-for-profit advocacy group headquartered in New Delhi.\n• Additional Facts:\n➤ India and the EU signed a historic Free Trade Agreement in Brussels covering 2 billion people and 25% of global GDP.\n➤ CII analysis projected a $162 billion surge in merchandise exports and 90 million new employment opportunities.\n➤ European apple imports are capped at 50,000 tonnes with a 20% duty and a minimum price of Rs 80.\n• Official Website: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 दिसंबर 2026 — भारत और यूरोपीय संघ ने ब्रुसेल्स में ऐतिहासिक मुक्त व्यापार समझौते पर हस्ताक्षर किए, जो व्यापार वृद्धि और कृषि सुरक्षा के बीच संतुलन बनाता है।\n• प्रमुख तथ्य व आँकड़े: यह FTA 2 अरब लोगों और 25% वैश्विक जीडीपी को कवर करता है (90.7% शुल्क-मुक्त), जबकि CII ने $162B निर्यात व 90M रोजगार का अनुमान लगाया है। सेब आयात 50,000 टन (20% शुल्क, 80 रु न्यूनतम मूल्य) पर सीमित है.\n• महत्व व प्रभाव: कपड़ा जैसे श्रम-प्रधान क्षेत्रों को बढ़ावा देता है, स्थानीय किसानों (2.5 मिलियन टन उत्पादन) की रक्षा करता है और एकल बाजार पर निर्भरता घटाता है।\n• परीक्षा बिंदु: सीआईआई नई दिल्ली स्थित एक गैर-सरकारी, गैर-लाभकारी उद्योग-नेतृत्व वाला संगठन है।\n• अतिरिक्त तथ्य:\n➤ भारत और यूरोपीय संघ ने ब्रुसेल्स में 2 अरब लोगों और 25% वैश्विक जीडीपी को कवर करने वाले FTA पर हस्ताक्षर किए।\n➤ CII विश्लेषण ने 162 अरब डॉलर के निर्यात उछाल और 90 मिलियन नए रोजगार अवसरों का अनुमान लगाया।\n➤ यूरोपीय सेब आयात को 50,000 टन पर सीमित किया गया है, जिस पर 20% शुल्क और 80 रुपये का न्यूनतम मूल्य है।\n• आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "lang_hi": "भारत-यूरोपीय संघ मुक्त व्यापार समझौता और सीआईआई निर्यात अनुमान",
       "additional_facts": [
-        "India and the EU signed a historic Free Trade Agreement (FTA) in Brussels covering 2 billion people and 25% of global GDP.",
-        "CII analysis projected a $162 billion surge in merchandise exports to FTA partners and 90 million new employment opportunities.",
-        "CII is a non-government, not-for-profit, industry-led advocacy organization headquartered in New Delhi."
+        "India and the EU signed a historic Free Trade Agreement in Brussels covering 2 billion people and 25% of global GDP.",
+        "CII analysis projected a $162 billion surge in merchandise exports and 90 million new employment opportunities.",
+        "European apple imports are capped at 50,000 tonnes with a 20% duty and a minimum price of Rs 80."
       ],
       "additional_facts_hi": [
         "भारत और यूरोपीय संघ ने ब्रुसेल्स में 2 अरब लोगों और 25% वैश्विक जीडीपी को कवर करने वाले FTA पर हस्ताक्षर किए।",
-        "CII विश्लेषण ने एफटीए भागीदारों को 162 अरब डॉलर का वस्तु निर्यात उछाल और 90 मिलियन नए रोजगार का अनुमान लगाया।",
-        "सीआईआई एक गैर-सरकारी, गैर-लाभकारी, उद्योग-नेतृत्व वाला संगठन है जिसका मुख्यालय नई दिल्ली में है।"
+        "CII विश्लेषण ने 162 अरब डॉलर के निर्यात उछाल और 90 मिलियन नए रोजगार अवसरों का अनुमान लगाया।",
+        "यूरोपीय सेब आयात को 50,000 टन पर सीमित किया गया है, जिस पर 20% शुल्क और 80 रुपये का न्यूनतम मूल्य है।"
       ],
       "official_source_url": "https://www.commerce.gov.in/",
       "official_source_domain": "commerce.gov.in",
@@ -2759,10 +2922,192 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
-      "cross_verified": false,
+      "verified_sources": [
+        "Economic Times",
+        "The Hindu"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Governance",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Parliament Winter Session All-Party Meeting",
+      "title_hi": "संसद का शीतकालीन सत्र सर्वदलीय बैठक",
+      "details": "• Event Date & Context: 20 Dec 2026 — Ahead of the Winter Session (21–30 Dec 2026), the government held an all-party meeting attended by 51 leaders from 31 parties.\n• Major Highlights & Figures: Opposition parties raised over 50 issues, including tribal unrest in Chhattisgarh, the Special Investigation Report (SIR), and rising inflation.\n• Significance / Impact: Sets the legislative agenda for the upcoming session, which includes 3 GST bills and a Corporate Laws Bill.\n• Exam Point: The Winter Session is scheduled from December 21 to December 30, 2026.\n• Additional Facts:\n➤ The Winter Session is scheduled from December 21 to December 30, 2026.\n➤ The all-party meeting ahead of the session was attended by 51 leaders from 31 parties.\n➤ The upcoming legislative agenda includes 3 GST bills and a Corporate Laws Bill.\n• Official Website: https://www.indiabudget.gov.in/, https://www.rbi.org.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 दिसंबर 2026 — शीतकालीन सत्र (21-30 दिसंबर 2026) से पहले, सरकार ने एक सर्वदलीय बैठक बुलाई जिसमें 31 दलों के 51 नेताओं ने भाग लिया।\n• प्रमुख तथ्य व आँकड़े: विपक्षी दलों ने छत्तीसगढ़ में आदिवासी अशांति, विशेष जांच रिपोर्ट (SIR) और बढ़ती महंगाई सहित 50 से अधिक मुद्दे उठाए।\n• महत्व व प्रभाव: यह आगामी सत्र के लिए विधायी एजेंडा निर्धारित करता है, जिसमें 3 जीएसटी बिल और कॉर्पोरेट कानून बिल शामिल हैं।\n• परीक्षा बिंदु: शीतकालीन सत्र 21 दिसंबर से 30 दिसंबर 2026 तक निर्धारित है।\n• अतिरिक्त तथ्य:\n➤ शीतकालीन सत्र 21 दिसंबर से 30 दिसंबर 2026 तक निर्धारित है।\n➤ सत्र से पहले बुलाई गई सर्वदलीय बैठक में 31 दलों के 51 नेताओं ने भाग लिया।\n➤ आगामी विधायी एजेंडे में 3 जीएसटी बिल और कॉर्पोरेट कानून बिल शामिल हैं।\n• आधिकारिक वेबसाइट: https://www.indiabudget.gov.in/, https://www.rbi.org.in/",
+      "lang_hi": "संसद का शीतकालीन सत्र सर्वदलीय बैठक",
+      "additional_facts": [
+        "The Winter Session is scheduled from December 21 to December 30, 2026.",
+        "The all-party meeting ahead of the session was attended by 51 leaders from 31 parties.",
+        "The upcoming legislative agenda includes 3 GST bills and a Corporate Laws Bill."
+      ],
+      "additional_facts_hi": [
+        "शीतकालीन सत्र 21 दिसंबर से 30 दिसंबर 2026 तक निर्धारित है।",
+        "सत्र से पहले बुलाई गई सर्वदलीय बैठक में 31 दलों के 51 नेताओं ने भाग लिया।",
+        "आगामी विधायी एजेंडे में 3 जीएसटी बिल और कॉर्पोरेट कानून बिल शामिल हैं।"
+      ],
+      "official_source_url": "https://www.indiabudget.gov.in/",
+      "official_source_domain": "indiabudget.gov.in",
+      "official_source_urls": [
+        "https://www.indiabudget.gov.in/",
+        "https://www.rbi.org.in/"
+      ],
+      "official_source_domains": [
+        "indiabudget.gov.in",
+        "rbi.org.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "indiabudget.gov.in",
+          "label": "www.indiabudget.gov.in",
+          "url": "https://www.indiabudget.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.indiabudget.gov.in/, https://www.rbi.org.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.indiabudget.gov.in/, https://www.rbi.org.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Science & Technology",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Nuclear Energy Milestone Anniversary",
+      "title_hi": "परमाणु ऊर्जा मील का पत्थर वर्षगांठ",
+      "details": "• Event Date & Context: 20 Dec 2026 — Commemorating 75 years since the first production of usable electricity from nuclear energy.\n• Major Highlights & Figures: On December 20, 1951, the Experimental Breeder Reactor-I (EBR-I) successfully generated the first usable electricity from nuclear power.\n• Significance / Impact: Marked the beginning of the nuclear power era, transforming global energy production capabilities.\n• Exam Point: EBR-I was the first reactor to produce electricity from nuclear energy, a landmark in 20th-century physics.\n• Additional Facts:\n➤ The Experimental Breeder Reactor-I (EBR-I) successfully generated the first usable electricity from nuclear power on December 20, 1951.\n➤ The year 2026 marks the 75th anniversary of the first nuclear-generated electricity.\n➤ EBR-I stands as a foundational milestone in 20th-century nuclear physics and global energy production.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 दिसंबर 2026 — परमाणु ऊर्जा से पहली बार उपयोगी बिजली उत्पादन के 75 वर्ष पूरे होने पर।\n• प्रमुख तथ्य व आँकड़े: 20 दिसंबर 1951 को, एक्सपेरिमेंटल ब्रीडर रिएक्टर-I (EBR-I) ने परमाणु ऊर्जा से पहली बार उपयोगी बिजली उत्पन्न की थी।\n• महत्व व प्रभाव: इसने परमाणु ऊर्जा युग की शुरुआत की, जिसने वैश्विक ऊर्जा उत्पादन क्षमताओं को बदल दिया।\n• परीक्षा बिंदु: EBR-I परमाणु ऊर्जा से बिजली पैदा करने वाला पहला रिएक्टर था, जो 20वीं सदी के भौतिकी में एक मील का पत्थर है।\n• अतिरिक्त तथ्य:\n➤ एक्सपेरिमेंटल ब्रीडर रिएक्टर-I (EBR-I) ने 20 दिसंबर 1951 को परमाणु ऊर्जा से पहली बार उपयोगी बिजली उत्पन्न की थी।\n➤ वर्ष 2026 परमाणु ऊर्जा से पहली बार बिजली उत्पादन की 75वीं वर्षगांठ का प्रतीक है।\n➤ EBR-I 20वीं सदी की परमाणु भौतिकी और वैश्विक ऊर्जा उत्पादन में एक मूलभूत मील का पत्थर है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "परमाणु ऊर्जा मील का पत्थर वर्षगांठ",
+      "additional_facts": [
+        "The Experimental Breeder Reactor-I (EBR-I) successfully generated the first usable electricity from nuclear power on December 20, 1951.",
+        "The year 2026 marks the 75th anniversary of the first nuclear-generated electricity.",
+        "EBR-I stands as a foundational milestone in 20th-century nuclear physics and global energy production."
+      ],
+      "additional_facts_hi": [
+        "एक्सपेरिमेंटल ब्रीडर रिएक्टर-I (EBR-I) ने 20 दिसंबर 1951 को परमाणु ऊर्जा से पहली बार उपयोगी बिजली उत्पन्न की थी।",
+        "वर्ष 2026 परमाणु ऊर्जा से पहली बार बिजली उत्पादन की 75वीं वर्षगांठ का प्रतीक है।",
+        "EBR-I 20वीं सदी की परमाणु भौतिकी और वैश्विक ऊर्जा उत्पादन में एक मूलभूत मील का पत्थर है।"
+      ],
+      "official_source_url": "https://www.education.gov.in/",
+      "official_source_domain": "education.gov.in",
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "education.gov.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Politics",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Congress Punjab Poll Guarantees",
+      "title_hi": "कांग्रेस पंजाब चुनाव गारंटी",
+      "details": "• Event Date & Context: 20 Dec 2026 — Congress party announced five poll guarantees for the upcoming Punjab Assembly elections.\n• Major Highlights & Figures: Promises include 400 units of free power, 125 days of guaranteed work, and monthly financial assistance of Rs 2,100 for women (Rs 3,100 for SC women).\n• Significance / Impact: A strategic move to influence the electorate by focusing on welfare-based economic promises.\n• Exam Point: The announcement was made by Mallikarjun Kharge, focusing on social security and employment guarantees.\n• Additional Facts:\n➤ The poll guarantees for Punjab include 400 units of free power and 125 days of guaranteed work.\n➤ Monthly financial assistance of Rs 2,100 is promised for women, with Rs 3,100 allocated specifically for SC women.\n➤ The guarantees were announced by Congress leader Mallikarjun Kharge for the upcoming Punjab Assembly elections.\n• Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 दिसंबर 2026 — कांग्रेस पार्टी ने आगामी पंजाब विधानसभा चुनावों के लिए पांच चुनावी गारंटी की घोषणा की।\n• प्रमुख तथ्य व आँकड़े: वादों में 400 यूनिट मुफ्त बिजली, 125 दिन का गारंटीकृत काम और महिलाओं के लिए 2,100 रुपये (अनुसूचित जाति की महिलाओं के लिए 3,100 रुपये) की मासिक वित्तीय सहायता शामिल है।\n• महत्व व प्रभाव: कल्याण-आधारित आर्थिक वादों पर ध्यान केंद्रित करके मतदाताओं को प्रभावित करने का एक रणनीतिक कदम।\n• परीक्षा बिंदु: यह घोषणा मल्लिकार्जुन खड़गे द्वारा की गई, जिसमें सामाजिक सुरक्षा और रोजगार गारंटी पर जोर दिया गया है।\n• अतिरिक्त तथ्य:\n➤ पंजाब के लिए चुनावी गारंटियों में 400 यूनिट मुफ्त बिजली और 125 दिन का गारंटीकृत काम शामिल है।\n➤ महिलाओं के लिए 2,100 रुपये और अनुसूचित जाति की महिलाओं के लिए विशेष रूप से 3,100 रुपये की मासिक वित्तीय सहायता का वादा किया गया है।\n➤ इन गारंटियों की घोषणा आगामी पंजाब विधानसभा चुनावों के लिए कांग्रेस नेता मल्लिकार्जुन खड़गे द्वारा की गई।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "lang_hi": "कांग्रेस पंजाब चुनाव गारंटी",
+      "additional_facts": [
+        "The poll guarantees for Punjab include 400 units of free power and 125 days of guaranteed work.",
+        "Monthly financial assistance of Rs 2,100 is promised for women, with Rs 3,100 allocated specifically for SC women.",
+        "The guarantees were announced by Congress leader Mallikarjun Kharge for the upcoming Punjab Assembly elections."
+      ],
+      "additional_facts_hi": [
+        "पंजाब के लिए चुनावी गारंटियों में 400 यूनिट मुफ्त बिजली और 125 दिन का गारंटीकृत काम शामिल है।",
+        "महिलाओं के लिए 2,100 रुपये और अनुसूचित जाति की महिलाओं के लिए विशेष रूप से 3,100 रुपये की मासिक वित्तीय सहायता का वादा किया गया है।",
+        "इन गारंटियों की घोषणा आगामी पंजाब विधानसभा चुनावों के लिए कांग्रेस नेता मल्लिकार्जुन खड़गे द्वारा की गई।"
+      ],
+      "official_source_url": "https://indiacode.gov.in",
+      "official_source_domain": "indiacode.gov.in",
+      "official_source_urls": [
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.india.gov.in/"
+      ],
+      "official_source_domains": [
+        "indiacode.gov.in",
+        "pib.gov.in",
+        "india.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "20 Dec 2026",
@@ -2997,8 +3342,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -3055,8 +3402,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -3113,8 +3462,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -3288,8 +3639,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -3399,10 +3752,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.rbi.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3687,8 +4038,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -4038,8 +4391,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -4158,10 +4513,11 @@
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
       "verified_sources": [
+        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "19 Dec 2026",
@@ -4217,8 +4573,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -4275,8 +4633,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -4513,8 +4873,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -4984,9 +5346,12 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
-      "cross_verified": false,
+      "verified_sources": [
+        "Economic Times",
+        "The Hindu"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true,
       "no_word_cap": true
     },
     {
@@ -5094,8 +5459,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "Economic Times"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5152,8 +5519,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5321,8 +5690,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.rbi.org.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5379,8 +5750,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://www.mohfw.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5498,7 +5871,7 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "LiveMint"
+        "The Hindu"
       ],
       "source_verification_count": 1,
       "cross_verified": false
@@ -5618,8 +5991,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5796,8 +6171,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5854,10 +6231,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6033,8 +6408,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6091,8 +6468,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -6210,12 +6589,112 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     }
   ],
   "long_form_items": [
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Economy & Trade",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "India-EU Free Trade Agreement: Safeguards for Apple Growers and Market Access",
+      "title_hi": "भारत-यूरोपीय संघ मुक्त व्यापार समझौता: सेब उत्पादकों के लिए सुरक्षा उपाय और बाजार पहुंच",
+      "details": "• Event Date & Context: 20 Dec 2026 — • Key Event: Formalization of the India-EU FTA provisions regarding agricultural trade, specifically focusing on the apple sector.\n• Key Provisions: The agreement establishes a structured quota system for European apple imports into India. Imports are initially capped at 50,000 tonnes, subject to a 20% import duty and a minimum price floor of Rs 80 per kg to protect domestic farmers.\n• Long-term Roadmap: The import quota is scheduled to scale up to 100,000 tonnes over a ten-year period. This is balanced against India's current domestic apple production capacity of approximately 2.5 million tonnes.\n• Strategic Objective: The FTA aims to open the European market for Indian agricultural products while ensuring that domestic growers are shielded from sudden surges in cheap imports through the implementation of these specific safeguards.\n• Sectoral Impact: The deal is designed to provide price stability for Indian apple growers in Himachal Pradesh, Jammu & Kashmir, and Uttarakhand, while facilitating a reciprocal trade environment for Indian farm exports to the EU.\n• Official Website: https://www.commerce.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — • प्रमुख घटना: सेब क्षेत्र पर ध्यान केंद्रित करते हुए कृषि व्यापार के संबंध में भारत-यूरोपीय संघ मुक्त व्यापार समझौते (FTA) के प्रावधानों का औपचारिक रूप।\n• प्रमुख प्रावधान: यह समझौता भारत में यूरोपीय सेब के आयात के लिए एक संरचित कोटा प्रणाली स्थापित करता है। आयात को शुरू में 50,000 टन पर सीमित किया गया है, जिस पर 20% आयात शुल्क और 80 रुपये प्रति किलोग्राम का न्यूनतम मूल्य फ्लोर लागू है ताकि घरेलू किसानों की रक्षा की जा सके।\n• दीर्घकालिक रोडमैप: आयात कोटा को दस वर्षों की अवधि में 100,000 टन तक बढ़ाने का लक्ष्य रखा गया है। यह भारत के वर्तमान घरेलू सेब उत्पादन (लगभग 2.5 मिलियन टन) के साथ संतुलित है।\n• रणनीतिक उद्देश्य: FTA का उद्देश्य यूरोपीय बाजार को भारतीय कृषि उत्पादों के लिए खोलना है, साथ ही यह सुनिश्चित करना है कि इन विशिष्ट सुरक्षा उपायों के कार्यान्वयन के माध्यम से घरेलू उत्पादकों को सस्ते आयात की अचानक वृद्धि से बचाया जा सके।\n• क्षेत्रीय प्रभाव: यह समझौता हिमाचल प्रदेश, जम्मू-कश्मीर और उत्तराखंड के भारतीय सेब उत्पादकों के लिए मूल्य स्थिरता प्रदान करने के लिए डिज़ाइन किया गया है, साथ ही यूरोपीय संघ को भारतीय कृषि निर्यात के लिए एक पारस्परिक व्यापार वातावरण को सुविधाजनक बनाता है।\n• आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "lang_hi": "भारत-यूरोपीय संघ मुक्त व्यापार समझौता: सेब उत्पादकों के लिए सुरक्षा उपाय और बाजार पहुंच",
+      "official_source_url": "https://www.commerce.gov.in/",
+      "official_source_domain": "commerce.gov.in",
+      "official_source_urls": [
+        "https://www.commerce.gov.in/",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.mod.gov.in/"
+      ],
+      "official_source_domains": [
+        "commerce.gov.in",
+        "pib.gov.in",
+        "mod.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "verified_sources": [
+        "Economic Times",
+        "The Hindu"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true,
+      "is_pib": false,
+      "no_word_cap": true
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Governance & Parliamentary Affairs",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Winter Session of Parliament: Legislative Agenda and All-Party Meeting Outcomes",
+      "title_hi": "संसद का शीतकालीन सत्र: विधायी एजेंडा और सर्वदलीय बैठक के परिणाम",
+      "details": "• Event Date & Context: 20 Dec 2026 — • Session Timeline: The Winter Session is scheduled to commence on 21 December 2026 and conclude on 30 December 2026.\n• All-Party Meeting: A high-level meeting was held on 20 December 2026, attended by 51 leaders from 31 political parties. The government, represented by Minister Kiren Rijiju, expressed hope for meaningful discussions.\n• Opposition Agenda: The Opposition submitted over 50 issues for debate, including: 1. Tribal unrest in Chhattisgarh, 2. Electoral-roll controversies (SIR), 3. Inflation and price rise, 4. Tribal rights and land issues.\n• Legislative Business: The Lok Sabha is set to take up three major GST-related bills and the Corporate Laws Bill on 21 December 2026. \n• Pending Business: As of 18 December 2026, nearly 200 Private Members' Bills introduced since 2024 remain pending in the 18th Lok Sabha.\n• Official Website: https://www.education.gov.in/, https://www.indiabudget.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — • सत्र की समयरेखा: शीतकालीन सत्र 21 दिसंबर 2026 से शुरू होकर 30 दिसंबर 2026 तक निर्धारित है।\n• सर्वदलीय बैठक: 20 दिसंबर 2026 को एक उच्च-स्तरीय बैठक हुई, जिसमें 31 राजनीतिक दलों के 51 नेताओं ने भाग लिया। मंत्री किरेन रिजिजू द्वारा प्रतिनिधित्व की गई सरकार ने सार्थक चर्चा की उम्मीद जताई।\n• विपक्ष का एजेंडा: विपक्ष ने बहस के लिए 50 से अधिक मुद्दे प्रस्तुत किए, जिनमें शामिल हैं: 1. छत्तीसगढ़ में आदिवासी अशांति, 2. मतदाता सूची विवाद (SIR), 3. मुद्रास्फीति और मूल्य वृद्धि, 4. आदिवासी अधिकार और भूमि मुद्दे।\n• विधायी कार्य: लोकसभा 21 दिसंबर 2026 को तीन प्रमुख जीएसटी-संबंधित विधेयकों और कॉर्पोरेट कानून विधेयक पर चर्चा करने के लिए तैयार है।\n• लंबित कार्य: 18 दिसंबर 2026 तक, 2024 से पेश किए गए लगभग 200 निजी सदस्य विधेयक 18वीं लोकसभा में लंबित हैं।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.indiabudget.gov.in/",
+      "lang_hi": "संसद का शीतकालीन सत्र: विधायी एजेंडा और सर्वदलीय बैठक के परिणाम",
+      "official_source_url": "https://www.education.gov.in/",
+      "official_source_domain": "education.gov.in",
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://www.indiabudget.gov.in/"
+      ],
+      "official_source_domains": [
+        "education.gov.in",
+        "indiabudget.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiabudget.gov.in",
+          "label": "www.indiabudget.gov.in",
+          "url": "https://www.indiabudget.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://www.indiabudget.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.indiabudget.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true
+    },
     {
       "date": "20 Dec 2026",
       "region": "India",
@@ -6414,8 +6893,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.indiapost.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.indiapost.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -6457,8 +6938,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.mohfw.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "additional_facts": [
         "The Dowry Prohibition Act, 1961 (Act No. 28 of 1961) received the assent of the President on May 20, 1961, and came into force on July 1, 1961.",
@@ -6671,8 +7154,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -6875,9 +7360,12 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
-      "cross_verified": false,
+      "verified_sources": [
+        "The Hindu",
+        "Economic Times"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -6926,11 +7414,10 @@
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://sansad.in/ls, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://sansad.in/ls, https://www.mod.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -7499,10 +7986,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://uidai.gov.in/hi, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://uidai.gov.in/hi, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -7551,8 +8036,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/, https://www.indiabudget.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -7601,10 +8088,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -7929,6 +8414,176 @@
     {
       "date": "20 Dec 2026",
       "region": "India",
+      "category": "Science & Technology",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "DSIR Year End Review 2026",
+      "title_hi": "डीएसआईआर वर्ष अंत समीक्षा 2026",
+      "details": "• Event Date & Context: 20 Dec 2026 — The Department of Scientific and Industrial Research (DSIR) released its 2026 Year End Review, highlighting advancements in industrial R&D and innovation ecosystems.\n• Major Highlights & Figures: The department facilitated the recognition of over 2,000 in-house R&D units and supported the 'Industrial R&D Promotion Programme' to boost private sector investment in science.\n• Significance / Impact: These initiatives aim to bridge the gap between academic research and industrial application, fostering a culture of indigenous technology development and self-reliance.\n• Exam Point: DSIR operates under the Ministry of Science and Technology, focusing on promoting industrial research and technology commercialization in India.\n• Additional Facts:\n➤ DSIR stands for the Department of Scientific and Industrial Research, operating under the Ministry of Science and Technology.\n➤ The department facilitated the recognition of over 2,000 in-house R&D units.\n➤ Key initiatives include the 'Industrial R&D Promotion Programme' to boost private sector investment in science and technology.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — वैज्ञानिक और औद्योगिक अनुसंधान विभाग (DSIR) ने 2026 की वर्ष अंत समीक्षा जारी की, जिसमें औद्योगिक अनुसंधान और नवाचार पारिस्थितिकी तंत्र में प्रगति पर प्रकाश डाला गया।\n• प्रमुख तथ्य व आँकड़े: विभाग ने 2,000 से अधिक इन-हाउस आरएंडडी इकाइयों को मान्यता दी और निजी क्षेत्र के निवेश को बढ़ावा देने के लिए 'औद्योगिक आरएंडडी संवर्धन कार्यक्रम' का समर्थन किया।\n• महत्व व प्रभाव: ये पहल शैक्षणिक अनुसंधान और औद्योगिक अनुप्रयोग के बीच की खाई को पाटने और स्वदेशी प्रौद्योगिकी विकास को बढ़ावा देने के लिए हैं।\n• परीक्षा बिंदु: DSIR विज्ञान और प्रौद्योगिकी मंत्रालय के तहत कार्य करता है, जो भारत में औद्योगिक अनुसंधान और प्रौद्योगिकी व्यावसायीकरण को बढ़ावा देने पर केंद्रित है।\n• अतिरिक्त तथ्य:\n➤ डीएसआईआर (DSIR) विज्ञान और प्रौद्योगिकी मंत्रालय के तहत कार्य करने वाला वैज्ञानिक और औद्योगिक अनुसंधान विभाग है।\n➤ विभाग ने 2,000 से अधिक इन-हाउस आरएंडडी इकाइयों की मान्यता को सुगम बनाया है।\n➤ प्रमुख पहलों में विज्ञान और प्रौद्योगिकी में निजी क्षेत्र के निवेश को बढ़ावा देने के लिए 'औद्योगिक आरएंडडी संवर्धन कार्यक्रम' शामिल है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
+      "lang_hi": "डीएसआईआर वर्ष अंत समीक्षा 2026",
+      "additional_facts": [
+        "DSIR stands for the Department of Scientific and Industrial Research, operating under the Ministry of Science and Technology.",
+        "The department facilitated the recognition of over 2,000 in-house R&D units.",
+        "Key initiatives include the 'Industrial R&D Promotion Programme' to boost private sector investment in science and technology."
+      ],
+      "additional_facts_hi": [
+        "डीएसआईआर (DSIR) विज्ञान और प्रौद्योगिकी मंत्रालय के तहत कार्य करने वाला वैज्ञानिक और औद्योगिक अनुसंधान विभाग है।",
+        "विभाग ने 2,000 से अधिक इन-हाउस आरएंडडी इकाइयों की मान्यता को सुगम बनाया है।",
+        "प्रमुख पहलों में विज्ञान और प्रौद्योगिकी में निजी क्षेत्र के निवेश को बढ़ावा देने के लिए 'औद्योगिक आरएंडडी संवर्धन कार्यक्रम' शामिल है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://indiacode.gov.in",
+        "https://www.india.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "indiacode.gov.in",
+        "india.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Governance & Corporate Affairs",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Directors’ Certification in Corporate Governance for Defence Officers",
+      "title_hi": "रक्षा अधिकारियों के लिए कॉर्पोरेट गवर्नेंस में निदेशकों का प्रमाणन",
+      "details": "• Event Date & Context: 20 Dec 2026 — The Indian Institute of Corporate Affairs (IICA) and the Directorate General of Resettlement (DGR) concluded the 6th batch of the Directors’ Certification Program.\n• Major Highlights & Figures: The program trained retiring defence officers in corporate governance, board-level responsibilities, and regulatory compliance to facilitate their transition into the corporate sector.\n• Significance / Impact: This collaboration equips veterans with essential leadership skills, enabling them to contribute effectively to the boards of Indian companies post-retirement.\n• Exam Point: IICA is an autonomous body under the Ministry of Corporate Affairs, established to provide training and research in corporate governance.\n• Additional Facts:\n➤ The Indian Institute of Corporate Affairs (IICA) and the Directorate General of Resettlement (DGR) concluded the 6th batch of the Directors' Certification Program.\n➤ The program was designed to train retiring defence officers in corporate governance and board-level responsibilities.\n➤ IICA is an autonomous body functioning under the Ministry of Corporate Affairs.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — भारतीय कॉर्पोरेट कार्य संस्थान (IICA) और पुनर्वास महानिदेशालय (DGR) ने निदेशकों के प्रमाणन कार्यक्रम के छठे बैच का समापन किया।\n• प्रमुख तथ्य व आँकड़े: इस कार्यक्रम ने सेवानिवृत्त हो रहे रक्षा अधिकारियों को कॉर्पोरेट गवर्नेंस, बोर्ड-स्तरीय जिम्मेदारियों और नियामक अनुपालन में प्रशिक्षित किया।\n• महत्व व प्रभाव: यह सहयोग पूर्व सैनिकों को आवश्यक नेतृत्व कौशल से लैस करता है, जिससे वे सेवानिवृत्ति के बाद कॉर्पोरेट क्षेत्र में प्रभावी ढंग से योगदान दे सकें।\n• परीक्षा बिंदु: IICA कॉर्पोरेट कार्य मंत्रालय के तहत एक स्वायत्त निकाय है, जिसे कॉर्पोरेट गवर्नेंस में प्रशिक्षण और अनुसंधान प्रदान करने के लिए स्थापित किया गया है।\n• अतिरिक्त तथ्य:\n➤ भारतीय कॉर्पोरेट कार्य संस्थान (IICA) और पुनर्वास महानिदेशालय (DGR) ने निदेशकों के प्रमाणन कार्यक्रम के छठे बैच का समापन किया।\n➤ इस कार्यक्रम को सेवानिवृत्त होने वाले रक्षा अधिकारियों को कॉर्पोरेट गवर्नेंस और बोर्ड-स्तरीय जिम्मेदारियों में प्रशिक्षित करने के लिए डिज़ाइन किया गया था।\n➤ IICA कॉर्पोरेट कार्य मंत्रालय के तहत कार्य करने वाला एक स्वायत्त निकाय है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "lang_hi": "रक्षा अधिकारियों के लिए कॉर्पोरेट गवर्नेंस में निदेशकों का प्रमाणन",
+      "additional_facts": [
+        "The Indian Institute of Corporate Affairs (IICA) and the Directorate General of Resettlement (DGR) concluded the 6th batch of the Directors' Certification Program.",
+        "The program was designed to train retiring defence officers in corporate governance and board-level responsibilities.",
+        "IICA is an autonomous body functioning under the Ministry of Corporate Affairs."
+      ],
+      "additional_facts_hi": [
+        "भारतीय कॉर्पोरेट कार्य संस्थान (IICA) और पुनर्वास महानिदेशालय (DGR) ने निदेशकों के प्रमाणन कार्यक्रम के छठे बैच का समापन किया।",
+        "इस कार्यक्रम को सेवानिवृत्त होने वाले रक्षा अधिकारियों को कॉर्पोरेट गवर्नेंस और बोर्ड-स्तरीय जिम्मेदारियों में प्रशिक्षित करने के लिए डिज़ाइन किया गया था।",
+        "IICA कॉर्पोरेट कार्य मंत्रालय के तहत कार्य करने वाला एक स्वायत्त निकाय है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.mod.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "mod.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false,
+      "no_word_cap": true
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Health & Pharmaceuticals",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "India’s Transition to Global Pharma Powerhouse",
+      "title_hi": "भारत का वैश्विक फार्मा पावरहाउस में परिवर्तन",
+      "details": "• Event Date & Context: 20 Dec 2026 — Dr. Jitendra Singh emphasized India's shift from being the 'Pharmacy of the World' to a 'Global Pharma Powerhouse' at a recent industry event.\n• Major Highlights & Figures: The Minister urged the pharmaceutical industry to prioritize R&D and partner in next-generation healthcare innovations, including digital health and personalized medicine.\n• Significance / Impact: This strategic shift aims to move India up the value chain, focusing on high-end drug discovery and complex manufacturing rather than just generic production.\n• Exam Point: The Department of Pharmaceuticals (DoP) under the Ministry of Chemicals and Fertilizers oversees the growth and regulation of the Indian pharmaceutical sector.\n• Additional Facts:\n➤ Dr. Jitendra Singh highlighted India's strategic transition from the 'Pharmacy of the World' to a 'Global Pharma Powerhouse'.\n➤ The focus has been shifted towards high-end drug discovery, R&D, and personalized medicine rather than solely generic production.\n➤ The Department of Pharmaceuticals (DoP) operates under the Ministry of Chemicals and Fertilizers.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — डॉ. जितेंद्र सिंह ने हाल ही में एक उद्योग कार्यक्रम में 'दुनिया की फार्मेसी' से 'वैश्विक फार्मा पावरहाउस' के रूप में भारत के बदलाव पर जोर दिया।\n• प्रमुख तथ्य व आँकड़े: मंत्री ने दवा उद्योग से आरएंडडी को प्राथमिकता देने और डिजिटल स्वास्थ्य व व्यक्तिगत चिकित्सा सहित अगली पीढ़ी के स्वास्थ्य नवाचारों में साझेदारी करने का आग्रह किया।\n• महत्व व प्रभाव: यह रणनीतिक बदलाव भारत को मूल्य श्रृंखला में ऊपर ले जाने के लिए है, जो केवल जेनेरिक उत्पादन के बजाय उच्च-स्तरीय दवा खोज पर केंद्रित है।\n• परीक्षा बिंदु: रसायन और उर्वरक मंत्रालय के तहत फार्मास्यूटिकल्स विभाग (DoP) भारतीय दवा क्षेत्र के विकास और विनियमन की देखरेख करता है।\n• अतिरिक्त तथ्य:\n➤ डॉ. जितेंद्र सिंह ने 'दुनिया की फार्मेसी' से 'वैश्विक फार्मा पावरहाउस' के रूप में भारत के रणनीतिक बदलाव पर प्रकाश डाला।\n➤ केवल जेनेरिक उत्पादन के बजाय उच्च-स्तरीय दवा खोज, आरएंडडी और व्यक्तिगत चिकित्सा पर ध्यान केंद्रित किया गया है।\n➤ फार्मास्यूटिकल्स विभाग (DoP) रसायन और उर्वरक मंत्रालय के अंतर्गत कार्य करता है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "lang_hi": "भारत का वैश्विक फार्मा पावरहाउस में परिवर्तन",
+      "additional_facts": [
+        "Dr. Jitendra Singh highlighted India's strategic transition from the 'Pharmacy of the World' to a 'Global Pharma Powerhouse'.",
+        "The focus has been shifted towards high-end drug discovery, R&D, and personalized medicine rather than solely generic production.",
+        "The Department of Pharmaceuticals (DoP) operates under the Ministry of Chemicals and Fertilizers."
+      ],
+      "additional_facts_hi": [
+        "डॉ. जितेंद्र सिंह ने 'दुनिया की फार्मेसी' से 'वैश्विक फार्मा पावरहाउस' के रूप में भारत के रणनीतिक बदलाव पर प्रकाश डाला।",
+        "केवल जेनेरिक उत्पादन के बजाय उच्च-स्तरीय दवा खोज, आरएंडडी और व्यक्तिगत चिकित्सा पर ध्यान केंद्रित किया गया है।",
+        "फार्मास्यूटिकल्स विभाग (DoP) रसायन और उर्वरक मंत्रालय के अंतर्गत कार्य करता है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.mohfw.gov.in/",
+        "https://www.icmr.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "mohfw.gov.in",
+        "icmr.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        },
+        {
+          "domain": "icmr.gov.in",
+          "label": "www.icmr.gov.in",
+          "url": "https://www.icmr.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
       "category": "Economy & Statistics",
       "source_badge": "CA",
       "is_pib": false,
@@ -8083,10 +8738,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -8764,10 +9417,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -8825,8 +9476,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -8883,10 +9536,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.indiabudget.gov.in/",
-      "verified_sources": [
-        "LiveMint"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -8944,10 +9595,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -9004,8 +9653,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.drdo.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.drdo.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     }
   ]
