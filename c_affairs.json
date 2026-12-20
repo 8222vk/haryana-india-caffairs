@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-20T06:00:43.238352+05:30",
-  "last_updated_ist": "20 Dec 2026, 06:00 AM IST",
+  "last_successful_run_ist": "2026-12-20T07:02:20.923751+05:30",
+  "last_updated_ist": "20 Dec 2026, 07:02 AM IST",
   "incremental_lookback_hours": 6,
   "window": "13 Dec 2026 to 20 Dec 2026",
   "short_notes_window": "13 Dec 2026 to 20 Dec 2026",
@@ -11,11 +11,26 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (13 Dec 2026 to 20 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 83,
-  "total_count": 59,
-  "long_form_count": 25,
+  "short_notes_count": 85,
+  "total_count": 61,
+  "long_form_count": 28,
   "pib_count": 18,
   "short_notes_official_links": [
+    {
+      "domain": "pib.gov.in",
+      "label": "www.pib.gov.in",
+      "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+    },
+    {
+      "domain": "india.gov.in",
+      "label": "www.india.gov.in",
+      "url": "https://www.india.gov.in/"
+    },
+    {
+      "domain": "education.gov.in",
+      "label": "www.education.gov.in",
+      "url": "https://www.education.gov.in/"
+    },
     {
       "domain": "yas.gov.in",
       "label": "www.yas.gov.in",
@@ -40,16 +55,6 @@
       "domain": "icar.org.in",
       "label": "www.icar.org.in",
       "url": "https://icar.org.in/"
-    },
-    {
-      "domain": "pib.gov.in",
-      "label": "www.pib.gov.in",
-      "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-    },
-    {
-      "domain": "india.gov.in",
-      "label": "www.india.gov.in",
-      "url": "https://www.india.gov.in/"
     },
     {
       "domain": "csharyana.gov.in",
@@ -102,11 +107,6 @@
       "url": "https://www.sci.gov.in/"
     },
     {
-      "domain": "education.gov.in",
-      "label": "www.education.gov.in",
-      "url": "https://www.education.gov.in/"
-    },
-    {
       "domain": "moef.gov.in",
       "label": "www.moef.gov.in",
       "url": "https://moef.gov.in/"
@@ -123,13 +123,14 @@
     }
   ],
   "short_notes_official_urls": [
+    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+    "https://www.india.gov.in/",
+    "https://www.education.gov.in/",
     "http://yas.gov.in/",
     "https://www.kheloindia.gov.in/",
     "https://www.haryana.gov.in",
     "https://agriwelfare.gov.in/",
     "https://icar.org.in/",
-    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-    "https://www.india.gov.in/",
     "https://csharyana.gov.in/",
     "https://haryanaassembly.gov.in/",
     "https://www.commerce.gov.in/",
@@ -140,7 +141,6 @@
     "https://www.mospi.gov.in/",
     "https://www.mod.gov.in/",
     "https://www.sci.gov.in/",
-    "https://www.education.gov.in/",
     "https://moef.gov.in/",
     "https://www.mohfw.gov.in/",
     "https://www.icmr.gov.in/"
@@ -148,6 +148,75 @@
   "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body, ministry, or official authority. It is made only for educational purposes. Always verify government schemes, policies, dates, and information through official government websites. We provide some links so you can verify information, and you can also verify information from other official government websites on your own.",
   "short_notes_disclaimer_hi": "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था, मंत्रालय या आधिकारिक प्राधिकरण का प्रतिनिधित्व नहीं करता है। यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, नीतियों, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट के माध्यम से पुष्टि करें। सुविधा के लिए हम कुछ लिंक देते हैं, और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं जानकारी सत्यापित कर सकते हैं।",
   "short_notes": [
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Border Security",
+      "question": "Along which international border district in Punjab did the Border Security Force (BSF) neutralize an armed intruder carrying weapons and drugs on December 17, 2026, later rejecting Pakistan's claims?",
+      "question_hi": "17 दिसंबर 2026 को सीमा सुरक्षा बल (BSF) ने पंजाब के किस अंतरराष्ट्रीय सीमावर्ती जिले में हथियार और नशीले पदार्थ ले जा रहे एक सशस्त्र घुसपैठिये को मार गिराया, जिसके बाद पाकिस्तान के दावों को खारिज किया गया?",
+      "answer": "Ferozepur district, Punjab",
+      "answer_hi": "फिरोजपुर जिला, पंजाब",
+      "text": "Along which international border district in Punjab did the Border Security Force (BSF) neutralize an armed intruder carrying weapons and drugs on December 17, 2026, later rejecting Pakistan's claims?",
+      "text_hi": "17 दिसंबर 2026 को सीमा सुरक्षा बल (BSF) ने पंजाब के किस अंतरराष्ट्रीय सीमावर्ती जिले में हथियार और नशीले पदार्थ ले जा रहे एक सशस्त्र घुसपैठिये को मार गिराया, जिसके बाद पाकिस्तान के दावों को खारिज किया गया?",
+      "additional_facts": [
+        "The BSF officially rejected Pakistan's claim that a civilian was killed, clarifying that the neutralized person was an armed intruder.",
+        "The incident occurred during the early hours along the India-Pakistan International Border guarded by the BSF."
+      ],
+      "additional_facts_hi": [
+        "बीएसएफ ने पाकिस्तान के उस दावे को आधिकारिक रूप से खारिज कर दिया जिसमें एक नागरिक के मारे जाने की बात कही गई थी, और स्पष्ट किया कि मारा गया व्यक्ति एक सशस्त्र घुसपैठिया था।",
+        "यह घटना भारत-पाक अंतरराष्ट्रीय सीमा पर तड़के हुई, जिसकी सुरक्षा सीमा सुरक्षा बल (BSF) द्वारा की जाती है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Polity & Governance",
+      "question": "According to the draft voter list released by the Election Commission for West Bengal, what is the total state electorate size, and which district has the highest number of electors?",
+      "question_hi": "चुनाव आयोग द्वारा पश्चिम बंगाल के लिए जारी मतदाता सूची के मसौदे के अनुसार, राज्य में कुल मतदाताओं की संख्या कितनी है और किस जिले में सबसे अधिक मतदाता हैं?",
+      "answer": "Total electorate stands at approximately 6.85 crore voters, with South 24 Parganas having the most electors.",
+      "answer_hi": "कुल मतदाता संख्या लगभग 6.85 करोड़ दर्ज की गई है, जिसमें दक्षिण 24 परगना जिले में सबसे अधिक मतदाता हैं।",
+      "text": "According to the draft voter list released by the Election Commission for West Bengal, what is the total state electorate size, and which district has the highest number of electors?",
+      "text_hi": "चुनाव आयोग द्वारा पश्चिम बंगाल के लिए जारी मतदाता सूची के मसौदे के अनुसार, राज्य में कुल मतदाताओं की संख्या कितनी है और किस जिले में सबसे अधिक मतदाता हैं?",
+      "additional_facts": [
+        "Among other districts mentioned in the draft list, Hooghly has 44.12 lakh electors, Nadia has 39.74 lakh electors, and Purba Bardhaman has 37.90 lakh electors.",
+        "The draft voter list revision process is conducted by the Election Commission to update and purify electoral rolls."
+      ],
+      "additional_facts_hi": [
+        "मसौदा सूची में उल्लिखित अन्य जिलों में, हुगली में 44.12 लाख, नदिया में 39.74 लाख और पूर्व बर्द्धमान में 37.90 लाख मतदाता हैं।",
+        "मतदाता सूची के संशोधन की यह प्रक्रिया चुनाव आयोग द्वारा मतदाता सूचियों को अपडेट और शुद्ध करने के लिए चलाई जाती है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Social Issues",
+      "question": "Recent sociological and analytical findings published in December 2026 highlight the persistence of which social malady among India's educated elite, noting that demands have modernized to include funding businesses and clearing student loans?",
+      "question_hi": "दिसंबर 2026 में प्रकाशित हालिया समाजशास्त्रीय और विश्लेषणात्मक निष्कर्ष भारत के शिक्षित अभिजात्य वर्ग के बीच किस सामाजिक बुराई के बने रहने को उजागर करते हैं, जिसमें यह नोट किया गया है कि मांगें आधुनिक होकर व्यवसायों को वित्तपोषित करने और छात्र ऋण चुकाने तक पहुँच गई हैं?",
+      "answer": "The socio-economic persistence of dowry, where educated elites price their sons higher based on professional status.",
+      "answer_hi": "दहेज प्रथा का सामाजिक-आर्थिक स्थायित्व, जहाँ शिक्षित अभिजात्य वर्ग पेशेवर स्थिति के आधार पर अपने बेटों की ऊंची कीमत तय करता है।",
+      "text": "Recent sociological and analytical findings published in December 2026 highlight the persistence of which social malady among India's educated elite, noting that demands have modernized to include funding businesses and clearing student loans?",
+      "text_hi": "दिसंबर 2026 में प्रकाशित हालिया समाजशास्त्रीय और विश्लेषणात्मक निष्कर्ष भारत के शिक्षित अभिजात्य वर्ग के बीच किस सामाजिक बुराई के बने रहने को उजागर करते हैं, जिसमें यह नोट किया गया है कि मांगें आधुनिक होकर व्यवसायों को वित्तपोषित करने और छात्र ऋण चुकाने तक पहुँच गई हैं?",
+      "additional_facts": [
+        "Modern dowry demands now include sophisticated vocabulary such as funding new businesses, clearing student loans, and covering home down payments alongside traditional gold demands.",
+        "Sociological reports emphasize that educational degrees and professional positions have failed to eradicate the dowry system, instead causing it to evolve into higher financial transactions."
+      ],
+      "additional_facts_hi": [
+        "आधुनिक दहेज की माँगों में पारंपरिक सोने के आभूषणों के साथ-साथ नए व्यवसायों को वित्तपोषित करना, छात्र ऋण चुकाना और घर के डाउन पेमेंट को कवर करना जैसी परिष्कृत शब्दावली शामिल हो गई है।",
+        "समाजशास्त्रीय रिपोर्टों में इस बात पर जोर दिया गया है कि शैक्षणिक डिग्रियां और पेशेवर पद दहेज प्रथा को समाप्त करने में विफल रहे हैं, बल्कि इसने इसे उच्च वित्तीय लेनदेन के रूप में विकसित कर दिया है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
     {
       "date": "20 Dec 2026",
       "region": "Haryana",
@@ -257,29 +326,6 @@
       "additional_facts_hi": [
         "अपर्याप्त वर्षा और समाप्त हो चुके जलाशय भंडारण के कारण प्रमुख कृषि राज्यों में गेहूं के रकबे में 11 प्रतिशत से अधिक की गिरावट आई।",
         "रबी सीजन के लिए दलहन और मोटे अनाजों के बुआई क्षेत्र में भी काफी गिरावट दर्ज की गई।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
-    },
-    {
-      "date": "20 Dec 2026",
-      "region": "India",
-      "category": "Border Security",
-      "question": "Which border guarding force strongly rejected Pakistan's claim regarding an armed intruder killed along the International Border in Punjab's Ferozepur sector on December 17?",
-      "question_hi": "किस सीमा सुरक्षा बल ने 17 दिसंबर को पंजाब के फिरोजपुर सेक्टर में अंतर्राष्ट्रीय सीमा के पास मारे गए सशस्त्र घुसपैठिये के संबंध में पाकिस्तान के दावे को दृढ़ता से खारिज कर दिया?",
-      "answer": "Border Security Force (BSF)",
-      "answer_hi": "सीमा सुरक्षा बल (BSF)",
-      "text": "Which border guarding force strongly rejected Pakistan's claim regarding an armed intruder killed along the International Border in Punjab's Ferozepur sector on December 17?",
-      "text_hi": "किस सीमा सुरक्षा बल ने 17 दिसंबर को पंजाब के फिरोजपुर सेक्टर में अंतर्राष्ट्रीय सीमा के पास मारे गए सशस्त्र घुसपैठिये के संबंध में पाकिस्तान के दावे को दृढ़ता से खारिज कर दिया?",
-      "additional_facts": [
-        "The BSF stated that the intruder was armed with a weapon, ammunition, and drugs, and had opened fire first when challenged.",
-        "The incident took place along the front in Punjab's Ferozepur district during the early hours of December 17."
-      ],
-      "additional_facts_hi": [
-        "बीएसएफ ने कहा कि घुसपैठिए के पास हथियार, गोला-बारूद और ड्रग्स थे तथा चुनौती दिए जाने पर उसने पहले गोली चलाई थी।",
-        "यह घटना 17 दिसंबर के शुरुआती घंटों में पंजाब के फिरोजपुर जिले में सीमा पर हुई।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -2106,10 +2152,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -2167,10 +2211,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -2231,7 +2273,8 @@
       "verified_sources": [],
       "source_verification_count": 0,
       "cross_verified": false,
-      "merged_updated": true
+      "merged_updated": true,
+      "no_word_cap": true
     },
     {
       "date": "20 Dec 2026",
@@ -2293,6 +2336,184 @@
       "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Border Security",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "BSF Challenges Pakistan’s Claims Regarding Armed Intruder in Ferozepur",
+      "title_hi": "बीएसएफ ने फिरोजपुर में सशस्त्र घुसपैठिये के संबंध में पाकिस्तान के दावों को नकारा",
+      "details": "• Event Date & Context: 20 Dec 2026 — The Border Security Force (BSF) strongly rejected Pakistani allegations surrounding a fatal border encounter along the International Border in Punjab's Ferozepur district.\n• Major Highlights & Figures: In the early hours of 17 Dec 2026, BSF troops intercepted and neutralized an armed intruder carrying weapons, ammunition, and narcotics.\n• Significance / Impact: This counters false propaganda, reinforces strict border management protocols, and underscores constant vigilance against cross-border infiltration and narco-terrorism.\n• Exam Point: The BSF functions under the Ministry of Home Affairs (MHA) guarding borders with Pakistan and Bangladesh; relevant for UPSC GS Paper III (Internal Security).\n• Additional Facts:\n➤ The cross-border encounter occurred on 17 December 2026 in Punjab's Ferozepur district.\n➤ BSF troops neutralized an armed intruder carrying weapons, ammunition, and narcotics.\n➤ The Border Security Force (BSF) functions under the administrative control of the Ministry of Home Affairs (MHA).\n• Official Website: https://www.mod.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — सीमा सुरक्षा बल (BSF) ने पंजाब के फिरोजपुर जिले में अंतर्राष्ट्रीय सीमा पर एक घातक मुठभेड़ को लेकर पाकिस्तान के आरोपों को कड़ाई से खारिज किया।\n• प्रमुख तथ्य व आँकड़े: 17 दिसंबर 2026 के शुरुआती घंटों में, बीएसएफ के जवानों ने हथियार, गोला-बारूद और नशीले पदार्थ ले जा रहे एक सशस्त्र घुसपैठिये को मार गिराया।\n• महत्व व प्रभाव: यह झूठे प्रचार का मुकाबला करता है, सख्त सीमा प्रबंधन प्रोटोकॉल को पुष्ट करता है और घुसपैठ तथा नार्को-आतंकवाद के खिलाफ सतर्कता को रेखांकित करता है।\n• परीक्षा बिंदु: बीएसएफ गृह मंत्रालय (MHA) के अधीन काम करता है; यूपीएससी जीएस पेपर III (आंतरिक सुरक्षा) के लिए महत्वपूर्ण।\n• अतिरिक्त तथ्य:\n➤ यह सीमा मुठभेड़ 17 दिसंबर 2026 को पंजाब के फिरोजपुर जिले में हुई।\n➤ बीएसएफ के जवानों ने हथियार, गोला-बारूद और नशीले पदार्थ ले जा रहे एक सशस्त्र घुसपैठिये को मार गिराया।\n➤ सीमा सुरक्षा बल (BSF) गृह मंत्रालय (MHA) के प्रशासनिक नियंत्रण के तहत काम करता है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
+      "lang_hi": "बीएसएफ ने फिरोजपुर में सशस्त्र घुसपैठिये के संबंध में पाकिस्तान के दावों को नकारा",
+      "additional_facts": [
+        "The cross-border encounter occurred on 17 December 2026 in Punjab's Ferozepur district.",
+        "BSF troops neutralized an armed intruder carrying weapons, ammunition, and narcotics.",
+        "The Border Security Force (BSF) functions under the administrative control of the Ministry of Home Affairs (MHA)."
+      ],
+      "additional_facts_hi": [
+        "यह सीमा मुठभेड़ 17 दिसंबर 2026 को पंजाब के फिरोजपुर जिले में हुई।",
+        "बीएसएफ के जवानों ने हथियार, गोला-बारूद और नशीले पदार्थ ले जा रहे एक सशस्त्र घुसपैठिये को मार गिराया।",
+        "सीमा सुरक्षा बल (BSF) गृह मंत्रालय (MHA) के प्रशासनिक नियंत्रण के तहत काम करता है।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in/"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "education.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Social Issues",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Socio-Economic Persistence of Dowry Among Educated Elites in India",
+      "title_hi": "भारत में शिक्षित अभिजात्य वर्ग के बीच दहेज का सामाजिक-आर्थिक प्रभाव",
+      "details": "• Event Date & Context: 20 Dec 2026 — Recent sociological analyses highlight that India’s educated elite have not abandoned the practice of dowry, but rather modernised and priced their sons higher based on educational degrees and professional status.\n• Major Highlights & Figures: Traditional demands for cash and gold have evolved into sophisticated financial requests, including funding start-up businesses, clearing overseas student loans, or covering down payments for residential properties.\n• Significance / Impact: This trend underscores how patriarchal economic transactions persist across socio-economic strata, subverting the progressive intent of legal prohibitions like the Dowry Prohibition Act.\n• Exam Point: Relevant for UPSC GS Paper I (Social Empowerment, Role of Women) and GS Paper II (Social Justice).\n• Additional Facts:\n➤ The practice persists despite legal prohibitions under the Dowry Prohibition Act.\n➤ Traditional demands for cash and gold have evolved into funding start-ups and clearing overseas student loans.\n➤ Educated elites price their sons higher based on educational degrees and professional status.\n• Official Website: https://www.mod.gov.in/, https://www.education.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — हालिया समाजशास्त्रीय विश्लेषण इस बात को उजागर करते हैं कि भारत के शिक्षित अभिजात्य वर्ग ने दहेज प्रथा को छोड़ा नहीं है, बल्कि शैक्षिक डिग्रियों और पेशेवर स्थिति के आधार पर अपने बेटों की कीमत बढ़ा दी है।\n• प्रमुख तथ्य व आँकड़े: नकद और सोने की पारंपरिक मांगें आधुनिक वित्तीय अनुरोधों में बदल गई हैं, जिनमें व्यवसाय शुरू करना, विदेशी छात्र ऋण चुकाना या आवासीय संपत्तियों के लिए डाउन पेमेंट करना शामिल है।\n• महत्व व प्रभाव: यह प्रवृत्ति रेखांकित करती है कि कैसे पितृसत्तात्मक आर्थिक लेन-देन सामाजिक-आर्थिक स्तरों पर बने हुए हैं, जो दहेज निषेध अधिनियम जैसे कानूनी प्रावधानों के उद्देश्यों को कमजोर करते हैं।\n• परीक्षा बिंदु: यूपीएससी जीएस पेपर I (महिला अधिकारिता) और जीएस पेपर II (सामाजिक न्याय) के लिए उपयोगी।\n• अतिरिक्त तथ्य:\n➤ दहेज निषेध अधिनियम के तहत कानूनी प्रतिबंधों के बावजूद यह प्रथा बनी हुई है।\n➤ नकद और सोने की पारंपरिक मांगें अब स्टार्टअप को वित्तपोषित करने और विदेशी छात्र ऋण चुकाने में बदल गई हैं।\n➤ शिक्षित अभिजात्य वर्ग शैक्षिक डिग्रियों और पेशेवर स्थिति के आधार पर अपने बेटों की कीमत अधिक आंकते हैं।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/",
+      "lang_hi": "भारत में शिक्षित अभिजात्य वर्ग के बीच दहेज का सामाजिक-आर्थिक प्रभाव",
+      "additional_facts": [
+        "The practice persists despite legal prohibitions under the Dowry Prohibition Act.",
+        "Traditional demands for cash and gold have evolved into funding start-ups and clearing overseas student loans.",
+        "Educated elites price their sons higher based on educational degrees and professional status."
+      ],
+      "additional_facts_hi": [
+        "दहेज निषेध अधिनियम के तहत कानूनी प्रतिबंधों के बावजूद यह प्रथा बनी हुई है।",
+        "नकद और सोने की पारंपरिक मांगें अब स्टार्टअप को वित्तपोषित करने और विदेशी छात्र ऋण चुकाने में बदल गई हैं।",
+        "शिक्षित अभिजात्य वर्ग शैक्षिक डिग्रियों और पेशेवर स्थिति के आधार पर अपने बेटों की कीमत अधिक आंकते हैं।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.education.gov.in/"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "education.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Polity & Governance",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "West Bengal Draft Voter List Places Total Electorate at 6.85 Crore",
+      "title_hi": "पश्चिम बंगाल की मतदाता सूची के अनुसार कुल मतदाताओं की संख्या 6.85 करोड़ दर्ज",
+      "details": "• Event Date & Context: 20 Dec 2026 — The Election Commission released the draft voter list for West Bengal, placing the state's total electorate at approximately 6.85 crore voters.\n• Major Highlights & Figures: Among the various districts, South 24 Parganas accounts for the highest number of electors, followed by Hooghly with 44.12 lakh, Nadia with 39.74 lakh, and Purba Bardhaman with 37.90 lakh electors.\n• Significance / Impact: Draft voter lists serve as a vital administrative baseline for political parties, claims and objections filing, and ensuring electoral roll purity ahead of upcoming general elections.\n• Exam Point: Relevant for UPSC GS Paper II (Indian Polity, Representation of People Act).\n• Additional Facts:\n➤ The total electorate in West Bengal's draft voter list is placed at approximately 6.85 crore.\n➤ South 24 Parganas accounts for the highest number of electors among all districts.\n➤ Hooghly has 44.12 lakh electors, Nadia has 39.74 lakh, and Purba Bardhaman has 37.90 lakh electors.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — चुनाव आयोग ने पश्चिम बंगाल के लिए मतदाता सूची का मसौदा जारी किया, जिसके तहत राज्य में कुल मतदाताओं की संख्या लगभग 6.85 करोड़ दर्ज की गई है।\n• प्रमुख तथ्य व आँकड़े: विभिन्न जिलों में, दक्षिण 24 परगना में सबसे अधिक मतदाता हैं, इसके बाद हुगली में 44.12 लाख, नादिया में 39.74 लाख और पूर्व बर्द्धमान में 37.90 लाख मतदाता हैं।\n• महत्व व प्रभाव: मतदाता सूची का मसौदा राजनीतिक दलों के लिए चुनावी तैयारियों, दावे और आपत्तियां दर्ज कराने और मतदाता सूची की शुद्धता सुनिश्चित करने का एक प्रशासनिक आधार है।\n• परीक्षा बिंदु: यूपीएससी जीएस पेपर II (भारतीय राजव्यवस्था, जनप्रतिनिधित्व अधिनियम) के लिए प्रासंगिक।\n• अतिरिक्त तथ्य:\n➤ पश्चिम बंगाल की मतदाता सूची के मसौदे में कुल मतदाताओं की संख्या लगभग 6.85 करोड़ दर्ज की गई है।\n➤ सभी जिलों में दक्षिण 24 परगना में सबसे अधिक मतदाता हैं।\n➤ हुगली में 44.12 लाख, नादिया में 39.74 लाख और पूर्व बर्द्धमान में 37.90 लाख मतदाता हैं।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "पश्चिम बंगाल की मतदाता सूची के अनुसार कुल मतदाताओं की संख्या 6.85 करोड़ दर्ज",
+      "additional_facts": [
+        "The total electorate in West Bengal's draft voter list is placed at approximately 6.85 crore.",
+        "South 24 Parganas accounts for the highest number of electors among all districts.",
+        "Hooghly has 44.12 lakh electors, Nadia has 39.74 lakh, and Purba Bardhaman has 37.90 lakh electors."
+      ],
+      "additional_facts_hi": [
+        "पश्चिम बंगाल की मतदाता सूची के मसौदे में कुल मतदाताओं की संख्या लगभग 6.85 करोड़ दर्ज की गई है।",
+        "सभी जिलों में दक्षिण 24 परगना में सबसे अधिक मतदाता हैं।",
+        "हुगली में 44.12 लाख, नादिया में 39.74 लाख और पूर्व बर्द्धमान में 37.90 लाख मतदाता हैं।"
+      ],
+      "official_source_url": "https://www.education.gov.in/",
+      "official_source_domain": "education.gov.in",
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "education.gov.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "20 Dec 2026",
@@ -2466,59 +2687,6 @@
       "cross_verified": false
     },
     {
-      "date": "20 Dec 2026",
-      "region": "India",
-      "category": "Border Security",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "BSF Challenges Pakistan’s Claim Regarding Armed Intruder in Ferozepur Sector",
-      "title_hi": "बीएसएफ ने फिरोजपुर सेक्टर में सशस्त्र घुसपैठिये के संबंध में पाकिस्तान के दावे को नकारा",
-      "details": "• Event Date & Context: 20 Dec 2026 — The Border Security Force (BSF) strongly rejected Pakistani allegations surrounding a fatal border encounter along the International Border.\n• Major Highlights & Figures: The incident occurred in the early hours of 17 December 2026 in Punjab's Ferozepur district, where BSF troops neutralized an armed intruder carrying weapons, ammunition, and narcotics.\n• Significance / Impact: This counters false propaganda and underscores the constant vigilance maintained by Indian security forces against cross-border infiltration and narco-terrorism.\n• Exam Point: The Border Security Force (BSF) functions under the administrative control of the Ministry of Home Affairs (MHA) and guards India's borders with Pakistan and Bangladesh.\n• Additional Facts:\n➤ The cross-border encounter occurred on 17 December 2026 in Punjab's Ferozepur district.\n➤ BSF troops neutralized an armed intruder carrying weapons, ammunition, and narcotics.\n➤ The Border Security Force (BSF) functions under the administrative control of the Ministry of Home Affairs (MHA).\n• Official Website: https://www.mod.gov.in/, https://www.education.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — सीमा सुरक्षा बल (BSF) ने अंतर्राष्ट्रीय सीमा पर एक घातक सीमा मुठभेड़ के आसपास पाकिस्तानी आरोपों को कड़ाई से खारिज कर दिया।\n• प्रमुख तथ्य व आँकड़े: यह घटना 17 दिसंबर 2026 के शुरुआती घंटों में पंजाब के फिरोजपुर जिले में हुई, जहाँ बीएसएफ के जवानों ने हथियार, गोला-बारूद और नशीले पदार्थ ले जा रहे एक सशस्त्र घुसपैठिये को मार गिराया।\n• महत्व व प्रभाव: यह झूठे प्रचार का मुकाबला करता है और पार-सीमा घुसपैठ तथा नार्को-आतंकवाद के खिलाफ भारतीय सुरक्षा बलों द्वारा बनाए रखी जाने वाली निरंतर सतर्कता को रेखांकित करता है।\n• परीक्षा बिंदु: सीमा सुरक्षा बल (BSF) गृह मंत्रालय (MHA) के प्रशासनिक नियंत्रण के तहत काम करता है और पाकिस्तान तथा बांग्लादेश के साथ भारत की सीमाओं की रक्षा करता है।\n• अतिरिक्त तथ्य:\n➤ यह सीमा मुठभेड़ 17 दिसंबर 2026 को पंजाब के फिरोजपुर जिले में हुई।\n➤ बीएसएफ के जवानों ने हथियार, गोला-बारूद और नशीले पदार्थ ले जा रहे एक सशस्त्र घुसपैठिये को मार गिराया।\n➤ सीमा सुरक्षा बल (BSF) गृह मंत्रालय (MHA) के प्रशासनिक नियंत्रण के तहत काम करता है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/",
-      "lang_hi": "बीएसएफ ने फिरोजपुर सेक्टर में सशस्त्र घुसपैठिये के संबंध में पाकिस्तान के दावे को नकारा",
-      "additional_facts": [
-        "The cross-border encounter occurred on 17 December 2026 in Punjab's Ferozepur district.",
-        "BSF troops neutralized an armed intruder carrying weapons, ammunition, and narcotics.",
-        "The Border Security Force (BSF) functions under the administrative control of the Ministry of Home Affairs (MHA)."
-      ],
-      "additional_facts_hi": [
-        "यह सीमा मुठभेड़ 17 दिसंबर 2026 को पंजाब के फिरोजपुर जिले में हुई।",
-        "बीएसएफ के जवानों ने हथियार, गोला-बारूद और नशीले पदार्थ ले जा रहे एक सशस्त्र घुसपैठिये को मार गिराया।",
-        "सीमा सुरक्षा बल (BSF) गृह मंत्रालय (MHA) के प्रशासनिक नियंत्रण के तहत काम करता है।"
-      ],
-      "official_source_url": "https://www.mod.gov.in/",
-      "official_source_domain": "mod.gov.in",
-      "official_source_urls": [
-        "https://www.mod.gov.in/",
-        "https://www.education.gov.in/"
-      ],
-      "official_source_domains": [
-        "mod.gov.in",
-        "education.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "mod.gov.in",
-          "label": "www.mod.gov.in",
-          "url": "https://www.mod.gov.in/"
-        },
-        {
-          "domain": "education.gov.in",
-          "label": "www.education.gov.in",
-          "url": "https://www.education.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.education.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
-    },
-    {
       "date": "19 Dec 2026",
       "region": "India",
       "category": "Disasters & Safety",
@@ -2577,7 +2745,8 @@
       ],
       "source_verification_count": 1,
       "cross_verified": false,
-      "merged_updated": true
+      "merged_updated": true,
+      "no_word_cap": true
     },
     {
       "date": "19 Dec 2026",
@@ -2633,12 +2802,11 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
-      "merged_updated": true
+      "merged_updated": true,
+      "no_word_cap": true
     },
     {
       "date": "19 Dec 2026",
@@ -2694,12 +2862,11 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
-      "merged_updated": true
+      "merged_updated": true,
+      "no_word_cap": true
     },
     {
       "date": "19 Dec 2026",
@@ -2748,10 +2915,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -2852,10 +3017,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -2912,10 +3075,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3087,7 +3248,8 @@
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "verified_sources": [],
       "source_verification_count": 0,
-      "cross_verified": false
+      "cross_verified": false,
+      "no_word_cap": true
     },
     {
       "date": "19 Dec 2026",
@@ -3143,10 +3305,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3203,11 +3363,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false,
+      "no_word_cap": true
     },
     {
       "date": "19 Dec 2026",
@@ -3321,9 +3480,12 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
-      "cross_verified": false
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "no_word_cap": true
     },
     {
       "date": "19 Dec 2026",
@@ -3379,10 +3541,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3439,10 +3599,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3557,10 +3715,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3735,11 +3891,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false,
+      "no_word_cap": true
     },
     {
       "date": "19 Dec 2026",
@@ -3969,10 +4124,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4029,10 +4182,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.commerce.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4147,10 +4298,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.rbi.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4211,7 +4360,8 @@
         "The Hindu"
       ],
       "source_verification_count": 1,
-      "cross_verified": false
+      "cross_verified": false,
+      "no_word_cap": true
     },
     {
       "date": "18 Dec 2026",
@@ -4438,10 +4588,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4549,10 +4697,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.rbi.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4787,7 +4933,8 @@
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
       "verified_sources": [],
       "source_verification_count": 0,
-      "cross_verified": false
+      "cross_verified": false,
+      "no_word_cap": true
     },
     {
       "date": "18 Dec 2026",
@@ -4843,10 +4990,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4961,10 +5106,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.education.gov.in/, https://www.drdo.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/, https://www.drdo.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5021,10 +5164,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5139,7 +5280,8 @@
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "verified_sources": [],
       "source_verification_count": 0,
-      "cross_verified": false
+      "cross_verified": false,
+      "no_word_cap": true
     },
     {
       "date": "18 Dec 2026",
@@ -5255,10 +5397,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5315,11 +5455,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false,
+      "no_word_cap": true
     },
     {
       "date": "17 Dec 2026",
@@ -5433,10 +5572,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5493,14 +5630,169 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     }
   ],
   "long_form_items": [
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Social Issues & Demographics",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Analysis of Dowry Practices Among India's Educated Elite",
+      "title_hi": "भारत के शिक्षित अभिजात वर्ग में दहेज प्रथा का विश्लेषण",
+      "details": "• Event Date & Context: 20 Dec 2026 — • Context: Despite increasing literacy rates and economic modernization, the practice of dowry persists within India's educated elite, evolving from traditional demands to modern financial expectations under the purview of the Ministry of Women and Child Development.\n• Evolving Nature of Demands: The practice has shifted from simple gold and cash to sophisticated financial instruments. Demands now include: 1. Funding for private business ventures, 2. Clearing of high-interest student loans, 3. Down payments for luxury real estate, 4. Investment in professional certifications or overseas relocation costs.\n• Socio-Economic Drivers: The 'pricing' of sons is directly correlated with their educational attainment and professional status. Higher degrees (MBA, Engineering, Medical) are viewed as assets that command a higher 'market value' in the marriage market.\n• Legal Framework: The Dowry Prohibition Act, 1961 (Act No. 28 of 1961), amended in 1984 and 1986, remains the primary legislation penalizing the giving and taking of dowry, alongside Section 85 of the Bharatiya Nyaya Sanoda, 2023 (formerly Section 498A of the IPC).\n• Official Website: https://www.mod.gov.in/, https://www.mohfw.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — • संदर्भ: साक्षरता दर और आर्थिक आधुनिकीकरण में वृद्धि के बावजूद, महिला एवं बाल विकास मंत्रालय के दायरे में, भारत के शिक्षित अभिजात वर्ग में दहेज प्रथा बनी हुई है, जो पारंपरिक मांगों से आधुनिक वित्तीय अपेक्षाओं में बदल गई है।\n• मांगों की बदलती प्रकृति: यह प्रथा अब केवल सोने और नकदी तक सीमित नहीं है। नई मांगों में शामिल हैं: 1. निजी व्यावसायिक उपक्रमों के लिए फंडिंग, 2. उच्च-ब्याज वाले छात्र ऋणों का भुगतान, 3. लक्जरी रियल एस्टेट के लिए डाउन पेमेंट, 4. पेशेवर प्रमाणपत्रों या विदेश में स्थानांतरण लागत का खर्च।\n• सामाजिक-आर्थिक कारक: बेटों की 'कीमत' सीधे उनकी शैक्षिक योग्यता और पेशेवर स्थिति से जुड़ी है। उच्च डिग्री (एमबीए, इंजीनियरिंग, मेडिकल) को ऐसी संपत्ति के रूप में देखा जाता है जो विवाह बाजार में उच्च 'बाजार मूल्य' रखती है।\n• कानूनी ढांचा: दहेज निषेध अधिनियम, 1961 (1961 का अधिनियम संख्या 28), जिसे 1984 और 1986 में संशोधित किया गया, दहेज देने और लेने को दंडित करने वाला प्राथमिक कानून बना हुआ है, जिसके साथ भारतीय न्याय संहिता, 2023 की धारा 85 (पूर्व में आईपीसी की धारा 498ए) भी लागू होती है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.mohfw.gov.in/",
+      "lang_hi": "भारत के शिक्षित अभिजात वर्ग में दहेज प्रथा का विश्लेषण",
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.mohfw.gov.in/"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "mohfw.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.mohfw.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.mohfw.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "additional_facts": [
+        "The Dowry Prohibition Act came into force on July 1, 1961, following a joint sitting of both houses of Parliament.",
+        "Section 3 of the Dowry Prohibition Act prescribes a minimum imprisonment of 5 years and a fine not less than 15,000 rupees or the amount of the value of the dowry, whichever is more."
+      ],
+      "additional_facts_hi": [
+        "संसद के दोनों सदनों की संयुक्त बैठक के बाद दहेज निषेध अधिनियम 1 जुलाई 1961 को लागू हुआ था।",
+        "दहेज निषेध अधिनियम की धारा 3 न्यूनतम 5 साल की कैद और 15,000 रुपये से कम न होने वाले जुर्माने या दहेज के मूल्य के बराबर राशि, जो भी अधिक हो, का प्रावधान करती है।"
+      ],
+      "is_pib": false,
+      "no_word_cap": true
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Border Security & Defense",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "BSF Engagement and Border Security Operations in Punjab",
+      "title_hi": "पंजाब में सीमा सुरक्षा बल (BSF) की कार्रवाई और सीमा सुरक्षा संचालन",
+      "details": "• Event Date & Context: 20 Dec 2026 — • Incident Overview: On 17 December 2026, the Border Security Force (BSF) neutralized an armed intruder along the India-Pakistan International Border in the Ferozepur district of Punjab.\n• Operational Details: The BSF personnel identified an individual attempting to cross the border illegally. Upon confrontation, the intruder was found to be armed and in possession of narcotics.\n• Official Stance: The BSF has formally rejected claims made by Pakistani authorities regarding the killing of a civilian, maintaining that the individual was an armed intruder engaged in illicit activities.\n• Strategic Significance: The Ferozepur sector is a highly sensitive zone due to the frequent attempts at cross-border smuggling of weapons and drugs. The BSF maintains a 24/7 vigil to prevent such incursions.\n• Legal/Protocol Context: The engagement follows standard operating procedures (SOPs) for border guarding forces when dealing with armed threats at the International Border.\n• Official Website: https://www.bsf.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — • घटना का अवलोकन: 17 दिसंबर 2026 को, सीमा सुरक्षा बल (BSF) ने पंजाब के फिरोजपुर जिले में भारत-पाकिस्तान अंतरराष्ट्रीय सीमा पर एक सशस्त्र घुसपैठिए को मार गिराया।\n• परिचालन विवरण: BSF के जवानों ने एक व्यक्ति की पहचान की जो अवैध रूप से सीमा पार करने का प्रयास कर रहा था। मुठभेड़ के दौरान, घुसपैठिया हथियारों से लैस पाया गया और उसके पास नशीले पदार्थ भी थे।\n• आधिकारिक रुख: BSF ने एक नागरिक की हत्या के संबंध में पाकिस्तानी अधिकारियों द्वारा किए गए दावों को औपचारिक रूप से खारिज कर दिया है, और यह स्पष्ट किया है कि वह व्यक्ति अवैध गतिविधियों में लिप्त एक सशस्त्र घुसपैठिया था।\n• रणनीतिक महत्व: फिरोजपुर सेक्टर हथियारों और नशीले पदार्थों की सीमा पार तस्करी के लगातार प्रयासों के कारण एक अत्यधिक संवेदनशील क्षेत्र है। BSF ऐसी घुसपैठ को रोकने के लिए 24/7 निगरानी रखती है।\n• कानूनी/प्रोटोकॉल संदर्भ: यह कार्रवाई अंतरराष्ट्रीय सीमा पर सशस्त्र खतरों से निपटने के लिए सीमा सुरक्षा बलों के मानक संचालन प्रक्रियाओं (SOPs) के अनुरूप है।\n• आधिकारिक वेबसाइट: https://www.bsf.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "पंजाब में सीमा सुरक्षा बल (BSF) की कार्रवाई और सीमा सुरक्षा संचालन",
+      "official_source_url": "https://www.bsf.gov.in/",
+      "official_source_domain": "bsf.gov.in",
+      "official_source_urls": [
+        "https://www.bsf.gov.in/",
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "bsf.gov.in",
+        "education.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "bsf.gov.in",
+          "label": "www.bsf.gov.in",
+          "url": "https://www.bsf.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.bsf.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.bsf.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true
+    },
+    {
+      "date": "20 Dec 2026",
+      "region": "India",
+      "category": "Governance & Electoral Data",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "West Bengal Draft Voter List Compilation",
+      "title_hi": "पश्चिम बंगाल मतदाता सूची का मसौदा संकलन",
+      "details": "• Event Date & Context: 20 Dec 2026 — • Overview: The Election Commission of India (ECI) has released the draft voter list for West Bengal, indicating a total electorate of 6.85 crore.\n• District-wise Breakdown: \n  - South 24 Parganas: Highest number of electors in the state.\n  - Hooghly: 44.12 lakh electors.\n  - Nadia: 39.74 lakh electors.\n  - Purba Bardhaman: 37.90 lakh electors.\n• Process: The draft list is published to invite claims and objections from the public, ensuring the integrity of the electoral roll before the final publication.\n• Significance: Accurate voter rolls are the foundation of the democratic process, ensuring that every eligible citizen is registered and can exercise their franchise in upcoming elections.\n• Official Website: https://www.eci.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — • अवलोकन: भारत निर्वाचन आयोग (ECI) ने पश्चिम बंगाल के लिए मतदाता सूची का मसौदा जारी किया है, जिसमें कुल मतदाताओं की संख्या 6.85 करोड़ बताई गई है।\n• जिलावार विवरण:\n  - दक्षिण 24 परगना: राज्य में मतदाताओं की सबसे अधिक संख्या।\n  - हुगली: 44.12 लाख मतदाता।\n  - नदिया: 39.74 लाख मतदाता।\n  - पूर्व बर्धमान: 37.90 लाख मतदाता।\n• प्रक्रिया: मसौदा सूची को जनता से दावे और आपत्तियां आमंत्रित करने के लिए प्रकाशित किया जाता है, ताकि अंतिम प्रकाशन से पहले मतदाता सूची की अखंडता सुनिश्चित की जा सके।\n• महत्व: सटीक मतदाता सूची लोकतांत्रिक प्रक्रिया की नींव है, जो यह सुनिश्चित करती है कि प्रत्येक पात्र नागरिक पंजीकृत हो और आगामी चुनावों में अपने मताधिकार का प्रयोग कर सके।\n• आधिकारिक वेबसाइट: https://www.eci.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "lang_hi": "पश्चिम बंगाल मतदाता सूची का मसौदा संकलन",
+      "official_source_url": "https://www.eci.gov.in/",
+      "official_source_domain": "eci.gov.in",
+      "official_source_urls": [
+        "https://www.eci.gov.in/",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.india.gov.in/"
+      ],
+      "official_source_domains": [
+        "eci.gov.in",
+        "pib.gov.in",
+        "india.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "eci.gov.in",
+          "label": "www.eci.gov.in",
+          "url": "https://www.eci.gov.in/"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.eci.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.eci.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true
+    },
     {
       "date": "20 Dec 2026",
       "region": "India",
@@ -5550,7 +5842,8 @@
       ],
       "source_verification_count": 1,
       "cross_verified": false,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "19 Dec 2026",
@@ -5596,12 +5889,11 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "19 Dec 2026",
@@ -5647,12 +5939,11 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, https://www.indiabudget.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "19 Dec 2026",
@@ -5703,7 +5994,8 @@
       ],
       "source_verification_count": 1,
       "cross_verified": false,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "19 Dec 2026",
@@ -5752,7 +6044,8 @@
       "verified_sources": [],
       "source_verification_count": 0,
       "cross_verified": false,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "19 Dec 2026",
@@ -5798,12 +6091,11 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "19 Dec 2026",
@@ -5849,12 +6141,11 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://sansad.in/ls, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://sansad.in/ls, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "19 Dec 2026",
@@ -5905,7 +6196,8 @@
       ],
       "source_verification_count": 1,
       "cross_verified": false,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "19 Dec 2026",
@@ -5954,7 +6246,8 @@
       "verified_sources": [],
       "source_verification_count": 0,
       "cross_verified": false,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "19 Dec 2026",
@@ -6000,12 +6293,11 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "19 Dec 2026",
@@ -6056,7 +6348,8 @@
       ],
       "source_verification_count": 1,
       "cross_verified": false,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "18 Dec 2026",
@@ -6114,7 +6407,8 @@
         "खतरनाक भूमिगत परिस्थितियों में बचाव कार्यों में सहायता के लिए राष्ट्रीय आपदा मोचन बल (NDRF) और स्थानीय प्रशासन की विशेष इकाइयों को तैनात किया गया था।"
       ],
       "merged_updated": true,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "18 Dec 2026",
@@ -6165,7 +6459,8 @@
       ],
       "source_verification_count": 1,
       "cross_verified": false,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "18 Dec 2026",
@@ -6216,7 +6511,8 @@
       ],
       "source_verification_count": 1,
       "cross_verified": false,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "18 Dec 2026",
@@ -6265,7 +6561,8 @@
       "verified_sources": [],
       "source_verification_count": 0,
       "cross_verified": false,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "18 Dec 2026",
@@ -6314,7 +6611,8 @@
       "verified_sources": [],
       "source_verification_count": 0,
       "cross_verified": false,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "18 Dec 2026",
@@ -6360,12 +6658,11 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://chennaicorporation.gov.in/, https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://chennaicorporation.gov.in/, https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "18 Dec 2026",
@@ -6416,7 +6713,8 @@
       ],
       "source_verification_count": 1,
       "cross_verified": false,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "18 Dec 2026",
@@ -6465,7 +6763,8 @@
       "verified_sources": [],
       "source_verification_count": 0,
       "cross_verified": false,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "18 Dec 2026",
@@ -6514,7 +6813,8 @@
       "verified_sources": [],
       "source_verification_count": 0,
       "cross_verified": false,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "18 Dec 2026",
@@ -6563,7 +6863,8 @@
       "verified_sources": [],
       "source_verification_count": 0,
       "cross_verified": false,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "18 Dec 2026",
@@ -6614,7 +6915,8 @@
       ],
       "source_verification_count": 1,
       "cross_verified": false,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "18 Dec 2026",
@@ -6660,12 +6962,11 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "09 Dec 2026",
@@ -6711,12 +7012,11 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "25 Nov 2026",
@@ -6765,7 +7065,8 @@
       "verified_sources": [],
       "source_verification_count": 0,
       "cross_verified": false,
-      "is_pib": false
+      "is_pib": false,
+      "no_word_cap": true
     }
   ],
   "pib_items": [
@@ -6816,7 +7117,8 @@
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
       "verified_sources": [],
       "source_verification_count": 0,
-      "cross_verified": false
+      "cross_verified": false,
+      "no_word_cap": true
     },
     {
       "date": "19 Dec 2026",
@@ -6872,10 +7174,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6932,10 +7232,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6992,11 +7290,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false,
+      "no_word_cap": true
     },
     {
       "date": "19 Dec 2026",
@@ -7165,7 +7462,8 @@
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "verified_sources": [],
       "source_verification_count": 0,
-      "cross_verified": false
+      "cross_verified": false,
+      "no_word_cap": true
     },
     {
       "date": "18 Dec 2026",
@@ -7491,11 +7789,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false,
+      "no_word_cap": true
     },
     {
       "date": "18 Dec 2026",
@@ -7553,7 +7850,8 @@
         "The Hindu"
       ],
       "source_verification_count": 1,
-      "cross_verified": false
+      "cross_verified": false,
+      "no_word_cap": true
     },
     {
       "date": "18 Dec 2026",
@@ -7671,7 +7969,8 @@
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.indiabudget.gov.in/",
       "verified_sources": [],
       "source_verification_count": 0,
-      "cross_verified": false
+      "cross_verified": false,
+      "no_word_cap": true
     },
     {
       "date": "15 Dec 2026",
