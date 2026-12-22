@@ -6,9 +6,14 @@ on:
   workflow_dispatch:
     inputs:
       max_posts_per_run:
-        description: "0 = publish all new items, or set a cap (e.g. 25)"
+        description: "0 = publish all new items, or set a cap (e.g. 10)"
         required: false
-        default: "0"
+        default: "10"
+        type: string
+      post_delay_seconds:
+        description: "Seconds to sleep between posts (e.g. 20)"
+        required: false
+        default: "20"
         type: string
 
 concurrency:
@@ -39,7 +44,8 @@ jobs:
         env:
           FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
           FACEBOOK_ACCESS_TOKEN: ${{ secrets.FACEBOOK_ACCESS_TOKEN }}
-          MAX_POSTS_PER_RUN: ${{ inputs.max_posts_per_run || '0' }}
+          MAX_POSTS_PER_RUN: ${{ inputs.max_posts_per_run || '10' }}
+          POST_DELAY_SECONDS: ${{ inputs.post_delay_seconds || '20' }}
           MAX_AGE_DAYS: "7"
           SIMILARITY_THRESHOLD: "0.72"
         run: python .github/scripts/post_to_facebook.py
