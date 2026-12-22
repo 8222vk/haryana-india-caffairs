@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-22T00:00:54.691535+05:30",
-  "last_updated_ist": "22 Dec 2026, 12:00 AM IST",
+  "last_successful_run_ist": "2026-12-22T06:01:09.129556+05:30",
+  "last_updated_ist": "22 Dec 2026, 06:01 AM IST",
   "incremental_lookback_hours": 6,
   "window": "15 Dec 2026 to 22 Dec 2026",
   "short_notes_window": "15 Dec 2026 to 22 Dec 2026",
@@ -11,21 +11,11 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (15 Dec 2026 to 22 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 137,
-  "total_count": 94,
-  "long_form_count": 37,
+  "short_notes_count": 143,
+  "total_count": 99,
+  "long_form_count": 40,
   "pib_count": 36,
   "short_notes_official_links": [
-    {
-      "domain": "greentribunal.gov.in",
-      "label": "www.greentribunal.gov.in",
-      "url": "https://www.greentribunal.gov.in/"
-    },
-    {
-      "domain": "sci.gov.in",
-      "label": "www.sci.gov.in",
-      "url": "https://www.sci.gov.in/"
-    },
     {
       "domain": "csharyana.gov.in",
       "label": "www.csharyana.gov.in",
@@ -37,14 +27,39 @@
       "url": "https://haryanaassembly.gov.in/"
     },
     {
-      "domain": "education.gov.in",
-      "label": "www.education.gov.in",
-      "url": "https://www.education.gov.in/"
-    },
-    {
       "domain": "pib.gov.in",
       "label": "www.pib.gov.in",
       "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+    },
+    {
+      "domain": "india.gov.in",
+      "label": "www.india.gov.in",
+      "url": "https://www.india.gov.in/"
+    },
+    {
+      "domain": "haryana.gov.in",
+      "label": "www.haryana.gov.in",
+      "url": "https://www.haryana.gov.in"
+    },
+    {
+      "domain": "moef.gov.in",
+      "label": "www.moef.gov.in",
+      "url": "https://moef.gov.in/"
+    },
+    {
+      "domain": "greentribunal.gov.in",
+      "label": "www.greentribunal.gov.in",
+      "url": "https://www.greentribunal.gov.in/"
+    },
+    {
+      "domain": "sci.gov.in",
+      "label": "www.sci.gov.in",
+      "url": "https://www.sci.gov.in/"
+    },
+    {
+      "domain": "education.gov.in",
+      "label": "www.education.gov.in",
+      "url": "https://www.education.gov.in/"
     },
     {
       "domain": "yas.gov.in",
@@ -57,19 +72,14 @@
       "url": "https://www.kheloindia.gov.in/"
     },
     {
-      "domain": "haryana.gov.in",
-      "label": "www.haryana.gov.in",
-      "url": "https://www.haryana.gov.in"
-    },
-    {
       "domain": "indiabudget.gov.in",
       "label": "www.indiabudget.gov.in",
       "url": "https://www.indiabudget.gov.in/"
     },
     {
-      "domain": "rbi.org.in",
-      "label": "www.rbi.org.in",
-      "url": "https://www.rbi.org.in/"
+      "domain": "indiacode.gov.in",
+      "label": "www.indiacode.gov.in",
+      "url": "https://indiacode.gov.in"
     },
     {
       "domain": "agriwelfare.gov.in",
@@ -80,16 +90,6 @@
       "domain": "icar.org.in",
       "label": "www.icar.org.in",
       "url": "https://icar.org.in/"
-    },
-    {
-      "domain": "indiacode.gov.in",
-      "label": "www.indiacode.gov.in",
-      "url": "https://indiacode.gov.in"
-    },
-    {
-      "domain": "india.gov.in",
-      "label": "www.india.gov.in",
-      "url": "https://www.india.gov.in/"
     },
     {
       "domain": "isro.gov.in",
@@ -122,11 +122,6 @@
       "url": "https://www.niti.gov.in/"
     },
     {
-      "domain": "moef.gov.in",
-      "label": "www.moef.gov.in",
-      "url": "https://moef.gov.in/"
-    },
-    {
       "domain": "meity.gov.in",
       "label": "www.meity.gov.in",
       "url": "https://www.meity.gov.in/"
@@ -143,28 +138,27 @@
     }
   ],
   "short_notes_official_urls": [
-    "https://www.greentribunal.gov.in/",
-    "https://www.sci.gov.in/",
     "https://csharyana.gov.in/",
     "https://haryanaassembly.gov.in/",
-    "https://www.education.gov.in/",
     "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+    "https://www.india.gov.in/",
+    "https://www.haryana.gov.in",
+    "https://moef.gov.in/",
+    "https://www.greentribunal.gov.in/",
+    "https://www.sci.gov.in/",
+    "https://www.education.gov.in/",
     "http://yas.gov.in/",
     "https://www.kheloindia.gov.in/",
-    "https://www.haryana.gov.in",
     "https://www.indiabudget.gov.in/",
-    "https://www.rbi.org.in/",
+    "https://indiacode.gov.in",
     "https://agriwelfare.gov.in/",
     "https://icar.org.in/",
-    "https://indiacode.gov.in",
-    "https://www.india.gov.in/",
     "https://www.isro.gov.in/",
     "https://www.mohfw.gov.in/",
     "https://www.icmr.gov.in/",
     "https://www.commerce.gov.in/",
     "https://www.mod.gov.in/",
     "https://www.niti.gov.in/",
-    "https://moef.gov.in/",
     "https://www.meity.gov.in/",
     "https://www.dst.gov.in/",
     "https://www.mospi.gov.in/"
@@ -172,6 +166,188 @@
   "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body, ministry, or official authority. It is made only for educational purposes. Always verify government schemes, policies, dates, and information through official government websites. We provide some links so you can verify information, and you can also verify information from other official government websites on your own.",
   "short_notes_disclaimer_hi": "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था, मंत्रालय या आधिकारिक प्राधिकरण का प्रतिनिधित्व नहीं करता है। यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, नीतियों, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट के माध्यम से पुष्टि करें। सुविधा के लिए हम कुछ लिंक देते हैं, और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं जानकारी सत्यापित कर सकते हैं।",
   "short_notes": [
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Legislative Enactments",
+      "question": "Which state Legislative Assembly unanimously passed the State Symbols Bill to grant statutory recognition to its official State flag and emblem?",
+      "question_hi": "किस राज्य की विधानसभा ने अपने आधिकारिक राज्य ध्वज और प्रतीक को सांविधिक मान्यता देने के लिए सर्वसम्मति से 'राज्य प्रतीक विधेयक' पारित किया है?",
+      "answer": "Karnataka Legislative Assembly",
+      "answer_hi": "कर्नाटक विधानसभा",
+      "text": "Which state Legislative Assembly unanimously passed the State Symbols Bill to grant statutory recognition to its official State flag and emblem?",
+      "text_hi": "किस राज्य की विधानसभा ने अपने आधिकारिक राज्य ध्वज और प्रतीक को सांविधिक मान्यता देने के लिए सर्वसम्मति से 'राज्य प्रतीक विधेयक' पारित किया है?",
+      "additional_facts": [
+        "The newly enacted legislation introduces strict penal provisions for the misuse of the State flag.",
+        "The official symbols represent the cultural identity and autonomy of the state."
+      ],
+      "additional_facts_hi": [
+        "नया अधिनियम राज्य ध्वज के दुरुपयोग के लिए कड़े दंडात्मक प्रावधान प्रस्तुत करता है।",
+        "आधिकारिक प्रतीक राज्य की सांस्कृतिक पहचान और स्वायत्तता का प्रतिनिधित्व करते हैं।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Economy & Policy",
+      "question": "What is the total financial outlay approved by the Union Cabinet for the comprehensive SARTHAK-PDS scheme aimed at modernizing the public distribution system?",
+      "question_hi": "सार्वजनिक वितरण प्रणाली के आधुनिकीकरण के उद्देश्य से शुरू की गई व्यापक 'सार्थक-पीडीएस' योजना के लिए केंद्रीय मंत्रिमंडल द्वारा स्वीकृत कुल वित्तीय परिव्यय कितना है?",
+      "answer": "Rs 25,530 crore",
+      "answer_hi": "25,530 करोड़ रुपये",
+      "text": "What is the total financial outlay approved by the Union Cabinet for the comprehensive SARTHAK-PDS scheme aimed at modernizing the public distribution system?",
+      "text_hi": "सार्वजनिक वितरण प्रणाली के आधुनिकीकरण के उद्देश्य से शुरू की गई व्यापक 'सार्थक-पीडीएस' योजना के लिए केंद्रीय मंत्रिमंडल द्वारा स्वीकृत कुल वित्तीय परिव्यय कितना है?",
+      "additional_facts": [
+        "The scheme targets infrastructural and technological modernization of PDS operations nationwide.",
+        "Public Distribution System operates under the aegis of the Ministry of Consumer Affairs, Food and Public Distribution."
+      ],
+      "additional_facts_hi": [
+        "यह योजना देश भर में PDS के बुनियादी ढांचे और तकनीकी आधुनिकीकरण को लक्षित करती है।",
+        "सार्वजनिक वितरण प्रणाली उपभोक्ता मामले, खाद्य और सार्वजनिक वितरण मंत्रालय के अंतर्गत आती है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "Haryana",
+      "category": "Governance & Administration",
+      "question": "Which state's Chief Minister is scheduled to honour the winners of Ideathon-2026 and Skill India competitions in a special felicitation ceremony?",
+      "question_hi": "किस राज्य के मुख्यमंत्री एक विशेष सम्मान समारोह में आइडियाथॉन-2026 और स्किल इंडिया प्रतियोगिताओं के विजेताओं को सम्मानित करेंगे?",
+      "answer": "Haryana Chief Minister",
+      "answer_hi": "हरियाणा के मुख्यमंत्री",
+      "text": "Which state's Chief Minister is scheduled to honour the winners of Ideathon-2026 and Skill India competitions in a special felicitation ceremony?",
+      "text_hi": "किस राज्य के मुख्यमंत्री एक विशेष सम्मान समारोह में आइडियाथॉन-2026 और स्किल इंडिया प्रतियोगिताओं के विजेताओं को सम्मानित करेंगे?",
+      "additional_facts": [
+        "The ceremony recognizes youth innovation and technical excellence across various districts.",
+        "Skill India mission focuses on vocational training and skill development for youth."
+      ],
+      "additional_facts_hi": [
+        "यह समारोह विभिन्न जिलों के युवाओं के नवाचार और तकनीकी उत्कृष्टता को मान्यता देता है।",
+        "स्किल इंडिया मिशन युवाओं के लिए व्यावसायिक प्रशिक्षण और कौशल विकास पर केंद्रित है।"
+      ],
+      "verified_sources": [],
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "Haryana",
+      "category": "Tourism & Infrastructure",
+      "question": "Boating and modern cafeterias are being introduced to enhance the tourist appeal of which riverfront in Kurukshetra?",
+      "question_hi": "कुरुक्षेत्र में किस रिवरफ्रंट के पर्यटन आकर्षण को बढ़ाने के लिए बोटिंग और आधुनिक कैफेटेरिया शुरू किए जा रहे हैं?",
+      "answer": "Saraswati Riverfront",
+      "answer_hi": "सरस्वती रिवरफ्रंट",
+      "text": "Boating and modern cafeterias are being introduced to enhance the tourist appeal of which riverfront in Kurukshetra?",
+      "text_hi": "कुरुक्षेत्र में किस रिवरफ्रंट के पर्यटन आकर्षण को बढ़ाने के लिए बोटिंग और आधुनिक कैफेटेरिया शुरू किए जा रहे हैं?",
+      "additional_facts": [
+        "Kurukshetra is historically and mythologically associated with the Vedic Saraswati River.",
+        "The developmental initiative aims to boost religious and eco-tourism in the district."
+      ],
+      "additional_facts_hi": [
+        "कुरुक्षेत्र ऐतिहासिक और पौराणिक रूप से वैदिक सरस्वती नदी से जुड़ा हुआ है।",
+        "इस विकासात्मक पहल का उद्देश्य जिले में धार्मिक और इको-टूरिज्म को बढ़ावा देना है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "Haryana",
+      "category": "Environment & Weather",
+      "question": "According to the India Meteorological Department (IMD) warning issued in December 2026, which weather conditions are likely to affect Haryana starting from December 26?",
+      "question_hi": "दिसंबर 2026 में जारी भारत मौसम विज्ञान विभाग (IMD) की चेतावनी के अनुसार, 26 दिसंबर से हरियाणा को कौन सी मौसमी गतिविधियां प्रभावित कर सकती हैं?",
+      "answer": "Hail and lightning, alongside dense fog alerts in districts like Gurgaon",
+      "answer_hi": "गुरुग्राम जैसे जिलों में घने कोहरे के अलर्ट के साथ ओलावृष्टि और बिजली चमकना",
+      "text": "According to the India Meteorological Department (IMD) warning issued in December 2026, which weather conditions are likely to affect Haryana starting from December 26?",
+      "text_hi": "दिसंबर 2026 में जारी भारत मौसम विज्ञान विभाग (IMD) की चेतावनी के अनुसार, 26 दिसंबर से हरियाणा को कौन सी मौसमी गतिविधियां प्रभावित कर सकती हैं?",
+      "additional_facts": [
+        "IMD issues advance weather warnings to help mitigate agricultural and transit disruptions.",
+        "Winter spells in northern India often witness western disturbances impacting local temperatures."
+      ],
+      "additional_facts_hi": [
+        "IMD कृषि और परिवहन संबंधी व्यवधानों को कम करने के लिए अग्रिम मौसम चेतावनी जारी करता है।",
+        "उत्तर भारत में सर्दियों के दौरान अक्सर पश्चिमी विक्षोभ स्थानीय तापमान को प्रभावित करते हैं।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Internal Security & Judiciary",
+      "question": "Which Indian ministry issued strict regulatory guidelines barring foreign nationals and Overseas Citizens of India (OCI) from taking part in anti-government protests?",
+      "question_hi": "किस भारतीय मंत्रालय ने विदेशी नागरिकों और OCI कार्डधारकों के सरकार विरोधी प्रदर्शनों में भाग लेने पर रोक लगाने वाले सख्त नियम जारी किए हैं?",
+      "answer": "Ministry of Home Affairs (MHA)",
+      "answer_hi": "गृह मंत्रालय (MHA)",
+      "text": "Which Indian ministry issued strict regulatory guidelines barring foreign nationals and Overseas Citizens of India (OCI) from taking part in anti-government protests?",
+      "text_hi": "किस भारतीय मंत्रालय ने विदेशी नागरिकों और OCI कार्डधारकों के सरकार विरोधी प्रदर्शनों में भाग लेने पर रोक लगाने वाले सख्त नियम जारी किए हैं?",
+      "additional_facts": [
+        "The guidelines also contain stringent clauses against employing or accommodating illegal migrants.",
+        "OCI cardholders enjoy multiple entry, lifelong visas to visit India under specific statutory conditions."
+      ],
+      "additional_facts_hi": [
+        "इन दिशानिर्देशों में अवैध प्रवासियों को रोजगार देने या आश्रय देने के खिलाफ कड़े प्रावधान भी शामिल हैं।",
+        "OCI कार्डधारक विशिष्ट वैधानिक शर्तों के तहत भारत आने के लिए बहु-प्रवेश, आजीवन वीजा का आनंद लेते हैं।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Appointments & Personnel",
+      "question": "The Cabinet of which state recently cleared the Chief Secretary grade promotion for five IAS officers, including notable bureaucrat Raju Narayana Swamy?",
+      "question_hi": "किस राज्य के मंत्रिमंडल ने हाल ही में प्रख्यात नौकरशाह राजू नारायण स्वामी सहित पांच आईएएस अधिकारियों के लिए मुख्य सचिव ग्रेड पदोन्नति को मंजूरी दी है?",
+      "answer": "Kerala Cabinet",
+      "answer_hi": "केरल मंत्रिमंडल",
+      "text": "The Cabinet of which state recently cleared the Chief Secretary grade promotion for five IAS officers, including notable bureaucrat Raju Narayana Swamy?",
+      "text_hi": "किस राज्य के मंत्रिमंडल ने हाल ही में प्रख्यात नौकरशाह राजू नारायण स्वामी सहित पांच आईएएस अधिकारियों के लिए मुख्य सचिव ग्रेड पदोन्नति को मंजूरी दी है?",
+      "additional_facts": [
+        "IAS officers are recruited under Article 312 of the Indian Constitution as part of All India Services.",
+        "Chief Secretary is the seniormost bureaucrat heading the state civil administration."
+      ],
+      "additional_facts_hi": [
+        "IAS अधिकारियों की भर्ती भारतीय संविधान के अनुच्छेद 312 के तहत अखिल भारतीय सेवाओं के हिस्से के रूप में की जाती है।",
+        "मुख्य सचिव राज्य के प्रशासनिक तंत्र का नेतृत्व करने वाला सबसे वरिष्ठ नौकरशाह होता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Technology & Judiciary",
+      "question": "Which High Court in India launched new citizen-centric e-services through a locally developed mobile application named 'Arattai'?",
+      "question_hi": "भारत के किस उच्च न्यायालय ने 'अट्टाई' (Arattai) नामक स्वदेशी रूप से विकसित मोबाइल एप्लिकेशन के माध्यम से नागरिक-केंद्रित ई-सेवाएं शुरू की हैं?",
+      "answer": "Madras High Court",
+      "answer_hi": "मद्रास उच्च न्यायालय",
+      "text": "Which High Court in India launched new citizen-centric e-services through a locally developed mobile application named 'Arattai'?",
+      "text_hi": "भारत के किस उच्च न्यायालय ने 'अट्टाई' (Arattai) नामक स्वदेशी रूप से विकसित मोबाइल एप्लिकेशन के माध्यम से नागरिक-केंद्रित ई-सेवाएं शुरू की हैं?",
+      "additional_facts": [
+        "The e-services were launched to enhance digital accessibility and transparency in judicial delivery.",
+        "The initiative aligns with the Digital India mission to promote homegrown technological solutions."
+      ],
+      "additional_facts_hi": [
+        "न्यायिक वितरण में डिजिटल पहुंच और पारदर्शिता बढ़ाने के लिए ई-सेवाएं शुरू की गईं।",
+        "यह पहल स्वदेशी तकनीकी समाधानों को बढ़ावा देने के लिए डिजिटल इंडिया मिशन के अनुरूप है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
     {
       "date": "22 Dec 2026",
       "region": "India",
@@ -189,29 +365,6 @@
       "additional_facts_hi": [
         "पद की शपथ भारत के मुख्य न्यायाधीश सूर्यकांत द्वारा उच्चतम न्यायालय में एक औपचारिक शपथ ग्रहण समारोह में दिलाई जानी थी।",
         "सभी स्वीकृत रिक्तियों को भरने के लिए न्यायाधीशों की पदोन्नति से इष्टतम न्यायनिर्णयन क्षमता सुनिश्चित होती है और भारत के सर्वोच्च न्यायालय में मुकदमों के लंबित रहने की संख्या कम होती है।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
-    },
-    {
-      "date": "22 Dec 2026",
-      "region": "India",
-      "category": "Legislative Enactments",
-      "question": "Which state legislative assembly unanimously passed the State Symbols Bill on December 21, 2026, granting statutory recognition to its official State flag and emblem?",
-      "question_hi": "किस राज्य की विधानसभा ने 21 दिसंबर 2026 को सर्वसम्मति से 'राज्य प्रतीक विधेयक' पारित कर अपने आधिकारिक राज्य ध्वज और प्रतीक को वैधानिक मान्यता दी?",
-      "answer": "Karnataka",
-      "answer_hi": "कर्नाटक",
-      "text": "Which state legislative assembly unanimously passed the State Symbols Bill on December 21, 2026, granting statutory recognition to its official State flag and emblem?",
-      "text_hi": "किस राज्य की विधानसभा ने 21 दिसंबर 2026 को सर्वसम्मति से 'राज्य प्रतीक विधेयक' पारित कर अपने आधिकारिक राज्य ध्वज और प्रतीक को वैधानिक मान्यता दी?",
-      "additional_facts": [
-        "The newly enacted legislation penalizes the desecration or unauthorized misuse of the State flag with imprisonment and fines.",
-        "The legislation will officially come into force following a notification by the State government in the Official Gazette."
-      ],
-      "additional_facts_hi": [
-        "नया अधिनियमित कानून राज्य ध्वज के अनादर या अनधिकृत दुरुपयोग पर कारावास और जुर्माने का प्रावधान करता है।",
-        "यह कानून आधिकारिक राजपत्र में राज्य सरकार की अधिसूचना के बाद आधिकारिक रूप से लागू होगा।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -315,12 +468,12 @@
       "date": "22 Dec 2026",
       "region": "India",
       "category": "Economy & Banking",
-      "question": "Due to a 16.8% correction in bullion market prices since April, what specific directive did the Reserve Bank of India (RBI) issue to commercial banks and non-banking financial companies (NBFCs) regarding gold loans under its regulatory oversight?",
-      "question_hi": "अप्रैल से सर्राफा बाजार की कीमतों में 16.8% की गिरावट के कारण, भारतीय रिजर्व बैंक (RBI) ने अपने विनियामक दायरे के तहत वाणिज्यिक बैंकों और गैर-बैंकिंग वित्तीय कंपनियों (NBFCs) को स्वर्ण ऋण के संबंध में क्या विशिष्ट निर्देश जारी किया?",
-      "answer": "To prioritize systematic loan collections and avoid hasty jewellery auctions to protect retail borrowers from distressed liquidations amidst fluctuating gold valuations.",
+      "question": "Due to a 16.8% correction in bullion market prices since April, what specific directive did the Reserve Bank of India (RBI) under the Banking Regulation Act, 1949 issue to commercial banks and non-banking financial companies (NBFCs) regarding gold loans under its regulatory oversight?",
+      "question_hi": "अप्रैल से सर्राफा बाजार की कीमतों में 16.8% की गिरावट के कारण, बैंकिंग विनियमन अधिनियम, 1949 के तहत भारतीय रिजर्व बैंक (RBI) ने अपने विनियामक दायरे के तहत वाणिज्यिक बैंकों और गैर-बैंकिंग वित्तीय कंपनियों (NBFCs) को स्वर्ण ऋण के संबंध में क्या विशिष्ट निर्देश जारी किया?",
+      "answer": "To prioritize systematic loan collections and avoid hasty jewellery auctions to protect retail borrowers from distressed liquidations amidst fluctuating gold valuations under regulatory frameworks.",
       "answer_hi": "सोने के उतार-चढ़ाव वाले मूल्यांकन के बीच खुदरा उधारकर्ताओं को संकटग्रस्त परिसमापन से बचाने के लिए व्यवस्थित ऋण वसूली को प्राथमिकता देने और आभूषणों की जल्दबाजी में नीलामी से बचने का निर्देश।",
-      "text": "Due to a 16.8% correction in bullion market prices since April, what specific directive did the Reserve Bank of India (RBI) issue to commercial banks and non-banking financial companies (NBFCs) regarding gold loans under its regulatory oversight?",
-      "text_hi": "अप्रैल से सर्राफा बाजार की कीमतों में 16.8% की गिरावट के कारण, भारतीय रिजर्व बैंक (RBI) ने अपने विनियामक दायरे के तहत वाणिज्यिक बैंकों और गैर-बैंकिंग वित्तीय कंपनियों (NBFCs) को स्वर्ण ऋण के संबंध में क्या विशिष्ट निर्देश जारी किया?",
+      "text": "Due to a 16.8% correction in bullion market prices since April, what specific directive did the Reserve Bank of India (RBI) under the Banking Regulation Act, 1949 issue to commercial banks and non-banking financial companies (NBFCs) regarding gold loans under its regulatory oversight?",
+      "text_hi": "अप्रैल से सर्राफा बाजार की कीमतों में 16.8% की गिरावट के कारण, बैंकिंग विनियमन अधिनियम, 1949 के तहत भारतीय रिजर्व बैंक (RBI) ने अपने विनियामक दायरे के तहत वाणिज्यिक बैंकों और गैर-बैंकिंग वित्तीय कंपनियों (NBFCs) को स्वर्ण ऋण के संबंध में क्या विशिष्ट निर्देश जारी किया?",
       "additional_facts": [
         "The RBI intervention aims to protect retail borrowers from distressed liquidations amidst fluctuating gold valuations governed by the Banking Regulation Act, 1949.",
         "Gold loan portfolios of NBFCs and commercial banks regulated by RBI have witnessed considerable stress amidst recent consumption slowdowns and price corrections."
@@ -501,12 +654,12 @@
       "date": "21 Dec 2026",
       "region": "India",
       "category": "Urban Infrastructure",
-      "question": "What is the estimated total cost projected for hosting the 2030 Commonwealth Games in Ahmedabad, Gujarat, for which the Union Ministry of Youth Affairs and Sports sanctioned Rs 130 crore as the first host fee?",
-      "question_hi": "अहमदाबाद, गुजरात में 2030 राष्ट्रमंडल खेलों की मेजबानी के लिए अनुमानित कुल लागत कितनी है, जिसके लिए केंद्रीय युवा मामले और खेल मंत्रालय ने पहले मेजबान शुल्क के रूप में 130 करोड़ रुपये मंजूर किए हैं?",
+      "question": "What is the estimated total cost projected for hosting the 2030 Commonwealth Games in Ahmedabad, Gujarat, for which the Union Ministry of Youth Affairs and Sports sanctioned Rs 130 crore as the first host fee to the Indian Olympic Association (IOA)?",
+      "question_hi": "अहमदाबाद, गुजरात में 2030 राष्ट्रमंडल खेलों की मेजबानी के लिए अनुमानित कुल लागत कितनी है, जिसके लिए केंद्रीय युवा मामले और खेल मंत्रालय ने भारतीय ओलंपिक संघ (IOA) को पहले मेजबान शुल्क के रूप में 130 करोड़ रुपये मंजूर किए हैं?",
       "answer": "Rs 4,000 crore",
       "answer_hi": "4,000 करोड़ रुपये",
-      "text": "What is the estimated total cost projected for hosting the 2030 Commonwealth Games in Ahmedabad, Gujarat, for which the Union Ministry of Youth Affairs and Sports sanctioned Rs 130 crore as the first host fee?",
-      "text_hi": "अहमदाबाद, गुजरात में 2030 राष्ट्रमंडल खेलों की मेजबानी के लिए अनुमानित कुल लागत कितनी है, जिसके लिए केंद्रीय युवा मामले और खेल मंत्रालय ने पहले मेजबान शुल्क के रूप में 130 करोड़ रुपये मंजूर किए हैं?",
+      "text": "What is the estimated total cost projected for hosting the 2030 Commonwealth Games in Ahmedabad, Gujarat, for which the Union Ministry of Youth Affairs and Sports sanctioned Rs 130 crore as the first host fee to the Indian Olympic Association (IOA)?",
+      "text_hi": "अहमदाबाद, गुजरात में 2030 राष्ट्रमंडल खेलों की मेजबानी के लिए अनुमानित कुल लागत कितनी है, जिसके लिए केंद्रीय युवा मामले और खेल मंत्रालय ने भारतीय ओलंपिक संघ (IOA) को पहले मेजबान शुल्क के रूप में 130 करोड़ रुपये मंजूर किए हैं?",
       "additional_facts": [
         "The Union Ministry of Youth Affairs and Sports sanctioned Rs 130 crore as the initial host fee to the Indian Olympic Association (IOA) for the 2030 Commonwealth Games bid.",
         "Ahmedabad is developing state-of-the-art multi-sports complexes under the Sardar Vallabhbhai Patel Sports Enclave to host international sporting events."
@@ -605,29 +758,6 @@
       "additional_facts_hi": [
         "यह दुर्घटना एक गैसी भूमिगत खदान में हुई, जिससे बहु-एजेंसी खोज और बचाव अभियान शुरू हुआ।",
         "एनडीआरएफ और सैन्य इंजीनियरिंग कार्य बल गहरे भूमिगत बचाव के दौरान उन्नत ध्वनिक और कैमरा उपकरणों का उपयोग करते हैं।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
-    },
-    {
-      "date": "21 Dec 2026",
-      "region": "India",
-      "category": "Economy & Policy",
-      "question": "What is the financial outlay approved by the Union Cabinet for the scheme to modernise India Post infrastructure?",
-      "question_hi": "इंडिया पोस्ट के बुनियादी ढांचे के आधुनिकीकरण की योजना के लिए केंद्रीय मंत्रिमंडल द्वारा अनुमोदित वित्तीय परिव्यय कितना है?",
-      "answer": "Rs 1,491 crore (part of a broader modernization outlay totaling Rs 2,632 crore)",
-      "answer_hi": "1,491 करोड़ रुपये (कुल 2,632 करोड़ रुपये के व्यापक आधुनिकीकरण परिव्यय का हिस्सा)",
-      "text": "What is the financial outlay approved by the Union Cabinet for the scheme to modernise India Post infrastructure?",
-      "text_hi": "इंडिया पोस्ट के बुनियादी ढांचे के आधुनिकीकरण की योजना के लिए केंद्रीय मंत्रिमंडल द्वारा अनुमोदित वित्तीय परिव्यय कितना है?",
-      "additional_facts": [
-        "The modernization drive aims to upgrade postal technology, logistics hubs, and digital delivery networks nationwide.",
-        "India Post operates one of the most widely distributed postal networks in the world."
-      ],
-      "additional_facts_hi": [
-        "आधुनिकीकरण अभियान का उद्देश्य देश भर में डाक प्रौद्योगिकी, रसद केंद्रों और डिजिटल वितरण नेटवर्क को उन्नत करना है।",
-        "इंडिया पोस्ट दुनिया में सबसे व्यापक रूप से वितरित डाक नेटवर्क में से एक संचालित करता है।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -2034,12 +2164,12 @@
       "date": "19 Dec 2026",
       "region": "India",
       "category": "Sports",
-      "question": "Which historic medal did the Indian men's squash team secure at the WSF Men's World Team Squash Championships 2026 held in Tauranga, New Zealand, marking a first in the country's sporting history?",
-      "question_hi": "टौरंगा, न्यूजीलैंड में आयोजित डब्ल्यूएसएफ पुरुष विश्व टीम स्क्वैश चैंपियनशिप 2026 में भारतीय पुरुष स्क्वैश टीम ने कौन सा ऐतिहासिक पदक जीता, जो देश के खेल इतिहास में पहली बार हुआ है?",
+      "question": "Which historic medal did the Indian men's squash team featuring Abhay Singh and Saurav Ghosal secure at the WSF Men's World Team Squash Championships 2026 organized by World Squash Federation (WSF) in Tauranga, New Zealand, marking a first in the country's sporting history?",
+      "question_hi": "टौरंगा, न्यूजीलैंड में विश्व स्क्वैश महासंघ (WSF) द्वारा आयोजित डब्ल्यूएसएफ पुरुष विश्व टीम स्क्वैश चैंपियनशिप 2026 में अभय सिंह और सौरव घोषाल वाले भारतीय पुरुष स्क्वैश टीम ने कौन सा ऐतिहासिक पदक जीता, जो देश के खेल इतिहास में पहली बार हुआ है?",
       "answer": "Maiden Bronze medal at the WSF Men's World Team Squash Championships 2026 held in Tauranga, New Zealand.",
       "answer_hi": "टौरंगा, न्यूजीलैंड में आयोजित डब्ल्यूएसएफ पुरुष विश्व टीम स्क्वैश चैंपियनशिप 2026 में पहला कांस्य पदक।",
-      "text": "Which historic medal did the Indian men's squash team secure at the WSF Men's World Team Squash Championships 2026 held in Tauranga, New Zealand, marking a first in the country's sporting history?",
-      "text_hi": "टौरंगा, न्यूजीलैंड में आयोजित डब्ल्यूएसएफ पुरुष विश्व टीम स्क्वैश चैंपियनशिप 2026 में भारतीय पुरुष स्क्वैश टीम ने कौन सा ऐतिहासिक पदक जीता, जो देश के खेल इतिहास में पहली बार हुआ है?",
+      "text": "Which historic medal did the Indian men's squash team featuring Abhay Singh and Saurav Ghosal secure at the WSF Men's World Team Squash Championships 2026 organized by World Squash Federation (WSF) in Tauranga, New Zealand, marking a first in the country's sporting history?",
+      "text_hi": "टौरंगा, न्यूजीलैंड में विश्व स्क्वैश महासंघ (WSF) द्वारा आयोजित डब्ल्यूएसएफ पुरुष विश्व टीम स्क्वैश चैंपियनशिप 2026 में अभय सिंह और सौरव घोषाल वाले भारतीय पुरुष स्क्वैश टीम ने कौन सा ऐतिहासिक पदक जीता, जो देश के खेल इतिहास में पहली बार हुआ है?",
       "additional_facts": [
         "The Indian men's squash team secured the historic maiden bronze medal at the 2026 WSF Men's World Team Squash Championships held in Tauranga, New Zealand, organized by World Squash Federation (WSF).",
         "The medal-winning national squad featured leading Indian squash players Abhay Singh and veteran Saurav Ghosal."
@@ -3381,6 +3511,476 @@
       "merged_updated": true
     },
     {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Polity & Judiciary",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Karnataka Legislative Assembly Grants Statutory Recognition to Official State Flag and Emblem",
+      "title_hi": "कर्नाटक विधानसभा ने आधिकारिक राज्य ध्वज और प्रतीक को दी सांविधिक मान्यता",
+      "details": "• Event Date & Context: Dec 2026 — The Karnataka Legislative Assembly unanimously passed the State Symbols Bill, granting statutory recognition to the official State flag and emblem.\n• Major Highlights & Figures: The legislation criminalizes the misuse, desecration, or disrespect of the official state flag and emblem, prescribing strict penalties including jail terms upon official Gazette notification.\n• Significance / Impact: This move strengthens regional identity and cultural federalism within the constitutional framework, establishing a definitive legal shield for Karnataka's heritage symbols.\n• Exam Point: State legislature powers concerning public order and state insignia derive validity under the Seventh Schedule (State List) of the Constitution of India.\n• Additional Facts:\n➤ The Karnataka Legislative Assembly unanimously passed the State Symbols Bill in December 2026.\n➤ The legislation penalizes the misuse or desecration of the official State flag and emblem with jail terms.\n➤ State insignia powers draw validity under the Seventh Schedule State List of the Constitution of India.\n• Official Website: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: Dec 2026 — कर्नाटक विधानसभा ने सर्वसम्मति से 'राज्य प्रतीक विधेयक' पारित कर आधिकारिक राज्य ध्वज और प्रतीक को सांविधिक मान्यता प्रदान की।\n• प्रमुख तथ्य व आँकड़े: यह कानून आधिकारिक राज्य ध्वज और प्रतीक के दुरुपयोग, अनादर या अपमान को अपराध घोषित करता है, जिसमें राजपत्र अधिसूचना के बाद जेल की सजा सहित कड़े दंड का प्रावधान है।\n• महत्व व प्रभाव: यह कदम संवैधानिक ढाँचे के भीतर क्षेत्रीय पहचान और सांस्कृतिक संघवाद को मजबूत करता है, तथा कर्नाटक की विरासत के प्रतीकों को कानूनी सुरक्षा देता है।\n• परीक्षा बिंदु: सार्वजनिक व्यवस्था और राज्य प्रतीकों से संबंधित राज्य विधानमंडल की विधायी शक्तियाँ भारत के संविधान की सातवीं अनुसूची (राज्य सूची) के अंतर्गत आती हैं।\n• अतिरिक्त तथ्य:\n➤ कर्नाटक विधानसभा ने दिसंबर 2026 में सर्वसम्मति से राज्य प्रतीक विधेयक पारित किया।\n➤ यह नया कानून आधिकारिक राज्य ध्वज और प्रतीक के दुरुपयोग या अनादर के लिए जेल की सजा का प्रावधान करता है।\n➤ राज्य प्रतीकों से संबंधित शक्तियाँ भारत के संविधान की सातवीं अनुसूची की राज्य सूची के अंतर्गत आती हैं।\n• आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
+      "lang_hi": "कर्नाटक विधानसभा ने आधिकारिक राज्य ध्वज और प्रतीक को दी सांविधिक मान्यता",
+      "additional_facts": [
+        "The Karnataka Legislative Assembly unanimously passed the State Symbols Bill in December 2026.",
+        "The legislation penalizes the misuse or desecration of the official State flag and emblem with jail terms.",
+        "State insignia powers draw validity under the Seventh Schedule State List of the Constitution of India."
+      ],
+      "additional_facts_hi": [
+        "कर्नाटक विधानसभा ने दिसंबर 2026 में सर्वसम्मति से राज्य प्रतीक विधेयक पारित किया।",
+        "यह नया कानून आधिकारिक राज्य ध्वज और प्रतीक के दुरुपयोग या अनादर के लिए जेल की सजा का प्रावधान करता है।",
+        "राज्य प्रतीकों से संबंधित शक्तियाँ भारत के संविधान की सातवीं अनुसूची की राज्य सूची के अंतर्गत आती हैं।"
+      ],
+      "official_source_url": "https://www.greentribunal.gov.in/",
+      "official_source_domain": "greentribunal.gov.in",
+      "official_source_urls": [
+        "https://www.greentribunal.gov.in/",
+        "https://csharyana.gov.in/",
+        "https://haryanaassembly.gov.in/"
+      ],
+      "official_source_domains": [
+        "greentribunal.gov.in",
+        "csharyana.gov.in",
+        "haryanaassembly.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "greentribunal.gov.in",
+          "label": "www.greentribunal.gov.in",
+          "url": "https://www.greentribunal.gov.in/"
+        },
+        {
+          "domain": "csharyana.gov.in",
+          "label": "www.csharyana.gov.in",
+          "url": "https://csharyana.gov.in/"
+        },
+        {
+          "domain": "haryanaassembly.gov.in",
+          "label": "www.haryanaassembly.gov.in",
+          "url": "https://haryanaassembly.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Polity & Governance",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Election Commission Releases Draft Voter Lists Amid Legal Scrutiny Over Past Entries",
+      "title_hi": "चुनावी सूचियों का मसौदा जारी, पूर्व प्रविष्टियों को लेकर कानूनी जांच शुरू",
+      "details": "• Event Date & Context: Dec 2026 — The Election Commission released West Bengal's draft voter list at 6.85 crore electors, while Delhi Police filed an FIR against Sonia Gandhi regarding a 1980 New Delhi electoral entry prior to her 1983 citizenship.\n• Major Highlights & Figures: South 24 Parganas leads West Bengal's districts in electors, followed by Hooghly (44.12 lakh), Nadia (39.74 lakh), and Purba Bardhaman (37.90 lakh).\n• Significance / Impact: Draft rolls ensure electoral roll purity and claims filing, whereas the judicial probe invokes statutory compliance under the Citizenship Act and Representation of the People Act.\n• Exam Point: Governed by Section 5 of the Citizenship Act, 1955, and the Representation of the People Act, 1950, relevant for UPSC GS Paper II.\n• Additional Facts:\n➤ West Bengal's draft voter list places the total electorate at approximately 6.85 crore voters.\n➤ Delhi Police registered an FIR over a 1980 New Delhi electoral list entry prior to 1983 citizenship.\n➤ Citizenship acquisition for foreign nationals is governed by Section 5 of the Citizenship Act, 1955.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: दिसंबर 2026 — चुनाव आयोग ने 6.85 करोड़ मतदाताओं के साथ पश्चिम बंगाल की मतदाता सूची जारी की, जबकि दिल्ली पुलिस ने 1983 की नागरिकता से पहले 1980 की नई दिल्ली मतदाता प्रविष्टि को लेकर एफआईआर दर्ज की।\n• प्रमुख तथ्य व आँकड़े: पश्चिम बंगाल के जिलों में दक्षिण 24 परगना शीर्ष पर है, उसके बाद हुगली (44.12 लाख), नादिया (39.74 लाख) और पूर्व बर्द्धमान (37.90 लाख) हैं।\n• महत्व व प्रभाव: मतदाता सूची शुद्धता सुनिश्चित करती है, जबकि न्यायिक जांच नागरिकता अधिनियम और जनप्रतिनिधित्व अधिनियम के तहत वैधानिक अनुपालन को आकर्षित करती है।\n• परीक्षा बिंदु: नागरिकता अधिनियम, 1955 की धारा 5 और जनप्रतिनिधित्व अधिनियम, 1950 द्वारा शासित, यूपीएससी जीएस पेपर II के लिए प्रासंगिक।\n• अतिरिक्त तथ्य:\n➤ पश्चिम बंगाल की मतदाता सूची में कुल मतदाताओं की संख्या लगभग 6.85 करोड़ दर्ज की गई है।\n➤ दिल्ली पुलिस ने 1983 की नागरिकता से पहले 1980 की नई दिल्ली मतदाता प्रविष्टि को लेकर एफआईआर दर्ज की।\n➤ विदेशी नागरिकों के लिए नागरिकता का अधिग्रहण नागरिकता अधिनियम, 1955 की धारा 5 द्वारा शासित है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "चुनावी सूचियों का मसौदा जारी, पूर्व प्रविष्टियों को लेकर कानूनी जांच शुरू",
+      "additional_facts": [
+        "West Bengal's draft voter list places the total electorate at approximately 6.85 crore voters.",
+        "Delhi Police registered an FIR over a 1980 New Delhi electoral list entry prior to 1983 citizenship.",
+        "Citizenship acquisition for foreign nationals is governed by Section 5 of the Citizenship Act, 1955."
+      ],
+      "additional_facts_hi": [
+        "पश्चिम बंगाल की मतदाता सूची में कुल मतदाताओं की संख्या लगभग 6.85 करोड़ दर्ज की गई है।",
+        "दिल्ली पुलिस ने 1983 की नागरिकता से पहले 1980 की नई दिल्ली मतदाता प्रविष्टि को लेकर एफआईआर दर्ज की।",
+        "विदेशी नागरिकों के लिए नागरिकता का अधिग्रहण नागरिकता अधिनियम, 1955 की धारा 5 द्वारा शासित है।"
+      ],
+      "official_source_url": "https://www.education.gov.in/",
+      "official_source_domain": "education.gov.in",
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in/",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "education.gov.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in/"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "Haryana",
+      "category": "Governance & Administration",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Haryana CM to Honour Ideathon and Skill India Winners",
+      "title_hi": "हरियाणा के मुख्यमंत्री आइडियाथॉन और स्किल इंडिया विजेताओं को करेंगे सम्मानित",
+      "details": "• Event Date & Context: 22 Dec 2026 — Haryana Chief Minister is scheduled to felicitate the winners of Ideathon-2026 and Skill India competitions in a special ceremony recognizing youth innovation and technical excellence.\n• Major Highlights & Figures: The event highlights grassroots technological innovations, technical vocational achievements, and entrepreneurial ideas developed by young minds across various districts of Haryana.\n• Significance / Impact: Serves as a major morale booster for the state's youth, encouraging engagement in cutting-edge technology, skill development programs, and Atmanirbhar Bharat initiatives.\n• Exam Point: State-level innovation promotion and skill development frameworks implemented by the Government of Haryana under national initiatives like Skill India.\n• Additional Facts:\n➤ Event Date & Context: 22 Dec 2026, where the Haryana Chief Minister felicitated winners of Ideathon-2026 and Skill India competitions.\n➤ Focus Areas: Grassroots technological innovations, technical vocational achievements, and entrepreneurial ideas from various districts of Haryana.\n➤ Exam Point: State-level innovation promotion and skill development frameworks under national initiatives like Skill India.\n• Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — हरियाणा के मुख्यमंत्री आइडियाथॉन-2026 और स्किल इंडिया प्रतियोगिताओं के विजेताओं को एक विशेष समारोह में सम्मानित करेंगे।\n• प्रमुख तथ्य व आँकड़े: यह आयोजन हरियाणा के विभिन्न जिलों के युवाओं द्वारा विकसित जमीनी स्तर के तकनीकी नवाचारों, व्यावसायिक कौशल और उद्यमी विचारों को मान्यता देता है।\n• महत्व व प्रभाव: राज्य के युवाओं के लिए एक बड़ा प्रोत्साहन, जो उन्हें अत्याधुनिक तकनीक, कौशल विकास कार्यक्रमों और आत्मनिर्भर भारत पहलों में भाग लेने के लिए प्रेरित करता है।\n• परीक्षा बिंदु: स्किल इंडिया जैसी राष्ट्रीय पहलों के तहत हरियाणा सरकार द्वारा कार्यान्वित राज्य-स्तरीय नवाचार संवर्धन और कौशल विकास ढांचा।\n• अतिरिक्त तथ्य:\n➤ घटना तिथि व संदर्भ: 22 Dec 2026, जहाँ हरियाणा के मुख्यमंत्री ने आइडियाथॉन-2026 और स्किल इंडिया प्रतियोगिताओं के विजेताओं को सम्मानित किया।\n➤ मुख्य क्षेत्र: हरियाणा के विभिन्न जिलों से जमीनी स्तर के तकनीकी नवाचार, व्यावसायिक कौशल और उद्यमी विचार।\n➤ परीक्षा बिंदु: स्किल इंडिया जैसी राष्ट्रीय पहलों के तहत राज्य-स्तरीय नवाचार संवर्धन और कौशल विकास ढांचा।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "lang_hi": "हरियाणा के मुख्यमंत्री आइडियाथॉन और स्किल इंडिया विजेताओं को करेंगे सम्मानित",
+      "additional_facts": [
+        "Event Date & Context: 22 Dec 2026, where the Haryana Chief Minister felicitated winners of Ideathon-2026 and Skill India competitions.",
+        "Focus Areas: Grassroots technological innovations, technical vocational achievements, and entrepreneurial ideas from various districts of Haryana.",
+        "Exam Point: State-level innovation promotion and skill development frameworks under national initiatives like Skill India."
+      ],
+      "additional_facts_hi": [
+        "घटना तिथि व संदर्भ: 22 Dec 2026, जहाँ हरियाणा के मुख्यमंत्री ने आइडियाथॉन-2026 और स्किल इंडिया प्रतियोगिताओं के विजेताओं को सम्मानित किया।",
+        "मुख्य क्षेत्र: हरियाणा के विभिन्न जिलों से जमीनी स्तर के तकनीकी नवाचार, व्यावसायिक कौशल और उद्यमी विचार।",
+        "परीक्षा बिंदु: स्किल इंडिया जैसी राष्ट्रीय पहलों के तहत राज्य-स्तरीय नवाचार संवर्धन और कौशल विकास ढांचा।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "Haryana",
+      "category": "Tourism & Infrastructure",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Boating and Cafeteria to Enhance Saraswati Riverfront in Kurukshetra",
+      "title_hi": "कुरुक्षेत्र में सरस्वती रिवरफ्रंट की खूबसूरती बढ़ाएंगे बोटिंग और कैफेटेरिया",
+      "details": "• Event Date & Context: 22 Dec 2026 — New infrastructural additions including boating facilities and modern cafeterias are being introduced to augment the tourist appeal of the Saraswati Riverfront in Kurukshetra.\n• Major Highlights & Figures: The developmental push aims to transform the historically significant riverfront into a premier tourist and recreational hub, drawing domestic and international pilgrims and tourists.\n• Significance / Impact: Boosts religious and heritage tourism in Kurukshetra, generating local employment and promoting sustainable urban waterfront management in Haryana.\n• Exam Point: Tourism infrastructure development projects associated with the sacred Saraswati River revival initiatives in Kurukshetra district.\n• Additional Facts:\n➤ Event Date & Context: 22 Dec 2026, involving new infrastructural additions like boating facilities and modern cafeterias.\n➤ Location: Saraswati Riverfront in Kurukshetra district, aimed at transforming the historically significant riverfront into a premier tourist hub.\n➤ Exam Point: Tourism infrastructure development projects associated with the sacred Saraswati River revival initiatives in Kurukshetra.\n• Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — कुरुक्षेत्र में सरस्वती रिवरफ्रंट के पर्यटन आकर्षण को बढ़ाने के लिए बोटिंग सुविधाओं और आधुनिक कैफेटेरिया सहित नई बुनियादी ढांचागत शुरुआत की जा रही है।\n• प्रमुख तथ्य व आँकड़े: इस विकासात्मक प्रयास का उद्देश्य ऐतिहासिक रूप से महत्वपूर्ण रिवरफ्रंट को एक प्रमुख पर्यटन और मनोरंजक केंद्र में बदलना है।\n• महत्व व प्रभाव: कुरुक्षेत्र में धार्मिक और विरासत पर्यटन को बढ़ावा मिलता है, जिससे स्थानीय रोजगार सृजित होता है।\n• परीक्षा बिंदु: कुरुक्षेत्र जिले में पवित्र सरस्वती नदी पुनरुद्धार पहलों से जुड़ी पर्यटन बुनियादी ढांचा विकास परियोजनाएं।\n• अतिरिक्त तथ्य:\n➤ घटना तिथि व संदर्भ: 22 Dec 2026, जिसमें बोटिंग सुविधाओं और आधुनिक कैफेटेरिया जैसी बुनियादी ढांचागत शुरुआत शामिल है।\n➤ स्थान: कुरुक्षेत्र जिले में सरस्वती रिवरफ्रंट, जिसका उद्देश्य ऐतिहासिक रिवरफ्रंट को प्रमुख पर्यटन केंद्र में बदलना है।\n➤ परीक्षा बिंदु: कुरुक्षेत्र जिले में पवित्र सरस्वती नदी पुनरुद्धार पहलों से जुड़ी पर्यटन बुनियादी ढांचा विकास परियोजनाएं।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
+      "lang_hi": "कुरुक्षेत्र में सरस्वती रिवरफ्रंट की खूबसूरती बढ़ाएंगे बोटिंग और कैफेटेरिया",
+      "additional_facts": [
+        "Event Date & Context: 22 Dec 2026, involving new infrastructural additions like boating facilities and modern cafeterias.",
+        "Location: Saraswati Riverfront in Kurukshetra district, aimed at transforming the historically significant riverfront into a premier tourist hub.",
+        "Exam Point: Tourism infrastructure development projects associated with the sacred Saraswati River revival initiatives in Kurukshetra."
+      ],
+      "additional_facts_hi": [
+        "घटना तिथि व संदर्भ: 22 Dec 2026, जिसमें बोटिंग सुविधाओं और आधुनिक कैफेटेरिया जैसी बुनियादी ढांचागत शुरुआत शामिल है।",
+        "स्थान: कुरुक्षेत्र जिले में सरस्वती रिवरफ्रंट, जिसका उद्देश्य ऐतिहासिक रिवरफ्रंट को प्रमुख पर्यटन केंद्र में बदलना है।",
+        "परीक्षा बिंदु: कुरुक्षेत्र जिले में पवित्र सरस्वती नदी पुनरुद्धार पहलों से जुड़ी पर्यटन बुनियादी ढांचा विकास परियोजनाएं।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://www.education.gov.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "education.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "Haryana",
+      "category": "Environment & Weather",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Fog Alert and Severe Weather Warning Issued for Haryana and Gurgaon",
+      "title_hi": "हरियाणा और गुरुग्राम के लिए कोहरे का अलर्ट और गंभीर मौसम की चेतावनी जारी",
+      "details": "• Event Date & Context: 22 Dec 2026 — The India Meteorological Department (IMD) has issued a fog alert for Gurgaon alongside forecasts for hail and lightning across various parts of Haryana starting from December 26.\n• Major Highlights & Figures: Dense fog conditions are expected to reduce visibility significantly in urban and highway corridors, while western disturbances may trigger unseasonal hail and lightning.\n• Significance / Impact: Essential advisory for commuters, transport authorities, and the agricultural sector to take precautionary measures against potential crop damage and transit delays.\n• Exam Point: Meteorological phenomena affecting northern plains during winter; IMD warning systems and agricultural advisory protocols in Haryana.\n• Additional Facts:\n➤ Event Date & Context: 22 Dec 2026, regarding the India Meteorological Department (IMD) fog alert for Gurgaon and severe weather warnings for Haryana starting December 26.\n➤ Weather Phenomena: Dense fog reducing visibility alongside unseasonal hail and lightning triggered by western disturbances.\n➤ Exam Point: Meteorological phenomena affecting northern plains during winter and IMD warning systems in Haryana.\n• Official Website: https://moef.gov.in/, https://www.haryana.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — भारत मौसम विज्ञान विभाग (IMD) ने गुरुग्राम के लिए कोहरे का अलर्ट जारी किया है और 26 दिसंबर से हरियाणा के विभिन्न हिस्सों में ओलावृष्टि व बिजली चमकने की भविष्यवाणी की है।\n• प्रमुख तथ्य व आँकड़े: शहरी और राजमार्ग गलियारों में दृश्यता काफी कम होने की उम्मीद है, जबकि पश्चिमी विक्षوب के कारण ओलावृष्टि हो सकती है।\n• महत्व व प्रभाव: संभावित फसल नुकसान और यातायात में देरी के खिलाफ एहतियाती कदम उठाने के लिए यात्रियों और कृषि क्षेत्र के वास्ते आवश्यक परामर्श।\n• परीक्षा बिंदु: सर्दियों के दौरान उत्तरी मैदानों को प्रभावित करने वाली मौसम संबंधी घटनाएं; हरियाणा में IMD चेतावनी प्रणाली।\n• अतिरिक्त तथ्य:\n➤ घटना तिथि व संदर्भ: 22 Dec 2026, भारत मौसम विज्ञान विभाग (IMD) द्वारा गुरुग्राम के लिए कोहरे का अलर्ट और 26 दिसंबर से हरियाणा के लिए गंभीर मौसम की चेतावनी।\n➤ मौसम संबंधी घटनाएं: पश्चिमी विक्षोभ के कारण दृश्यता कम होना, ओलावृष्टि और बिजली चमकना।\n➤ परीक्षा बिंदु: सर्दियों के दौरान उत्तरी मैदानों को प्रभावित करने वाली मौसम संबंधी घटनाएं और हरियाणा में IMD चेतावनी प्रणाली।\n• आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.haryana.gov.in",
+      "lang_hi": "हरियाणा और गुरुग्राम के लिए कोहरे का अलर्ट और गंभीर मौसम की चेतावनी जारी",
+      "additional_facts": [
+        "Event Date & Context: 22 Dec 2026, regarding the India Meteorological Department (IMD) fog alert for Gurgaon and severe weather warnings for Haryana starting December 26.",
+        "Weather Phenomena: Dense fog reducing visibility alongside unseasonal hail and lightning triggered by western disturbances.",
+        "Exam Point: Meteorological phenomena affecting northern plains during winter and IMD warning systems in Haryana."
+      ],
+      "additional_facts_hi": [
+        "घटना तिथि व संदर्भ: 22 Dec 2026, भारत मौसम विज्ञान विभाग (IMD) द्वारा गुरुग्राम के लिए कोहरे का अलर्ट और 26 दिसंबर से हरियाणा के लिए गंभीर मौसम की चेतावनी।",
+        "मौसम संबंधी घटनाएं: पश्चिमी विक्षोभ के कारण दृश्यता कम होना, ओलावृष्टि और बिजली चमकना।",
+        "परीक्षा बिंदु: सर्दियों के दौरान उत्तरी मैदानों को प्रभावित करने वाली मौसम संबंधी घटनाएं और हरियाणा में IMD चेतावनी प्रणाली।"
+      ],
+      "official_source_url": "https://moef.gov.in/",
+      "official_source_domain": "moef.gov.in",
+      "official_source_urls": [
+        "https://moef.gov.in/",
+        "https://www.haryana.gov.in"
+      ],
+      "official_source_domains": [
+        "moef.gov.in",
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://moef.gov.in/, https://www.haryana.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.haryana.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Union Cabinet Approves Rs 25,530 Crore SARTHAK-PDS Scheme",
+      "title_hi": "केंद्रीय मंत्रिमंडल ने 25,530 करोड़ रुपये की 'सार्थक-पीडीएस' योजना को दी मंजूरी",
+      "details": "• Event Date & Context: 22 Dec 2026 — The Union Cabinet approved the comprehensive SARTHAK-PDS scheme with an outlay of Rs 25,530 crore aimed at modernizing the public distribution system across India.\n• Major Highlights & Figures: Total financial outlay stands at Rs 25,530 crore; focus is on technology integration, automated grain dispensing machines, supply chain optimization, and transparent welfare delivery.\n• Significance / Impact: Enhances food security infrastructure, plugs leakages in welfare distribution, and ensures seamless delivery of subsidized food grains to millions of beneficiaries under the National Food Security Act (NFSA).\n• Exam Point: Central sector welfare modernization schemes, public distribution system (PDS) reforms, and financial outlays approved by the Union Cabinet.\n• Additional Facts:\n➤ Event Date & Context: 22 Dec 2026, when the Union Cabinet approved the comprehensive SARTHAK-PDS scheme.\n➤ Financial Outlay & Focus: Total financial outlay of Rs 25,530 crore focusing on technology integration, automated grain dispensing machines, and supply chain optimization.\n➤ Exam Point: Central sector welfare modernization schemes, public distribution system (PDS) reforms, and financial outlays approved by the Union Cabinet.\n• Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — केंद्रीय मंत्रिमंडल ने भारत भर में सार्वजनिक वितरण प्रणाली (PDS) के आधुनिकीकरण के लिए 25,530 करोड़ रुपये के परिव्यय वाली व्यापक 'सार्थक-पीडीएस' योजना को मंजूरी दी।\n• प्रमुख तथ्य व आँकड़े: कुल वित्तीय परिव्यय 25,530 करोड़ रुपये है; ध्यान प्रौद्योगिकी एकीकरण, स्वचालित अनाज वितरण मशीनों और आपूर्ति श्रृंखला अनुकूलन पर है।\n• महत्व व प्रभाव: खाद्य सुरक्षा बुनियादी ढांचे को बढ़ाता है, कल्याणकारी वितरण में लीकेज को रोकता है और राष्ट्रीय खाद्य सुरक्षा अधिनियम (NFSA) के तहत रियायती खाद्यान्न की सुचारू डिलीवरी सुनिश्चित करता है।\n• परीक्षा बिंदु: केंद्रीय क्षेत्र की कल्याणकारी आधुनिकीकरण योजनाएं, PDS सुधार और केंद्रीय मंत्रिमंडल द्वारा अनुमोदित वित्तीय परिव्यय।\n• अतिरिक्त तथ्य:\n➤ घटना तिथि व संदर्भ: 22 Dec 2026, जब केंद्रीय मंत्रिमंडल ने व्यापक 'सार्थक-पीडीएस' योजना को मंजूरी दी।\n➤ वित्तीय परिव्यय और फोकस: 25,530 करोड़ रुपये का कुल वित्तीय परिव्यय जिसमें प्रौद्योगिकी एकीकरण और स्वचालित अनाज वितरण मशीनें शामिल हैं।\n➤ परीक्षा बिंदु: केंद्रीय क्षेत्र की कल्याणकारी आधुनिकीकरण योजनाएं, PDS सुधार और केंद्रीय मंत्रिमंडल द्वारा अनुमोदित वित्तीय परिव्यय।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "केंद्रीय मंत्रिमंडल ने 25,530 करोड़ रुपये की 'सार्थक-पीडीएस' योजना को दी मंजूरी",
+      "additional_facts": [
+        "Event Date & Context: 22 Dec 2026, when the Union Cabinet approved the comprehensive SARTHAK-PDS scheme.",
+        "Financial Outlay & Focus: Total financial outlay of Rs 25,530 crore focusing on technology integration, automated grain dispensing machines, and supply chain optimization.",
+        "Exam Point: Central sector welfare modernization schemes, public distribution system (PDS) reforms, and financial outlays approved by the Union Cabinet."
+      ],
+      "additional_facts_hi": [
+        "घटना तिथि व संदर्भ: 22 Dec 2026, जब केंद्रीय मंत्रिमंडल ने व्यापक 'सार्थक-पीडीएस' योजना को मंजूरी दी।",
+        "वित्तीय परिव्यय और फोकस: 25,530 करोड़ रुपये का कुल वित्तीय परिव्यय जिसमें प्रौद्योगिकी एकीकरण और स्वचालित अनाज वितरण मशीनें शामिल हैं।",
+        "परीक्षा बिंदु: केंद्रीय क्षेत्र की कल्याणकारी आधुनिकीकरण योजनाएं, PDS सुधार और केंद्रीय मंत्रिमंडल द्वारा अनुमोदित वित्तीय परिव्यय।"
+      ],
+      "official_source_url": "https://indiacode.gov.in",
+      "official_source_domain": "indiacode.gov.in",
+      "official_source_urls": [
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Internal Security & Judiciary",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Home Ministry Bars Foreigners and OCIs from Participating in Anti-Government Protests",
+      "title_hi": "गृह मंत्रालय ने विदेशी नागरिकों और OCI कार्डधारकों के भारत में सरकार विरोधी प्रदर्शनों में भाग लेने पर लगाई रोक",
+      "details": "• Event Date & Context: 22 Dec 2026 — The Ministry of Home Affairs (MHA) issued strict regulatory guidelines barring foreign nationals and Overseas Citizens of India (OCI) from taking part in anti-government protests in India.\n• Major Highlights & Figures: The rules also incorporate stringent punitive provisions prohibiting individuals from knowingly employing or providing accommodation to illegal migrants within the country.\n• Significance / Impact: Tightens immigration compliance, regulates foreign participation in domestic socio-political agitations, and reinforces national security protocols regarding residency conditions.\n• Exam Point: Foreigners Act, OCI cardholder guidelines, visa compliance norms, and MHA regulatory powers governing foreign nationals in India.\n• Additional Facts:\n➤ Event Date & Context: 22 Dec 2026, marked by Ministry of Home Affairs (MHA) regulatory guidelines issued regarding foreign nationals and OCIs.\n➤ Regulatory Scope: Bars foreign nationals and Overseas Citizens of India (OCI) from taking part in anti-government protests while penalizing illegal migrant employment.\n➤ Exam Point: Foreigners Act, OCI cardholder guidelines, visa compliance norms, and MHA regulatory powers governing foreign nationals in India.\n• Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — गृह मंत्रालय (MHA) ने विदेशी नागरिकों और भारत के ओवरसीज सिटीजन (OCI) कार्डधारकों के भारत में सरकार विरोधी प्रदर्शनों में भाग लेने पर रोक लगाने वाले सख्त नियम जारी किए।\n• प्रमुख तथ्य व आँकड़े: इन नियमों में देश में अवैध प्रवासियों को जानबूझकर रोजगार देने या आवास प्रदान करने वाले व्यक्तियों के खिलाफ कड़े दंडात्मक प्रावधान भी शामिल हैं।\n• महत्व व प्रभाव: आव्रजन अनुपालन को कड़ा करता है, घरेलू सामाजिक-राजनीतिक आंदोलनों में विदेशी भागीदारी को विनियमित करता है।\n• परीक्षा बिंदु: विदेशी अधिनियम, OCI कार्डधारक दिशानिर्देश, वीजा अनुपालन मानदंड और भारत में विदेशी नागरिकों को विनियमित करने वाली MHA की शक्तियां।\n• अतिरिक्त तथ्य:\n➤ घटना तिथि व संदर्भ: 22 Dec 2026, गृह मंत्रालय (MHA) द्वारा विदेशी नागरिकों और OCI कार्डधारकों के संबंध में जारी विनियामक दिशानिर्देश।\n➤ नियामक दायरा: विदेशी नागरिकों और OCI कार्डधारकों के सरकार विरोधी प्रदर्शनों में भाग लेने पर रोक और अवैध प्रवासियों को रोजगार देने पर दंड।\n➤ परीक्षा बिंदु: विदेशी अधिनियम, OCI कार्डधारक दिशानिर्देश, वीजा अनुपालन मानदंड और MHA की शक्तियां।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "lang_hi": "गृह मंत्रालय ने विदेशी नागरिकों और OCI कार्डधारकों के भारत में सरकार विरोधी प्रदर्शनों में भाग लेने पर लगाई रोक",
+      "additional_facts": [
+        "Event Date & Context: 22 Dec 2026, marked by Ministry of Home Affairs (MHA) regulatory guidelines issued regarding foreign nationals and OCIs.",
+        "Regulatory Scope: Bars foreign nationals and Overseas Citizens of India (OCI) from taking part in anti-government protests while penalizing illegal migrant employment.",
+        "Exam Point: Foreigners Act, OCI cardholder guidelines, visa compliance norms, and MHA regulatory powers governing foreign nationals in India."
+      ],
+      "additional_facts_hi": [
+        "घटना तिथि व संदर्भ: 22 Dec 2026, गृह मंत्रालय (MHA) द्वारा विदेशी नागरिकों और OCI कार्डधारकों के संबंध में जारी विनियामक दिशानिर्देश।",
+        "नियामक दायरा: विदेशी नागरिकों और OCI कार्डधारकों के सरकार विरोधी प्रदर्शनों में भाग लेने पर रोक और अवैध प्रवासियों को रोजगार देने पर दंड।",
+        "परीक्षा बिंदु: विदेशी अधिनियम, OCI कार्डधारक दिशानिर्देश, वीजा अनुपालन मानदंड और MHA की शक्तियां।"
+      ],
+      "official_source_url": "https://indiacode.gov.in",
+      "official_source_domain": "indiacode.gov.in",
+      "official_source_urls": [
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.india.gov.in/"
+      ],
+      "official_source_domains": [
+        "indiacode.gov.in",
+        "pib.gov.in",
+        "india.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Appointments & Personnel",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Kerala Cabinet Approves Chief Secretary Grade for Five IAS Officers",
+      "title_hi": "केरल मंत्रिमंडल ने पांच आईएएस अधिकारियों के लिए मुख्य सचिव ग्रेड को दी मंजूरी",
+      "details": "• Event Date & Context: 22 Dec 2026 — The Kerala Cabinet cleared the elevation of five Indian Administrative Service (IAS) officers to the Chief Secretary grade, including notable bureaucrat Raju Narayana Swamy.\n• Major Highlights & Figures: The high-level administrative reshuffle and promotions recognize seniority, administrative track records, and meritorious service within the state cadre.\n• Significance / Impact: Strengthens top-tier bureaucratic leadership in Kerala, ensuring streamlined executive policy implementation across various departments.\n• Exam Point: IAS cadre rules, apex scale promotions in civil services, and state cabinet administrative governance procedures.\n• Additional Facts:\n➤ Event Date & Context: 22 Dec 2026, when the Kerala Cabinet cleared the elevation of five IAS officers.\n➤ Key Appointee: Includes notable bureaucrat Raju Narayana Swamy among the five IAS officers elevated to the Chief Secretary grade.\n➤ Exam Point: IAS cadre rules, apex scale promotions in civil services, and state cabinet administrative governance procedures.\n• Official Website: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — केरल मंत्रिमंडल ने प्रख्यात नौकरशाह राजू नारायण स्वामी सहित पांच भारतीय प्रशासनिक सेवा (IAS) अधिकारियों के मुख्य सचिव ग्रेड में पदोन्नति को हरी झंडी दे दी।\n• प्रमुख तथ्य व आँकड़े: इस उच्च-स्तरीय प्रशासनिक फेरबदल और पदोन्नति में राज्य cadre के भीतर वरिष्ठता और सराहनीय सेवा को मान्यता दी गई है।\n• महत्व व प्रभाव: केरल में शीर्ष-स्तरीय नौकरशाही नेतृत्व को मजबूत करता है, विभिन्न विभागों में सुव्यवस्थित कार्यकारी नीति कार्यान्वयन सुनिश्चित करता है।\n• परीक्षा बिंदु: IAS कैडर नियम, सिविल सेवा में शीर्ष वेतनमान पदोन्नति और राज्य मंत्रिमंडल की प्रशासनिक शासन प्रक्रियाएं।\n• अतिरिक्त तथ्य:\n➤ घटना तिथि व संदर्भ: 22 Dec 2026, जब केरल मंत्रिमंडल ने पांच IAS अधिकारियों की पदोन्नति को मंजूरी दी।\n➤ प्रमुख नियुक्ति: मुख्य सचिव ग्रेड में पदोन्नत पांच अधिकारियों में प्रख्यात नौकरशाह राजू नारायण स्वामी शामिल।\n➤ परीक्षा बिंदु: IAS कैडर नियम, सिविल सेवा में शीर्ष वेतनमान पदोन्नति और राज्य मंत्रिमंडल की प्रशासनिक शासन प्रक्रियाएं।\n• आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
+      "lang_hi": "केरल मंत्रिमंडल ने पांच आईएएस अधिकारियों के लिए मुख्य सचिव ग्रेड को दी मंजूरी",
+      "additional_facts": [
+        "Event Date & Context: 22 Dec 2026, when the Kerala Cabinet cleared the elevation of five IAS officers.",
+        "Key Appointee: Includes notable bureaucrat Raju Narayana Swamy among the five IAS officers elevated to the Chief Secretary grade.",
+        "Exam Point: IAS cadre rules, apex scale promotions in civil services, and state cabinet administrative governance procedures."
+      ],
+      "additional_facts_hi": [
+        "घटना तिथि व संदर्भ: 22 Dec 2026, जब केरल मंत्रिमंडल ने पांच IAS अधिकारियों की पदोन्नति को मंजूरी दी।",
+        "प्रमुख नियुक्ति: मुख्य सचिव ग्रेड में पदोन्नत पांच अधिकारियों में प्रख्यात नौकरशाह राजू नारायण स्वामी शामिल।",
+        "परीक्षा बिंदु: IAS कैडर नियम, सिविल सेवा में शीर्ष वेतनमान पदोन्नति और राज्य मंत्रिमंडल की प्रशासनिक शासन प्रक्रियाएं।"
+      ],
+      "official_source_url": "https://www.greentribunal.gov.in/",
+      "official_source_domain": "greentribunal.gov.in",
+      "official_source_urls": [
+        "https://www.greentribunal.gov.in/",
+        "https://csharyana.gov.in/",
+        "https://haryanaassembly.gov.in/"
+      ],
+      "official_source_domains": [
+        "greentribunal.gov.in",
+        "csharyana.gov.in",
+        "haryanaassembly.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "greentribunal.gov.in",
+          "label": "www.greentribunal.gov.in",
+          "url": "https://www.greentribunal.gov.in/"
+        },
+        {
+          "domain": "csharyana.gov.in",
+          "label": "www.csharyana.gov.in",
+          "url": "https://csharyana.gov.in/"
+        },
+        {
+          "domain": "haryanaassembly.gov.in",
+          "label": "www.haryanaassembly.gov.in",
+          "url": "https://haryanaassembly.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
       "date": "21 Dec 2026",
       "region": "Haryana",
       "category": "Infrastructure & Accidents",
@@ -3560,8 +4160,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -3682,11 +4284,10 @@
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Indian Express"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "merged_updated": true,
       "no_word_cap": true
     },
@@ -3746,8 +4347,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -3942,68 +4545,6 @@
     },
     {
       "date": "21 Dec 2026",
-      "region": "India",
-      "category": "Polity & Judiciary",
-      "source_badge": "CA",
-      "is_pib": false,
-      "no_word_cap": false,
-      "is_haryana_roster": false,
-      "title": "Karnataka Gives Statutory Recognition to Official State Flag and Emblem",
-      "title_hi": "कर्नाटक ने आधिकारिक राज्य ध्वज और प्रतीक को दी वैधानिक मान्यता",
-      "details": "• Event Date & Context: 21 Dec 2026 — Karnataka Legislative Assembly unanimously passed the State Symbols Bill, granting statutory recognition to the official State flag and emblem.\n• Major Highlights & Figures: The law criminalizes the misuse or desecration of the official State flag, prescribing strict penalties including a jail term. It takes effect upon notification in the Official Gazette.\n• Significance / Impact: This move strengthens regional identity and cultural federalism within the constitutional framework, providing a legal shield for official symbols representing Karnataka's heritage.\n• Exam Point: State legislature powers concerning public order and state insignia draw validity under the Seventh Schedule (State List) of the Constitution of India.\n• Additional Facts:\n➤ The Karnataka Legislative Assembly unanimously passed the State Symbols Bill on 21 Dec 2026.\n➤ The legislation criminalizes the misuse or desecration of the official State flag, prescribing jail terms.\n➤ State insignia powers draw validity under the Seventh Schedule State List of the Constitution of India.\n• Official Website: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 21 Dec 2026 — कर्नाटक विधानसभा ने सर्वसम्मति से 'राज्य प्रतीक विधेयक' पारित कर आधिकारिक राज्य ध्वज और प्रतीक को वैधानिक मान्यता दी।\n• प्रमुख तथ्य व आँकड़े: यह कानून ध्वज के दुरुपयोग या अनादर को अपराध घोषित करता है, जिसमें जेल की सजा सहित कड़े दंड का प्रावधान है। यह राजपत्र में अधिसूचना पर लागू होगा।\n• महत्व व प्रभाव: यह कदम संवैधानिक ढाँचे के भीतर क्षेत्रीय पहचान और सांस्कृतिक संघवाद को मजबूत करता है, तथा कर्नाटक की विरासत के आधिकारिक प्रतीकों को कानूनी सुरक्षा देता है।\n• परीक्षा बिंदु: सार्वजनिक व्यवस्था और राज्य प्रतीकों से संबंधित राज्य विधानमंडल की शक्तियाँ भारत के संविधान की सातवीं अनुसूची (राज्य सूची) के अंतर्गत आती हैं।\n• अतिरिक्त तथ्य:\n➤ कर्नाटक विधानसभा ने 21 Dec 2026 को सर्वसम्मति से राज्य प्रतीक विधेयक पारित किया।\n➤ यह नया कानून आधिकारिक राज्य ध्वज के दुरुपयोग या अनादर को अपराध घोषित करता है, जिसमें जेल की सजा का प्रावधान है।\n➤ राज्य प्रतीकों से संबंधित शक्तियाँ भारत के संविधान की सातवीं अनुसूची की राज्य सूची के अंतर्गत आती हैं।\n• आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
-      "lang_hi": "कर्नाटक ने आधिकारिक राज्य ध्वज और प्रतीक को दी वैधानिक मान्यता",
-      "additional_facts": [
-        "The Karnataka Legislative Assembly unanimously passed the State Symbols Bill on 21 Dec 2026.",
-        "The legislation criminalizes the misuse or desecration of the official State flag, prescribing jail terms.",
-        "State insignia powers draw validity under the Seventh Schedule State List of the Constitution of India."
-      ],
-      "additional_facts_hi": [
-        "कर्नाटक विधानसभा ने 21 Dec 2026 को सर्वसम्मति से राज्य प्रतीक विधेयक पारित किया।",
-        "यह नया कानून आधिकारिक राज्य ध्वज के दुरुपयोग या अनादर को अपराध घोषित करता है, जिसमें जेल की सजा का प्रावधान है।",
-        "राज्य प्रतीकों से संबंधित शक्तियाँ भारत के संविधान की सातवीं अनुसूची की राज्य सूची के अंतर्गत आती हैं।"
-      ],
-      "official_source_url": "https://www.greentribunal.gov.in/",
-      "official_source_domain": "greentribunal.gov.in",
-      "official_source_urls": [
-        "https://www.greentribunal.gov.in/",
-        "https://csharyana.gov.in/",
-        "https://haryanaassembly.gov.in/"
-      ],
-      "official_source_domains": [
-        "greentribunal.gov.in",
-        "csharyana.gov.in",
-        "haryanaassembly.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "greentribunal.gov.in",
-          "label": "www.greentribunal.gov.in",
-          "url": "https://www.greentribunal.gov.in/"
-        },
-        {
-          "domain": "csharyana.gov.in",
-          "label": "www.csharyana.gov.in",
-          "url": "https://csharyana.gov.in/"
-        },
-        {
-          "domain": "haryanaassembly.gov.in",
-          "label": "www.haryanaassembly.gov.in",
-          "url": "https://haryanaassembly.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
-    },
-    {
-      "date": "21 Dec 2026",
       "region": "Haryana",
       "category": "Appointments & Governance",
       "source_badge": "CA",
@@ -4169,12 +4710,10 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.indiabudget.gov.in/",
       "verified_sources": [
-        "LiveMint",
-        "Indian Express",
         "The Hindu"
       ],
-      "source_verification_count": 3,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "21 Dec 2026",
@@ -4231,11 +4770,10 @@
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "21 Dec 2026",
@@ -4416,11 +4954,10 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "Indian Express",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "21 Dec 2026",
@@ -4472,11 +5009,10 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Indian Express"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "21 Dec 2026",
@@ -4645,11 +5181,10 @@
       "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.education.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Indian Express"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "21 Dec 2026",
@@ -4831,8 +5366,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://moef.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -4954,11 +5491,10 @@
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "21 Dec 2026",
@@ -5017,12 +5553,10 @@
       "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
       "verified_sources": [
-        "LiveMint",
-        "The Hindu",
-        "Indian Express"
+        "The Hindu"
       ],
-      "source_verification_count": 3,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "20 Dec 2026",
@@ -5139,8 +5673,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "no_word_cap": true
@@ -5261,11 +5797,10 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "verified_sources": [
-        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "merged_updated": true
     },
     {
@@ -5863,69 +6398,6 @@
     },
     {
       "date": "20 Dec 2026",
-      "region": "India",
-      "category": "Polity & Governance",
-      "source_badge": "CA",
-      "is_pib": false,
-      "no_word_cap": false,
-      "is_haryana_roster": false,
-      "title": "West Bengal Draft Voter List Places Total Electorate at 6.85 Crore",
-      "title_hi": "पश्चिम बंगाल की मतदाता सूची के अनुसार कुल मतदाताओं की संख्या 6.85 करोड़ दर्ज",
-      "details": "• Event Date & Context: 20 Dec 2026 — The Election Commission released the draft voter list for West Bengal, placing the state's total electorate at approximately 6.85 crore voters.\n• Major Highlights & Figures: Among the various districts, South 24 Parganas accounts for the highest number of electors, followed by Hooghly with 44.12 lakh, Nadia with 39.74 lakh, and Purba Bardhaman with 37.90 lakh electors.\n• Significance / Impact: Draft voter lists serve as a vital administrative baseline for political parties, claims and objections filing, and ensuring electoral roll purity ahead of upcoming general elections.\n• Exam Point: Relevant for UPSC GS Paper II (Indian Polity, Representation of People Act).\n• Additional Facts:\n➤ The total electorate in West Bengal's draft voter list is placed at approximately 6.85 crore.\n➤ South 24 Parganas accounts for the highest number of electors among all districts.\n➤ Hooghly has 44.12 lakh electors, Nadia has 39.74 lakh, and Purba Bardhaman has 37.90 lakh electors.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — चुनाव आयोग ने पश्चिम बंगाल के लिए मतदाता सूची का मसौदा जारी किया, जिसके तहत राज्य में कुल मतदाताओं की संख्या लगभग 6.85 करोड़ दर्ज की गई है।\n• प्रमुख तथ्य व आँकड़े: विभिन्न जिलों में, दक्षिण 24 परगना में सबसे अधिक मतदाता हैं, इसके बाद हुगली में 44.12 लाख, नादिया में 39.74 लाख और पूर्व बर्द्धमान में 37.90 लाख मतदाता हैं।\n• महत्व व प्रभाव: मतदाता सूची का मसौदा राजनीतिक दलों के लिए चुनावी तैयारियों, दावे और आपत्तियां दर्ज कराने और मतदाता सूची की शुद्धता सुनिश्चित करने का एक प्रशासनिक आधार है।\n• परीक्षा बिंदु: यूपीएससी जीएस पेपर II (भारतीय राजव्यवस्था, जनप्रतिनिधित्व अधिनियम) के लिए प्रासंगिक।\n• अतिरिक्त तथ्य:\n➤ पश्चिम बंगाल की मतदाता सूची के मसौदे में कुल मतदाताओं की संख्या लगभग 6.85 करोड़ दर्ज की गई है।\n➤ सभी जिलों में दक्षिण 24 परगना में सबसे अधिक मतदाता हैं।\n➤ हुगली में 44.12 लाख, नादिया में 39.74 लाख और पूर्व बर्द्धमान में 37.90 लाख मतदाता हैं।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "lang_hi": "पश्चिम बंगाल की मतदाता सूची के अनुसार कुल मतदाताओं की संख्या 6.85 करोड़ दर्ज",
-      "additional_facts": [
-        "The total electorate in West Bengal's draft voter list is placed at approximately 6.85 crore.",
-        "South 24 Parganas accounts for the highest number of electors among all districts.",
-        "Hooghly has 44.12 lakh electors, Nadia has 39.74 lakh, and Purba Bardhaman has 37.90 lakh electors."
-      ],
-      "additional_facts_hi": [
-        "पश्चिम बंगाल की मतदाता सूची के मसौदे में कुल मतदाताओं की संख्या लगभग 6.85 करोड़ दर्ज की गई है।",
-        "सभी जिलों में दक्षिण 24 परगना में सबसे अधिक मतदाता हैं।",
-        "हुगली में 44.12 लाख, नादिया में 39.74 लाख और पूर्व बर्द्धमान में 37.90 लाख मतदाता हैं।"
-      ],
-      "official_source_url": "https://www.education.gov.in/",
-      "official_source_domain": "education.gov.in",
-      "official_source_urls": [
-        "https://www.education.gov.in/",
-        "https://indiacode.gov.in",
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-      ],
-      "official_source_domains": [
-        "education.gov.in",
-        "indiacode.gov.in",
-        "pib.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "education.gov.in",
-          "label": "www.education.gov.in",
-          "url": "https://www.education.gov.in/"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
-        },
-        {
-          "domain": "pib.gov.in",
-          "label": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu",
-        "Indian Express"
-      ],
-      "source_verification_count": 2,
-      "cross_verified": true
-    },
-    {
-      "date": "20 Dec 2026",
       "region": "Haryana",
       "category": "Education & Social Welfare",
       "source_badge": "CA",
@@ -5979,11 +6451,10 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "20 Dec 2026",
@@ -6268,11 +6739,10 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Indian Express"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "19 Dec 2026",
@@ -6443,67 +6913,6 @@
     {
       "date": "19 Dec 2026",
       "region": "India",
-      "category": "Law & Justice",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Delhi Police Registers FIR Against Sonia Gandhi Over 1980 Voter List Entry",
-      "title_hi": "1980 की मतदाता सूची प्रविष्टि को लेकर दिल्ली पुलिस ने सोनिया गांधी के खिलाफ एफआईआर दर्ज की",
-      "details": "• Event Date & Context: 19 Dec 2026 — Complying with a local court's judicial directives, the Delhi Police registered an FIR against senior political leader Sonia Gandhi regarding her electoral roll inclusion in 1980.\n• Major Highlights & Figures: The complaint alleges that her name figured in the New Delhi electoral rolls three years prior to her formally acquiring Indian citizenship status in 1983.\n• Significance / Impact: The case initiates a high-stakes judicial scrutiny concerning statutory compliance under citizenship and representation of the people legal frameworks in India.\n• Exam Point: Indian citizenship acquisition for foreign nationals is governed primarily by Section 5 of the Citizenship Act, 1955, while electoral rolls are regulated under the Representation of the People Act, 1950.\n• Additional Facts:\n➤ Delhi Police registered an FIR against Sonia Gandhi on 19 Dec 2026, complying with a local court's judicial directives.\n➤ The case relates to her electoral roll inclusion in New Delhi in 1980 prior to acquiring Indian citizenship in 1983.\n➤ Indian citizenship acquisition for foreign nationals is governed by Section 5 of the Citizenship Act, 1955.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — एक स्थानीय अदालत के न्यायिक निर्देशों का पालन करते हुए, दिल्ली पुलिस ने वरिष्ठ राजनीतिक नेता सोनिया गांधी के खिलाफ 1980 में मतदाता सूची में नाम शामिल होने के संबंध में एफआईआर दर्ज की है।\n• प्रमुख तथ्य व आँकड़े: शिकायत में आरोप लगाया गया है कि 1983 में औपचारिक रूप से भारतीय नागरिकता प्राप्त करने से तीन साल पहले नई दिल्ली की मतदाता सूची में उनका नाम आया था।\n• महत्व व प्रभाव: यह मामला भारत में नागरिकता और जनप्रतिनिधित्व कानूनी ढाबे के तहत वैधानिक अनुपालन से जुड़ी उच्च-स्तरीय न्यायिक जांच शुरू करता है।\n• परीक्षा बिंदु: विदेशी नागरिकों के लिए भारतीय नागरिकता का अधिग्रहण मुख्य रूप से नागरिकता अधिनियम, 1955 की धारा 5 द्वारा शासित होता है।\n• अतिरिक्त तथ्य:\n➤ दिल्ली पुलिस ने 19 दिसंबर 2026 को एक स्थानीय अदालत के न्यायिक निर्देशों का पालन करते हुए सोनिया गांधी के खिलाफ एफआईआर दर्ज की।\n➤ यह मामला 1983 में नागरिकता प्राप्त करने से पहले 1980 में नई दिल्ली की मतदाता सूची में नाम होने से संबंधित है।\n➤ विदेशी नागरिकों के लिए भारतीय नागरिकता का अधिग्रहण नागरिकता अधिनियम, 1955 की धारा 5 द्वारा शासित होता है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "lang_hi": "1980 की मतदाता सूची प्रविष्टि को लेकर दिल्ली पुलिस ने सोनिया गांधी के खिलाफ एफआईआर दर्ज की",
-      "additional_facts": [
-        "Delhi Police registered an FIR against Sonia Gandhi on 19 Dec 2026, complying with a local court's judicial directives.",
-        "The case relates to her electoral roll inclusion in New Delhi in 1980 prior to acquiring Indian citizenship in 1983.",
-        "Indian citizenship acquisition for foreign nationals is governed by Section 5 of the Citizenship Act, 1955."
-      ],
-      "additional_facts_hi": [
-        "दिल्ली पुलिस ने 19 दिसंबर 2026 को एक स्थानीय अदालत के न्यायिक निर्देशों का पालन करते हुए सोनिया गांधी के खिलाफ एफआईआर दर्ज की।",
-        "यह मामला 1983 में नागरिकता प्राप्त करने से पहले 1980 में नई दिल्ली की मतदाता सूची में नाम होने से संबंधित है।",
-        "विदेशी नागरिकों के लिए भारतीय नागरिकता का अधिग्रहण नागरिकता अधिनियम, 1955 की धारा 5 द्वारा शासित होता है।"
-      ],
-      "official_source_url": "https://www.education.gov.in/",
-      "official_source_domain": "education.gov.in",
-      "official_source_urls": [
-        "https://www.education.gov.in/",
-        "https://indiacode.gov.in",
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-      ],
-      "official_source_domains": [
-        "education.gov.in",
-        "indiacode.gov.in",
-        "pib.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "education.gov.in",
-          "label": "www.education.gov.in",
-          "url": "https://www.education.gov.in/"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
-        },
-        {
-          "domain": "pib.gov.in",
-          "label": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu",
-        "Indian Express"
-      ],
-      "source_verification_count": 2,
-      "cross_verified": true
-    },
-    {
-      "date": "19 Dec 2026",
-      "region": "India",
       "category": "Sports",
       "source_badge": "CA",
       "is_pib": false,
@@ -6615,11 +7024,10 @@
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Indian Express"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "19 Dec 2026",
@@ -6676,11 +7084,10 @@
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu",
-        "Indian Express"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "no_word_cap": true
     },
     {
@@ -6857,11 +7264,10 @@
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
       "verified_sources": [
-        "The Hindu",
-        "Indian Express"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "19 Dec 2026",
@@ -7038,11 +7444,10 @@
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Indian Express"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "19 Dec 2026",
@@ -7099,11 +7504,10 @@
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "19 Dec 2026",
@@ -7219,8 +7623,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -7457,11 +7863,10 @@
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu",
-        "Indian Express"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "19 Dec 2026",
@@ -7518,11 +7923,10 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.commerce.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "19 Dec 2026",
@@ -7579,11 +7983,10 @@
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://highcourtchd.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://highcourtchd.gov.in/, https://www.haryana.gov.in",
       "verified_sources": [
-        "Indian Express",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "19 Dec 2026",
@@ -7700,11 +8103,10 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Indian Express"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "no_word_cap": true
     },
     {
@@ -7754,8 +8156,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -7986,11 +8390,10 @@
       "official_source_label": "Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Indian Express"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "18 Dec 2026",
@@ -8468,11 +8871,10 @@
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.education.gov.in/, https://www.drdo.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/, https://www.drdo.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Indian Express"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "18 Dec 2026",
@@ -8768,11 +9170,10 @@
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://moef.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Indian Express"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "18 Dec 2026",
@@ -9002,11 +9403,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.sci.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.sci.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Indian Express"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -9064,12 +9464,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.gstcouncil.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.gstcouncil.gov.in/, https://www.mod.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint",
-        "Indian Express"
+        "The Hindu"
       ],
-      "source_verification_count": 3,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [],
@@ -9130,6 +9528,160 @@
       "additional_facts": [],
       "additional_facts_hi": [],
       "merged_updated": true
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Economy & Public Distribution",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Cabinet Approves Major Modernisation and Transformation Scheme for Public Distribution System",
+      "title_hi": "मंत्रिमंडल ने सार्वजनिक वितरण प्रणाली के आधुनिकीकरण और परिवर्तन के लिए प्रमुख योजना को मंजूरी दी",
+      "details": "• Key Event Date(s) & Timeline: The Union Cabinet approved the comprehensive modernization and transformation scheme on 21-22 December 2026, targeting infrastructure and digital upgrade of the public delivery apparatus.\n• Background & Context: The initiative addresses persistent logistical bottlenecks, administrative inefficiencies, and leakages within traditional distribution architecture, scaling up technological integration across fair price shops.\n• Key Provisions, Figures & Category Breakdown: The Union Cabinet approved the massive Rs 25,530 crore SARTHAK-PDS scheme, focusing on end-to-end computerisation, automated grain dispensing machines, upgraded warehousing, and real-time supply chain tracking.\n• Institutional, Policy & Legal Linkages: Implemented in tandem with the National Food Security Act (NFSA) framework, bridging gaps between central godowns and last-mile beneficiary touchpoints.\n• Regional & Sectoral Impact: Expected to significantly reduce transit losses, curb corruption, and secure nutritional entitlements for millions of beneficiaries nationwide across urban and rural tiers.\n• Additional Points: Integrates modern data analytics and Aadhaar-authenticated biometric verification nodes to establish a fully transparent and accountable food distribution matrix.\n• Exam Perspective: Essential for General Studies Paper-II (Government Policies & Interventions) and Paper-III (Inclusive Growth & PDS Management).\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
+      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: केंद्रीय मंत्रिमंडल ने 21-22 दिसंबर 2026 को सार्वजनिक वितरण प्रणाली के बुनियादी ढांचा और डिजिटल उन्नयन के लिए इस व्यापक आधुनिकीकरण योजना को मंजूरी दी।\n• पृष्ठभूमि एवं संदर्भ: इस पहल का उद्देश्य पारंपरिक वितरण संरचना के भीतर लगातार बनी रहने वाली लॉजिस्टिक बाधाओं, प्रशासनिक अकुशलताओं और लीकेज को दूर करना है।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: केंद्रीय मंत्रिमंडल ने 25,530 करोड़ रुपये की SARTHAK-PDS योजना को मंजूरी दी है, जो एंड-टू-एंड कंप्यूटरीकरण, स्वचालित अनाज वितरण मशीनों, उन्नत गोदामों और वास्तविक समय आपूर्ति श्रृंखला पर केंद्रित है।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: इसे राष्ट्रीय खाद्य सुरक्षा अधिनियम (NFSA) ढांचे के साथ जोड़ा गया है ताकि केंद्रीय गोदामों और अंतिम छोर के लाभार्थियों के बीच की खाई को पाटा जा सके।\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: इससे पारगमन घाटे में भारी कमी आने, भ्रष्टाचार पर अंकुश लगने और देश भर के शहरी व ग्रामीण क्षेत्रों के लाखों लाभार्थियों की पोषण सुरक्षा सुनिश्चित होने की उम्मीद है।\n• अतिरिक्त बिंदु: यह पूरी तरह से पारदर्शी और जवाबदेह खाद्य वितरण मैट्रिक्स स्थापित करने के लिए आधुनिक डेटा एनालिटिक्स और आधार-प्रमाणित बायोमेट्रिक सत्यापन नोड्स को एकीकृत करता है।\n• परीक्षा दृष्टिकोण: सामान्य अध्ययन प्रश्नपत्र-II (सरकारी नीतियां और हस्तक्षेप) और प्रश्नपत्र-III (समावेशी विकास और PDS प्रबंधन) के लिए अत्यंत महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
+      "lang_hi": "मंत्रिमंडल ने सार्वजनिक वितरण प्रणाली के आधुनिकीकरण और परिवर्तन के लिए प्रमुख योजना को मंजूरी दी",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.india.gov.in/",
+        "https://www.education.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "india.gov.in",
+        "education.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Governance & Security",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Ministry of Home Affairs Issues Stringent Rules Barring Foreigners and OCIs from Anti-Government Protests",
+      "title_hi": "गृह मंत्रालय ने विदेशियों और OCI कार्डधारकों के सरकार विरोधी प्रदर्शनों में शामिल होने पर रोक लगाने के लिए कड़े नियम जारी किए",
+      "details": "• Key Event Date(s) & Timeline: The Ministry of Home Affairs (MHA) promulgated and notified the stringent regulatory updates and visa condition guidelines effective around 21-22 December 2026.\n• Background & Context: The rules come in wake of ongoing administrative reviews regarding compliance with visa manuals, travel terms, and sovereign security parameters governing foreign nationals residing or travelling within India.\n• Key Provisions, Figures & Category Breakdown: Under the revised directives, foreign nationals and Overseas Citizens of India (OCIs) participating directly or indirectly in local anti-government agitations, political stirs, or demonstrations will face immediate cancellation of stay permits, blacklisting, and deportation. Additionally, stringent provisions were introduced prohibiting individuals from knowingly employing or providing accommodation to illegal migrants.\n• Institutional, Policy & Legal Linkages: Enforced via the Foreigners Act, Passport (Entry into India) Rules, and relevant visa manual provisions monitored closely by the Bureau of Immigration.\n• Regional & Sectoral Impact: Direct ramifications for foreign students, researchers, journalists, and diaspora personnel operating across various states, reinforcing strict adherence to domestic non-interference norms.\n• Additional Points: Highlights the state's zero-tolerance stance towards foreign interference in internal law-and-order and domestic political discourse.\n• Exam Perspective: Crucial for General Studies Paper-II (Internal Security, Polity, Governance, and Visa/Immigration Jurisprudence).\n• Official Website: https://www.mha.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/",
+      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: गृह मंत्रालय (MHA) ने 21-22 दिसंबर 2026 के आसपास इन कड़े नियामक संशोधनों और वीजा शर्त दिशानिर्देशों को अधिसूचित किया।\n• पृष्ठभूमि एवं संदर्भ: ये नियम भारत में रहने या यात्रा करने वाले विदेशी नागरिकों पर लागू वीजा नियमावली, यात्रा शर्तों और संप्रभु सुरक्षा मापदंडों के अनुपालन की चल रही प्रशासनिक समीक्षाओं के बीच आए हैं।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: संशोधित दिशा-निर्देशों के तहत, स्थानीय सरकार विरोधी आंदोलनों, राजनीतिक प्रदर्शनों में प्रत्यक्ष या अप्रत्यक्ष रूप से भाग लेने वाले विदेशी नागरिकों और भारत के विदेशी नागरिकों (OCI) को तत्काल निवास परमिट रद्द किए जाने, ब्लैकलिस्टिंग और निर्वासन का सामना करना पड़ेगा। इसके अतिरिक्त, अवैध प्रवासियों को जानबूझकर रोजगार देने या आवास प्रदान करने वाले व्यक्तियों पर कड़े प्रतिबंध लगाए गए हैं।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: इसे विदेशी अधिनियम (Foreigners Act), पासपोर्ट (भारत में प्रवेश) नियम और आव्रजन ब्यूरो द्वारा बारीकी से निगरानी किए जाने वाले वीजा प्रावधानों के माध्यम से लागू किया गया है।\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: विभिन्न राज्यों में काम कर रहे विदेशी छात्रों, शोधकर्ताओं, पत्रकारों और प्रवासी कर्मियों के लिए प्रत्यक्ष निहितार्थ हैं, जो घरेलू अहस्तक्षेप मानदंडों के सख्त पालन को मजबूत करते हैं।\n• अतिरिक्त बिंदु: यह आंतरिक कानून-व्यवस्था और घरेलू राजनीतिक संवाद में विदेशी हस्तक्षेप के प्रति राज्य के शून्य-सहिष्णुता के रुख को उजागर करता है।\n• परीक्षा दृष्टिकोण: सामान्य अध्ययन प्रश्नपत्र-II (आंतरिक सुरक्षा, राजव्यवस्था, शासन और वीजा/आव्रजन न्यायशास्त्र) के लिए महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://www.mha.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/",
+      "lang_hi": "गृह मंत्रालय ने विदेशियों और OCI कार्डधारकों के सरकार विरोधी प्रदर्शनों में शामिल होने पर रोक लगाने के लिए कड़े नियम जारी किए",
+      "official_source_url": "https://www.mha.gov.in/",
+      "official_source_domain": "mha.gov.in",
+      "official_source_urls": [
+        "https://www.mha.gov.in/",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.education.gov.in/"
+      ],
+      "official_source_domains": [
+        "mha.gov.in",
+        "pib.gov.in",
+        "education.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mha.gov.in",
+          "label": "www.mha.gov.in",
+          "url": "https://www.mha.gov.in/"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.mha.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mha.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "State Polity & Regional Legislation",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Karnataka Legislative Assembly Grants Statutory Recognition to Official State Flag and Emblem",
+      "title_hi": "कर्नाटक विधानसभा ने आधिकारिक राज्य ध्वज और प्रतीक को वैधानिक मान्यता प्रदान की",
+      "details": "• Key Event Date(s) & Timeline: The legislative milestone was achieved during the Assembly session concluding on or around 21-22 December 2026.\n• Background & Context: Aimed at cementing regional identity and establishing legal protections against unauthorized, disrespectful, or commercial exploitation of recognized state symbols.\n• Key Provisions, Figures & Category Breakdown: The Karnataka Assembly unanimously cleared the State Symbols Bill, giving formal statutory recognition to the official State flag and emblem. The legislation mandates that any misuse, desecration, or unauthorized commercial use of the flag will attract strict penal actions, including a defined jail term. The legislation will come into force on a date notified by the State government in the Official Gazette.\n• Institutional, Policy & Legal Linkages: Enacted via state legislative competence under the Constitution of India, aligning with regional cultural aspirations while maintaining constitutional federal harmony.\n• Regional & Sectoral Impact: Empowers local law enforcement and administrative agencies across Karnataka to penalize flagrant violations of regional identity markers.\n• Additional Points: Demonstrates the resurgence of distinct regional symbolisms within India's cooperative federal framework.\n• Exam Perspective: Important for General Studies Paper-II (Indian Constitution, Federalism, State Legislature Powers) and Polity sections.\n• Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.education.gov.in/",
+      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: यह विधायी मील का पत्थर 21-22 दिसंबर 2026 के आसपास समाप्त हुए विधानसभा सत्र के दौरान हासिल किया गया।\n• पृष्ठभूमि एवं संदर्भ: इसका उद्देश्य क्षेत्रीय पहचान को मजबूत करना और मान्यता प्राप्त राज्य प्रतीकों के अनधिकृत, अपमानजनक या व्यावसायिक शोषण के खिलाफ कानूनी सुरक्षा स्थापित करना है।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: कर्नाटक विधानसभा ने राज्य प्रतीक विधेयक (State Symbols Bill) को सर्वसम्मति से पारित कर दिया, जिससे आधिकारिक राज्य ध्वज और प्रतीक को औपचारिक वैधानिक मान्यता मिल गई। इस कानून में यह अनिवार्य किया गया है कि ध्वज के किसी भी दुरुपयोग, अनादर या अनधिकृत व्यावसायिक उपयोग पर एक निश्चित जेल की सजा सहित कड़े दंडनीय उपाय किए जाएंगे। यह कानून राज्य सरकार द्वारा आधिकारिक राजपत्र में अधिसूचित तिथि से लागू होगा।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: इसे भारत के संविधान के तहत राज्य की विधायी क्षमता के माध्यम से अधिनियमित किया गया है, जो संवैधानिक संघीय समरसता को बनाए रखते हुए क्षेत्रीय सांस्कृतिक आकांक्षाओं के साथ संरेखित है।\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: यह कर्नाटक भर के स्थानीय कानून प्रवर्तन और प्रशासनिक एजेंसियों को क्षेत्रीय पहचान के प्रतीकों के घोर उल्लंघनों पर दंडित करने का अधिकार देता है।\n• अतिरिक्त बिंदु: यह भारत के सहकारी संघवाद के ढांचे के भीतर विशिष्ट क्षेत्रीय प्रतीकों के पुनरुत्थान को प्रदर्शित करता है।\n• परीक्षा दृष्टिकोण: सामान्य अध्ययन प्रश्नपत्र-II (भारतीय संविधान, संघवाद, राज्य विधानमंडल की शक्तियां) और राजव्यवस्था के लिए महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.education.gov.in/",
+      "lang_hi": "कर्नाटक विधानसभा ने आधिकारिक राज्य ध्वज और प्रतीक को वैधानिक मान्यता प्रदान की",
+      "official_source_url": "https://csharyana.gov.in/",
+      "official_source_domain": "csharyana.gov.in",
+      "official_source_urls": [
+        "https://csharyana.gov.in/",
+        "https://haryanaassembly.gov.in/",
+        "https://www.education.gov.in/"
+      ],
+      "official_source_domains": [
+        "csharyana.gov.in",
+        "haryanaassembly.gov.in",
+        "education.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "csharyana.gov.in",
+          "label": "www.csharyana.gov.in",
+          "url": "https://csharyana.gov.in/"
+        },
+        {
+          "domain": "haryanaassembly.gov.in",
+          "label": "www.haryanaassembly.gov.in",
+          "url": "https://haryanaassembly.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.education.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "21 Dec 2026",
@@ -9239,7 +9791,7 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/",
       "verified_sources": [
-        "LiveMint"
+        "The Hindu"
       ],
       "source_verification_count": 1,
       "cross_verified": false,
@@ -9422,11 +9974,10 @@
       "official_source_label": "Official Website: https://fiuindia.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://fiuindia.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -9536,11 +10087,10 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -9641,11 +10191,10 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -10006,8 +10555,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -10213,11 +10764,10 @@
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://sansad.in/ls, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://sansad.in/ls, https://www.mod.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -10422,11 +10972,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -10526,8 +11075,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://dbtindia.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://dbtindia.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -10732,8 +11283,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -10782,8 +11335,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.dst.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.dst.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -10885,11 +11440,10 @@
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu",
-        "Indian Express"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -10938,11 +11492,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "Indian Express",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     }
@@ -11064,8 +11617,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -11243,8 +11798,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://agriwelfare.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -11423,7 +11980,7 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.mospi.gov.in/",
       "verified_sources": [
-        "LiveMint"
+        "The Hindu"
       ],
       "source_verification_count": 1,
       "cross_verified": false
@@ -11483,11 +12040,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.indiabudget.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Indian Express"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "no_word_cap": true
     },
     {
@@ -12006,8 +12562,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -12291,12 +12849,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu",
-        "Indian Express",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 3,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "19 Dec 2026",
@@ -12414,11 +12970,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.niti.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.niti.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu",
-        "Indian Express"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "18 Dec 2026",
@@ -12467,8 +13022,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -12688,8 +13245,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -12802,8 +13361,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -13042,10 +13603,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     }
   ]
 }
