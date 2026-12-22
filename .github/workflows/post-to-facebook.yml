@@ -1,19 +1,26 @@
 name: Post Current Affairs to Facebook
 
 on:
-  schedule:
-    - cron: "30 1,7,13,19 * * *" # 06:30, 12:30, 18:30, 00:30 IST
+  # Keep disabled while code=368 / subcode=1390008 cooldown clears.
+  # After a successful manual test, re-enable with a conservative schedule:
+  # schedule:
+  #   - cron: "30 1,13 * * *" # 06:30 & 18:30 IST
   workflow_dispatch:
     inputs:
       max_posts_per_run:
-        description: "0 = publish all new items, or set a cap (e.g. 10)"
+        description: "0 = all new, or small cap (e.g. 2)"
         required: false
-        default: "10"
+        default: "2"
         type: string
       post_delay_seconds:
-        description: "Seconds to sleep between posts (e.g. 20)"
+        description: "Seconds between posts (e.g. 60)"
         required: false
-        default: "20"
+        default: "60"
+        type: string
+      use_image_tiles:
+        description: "true = render EN/HI PNG tiles via Playwright, false = text post"
+        required: false
+        default: "true"
         type: string
 
 concurrency:
@@ -37,15 +44,20 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Install dependencies
-        run: pip install requests
+      - name: Install dependencies and fonts
+        run: |
+          pip install requests playwright
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends fonts-noto-core fonts-noto-devanagari
+          python -m playwright install --with-deps chromium
 
       - name: Publish new bilingual updates
         env:
           FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
           FACEBOOK_ACCESS_TOKEN: ${{ secrets.FACEBOOK_ACCESS_TOKEN }}
-          MAX_POSTS_PER_RUN: ${{ inputs.max_posts_per_run || '10' }}
-          POST_DELAY_SECONDS: ${{ inputs.post_delay_seconds || '20' }}
+          MAX_POSTS_PER_RUN: ${{ inputs.max_posts_per_run || '2' }}
+          POST_DELAY_SECONDS: ${{ inputs.post_delay_seconds || '60' }}
+          USE_IMAGE_TILES: ${{ inputs.use_image_tiles || 'true' }}
           MAX_AGE_DAYS: "7"
           SIMILARITY_THRESHOLD: "0.72"
         run: python .github/scripts/post_to_facebook.py
