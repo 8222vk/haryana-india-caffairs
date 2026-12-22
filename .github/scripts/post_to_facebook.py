@@ -286,6 +286,24 @@ def is_similar_to_posted(tokens: set[str], posted_fps: list[dict], threshold: fl
     return False
 
 
+def format_graph_error(status_code: int, data: object, raw_text: str) -> str:
+    if isinstance(data, dict) and isinstance(data.get("error"), dict):
+        err = data["error"]
+        parts = [
+            f"HTTP {status_code}",
+            f"type={err.get('type')}",
+            f"code={err.get('code')}",
+            f"subcode={err.get('error_subcode')}",
+            f"message={err.get('message')}",
+        ]
+        if err.get("error_user_title") or err.get("error_user_msg"):
+            parts.append(f"user_msg={err.get('error_user_title')}: {err.get('error_user_msg')}")
+        if err.get("fbtrace_id"):
+            parts.append(f"trace_id={err.get('fbtrace_id')}")
+        return " | ".join(parts)
+    return f"HTTP {status_code} | body={raw_text[:500]}"
+
+
 def publish_post(page_id: str, token: str, message: str) -> None:
     url = f"https://graph.facebook.com/{GRAPH_VERSION}/{page_id}/feed"
     payload = {"message": message, "access_token": token}
@@ -295,21 +313,29 @@ def publish_post(page_id: str, token: str, message: str) -> None:
     if usage:
         print(f"Meta usage header: {usage}")
 
-    data = resp.json() if resp.content else {}
-    if resp.status_code == 429 or (isinstance(data, dict) and data.get("error", {}).get("code") in THROTTLE_CODES):
-        raise RuntimeError(f"Graph API throttled ({resp.status_code}): {data.get('error')}")
+    data: object = {}
+    if resp.content:
+        try:
+            data = resp.json()
+        except ValueError:
+            data = {}
 
-    resp.raise_for_status()
-    if isinstance(data, dict) and "error" in data:
-        raise RuntimeError(f"Graph API error: {data['error']}")
+    err_code = data.get("error", {}).get("code") if isinstance(data, dict) and isinstance(data.get("error"), dict) else None
+    if resp.status_code == 429 or err_code in THROTTLE_CODES:
+        raise RuntimeError(f"Graph API throttled: {format_graph_error(resp.status_code, data, resp.text)}")
+
+    if resp.status_code >= 400 or (isinstance(data, dict) and "error" in data):
+        raise RuntimeError(f"Graph API error: {format_graph_error(resp.status_code, data, resp.text)}")
 
 
 def main() -> None:
     signal.signal(signal.SIGTERM, _handle_stop)
     signal.signal(signal.SIGINT, _handle_stop)
 
-    page_id = os.environ["FACEBOOK_PAGE_ID"].strip()
-    token = os.environ["FACEBOOK_ACCESS_TOKEN"].strip()
+    page_id = os.environ.get("FACEBOOK_PAGE_ID", "").strip()
+    token = os.environ.get("FACEBOOK_ACCESS_TOKEN", "").strip()
+    if not page_id or not token:
+        raise RuntimeError("Missing FACEBOOK_PAGE_ID or FACEBOOK_ACCESS_TOKEN environment variable.")
 
     state = load_state(STATE_FILE)
     posted_ids = set(state["posted_ids"])
