@@ -15,10 +15,15 @@ from render_card import render_post_tiles
 GRAPH_VERSION = "v27.0"
 STATE_FILE = Path(".github/fb_posted_ids.json")
 MAX_FB_CHARS = 6000
-MAX_POSTS_PER_RUN = int(os.environ.get("MAX_POSTS_PER_RUN", "2"))  # 0 = publish all new items
+MAX_POSTS_PER_RUN = int(os.environ.get("MAX_POSTS_PER_RUN", "3"))  # 0 = publish all new items in window
 POST_DELAY_SECONDS = float(os.environ.get("POST_DELAY_SECONDS", "60"))
 USE_IMAGE_TILES = os.environ.get("USE_IMAGE_TILES", "true").strip().lower() in {"1", "true", "yes"}
-MAX_AGE_DAYS = int(os.environ.get("MAX_AGE_DAYS", "7"))
+MAX_AGE_HOURS = float(
+    os.environ.get(
+        "MAX_AGE_HOURS",
+        str(float(os.environ.get("MAX_AGE_DAYS", "1")) * 24),
+    )
+)
 SIMILARITY_THRESHOLD = float(os.environ.get("SIMILARITY_THRESHOLD", "0.72"))
 
 IST = timezone(timedelta(hours=5, minutes=30))
@@ -65,22 +70,27 @@ def clean_list(val: object) -> list[str]:
 def parse_item_date(date_str: str) -> datetime | None:
     if not date_str:
         return None
-    for fmt in ("%d %b %Y", "%d %B %Y", "%Y-%m-%d"):
+    cleaned = date_str.strip()
+    for fmt in ("%d %b %Y", "%d %B %Y", "%Y-%m-%d", "%d-%m-%Y", "%d/%m/%Y"):
         try:
-            return datetime.strptime(date_str.strip(), fmt).replace(tzinfo=IST)
+            return datetime.strptime(cleaned, fmt).replace(tzinfo=IST)
         except ValueError:
             continue
     return None
 
 
-def is_within_window(date_str: str, max_age_days: int) -> bool:
-    if max_age_days <= 0:
+def is_within_window(date_str: str, max_age_hours: float) -> bool:
+    if max_age_hours <= 0:
         return True
     dt = parse_item_date(date_str)
+    # Fail closed on missing/unparseable dates so old/undated backlog entries don't slip in.
     if dt is None:
-        return True
-    cutoff = datetime.now(IST) - timedelta(days=max_age_days)
-    return dt >= cutoff
+        return False
+    now_ist = datetime.now(IST)
+    cutoff = now_ist - timedelta(hours=max_age_hours)
+    # Allow slight clock/timezone skew up to 12h into "today" for date-only strings.
+    upper_bound = now_ist + timedelta(hours=12)
+    return cutoff <= dt <= upper_bound
 
 
 def map_region_label(raw_region: str, source_filename: str, default_label: str) -> str:
@@ -114,6 +124,10 @@ def trim_to_limit(text: str, limit: int) -> str:
     return text[: limit - 3].rsplit(" ", 1)[0] + "..."
 
 
+def normalize_for_hash(text: str) -> str:
+    return re.sub(r"\s+", " ", re.sub(r"[^\w\s\u0900-\u097F]", " ", text.lower())).strip()
+
+
 def normalize_tokens(text: str) -> set[str]:
     cleaned = re.sub(r"[^\w\s\u0900-\u097F]", " ", text.lower())
     return {t for t in cleaned.split() if len(t) > 2 and t not in STOPWORDS}
@@ -129,6 +143,11 @@ def make_entry_id(source_filename: str, kind: str, date_str: str, en_key: str, h
     raw = f"{source_filename}|{kind}|{date_str}|{en_key}|{hi_key}"
     digest = hashlib.sha256(raw.encode("utf-8")).hexdigest()[:16]
     return f"{source_filename}:{kind}:{digest}"
+
+
+def make_content_hash(kind: str, en_key: str, hi_key: str) -> str:
+    raw = f"{kind}|{normalize_for_hash(en_key)}|{normalize_for_hash(hi_key)}"
+    return hashlib.sha256(raw.encode("utf-8")).hexdigest()[:16]
 
 
 def format_facts(facts_en: list[str], facts_hi: list[str]) -> str:
@@ -150,7 +169,7 @@ def build_header(region_label: str, category: str, kind_label: str) -> str:
 
 def build_qa_post(source_filename: str, default_label: str, item: dict) -> dict | None:
     date_str = clean_text(item.get("date"))
-    if not is_within_window(date_str, MAX_AGE_DAYS):
+    if not is_within_window(date_str, MAX_AGE_HOURS):
         return None
 
     q_en = clean_text(item.get("question"))
@@ -184,6 +203,7 @@ def build_qa_post(source_filename: str, default_label: str, item: dict) -> dict 
     tokens = normalize_tokens(f"{q_en} {a_en}")
     return {
         "id": make_entry_id(source_filename, "qa", date_str, q_en, q_hi),
+        "content_hash": make_content_hash("qa", f"{q_en} {a_en}", f"{q_hi} {a_hi}"),
         "kind": "qa",
         "kind_label": "Q&A",
         "label": region_label,
@@ -205,7 +225,7 @@ def build_qa_post(source_filename: str, default_label: str, item: dict) -> dict 
 
 def build_detailed_post(source_filename: str, default_label: str, item: dict) -> dict | None:
     date_str = clean_text(item.get("date"))
-    if not is_within_window(date_str, MAX_AGE_DAYS):
+    if not is_within_window(date_str, MAX_AGE_HOURS):
         return None
 
     title_en = clean_text(item.get("title"))
@@ -233,6 +253,7 @@ def build_detailed_post(source_filename: str, default_label: str, item: dict) ->
     tokens = normalize_tokens(title_en)
     return {
         "id": make_entry_id(source_filename, "detailed", date_str, title_en, title_hi),
+        "content_hash": make_content_hash("detailed", f"{title_en} {details_en}", f"{title_hi} {details_hi}"),
         "kind": "detailed",
         "kind_label": "Detailed",
         "label": region_label,
@@ -274,25 +295,27 @@ def load_posts_from_source(source_filename: str, default_label: str) -> list[dic
 
 def load_state(path: Path) -> dict:
     if not path.exists():
-        return {"posted_ids": [], "fingerprints": []}
+        return {"posted_ids": [], "content_hashes": [], "fingerprints": []}
     raw = json.loads(path.read_text(encoding="utf-8"))
     if isinstance(raw, list):
-        return {"posted_ids": [str(x) for x in raw], "fingerprints": []}
+        return {"posted_ids": [str(x) for x in raw], "content_hashes": [], "fingerprints": []}
     if isinstance(raw, dict):
         return {
             "posted_ids": [str(x) for x in raw.get("posted_ids", []) if isinstance(x, str)],
+            "content_hashes": [str(x) for x in raw.get("content_hashes", []) if isinstance(x, str)],
             "fingerprints": [
                 fp for fp in raw.get("fingerprints", [])
                 if isinstance(fp, dict) and isinstance(fp.get("tokens"), list)
             ],
         }
-    return {"posted_ids": [], "fingerprints": []}
+    return {"posted_ids": [], "content_hashes": [], "fingerprints": []}
 
 
-def save_state(path: Path, posted_ids: set[str], posted_fps: list[dict]) -> None:
+def save_state(path: Path, posted_ids: set[str], content_hashes: set[str], posted_fps: list[dict]) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
     saved_state = {
         "posted_ids": sorted(posted_ids),
+        "content_hashes": sorted(content_hashes)[-2000:],
         "fingerprints": posted_fps[-1000:],
     }
     path.write_text(json.dumps(saved_state, indent=2) + "\n", encoding="utf-8")
@@ -391,6 +414,7 @@ def main() -> None:
 
     state = load_state(STATE_FILE)
     posted_ids = set(state["posted_ids"])
+    content_hashes = set(state["content_hashes"])
     posted_fps = state["fingerprints"]
 
     published_count = 0
@@ -410,7 +434,9 @@ def main() -> None:
                         break
 
                     post_id = post["id"]
-                    if post_id in posted_ids:
+                    content_hash = post["content_hash"]
+
+                    if post_id in posted_ids or content_hash in content_hashes:
                         skipped_dup += 1
                         continue
 
@@ -418,6 +444,7 @@ def main() -> None:
                     if is_similar_to_posted(token_set, posted_fps, SIMILARITY_THRESHOLD):
                         skipped_sim += 1
                         posted_ids.add(post_id)
+                        content_hashes.add(content_hash)
                         state_dirty = True
                         continue
 
@@ -428,11 +455,12 @@ def main() -> None:
                         publish_text_post(page_id, token, post["message"])
 
                     posted_ids.add(post_id)
+                    content_hashes.add(content_hash)
                     posted_fps.append({"date": post["date"], "tokens": post["tokens"]})
                     published_count += 1
                     state_dirty = True
                     print(f"Published {post_id} [{post['label']}] tiles={USE_IMAGE_TILES}")
-                    save_state(STATE_FILE, posted_ids, posted_fps)
+                    save_state(STATE_FILE, posted_ids, content_hashes, posted_fps)
 
                     if POST_DELAY_SECONDS > 0:
                         time.sleep(POST_DELAY_SECONDS)
@@ -443,11 +471,12 @@ def main() -> None:
             fatal_exc = exc
         finally:
             if state_dirty:
-                save_state(STATE_FILE, posted_ids, posted_fps)
+                save_state(STATE_FILE, posted_ids, content_hashes, posted_fps)
 
     print(
         f"Done. Published={published_count}, SkippedExactDup={skipped_dup}, "
-        f"SkippedSimilar={skipped_sim}, Cap={MAX_POSTS_PER_RUN}, Stopped={_STOP_REQUESTED}"
+        f"SkippedSimilar={skipped_sim}, WindowHours={MAX_AGE_HOURS}, "
+        f"Cap={MAX_POSTS_PER_RUN}, Stopped={_STOP_REQUESTED}"
     )
     if fatal_exc is not None:
         print(f"ERROR: {fatal_exc}", file=sys.stderr)
