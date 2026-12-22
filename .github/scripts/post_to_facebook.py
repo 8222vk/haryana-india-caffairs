@@ -2,6 +2,7 @@ import hashlib
 import json
 import os
 import re
+import signal
 import sys
 import time
 from datetime import datetime, timedelta, timezone
@@ -16,6 +17,7 @@ MAX_AGE_DAYS = int(os.environ.get("MAX_AGE_DAYS", "7"))
 SIMILARITY_THRESHOLD = float(os.environ.get("SIMILARITY_THRESHOLD", "0.72"))
 
 IST = timezone(timedelta(hours=5, minutes=30))
+THROTTLE_CODES = {4, 17, 32, 341, 613, 80001}
 
 SOURCES = [
     ("c_affairs.json", "India GK"),
@@ -35,6 +37,14 @@ STOPWORDS = {
     "government", "ministry", "scheme", "programme", "program", "new",
     "update", "highlights", "key", "launched", "approved", "announced",
 }
+
+_STOP_REQUESTED = False
+
+
+def _handle_stop(signum: int, frame: object) -> None:
+    global _STOP_REQUESTED
+    _STOP_REQUESTED = True
+    print(f"Received signal {signum}; finishing checkpoint before exit.", file=sys.stderr)
 
 
 def clean_text(val: object) -> str:
@@ -125,31 +135,12 @@ def format_facts(facts_en: list[str], facts_hi: list[str]) -> str:
     return "\n\n".join(blocks)
 
 
-def load_state(path: Path) -> dict:
-    if not path.exists():
-        return {"posted_ids": [], "fingerprints": []}
-    raw = json.loads(path.read_text(encoding="utf-8"))
-    if isinstance(raw, list):
-        return {"posted_ids": [str(x) for x in raw], "fingerprints": []}
-    if isinstance(raw, dict):
-        return {
-            "posted_ids": [str(x) for x in raw.get("posted_ids", []) if isinstance(x, str)],
-            "fingerprints": [
-                fp for fp in raw.get("fingerprints", [])
-                if isinstance(fp, dict) and isinstance(fp.get("tokens"), list)
-            ],
-        }
-    return {"posted_ids": [], "fingerprints": []}
-
-
-def is_similar_to_posted(tokens: set[str], posted_fps: list[dict], threshold: float) -> bool:
-    if not tokens or threshold >= 1.0:
-        return False
-    for entry in posted_fps[-500:]:
-        prev_tokens = set(entry.get("tokens", []))
-        if jaccard_similarity(tokens, prev_tokens) >= threshold:
-            return True
-    return False
+def build_header(region_label: str, category: str, kind_label: str) -> str:
+    parts = [region_label]
+    if category:
+        parts.append(category)
+    parts.append(kind_label)
+    return "📌 " + " | ".join(parts)
 
 
 def build_qa_post(source_filename: str, default_label: str, item: dict) -> dict | None:
@@ -166,9 +157,7 @@ def build_qa_post(source_filename: str, default_label: str, item: dict) -> dict 
 
     region_label = map_region_label(clean_text(item.get("region")), source_filename, default_label)
     category = clean_text(item.get("category"))
-    header = f"📌 {region_label} • {category} • Q&A" if category else f"📌 {region_label} • Q&A"
-    if date_str:
-        header = f"{header} ({date_str})"
+    header = build_header(region_label, category, "Q&A")
 
     en_block = f"🇬🇧 Q: {q_en}\nAns: {a_en}"
     hi_block = f"🇮🇳 प्रश्न: {q_hi}\nउत्तर: {a_hi}"
@@ -177,9 +166,12 @@ def build_qa_post(source_filename: str, default_label: str, item: dict) -> dict 
         clean_list(item.get("additional_facts_hi")),
     )
 
-    parts = [header, en_block, hi_block]
+    meta_line = f"🗓 {date_str}" if date_str else ""
+    parts = [f"{header}\n{en_block}", hi_block]
     if facts_block:
         parts.append(facts_block)
+    if meta_line:
+        parts.append(meta_line)
     parts.append(DISCLAIMER)
 
     message = trim_to_limit("\n\n".join(parts), MAX_FB_CHARS)
@@ -207,14 +199,18 @@ def build_detailed_post(source_filename: str, default_label: str, item: dict) ->
 
     region_label = map_region_label(clean_text(item.get("region")), source_filename, default_label)
     category = clean_text(item.get("category"))
-    header = f"📌 {region_label} • {category} • Detailed" if category else f"📌 {region_label} • Detailed"
-    if date_str:
-        header = f"{header} ({date_str})"
+    header = build_header(region_label, category, "Detailed")
 
     en_block = f"🇬🇧 {title_en}\n{details_en}"
     hi_block = f"🇮🇳 {title_hi}\n{details_hi}"
-    message = trim_to_limit("\n\n".join([header, en_block, hi_block, DISCLAIMER]), MAX_FB_CHARS)
+    meta_line = f"🗓 {date_str}" if date_str else ""
 
+    parts = [f"{header}\n{en_block}", hi_block]
+    if meta_line:
+        parts.append(meta_line)
+    parts.append(DISCLAIMER)
+
+    message = trim_to_limit("\n\n".join(parts), MAX_FB_CHARS)
     tokens = normalize_tokens(title_en)
     return {
         "id": make_entry_id(source_filename, "detailed", date_str, title_en, title_hi),
@@ -235,7 +231,6 @@ def load_posts_from_source(source_filename: str, default_label: str) -> list[dic
 
     posts: list[dict] = []
 
-    # 1. Q&A cards (short_notes)
     short_notes = data.get("short_notes")
     if isinstance(short_notes, list):
         for item in short_notes:
@@ -244,7 +239,6 @@ def load_posts_from_source(source_filename: str, default_label: str) -> list[dic
                 if built:
                     posts.append(built)
 
-    # 2. Detailed notes (items) — excludes any long-form notes
     items = data.get("items")
     if isinstance(items, list):
         for item in items:
@@ -256,17 +250,64 @@ def load_posts_from_source(source_filename: str, default_label: str) -> list[dic
     return posts
 
 
+def load_state(path: Path) -> dict:
+    if not path.exists():
+        return {"posted_ids": [], "fingerprints": []}
+    raw = json.loads(path.read_text(encoding="utf-8"))
+    if isinstance(raw, list):
+        return {"posted_ids": [str(x) for x in raw], "fingerprints": []}
+    if isinstance(raw, dict):
+        return {
+            "posted_ids": [str(x) for x in raw.get("posted_ids", []) if isinstance(x, str)],
+            "fingerprints": [
+                fp for fp in raw.get("fingerprints", [])
+                if isinstance(fp, dict) and isinstance(fp.get("tokens"), list)
+            ],
+        }
+    return {"posted_ids": [], "fingerprints": []}
+
+
+def save_state(path: Path, posted_ids: set[str], posted_fps: list[dict]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    saved_state = {
+        "posted_ids": sorted(posted_ids),
+        "fingerprints": posted_fps[-1000:],
+    }
+    path.write_text(json.dumps(saved_state, indent=2) + "\n", encoding="utf-8")
+
+
+def is_similar_to_posted(tokens: set[str], posted_fps: list[dict], threshold: float) -> bool:
+    if not tokens or threshold >= 1.0:
+        return False
+    for entry in posted_fps[-500:]:
+        prev_tokens = set(entry.get("tokens", []))
+        if jaccard_similarity(tokens, prev_tokens) >= threshold:
+            return True
+    return False
+
+
 def publish_post(page_id: str, token: str, message: str) -> None:
     url = f"https://graph.facebook.com/{GRAPH_VERSION}/{page_id}/feed"
     payload = {"message": message, "access_token": token}
     resp = requests.post(url, data=payload, timeout=30)
+
+    usage = resp.headers.get("X-App-Usage") or resp.headers.get("X-Business-Use-Case-Usage")
+    if usage:
+        print(f"Meta usage header: {usage}")
+
+    data = resp.json() if resp.content else {}
+    if resp.status_code == 429 or (isinstance(data, dict) and data.get("error", {}).get("code") in THROTTLE_CODES):
+        raise RuntimeError(f"Graph API throttled ({resp.status_code}): {data.get('error')}")
+
     resp.raise_for_status()
-    data = resp.json()
-    if "error" in data:
+    if isinstance(data, dict) and "error" in data:
         raise RuntimeError(f"Graph API error: {data['error']}")
 
 
 def main() -> None:
+    signal.signal(signal.SIGTERM, _handle_stop)
+    signal.signal(signal.SIGINT, _handle_stop)
+
     page_id = os.environ["FACEBOOK_PAGE_ID"].strip()
     token = os.environ["FACEBOOK_ACCESS_TOKEN"].strip()
 
@@ -277,48 +318,54 @@ def main() -> None:
     published_count = 0
     skipped_dup = 0
     skipped_sim = 0
+    state_dirty = False
+    fatal_exc: Exception | None = None
 
-    for source_filename, default_label in SOURCES:
-        for post in load_posts_from_source(source_filename, default_label):
-            if MAX_POSTS_PER_RUN > 0 and published_count >= MAX_POSTS_PER_RUN:
-                break
+    try:
+        for source_filename, default_label in SOURCES:
+            for post in load_posts_from_source(source_filename, default_label):
+                if _STOP_REQUESTED:
+                    break
+                if MAX_POSTS_PER_RUN > 0 and published_count >= MAX_POSTS_PER_RUN:
+                    break
 
-            post_id = post["id"]
-            if post_id in posted_ids:
-                skipped_dup += 1
-                continue
+                post_id = post["id"]
+                if post_id in posted_ids:
+                    skipped_dup += 1
+                    continue
 
-            token_set = set(post["tokens"])
-            if is_similar_to_posted(token_set, posted_fps, SIMILARITY_THRESHOLD):
-                skipped_sim += 1
+                token_set = set(post["tokens"])
+                if is_similar_to_posted(token_set, posted_fps, SIMILARITY_THRESHOLD):
+                    skipped_sim += 1
+                    posted_ids.add(post_id)
+                    state_dirty = True
+                    continue
+
+                publish_post(page_id, token, post["message"])
                 posted_ids.add(post_id)
-                continue
+                posted_fps.append({"date": post["date"], "tokens": post["tokens"]})
+                published_count += 1
+                state_dirty = True
+                print(f"Published {post_id} [{post['label']}]")
+                save_state(STATE_FILE, posted_ids, posted_fps)
+                time.sleep(2)
 
-            publish_post(page_id, token, post["message"])
-            posted_ids.add(post_id)
-            posted_fps.append({"date": post["date"], "tokens": post["tokens"]})
-            published_count += 1
-            print(f"Published {post_id} [{post['label']}]")
-            time.sleep(2)
+            if _STOP_REQUESTED or (MAX_POSTS_PER_RUN > 0 and published_count >= MAX_POSTS_PER_RUN):
+                break
+    except Exception as exc:
+        fatal_exc = exc
+    finally:
+        if state_dirty:
+            save_state(STATE_FILE, posted_ids, posted_fps)
 
-        if MAX_POSTS_PER_RUN > 0 and published_count >= MAX_POSTS_PER_RUN:
-            break
-
-    STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
-    saved_state = {
-        "posted_ids": sorted(posted_ids),
-        "fingerprints": posted_fps[-1000:],
-    }
-    STATE_FILE.write_text(json.dumps(saved_state, indent=2) + "\n", encoding="utf-8")
     print(
         f"Done. Published={published_count}, SkippedExactDup={skipped_dup}, "
-        f"SkippedSimilar={skipped_sim}, Cap={MAX_POSTS_PER_RUN}"
+        f"SkippedSimilar={skipped_sim}, Cap={MAX_POSTS_PER_RUN}, Stopped={_STOP_REQUESTED}"
     )
+    if fatal_exc is not None:
+        print(f"ERROR: {fatal_exc}", file=sys.stderr)
+        sys.exit(1)
 
 
 if __name__ == "__main__":
-    try:
-        main()
-    except Exception as exc:
-        print(f"ERROR: {exc}", file=sys.stderr)
-        sys.exit(1)
+    main()
