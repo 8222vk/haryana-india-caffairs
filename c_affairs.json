@@ -1,25 +1,25 @@
 {
-  "last_successful_run_ist": "2026-12-22T18:24:34.979166+05:30",
-  "last_updated_ist": "22 Dec 2026, 06:24 PM IST",
+  "last_successful_run_ist": "2026-12-23T00:00:55.927852+05:30",
+  "last_updated_ist": "23 Dec 2026, 12:00 AM IST",
   "incremental_lookback_hours": 6,
-  "window": "15 Dec 2026 to 22 Dec 2026",
-  "short_notes_window": "15 Dec 2026 to 22 Dec 2026",
-  "long_form_window": "22 Nov 2026 to 22 Dec 2026",
-  "pib_window": "15 Dec 2026 to 22 Dec 2026",
+  "window": "16 Dec 2026 to 23 Dec 2026",
+  "short_notes_window": "16 Dec 2026 to 23 Dec 2026",
+  "long_form_window": "23 Nov 2026 to 23 Dec 2026",
+  "pib_window": "16 Dec 2026 to 23 Dec 2026",
   "short_notes_mode": "qa",
-  "short_notes_description": "1-Week Exam Q&A (15 Dec 2026 to 22 Dec 2026): Tap 'A' beside the language toggle to show or hide answers & additional facts.",
-  "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (15 Dec 2026 to 22 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
+  "short_notes_description": "1-Week Exam Q&A (16 Dec 2026 to 23 Dec 2026): Tap 'A' beside the language toggle to show or hide answers & additional facts.",
+  "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (16 Dec 2026 to 23 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 160,
-  "total_count": 107,
-  "long_form_count": 45,
+  "short_notes_count": 164,
+  "total_count": 112,
+  "long_form_count": 48,
   "pib_count": 38,
   "short_notes_official_links": [
     {
-      "domain": "education.gov.in",
-      "label": "www.education.gov.in",
-      "url": "https://www.education.gov.in/"
+      "domain": "mod.gov.in",
+      "label": "www.mod.gov.in",
+      "url": "https://www.mod.gov.in/"
     },
     {
       "domain": "pib.gov.in",
@@ -27,14 +27,34 @@
       "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
     },
     {
-      "domain": "meity.gov.in",
-      "label": "www.meity.gov.in",
-      "url": "https://www.meity.gov.in/"
+      "domain": "india.gov.in",
+      "label": "www.india.gov.in",
+      "url": "https://www.india.gov.in/"
     },
     {
-      "domain": "dst.gov.in",
-      "label": "www.dst.gov.in",
-      "url": "https://www.dst.gov.in/"
+      "domain": "csharyana.gov.in",
+      "label": "www.csharyana.gov.in",
+      "url": "https://csharyana.gov.in/"
+    },
+    {
+      "domain": "education.gov.in",
+      "label": "www.education.gov.in",
+      "url": "https://www.education.gov.in/"
+    },
+    {
+      "domain": "rbi.org.in",
+      "label": "www.rbi.org.in",
+      "url": "https://www.rbi.org.in/"
+    },
+    {
+      "domain": "mohfw.gov.in",
+      "label": "www.mohfw.gov.in",
+      "url": "https://www.mohfw.gov.in/"
+    },
+    {
+      "domain": "icmr.gov.in",
+      "label": "www.icmr.gov.in",
+      "url": "https://www.icmr.gov.in/"
     },
     {
       "domain": "yas.gov.in",
@@ -47,6 +67,21 @@
       "url": "https://www.kheloindia.gov.in/"
     },
     {
+      "domain": "commerce.gov.in",
+      "label": "www.commerce.gov.in",
+      "url": "https://www.commerce.gov.in/"
+    },
+    {
+      "domain": "meity.gov.in",
+      "label": "www.meity.gov.in",
+      "url": "https://www.meity.gov.in/"
+    },
+    {
+      "domain": "dst.gov.in",
+      "label": "www.dst.gov.in",
+      "url": "https://www.dst.gov.in/"
+    },
+    {
       "domain": "haryana.gov.in",
       "label": "www.haryana.gov.in",
       "url": "https://www.haryana.gov.in"
@@ -55,16 +90,6 @@
       "domain": "indiabudget.gov.in",
       "label": "www.indiabudget.gov.in",
       "url": "https://www.indiabudget.gov.in/"
-    },
-    {
-      "domain": "india.gov.in",
-      "label": "www.india.gov.in",
-      "url": "https://www.india.gov.in/"
-    },
-    {
-      "domain": "mod.gov.in",
-      "label": "www.mod.gov.in",
-      "url": "https://www.mod.gov.in/"
     },
     {
       "domain": "indiacode.gov.in",
@@ -87,11 +112,6 @@
       "url": "https://moef.gov.in/"
     },
     {
-      "domain": "csharyana.gov.in",
-      "label": "www.csharyana.gov.in",
-      "url": "https://csharyana.gov.in/"
-    },
-    {
       "domain": "haryanaassembly.gov.in",
       "label": "www.haryanaassembly.gov.in",
       "url": "https://haryanaassembly.gov.in/"
@@ -112,21 +132,6 @@
       "url": "https://www.isro.gov.in/"
     },
     {
-      "domain": "mohfw.gov.in",
-      "label": "www.mohfw.gov.in",
-      "url": "https://www.mohfw.gov.in/"
-    },
-    {
-      "domain": "icmr.gov.in",
-      "label": "www.icmr.gov.in",
-      "url": "https://www.icmr.gov.in/"
-    },
-    {
-      "domain": "commerce.gov.in",
-      "label": "www.commerce.gov.in",
-      "url": "https://www.commerce.gov.in/"
-    },
-    {
       "domain": "niti.gov.in",
       "label": "www.niti.gov.in",
       "url": "https://www.niti.gov.in/"
@@ -138,34 +143,215 @@
     }
   ],
   "short_notes_official_urls": [
-    "https://www.education.gov.in/",
+    "https://www.mod.gov.in/",
     "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-    "https://www.meity.gov.in/",
-    "https://www.dst.gov.in/",
+    "https://www.india.gov.in/",
+    "https://csharyana.gov.in/",
+    "https://www.education.gov.in/",
+    "https://www.rbi.org.in/",
+    "https://www.mohfw.gov.in/",
+    "https://www.icmr.gov.in/",
     "http://yas.gov.in/",
     "https://www.kheloindia.gov.in/",
+    "https://www.commerce.gov.in/",
+    "https://www.meity.gov.in/",
+    "https://www.dst.gov.in/",
     "https://www.haryana.gov.in",
     "https://www.indiabudget.gov.in/",
-    "https://www.india.gov.in/",
-    "https://www.mod.gov.in/",
     "https://indiacode.gov.in",
     "https://www.greentribunal.gov.in/",
     "https://www.sci.gov.in/",
     "https://moef.gov.in/",
-    "https://csharyana.gov.in/",
     "https://haryanaassembly.gov.in/",
     "https://agriwelfare.gov.in/",
     "https://icar.org.in/",
     "https://www.isro.gov.in/",
-    "https://www.mohfw.gov.in/",
-    "https://www.icmr.gov.in/",
-    "https://www.commerce.gov.in/",
     "https://www.niti.gov.in/",
     "https://www.mospi.gov.in/"
   ],
   "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body, ministry, or official authority. It is made only for educational purposes. Always verify government schemes, policies, dates, and information through official government websites. We provide some links so you can verify information, and you can also verify information from other official government websites on your own.",
   "short_notes_disclaimer_hi": "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था, मंत्रालय या आधिकारिक प्राधिकरण का प्रतिनिधित्व नहीं करता है। यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, नीतियों, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट के माध्यम से पुष्टि करें। सुविधा के लिए हम कुछ लिंक देते हैं, और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं जानकारी सत्यापित कर सकते हैं।",
   "short_notes": [
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Defence & Security",
+      "question": "The Ministry of Defence signed a contract with which public sector undertaking for two Shakti electronic warfare systems for the Indian Navy?",
+      "question_hi": "रक्षा मंत्रालय ने भारतीय नौसेना के लिए दो शक्ति इलेक्ट्रॉनिक युद्ध प्रणालियों हेतु किस सार्वजनिक क्षेत्र के उपक्रम के साथ अनुबंध पर हस्ताक्षर किए हैं?",
+      "answer": "Bharat Electronics Limited (BEL)",
+      "answer_hi": "भारत इलेक्ट्रॉनिक्स लिमिटेड (BEL)",
+      "text": "The Ministry of Defence signed a contract with which public sector undertaking for two Shakti electronic warfare systems for the Indian Navy?",
+      "text_hi": "रक्षा मंत्रालय ने भारतीय नौसेना के लिए दो शक्ति इलेक्ट्रॉनिक युद्ध प्रणालियों हेतु किस सार्वजनिक क्षेत्र के उपक्रम के साथ अनुबंध पर हस्ताक्षर किए हैं?",
+      "additional_facts": [
+        "The Shakti electronic warfare systems are designed, developed, and manufactured indigenously to boost naval combat effectiveness.",
+        "This procurement aligns with the Indian government's ongoing 'Aatmanirbhar Bharat' initiative in defence production."
+      ],
+      "additional_facts_hi": [
+        "शक्ति इलेक्ट्रॉनिक युद्ध प्रणालियों को नौसेना की युद्ध प्रभावशीलता को बढ़ाने के लिए स्वदेशी रूप से डिजाइन, विकसित और निर्मित किया गया है।",
+        "यह खरीद रक्षा उत्पादन में भारतीय सरकार की 'आत्मनिर्भर भारत' पहल के अनुरूप है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Appointments",
+      "question": "Who has been appointed as India's next High Commissioner to Sri Lanka?",
+      "question_hi": "श्रीलंका में भारत के अगले उच्चायुक्त के रूप में किसे नियुक्त किया गया है?",
+      "answer": "Arindam Bagchi (1995-batch IFS officer)",
+      "answer_hi": "अरिंदम बागची (1995 बैच के आईएफएस अधिकारी)",
+      "text": "Who has been appointed as India's next High Commissioner to Sri Lanka?",
+      "text_hi": "श्रीलंका में भारत के अगले उच्चायुक्त के रूप में किसे नियुक्त किया गया है?",
+      "additional_facts": [
+        "Prior to this appointment, Arindam Bagchi served as the Ministry of External Affairs (MEA) spokesperson and India's UN Envoy to Geneva.",
+        "This appointment follows India's strategic pattern of posting senior-level diplomats to key neighbouring capitals."
+      ],
+      "additional_facts_hi": [
+        "इस नियुक्ति से पहले, अरिंदम बागची विदेश मंत्रालय (MEA) के प्रवक्ता और जिनेवा में भारत के संयुक्त राष्ट्र दूत के रूप में कार्य कर चुके हैं।",
+        "यह नियुक्ति प्रमुख पड़ोसी राजधानियों में वरिष्ठ स्तर के राजनयिकों को भेजने की भारत की रणनीतिक नीति के अनुरूप है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "Haryana",
+      "category": "Appointments & Reshuffles",
+      "question": "Who has been appointed as the Acting Chief Justice of the Punjab and Haryana High Court?",
+      "question_hi": "पंजाब और हरियाणा उच्च न्यायालय के कार्यवाहक मुख्य न्यायाधीश के रूप में किसे नियुक्त किया गया है?",
+      "answer": "Justice Deepak Sibal",
+      "answer_hi": "न्यायमूर्ति दीपक सिबल",
+      "text": "Who has been appointed as the Acting Chief Justice of the Punjab and Haryana High Court?",
+      "text_hi": "पंजाब और हरियाणा उच्च न्यायालय के कार्यवाहक मुख्य न्यायाधीश के रूप में किसे नियुक्त किया गया है?",
+      "additional_facts": [
+        "Justice Deepak Sibal took over administrative and judicial leadership duties following recent structural and judicial transitions in the High Court.",
+        "The Punjab and Haryana High Court exercises jurisdiction over the states of Punjab, Haryana, and the Union Territory of Chandigarh."
+      ],
+      "additional_facts_hi": [
+        "न्यायमूर्ति दीपक सिबल ने उच्च न्यायालय में हालिया प्रशासनिक व न्यायिक बदलावों के बाद प्रशासनिक और न्यायिक नेतृत्व की कमान संभाली है।",
+        "पंजाब और हरियाणा उच्च न्यायालय का अधिकार क्षेत्र पंजाब, हरियाणा और केंद्र शासित प्रदेश चंडीगढ़ पर है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "question": "What is the total additional government spending approved by the Lok Sabha in the Supplementary Demands for Grants for FY27?",
+      "question_hi": "वित्त वर्ष 2027 के लिए अनुपूरक अनुदानों में लोकसभा द्वारा स्वीकृत कुल अतिरिक्त सरकारी खर्च कितना है?",
+      "answer": "₹1.58 lakh crore (involving an additional cash outgo of ₹1.1 lakh crore)",
+      "answer_hi": "1.58 लाख करोड़ रुपये (जिसमें 1.1 लाख करोड़ रुपये का अतिरिक्त नकद बहिर्गमन शामिल है)",
+      "text": "What is the total additional government spending approved by the Lok Sabha in the Supplementary Demands for Grants for FY27?",
+      "text_hi": "वित्त वर्ष 2027 के लिए अनुपूरक अनुदानों में लोकसभा द्वारा स्वीकृत कुल अतिरिक्त सरकारी खर्च कितना है?",
+      "additional_facts": [
+        "Union Finance Minister Nirmala Sitharaman presented the first Supplementary Demands for Grants for FY27 before the Lok Sabha.",
+        "The government reiterated its commitment that fiscal discipline will not hamper developmental projects."
+      ],
+      "additional_facts_hi": [
+        "केंद्रीय वित्त मंत्री निर्मला सीतारमण ने लोकसभा के समक्ष वित्त वर्ष 2027 के लिए पहले अनुपूरक अनुदान की मांगें प्रस्तुत कीं।",
+        "सरकार ने अपनी इस प्रतिबद्धता को दोहराया कि राजकोषीय अनुशासन विकास परियोजनाओं में बाधा नहीं बनेगा।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Corporate & Business",
+      "question": "Which corporate group completed the ₹17,200 crore acquisition of Sprng Energy to build a 9.3 GW renewable platform?",
+      "question_hi": "किस कॉर्पोरेट समूह ने 9.3 गीगावाट का अक्षय ऊर्जा प्लेटफॉर्म तैयार करने के लिए 17,200 करोड़ रुपये में स्प्रिंग एनर्जी के अधिग्रहण को पूरा किया है?",
+      "answer": "Aditya Birla Group",
+      "answer_hi": "आदित्य बिड़ला समूह",
+      "text": "Which corporate group completed the ₹17,200 crore acquisition of Sprng Energy to build a 9.3 GW renewable platform?",
+      "text_hi": "किस कॉर्पोरेट समूह ने 9.3 गीगावाट का अक्षय ऊर्जा प्लेटफॉर्म तैयार करने के लिए 17,200 करोड़ रुपये में स्प्रिंग एनर्जी के अधिग्रहण को पूरा किया है?",
+      "additional_facts": [
+        "This mega acquisition significantly scales up the Aditya Birla Group's presence in the green and renewable energy sector in India.",
+        "Sprng Energy was previously backed by Actis, a global private equity firm focused on sustainable infrastructure."
+      ],
+      "additional_facts_hi": [
+        "इस मेगा अधिग्रहण से भारत के हरित और अक्षय ऊर्जा क्षेत्र में आदित्य बिड़ला समूह की उपस्थिति में काफी वृद्धि हुई है।",
+        "स्प्रिंग एनर्जी को पहले टिकाऊ बुनियादी ढांचा केंद्रित वैश्विक निजी इक्विटी फर्म एक्टिस का समर्थन प्राप्त था।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Health & Welfare",
+      "question": "How many total rare diseases are now covered under the National Policy for Rare Diseases (NPRD) following the inclusion of five new conditions?",
+      "question_hi": "पाँच नई स्थितियों को शामिल किए जाने के बाद दुर्लभ बीमारियों के लिए राष्ट्रीय नीति (NPRD) के तहत अब कुल कितनी दुर्लभ बीमारियाँ कवर की जाती हैं?",
+      "answer": "68 rare diseases",
+      "answer_hi": "68 दुर्लभ बीमारियाँ",
+      "text": "How many total rare diseases are now covered under the National Policy for Rare Diseases (NPRD) following the inclusion of five new conditions?",
+      "text_hi": "पाँच नई स्थितियों को शामिल किए जाने के बाद दुर्लभ बीमारियों के लिए राष्ट्रीय नीति (NPRD) के तहत अब कुल कितनी दुर्लभ बीमारियाँ कवर की जाती हैं?",
+      "additional_facts": [
+        "The Ministry of Health and Family Welfare administers the policy, providing financial assistance of up to ₹50 lakh for eligible patients.",
+        "Treatment is supported across 16 notified Centres of Excellence spread throughout the country."
+      ],
+      "additional_facts_hi": [
+        "स्वास्थ्य और परिवार कल्याण मंत्रालय इस नीति का संचालन करता है, जो पात्र रोगियों को 50 लाख रुपये तक की वित्तीय सहायता प्रदान करती है।",
+        "देश भर में फैले 16 अधिसूचित उत्कृष्टता केंद्रों (Centres of Excellence) के माध्यम से उपचार में सहायता दी जाती है।"
+      ],
+      "verified_sources": [],
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "question": "Which ministry reconstituted the Mission Olympic Cell (MOC) under the Target Olympic Podium Scheme (TOPS) to streamline India's preparations for the 2028 Los Angeles Olympics?",
+      "question_hi": "किस मंत्रालय ने 2028 लॉस एंजिल्स ओलंपिक के लिए भारत की तैयारियों को सुव्यवस्थित करने हेतु टारगेट ओलंपिक पोडियम स्कीम (TOPS) के तहत मिशन ओलंपिक सेल (MOC) का पुनर्गठन किया है?",
+      "answer": "Ministry of Youth Affairs and Sports (MYAS), Government of India",
+      "answer_hi": "युवा मामले और खेल मंत्रालय (MYAS), भारत सरकार",
+      "text": "Which ministry reconstituted the Mission Olympic Cell (MOC) under the Target Olympic Podium Scheme (TOPS) to streamline India's preparations for the 2028 Los Angeles Olympics?",
+      "text_hi": "किस मंत्रालय ने 2028 लॉस एंजिल्स ओलंपिक के लिए भारत की तैयारियों को सुव्यवस्थित करने हेतु टारगेट ओलंपिक पोडियम स्कीम (TOPS) के तहत मिशन ओलंपिक सेल (MOC) का पुनर्गठन किया है?",
+      "additional_facts": [
+        "Eminent sports icons such as gymnast Dipa Karmakar and table tennis legend Sharath Kamal have been inducted into the revamped MOC under the Ministry of Youth Affairs and Sports.",
+        "The MOC plays a crucial role in selecting elite athletes for the Target Olympic Podium Scheme (TOPS) and monitoring their customized training and financial assistance for the 2028 Los Angeles Olympics."
+      ],
+      "additional_facts_hi": [
+        "युवा मामले और खेल मंत्रालय के तहत पुनर्गठित MOC में जिम्नास्ट दीपा कर्मकार और टेबल टेनिस दिग्गज शरत कमल जैसे प्रख्यात खेल दिग्गजों को शामिल किया गया है।",
+        "MOC टारगेट ओलंपिक पोडियम स्कीम (TOPS) के लिए कुलीन एथलीटों के चयन और 2028 लॉस एंजिल्स ओलंपिक के लिए उनके अनुकूलित प्रशिक्षण और वित्तीय सहायता की निगरानी में महत्वपूर्ण भूमिका निभाता है।"
+      ],
+      "verified_sources": [],
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Infrastructure & Industry",
+      "question": "Which corporate entity announced an investment of ₹25,000 crore to set up an electric vehicle (EV) plant in Singur?",
+      "question_hi": "किस कॉर्पोरेट इकाई ने सिंगूर में एक इलेक्ट्रिक वाहन (EV) संयंत्र स्थापित करने के लिए 25,000 करोड़ रुपये के निवेश की घोषणा की है?",
+      "answer": "JSW Group",
+      "answer_hi": "जेएसडब्ल्यू समूह",
+      "text": "Which corporate entity announced an investment of ₹25,000 crore to set up an electric vehicle (EV) plant in Singur?",
+      "text_hi": "किस कॉर्पोरेट इकाई ने सिंगूर में एक इलेक्ट्रिक वाहन (EV) संयंत्र स्थापित करने के लिए 25,000 करोड़ रुपये के निवेश की घोषणा की है?",
+      "additional_facts": [
+        "This announcement marks a major return of industrial activity to Singur, nearly two decades after the Tata Nano controversy.",
+        "The proposed EV manufacturing facility is expected to boost employment and green mobility manufacturing in West Bengal."
+      ],
+      "additional_facts_hi": [
+        "यह घोषणा टाटा नैनो विवाद के लगभग दो दशकों बाद सिंगूर में औद्योगिक गतिविधियों की एक बड़ी वापसी को दर्शाती है।",
+        "प्रस्तावित ईवी विनिर्माण सुविधा से पश्चिम बंगाल में रोजगार और हरित गतिशीलता विनिर्माण को बढ़ावा मिलने की उम्मीद है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
     {
       "date": "22 Dec 2026",
       "region": "India",
@@ -1501,29 +1687,6 @@
       "cross_verified": false
     },
     {
-      "date": "21 Dec 2026",
-      "region": "India",
-      "category": "Defence & Security",
-      "question": "The Ministry of Defence signed contracts worth Rs 53,866.50 crore with which two public sector shipyards for 8 Next Generation Corvettes for the Indian Navy?",
-      "question_hi": "रक्षा मंत्रालय ने भारतीय नौसेना के लिए 8 अगली पीढ़ी के कोरवेट (Next Generation Corvettes) हेतु किन दो सार्वजनिक क्षेत्र के शिपयार्डों के साथ 53,866.50 करोड़ रुपये के अनुबंध पर हस्ताक्षर किए हैं?",
-      "answer": "Garden Reach Shipbuilders & Engineers (GRSE) and Goa Shipyard Limited (GSL).",
-      "answer_hi": "गार्डन रीच शिपबिल्डर्स एंड इंजीनियर्स (GRSE) और गोवा शिपयार्ड लिमिटेड (GSL)।",
-      "text": "The Ministry of Defence signed contracts worth Rs 53,866.50 crore with which two public sector shipyards for 8 Next Generation Corvettes for the Indian Navy?",
-      "text_hi": "रक्षा मंत्रालय ने भारतीय नौसेना के लिए 8 अगली पीढ़ी के कोरवेट (Next Generation Corvettes) हेतु किन दो सार्वजनिक क्षेत्र के शिपयार्डों के साथ 53,866.50 करोड़ रुपये के अनुबंध पर हस्ताक्षर किए हैं?",
-      "additional_facts": [
-        "The procurement is a major boost for the 'Aatmanirbhar Bharat' (Self-Reliant India) initiative in indigenous defense manufacturing.",
-        "Next Generation Corvettes will enhance the Indian Navy's anti-surface, anti-submarine, and air-defense capabilities."
-      ],
-      "additional_facts_hi": [
-        "यह खरीद स्वदेशी रक्षा विनिर्माण में 'आत्मनिर्भर भारत' पहल के लिए एक बड़ा बढ़ावा है।",
-        "अगली पीढ़ी के कोरवेट भारतीय नौसेना की सतह-विरोधी, पनडुब्बी-विरोधी और वायु-रक्षा क्षमताओं को बढ़ाएंगे।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
-    },
-    {
       "date": "20 Dec 2026",
       "region": "Haryana",
       "category": "Sports",
@@ -2390,29 +2553,6 @@
       "additional_facts_hi": [
         "मुख्यमंत्री नायब सिंह सैनी ने कहा कि 25 लाख नौकरियां और एमएसपी पर फसल खरीद सहित चुनाव वादे पूरे नहीं हुए हैं।",
         "दिसंबर 2026 के दौरान राजनीतिक संबोधनों में इन टिप्पणियों को प्रमुखता से रखा गया।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
-    },
-    {
-      "date": "19 Dec 2026",
-      "region": "India",
-      "category": "Appointments",
-      "question": "Who has been appointed as the next Chief Secretary of Tamil Nadu in December 2026?",
-      "question_hi": "दिसंबर 2026 में तमिलनाडु के अगले मुख्य सचिव के रूप में किसे नियुक्त किया गया है?",
-      "answer": "M.A. Siddique",
-      "answer_hi": "एम.ए. सिद्दीकी",
-      "text": "Who has been appointed as the next Chief Secretary of Tamil Nadu in December 2026?",
-      "text_hi": "दिसंबर 2026 में तमिलनाडु के अगले मुख्य सचिव के रूप में किसे नियुक्त किया गया है?",
-      "additional_facts": [
-        "He will hold his current portfolios including Additional Chief Secretary (Finance) and Vigilance Commissioner until February 28, 2027.",
-        "He succeeds the previous incumbent in the top administrative post of the state."
-      ],
-      "additional_facts_hi": [
-        "वह 28 फरवरी 2027 तक अतिरिक्त मुख्य सचिव (वित्त) और सतर्कता आयुक्त सहित अपने वर्तमान कार्यभार को संभालेंगे।",
-        "वह राज्य के शीर्ष प्रशासनिक पद पर पूर्व पदाधिकारी के उत्तराधिकारी बने हैं।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -3790,55 +3930,6 @@
         "Economic Times"
       ],
       "cross_verified": false
-    },
-    {
-      "date": "15 Dec 2026",
-      "region": "Haryana",
-      "category": "Governance",
-      "question": "Which mobile application was launched by the Haryana government to digitize land record management?",
-      "question_hi": "हरियाणा सरकार द्वारा भूमि रिकॉर्ड प्रबंधन को डिजिटल बनाने के लिए कौन सी मोबाइल एप्लिकेशन लॉन्च की गई है?",
-      "answer": "Bhu-Mitra app.",
-      "answer_hi": "भू-मित्र ऐप।",
-      "text": "Which mobile application was launched by the Haryana government to digitize land record management?",
-      "text_hi": "हरियाणा सरकार द्वारा भूमि रिकॉर्ड प्रबंधन को डिजिटल बनाने के लिए कौन सी मोबाइल एप्लिकेशन लॉन्च की गई है?",
-      "additional_facts": [
-        "The app provides citizens with direct access to their land records on their smartphones.",
-        "It is part of the government's initiative to improve transparency and ease of access to land documentation."
-      ],
-      "additional_facts_hi": [
-        "यह ऐप नागरिकों को उनके स्मार्टफोन पर उनके भूमि रिकॉर्ड तक सीधी पहुंच प्रदान करती है।",
-        "यह भूमि दस्तावेजों तक पहुंच को आसान बनाने और पारदर्शिता में सुधार करने के लिए सरकार की पहल का हिस्सा है।"
-      ],
-      "verified_sources": [
-        "The Hindu",
-        "LiveMint"
-      ],
-      "cross_verified": true
-    },
-    {
-      "date": "15 Dec 2026",
-      "region": "India",
-      "category": "Science & Tech",
-      "question": "Where has India launched its first commercial Rare Earth Magnet Plant?",
-      "question_hi": "भारत ने अपना पहला वाणिज्यिक दुर्लभ पृथ्वी चुंबक (Rare Earth Magnet) संयंत्र कहाँ लॉन्च किया है?",
-      "answer": "Hyderabad.",
-      "answer_hi": "हैदराबाद।",
-      "text": "Where has India launched its first commercial Rare Earth Magnet Plant?",
-      "text_hi": "भारत ने अपना पहला वाणिज्यिक दुर्लभ पृथ्वी चुंबक (Rare Earth Magnet) संयंत्र कहाँ लॉन्च किया है?",
-      "additional_facts": [
-        "The plant is part of the Aatmanirbhar Bharat mission to boost domestic manufacturing.",
-        "Rare earth magnets are critical components in modern electronics, electric vehicles, and renewable energy systems."
-      ],
-      "additional_facts_hi": [
-        "यह संयंत्र घरेलू विनिर्माण को बढ़ावा देने के लिए 'आत्मनिर्भर भारत' मिशन का हिस्सा है।",
-        "दुर्लभ पृथ्वी चुंबक आधुनिक इलेक्ट्रॉनिक्स, इलेक्ट्रिक वाहनों और नवीकरणीय ऊर्जा प्रणालियों में महत्वपूर्ण घटक हैं।"
-      ],
-      "verified_sources": [
-        "Economic Times",
-        "The Hindu",
-        "LiveMint"
-      ],
-      "cross_verified": true
     }
   ],
   "items": [
@@ -3898,8 +3989,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -4147,8 +4240,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -4208,8 +4303,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -4339,6 +4436,369 @@
     },
     {
       "date": "22 Dec 2026",
+      "region": "Haryana",
+      "category": "Appointments & Reshuffles",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Justice Deepak Sibal Appointed Acting Chief Justice of Punjab and Haryana High Court",
+      "title_hi": "न्यायमूर्ति दीपक सिबल पंजाब और हरियाणा उच्च न्यायालय के कार्यवाहक मुख्य न्यायाधीश नियुक्त",
+      "details": "• Event Date & Context: 22 Dec 2026 — Justice Deepak Sibal has been officially named as the Acting Chief Justice of the Punjab and Haryana High Court, taking over administrative and judicial leadership duties.\n• Major Highlights & Figures: The appointment comes amidst judicial transitions in the High Court; Justice Sibal brings extensive experience on the bench handling crucial constitutional and civil matters.\n• Significance / Impact: Ensures continuity in the functioning and administration of justice at the high court level governing Punjab, Haryana, and the Union Territory of Chandigarh.\n• Exam Point: Under Article 223 of the Indian Constitution, the President of India appoints an Acting Chief Justice when the office of the Chief Justice of a High Court is vacant.\n• Additional Facts:\n➤ Justice Deepak Sibal appointed Acting Chief Justice of the Punjab and Haryana High Court\n➤ Governs jurisdiction over Punjab, Haryana, and the Union Territory of Chandigarh\n➤ Appointed under Article 223 of the Indian Constitution by the President of India\n• Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — न्यायमूर्ति दीपक सिबल को पंजाब और हरियाणा उच्च न्यायालय का कार्यवाहक मुख्य न्यायाधीश आधिकारिक रूप से नियुक्त किया गया है।\n• प्रमुख तथ्य व आँकड़े: यह नियुक्ति उच्च न्यायालय में न्यायिक बदलावों के बीच की गई है, जहाँ न्यायमूर्ति सिबल संवैधानिक और सिविल मामलों के निपटारे का व्यापक अनुभव रखते हैं।\n• महत्व व प्रभाव: पंजाब, हरियाणा और केंद्र शासित प्रदेश चंडीगढ़ के उच्च न्यायालय के सुचारू प्रशासन और न्याय वितरण को सुनिश्चित करता है।\n• परीक्षा बिंदु: भारतीय संविधान के अनुच्छेद 223 के तहत, जब उच्च न्यायालय के मुख्य न्यायाधीश का पद रिक्त होता है, तो भारत के राष्ट्रपति कार्यवाहक मुख्य न्यायाधीश की नियुक्ति करते हैं।\n• अतिरिक्त तथ्य:\n➤ न्यायमूर्ति दीपक सिबल पंजाब और हरियाणा उच्च न्यायालय के कार्यवाहक मुख्य न्यायाधीश नियुक्त\n➤ पंजाब, हरियाणा और केंद्र शासित प्रदेश चंडीगढ़ पर अधिकार क्षेत्र को नियंत्रित करता है\n➤ भारत के राष्ट्रपति द्वारा भारतीय संविधान के अनुच्छेद 223 के तहत नियुक्त किया गया\n• आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
+      "lang_hi": "न्यायमूर्ति दीपक सिबल पंजाब और हरियाणा उच्च न्यायालय के कार्यवाहक मुख्य न्यायाधीश नियुक्त",
+      "additional_facts": [
+        "Justice Deepak Sibal appointed Acting Chief Justice of the Punjab and Haryana High Court",
+        "Governs jurisdiction over Punjab, Haryana, and the Union Territory of Chandigarh",
+        "Appointed under Article 223 of the Indian Constitution by the President of India"
+      ],
+      "additional_facts_hi": [
+        "न्यायमूर्ति दीपक सिबल पंजाब और हरियाणा उच्च न्यायालय के कार्यवाहक मुख्य न्यायाधीश नियुक्त",
+        "पंजाब, हरियाणा और केंद्र शासित प्रदेश चंडीगढ़ पर अधिकार क्षेत्र को नियंत्रित करता है",
+        "भारत के राष्ट्रपति द्वारा भारतीय संविधान के अनुच्छेद 223 के तहत नियुक्त किया गया"
+      ],
+      "official_source_url": "https://csharyana.gov.in/",
+      "official_source_domain": "csharyana.gov.in",
+      "official_source_urls": [
+        "https://csharyana.gov.in/",
+        "https://haryanaassembly.gov.in/"
+      ],
+      "official_source_domains": [
+        "csharyana.gov.in",
+        "haryanaassembly.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "csharyana.gov.in",
+          "label": "www.csharyana.gov.in",
+          "url": "https://csharyana.gov.in/"
+        },
+        {
+          "domain": "haryanaassembly.gov.in",
+          "label": "www.haryanaassembly.gov.in",
+          "url": "https://haryanaassembly.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Appointments & Reshuffles",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Arindam Bagchi Appointed as India's Next High Commissioner to Sri Lanka",
+      "title_hi": "अरिंदम बागची श्रीलंका में भारत के अगले उच्च उच्चायुक्त नियुक्त",
+      "details": "• Event Date & Context: 22 Dec 2026 — The Ministry of Ports, Shipping and Waterways announced the approval of five greenfield shipbuilding clusters across five strategic states in India.\n• Major Highlights & Figures: The initiative aims to scale up domestic manufacturing capacities, reduce import dependency in maritime equipment, and generate employment under the Atmanirbhar Bharat framework.\n• Significance / Impact: Will transform India into a global shipbuilding hub, boosting heavy engineering infrastructure and enhancing maritime logistics and security.\n• Exam Point: Greenfield projects refer to new industrial developments built from scratch on unused land, boosting core manufacturing sectors.\n• Additional Facts:\n➤ Ministry of Ports, Shipping and Waterways approved five greenfield shipbuilding clusters across five strategic states\n➤ Aims to scale up domestic manufacturing capacities and reduce import dependency under Atmanirbhar Bharat\n➤ Greenfield projects refer to new industrial developments built from scratch on unused land\n• Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — पत्तन, पोत परिवहन और जलमार्ग मंत्रालय ने भारत के पाँच रणनीतिक राज्यों में पाँच ग्रीनफील्ड शिपबिल्डिंग क्लस्टर को मंजूरी दी है।\n• प्रमुख तथ्य व आँकड़े: इस पहल का उद्देश्य घरेलू विनिर्माण क्षमताओं को बढ़ाना, समुद्री उपकरणों में आयात निर्भरता को कम करना और आत्मनिर्भर भारत ढांचे के तहत रोजगार पैदा करना है।\n• महत्व व प्रभाव: भारत को एक वैश्विक शिपबिल्डिंग हब में बदलने, भारी इंजीनियरिंग बुनियादी ढांचे को बढ़ावा देने और समुद्री लॉजिस्टिक्स और सुरक्षा को बढ़ाने में मदद मिलेगी।\n• परीक्षा बिंदु: ग्रीनफील्ड परियोजनाओं से तात्पर्य अप्रयुक्त भूमि पर शून्य से बनाए गए नए औद्योगिक विकास से है, जो मुख्य विनिर्माण क्षेत्रों को बढ़ावा देते हैं।\n• अतिरिक्त तथ्य:\n➤ पत्तन, पोत परिवहन और जलमार्ग मंत्रालय ने पाँच रणनीतिक राज्यों में पाँच ग्रीनफील्ड शिपबिल्डिंग क्लस्टर को मंजूरी दी\n➤ आत्मनिर्भर भारत के तहत घरेलू विनिर्माण क्षमताओं को बढ़ाना और आयात निर्भरता को कम करना है\n➤ ग्रीनफील्ड परियोजनाओं से तात्पर्य अप्रयुक्त भूमि पर शून्य से बनाए गए नए औद्योगिक विकास से है\n• आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "अरिंदम बागची श्रीलंका में भारत के अगले उच्च उच्चायुक्त नियुक्त",
+      "additional_facts": [
+        "Ministry of Ports, Shipping and Waterways approved five greenfield shipbuilding clusters across five strategic states",
+        "Aims to scale up domestic manufacturing capacities and reduce import dependency under Atmanirbhar Bharat",
+        "Greenfield projects refer to new industrial developments built from scratch on unused land"
+      ],
+      "additional_facts_hi": [
+        "पत्तन, पोत परिवहन और जलमार्ग मंत्रालय ने पाँच रणनीतिक राज्यों में पाँच ग्रीनफील्ड शिपबिल्डिंग क्लस्टर को मंजूरी दी",
+        "आत्मनिर्भर भारत के तहत घरेलू विनिर्माण क्षमताओं को बढ़ाना और आयात निर्भरता को कम करना है",
+        "ग्रीनफील्ड परियोजनाओं से तात्पर्य अप्रयुक्त भूमि पर शून्य से बनाए गए नए औद्योगिक विकास से है"
+      ],
+      "official_source_url": "https://csharyana.gov.in/",
+      "official_source_domain": "csharyana.gov.in",
+      "official_source_urls": [
+        "https://csharyana.gov.in/",
+        "https://haryanaassembly.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "csharyana.gov.in",
+        "haryanaassembly.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "csharyana.gov.in",
+          "label": "www.csharyana.gov.in",
+          "url": "https://csharyana.gov.in/"
+        },
+        {
+          "domain": "haryanaassembly.gov.in",
+          "label": "www.haryanaassembly.gov.in",
+          "url": "https://haryanaassembly.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Lok Sabha Approves ₹1.58 Lakh Crore in Additional Government Spending for FY27",
+      "title_hi": "लोकसभा ने वित्त वर्ष 2027 के लिए 1.58 लाख करोड़ रुपये के अतिरिक्त सरकारी खर्च को मंजूरी दी",
+      "details": "• Event Date & Context: 22 Dec 2026 — The Lok Sabha approved the Supplementary Demands for Grants involving an additional cash outgo of ₹1.1 lakh crore as part of a total ₹1.58 lakh crore additional government spending for FY27.\n• Major Highlights & Figures: Finance Minister Nirmala Sitharaman defended fiscal discipline measures while stating that budgetary allocations target key developmental sectors and welfare requirements without triggering excessive tax burdens.\n• Significance / Impact: Provides necessary financial backing for ongoing central schemes, infrastructure projects, and administrative requirements for the remainder of the fiscal year.\n• Exam Point: Under Article 115 of the Constitution of India, Supplementary Grants are presented to Parliament when the authorized grant is found insufficient for current expenditure.\n• Additional Facts:\n➤ Lok Sabha approved Supplementary Demands for Grants involving ₹1.58 lakh crore additional spending for FY27\n➤ Includes an additional cash outgo of ₹1.1 lakh crore presented by Finance Minister Nirmala Sitharaman\n➤ Presented under Article 115 of the Constitution of India when authorized grants are found insufficient\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — लोकसभा ने वित्त वर्ष 2027 के लिए कुल 1.58 लाख करोड़ रुपये के अतिरिक्त सरकारी खर्च के हिस्से के रूप में 1.1 लाख करोड़ रुपये के अतिरिक्त नकद बहिर्गमन वाले अनुपूरक अनुदानों को मंजूरी दी।\n• प्रमुख तथ्य व आँकड़े: वित्त मंत्री निर्मला सीतारमण ने राजकोषीय अनुशासन उपायों का बचाव करते हुए कहा कि बजटीय आवंटन अत्यधिक कर बोझ डाले बिना प्रमुख विकासात्मक क्षेत्रों और कल्याणकारी आवश्यकताओं को लक्षित करते हैं।\n• महत्व व प्रभाव: चालू वित्त वर्ष के शेष भाग के लिए चल रही केंद्रीय योजनाओं, बुनियादी ढांचा परियोजनाओं और प्रशासनिक आवश्यकताओं के लिए आवश्यक वित्तीय सहायता प्रदान करता है।\n• परीक्षा बिंदु: भारत के संविधान के अनुच्छेद 115 के तहत, जब अधिकृत अनुदान चालू व्यय के लिए अपर्याप्त पाया जाता है, तो अनुपूरक अनुदान संसद के समक्ष प्रस्तुत किए जाते हैं।\n• अतिरिक्त तथ्य:\n➤ लोकसभा ने वित्त वर्ष 2027 के लिए 1.58 लाख करोड़ रुपये के अतिरिक्त खर्च वाले अनुपूरक अनुदानों को मंजूरी दी\n➤ वित्त मंत्री निर्मला सीतारमण द्वारा प्रस्तुत 1.1 लाख करोड़ रुपये का अतिरिक्त नकद बहिर्गमन शामिल है\n➤ भारत के संविधान के अनुच्छेद 115 के तहत प्रस्तुत किया जाता है जब अधिकृत अनुदान अपर्याप्त पाए जाते हैं\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
+      "lang_hi": "लोकसभा ने वित्त वर्ष 2027 के लिए 1.58 लाख करोड़ रुपये के अतिरिक्त सरकारी खर्च को मंजूरी दी",
+      "additional_facts": [
+        "Lok Sabha approved Supplementary Demands for Grants involving ₹1.58 lakh crore additional spending for FY27",
+        "Includes an additional cash outgo of ₹1.1 lakh crore presented by Finance Minister Nirmala Sitharaman",
+        "Presented under Article 115 of the Constitution of India when authorized grants are found insufficient"
+      ],
+      "additional_facts_hi": [
+        "लोकसभा ने वित्त वर्ष 2027 के लिए 1.58 लाख करोड़ रुपये के अतिरिक्त खर्च वाले अनुपूरक अनुदानों को मंजूरी दी",
+        "वित्त मंत्री निर्मला सीतारमण द्वारा प्रस्तुत 1.1 लाख करोड़ रुपये का अतिरिक्त नकद बहिर्गमन शामिल है",
+        "भारत के संविधान के अनुच्छेद 115 के तहत प्रस्तुत किया जाता है जब अधिकृत अनुदान अपर्याप्त पाए जाते हैं"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.education.gov.in/"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "education.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Aditya Birla Group Completes ₹17,200 Crore Sprng Energy Acquisition",
+      "title_hi": "आदित्य बिड़ला समूह ने 17,200 करोड़ रुपये के स्प्रिंग एनर्जी अधिग्रहण को पूरा किया",
+      "details": "• Event Date & Context: 22 Dec 2026 — Aditya Birla Group successfully finalized the acquisition of Sprng Energy for ₹17,200 crore, significantly expanding its green energy portfolio.\n• Major Highlights & Figures: With this mega acquisition, the conglomerate builds a robust 9.3 GW renewable energy platform, aligning with India's national clean energy targets.\n• Significance / Impact: Enhances corporate footprint in India's transition toward net-zero emissions, scaling up solar and wind power capacities.\n• Exam Point: Renewable energy capacity expansion supports India's COP commitment of achieving 500 GW of non-fossil energy capacity by 2030.\n• Additional Facts:\n➤ Aditya Birla Group completed the acquisition of Sprng Energy for ₹17,200 crore\n➤ Builds a robust 9.3 GW renewable energy platform to align with national clean energy targets\n➤ Supports India's COP commitment of achieving 500 GW of non-fossil energy capacity by 2030\n• Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — आदित्य बिड़ला समूह ने 17,200 करोड़ रुपये में स्प्रिंग एनर्जी के अधिग्रहण को सफलतापूर्वक अंतिम रूप दिया, जिससे इसके हरित ऊर्जा पोर्टफोलियो का काफी विस्तार हुआ है।\n• प्रमुख तथ्य व आँकड़े: इस मेगा अधिग्रहण के साथ, समूह ने भारत के राष्ट्रीय स्वच्छ ऊर्जा लक्ष्यों के अनुरूप 9.3 गीगावाट का एक मजबूत नवीकरणीय ऊर्जा मंच तैयार किया है।\n• महत्व व प्रभाव: सौर और पवन ऊर्जा क्षमताओं को बढ़ाते हुए नेट-जीरो उत्सर्जन की ओर भारत के परिवर्तन में कॉर्पोरेट पदचिह्न को बढ़ाता है।\n• परीक्षा बिंदु: नवीकरणीय ऊर्जा क्षमता का विस्तार 2030 तक 500 गीगावाट गैर-जीवाश्म ऊर्जा क्षमता प्राप्त करने की भारत की COP प्रतिबद्धता का समर्थन करता है।\n• अतिरिक्त तथ्य:\n➤ आदित्य बिड़ला समूह ने 17,200 करोड़ रुपये में स्प्रिंग एनर्जी के अधिग्रहण को पूरा किया\n➤ राष्ट्रीय स्वच्छ ऊर्जा लक्ष्यों के अनुरूप 9.3 गीगावाट का एक मजबूत नवीकरणीय ऊर्जा मंच तैयार करता है\n➤ 2030 तक 500 गीगावाट गैर-जीवाश्म ऊर्जा क्षमता प्राप्त करने की भारत की COP प्रतिबद्धता का समर्थन करता है\n• आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "आदित्य बिड़ला समूह ने 17,200 करोड़ रुपये के स्प्रिंग एनर्जी अधिग्रहण को पूरा किया",
+      "additional_facts": [
+        "Aditya Birla Group completed the acquisition of Sprng Energy for ₹17,200 crore",
+        "Builds a robust 9.3 GW renewable energy platform to align with national clean energy targets",
+        "Supports India's COP commitment of achieving 500 GW of non-fossil energy capacity by 2030"
+      ],
+      "additional_facts_hi": [
+        "आदित्य बिड़ला समूह ने 17,200 करोड़ रुपये में स्प्रिंग एनर्जी के अधिग्रहण को पूरा किया",
+        "राष्ट्रीय स्वच्छ ऊर्जा लक्ष्यों के अनुरूप 9.3 गीगावाट का एक मजबूत नवीकरणीय ऊर्जा मंच तैयार करता है",
+        "2030 तक 500 गीगावाट गैर-जीवाश्म ऊर्जा क्षमता प्राप्त करने की भारत की COP प्रतिबद्धता का समर्थन करता है"
+      ],
+      "official_source_url": "https://www.rbi.org.in/",
+      "official_source_domain": "rbi.org.in",
+      "official_source_urls": [
+        "https://www.rbi.org.in/",
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "rbi.org.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Science & Technology",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Five Additional Rare Diseases Included Under National Policy for Rare Diseases",
+      "title_hi": "दुर्लभ बीमारियों के लिए राष्ट्रीय नीति के तहत पाँच अतिरिक्त बीमारियाँ शामिल",
+      "details": "• Event Date & Context: 22 Dec 2026 — The Ministry of Health and Family Welfare expanded the National Policy for Rare Diseases (NPRD) to include five new conditions.\n• Major Highlights & Figures: The NPRD now covers a total of 68 rare diseases. Eligible patients can receive financial assistance of up to ₹50 lakh at 16 notified Centres of Excellence across India.\n• Significance / Impact: Provides critical life-saving financial relief and specialized healthcare access to patients suffering from chronic, high-cost rare disorders.\n• Exam Point: The National Policy for Rare Diseases aims to lower the prohibitive cost of treatment for rare diseases and leverage domestic research institutions.\n• Additional Facts:\n➤ Ministry of Health and Family Welfare expanded the National Policy for Rare Diseases (NPRD) to include five new conditions\n➤ NPRD now covers a total of 68 rare diseases with financial assistance of up to ₹50 lakh\n➤ Assistance provided across 16 notified Centres of Excellence in India\n• Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — स्वास्थ्य और परिवार कल्याण मंत्रालय ने दुर्लभ बीमारियों के लिए राष्ट्रीय नीति (NPRD) का दायरा बढ़ाकर इसमें पाँच नई स्थितियों को शामिल किया है।\n• प्रमुख तथ्य व आँकड़े: NPRD अब कुल 68 दुर्लभ बीमारियों को कवर करता है। पात्र रोगियों को भारत भर के 16 अधिसूचित उत्कृष्टता केंद्रों पर 50 लाख रुपये तक की वित्तीय सहायता मिल सकती है।\n• महत्व व प्रभाव: पुरानी, उच्च लागत वाली दुर्लभ विकारों से पीड़ित रोगियों को महत्वपूर्ण जीवन रक्षक वित्तीय सहायता और विशेष स्वास्थ्य देखभाल तक पहुंच प्रदान करता है।\n• परीक्षा बिंदु: दुर्लभ बीमारियों के लिए राष्ट्रीय नीति का उद्देश्य दुर्लभ बीमारियों के उपचार की अत्यधिक लागत को कम करना और घरेलू अनुसंधान संस्थानों का लाभ उठाना है।\n• अतिरिक्त तथ्य:\n➤ स्वास्थ्य और परिवार कल्याण मंत्रालय ने दुर्लभ बीमारियों के लिए राष्ट्रीय नीति (NPRD) में पाँच नई स्थितियों को शामिल किया\n➤ NPRD अब 50 लाख रुपये तक की वित्तीय सहायता के साथ कुल 68 दुर्लभ बीमारियों को कवर करता है\n➤ भारत भर के 16 अधिसूचित उत्कृष्टता केंद्रों पर सहायता प्रदान की जाती है\n• आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "दुर्लभ बीमारियों के लिए राष्ट्रीय नीति के तहत पाँच अतिरिक्त बीमारियाँ शामिल",
+      "additional_facts": [
+        "Ministry of Health and Family Welfare expanded the National Policy for Rare Diseases (NPRD) to include five new conditions",
+        "NPRD now covers a total of 68 rare diseases with financial assistance of up to ₹50 lakh",
+        "Assistance provided across 16 notified Centres of Excellence in India"
+      ],
+      "additional_facts_hi": [
+        "स्वास्थ्य और परिवार कल्याण मंत्रालय ने दुर्लभ बीमारियों के लिए राष्ट्रीय नीति (NPRD) में पाँच नई स्थितियों को शामिल किया",
+        "NPRD अब 50 लाख रुपये तक की वित्तीय सहायता के साथ कुल 68 दुर्लभ बीमारियों को कवर करता है",
+        "भारत भर के 16 अधिसूचित उत्कृष्टता केंद्रों पर सहायता प्रदान की जाती है"
+      ],
+      "official_source_url": "https://www.mohfw.gov.in/",
+      "official_source_domain": "mohfw.gov.in",
+      "official_source_urls": [
+        "https://www.mohfw.gov.in/",
+        "https://www.icmr.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "mohfw.gov.in",
+        "icmr.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        },
+        {
+          "domain": "icmr.gov.in",
+          "label": "www.icmr.gov.in",
+          "url": "https://www.icmr.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Sports Ministry Reconstitutes Mission Olympic Cell for 2028 Los Angeles Olympics",
+      "title_hi": "खेल मंत्रालय ने 2028 लॉस एंजिल्स ओलंपिक के लिए मिशन ओलंपिक सेल का पुनर्गठन किया",
+      "details": "• Event Date & Context: 22 Dec 2026 — The Ministry of Youth Affairs and Sports officially reconstituted the Mission Olympic Cell (MOC) to streamline preparations for the 2028 LA Olympics.\n• Major Highlights & Figures: Prominent sporting icons including gymnast Dipa Karmakar and table tennis legend Sharath Kamal have been inducted into the revamped MOC; private sports body representatives have been excluded.\n• Significance / Impact: Aims to inject professional athlete insights into the Target Olympic Podium Scheme (TOPS) and enhance medal prospects for India at international multi-sport events.\n• Exam Point: The Mission Olympic Cell is tasked with selecting athletes for TOPS and monitoring their training, equipment support, and coaching needs.\n• Additional Facts:\n➤ Ministry of Youth Affairs and Sports reconstituted the Mission Olympic Cell (MOC) for the 2028 LA Olympics\n➤ Gymnast Dipa Karmakar and table tennis legend Sharath Kamal inducted into the revamped MOC\n➤ Mission Olympic Cell tasks include selecting athletes for TOPS and monitoring training and equipment support\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — युवा मामले और खेल मंत्रालय ने 2028 लॉस एंजिल्स ओलंपिक की तैयारियों को सुव्यवस्थित करने के लिए मिशन ओलंपिक सेल (MOC) का आधिकारिक रूप से पुनर्गठन किया है।\n• प्रमुख तथ्य व आँकड़े: जिम्नास्ट दीपा कर्मकार और टेबल टेनिस दिग्गज शरत कमल सहित प्रमुख खेल हस्तियों को पुनर्गठित MOC में शामिल किया गया है; निजी खेल निकायों के प्रतिनिधियों को बाहर रखा गया है।\n• महत्व व प्रभाव: टारगेट ओलंपिक पोडियम योजना (TOPS) में पेशेवर खिलाड़ियों के अनुभवों को शामिल करना और अंतरराष्ट्रीय बहु-खेल आयोजनों में भारत की पदक संभावनाओं को बढ़ाना है।\n• परीक्षा बिंदु: मिशन ओलंपिक सेल का काम TOPS के लिए एथलीटों का चयन करना और उनके प्रशिक्षण, उपकरण सहायता और कोचिंग आवश्यकताओं की निगरानी करना है।\n• अतिरिक्त तथ्य:\n➤ युवा मामले और खेल मंत्रालय ने 2028 लॉस एंजिल्स ओलंपिक के लिए मिशन ओलंपिक सेल (MOC) का पुनर्गठन किया\n➤ जिम्नास्ट दीपा कर्मकार और टेबल टेनिस दिग्गज शरत कमल पुनर्गठित MOC में शामिल\n➤ मिशन ओलंपिक सेल के कार्यों में TOPS के लिए एथलीटों का चयन करना और प्रशिक्षण की निगरानी करना शामिल है\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
+      "lang_hi": "खेल मंत्रालय ने 2028 लॉस एंजिल्स ओलंपिक के लिए मिशन ओलंपिक सेल का पुनर्गठन किया",
+      "additional_facts": [
+        "Ministry of Youth Affairs and Sports reconstituted the Mission Olympic Cell (MOC) for the 2028 LA Olympics",
+        "Gymnast Dipa Karmakar and table tennis legend Sharath Kamal inducted into the revamped MOC",
+        "Mission Olympic Cell tasks include selecting athletes for TOPS and monitoring training and equipment support"
+      ],
+      "additional_facts_hi": [
+        "युवा मामले और खेल मंत्रालय ने 2028 लॉस एंजिल्स ओलंपिक के लिए मिशन ओलंपिक सेल (MOC) का पुनर्गठन किया",
+        "जिम्नास्ट दीपा कर्मकार और टेबल टेनिस दिग्गज शरत कमल पुनर्गठित MOC में शामिल",
+        "मिशन ओलंपिक सेल के कार्यों में TOPS के लिए एथलीटों का चयन करना और प्रशिक्षण की निगरानी करना शामिल है"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.education.gov.in/"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "education.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
       "region": "India",
       "category": "Judiciary & Governance",
       "source_badge": "CA",
@@ -4455,8 +4915,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -4508,8 +4970,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.indiabudget.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -4554,8 +5018,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -4731,8 +5197,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -4791,8 +5259,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5131,8 +5601,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5191,8 +5663,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -5250,8 +5724,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -5436,8 +5912,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -5497,8 +5975,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -5551,8 +6031,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5666,8 +6148,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5784,8 +6268,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5837,8 +6323,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5890,8 +6378,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6005,8 +6495,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6185,8 +6677,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://moef.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6245,8 +6739,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6305,8 +6801,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6366,10 +6864,11 @@
       "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "20 Dec 2026",
@@ -6425,8 +6924,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -6484,8 +6985,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "no_word_cap": true
@@ -6606,10 +7109,11 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true
     },
     {
@@ -6661,8 +7165,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6721,8 +7227,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6779,8 +7287,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mohfw.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6956,8 +7466,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -7016,8 +7528,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -7134,8 +7648,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -7185,8 +7701,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -7243,8 +7761,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -7414,8 +7934,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "no_word_cap": true
@@ -7472,8 +7994,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "no_word_cap": true
@@ -7525,8 +8049,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -7576,8 +8102,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -7634,8 +8162,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -7685,8 +8215,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://moef.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -7800,8 +8332,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -7858,8 +8392,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -7917,8 +8453,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -7973,8 +8511,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -8032,8 +8572,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -8090,8 +8632,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -8148,8 +8692,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -8206,8 +8752,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -8384,8 +8932,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -8559,8 +9109,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -8617,8 +9169,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -8676,10 +9230,11 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.commerce.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "19 Dec 2026",
@@ -8853,8 +9408,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -8963,8 +9520,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -9021,8 +9580,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.drdo.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -9132,8 +9693,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -9190,8 +9753,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.rbi.org.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -9368,8 +9933,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -9426,8 +9993,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -9661,8 +10230,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -9719,8 +10290,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -9834,8 +10407,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -9952,8 +10527,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -10011,66 +10588,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
-      "cross_verified": false
-    },
-    {
-      "date": "15 Dec 2026",
-      "region": "Haryana",
-      "category": "Governance",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Launch of Bhu-Mitra App",
-      "title_hi": "भू-मित्र ऐप का शुभारंभ",
-      "details": "• Event Date & Context: 15 Dec 2026 — Key Event / Context: The Haryana government has launched the 'Bhu-Mitra' mobile application to digitize land record management.\n• Major Highlights & Figures: The app provides citizens with direct access to their land records and related documentation on their smartphones.\n• Significance / Impact: This initiative enhances transparency in land administration and reduces the need for citizens to visit government offices for basic records.\n• Exam Point: Bhu-Mitra is part of the state's digital governance push to make administrative services more accessible and efficient.\n• Additional Facts:\n➤ The Haryana government launched the 'Bhu-Mitra' mobile application.\n➤ Designed to digitize land record management and improve administrative transparency.\n➤ Provides citizens with direct access to land records and documentation via smartphones.\n• Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 15 Dec 2026 — मुख्य बिंदु / संदर्भ: हरियाणा सरकार ने भूमि रिकॉर्ड प्रबंधन को डिजिटल बनाने के लिए 'भू-मित्र' मोबाइल एप्लिकेशन लॉन्च की है।\n• प्रमुख तथ्य व आँकड़े: यह ऐप नागरिकों को उनके स्मार्टफोन पर उनके भूमि रिकॉर्ड और संबंधित दस्तावेजों तक सीधी पहुंच प्रदान करती है।\n• महत्व व प्रभाव: यह पहल भूमि प्रशासन में पारदर्शिता बढ़ाती है और नागरिकों को बुनियादी रिकॉर्ड के लिए सरकारी कार्यालयों के चक्कर लगाने की आवश्यकता को कम करती है।\n• परीक्षा बिंदु: भू-मित्र प्रशासनिक सेवाओं को अधिक सुलभ और कुशल बनाने के लिए राज्य के डिजिटल गवर्नेंस अभियान का हिस्सा है।\n• अतिरिक्त तथ्य:\n➤ हरियाणा सरकार ने 'भू-मित्र' मोबाइल एप्लिकेशन लॉन्च की है।\n➤ इसे भूमि रिकॉर्ड प्रबंधन को डिजिटल बनाने और प्रशासनिक पारदर्शिता में सुधार के लिए डिज़ाइन किया गया है।\n➤ यह नागरिकों को स्मार्टफोन के माध्यम से भूमि रिकॉर्ड और दस्तावेजों तक सीधी पहुंच प्रदान करता है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
-      "lang_hi": "भू-मित्र ऐप का शुभारंभ",
-      "additional_facts": [
-        "The Haryana government launched the 'Bhu-Mitra' mobile application.",
-        "Designed to digitize land record management and improve administrative transparency.",
-        "Provides citizens with direct access to land records and documentation via smartphones."
+      "verified_sources": [
+        "The Hindu"
       ],
-      "additional_facts_hi": [
-        "हरियाणा सरकार ने 'भू-मित्र' मोबाइल एप्लिकेशन लॉन्च की है।",
-        "इसे भूमि रिकॉर्ड प्रबंधन को डिजिटल बनाने और प्रशासनिक पारदर्शिता में सुधार के लिए डिज़ाइन किया गया है।",
-        "यह नागरिकों को स्मार्टफोन के माध्यम से भूमि रिकॉर्ड और दस्तावेजों तक सीधी पहुंच प्रदान करता है।"
-      ],
-      "official_source_url": "https://www.haryana.gov.in",
-      "official_source_domain": "haryana.gov.in",
-      "official_source_urls": [
-        "https://www.haryana.gov.in",
-        "https://prharyana.gov.in/",
-        "https://www.education.gov.in/"
-      ],
-      "official_source_domains": [
-        "haryana.gov.in",
-        "prharyana.gov.in",
-        "education.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "haryana.gov.in",
-          "label": "www.haryana.gov.in",
-          "url": "https://www.haryana.gov.in"
-        },
-        {
-          "domain": "prharyana.gov.in",
-          "label": "www.prharyana.gov.in",
-          "url": "https://prharyana.gov.in/"
-        },
-        {
-          "domain": "education.gov.in",
-          "label": "www.education.gov.in",
-          "url": "https://www.education.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "source_verification_count": 1,
       "cross_verified": false
     }
   ],
@@ -10235,8 +10756,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -10373,6 +10896,178 @@
     {
       "date": "22 Dec 2026",
       "region": "India",
+      "category": "Economy & Governance",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Implementation of MSME Budget Announcements and SME Growth Fund",
+      "title_hi": "एमएसएमई बजट घोषणाओं का कार्यान्वयन और एसएमई विकास कोष",
+      "details": "• Event Date & Context: 22 Dec 2026 — • Key Event: The Government of India has officially approved the implementation of major MSME budget announcements for FY 2026-27.\n• Key Provisions: \n  1. Revised MSME Classification: Updated criteria to align with current economic requirements.\n  2. Enhanced Credit Guarantee: A new ₹10 Crore credit guarantee scheme to boost liquidity for small enterprises.\n  3. TReDS Integration: Full-scale integration of Trade Receivables Discounting System (TReDS) to streamline payment cycles.\n  4. SME Growth Fund: Approval of a ₹10,000 Crore SME Growth Fund to provide long-term capital support.\n• Policy Context: These measures are part of the broader strategy to transition from welfare-based support to empowerment-led growth, aiming to formalize the MSME sector and improve access to formal credit.\n• Economic Impact: Expected to reduce the cost of borrowing, improve cash flow for small businesses, and enhance the competitiveness of Indian manufacturing in the global supply chain.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.msme.gov.in/, https://www.education.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — • प्रमुख घटना: भारत सरकार ने वित्त वर्ष 2026-27 के लिए एमएसएमई बजट घोषणाओं के कार्यान्वयन को आधिकारिक मंजूरी दे दी है।\n• प्रमुख प्रावधान:\n  1. संशोधित एमएसएमई वर्गीकरण: वर्तमान आर्थिक आवश्यकताओं के अनुरूप अद्यतन मानदंड।\n  2. संवर्धित क्रेडिट गारंटी: छोटे उद्यमों के लिए तरलता बढ़ाने हेतु ₹10 करोड़ की नई क्रेडिट गारंटी योजना।\n  3. टीआरईडीएस (TReDS) एकीकरण: भुगतान चक्र को सुव्यवस्थित करने के लिए ट्रेड रिसीवेबल्स डिस्काउंटिंग सिस्टम का पूर्ण एकीकरण।\n  4. एसएमई विकास कोष: दीर्घकालिक पूंजी सहायता प्रदान करने के लिए ₹10,000 करोड़ के एसएमई विकास कोष को मंजूरी।\n• नीतिगत संदर्भ: ये उपाय कल्याण-आधारित समर्थन से सशक्तिकरण-आधारित विकास की ओर बढ़ने की व्यापक रणनीति का हिस्सा हैं, जिसका उद्देश्य एमएसएमई क्षेत्र को औपचारिक बनाना और औपचारिक ऋण तक पहुंच में सुधार करना है।\n• आर्थिक प्रभाव: इससे उधार लेने की लागत कम होने, छोटे व्यवसायों के लिए नकदी प्रवाह में सुधार होने और वैश्विक आपूर्ति श्रृंखला में भारतीय विनिर्माण की प्रतिस्पर्धात्मकता बढ़ने की उम्मीद है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.msme.gov.in/, https://www.education.gov.in/",
+      "lang_hi": "एमएसएमई बजट घोषणाओं का कार्यान्वयन और एसएमई विकास कोष",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.msme.gov.in/",
+        "https://www.education.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "msme.gov.in",
+        "education.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "msme.gov.in",
+          "label": "www.msme.gov.in",
+          "url": "https://www.msme.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.msme.gov.in/, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.msme.gov.in/, https://www.education.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Khelo India Youth Games Closing Ceremony and Medal Tally",
+      "title_hi": "खेलो इंडिया यूथ गेम्स समापन समारोह और पदक तालिका",
+      "details": "• Event Date & Context: 22 Dec 2026 — • Key Event: Organized under the aegis of the Ministry of Youth Affairs and Sports, Government of India, promoting grassroots youth sports development.\n• Championship Results: Maharashtra consistently maintains a leading position in the national youth sports arena, clinching multiple successive championship titles.\n• Key Highlights:\n  1. The games emphasize the pivotal role of sports in empowering youth, promoting inclusivity, and enhancing athletic participation across diverse demographics.\n  2. Expansion: The games have progressively broadened their scope to include indigenous sports, para sports, beach sports, water sports, and winter disciplines.\n  3. Government Focus: The Ministry of Youth Affairs and Sports has underscored the importance of transparent and optimal utilization of allocated funds at the grassroots level under the Khelo India scheme.\n• Policy Linkage: The event aligns directly with the central government's 'Khelo India' mission, launched in 2018, to identify and nurture sporting talent from every corner of the country.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — • प्रमुख घटना: भारत सरकार के युवा मामले और खेल मंत्रालय के तत्वावधान में आयोजित, जो जमीनी स्तर पर युवा खेल विकास को बढ़ावा देता है।\n• चैंपियनशिप परिणाम: महाराष्ट्र ने राष्ट्रीय युवा खेल क्षेत्र में लगातार शीर्ष स्थान बनाए रखा है और कई क्रमिक चैंपियनशिप खिताब जीते हैं।\n• मुख्य विशेषताएं:\n  1. खेल युवाओं को सशक्त बनाने, समावेशिता को बढ़ावा देने और विभिन्न जनसांख्यिकी में खेल भागीदारी को बढ़ाने में खेलों की महत्वपूर्ण भूमिका पर जोर देते हैं।\n  2. विस्तार: खेलों के दायरे को स्वदेशी खेलों, पैरा स्पोर्ट्स, बीच स्पोर्ट्स, वाटर स्पोर्ट्स और शीतकालीन विषयों को शामिल करने के लिए क्रमिक रूप से व्यापक बनाया गया है।\n  3. सरकारी फोकस: युवा मामले and खेल मंत्रालय ने खेलो इंडिया योजना के तहत जमीनी स्तर पर आवंटित धन के पारदर्शी और इष्टतम उपयोग के महत्व को रेखांकित किया है।\n• नीतिगत संबंध: यह आयोजन देश के हर कोने से खेल प्रतिभाओं की पहचान करने और उन्हें निखारने के लिए 2018 में शुरू किए गए केंद्र सरकार के 'खेलो इंडिया' मिशन के साथ सीधे तौर पर संरेखित है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
+      "lang_hi": "खेलो इंडिया यूथ गेम्स 2026 समापन समारोह और पदक तालिका",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.kheloindia.gov.in/",
+        "http://yas.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "kheloindia.gov.in",
+        "yas.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "additional_facts": [
+        "The Khelo India scheme was revamped in 2017-18 by merging erstwhile sports schemes like Rajiv Gandhi Khel Abhiyan (RGKA), Urban Sports Infrastructure Scheme (USIS), and National Sports Talent Search Scheme (NSTSS).",
+        "The inaugural edition of the Khelo India Youth Games (then Khelo India School Games) was held in New Delhi in 2018."
+      ],
+      "additional_facts_hi": [
+        "खेलो इंडिया योजना को 2017-18 में राजीव गांधी खेल अभियान (RGKA), शहरी खेल बुनियादी ढांचा योजना (USIS), और राष्ट्रीय खेल प्रतिभा खोज योजना (NSTSS) जैसी पूर्ववर्ती खेल योजनाओं को मिलाकर नया रूप दिया गया था।",
+        "खेलो इंडिया यूथ गेम्स (तब खेलो इंडिया स्कूल गेम्स) का उद्घाटन संस्करण 2018 में नई दिल्ली में आयोजित किया गया था।"
+      ],
+      "is_pib": false,
+      "no_word_cap": true
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Governance & Legal",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Reconstitution of Mission Olympic Cell (MOC) for Major International Sporting Events",
+      "title_hi": "प्रमुख अंतरराष्ट्रीय खेल आयोजनों के लिए मिशन ओलंपिक सेल (MOC) का पुनर्गठन",
+      "details": "• Event Date & Context: 22 Dec 2026 — • Key Event: The Ministry of Youth Affairs and Sports (MYAS) periodically reconstitutes the Mission Olympic Cell (MOC) to streamline preparation and provide specialized assistance for elite athletes targeting global events such as the Olympic Games.\n• Key Appointments: Notable veteran athletes and sports administrators, including Olympians such as Dipa Karmakar and Achanta Sharath Kamal, are inducted into the revamped cell to lend technical expertise.\n• Structural Changes: The Ministry ensures direct administrative oversight by incorporating elite sports specialists, high-performance directors, and Sports Authority of India (SAI) officials into the MOC framework.\n• Objective: The primary goal is to create a robust, responsive blueprint for Indian elite athletes, focusing on customized high-performance training, top-tier coaching, and international exposure.\n• Strategic Focus: The cell evaluates and oversees financial proposals under the 'Target Olympic Podium Scheme' (TOPS), ensuring that elite athletes receive swift administrative and financial clearances.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — • प्रमुख घटना: युवा मामले और खेल मंत्रालय (MYAS) ओलंपिक खेलों जैसे वैश्विक आयोजनों को लक्षित करने वाले कुलीन एथलीटों के लिए तैयारी को सुव्यवस्थित करने और विशेष सहायता प्रदान करने के लिए समय-समय पर मिशन ओलंपिक सेल (MOC) का पुनर्गठन करता है।\n• प्रमुख नियुक्तियां: दीपा करमाकर और अचंता शरथ कमल जैसे ओलंपियन सहित उल्लेखनीय दिग्गज एथलीटों और खेल प्रशासकों को तकनीकी विशेषज्ञता प्रदान करने के लिए पुनर्गठित सेल में शामिल किया जाता है।\n• संरचनात्मक परिवर्तन: मंत्रालय MOC ढांचे में कुलीन खेल विशेषज्ञों, उच्च-प्रदर्शन निदेशकों और भारतीय खेल प्राधिकरण (SAI) के अधिकारियों को शामिल करके प्रत्यक्ष प्रशासनिक निगरानी सुनिश्चित करता है।\n• उद्देश्य: प्राथमिक लक्ष्य भारतीय कुलीन एथलीटों के लिए एक मजबूत, उत्तरदायी खाका तैयार करना है, जिसमें अनुकूलित उच्च-प्रदर्शन प्रशिक्षण, शीर्ष-स्तरीय कोचिंग और अंतरराष्ट्रीय अनुभव पर ध्यान केंद्रित किया गया है।\n• रणनीतिक फोकस: यह सेल 'टारगेट ओलंपिक पोडियम स्कीम' (TOPS) के तहत वित्तीय प्रस्तावों का मूल्यांकन और देखरेख करता है, यह सुनिश्चित करता है कि कुलीन एथलीटों को त्वरित प्रशासनिक और वित्तीय मंजूरी मिले।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "lang_hi": "एलए 2028 के लिए मिशन ओलंपिक सेल (MOC) का पुनर्गठन",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "yas.gov.in",
+        "kheloindia.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "additional_facts": [
+        "The Target Olympic Podium Scheme (TOPS) was formulated under the National Sports Development Fund (NSDF) by the Ministry of Youth Affairs and Sports in September 2014.",
+        "The Mission Olympic Cell (MOC) functions as a dedicated wing under the Sports Authority of India (SAI) to assist TOPS athletes with customized training regimens and funding approvals."
+      ],
+      "additional_facts_hi": [
+        "टारगेट ओलंपिक पोडियम स्कीम (TOPS) को सितंबर 2014 में युवा मामले और खेल मंत्रालय द्वारा राष्ट्रीय खेल विकास निधि (NSDF) के तहत तैयार किया गया था।",
+        "मिशन ओलंपिक सेल (MOC) अनुकूलित प्रशिक्षण regimens और वित्त पोषण अनुमोदन के साथ TOPS एथलीटों की सहायता के लिए भारतीय खेल प्राधिकरण (SAI) के तहत एक समर्पित विंग के रूप में कार्य करता है।"
+      ],
+      "is_pib": false,
+      "no_word_cap": true
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
       "category": "Economy & Trade",
       "source_badge": "CA",
       "is_long_form": true,
@@ -10414,8 +11109,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -10880,9 +11577,12 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
-      "cross_verified": false,
+      "verified_sources": [
+        "Economic Times",
+        "The Hindu"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -10939,8 +11639,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.indiapost.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.indiapost.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -10998,8 +11700,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://fiuindia.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://fiuindia.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -11153,10 +11857,11 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
       "verified_sources": [
+        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -11204,8 +11909,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -11409,8 +12116,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.eci.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.eci.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -11459,8 +12168,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -11509,8 +12220,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -11767,8 +12480,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mha.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.isro.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mha.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.isro.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -11817,8 +12532,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.dst.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.dst.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -12123,8 +12840,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://uidai.gov.in/hi, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://uidai.gov.in/hi, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -12273,8 +12992,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.dst.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.dst.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -12323,8 +13044,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -12373,10 +13096,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -12425,8 +13146,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -12487,11 +13210,71 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true,
       "merged_updated": true
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Sports & Social Empowerment",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Khelo India Youth Games 2026 Closing Ceremony",
+      "title_hi": "खेलो इंडिया यूथ गेम्स 2026 समापन समारोह",
+      "details": "• Event Date & Context: 22 Dec 2026 — • President Droupadi Murmu presided over the closing ceremony of the Khelo India Youth Games 2026, emphasizing the role of sports in national development.\n• The President highlighted that the victory of daughters in sports serves as a catalyst for transforming societal outlooks and gender perceptions.\n• The event underscored the government's commitment to fostering a robust sports culture and identifying grassroots talent across diverse disciplines.\n• Exam Point: Khelo India is a flagship initiative under the Ministry of Youth Affairs and Sports aimed at reviving the sports culture in India at the grassroots level.\n• Additional Facts:\n➤ President Droupadi Murmu presided over the closing ceremony of the Khelo India Youth Games 2026.\n➤ The event emphasizes the role of sports in national development and transforming societal outlooks through the victory of female athletes.\n➤ Khelo India is a flagship grassroots sports initiative operated under the Ministry of Youth Affairs and Sports.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — • राष्ट्रपति द्रौपदी मुर्मू ने खेलो इंडिया यूथ गेम्स 2026 के समापन समारोह की अध्यक्षता की और राष्ट्रीय विकास में खेलों की भूमिका पर जोर दिया।\n• राष्ट्रपति ने इस बात पर प्रकाश डाला कि खेलों में बेटियों की जीत सामाजिक दृष्टिकोण और लैंगिक धारणाओं को बदलने के लिए एक उत्प्रेरक के रूप में कार्य करती है।\n• यह आयोजन विभिन्न विषयों में जमीनी स्तर पर प्रतिभाओं की पहचान करने और एक मजबूत खेल संस्कृति को बढ़ावा देने के लिए सरकार की प्रतिबद्धता को रेखांकित करता है।\n• परीक्षा बिंदु: खेलो इंडिया युवा मामले और खेल मंत्रालय के तहत एक प्रमुख पहल है जिसका उद्देश्य जमीनी स्तर पर भारत में खेल संस्कृति को पुनर्जीवित करना है।\n• अतिरिक्त तथ्य:\n➤ राष्ट्रपति द्रौपदी मुर्मू ने खेलो इंडिया यूथ गेम्स 2026 के समापन समारोह की अध्यक्षता की।\n➤ यह आयोजन राष्ट्रीय विकास में खेलों की भूमिका और महिला एथलीटों की जीत के माध्यम से सामाजिक दृष्टिकोण को बदलने पर जोर देता है।\n➤ खेलो इंडिया युवा मामले और खेल मंत्रालय के तहत संचालित एक प्रमुख जमीनी स्तर की खेल पहल है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "lang_hi": "खेलो इंडिया यूथ गेम्स 2026 समापन समारोह",
+      "additional_facts": [
+        "President Droupadi Murmu presided over the closing ceremony of the Khelo India Youth Games 2026.",
+        "The event emphasizes the role of sports in national development and transforming societal outlooks through the victory of female athletes.",
+        "Khelo India is a flagship grassroots sports initiative operated under the Ministry of Youth Affairs and Sports."
+      ],
+      "additional_facts_hi": [
+        "राष्ट्रपति द्रौपदी मुर्मू ने खेलो इंडिया यूथ गेम्स 2026 के समापन समारोह की अध्यक्षता की।",
+        "यह आयोजन राष्ट्रीय विकास में खेलों की भूमिका और महिला एथलीटों की जीत के माध्यम से सामाजिक दृष्टिकोण को बदलने पर जोर देता है।",
+        "खेलो इंडिया युवा मामले और खेल मंत्रालय के तहत संचालित एक प्रमुख जमीनी स्तर की खेल पहल है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "yas.gov.in",
+        "kheloindia.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false
     },
     {
       "date": "22 Dec 2026",
@@ -12547,8 +13330,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -12605,8 +13390,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -12663,8 +13450,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -12722,8 +13511,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -12780,8 +13571,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -12896,8 +13689,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -12954,8 +13749,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -13013,8 +13810,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.mospi.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -13071,8 +13870,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.indiabudget.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -13130,8 +13931,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -13188,8 +13991,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -13239,8 +14044,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -13291,8 +14098,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.indiabudget.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -13350,8 +14159,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.mohfw.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -13408,8 +14219,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.mohfw.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -13466,8 +14279,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -13517,8 +14332,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -13576,8 +14393,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -13634,8 +14453,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -13685,8 +14506,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -13735,8 +14558,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -13971,8 +14796,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.niti.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.niti.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -14081,8 +14908,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.drdo.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.drdo.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -14132,8 +14961,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -14188,8 +15019,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -14237,8 +15070,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -14293,8 +15128,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -14408,8 +15245,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -14467,8 +15306,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -14529,66 +15370,6 @@
       "source_verification_count": 0,
       "cross_verified": false,
       "no_word_cap": true
-    },
-    {
-      "date": "15 Dec 2026",
-      "region": "India",
-      "category": "Science & Technology",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "PM Modi’s Vision Powers India’s First Rare Earth Magnet Plant in Hyderabad",
-      "title_hi": "पीएम मोदी के विजन से हैदराबाद में भारत के पहले दुर्लभ पृथ्वी चुंबक संयंत्र को मिली ताकत",
-      "details": "• Event Date & Context: 15 Dec 2026 — Context: India’s first state-of-the-art Rare Earth Magnet Plant was inaugurated in Hyderabad under the visionary impetus of the Prime Minister.\n• Major Highlights & Figures: The facility is designed to produce high-grade rare earth permanent magnets essential for electric vehicles, wind turbines, and electronics.\n• Significance / Impact: It reduces import dependency on critical minerals and bolsters India’s strategic autonomy in high-tech manufacturing ecosystems.\n• Exam Point: Located in Hyderabad, this plant marks India's entry into advanced rare earth magnet manufacturing.\n• Additional Facts:\n➤ India’s first state-of-the-art Rare Earth Magnet Plant.\n➤ Located in Hyderabad.\n➤ Produces high-grade rare earth permanent magnets for EVs, wind turbines, and electronics.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 15 Dec 2026 — संदर्भ: प्रधानमंत्री के दूरदर्शी प्रयासों के तहत हैदराबाद में भारत के पहले अत्याधुनिक रेयर अर्थ मैगनेट प्लांट का उद्घाटन किया गया।\n• प्रमुख तथ्य व आँकड़े: इस सुविधा को इलेक्ट्रिक वाहनों, पवन टर्बाइनों और इलेक्ट्रॉनिक्स के लिए आवश्यक उच्च श्रेणी के रेयर अर्थ स्थायी चुंबक का उत्पादन करने के लिए डिजाइन किया गया है।\n• महत्व / प्रभाव: यह महत्वपूर्ण खनिजों पर आयात निर्भरता को कम करता है और उच्च तकनीक विनिर्माण पारिस्थितिकी तंत्र में भारत की रणनीतिक स्वायत्तता को मजबूत करता है।\n• परीक्षा बिंदु: हैदराबाद में स्थित, यह संयंत्र उन्नत दुर्लभ पृथ्वी चुंबक विनिर्माण क्षेत्र में भारत के प्रवेश का प्रतीक है।\n• अतिरिक्त तथ्य:\n➤ भारत का पहला अत्याधुनिक रेयर अर्थ मैगनेट प्लांट।\n➤ हैदराबाद में स्थित।\n➤ ईवी, पवन टर्बाइन और इलेक्ट्रॉनिक्स के लिए उच्च श्रेणी के रेयर अर्थ स्थायी चुंबक का उत्पादन करता है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "lang_hi": "पीएम मोदी के विजन से हैदराबाद में भारत के पहले दुर्लभ पृथ्वी चुंबक संयंत्र को मिली ताकत",
-      "additional_facts": [
-        "India’s first state-of-the-art Rare Earth Magnet Plant.",
-        "Located in Hyderabad.",
-        "Produces high-grade rare earth permanent magnets for EVs, wind turbines, and electronics."
-      ],
-      "additional_facts_hi": [
-        "भारत का पहला अत्याधुनिक रेयर अर्थ मैगनेट प्लांट।",
-        "हैदराबाद में स्थित।",
-        "ईवी, पवन टर्बाइन और इलेक्ट्रॉनिक्स के लिए उच्च श्रेणी के रेयर अर्थ स्थायी चुंबक का उत्पादन करता है।"
-      ],
-      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "official_source_domain": "pib.gov.in",
-      "official_source_urls": [
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-        "https://www.rbi.org.in/",
-        "https://indiacode.gov.in"
-      ],
-      "official_source_domains": [
-        "pib.gov.in",
-        "rbi.org.in",
-        "indiacode.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "pib.gov.in",
-          "label": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        },
-        {
-          "domain": "rbi.org.in",
-          "label": "www.rbi.org.in",
-          "url": "https://www.rbi.org.in/"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
     }
   ]
 }
