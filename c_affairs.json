@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-22T06:01:09.129556+05:30",
-  "last_updated_ist": "22 Dec 2026, 06:01 AM IST",
+  "last_successful_run_ist": "2026-12-22T12:00:55.085643+05:30",
+  "last_updated_ist": "22 Dec 2026, 12:00 PM IST",
   "incremental_lookback_hours": 6,
   "window": "15 Dec 2026 to 22 Dec 2026",
   "short_notes_window": "15 Dec 2026 to 22 Dec 2026",
@@ -11,40 +11,20 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (15 Dec 2026 to 22 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 143,
-  "total_count": 99,
-  "long_form_count": 40,
-  "pib_count": 36,
+  "short_notes_count": 148,
+  "total_count": 100,
+  "long_form_count": 41,
+  "pib_count": 37,
   "short_notes_official_links": [
     {
-      "domain": "csharyana.gov.in",
-      "label": "www.csharyana.gov.in",
-      "url": "https://csharyana.gov.in/"
-    },
-    {
-      "domain": "haryanaassembly.gov.in",
-      "label": "www.haryanaassembly.gov.in",
-      "url": "https://haryanaassembly.gov.in/"
+      "domain": "indiacode.gov.in",
+      "label": "www.indiacode.gov.in",
+      "url": "https://indiacode.gov.in"
     },
     {
       "domain": "pib.gov.in",
       "label": "www.pib.gov.in",
       "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-    },
-    {
-      "domain": "india.gov.in",
-      "label": "www.india.gov.in",
-      "url": "https://www.india.gov.in/"
-    },
-    {
-      "domain": "haryana.gov.in",
-      "label": "www.haryana.gov.in",
-      "url": "https://www.haryana.gov.in"
-    },
-    {
-      "domain": "moef.gov.in",
-      "label": "www.moef.gov.in",
-      "url": "https://moef.gov.in/"
     },
     {
       "domain": "greentribunal.gov.in",
@@ -57,9 +37,9 @@
       "url": "https://www.sci.gov.in/"
     },
     {
-      "domain": "education.gov.in",
-      "label": "www.education.gov.in",
-      "url": "https://www.education.gov.in/"
+      "domain": "haryana.gov.in",
+      "label": "www.haryana.gov.in",
+      "url": "https://www.haryana.gov.in"
     },
     {
       "domain": "yas.gov.in",
@@ -72,14 +52,44 @@
       "url": "https://www.kheloindia.gov.in/"
     },
     {
+      "domain": "india.gov.in",
+      "label": "www.india.gov.in",
+      "url": "https://www.india.gov.in/"
+    },
+    {
+      "domain": "mod.gov.in",
+      "label": "www.mod.gov.in",
+      "url": "https://www.mod.gov.in/"
+    },
+    {
+      "domain": "moef.gov.in",
+      "label": "www.moef.gov.in",
+      "url": "https://moef.gov.in/"
+    },
+    {
+      "domain": "csharyana.gov.in",
+      "label": "www.csharyana.gov.in",
+      "url": "https://csharyana.gov.in/"
+    },
+    {
+      "domain": "haryanaassembly.gov.in",
+      "label": "www.haryanaassembly.gov.in",
+      "url": "https://haryanaassembly.gov.in/"
+    },
+    {
+      "domain": "education.gov.in",
+      "label": "www.education.gov.in",
+      "url": "https://www.education.gov.in/"
+    },
+    {
       "domain": "indiabudget.gov.in",
       "label": "www.indiabudget.gov.in",
       "url": "https://www.indiabudget.gov.in/"
     },
     {
-      "domain": "indiacode.gov.in",
-      "label": "www.indiacode.gov.in",
-      "url": "https://indiacode.gov.in"
+      "domain": "rbi.org.in",
+      "label": "www.rbi.org.in",
+      "url": "https://www.rbi.org.in/"
     },
     {
       "domain": "agriwelfare.gov.in",
@@ -112,11 +122,6 @@
       "url": "https://www.commerce.gov.in/"
     },
     {
-      "domain": "mod.gov.in",
-      "label": "www.mod.gov.in",
-      "url": "https://www.mod.gov.in/"
-    },
-    {
       "domain": "niti.gov.in",
       "label": "www.niti.gov.in",
       "url": "https://www.niti.gov.in/"
@@ -138,26 +143,27 @@
     }
   ],
   "short_notes_official_urls": [
-    "https://csharyana.gov.in/",
-    "https://haryanaassembly.gov.in/",
+    "https://indiacode.gov.in",
     "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-    "https://www.india.gov.in/",
-    "https://www.haryana.gov.in",
-    "https://moef.gov.in/",
     "https://www.greentribunal.gov.in/",
     "https://www.sci.gov.in/",
-    "https://www.education.gov.in/",
+    "https://www.haryana.gov.in",
     "http://yas.gov.in/",
     "https://www.kheloindia.gov.in/",
+    "https://www.india.gov.in/",
+    "https://www.mod.gov.in/",
+    "https://moef.gov.in/",
+    "https://csharyana.gov.in/",
+    "https://haryanaassembly.gov.in/",
+    "https://www.education.gov.in/",
     "https://www.indiabudget.gov.in/",
-    "https://indiacode.gov.in",
+    "https://www.rbi.org.in/",
     "https://agriwelfare.gov.in/",
     "https://icar.org.in/",
     "https://www.isro.gov.in/",
     "https://www.mohfw.gov.in/",
     "https://www.icmr.gov.in/",
     "https://www.commerce.gov.in/",
-    "https://www.mod.gov.in/",
     "https://www.niti.gov.in/",
     "https://www.meity.gov.in/",
     "https://www.dst.gov.in/",
@@ -170,19 +176,182 @@
       "date": "22 Dec 2026",
       "region": "India",
       "category": "Legislative Enactments",
-      "question": "Which state Legislative Assembly unanimously passed the State Symbols Bill to grant statutory recognition to its official State flag and emblem?",
-      "question_hi": "किस राज्य की विधानसभा ने अपने आधिकारिक राज्य ध्वज और प्रतीक को सांविधिक मान्यता देने के लिए सर्वसम्मति से 'राज्य प्रतीक विधेयक' पारित किया है?",
-      "answer": "Karnataka Legislative Assembly",
-      "answer_hi": "कर्नाटक विधानसभा",
-      "text": "Which state Legislative Assembly unanimously passed the State Symbols Bill to grant statutory recognition to its official State flag and emblem?",
-      "text_hi": "किस राज्य की विधानसभा ने अपने आधिकारिक राज्य ध्वज और प्रतीक को सांविधिक मान्यता देने के लिए सर्वसम्मति से 'राज्य प्रतीक विधेयक' पारित किया है?",
+      "question": "Which state assembly unanimously cleared the State Symbols Bill, giving statutory recognition to its official State flag and emblem?",
+      "question_hi": "किस राज्य की विधानसभा ने सर्वसम्मति से राज्य प्रतीक विधेयक (State Symbols Bill) पारित किया, जिससे उसके आधिकारिक राज्य ध्वज और प्रतीक को वैधानिक मान्यता मिल गई?",
+      "answer": "Karnataka",
+      "answer_hi": "कर्नाटक",
+      "text": "Which state assembly unanimously cleared the State Symbols Bill, giving statutory recognition to its official State flag and emblem?",
+      "text_hi": "किस राज्य की विधानसभा ने सर्वसम्मति से राज्य प्रतीक विधेयक (State Symbols Bill) पारित किया, जिससे उसके आधिकारिक राज्य ध्वज और प्रतीक को वैधानिक मान्यता मिल गई?",
       "additional_facts": [
-        "The newly enacted legislation introduces strict penal provisions for the misuse of the State flag.",
-        "The official symbols represent the cultural identity and autonomy of the state."
+        "The newly enacted legislation prescribes strict penalties, including jail terms, for the misuse of the State flag.",
+        "The legislation will officially come into force on a date notified by the State government in the Official Gazette."
       ],
       "additional_facts_hi": [
-        "नया अधिनियम राज्य ध्वज के दुरुपयोग के लिए कड़े दंडात्मक प्रावधान प्रस्तुत करता है।",
-        "आधिकारिक प्रतीक राज्य की सांस्कृतिक पहचान और स्वायत्तता का प्रतिनिधित्व करते हैं।"
+        "इस नए अधिनियमित कानून में राज्य के ध्वज के दुरुपयोग के लिए जेल की सजा सहित कड़े दंड निर्धारित किए गए हैं।",
+        "यह कानून आधिकारिक राजपत्र में राज्य सरकार द्वारा अधिसूचित तिथि पर आधिकारिक तौर पर लागू होगा।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Governance & Judiciary",
+      "question": "Which two new judges took oath, bringing the Supreme Court of India to its full sanctioned strength of 38 judges?",
+      "question_hi": "किन दो नए न्यायाधीशों ने शपथ ली, जिससे भारत का सर्वोच्च न्यायालय 38 न्यायाधीशों की अपनी पूर्ण स्वीकृत संख्या पर पहुँच गया?",
+      "answer": "Justices Ashwani Kumar Mishra and K.M. Nataraj",
+      "answer_hi": "न्यायमूर्ति अश्विनी कुमार मिश्रा और न्यायमूर्ति के.एम. नटराज",
+      "text": "Which two new judges took oath, bringing the Supreme Court of India to its full sanctioned strength of 38 judges?",
+      "text_hi": "किन दो नए न्यायाधीशों ने शपथ ली, जिससे भारत का सर्वोच्च न्यायालय 38 न्यायाधीशों की अपनी पूर्ण स्वीकृत संख्या पर पहुँच गया?",
+      "additional_facts": [
+        "Both newly appointed judges are in line to become future Chief Justices of India.",
+        "The sanctioned strength of the Supreme Court of India includes the Chief Justice and up to 37 other judges."
+      ],
+      "additional_facts_hi": [
+        "दोनों नवनियुक्त न्यायाधीश भविष्य में भारत के मुख्य न्यायाधीश बनने की कतार में हैं।",
+        "भारत के सर्वोच्च न्यायालय की स्वीकृत संख्या में मुख्य न्यायाधीश और अधिकतम 37 अन्य न्यायाधीश शामिल हैं।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "Haryana",
+      "category": "Appointments & Governance",
+      "question": "Which 2004-batch IAS officer has been appointed as the Deputy Director General (DDG) of the Unique Identification Authority of India (UIDAI) regional office in Chandigarh?",
+      "question_hi": "2004 बैच की किस आईएएस अधिकारी को चंडीगढ़ स्थित भारतीय विशिष्ट पहचान प्राधिकरण (UIDAI) क्षेत्रीय कार्यालय का उप महानिदेशक (DDG) नियुक्त किया गया है?",
+      "answer": "Ashima Brar",
+      "answer_hi": "अशिमा बरार",
+      "text": "Which 2004-batch IAS officer has been appointed as the Deputy Director General (DDG) of the Unique Identification Authority of India (UIDAI) regional office in Chandigarh?",
+      "text_hi": "2004 बैच की किस आईएएस अधिकारी को चंडीगढ़ स्थित भारतीय विशिष्ट पहचान प्राधिकरण (UIDAI) क्षेत्रीय कार्यालय का उप महानिदेशक (DDG) नियुक्त किया गया है?",
+      "additional_facts": [
+        "Ashima Brar belongs to the 2004 batch of the Indian Administrative Service (IAS).",
+        "The UIDAI regional office in Chandigarh oversees Aadhaar governance and operations across multiple northern states."
+      ],
+      "additional_facts_hi": [
+        "अशिमा बरार भारतीय प्रशासनिक सेवा (IAS) के 2004 बैच से संबंधित हैं।",
+        "चंडीगढ़ में स्थित UIDAI का क्षेत्रीय कार्यालय कई उत्तरी राज्यों में आधार शासन और संचालन की देखरेख करता है।"
+      ],
+      "verified_sources": [
+        "The Hindu",
+        "LiveMint"
+      ],
+      "cross_verified": true
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "question": "Who has been officially appointed as the captain of Kolkata Knight Riders (KKR) for the Indian Premier League (IPL) 2027 season?",
+      "question_hi": "इंडियन प्रीमियर लीग (IPL) 2027 सीज़न के लिए कोलकाता नाइट राइडर्स (KKR) का आधिकारिक कप्तान किसे नियुक्त किया गया है?",
+      "answer": "Ben Stokes",
+      "answer_hi": "बेन स्टोक्स",
+      "text": "Who has been officially appointed as the captain of Kolkata Knight Riders (KKR) for the Indian Premier League (IPL) 2027 season?",
+      "text_hi": "इंडियन प्रीमियर लीग (IPL) 2027 सीज़न के लिए कोलकाता नाइट राइडर्स (KKR) का आधिकारिक कप्तान किसे नियुक्त किया गया है?",
+      "additional_facts": [
+        "Ben Stokes succeeded Ajinkya Rahane, who retired from all forms of cricket in July 2026.",
+        "Stokes is a star English all-rounder known for his stellar performances in international cricket."
+      ],
+      "additional_facts_hi": [
+        "बेन स्टोक्स ने अजिंक्य रहाणे का स्थान लिया, जिन्होंने जुलाई 2026 में क्रिकेट के सभी प्रारूपों से संन्यास ले लिया था।",
+        "स्टोक्स एक स्टार अंग्रेजी ऑलराउंडर हैं जो अंतरराष्ट्रीय क्रिकेट में अपने शानदार प्रदर्शन के लिए जाने जाते हैं।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "question": "Which English player became the most expensive English cricketer in IPL history after being secured by Delhi Capitals for 24 crore at the auction in Goa?",
+      "question_hi": "गोवा में हुई नीलामी में दिल्ली कैपिटल्स द्वारा 24 करोड़ रुपये में खरीदे जाने के बाद कौन सा खिलाड़ी आईपीएल इतिहास का सबसे महंगा अंग्रेजी क्रिकेटर बन गया?",
+      "answer": "Sonny Baker",
+      "answer_hi": "सोनी बेकर",
+      "text": "Which English player became the most expensive English cricketer in IPL history after being secured by Delhi Capitals for 24 crore at the auction in Goa?",
+      "text_hi": "गोवा में हुई नीलामी में दिल्ली कैपिटल्स द्वारा 24 करोड़ रुपये में खरीदे जाने के बाद कौन सा खिलाड़ी आईपीएल इतिहास का सबसे महंगा अंग्रेजी क्रिकेटर बन गया?",
+      "additional_facts": [
+        "Sonny Baker fetched a record ₹24 crore at the IPL players' auction held in Goa.",
+        "He surpassed previous English record buys in the lucrative T20 league."
+      ],
+      "additional_facts_hi": [
+        "सोनी बेकर ने गोवा में आयोजित आईपीएल खिलाड़ियों की नीलामी में रिकॉर्ड 24 करोड़ रुपये हासिल किए।",
+        "उन्होंने इस lucrative T20 लीग में पिछले अंग्रेजी रिकॉर्ड खरीद को पीछे छोड़ दिया।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "question": "Who was appointed as the captain of Lucknow Super Giants (LSG) ahead of the upcoming IPL season?",
+      "question_hi": "आगामी आईपीएल सीज़न से पहले लखनऊ सुपर जाइंट्स (LSG) का कप्तान किसे नियुक्त किया गया है?",
+      "answer": "Nicholas Pooran",
+      "answer_hi": "निकोलस पूरन",
+      "text": "Who was appointed as the captain of Lucknow Super Giants (LSG) ahead of the upcoming IPL season?",
+      "text_hi": "आगामी आईपीएल सीज़न से पहले लखनऊ सुपर जाइंट्स (LSG) का कप्तान किसे नियुक्त किया गया है?",
+      "additional_facts": [
+        "Nicholas Pooran joined LSG in 2023 for ₹16 crore.",
+        "He has scored 1,615 runs in 57 matches for LSG at an average of 35.89 and a strike rate of 172.36."
+      ],
+      "additional_facts_hi": [
+        "निकोलस पूरन 2023 में 16 करोड़ रुपये में एलएसजी (LSG) में शामिल हुए थे।",
+        "उन्होंने एलएसजी के लिए 57 मैचों में 35.89 की औसत और 172.36 की स्ट्राइक रेट से 1,615 रन बनाए हैं।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Schemes & Welfare",
+      "question": "Under which Uttar Pradesh government scheme did Prime Minister Narendra Modi transfer the first installment of Rs 10,000 to women during his Varanasi visit?",
+      "question_hi": "प्रधानमंत्री नरेंद्र मोदी ने अपने वाराणसी दौरे के दौरान किस उत्तर प्रदेश सरकार की योजना के तहत महिलाओं को 10,000 रुपये की पहली किस्त हस्तांतरित की?",
+      "answer": "CM Kamal Yojana",
+      "answer_hi": "सीएम कमल योजना",
+      "text": "Under which Uttar Pradesh government scheme did Prime Minister Narendra Modi transfer the first installment of Rs 10,000 to women during his Varanasi visit?",
+      "text_hi": "प्रधानमंत्री नरेंद्र मोदी ने अपने वाराणसी दौरे के दौरान किस उत्तर प्रदेश सरकार की योजना के तहत महिलाओं को 10,000 रुपये की पहली किस्त हस्तांतरित की?",
+      "additional_facts": [
+        "The program also distributed scooters to more than 2,500 students in Varanasi.",
+        "A total of Rs 105 crore was distributed among over four lakh beneficiaries during the event."
+      ],
+      "additional_facts_hi": [
+        "इस कार्यक्रम के दौरान वाराणसी में 2,500 से अधिक छात्रों को स्कूटर भी वितरित किए गए।",
+        "इस आयोजन के दौरान चार लाख से अधिक लाभार्थियों के बीच कुल 105 करोड़ रुपये वितरित किए गए।"
+      ],
+      "verified_sources": [
+        "The Hindu",
+        "Indian Express"
+      ],
+      "cross_verified": true
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Security & Defense",
+      "question": "How many militants belonging to various factions of the KCP surrendered with 122 firearms during a homecoming ceremony at the 1st Manipur Rifles Parade Ground in Imphal?",
+      "question_hi": "इम्फाल में पहले मणिपुर राइफल्स परेड ग्राउंड में एक घर वापसी समारोह के दौरान KCP के विभिन्न गुटों के कितने उग्रवादियों ने 122 हथियारों के साथ आत्मसमर्पण किया?",
+      "answer": "153 militants",
+      "answer_hi": "153 उग्रवादी",
+      "text": "How many militants belonging to various factions of the KCP surrendered with 122 firearms during a homecoming ceremony at the 1st Manipur Rifles Parade Ground in Imphal?",
+      "text_hi": "इम्फाल में पहले मणिपुर राइफल्स परेड ग्राउंड में एक घर वापसी समारोह के दौरान KCP के विभिन्न गुटों के कितने उग्रवादियों ने 122 हथियारों के साथ आत्मसमर्पण किया?",
+      "additional_facts": [
+        "The homecoming ceremony was held in the presence of senior officers of the state police and central forces.",
+        "The surrendered weapons include 122 assorted firearms handed over to security authorities."
+      ],
+      "additional_facts_hi": [
+        "घर वापसी समारोह राज्य पुलिस और केंद्रीय बलों के वरिष्ठ अधिकारियों की उपस्थिति में आयोजित किया गया था।",
+        "समर्पण किए गए हथियारों में सुरक्षा अधिकारियों को सौंपे गए 122 विभिन्न प्रकार के आग्नेयास्त्र शामिल हैं।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -351,29 +520,6 @@
     {
       "date": "22 Dec 2026",
       "region": "India",
-      "category": "Governance & Judiciary",
-      "question": "Following the appointment of J. Mishra and Nataraj as Supreme Court judges by President Droupadi Murmu, the apex court has reached its full sanctioned judicial strength of how many judges?",
-      "question_hi": "राष्ट्रपति द्रौपदी मुर्मु द्वारा जे. मिश्रा और नटराज को उच्चतम न्यायालय के न्यायाधीशों के रूप में नियुक्त किए जाने के बाद, शीर्ष अदालत कितने न्यायाधीशों की अपनी पूर्ण स्वीकृत न्यायिक क्षमता पर पहुँच गई है?",
-      "answer": "38 judges",
-      "answer_hi": "38 न्यायाधीश",
-      "text": "Following the appointment of J. Mishra and Nataraj as Supreme Court judges by President Droupadi Murmu, the apex court has reached its full sanctioned judicial strength of how many judges?",
-      "text_hi": "राष्ट्रपति द्रौपदी मुर्मु द्वारा जे. मिश्रा और नटराज को उच्चतम न्यायालय के न्यायाधीशों के रूप में नियुक्त किए जाने के बाद, शीर्ष अदालत कितने न्यायाधीशों की अपनी पूर्ण स्वीकृत न्यायिक क्षमता पर पहुँच गई है?",
-      "additional_facts": [
-        "The oath of office was scheduled to be administered by Chief Justice of India Surya Kant at a formal swearing-in ceremony in the Supreme Court.",
-        "The elevation of judges to fill all sanctioned vacancies ensures optimal adjudication capacity and reduces pendency in the highest court of India."
-      ],
-      "additional_facts_hi": [
-        "पद की शपथ भारत के मुख्य न्यायाधीश सूर्यकांत द्वारा उच्चतम न्यायालय में एक औपचारिक शपथ ग्रहण समारोह में दिलाई जानी थी।",
-        "सभी स्वीकृत रिक्तियों को भरने के लिए न्यायाधीशों की पदोन्नति से इष्टतम न्यायनिर्णयन क्षमता सुनिश्चित होती है और भारत के सर्वोच्च न्यायालय में मुकदमों के लंबित रहने की संख्या कम होती है।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
-    },
-    {
-      "date": "22 Dec 2026",
-      "region": "India",
       "category": "Heritage",
       "question": "Which historic rock-cut cave site in Bihar has been officially inscribed on the UNESCO World Heritage Tentative List, marking a major archaeological milestone for the state?",
       "question_hi": "बिहार के किस ऐतिहासिक रॉक-कट गुफा स्थल को आधिकारिक तौर पर यूनेस्को की विश्व धरोहर की अस्थायी सूची में शामिल किया गया है, जो राज्य के लिए एक प्रमुख पुरातात्विक मील का पत्थर है?",
@@ -417,30 +563,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "region": "Haryana",
-      "category": "Appointments & Governance",
-      "question": "Which senior Haryana cadre IAS officer has been officially appointed as the Deputy Director General (DDG) of the Unique Identification Authority of India (UIDAI) regional office in Chandigarh?",
-      "question_hi": "हरियाणा कैडर की किस वरिष्ठ आईएएस अधिकारी को भारतीय विशिष्ट पहचान प्राधिकरण (UIDAI) के चंडीगढ़ क्षेत्रीय कार्यालय में उप महानिदेशक (DDG) के रूप में नियुक्त किया गया है?",
-      "answer": "Ashima Brar",
-      "answer_hi": "आशिमा ब्रार",
-      "text": "Which senior Haryana cadre IAS officer has been officially appointed as the Deputy Director General (DDG) of the Unique Identification Authority of India (UIDAI) regional office in Chandigarh?",
-      "text_hi": "हरियाणा कैडर की किस वरिष्ठ आईएएस अधिकारी को भारतीय विशिष्ट पहचान प्राधिकरण (UIDAI) के चंडीगढ़ क्षेत्रीय कार्यालय में उप महानिदेशक (DDG) के रूप में नियुक्त किया गया है?",
-      "additional_facts": [
-        "The UIDAI regional office in Chandigarh oversees Aadhaar generation, updating, and authentication infrastructure across multiple northern states and union territories.",
-        "Ashima Brar is a senior bureaucrat who has previously held several key administrative and secretariat positions within the Haryana government."
-      ],
-      "additional_facts_hi": [
-        "चंडीगढ़ में स्थित UIDAI का क्षेत्रीय कार्यालय कई उत्तरी राज्यों और केंद्र शासित प्रदेशों में आधार सृजन, अद्यतन और प्रमाणीकरण बुनियादी ढांचे की देखरेख करता है।",
-        "आशिमा ब्रार एक वरिष्ठ नौकरशाह हैं जिन्होंने इससे पहले हरियाणा सरकार के भीतर कई प्रमुख प्रशासनिक और सचिवालय पदों पर कार्य किया है।"
-      ],
-      "verified_sources": [
-        "The Hindu",
-        "LiveMint"
-      ],
-      "cross_verified": true
-    },
-    {
-      "date": "22 Dec 2026",
       "region": "India",
       "category": "Economy & Taxation",
       "question": "Union Finance Minister Nirmala Sitharaman introduced how many Goods and Services Tax (GST) amendment bills in the Lok Sabha during the winter session to give statutory backing to regulatory reforms?",
@@ -468,12 +590,12 @@
       "date": "22 Dec 2026",
       "region": "India",
       "category": "Economy & Banking",
-      "question": "Due to a 16.8% correction in bullion market prices since April, what specific directive did the Reserve Bank of India (RBI) under the Banking Regulation Act, 1949 issue to commercial banks and non-banking financial companies (NBFCs) regarding gold loans under its regulatory oversight?",
-      "question_hi": "अप्रैल से सर्राफा बाजार की कीमतों में 16.8% की गिरावट के कारण, बैंकिंग विनियमन अधिनियम, 1949 के तहत भारतीय रिजर्व बैंक (RBI) ने अपने विनियामक दायरे के तहत वाणिज्यिक बैंकों और गैर-बैंकिंग वित्तीय कंपनियों (NBFCs) को स्वर्ण ऋण के संबंध में क्या विशिष्ट निर्देश जारी किया?",
-      "answer": "To prioritize systematic loan collections and avoid hasty jewellery auctions to protect retail borrowers from distressed liquidations amidst fluctuating gold valuations under regulatory frameworks.",
-      "answer_hi": "सोने के उतार-चढ़ाव वाले मूल्यांकन के बीच खुदरा उधारकर्ताओं को संकटग्रस्त परिसमापन से बचाने के लिए व्यवस्थित ऋण वसूली को प्राथमिकता देने और आभूषणों की जल्दबाजी में नीलामी से बचने का निर्देश।",
-      "text": "Due to a 16.8% correction in bullion market prices since April, what specific directive did the Reserve Bank of India (RBI) under the Banking Regulation Act, 1949 issue to commercial banks and non-banking financial companies (NBFCs) regarding gold loans under its regulatory oversight?",
-      "text_hi": "अप्रैल से सर्राफा बाजार की कीमतों में 16.8% की गिरावट के कारण, बैंकिंग विनियमन अधिनियम, 1949 के तहत भारतीय रिजर्व बैंक (RBI) ने अपने विनियामक दायरे के तहत वाणिज्यिक बैंकों और गैर-बैंकिंग वित्तीय कंपनियों (NBFCs) को स्वर्ण ऋण के संबंध में क्या विशिष्ट निर्देश जारी किया?",
+      "question": "Due to a 16.8% correction in bullion market prices since April, what specific directive did the Reserve Bank of India (RBI) under Section 21 and Section 35A of the Banking Regulation Act, 1949 issue to commercial banks and non-banking financial companies (NBFCs) regarding gold loans under its regulatory oversight?",
+      "question_hi": "अप्रैल से सर्राफा बाजार की कीमतों में 16.8% की गिरावट के कारण, बैंकिंग विनियमन अधिनियम, 1949 की धारा 21 और धारा 35A के तहत भारतीय रिजर्व बैंक (RBI) ने अपने विनियामक दायरे के तहत वाणिज्यिक बैंकों और गैर-बैंकिंग वित्तीय कंपनियों (NBFCs) को स्वर्ण ऋण के संबंध में क्या विशिष्ट निर्देश जारी किया?",
+      "answer": "To prioritize systematic loan collections and avoid hasty jewellery auctions to protect retail borrowers from distressed liquidations amidst fluctuating gold valuations under the regulatory framework of the Reserve Bank of India (RBI).",
+      "answer_hi": "भारतीय रिजर्व बैंक (RBI) के विनियामक ढांचे के तहत सोने के उतार-चढ़ाव वाले मूल्यांकन के बीच खुदरा उधारकर्ताओं को संकटग्रस्त परिसमापन से बचाने के लिए व्यवस्थित ऋण वसूली को प्राथमिकता देने और आभूषणों की जल्दबाजी में नीलामी से बचने का निर्देश।",
+      "text": "Due to a 16.8% correction in bullion market prices since April, what specific directive did the Reserve Bank of India (RBI) under Section 21 and Section 35A of the Banking Regulation Act, 1949 issue to commercial banks and non-banking financial companies (NBFCs) regarding gold loans under its regulatory oversight?",
+      "text_hi": "अप्रैल से सर्राफा बाजार की कीमतों में 16.8% की गिरावट के कारण, बैंकिंग विनियमन अधिनियम, 1949 की धारा 21 और धारा 35A के तहत भारतीय रिजर्व बैंक (RBI) ने अपने विनियामक दायरे के तहत वाणिज्यिक बैंकों और गैर-बैंकिंग वित्तीय कंपनियों (NBFCs) को स्वर्ण ऋण के संबंध में क्या विशिष्ट निर्देश जारी किया?",
       "additional_facts": [
         "The RBI intervention aims to protect retail borrowers from distressed liquidations amidst fluctuating gold valuations governed by the Banking Regulation Act, 1949.",
         "Gold loan portfolios of NBFCs and commercial banks regulated by RBI have witnessed considerable stress amidst recent consumption slowdowns and price corrections."
@@ -3520,16 +3642,16 @@
       "is_haryana_roster": false,
       "title": "Karnataka Legislative Assembly Grants Statutory Recognition to Official State Flag and Emblem",
       "title_hi": "कर्नाटक विधानसभा ने आधिकारिक राज्य ध्वज और प्रतीक को दी सांविधिक मान्यता",
-      "details": "• Event Date & Context: Dec 2026 — The Karnataka Legislative Assembly unanimously passed the State Symbols Bill, granting statutory recognition to the official State flag and emblem.\n• Major Highlights & Figures: The legislation criminalizes the misuse, desecration, or disrespect of the official state flag and emblem, prescribing strict penalties including jail terms upon official Gazette notification.\n• Significance / Impact: This move strengthens regional identity and cultural federalism within the constitutional framework, establishing a definitive legal shield for Karnataka's heritage symbols.\n• Exam Point: State legislature powers concerning public order and state insignia derive validity under the Seventh Schedule (State List) of the Constitution of India.\n• Additional Facts:\n➤ The Karnataka Legislative Assembly unanimously passed the State Symbols Bill in December 2026.\n➤ The legislation penalizes the misuse or desecration of the official State flag and emblem with jail terms.\n➤ State insignia powers draw validity under the Seventh Schedule State List of the Constitution of India.\n• Official Website: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: Dec 2026 — कर्नाटक विधानसभा ने सर्वसम्मति से 'राज्य प्रतीक विधेयक' पारित कर आधिकारिक राज्य ध्वज और प्रतीक को सांविधिक मान्यता प्रदान की।\n• प्रमुख तथ्य व आँकड़े: यह कानून आधिकारिक राज्य ध्वज और प्रतीक के दुरुपयोग, अनादर या अपमान को अपराध घोषित करता है, जिसमें राजपत्र अधिसूचना के बाद जेल की सजा सहित कड़े दंड का प्रावधान है।\n• महत्व व प्रभाव: यह कदम संवैधानिक ढाँचे के भीतर क्षेत्रीय पहचान और सांस्कृतिक संघवाद को मजबूत करता है, तथा कर्नाटक की विरासत के प्रतीकों को कानूनी सुरक्षा देता है।\n• परीक्षा बिंदु: सार्वजनिक व्यवस्था और राज्य प्रतीकों से संबंधित राज्य विधानमंडल की विधायी शक्तियाँ भारत के संविधान की सातवीं अनुसूची (राज्य सूची) के अंतर्गत आती हैं।\n• अतिरिक्त तथ्य:\n➤ कर्नाटक विधानसभा ने दिसंबर 2026 में सर्वसम्मति से राज्य प्रतीक विधेयक पारित किया।\n➤ यह नया कानून आधिकारिक राज्य ध्वज और प्रतीक के दुरुपयोग या अनादर के लिए जेल की सजा का प्रावधान करता है।\n➤ राज्य प्रतीकों से संबंधित शक्तियाँ भारत के संविधान की सातवीं अनुसूची की राज्य सूची के अंतर्गत आती हैं।\n• आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
+      "details": "• Event Date & Context: 22 Dec 2026 — The Karnataka Legislative Assembly unanimously passed the State Symbols Bill, granting statutory recognition to the official State flag and emblem.\n• Major Highlights & Figures: The legislation criminalizes the misuse, desecration, or disrespect of the State flag and emblem, prescribing jail terms upon official Gazette notification.\n• Significance / Impact: This move strengthens regional identity and cultural federalism within the constitutional framework, establishing a definitive legal shield for Karnataka's heritage symbols.\n• Exam Point: State legislature powers concerning public order derive validity under the Seventh Schedule (State List) of the Constitution of India, alongside legislative competence over state identities.\n• Additional Facts:\n➤ The Karnataka Legislative Assembly unanimously passed the State Symbols Bill on 22 December 2026.\n➤ The legislation penalizes the misuse or desecration of the official State flag and emblem with strict jail terms.\n➤ State insignia powers draw validity under the Seventh Schedule State List of the Constitution of India.\n• Official Website: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 दिसंबर 2026 — कर्नाटक विधानसभा ने सर्वसम्मति से 'राज्य प्रतीक विधेयक' पारित कर आधिकारिक राज्य ध्वज और प्रतीक को सांविधिक मान्यता प्रदान की।\n• प्रमुख तथ्य व आँकड़े: यह कानून राज्य ध्वज और प्रतीक के दुरुपयोग, अनादर या अपमान को अपराध घोषित करता है, जिसमें राजपत्र अधिसूचना के बाद जेल की सजा का प्रावधान है।\n• महत्व व प्रभाव: यह कदम संवैधानिक ढाँचे के भीतर क्षेत्रीय पहचान को मजबूत करता है और कर्नाटक की विरासत के प्रतीकों को कानूनी सुरक्षा देता है।\n• परीक्षा बिंदु: सार्वजनिक व्यवस्था से संबंधित राज्य विधानमंडल की शक्तियाँ भारत के संविधान की सातवीं अनुसूची (राज्य सूची) के अंतर्गत आती हैं, साथ ही राज्य पहचान को विनियमित करने की विधायी क्षमता भी प्राप्त है।\n• अतिरिक्त तथ्य:\n➤ कर्नाटक विधानसभा ने 22 दिसंबर 2026 को सर्वसम्मति से राज्य प्रतीक विधेयक पारित किया।\n➤ यह नया कानून आधिकारिक राज्य ध्वज और प्रतीक के दुरुपयोग या अनादर के लिए जेल की सजा का प्रावधान करता है।\n➤ राज्य प्रतीकों से संबंधित शक्तियाँ भारत के संविधान की सातवीं अनुसूची की राज्य सूची के अंतर्गत आती हैं।\n• आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
       "lang_hi": "कर्नाटक विधानसभा ने आधिकारिक राज्य ध्वज और प्रतीक को दी सांविधिक मान्यता",
       "additional_facts": [
-        "The Karnataka Legislative Assembly unanimously passed the State Symbols Bill in December 2026.",
-        "The legislation penalizes the misuse or desecration of the official State flag and emblem with jail terms.",
+        "The Karnataka Legislative Assembly unanimously passed the State Symbols Bill on 22 December 2026.",
+        "The legislation penalizes the misuse or desecration of the official State flag and emblem with strict jail terms.",
         "State insignia powers draw validity under the Seventh Schedule State List of the Constitution of India."
       ],
       "additional_facts_hi": [
-        "कर्नाटक विधानसभा ने दिसंबर 2026 में सर्वसम्मति से राज्य प्रतीक विधेयक पारित किया।",
+        "कर्नाटक विधानसभा ने 22 दिसंबर 2026 को सर्वसम्मति से राज्य प्रतीक विधेयक पारित किया।",
         "यह नया कानून आधिकारिक राज्य ध्वज और प्रतीक के दुरुपयोग या अनादर के लिए जेल की सजा का प्रावधान करता है।",
         "राज्य प्रतीकों से संबंधित शक्तियाँ भारत के संविधान की सातवीं अनुसूची की राज्य सूची के अंतर्गत आती हैं।"
       ],
@@ -3630,11 +3752,199 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
+        "The Hindu",
+        "Indian Express"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true,
+      "merged_updated": true
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Legal & Judicial",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Supreme Court Reaches Full Strength with New Judicial Elevations and Rulings",
+      "title_hi": "उच्चतम न्यायालय नए न्यायिक उत्थान और फैसलों के साथ पूर्ण क्षमता पर पहुँचा",
+      "details": "• Event Date & Context: 18-22 Dec 2026 — CJI Surya Kant’s Bench addressed legal standards, BCCI tenure, tolls, live-in obligations, while Justices Ashwani Kumar Mishra and K.M. Nataraj took oath, bringing the apex court to its full sanctioned strength of 38 judges.\n• Major Highlights & Figures: Both newly appointed judges are in line for future CJI trajectories; Senior Advocates need 10 years' standing, VP Rajiv Shukla continues in BCCI, and tolls are capped at 20% on Lakhanpur/Bann plazas.\n• Significance / Impact: Attaining full judicial strength expedites pendency, clears Constitution Bench matters, protects socioeconomic rights, maintains sports continuity, and enforces judicial discipline.\n• Exam Point: Advocates Act Sections 16 & 23 govern Senior Advocates, Lodha Committee handles sports, BNSS Section 144 covers maintenance, and SC judges are appointed under Article 124.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 18-22 Dec 2026 — मुख्य न्यायाधीश सूर्यकांत की पीठ ने कानूनी मानकों, बीसीसीआई, टोल, लिव-इन दायित्वों को संबोधित किया, जबकि न्यायमूर्ति अश्विनी कुमार मिश्रा और के.एम. नटराज ने शपथ ली, जिससे शीर्ष अदालत 38 न्यायाधीशों की पूर्ण क्षमता पर पहुँची।\n• प्रमुख तथ्य व आँकड़े: दोनों नवनियुक्त न्यायाधीश भविष्य के सीजेआई की कतार में हैं; वरिष्ठ वकीलों हेतु 10 वर्ष वकालत अनिवार्य, राजीव शुक्ल बीसीसीआई में जारी, और लखनपुर-बान प्लाजा पर टोल 20% सीमित।\n• महत्व व प्रभाव: पूर्ण न्यायिक क्षमता से बैकलॉग कम होता है, संविधान पीठ के मामले सुलझते हैं, अधिकारों की रक्षा होती है और खेल निरंतरता बनी रहती है।\n• परीक्षा बिंदु: वरिष्ठ अधिवक्ता अधिवक्ता अधिनियम धारा 16-23, खेल निकाय लोढ़ा समिति, भरण-पोषण BNSS धारा 144, और SC न्यायाधीशों की नियुक्ति अनुच्छेद 124 के तहत होती है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "उच्चतम न्यायालय नए न्यायिक उत्थान और फैसलों के साथ पूर्ण क्षमता पर पहुँचा",
+      "additional_facts": [
+        "Additional Solicitor General K.M. Nataraj and Justice Ashwani Kumar Mishra were appointed as Supreme Court judges under Article 124.",
+        "The sanctioned strength of the Supreme Court reached its full capacity of 38 judges in December 2026.",
+        "Tolls are capped at 20 percent on substandard plazas such as Lakhanpur and Bann."
+      ],
+      "additional_facts_hi": [
+        "अतिरिक्त सॉलिसिटर जनरल के.एम. नटराज और न्यायमूर्ति अश्विनी कुमार मिश्रा को अनुच्छेद 124 के तहत उच्चतम न्यायालय के न्यायाधीश के रूप में नियुक्त किया गया।",
+        "दिसंबर 2026 में उच्चतम न्यायालय 38 न्यायाधीशों की अपनी पूर्ण स्वीकृत क्षमता पर पहुँच गया।",
+        "लखनपुर और बान जैसे घटिया प्लाजा पर टोल 20 प्रतिशत तक सीमित किया गया है।"
+      ],
+      "official_source_url": "https://www.education.gov.in/",
+      "official_source_domain": "education.gov.in",
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in/",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "education.gov.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in/"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true,
+      "no_word_cap": true
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "Haryana",
+      "category": "Appointments & Governance",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Haryana IAS Officer Ashima Brar Appointed Deputy Director General of UIDAI Regional Office Chandigarh",
+      "title_hi": "हरियाणा की आईएएस अधिकारी आशिमा ब्रार यूआईडीएआई के चंडीगढ़ क्षेत्रीय कार्यालय की उप महानिदेशक नियुक्त",
+      "details": "• Event Date & Context: Dec 2026 — Senior 2004-batch Haryana cadre IAS officer Ashima Brar has been appointed as Deputy Director General (DDG) of the UIDAI regional office in Chandigarh.\n• Major Highlights & Figures: The seasoned bureaucrat oversees UIDAI's administrative framework, Aadhaar governance, enrollment integrity, identity updates, and authentication across northern states.\n• Significance / Impact: Her posting reinforces central-state administrative coordination, streamlining digital public infrastructure and citizen identification services in the region.\n• Exam Point: UIDAI operates under MeitY as a statutory authority established under the Aadhaar Act, 2016.\n• Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: दिसंबर 2026 — हरियाणा कैडर की वरिष्ठ 2004-बैच की आईएएस अधिकारी आशिमा ब्रार को चंडीगढ़ स्थित यूआईडीएआई क्षेत्रीय कार्यालय का उप महानिदेशक (DDG) नियुक्त किया गया है।\n• प्रमुख तथ्य व आँकड़े: यह अनुभवी अधिकारी उत्तरी राज्यों में यूआईडीएआई के प्रशासनिक ढांचे, आधार शासन, नामांकन अखंडता और पहचान अपडेट की देखरेख करती हैं।\n• महत्व व प्रभाव: यह पदस्थापना उत्तरी राज्यों में डिजिटल बुनियादी ढांचे और नागरिक पहचान सेवाओं के प्रबंधन में केंद्र-राज्य प्रशासनिक समन्वय को मजबूत करती है।\n• परीक्षा बिंदु: यूआईडीएआई आधार अधिनियम, 2016 के तहत MeitY के अधीन स्थापित एक सांविधिक प्राधिकरण है।\n• आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in/",
+      "lang_hi": "हरियाणा की आईएएस अधिकारी आशिमा ब्रार यूआईडीएआई के चंडीगढ़ क्षेत्रीय कार्यालय की उप महानिदेशक नियुक्त",
+      "additional_facts": [
+        "Ashima Brar is a 2004-batch Haryana cadre IAS officer appointed as Deputy Director General of UIDAI Regional Office Chandigarh.",
+        "UIDAI functions as a statutory authority under the Ministry of Electronics and Information Technology (MeitY).",
+        "UIDAI was established under the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016."
+      ],
+      "additional_facts_hi": [
+        "आशिमा ब्रार हरियाणा कैडर की 2004-बैच की आईएएस अधिकारी हैं जिन्हें यूआईडीएआई चंडीगढ़ क्षेत्रीय कार्यालय का उप महानिदेशक नियुक्त किया गया है।",
+        "यूआईडीएआई इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय (MeitY) के तहत एक सांविधिक प्राधिकरण के रूप में कार्य करता है।",
+        "यूआईडीएआई की स्थापना आधार (वित्तीय और अन्य सब्सिडी, लाभ और सेवाओं के लक्षित वितरण) अधिनियम, 2016 के तहत की गई थी।"
+      ],
+      "official_source_url": "https://www.meity.gov.in/",
+      "official_source_domain": "meity.gov.in",
+      "official_source_urls": [
+        "https://www.meity.gov.in/",
+        "https://www.dst.gov.in/",
+        "https://www.haryana.gov.in/"
+      ],
+      "official_source_domains": [
+        "meity.gov.in",
+        "dst.gov.in",
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "meity.gov.in",
+          "label": "www.meity.gov.in",
+          "url": "https://www.meity.gov.in/"
+        },
+        {
+          "domain": "dst.gov.in",
+          "label": "www.dst.gov.in",
+          "url": "https://www.dst.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in/",
+      "verified_sources": [
         "The Hindu"
       ],
       "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Ben Stokes Appointed Kolkata Knight Riders Captain for IPL 2027",
+      "title_hi": "बेन स्टोक्स आईपीएल 2027 के लिए कोलकाता नाइट राइडर्स के कप्तान नियुक्त",
+      "details": "• Event Date & Context: 22 Dec 2026 — Star English all-rounder Ben Stokes has been officially appointed as the captain of Kolkata Knight Riders (KKR) for the upcoming Indian Premier League (IPL) 2027 season.\n• Major Highlights & Figures: Ben Stokes succeeds Ajinkya Rahane, who announced his retirement from all forms of professional cricket in July 2026.\n• Significance / Impact: Stokes's leadership brings immense international experience and tactical depth to the KKR franchise as they revamp their squad for the 2027 campaign.\n• Exam Point: The Indian Premier League (IPL), managed by the Board of Control for Cricket in India (BCCI), remains the world's premier T20 franchise cricket tournament.\n• Additional Facts:\n➤ Ben Stokes has been appointed as the captain of Kolkata Knight Riders (KKR) for the IPL 2027 season.\n➤ Ben Stokes succeeds Ajinkya Rahane, who retired from professional cricket in July 2026.\n➤ The Indian Premier League (IPL) is managed by the Board of Control for Cricket in India (BCCI).\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 दिसंबर 2026 — स्टार अंग्रेजी ऑलराउंडर बेन स्टोक्स को आगामी इंडियन प्रीमियर लीग (IPL) 2027 सीज़न के लिए कोलकाता नाइट राइडर्स (KKR) का आधिकारिक कप्तान नियुक्त किया गया है।\n• प्रमुख तथ्य व आँकड़े: बेन स्टोक्स ने अजिंक्य रहाणे का स्थान लिया है, जिन्होंने जुलाई 2026 में सभी प्रकार के पेशेवर क्रिकेट से संन्यास की घोषणा की थी।\n• महत्व व प्रभाव: स्टोक्स का नेतृत्व 2027 के अभियान के लिए अपनी टीम को नया रूप देने वाले KKR फ्रेंचाइजी को अपार अंतर्राष्ट्रीय अनुभव और सामरिक गहराई प्रदान करता है।\n• परीक्षा बिंदु: भारतीय क्रिकेट कंट्रोल बोर्ड (BCCI) द्वारा प्रबंधित इंडियन प्रीमियर लीग (IPL), दुनिया की प्रमुख T20 फ्रेंचाइजी क्रिकेट टूर्नामेंट है।\n• अतिरिक्त तथ्य:\n➤ बेन स्टोक्स को आईपीएल 2027 सीज़न के लिए कोलकाता नाइट राइडर्स (KKR) का कप्तान नियुक्त किया गया है।\n➤ बेन स्टोक्स ने अजिंक्य रहाणे का स्थान लिया है, जिन्होंने जुलाई 2026 में पेशेवर क्रिकेट से संन्यास ले लिया था।\n➤ भारतीय प्रीमियर लीग (IPL) का प्रबंधन भारतीय क्रिकेट कंट्रोल बोर्ड (BCCI) द्वारा किया जाता है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "बेन स्टोक्स आईपीएल 2027 के लिए कोलकाता नाइट राइडर्स के कप्तान नियुक्त",
+      "additional_facts": [
+        "Ben Stokes has been appointed as the captain of Kolkata Knight Riders (KKR) for the IPL 2027 season.",
+        "Ben Stokes succeeds Ajinkya Rahane, who retired from professional cricket in July 2026.",
+        "The Indian Premier League (IPL) is managed by the Board of Control for Cricket in India (BCCI)."
+      ],
+      "additional_facts_hi": [
+        "बेन स्टोक्स को आईपीएल 2027 सीज़न के लिए कोलकाता नाइट राइडर्स (KKR) का कप्तान नियुक्त किया गया है।",
+        "बेन स्टोक्स ने अजिंक्य रहाणे का स्थान लिया है, जिन्होंने जुलाई 2026 में पेशेवर क्रिकेट से संन्यास ले लिया था।",
+        "भारतीय प्रीमियर लीग (IPL) का प्रबंधन भारतीय क्रिकेट कंट्रोल बोर्ड (BCCI) द्वारा किया जाता है।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "22 Dec 2026",
@@ -3913,10 +4223,11 @@
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
+        "Indian Express",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "22 Dec 2026",
@@ -4097,10 +4408,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -4170,68 +4479,6 @@
     {
       "date": "21 Dec 2026",
       "region": "India",
-      "category": "Legal & Judicial",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Supreme Court Reaches Full Strength with New Judicial Elevations and Rulings",
-      "title_hi": "उच्चतम न्यायालय नए न्यायिक उत्थान और फैसलों के साथ पूर्ण क्षमता पर पहुँचा",
-      "details": "• Event Date & Context: 18-21 Dec 2026 — CJI Surya Kant’s Bench addressed legal standards, BCCI tenure, tolls, live-in obligations, while the Supreme Court reached its full sanctioned strength of 38 judges following new elevations.\n• Major Highlights & Figures: ASG K.M. Nataraj and Justice Ashwani Kumar Mishra were appointed as Supreme Court judges; Senior Advocates need 10 years' standing, VP Rajiv Shukla continues in BCCI, and tolls are capped at 20% on Lakhanpur/Bann plazas.\n• Significance / Impact: Attaining full judicial strength expedites pendency, clears Constitution Bench matters, protects socioeconomic rights, maintains sports continuity, and enforces judicial discipline.\n• Exam Point: Advocates Act Sections 16 & 23 govern Senior Advocates, Lodha Committee handles sports, BNSS Section 144 covers maintenance, and SC judges are appointed under Article 124.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "details_hi": "• घटना तिथि व संदर्भ: 18-21 Dec 2026 — मुख्य न्यायाधीश सूर्यकांत की पीठ ने कानूनी मानकों, बीसीसीआई, टोल, लिव-इन दायित्वों को संबोधित किया, जबकि नए नियुक्तियों के साथ शीर्ष अदालत 38 न्यायाधीशों की पूर्ण क्षमता पर पहुँची।\n• प्रमुख तथ्य व आँकड़े: एएसजी के.एम. नटराज और न्यायमूर्ति अश्विनी कुमार मिश्रा को एससी न्यायाधीश नियुक्त किया गया; वरिष्ठ वकीलों हेतु 10 वर्ष वकालत अनिवार्य, राजीव शुक्ल बीसीसीआई में जारी, और लखनपुर-बान प्लाजा पर टोल 20% सीमित।\n• महत्व व प्रभाव: पूर्ण न्यायिक क्षमता से बैकलॉग कम होता है, संविधान पीठ के मामले सुलझते हैं, अधिकारों की रक्षा होती है और खेल निरंतरता बनी रहती है।\n• परीक्षा बिंदु: वरिष्ठ अधिवक्ता अधिवक्ता अधिनियम धारा 16-23, खेल निकाय लोढ़ा समिति, भरण-पोषण BNSS धारा 144, और SC न्यायाधीशों की नियुक्ति अनुच्छेद 124 के तहत होती है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "lang_hi": "उच्चतम न्यायालय नए न्यायिक उत्थान और फैसलों के साथ पूर्ण क्षमता पर पहुँचा",
-      "additional_facts": [
-        "Additional Solicitor General K.M. Nataraj and Justice Ashwani Kumar Mishra were appointed as Supreme Court judges under Article 124.",
-        "The sanctioned strength of the Supreme Court reached its full capacity of 38 judges in December 2026.",
-        "Tolls are capped at 20 percent on substandard plazas such as Lakhanpur and Bann."
-      ],
-      "additional_facts_hi": [
-        "अतिरिक्त सॉलिसिटर जनरल के.एम. नटराज और न्यायमूर्ति अश्विनी कुमार मिश्रा को अनुच्छेद 124 के तहत उच्चतम न्यायालय के न्यायाधीश के रूप में नियुक्त किया गया।",
-        "दिसंबर 2026 में उच्चतम न्यायालय 38 न्यायाधीशों की अपनी पूर्ण स्वीकृत क्षमता पर पहुँच गया।",
-        "लखनपुर और बान जैसे घटिया प्लाजा पर टोल 20 प्रतिशत तक सीमित किया गया है।"
-      ],
-      "official_source_url": "https://www.education.gov.in/",
-      "official_source_domain": "education.gov.in",
-      "official_source_urls": [
-        "https://www.education.gov.in/",
-        "https://indiacode.gov.in/",
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-      ],
-      "official_source_domains": [
-        "education.gov.in",
-        "indiacode.gov.in",
-        "pib.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "education.gov.in",
-          "label": "www.education.gov.in",
-          "url": "https://www.education.gov.in/"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in/"
-        },
-        {
-          "domain": "pib.gov.in",
-          "label": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false,
-      "merged_updated": true,
-      "no_word_cap": true
-    },
-    {
-      "date": "21 Dec 2026",
-      "region": "India",
       "category": "Disasters & Safety",
       "source_badge": "CA",
       "is_pib": false,
@@ -4284,10 +4531,11 @@
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true,
       "no_word_cap": true
     },
@@ -4474,10 +4722,11 @@
       "official_source_label": "Official Website: https://www.indiabudget.gov.in/, https://www.rbi.org.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.indiabudget.gov.in/, https://www.rbi.org.in/, https://www.education.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true
     },
     {
@@ -4542,68 +4791,6 @@
       "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
-    },
-    {
-      "date": "21 Dec 2026",
-      "region": "Haryana",
-      "category": "Appointments & Governance",
-      "source_badge": "CA",
-      "is_pib": false,
-      "no_word_cap": true,
-      "is_haryana_roster": false,
-      "title": "Haryana IAS Officer Ashima Brar Appointed Deputy Director General of UIDAI Regional Office Chandigarh",
-      "title_hi": "हरियाणा की आईएएस अधिकारी आशिमा ब्रार यूआईडीएआई के चंडीगढ़ क्षेत्रीय कार्यालय की उप महानिदेशक नियुक्त",
-      "details": "• Event Date & Context: 21 Dec 2026 — Senior Haryana cadre IAS officer Ashima Brar has been officially appointed as the Deputy Director General (DDG) of the Unique Identification Authority of India (UIDAI) regional office based in Chandigarh.\n• Major Highlights & Figures: The appointment places the seasoned bureaucrat at the helm of UIDAI's administrative and operational framework across the region, overseeing Aadhaar governance, enrollment integrity, and identity updates.\n• Significance / Impact: Her posting reinforces central-state administrative coordination in managing critical digital public infrastructure and citizen identification services across northern states.\n• Exam Point: UIDAI functions under the Ministry of Electronics and Information Technology (MeitY) as a statutory authority established under the Aadhaar (Targeted Delivery of Financial and Other Subsidies, Benefits and Services) Act, 2016.\n• Additional Facts:\n➤ Ashima Brar is a senior Haryana cadre IAS officer appointed as the Deputy Director General of UIDAI Regional Office Chandigarh.\n➤ UIDAI functions under the Ministry of Electronics and Information Technology (MeitY).\n➤ UIDAI was established as a statutory authority under the Aadhaar Act of 2016.\n• Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 21 Dec 2026 — हरियाणा कैडर की वरिष्ठ आईएएस अधिकारी आशिमा ब्रार को भारतीय विशिष्ट पहचान प्राधिकरण (UIDAI) के चंडीगढ़ क्षेत्रीय कार्यालय में उप महानिदेशक (DDG) के रूप में नियुक्त किया गया है।\n• प्रमुख तथ्य व आँकड़े: इस नियुक्ति के साथ वह इस क्षेत्र में यूआईडीएआई के प्रशासनिक और परिचालन ढांचे, आधार शासन, नामांकन अखंडता और पहचान अपडेट की देखरेख करेंगी।\n• महत्व व प्रभाव: यह पदस्थापना उत्तरी राज्यों में महत्वपूर्ण डिजिटल सार्वजनिक बुनियादी ढांचे और नागरिक पहचान सेवाओं के प्रबंधन में केंद्र-राज्य प्रशासनिक समन्वय को मजबूत करती है।\n• परीक्षा बिंदु: यूआईडीएआई इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय (MeitY) के तहत आधार (वित्तीय और अन्य सब्सिडी, लाभ और सेवाओं के लक्षित वितरण) अधिनियम, 2016 के तहत स्थापित एक सांविधिक प्राधिकरण है।\n• अतिरिक्त तथ्य:\n➤ आशिमा ब्रार हरियाणा कैडर की वरिष्ठ आईएएस अधिकारी हैं जिन्हें यूआईडीएआई के चंडीगढ़ क्षेत्रीय कार्यालय का उप महानिदेशक नियुक्त किया गया है।\n➤ यूआईडीएआई इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय (MeitY) के तहत कार्य करता है।\n➤ यूआईडीएआई की स्थापना आधार अधिनियम 2016 के तहत एक सांविधिक प्राधिकरण के रूप में की गई थी।\n• आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
-      "lang_hi": "हरियाणा की आईएएस अधिकारी आशिमा ब्रार यूआईडीएआई के चंडीगढ़ क्षेत्रीय कार्यालय की उप महानिदेशक नियुक्त",
-      "additional_facts": [
-        "Ashima Brar is a senior Haryana cadre IAS officer appointed as the Deputy Director General of UIDAI Regional Office Chandigarh.",
-        "UIDAI functions under the Ministry of Electronics and Information Technology (MeitY).",
-        "UIDAI was established as a statutory authority under the Aadhaar Act of 2016."
-      ],
-      "additional_facts_hi": [
-        "आशिमा ब्रार हरियाणा कैडर की वरिष्ठ आईएएस अधिकारी हैं जिन्हें यूआईडीएआई के चंडीगढ़ क्षेत्रीय कार्यालय का उप महानिदेशक नियुक्त किया गया है।",
-        "यूआईडीएआई इलेक्ट्रॉनिकी और सूचना प्रौद्योगिकी मंत्रालय (MeitY) के तहत कार्य करता है।",
-        "यूआईडीएआई की स्थापना आधार अधिनियम 2016 के तहत एक सांविधिक प्राधिकरण के रूप में की गई थी।"
-      ],
-      "official_source_url": "https://www.meity.gov.in/",
-      "official_source_domain": "meity.gov.in",
-      "official_source_urls": [
-        "https://www.meity.gov.in/",
-        "https://www.dst.gov.in/",
-        "https://www.haryana.gov.in"
-      ],
-      "official_source_domains": [
-        "meity.gov.in",
-        "dst.gov.in",
-        "haryana.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "meity.gov.in",
-          "label": "www.meity.gov.in",
-          "url": "https://www.meity.gov.in/"
-        },
-        {
-          "domain": "dst.gov.in",
-          "label": "www.dst.gov.in",
-          "url": "https://www.dst.gov.in/"
-        },
-        {
-          "domain": "haryana.gov.in",
-          "label": "www.haryana.gov.in",
-          "url": "https://www.haryana.gov.in"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
     },
     {
       "date": "21 Dec 2026",
@@ -4770,10 +4957,11 @@
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "21 Dec 2026",
@@ -4954,10 +5142,11 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "21 Dec 2026",
@@ -5009,10 +5198,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "21 Dec 2026",
@@ -5242,10 +5432,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.niti.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.niti.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5553,10 +5741,11 @@
       "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "20 Dec 2026",
@@ -5613,10 +5802,11 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true
     },
     {
@@ -5797,10 +5987,11 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true
     },
     {
@@ -6277,10 +6468,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6338,10 +6527,11 @@
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "20 Dec 2026",
@@ -6624,10 +6814,11 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true,
       "no_word_cap": true
     },
@@ -7504,10 +7695,11 @@
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "19 Dec 2026",
@@ -7923,10 +8115,11 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.commerce.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "19 Dec 2026",
@@ -8156,10 +8349,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -8217,10 +8408,11 @@
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "18 Dec 2026",
@@ -8570,10 +8762,11 @@
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "18 Dec 2026",
@@ -8690,10 +8883,11 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "no_word_cap": true
     },
     {
@@ -9366,8 +9560,8 @@
       "is_long_form": true,
       "title": "Supreme Court Reaches Full Strength of 38 Judges Following Key Appointments",
       "title_hi": "प्रमुख नियुक्तियों के बाद सर्वोच्च न्यायालय 38 न्यायाधीशों की पूर्ण क्षमता तक पहुँचा",
-      "details": "• Event Date & Context: On 18 December 2026, the Supreme Court Collegium officially finalized and published recommendations, leading up to the official expansion on 21 Dec 2026 where the Supreme Court of India officially reached its full sanctioned strength of 38 judges (including the Chief Justice of India).\n• New Appointments & Background: Justice Ashwani Kumar Mishra (former High Court Chief Justice) and Senior Advocate and incumbent Additional Solicitor General (ASG) K.M. Nataraj have been appointed as Supreme Court judges, marking a direct transition from high-ranking executive legal representation to the apex judiciary. Both scheduled to take their oaths of office on December 22, 2026.\n• Leadership & Institutional Context: The appointments took place under the leadership of Chief Justice of India Surya Kant, addressing vacancies within the highest judicial bench. The full strength of 38 is critical for managing the high pendency of cases, reducing backlogs, and ensuring the efficient functioning and strengthened bench capacity of the apex court.\n• Future Leadership Transition: The judiciary is preparing for a historic transition in 2027, with Justice BV Nagarathna set to become the first woman Chief Justice of India. Her tenure is expected to last 36 days, marking a significant milestone in Indian judicial history.\n• Institutional, Policy & Legal Linkages: Operates under the collegium system of appointments governed by judicial precedents (Three Judges Cases) and Article 124 of the Constitution of India, which outlines the appointment procedure of Supreme Court judges by the President in consultation with the CJI.\n• Exam Perspective: Candidates should note the sanctioned strength of the Supreme Court, the process of appointment via the Collegium system under Article 124, the historical significance of the upcoming first female CJI, and topics related to UPSC GS Paper II (Indian Constitution - Judiciary, Appointment of Judges, Separation of Powers).\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.sci.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 18 दिसंबर 2026 को सुप्रीम कोर्ट कॉलेजियम ने आधिकारिक रूप से सिफारिशों को अंतिम रूप दिया और प्रकाशित किया, जिसके बाद 21 दिसंबर 2026 को भारत का सर्वोच्च न्यायालय दो नए न्यायाधीशों की नियुक्ति के बाद 38 न्यायाधीशों (भारत के मुख्य न्यायाधीश सहित) की अपनी पूर्ण स्वीकृत क्षमता तक पहुँच गया।\n• नई नियुक्तियाँ एवं पृष्ठभूमि: उच्च न्यायालय के पूर्व मुख्य न्यायाधीश न्यायमूर्ति अश्वनी कुमार मिश्रा और वरिष्ठ अधिवक्ता एवं वर्तमान अतिरिक्त सॉलिसिटर जनरल (ASG) के.एम. नटराज को सर्वोच्च न्यायालय का न्यायाधीश नियुक्त किया गया है, जो उच्च-स्तरीय कार्यकारी कानूनी प्रतिनिधित्व से सीधे शीर्ष न्यायपालिका में संक्रमण को चिह्नित करता है। दोनों 22 दिसंबर 2026 को पद की शपथ लेंगे।\n• नेतृत्व एवं संस्थागत संदर्भ: ये नियुक्तियाँ भारत के मुख्य न्यायाधीश सूर्यकांत के नेतृत्व में देश की सर्वोच्च न्यायिक पीठ में रिक्तियों को भरने के लिए की गईं। 38 की पूर्ण क्षमता लंबित मामलों के प्रबंधन, बैकलॉग को कम करने और शीर्ष अदालत के कुशल कामकाज के लिए महत्वपूर्ण है।\n• भविष्य का नेतृत्व: न्यायपालिका 2027 में एक ऐतिहासिक बदलाव के लिए भी तैयार है, जिसमें न्यायमूर्ति बी.वी. नागरत्ना भारत की पहली महिला मुख्य न्यायाधीश (CJI) बनने वाली हैं। उनका कार्यकाल 36 दिनों का होगा, जो भारतीय न्यायिक इतिहास में एक मील का पत्थर है।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: यह नियुक्ति न्यायिक मिसालों (थ्री जजेस केस) और भारत के संविधान के अनुच्छेद 124 के तहत संचालित कॉलेजियम प्रणाली के अंतर्गत आती है, जो राष्ट्रपति द्वारा सीजेआई के परामर्श से न्यायाधीशों की नियुक्ति की प्रक्रिया को रेखांकित करती है।\n• परीक्षा दृष्टिकोण: उम्मीदवारों को सर्वोच्च न्यायालय की स्वीकृत क्षमता, अनुच्छेद 124 के तहत कॉलेजियम प्रणाली के माध्यम से नियुक्ति की प्रक्रिया, आगामी पहली महिला CJI के ऐतिहासिक महत्व और यूपीएससी जीएस पेपर II (भारतीय संविधान - न्यायपालिका, न्यायाधीशों की नियुक्ति, शक्तियों का पृथक्करण) के विषयों पर ध्यान देना चाहिए।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.sci.gov.in/",
+      "details": "• Event Date & Context: On 18 December 2026, the Supreme Court Collegium officially finalized and published recommendations, leading up to the official expansion on 21 Dec 2026, and the official swearing-in on 22 December 2026, where the Supreme Court of India officially reached its full sanctioned strength of 38 judges (including the Chief Justice of India).\n• New Appointments & Background: Justice Ashwani Kumar Mishra (former High Court Chief Justice) and Senior Advocate and incumbent Additional Solicitor General (ASG) K.M. Nataraj have been appointed and took oath as Supreme Court judges. This marks a direct transition from high-ranking executive legal representation to the apex judiciary. Both are also in line to become Chief Justices of India in due course based on their seniority and retirement timelines.\n• Leadership & Institutional Context: The appointments took place under the leadership of Chief Justice of India Surya Kant, addressing vacancies within the highest judicial bench. The full strength of 38 is critical for managing the high pendency of cases, reducing backlogs, and ensuring the efficient functioning, optimal bench strength, and strengthened capacity of the apex court. Full-strength benches facilitate faster disposal of Constitutional references, regular bench hearings, and specialized matter allocations without compromising judicial efficiency.\n• Future Leadership Transition: The judiciary is preparing for a historic transition in 2027, with Justice BV Nagarathna set to become the first woman Chief Justice of India. Her tenure is expected to last 36 days, marking a significant milestone in Indian judicial history.\n• Institutional, Policy & Legal Linkages: Operates under the collegium system of appointments governed by judicial precedents (Three Judges Cases) and Article 124 of the Constitution of India, which outlines the appointment procedure of Supreme Court judges by the President (or his appointee who administers the oath) in consultation with the CJI.\n• Exam Perspective: Candidates should note the sanctioned strength of the Supreme Court, the process of appointment via the Collegium system under Article 124, oaths administered by the President or his appointee, the historical significance of the upcoming first female CJI, and topics related to UPSC GS Paper II (Indian Constitution - Judiciary, Appointment of Judges, Separation of Powers).\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.sci.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 18 दिसंबर 2026 को सुप्रीम कोर्ट कॉलेजियम ने आधिकारिक रूप से सिफारिशों को अंतिम रूप दिया और प्रकाशित किया, जिसके बाद 21 दिसंबर 2026 को विस्तार हुआ और 22 दिसंबर 2026 को शपथ ग्रहण के साथ भारत का सर्वोच्च न्यायालय दो नए न्यायाधीशों की नियुक्ति के बाद 38 न्यायाधीशों (भारत के मुख्य न्यायाधीश सहित) की अपनी पूर्ण स्वीकृत क्षमता तक पहुँच गया।\n• नई नियुक्तियाँ एवं पृष्ठभूमि: उच्च न्यायालय के पूर्व मुख्य न्यायाधीश न्यायमूर्ति अश्वनी कुमार मिश्रा और वरिष्ठ अधिवक्ता एवं वर्तमान अतिरिक्त सॉलिसिटर जनरल (ASG) के.एम. नटराज को सर्वोच्च न्यायालय का न्यायाधीश नियुक्त किया गया है तथा उन्होंने पद की शपथ ली है। यह उच्च-स्तरीय कार्यकारी कानूनी प्रतिनिधित्व से सीधे शीर्ष न्यायपालिका में संक्रमण को चिह्नित करता है। दोनों अपनी वरिष्ठता तथा सेवानिवृत्ति समयसीमा के अनुसार भविष्य में भारत के मुख्य न्यायाधीश बनने की कतार में भी हैं।\n• नेतृत्व एवं संस्थागत संदर्भ: ये नियुक्तियाँ भारत के मुख्य न्यायाधीश सूर्यकांत के नेतृत्व में देश की सर्वोच्च न्यायिक पीठ में रिक्तियों को भरने के लिए की गईं। 38 की पूर्ण क्षमता लंबित मामलों के प्रबंधन, बैकलॉग को कम करने और शीर्ष अदालत के कुशल कामकाज व इष्टतम बेंच शक्ति के लिए महत्वपूर्ण है। पूर्ण शक्ति वाली बेंच न्यायिक दक्षता से समझौता किए बिना संवैधानिक संदर्भों, नियमित बेंच सुनवाइयों और विशेष मामलों के आवंटन को तेजी से निपटाने में मदद करती हैं।\n• भविष्य का नेतृत्व: न्यायपालिका 2027 में एक ऐतिहासिक बदलाव के लिए भी तैयार है, जिसमें न्यायमूर्ति बी.वी. नागरत्ना भारत की पहली महिला मुख्य न्यायाधीश (CJI) बनने वाली हैं। उनका कार्यकाल 36 दिनों का होगा, जो भारतीय न्यायिक इतिहास में एक मील का पत्थर है।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: यह नियुक्ति न्यायिक मिसालों (थ्री जजेस केस) और भारत के संविधान के अनुच्छेद 124 के तहत संचालित कॉलेजियम प्रणाली के अंतर्गत आती है, जो राष्ट्रपति (या उनके द्वारा नियुक्त व्यक्ति जो शपथ दिलाते हैं) द्वारा सीजेआई के परामर्श से न्यायाधीशों की नियुक्ति की प्रक्रिया को रेखांकित करती है।\n• परीक्षा दृष्टिकोण: उम्मीदवारों को सर्वोच्च न्यायालय की स्वीकृत क्षमता, अनुच्छेद 124 के तहत कॉलेजियम प्रणाली के माध्यम से नियुक्ति की प्रक्रिया, राष्ट्रपति या उनके द्वारा नियुक्त व्यक्ति द्वारा दिलाई जाने वाली शपथ, आगामी पहली महिला CJI के ऐतिहासिक महत्व और यूपीएससी जीएस पेपर II (भारतीय संविधान - न्यायपालिका, न्यायाधीशों की नियुक्ति, शक्तियों का पृथक्करण) के विषयों पर ध्यान देना चाहिए।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.sci.gov.in/",
       "lang_hi": "प्रमुख नियुक्तियों के बाद सर्वोच्च न्यायालय 38 न्यायाधीशों की पूर्ण क्षमता तक पहुँचा",
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_domain": "pib.gov.in",
@@ -9532,6 +9726,60 @@
     {
       "date": "22 Dec 2026",
       "region": "India",
+      "category": "Economy & Trade",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "India Deepens Western Trade Partnerships to Counter Regional Dominance and Boost Strategic Resilience",
+      "title_hi": "भारत क्षेत्रीय प्रभुत्व का मुकाबला करने और रणनीतिक लचीलापन बढ़ाने के लिए पश्चिमी व्यापार साझेदारियों को गहरा कर रहा है",
+      "details": "• Key Event Date & Timeline: Highlighted on 22 December 2026 during ongoing parliamentary discussions and economic policy reviews regarding India's trade architecture.\n• Strategic Objective: India is strategically leveraging comprehensive trade agreements with G7 economies and Western nations to drive economic growth, secure advanced technological transfers, and ensure market access.\n• Manufacturing & Export Linkages: These international trade partnerships act as critical instruments for bolstering domestic manufacturing frameworks under national flagship initiatives, mitigating supply chain vulnerabilities, and diversifying export destinations away from high-risk single-source dependencies.\n• Parliamentary Context: The Centre defended its robust trade agreement framework in Parliament amidst opposition disruptions, emphasizing trade as a vital tool for economic self-reliance and geopolitical resilience.\n• Exam Perspective: Focus on India's Free Trade Agreements (FTAs), Comprehensive Economic Partnership Agreements (CEPAs), West-led economic corridors, and strategic economic diplomacy in competitive global markets.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, http://yas.gov.in/",
+      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: भारत के व्यापार ढांचे पर चल रही संसदीय चर्चाओं और आर्थिक नीति समीक्षाओं के दौरान 22 दिसंबर 2026 को प्रकाश में आया।\n• रणनीतिक उद्देश्य: भारत आर्थिक विकास को गति देने, उन्नत तकनीकी हस्तांतरण सुरक्षित करने और बाजार पहुंच सुनिश्चित करने के लिए G7 अर्थव्यवस्थाओं और पश्चिमी देशों के साथ व्यापक व्यापार समझौतों का रणनीतिक रूप से लाभ उठा रहा है।\n• विनिर्माण और निर्यात संबंध: ये अंतर्राष्ट्रीय व्यापार साझेदारियां राष्ट्रीय प्रमुख पहलों के तहत घरेलू विनिर्माण ढांचों को मजबूत करने, आपूर्ति श्रृंखला की कमजोरियों को कम करने और उच्च जोखिम वाली एकल-स्रोत निर्भरता से दूर निर्यात गंतव्यों में विविधता लाने के लिए महत्वपूर्ण उपकरणों के रूप में कार्य करती हैं।\n• संसदीय संदर्भ: केंद्र ने संसद में विपक्ष के व्यवधानों के बीच अपने मजबूत व्यापार समझौता ढांचे का बचाव किया, और आर्थिक आत्मनिर्भरता तथा भू-राजनीतिक लचीलेपन के लिए व्यापार को एक महत्वपूर्ण उपकरण के रूप में रेखांकित किया।\n• परीक्षा दृष्टिकोण: भारत के मुक्त व्यापार समझौतों (FTAs), व्यापक आर्थिक भागीदारी समझौतों (CEPAs), पश्चिम के नेतृत्व वाले आर्थिक गलियारों, और प्रतिस्पर्धी वैश्विक बाजारों में रणनीतिक आर्थिक कूटनीति पर ध्यान केंद्रित करें।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, http://yas.gov.in/",
+      "lang_hi": "भारत क्षेत्रीय प्रभुत्व का मुकाबला करने और रणनीतिक लचीलापन बढ़ाने के लिए पश्चिमी व्यापार साझेदारियों को गहरा कर रहा है",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.commerce.gov.in/",
+        "http://yas.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "commerce.gov.in",
+        "yas.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        },
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, http://yas.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, http://yas.gov.in/",
+      "verified_sources": [
+        "Economic Times",
+        "The Hindu",
+        "Indian Express"
+      ],
+      "source_verification_count": 3,
+      "cross_verified": true,
+      "is_pib": false,
+      "no_word_cap": true
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
       "category": "Economy & Public Distribution",
       "source_badge": "CA",
       "is_long_form": true,
@@ -9573,8 +9821,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -9624,10 +9874,11 @@
       "official_source_label": "Official Website: https://www.mha.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mha.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -9791,10 +10042,11 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -9974,10 +10226,11 @@
       "official_source_label": "Official Website: https://fiuindia.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://fiuindia.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -10026,10 +10279,11 @@
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "additional_facts": [
         "Specialized NDRF units and local administration units were deployed on the ground to assist in hazardous underground rescue operations.",
         "Two individuals were arrested for attempting to destroy evidence by damaging CCTV cameras at the mining site to hinder the ongoing investigation."
@@ -10087,10 +10341,11 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -10139,10 +10394,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -10191,10 +10447,11 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
       "verified_sources": [
+        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -10295,10 +10552,11 @@
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.mea.gov.in/, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.mea.gov.in/, http://yas.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -10556,10 +10814,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -10712,10 +10971,11 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -10920,10 +11180,11 @@
       "official_source_label": "Official Website: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -10972,10 +11233,12 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 3,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -11024,10 +11287,11 @@
       "official_source_label": "Official Website: https://nhai.gov.in/, https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://nhai.gov.in/, https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -11075,10 +11339,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://dbtindia.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://dbtindia.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -11283,10 +11545,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -11335,10 +11595,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.dst.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.dst.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -11440,10 +11698,11 @@
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -11562,6 +11821,66 @@
       "cross_verified": false,
       "no_word_cap": true,
       "merged_updated": true
+    },
+    {
+      "date": "22 Dec 2026",
+      "region": "India",
+      "category": "Governance & Rural Development",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "National Workshop on Leveraging AI in Rural Development 2.0",
+      "title_hi": "ग्रामीण विकास में एआई का लाभ उठाने पर राष्ट्रीय कार्यशाला 2.0",
+      "details": "• Event Date & Context: 22 Dec 2026 — • Key Event: The Department of Rural Development, Ministry of Rural Development, organized the 'National Workshop on Leveraging AI in Rural Development 2.0' to integrate advanced technology into grassroots governance.\n• Major Highlights: The workshop focused on deploying Artificial Intelligence for predictive analysis in welfare schemes, optimizing resource allocation, and enhancing the efficiency of the Mahatma Gandhi NREGA and PMAY-G portals.\n• Significance: This initiative aims to bridge the digital divide in rural India by automating administrative processes and improving service delivery transparency for millions of beneficiaries.\n• Exam Point: The Department of Rural Development functions under the Ministry of Rural Development, currently prioritizing 'Digital India' integration in rural infrastructure management.\n• Additional Facts:\n➤ Organized by the Department of Rural Development under the Ministry of Rural Development\n➤ Focused on deploying Artificial Intelligence for Mahatma Gandhi NREGA and PMAY-G portals\n➤ Aimed at predictive analysis in welfare schemes and optimizing resource allocation\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — • मुख्य बिंदु: ग्रामीण विकास विभाग, ग्रामीण विकास मंत्रालय ने जमीनी स्तर के शासन में उन्नत तकनीक को एकीकृत करने के लिए 'ग्रामीण विकास में एआई का लाभ उठाने पर राष्ट्रीय कार्यशाला 2.0' का आयोजन किया।\n• प्रमुख तथ्य व आँकड़े: कार्यशाला का ध्यान कल्याणकारी योजनाओं में पूर्वानुमानित विश्लेषण, संसाधन आवंटन को अनुकूलित करने और मनरेगा व पीएमएवाई-जी पोर्टल्स की दक्षता बढ़ाने के लिए आर्टिफिशियल इंटेलिजेंस को तैनात करने पर केंद्रित था।\n• महत्व व प्रभाव: इस पहल का उद्देश्य प्रशासनिक प्रक्रियाओं को स्वचालित करके और लाखों लाभार्थियों के लिए सेवा वितरण में पारदर्शिता में सुधार करके ग्रामीण भारत में डिजिटल अंतर को पाटना है।\n• परीक्षा बिंदु: ग्रामीण विकास विभाग, ग्रामीण विकास मंत्रालय के अंतर्गत कार्य करता है, जो वर्तमान में ग्रामीण बुनियादी ढांचा प्रबंधन में 'डिजिटल इंडिया' एकीकरण को प्राथमिकता दे रहा है।\n• अतिरिक्त तथ्य:\n➤ ग्रामीण विकास मंत्रालय के ग्रामीण विकास विभाग द्वारा आयोजित\n➤ मनरेगा और पीएमएवाई-जी पोर्टल्स के लिए आर्टिफिशियल इंटेलिजेंस को तैनात करने पर केंद्रित\n➤ कल्याणकारी योजनाओं में पूर्वानुमानित विश्लेषण और संसाधन आवंटन को अनुकूलित करने का उद्देश्य\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
+      "lang_hi": "ग्रामीण विकास में एआई का लाभ उठाने पर राष्ट्रीय कार्यशाला 2.0",
+      "additional_facts": [
+        "Organized by the Department of Rural Development under the Ministry of Rural Development",
+        "Focused on deploying Artificial Intelligence for Mahatma Gandhi NREGA and PMAY-G portals",
+        "Aimed at predictive analysis in welfare schemes and optimizing resource allocation"
+      ],
+      "additional_facts_hi": [
+        "ग्रामीण विकास मंत्रालय के ग्रामीण विकास विभाग द्वारा आयोजित",
+        "मनरेगा और पीएमएवाई-जी पोर्टल्स के लिए आर्टिफिशियल इंटेलिजेंस को तैनात करने पर केंद्रित",
+        "कल्याणकारी योजनाओं में पूर्वानुमानित विश्लेषण और संसाधन आवंटन को अनुकूलित करने का उद्देश्य"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.meity.gov.in/",
+        "https://www.dst.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "meity.gov.in",
+        "dst.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "meity.gov.in",
+          "label": "www.meity.gov.in",
+          "url": "https://www.meity.gov.in/"
+        },
+        {
+          "domain": "dst.gov.in",
+          "label": "www.dst.gov.in",
+          "url": "https://www.dst.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "21 Dec 2026",
@@ -11798,10 +12117,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://agriwelfare.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -11919,10 +12236,12 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 3,
+      "cross_verified": true,
       "merged_updated": true
     },
     {
@@ -12329,10 +12648,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.mohfw.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "20 Dec 2026",
@@ -12562,10 +12882,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -12862,8 +13180,8 @@
       "is_pib": false,
       "title": "Prime Minister Narendra Modi Congratulates Roosevelt Skerrit on Re-election as Prime Minister of Dominica",
       "title_hi": "प्रधानमंत्री नरेंद्र मोदी ने डोमिनिका के प्रधानमंत्री के रूप में रूजवेल्ट स्केरिट के पुनः निर्वाचन पर बधाई दी",
-      "details": "• Event Date & Context: December 2022 — • Key Event: Prime Minister of India Narendra Modi extended formal congratulations to Roosevelt Skerrit following the Dominica Labour Party's victory in the December 2022 General Elections and his continuation as the Prime Minister of the Commonwealth of Dominica.\n• Major Highlights: The communication emphasized the strengthening of bilateral ties, development partnership, and the shared commitment to democratic values between India and the Commonwealth of Dominica.\n• Significance: This diplomatic gesture reaffirms India’s 'Global South' outreach and its focus on fostering robust diplomatic and economic cooperation with Caribbean nations.\n• Exam Point: The Commonwealth of Dominica is an island nation in the Lesser Antilles region of the Caribbean Sea, with its capital at Roseau, and is a key member of the Caribbean Community (CARICOM).\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: दिसंबर 2022 — • मुख्य बिंदु: भारत के प्रधानमंत्री नरेंद्र मोदी ने दिसंबर 2022 के आम चुनावों में डोमिनिका लेबर पार्टी की जीत के बाद डोमिनिका राष्ट्रमंडल के प्रधानमंत्री के रूप में रूजवेल्ट स्केरिट के पुनः कार्यकाल संभालने पर उन्हें औपचारिक बधाई दी।\n• प्रमुख तथ्य: इस संवाद में भारत और डोमिनिका राष्ट्रमंडल के बीच द्विपक्षीय संबंधों को मजबूत करने, विकास साझेदारी और लोकतांत्रिक मूल्यों के प्रति साझा प्रतिबद्धता पर जोर दिया गया।\n• महत्व: यह राजनयिक कदम भारत की 'ग्लोबल साउथ' पहुंच और कैरेबियाई देशों के साथ मजबूत राजनयिक व आर्थिक सहयोग को बढ़ावा देने पर केंद्रित है।\n• परीक्षा बिंदु: डोमिनिका राष्ट्रमंडल कैरिबियन सागर के लेसर एंटीलिज क्षेत्र में स्थित एक द्वीप राष्ट्र है (राजधानी: रोसेउ) और कैरेबियाई समुदाय (CARICOM) का एक प्रमुख सदस्य है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details": "• Event Date & Context: December 2022 following the Dominica Labour Party's victory in the General Elections.\n• Key Event: Prime Minister of India Narendra Modi extended formal congratulations to Roosevelt Skerrit on his continuation as the Prime Minister of the Commonwealth of Dominica.\n• Major Highlights: The communication emphasized the strengthening of bilateral ties, development partnership, and the shared commitment to democratic values between India and the Commonwealth of Dominica.\n• Significance: This diplomatic gesture reaffirms India’s 'Global South' outreach and its focus on fostering robust diplomatic and economic cooperation with Caribbean nations.\n• Exam Point: The Commonwealth of Dominica is an island nation in the Lesser Antilles region of the Caribbean Sea, with its capital at Roseau, and is a key member of the Caribbean Community (CARICOM).\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: दिसंबर 2022 आम चुनावों में डोमिनिका लेबर पार्टी की जीत के बाद।\n• मुख्य बिंदु: भारत के प्रधानमंत्री नरेंद्र मोदी ने डोमिनिका राष्ट्रमंडल के प्रधानमंत्री के रूप में रूजवेल्ट स्केरिट के पुनः कार्यकाल संभालने पर उन्हें औपचारिक बधाई दी।\n• प्रमुख तथ्य: इस संवाद में भारत और डोमिनिका राष्ट्रमंडल के बीच द्विपक्षीय संबंधों को मजबूत करने, विकास साझेदारी और लोकतांत्रिक मूल्यों के प्रति साझा प्रतिबद्धता पर जोर दिया गया।\n• महत्व: यह राजनयिक कदम भारत की 'ग्लोबल साउथ' पहुंच और कैरेबियाई देशों के साथ मजबूत राजनयिक व आर्थिक सहयोग को बढ़ावा देने पर केंद्रित है।\n• परीक्षा बिंदु: डोमिनिका राष्ट्रमंडल कैरिबियन सागर के लेसर एंटीलिज क्षेत्र में स्थित एक द्वीप राष्ट्र है (राजधानी: रोसेउ) और कैरेबियाई समुदाय (CARICOM) का एक प्रमुख सदस्य है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "lang_hi": "प्रधानमंत्री ने रूजवेल्ट स्केरिट को पुनः निर्वाचन पर बधाई दी",
       "additional_facts": [
         "Roosevelt Skerrit has served as the Prime Minister of the Commonwealth of Dominica since January 2004, representing the Dominica Labour Party.",
@@ -13022,10 +13340,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -13083,10 +13399,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.drdo.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.drdo.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -13603,11 +13917,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     }
   ]
 }
