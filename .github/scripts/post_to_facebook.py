@@ -4,16 +4,20 @@ import os
 import re
 import signal
 import sys
+import tempfile
 import time
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 import requests
 
+from render_card import render_post_tiles
+
 GRAPH_VERSION = "v27.0"
 STATE_FILE = Path(".github/fb_posted_ids.json")
 MAX_FB_CHARS = 6000
-MAX_POSTS_PER_RUN = int(os.environ.get("MAX_POSTS_PER_RUN", "10"))  # 0 = publish all new items
-POST_DELAY_SECONDS = float(os.environ.get("POST_DELAY_SECONDS", "20"))
+MAX_POSTS_PER_RUN = int(os.environ.get("MAX_POSTS_PER_RUN", "2"))  # 0 = publish all new items
+POST_DELAY_SECONDS = float(os.environ.get("POST_DELAY_SECONDS", "60"))
+USE_IMAGE_TILES = os.environ.get("USE_IMAGE_TILES", "true").strip().lower() in {"1", "true", "yes"}
 MAX_AGE_DAYS = int(os.environ.get("MAX_AGE_DAYS", "7"))
 SIMILARITY_THRESHOLD = float(os.environ.get("SIMILARITY_THRESHOLD", "0.72"))
 
@@ -156,18 +160,18 @@ def build_qa_post(source_filename: str, default_label: str, item: dict) -> dict 
     if not (q_en and q_hi and a_en and a_hi):
         return None
 
+    facts_en = clean_list(item.get("additional_facts"))
+    facts_hi = clean_list(item.get("additional_facts_hi"))
+
     region_label = map_region_label(clean_text(item.get("region")), source_filename, default_label)
     category = clean_text(item.get("category"))
     header = build_header(region_label, category, "Q&A")
 
     en_block = f"🇬🇧 Q: {q_en}\nAns: {a_en}"
     hi_block = f"🇮🇳 प्रश्न: {q_hi}\nउत्तर: {a_hi}"
-    facts_block = format_facts(
-        clean_list(item.get("additional_facts")),
-        clean_list(item.get("additional_facts_hi")),
-    )
-
+    facts_block = format_facts(facts_en, facts_hi)
     meta_line = f"🗓 {date_str}" if date_str else ""
+
     parts = [f"{header}\n{en_block}", hi_block]
     if facts_block:
         parts.append(facts_block)
@@ -175,12 +179,25 @@ def build_qa_post(source_filename: str, default_label: str, item: dict) -> dict 
         parts.append(meta_line)
     parts.append(DISCLAIMER)
 
+    caption = trim_to_limit(f"{header}\n\n🇬🇧 {q_en}\n🇮🇳 {q_hi}\n\n{DISCLAIMER}", MAX_FB_CHARS)
     message = trim_to_limit("\n\n".join(parts), MAX_FB_CHARS)
     tokens = normalize_tokens(f"{q_en} {a_en}")
     return {
         "id": make_entry_id(source_filename, "qa", date_str, q_en, q_hi),
+        "kind": "qa",
+        "kind_label": "Q&A",
         "label": region_label,
+        "category": category,
+        "title_en": f"Q: {q_en}",
+        "title_hi": f"प्रश्न: {q_hi}",
+        "answer_en": a_en,
+        "answer_hi": a_hi,
+        "facts_en": facts_en,
+        "facts_hi": facts_hi,
+        "details_en": "",
+        "details_hi": "",
         "message": message,
+        "caption": caption,
         "tokens": sorted(tokens),
         "date": date_str,
     }
@@ -211,12 +228,25 @@ def build_detailed_post(source_filename: str, default_label: str, item: dict) ->
         parts.append(meta_line)
     parts.append(DISCLAIMER)
 
+    caption = trim_to_limit(f"{header}\n\n🇬🇧 {title_en}\n🇮🇳 {title_hi}\n\n{DISCLAIMER}", MAX_FB_CHARS)
     message = trim_to_limit("\n\n".join(parts), MAX_FB_CHARS)
     tokens = normalize_tokens(title_en)
     return {
         "id": make_entry_id(source_filename, "detailed", date_str, title_en, title_hi),
+        "kind": "detailed",
+        "kind_label": "Detailed",
         "label": region_label,
+        "category": category,
+        "title_en": title_en,
+        "title_hi": title_hi,
+        "answer_en": "",
+        "answer_hi": "",
+        "facts_en": [],
+        "facts_hi": [],
+        "details_en": details_en,
+        "details_hi": details_hi,
         "message": message,
+        "caption": caption,
         "tokens": sorted(tokens),
         "date": date_str,
     }
@@ -231,23 +261,14 @@ def load_posts_from_source(source_filename: str, default_label: str) -> list[dic
         return []
 
     posts: list[dict] = []
-
-    short_notes = data.get("short_notes")
-    if isinstance(short_notes, list):
-        for item in short_notes:
-            if isinstance(item, dict):
-                built = build_qa_post(source_filename, default_label, item)
-                if built:
-                    posts.append(built)
-
-    items = data.get("items")
-    if isinstance(items, list):
-        for item in items:
-            if isinstance(item, dict):
-                built = build_detailed_post(source_filename, default_label, item)
-                if built:
-                    posts.append(built)
-
+    for key, builder in (("short_notes", build_qa_post), ("items", build_detailed_post)):
+        entries = data.get(key)
+        if isinstance(entries, list):
+            for item in entries:
+                if isinstance(item, dict):
+                    built = builder(source_filename, default_label, item)
+                    if built:
+                        posts.append(built)
     return posts
 
 
@@ -305,11 +326,7 @@ def format_graph_error(status_code: int, data: object, raw_text: str) -> str:
     return f"HTTP {status_code} | body={raw_text[:500]}"
 
 
-def publish_post(page_id: str, token: str, message: str) -> None:
-    url = f"https://graph.facebook.com/{GRAPH_VERSION}/{page_id}/feed"
-    payload = {"message": message, "access_token": token}
-    resp = requests.post(url, data=payload, timeout=30)
-
+def _check_graph_response(resp: requests.Response) -> dict:
     usage = resp.headers.get("X-App-Usage") or resp.headers.get("X-Business-Use-Case-Usage")
     if usage:
         print(f"Meta usage header: {usage}")
@@ -324,9 +341,43 @@ def publish_post(page_id: str, token: str, message: str) -> None:
     err_code = data.get("error", {}).get("code") if isinstance(data, dict) and isinstance(data.get("error"), dict) else None
     if resp.status_code == 429 or err_code in THROTTLE_CODES:
         raise RuntimeError(f"Graph API throttled: {format_graph_error(resp.status_code, data, resp.text)}")
-
     if resp.status_code >= 400 or (isinstance(data, dict) and "error" in data):
         raise RuntimeError(f"Graph API error: {format_graph_error(resp.status_code, data, resp.text)}")
+    return data if isinstance(data, dict) else {}
+
+
+def publish_text_post(page_id: str, token: str, message: str) -> None:
+    url = f"https://graph.facebook.com/{GRAPH_VERSION}/{page_id}/feed"
+    resp = requests.post(url, data={"message": message, "access_token": token}, timeout=30)
+    _check_graph_response(resp)
+
+
+def upload_unpublished_photo(page_id: str, token: str, image_path: Path) -> str:
+    url = f"https://graph.facebook.com/{GRAPH_VERSION}/{page_id}/photos"
+    with image_path.open("rb") as fh:
+        resp = requests.post(
+            url,
+            data={"published": "false", "access_token": token},
+            files={"source": (image_path.name, fh, "image/png")},
+            timeout=60,
+        )
+    data = _check_graph_response(resp)
+    media_id = data.get("id")
+    if not media_id:
+        raise RuntimeError(f"Graph API photo upload missing id: {data}")
+    return str(media_id)
+
+
+def publish_photo_carousel(page_id: str, token: str, image_paths: list[Path], caption: str) -> None:
+    media_ids = [upload_unpublished_photo(page_id, token, p) for p in image_paths]
+    attached_media = json.dumps([{"media_fbid": mid} for mid in media_ids])
+    url = f"https://graph.facebook.com/{GRAPH_VERSION}/{page_id}/feed"
+    resp = requests.post(
+        url,
+        data={"message": caption, "attached_media": attached_media, "access_token": token},
+        timeout=60,
+    )
+    _check_graph_response(resp)
 
 
 def main() -> None:
@@ -348,43 +399,51 @@ def main() -> None:
     state_dirty = False
     fatal_exc: Exception | None = None
 
-    try:
-        for source_filename, default_label in SOURCES:
-            for post in load_posts_from_source(source_filename, default_label):
-                if _STOP_REQUESTED:
-                    break
-                if MAX_POSTS_PER_RUN > 0 and published_count >= MAX_POSTS_PER_RUN:
-                    break
+    with tempfile.TemporaryDirectory(prefix="fb_tiles_") as tmp_dir:
+        tiles_dir = Path(tmp_dir)
+        try:
+            for source_filename, default_label in SOURCES:
+                for post in load_posts_from_source(source_filename, default_label):
+                    if _STOP_REQUESTED:
+                        break
+                    if MAX_POSTS_PER_RUN > 0 and published_count >= MAX_POSTS_PER_RUN:
+                        break
 
-                post_id = post["id"]
-                if post_id in posted_ids:
-                    skipped_dup += 1
-                    continue
+                    post_id = post["id"]
+                    if post_id in posted_ids:
+                        skipped_dup += 1
+                        continue
 
-                token_set = set(post["tokens"])
-                if is_similar_to_posted(token_set, posted_fps, SIMILARITY_THRESHOLD):
-                    skipped_sim += 1
+                    token_set = set(post["tokens"])
+                    if is_similar_to_posted(token_set, posted_fps, SIMILARITY_THRESHOLD):
+                        skipped_sim += 1
+                        posted_ids.add(post_id)
+                        state_dirty = True
+                        continue
+
+                    if USE_IMAGE_TILES:
+                        tiles = render_post_tiles(post, tiles_dir)
+                        publish_photo_carousel(page_id, token, tiles, post["caption"])
+                    else:
+                        publish_text_post(page_id, token, post["message"])
+
                     posted_ids.add(post_id)
+                    posted_fps.append({"date": post["date"], "tokens": post["tokens"]})
+                    published_count += 1
                     state_dirty = True
-                    continue
+                    print(f"Published {post_id} [{post['label']}] tiles={USE_IMAGE_TILES}")
+                    save_state(STATE_FILE, posted_ids, posted_fps)
 
-                publish_post(page_id, token, post["message"])
-                posted_ids.add(post_id)
-                posted_fps.append({"date": post["date"], "tokens": post["tokens"]})
-                published_count += 1
-                state_dirty = True
-                print(f"Published {post_id} [{post['label']}]")
+                    if POST_DELAY_SECONDS > 0:
+                        time.sleep(POST_DELAY_SECONDS)
+
+                if _STOP_REQUESTED or (MAX_POSTS_PER_RUN > 0 and published_count >= MAX_POSTS_PER_RUN):
+                    break
+        except Exception as exc:
+            fatal_exc = exc
+        finally:
+            if state_dirty:
                 save_state(STATE_FILE, posted_ids, posted_fps)
-                if POST_DELAY_SECONDS > 0:
-                    time.sleep(POST_DELAY_SECONDS)
-
-            if _STOP_REQUESTED or (MAX_POSTS_PER_RUN > 0 and published_count >= MAX_POSTS_PER_RUN):
-                break
-    except Exception as exc:
-        fatal_exc = exc
-    finally:
-        if state_dirty:
-            save_state(STATE_FILE, posted_ids, posted_fps)
 
     print(
         f"Done. Published={published_count}, SkippedExactDup={skipped_dup}, "
