@@ -8,81 +8,165 @@ import requests
 
 GRAPH_VERSION = "v27.0"
 STATE_FILE = Path(".github/fb_posted_ids.json")
+MAX_FB_CHARS = 6000
+
 SOURCES = [
-    ("c_affairs.json", "Current Affairs"),
+    ("c_affairs.json", "India GK"),
     ("pib.json", "National"),
 ]
+
 DISCLAIMER = (
     "Disclaimer: Independent educational/utility post by Up to Date "
     "(com.vikram.uptodate), not a government source. Verify official details "
     "on .gov.in / .nic.in portals."
 )
 
-CATEGORY_KEYS = ("category", "tag", "section", "type", "region", "state")
-EN_KEYS = ("title_en", "english", "en", "headline_en", "summary_en", "title")
-HI_KEYS = ("title_hi", "hindi", "hi", "headline_hi", "summary_hi")
-DESC_EN_KEYS = ("description_en", "summary_en", "body_en", "content_en", "description")
-DESC_HI_KEYS = ("description_hi", "summary_hi", "body_hi", "content_hi")
-LINK_KEYS = ("url", "link", "source_url")
+
+def clean_text(val: object) -> str:
+    return val.strip() if isinstance(val, str) else ""
 
 
-def load_items(path: Path) -> list[dict]:
+def clean_list(val: object) -> list[str]:
+    if not isinstance(val, list):
+        return []
+    return [x.strip() for x in val if isinstance(x, str) and x.strip()]
+
+
+def map_region_label(raw_region: str, source_filename: str, default_label: str) -> str:
+    if source_filename == "pib.json":
+        return "National"
+    region = raw_region.strip().lower()
+    if region == "haryana":
+        return "Haryana GK"
+    if region == "india":
+        return "India GK"
+    return raw_region.strip() or default_label
+
+
+def strip_pib_urls(text: str) -> str:
+    lines = []
+    for line in text.splitlines():
+        if "pib.gov.in" in line.lower():
+            parts = [p.strip() for p in line.split(",") if "pib.gov.in" not in p.lower()]
+            cleaned = ", ".join(parts)
+            if not cleaned or cleaned.endswith(":"):
+                continue
+            lines.append(cleaned)
+        else:
+            lines.append(line)
+    return "\n".join(lines).strip()
+
+
+def trim_to_limit(text: str, limit: int) -> str:
+    if len(text) <= limit:
+        return text
+    return text[: limit - 3].rsplit(" ", 1)[0] + "..."
+
+
+def make_entry_id(source_filename: str, kind: str, date_str: str, en_key: str, hi_key: str) -> str:
+    raw = f"{source_filename}|{kind}|{date_str}|{en_key}|{hi_key}"
+    digest = hashlib.sha256(raw.encode("utf-8")).hexdigest()[:16]
+    return f"{source_filename}:{kind}:{digest}"
+
+
+def format_facts(facts_en: list[str], facts_hi: list[str]) -> str:
+    blocks = []
+    if facts_en:
+        blocks.append("Additional Facts (EN):\n" + "\n".join(f"➤ {f}" for f in facts_en[:3]))
+    if facts_hi:
+        blocks.append("अतिरिक्त तथ्य (HI):\n" + "\n".join(f"➤ {f}" for f in facts_hi[:3]))
+    return "\n\n".join(blocks)
+
+
+def build_qa_post(source_filename: str, default_label: str, item: dict) -> tuple[str, str, str] | None:
+    q_en = clean_text(item.get("question"))
+    q_hi = clean_text(item.get("question_hi"))
+    a_en = clean_text(item.get("answer"))
+    a_hi = clean_text(item.get("answer_hi"))
+    if not (q_en and q_hi and a_en and a_hi):
+        return None
+
+    date_str = clean_text(item.get("date"))
+    region_label = map_region_label(clean_text(item.get("region")), source_filename, default_label)
+    category = clean_text(item.get("category"))
+    header = f"📌 {region_label} • {category} • Q&A" if category else f"📌 {region_label} • Q&A"
+    if date_str:
+        header = f"{header} ({date_str})"
+
+    en_block = f"🇬🇧 Q: {q_en}\nAns: {a_en}"
+    hi_block = f"🇮🇳 प्रश्न: {q_hi}\nउत्तर: {a_hi}"
+    facts_block = format_facts(
+        clean_list(item.get("additional_facts")),
+        clean_list(item.get("additional_facts_hi")),
+    )
+
+    parts = [header, en_block, hi_block]
+    if facts_block:
+        parts.append(facts_block)
+    parts.append(DISCLAIMER)
+
+    message = trim_to_limit("\n\n".join(parts), MAX_FB_CHARS)
+    entry_id = make_entry_id(source_filename, "qa", date_str, q_en, q_hi)
+    return entry_id, region_label, message
+
+
+def build_detailed_post(source_filename: str, default_label: str, item: dict) -> tuple[str, str, str] | None:
+    title_en = clean_text(item.get("title"))
+    title_hi = clean_text(item.get("title_hi"))
+    details_en = strip_pib_urls(clean_text(item.get("details")))
+    details_hi = strip_pib_urls(clean_text(item.get("details_hi")))
+    if not (title_en and title_hi and details_en and details_hi):
+        return None
+
+    date_str = clean_text(item.get("date"))
+    region_label = map_region_label(clean_text(item.get("region")), source_filename, default_label)
+    category = clean_text(item.get("category"))
+    header = f"📌 {region_label} • {category} • Detailed" if category else f"📌 {region_label} • Detailed"
+    if date_str:
+        header = f"{header} ({date_str})"
+
+    en_block = f"🇬🇧 {title_en}\n{details_en}"
+    hi_block = f"🇮🇳 {title_hi}\n{details_hi}"
+    message = trim_to_limit("\n\n".join([header, en_block, hi_block, DISCLAIMER]), MAX_FB_CHARS)
+
+    entry_id = make_entry_id(source_filename, "detailed", date_str, title_en, title_hi)
+    return entry_id, region_label, message
+
+
+def load_posts_from_source(source_filename: str, default_label: str) -> list[tuple[str, str, str]]:
+    path = Path(source_filename)
     if not path.exists():
         return []
     data = json.loads(path.read_text(encoding="utf-8"))
-    if isinstance(data, list):
-        return [x for x in data if isinstance(x, dict)]
-    if isinstance(data, dict):
-        for key in ("items", "updates", "data", "articles", "news"):
-            if isinstance(data.get(key), list):
-                return [x for x in data[key] if isinstance(x, dict)]
-    return []
+    if not isinstance(data, dict):
+        return []
+
+    posts: list[tuple[str, str, str]] = []
+
+    # 1. Q&A cards (short_notes)
+    short_notes = data.get("short_notes")
+    if isinstance(short_notes, list):
+        for item in short_notes:
+            if isinstance(item, dict):
+                built = build_qa_post(source_filename, default_label, item)
+                if built:
+                    posts.append(built)
+
+    # 2. Detailed notes (items) — explicitly excludes any long-form sections
+    items = data.get("items")
+    if isinstance(items, list):
+        for item in items:
+            if isinstance(item, dict):
+                built = build_detailed_post(source_filename, default_label, item)
+                if built:
+                    posts.append(built)
+
+    return posts
 
 
-def first_non_empty(item: dict, keys: tuple[str, ...]) -> str:
-    for k in keys:
-        val = item.get(k)
-        if isinstance(val, str) and val.strip():
-            return val.strip()
-    return ""
-
-
-def map_category(raw_category: str, default_label: str) -> str:
-    if not raw_category:
-        return default_label
-    normalized = raw_category.strip().lower()
-    if normalized == "india":
-        return "India GK"
-    if normalized == "haryana":
-        return "Haryana GK"
-    if normalized == "pib":
-        return "National"
-    return raw_category.strip()
-
-
-def extract_bilingual(item: dict) -> tuple[str, str, str, str]:
-    en_obj = item.get("en") if isinstance(item.get("en"), dict) else {}
-    hi_obj = item.get("hi") if isinstance(item.get("hi"), dict) else {}
-
-    en_title = first_non_empty(item, EN_KEYS) or first_non_empty(en_obj, ("title", "headline", "text"))
-    hi_title = first_non_empty(item, HI_KEYS) or first_non_empty(hi_obj, ("title", "headline", "text"))
-
-    en_desc = first_non_empty(item, DESC_EN_KEYS) or first_non_empty(en_obj, ("description", "summary", "body"))
-    hi_desc = first_non_empty(item, DESC_HI_KEYS) or first_non_empty(hi_obj, ("description", "summary", "body"))
-    return en_title, en_desc, hi_title, hi_desc
-
-
-def make_item_id(source_name: str, item: dict, en_title: str, hi_title: str) -> str:
-    raw_id = item.get("id") or item.get("guid") or item.get("url") or f"{en_title}|{hi_title}"
-    digest = hashlib.sha256(f"{source_name}:{raw_id}".encode("utf-8")).hexdigest()[:16]
-    return f"{source_name}:{digest}"
-
-
-def publish_post(page_id: str, token: str, message: str, link: str = "") -> None:
+def publish_post(page_id: str, token: str, message: str) -> None:
     url = f"https://graph.facebook.com/{GRAPH_VERSION}/{page_id}/feed"
     payload = {"message": message, "access_token": token}
-    if link:
-        payload["link"] = link
     resp = requests.post(url, data=payload, timeout=30)
     resp.raise_for_status()
     data = resp.json()
@@ -97,35 +181,15 @@ def main() -> None:
     posted = set(json.loads(STATE_FILE.read_text(encoding="utf-8"))) if STATE_FILE.exists() else set()
     published_count = 0
 
-    for filename, default_label in SOURCES:
-        items = load_items(Path(filename))
-        for item in items:
-            en_title, en_desc, hi_title, hi_desc = extract_bilingual(item)
-            if not (en_title and hi_title):
+    for source_filename, default_label in SOURCES:
+        for entry_id, label, message in load_posts_from_source(source_filename, default_label):
+            if entry_id in posted:
                 continue
 
-            item_id = make_item_id(filename, item, en_title, hi_title)
-            if item_id in posted:
-                continue
-
-            raw_cat = first_non_empty(item, CATEGORY_KEYS)
-            label = map_category(raw_cat, default_label)
-
-            link = first_non_empty(item, LINK_KEYS)
-            safe_link = link if (link and "pib" not in link.lower()) else ""
-
-            parts = [f"📌 {label} Update"]
-            parts.append(f"🇬🇧 {en_title}" + (f"\n{en_desc}" if en_desc else ""))
-            parts.append(f"🇮🇳 {hi_title}" + (f"\n{hi_desc}" if hi_desc else ""))
-            if safe_link:
-                parts.append(f"🔗 {safe_link}")
-            parts.append(DISCLAIMER)
-            message = "\n\n".join(parts)
-
-            publish_post(page_id, token, message, link=safe_link)
-            posted.add(item_id)
+            publish_post(page_id, token, message)
+            posted.add(entry_id)
             published_count += 1
-            print(f"Published {item_id} [{label}]")
+            print(f"Published {entry_id} [{label}]")
             time.sleep(2)
 
     STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
