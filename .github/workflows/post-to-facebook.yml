@@ -8,9 +8,9 @@ on:
   workflow_dispatch:
     inputs:
       max_posts_per_run:
-        description: "0 = all new, or small cap (e.g. 2)"
+        description: "0 = all new, or small cap (e.g. 1-2)"
         required: false
-        default: "2"
+        default: "1"
         type: string
       post_delay_seconds:
         description: "Seconds between posts (e.g. 60)"
@@ -48,14 +48,14 @@ jobs:
         run: |
           pip install requests playwright
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends fonts-noto-core fonts-noto-devanagari
+          sudo apt-get install -y --no-install-recommends fonts-noto-core fonts-noto-extra
           python -m playwright install --with-deps chromium
 
       - name: Publish new bilingual updates
         env:
           FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
           FACEBOOK_ACCESS_TOKEN: ${{ secrets.FACEBOOK_ACCESS_TOKEN }}
-          MAX_POSTS_PER_RUN: ${{ inputs.max_posts_per_run || '2' }}
+          MAX_POSTS_PER_RUN: ${{ inputs.max_posts_per_run || '1' }}
           POST_DELAY_SECONDS: ${{ inputs.post_delay_seconds || '60' }}
           USE_IMAGE_TILES: ${{ inputs.use_image_tiles || 'true' }}
           MAX_AGE_DAYS: "7"
