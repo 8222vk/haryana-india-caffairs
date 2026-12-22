@@ -21,7 +21,7 @@ USE_IMAGE_TILES = os.environ.get("USE_IMAGE_TILES", "true").strip().lower() in {
 MAX_AGE_HOURS = float(
     os.environ.get(
         "MAX_AGE_HOURS",
-        str(float(os.environ.get("MAX_AGE_DAYS", "1")) * 24),
+        str(float(os.environ.get("MAX_AGE_DAYS", "1.5")) * 24),
     )
 )
 SIMILARITY_THRESHOLD = float(os.environ.get("SIMILARITY_THRESHOLD", "0.72"))
