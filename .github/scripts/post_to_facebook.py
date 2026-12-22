@@ -12,12 +12,13 @@ import requests
 GRAPH_VERSION = "v27.0"
 STATE_FILE = Path(".github/fb_posted_ids.json")
 MAX_FB_CHARS = 6000
-MAX_POSTS_PER_RUN = int(os.environ.get("MAX_POSTS_PER_RUN", "0"))  # 0 = publish all new items
+MAX_POSTS_PER_RUN = int(os.environ.get("MAX_POSTS_PER_RUN", "10"))  # 0 = publish all new items
+POST_DELAY_SECONDS = float(os.environ.get("POST_DELAY_SECONDS", "20"))
 MAX_AGE_DAYS = int(os.environ.get("MAX_AGE_DAYS", "7"))
 SIMILARITY_THRESHOLD = float(os.environ.get("SIMILARITY_THRESHOLD", "0.72"))
 
 IST = timezone(timedelta(hours=5, minutes=30))
-THROTTLE_CODES = {4, 17, 32, 341, 613, 80001}
+THROTTLE_CODES = {4, 17, 32, 341, 368, 613, 80001}
 
 SOURCES = [
     ("c_affairs.json", "India GK"),
@@ -374,7 +375,8 @@ def main() -> None:
                 state_dirty = True
                 print(f"Published {post_id} [{post['label']}]")
                 save_state(STATE_FILE, posted_ids, posted_fps)
-                time.sleep(2)
+                if POST_DELAY_SECONDS > 0:
+                    time.sleep(POST_DELAY_SECONDS)
 
             if _STOP_REQUESTED or (MAX_POSTS_PER_RUN > 0 and published_count >= MAX_POSTS_PER_RUN):
                 break
