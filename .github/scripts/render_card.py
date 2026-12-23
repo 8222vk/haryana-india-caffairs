@@ -2,224 +2,231 @@ import html
 from pathlib import Path
 from playwright.sync_api import sync_playwright
 
-BASE_CSS = """
-* { box-sizing: border-box; }
-body {
-  margin: 0;
-  padding: 36px;
-  width: 1080px;
-  background: #eef2f7;
-  font-family: "Noto Sans", "Noto Sans Devanagari", sans-serif;
-  color: #111827;
-}
-.card {
-  background: #ffffff;
-  border: 1.5px solid #cbd5e1;
-  border-radius: 22px;
-  padding: 34px;
-  box-shadow: 0 10px 28px rgba(15, 23, 42, 0.08);
-}
-.badges {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-bottom: 22px;
-}
-.badge {
-  padding: 7px 14px;
-  border-radius: 999px;
-  font-size: 20px;
-  font-weight: 700;
-  background: #e0e7ff;
-  color: #3730a3;
-}
-.badge.lang {
-  background: #0f172a;
-  color: #ffffff;
-}
-.lang-heading {
-  font-size: 21px;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.05em;
-  color: #1d4ed8;
-  margin-bottom: 10px;
-}
-.headline {
-  font-size: 32px;
-  line-height: 1.36;
-  font-weight: 700;
-  margin-bottom: 18px;
-  color: #0f172a;
-}
-.box {
-  border-radius: 14px;
-  padding: 20px 24px;
-  margin-top: 14px;
-  font-size: 26px;
-  line-height: 1.48;
-  white-space: pre-line;
-}
-.answer {
-  background: #ecfdf5;
-  border-left: 7px solid #16a34a;
-}
-.facts {
-  background: #fff7ed;
-  border-left: 7px solid #ea580c;
-}
-.notes {
-  background: #f8fafc;
-  border-left: 7px solid #2563eb;
-}
-.label {
-  font-size: 20px;
-  font-weight: 800;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-  margin-bottom: 8px;
-  color: #1e293b;
-}
-.fact-row {
-  margin-top: 8px;
-}
-.divider {
-  margin: 28px 0;
-  border: 0;
-  border-top: 2px dashed #cbd5e1;
-}
-.footer {
-  margin-top: 24px;
-  padding-top: 14px;
-  border-top: 1px solid #e2e8f0;
-  font-size: 19px;
-  color: #475569;
-  display: flex;
-  justify-content: space-between;
-  gap: 16px;
-}
+
+def _badges_html(post: dict, lang_badge: str) -> str:
+    badges = [lang_badge]
+    for key in ("date", "label", "category", "kind_label"):
+        val = (post.get(key) or "").strip()
+        if val:
+            badges.append(val)
+    return "".join(f'<span class="badge">{html.escape(b)}</span>' for b in badges)
+
+
+def _format_paragraphs_html(text: str) -> str:
+    lines = [ln.strip() for ln in (text or "").splitlines() if ln.strip()]
+    if not lines:
+        return "<p></p>"
+    out = []
+    for ln in lines:
+        escaped = html.escape(ln)
+        if ln.startswith(("•", "-", "➤", "*")):
+            out.append(f'<div class="bullet">{escaped}</div>')
+        else:
+            out.append(f"<p>{escaped}</p>")
+    return "\n".join(out)
+
+
+def _base_styles() -> str:
+    return """
+  * { box-sizing: border-box; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: #f4f6f9;
+    font-family: "Noto Sans", "Noto Sans Devanagari", Arial, sans-serif;
+    color: #111827;
+    width: 1080px;
+    overflow: visible;
+  }
+  .wrap {
+    padding: 28px;
+    width: 1080px;
+  }
+  .card {
+    background: #ffffff;
+    border: 1px solid #dbe2ea;
+    border-radius: 16px;
+    padding: 28px 32px;
+    width: 100%;
+  }
+  .badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
+  }
+  .badge {
+    background: #eef2ff;
+    color: #1e3a8a;
+    font-weight: 600;
+    font-size: 20px;
+    padding: 6px 14px;
+    border-radius: 999px;
+  }
+  h1 {
+    margin: 0 0 18px 0;
+    font-size: 36px;
+    line-height: 1.3;
+    color: #0f172a;
+    word-break: break-word;
+  }
+  h2 {
+    margin: 0 0 10px 0;
+    font-size: 24px;
+    color: #1e3a8a;
+  }
+  .box {
+    border-left: 5px solid #2563eb;
+    background: #f8fafc;
+    padding: 20px 24px;
+    border-radius: 10px;
+    margin-bottom: 16px;
+  }
+  .box.ans {
+    border-left-color: #16a34a;
+    background: #f0fdf4;
+  }
+  .box.facts {
+    border-left-color: #d97706;
+    background: #fffbeb;
+  }
+  .box-title {
+    font-size: 20px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    color: #1d4ed8;
+    margin-bottom: 12px;
+  }
+  .box.ans .box-title {
+    color: #15803d;
+  }
+  .box.facts .box-title {
+    color: #b45309;
+  }
+  p, .bullet {
+    margin: 0 0 12px 0;
+    font-size: 25px;
+    line-height: 1.5;
+    word-break: break-word;
+  }
+  p:last-child, .bullet:last-child {
+    margin-bottom: 0;
+  }
+  .divider {
+    height: 1px;
+    background: #e2e8f0;
+    margin: 22px 0;
+  }
+  .footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 22px;
+    padding-top: 14px;
+    border-top: 1px solid #e5e7eb;
+    font-size: 20px;
+    color: #4b5563;
+  }
 """
 
 
-def _screenshot_html(doc: str, out_path: Path, browser) -> Path:
-    out_path.parent.mkdir(parents=True, exist_ok=True)
-    page = browser.new_page(viewport={"width": 1080, "height": 1350}, device_scale_factor=1)
-    try:
-        page.set_content(doc, wait_until="load")
-        page.locator(".card").screenshot(path=str(out_path))
-    finally:
-        page.close()
-    return out_path
-
-
-def _badge_row(post: dict, extra_badges: list[tuple[str, str]] | None = None) -> str:
-    badges: list[tuple[str, str]] = []
-    if extra_badges:
-        badges.extend(extra_badges)
-    for val in (post.get("date"), post.get("label"), post.get("category"), post.get("kind_label")):
-        if val:
-            badges.append(("", str(val)))
-    spans = [
-        f'<span class="badge{" lang" if cls == "lang" else ""}">{html.escape(text)}</span>'
-        for cls, text in badges
-    ]
-    return f'<div class="badges">{"".join(spans)}</div>'
-
-
-def _facts_box(label: str, facts: list[str]) -> str:
-    if not facts:
-        return ""
-    rows = "".join(f'<div class="fact-row">➤ {html.escape(f)}</div>' for f in facts[:3])
-    return f'<div class="box facts"><div class="label">{html.escape(label)}</div>{rows}</div>'
-
-
-def _render_qa_single_card(post: dict, out_path: Path, footer: str, browser) -> Path:
-    q_en = html.escape(post.get("title_en") or "")
-    a_en = html.escape(post.get("answer_en") or "")
-    facts_en_html = _facts_box("Additional Facts", post.get("facts_en") or [])
-
-    q_hi = html.escape(post.get("title_hi") or "")
-    a_hi = html.escape(post.get("answer_hi") or "")
-    facts_hi_html = _facts_box("अतिरिक्त तथ्य (Additional Facts)", post.get("facts_hi") or [])
-
-    doc = f"""<!doctype html>
-<html>
-<head><meta charset="utf-8"><style>{BASE_CSS}</style></head>
-<body>
-  <div class="card">
-    {_badge_row(post, [("lang", "EN / HI")])}
-
-    <div class="lang-heading">English</div>
-    <div class="headline">{q_en}</div>
-    <div class="box answer"><div class="label">Answer</div>{a_en}</div>
-    {facts_en_html}
-
-    <hr class="divider">
-
-    <div class="lang-heading">हिन्दी (Hindi)</div>
-    <div class="headline">{q_hi}</div>
-    <div class="box answer"><div class="label">उत्तर</div>{a_hi}</div>
-    {facts_hi_html}
-
-    <div class="footer">
-      <span>{html.escape(footer)}</span>
-      <span>Verify on .gov.in / .nic.in</span>
-    </div>
-  </div>
-</body>
-</html>"""
-    return _screenshot_html(doc, out_path, browser)
-
-
-def _render_detailed_lang_card(post: dict, lang: str, out_path: Path, footer: str, browser) -> Path:
-    is_hi = lang == "hi"
+def _build_detailed_single_html(post: dict) -> str:
+    is_hi = post.get("lang") == "hi"
     lang_badge = "HI / हिन्दी" if is_hi else "EN / English"
-    notes_label = "परीक्षा नोट्स • मुख्य तथ्य" if is_hi else "Exam Notes • GS Facts"
-    title = html.escape((post.get("title_hi") if is_hi else post.get("title_en")) or "")
-    details = html.escape((post.get("details_hi") if is_hi else post.get("details_en")) or "")
+    title = (post.get("title_hi") if is_hi else post.get("title_en")) or ""
+    body = (post.get("details_hi") if is_hi else post.get("details_en")) or ""
+    section_label = "परीक्षा नोट्स • मुख्य तथ्य" if is_hi else "EXAM NOTES • GS FACTS"
 
-    doc = f"""<!doctype html>
+    return f"""<!doctype html>
 <html>
-<head><meta charset="utf-8"><style>{BASE_CSS}</style></head>
+<head>
+<meta charset="utf-8">
+<style>{_base_styles()}</style>
+</head>
 <body>
-  <div class="card">
-    {_badge_row(post, [("lang", lang_badge)])}
-    <div class="headline">{title}</div>
-    <div class="box notes"><div class="label">{html.escape(notes_label)}</div>{details}</div>
-    <div class="footer">
-      <span>{html.escape(footer)}</span>
-      <span>Verify on .gov.in / .nic.in</span>
+  <div class="wrap">
+    <div class="card">
+      <div class="badges">{_badges_html(post, lang_badge)}</div>
+      <h1>{html.escape(title)}</h1>
+      <div class="box">
+        <div class="box-title">{html.escape(section_label)}</div>
+        {_format_paragraphs_html(body)}
+      </div>
+      <div class="footer">
+        <span>Up to Date - Current Affairs</span>
+        <span>Verify on .gov.in / .nic.in</span>
+      </div>
     </div>
   </div>
 </body>
 </html>"""
-    return _screenshot_html(doc, out_path, browser)
 
 
-def render_post_tiles(post: dict, out_dir: Path, footer_brand: str = "Up to Date - Current Affairs") -> list[Path]:
-    """
-    - Q&A: 1 card with EN (Question, Answer, Additional Facts) then HI (प्रश्न, उत्तर, अतिरिक्त तथ्य).
-    - Detailed: 2 cards (1 English, 1 Hindi).
-    """
+def _build_qa_html(post: dict) -> str:
+    facts_en = post.get("facts_en") or []
+    facts_hi = post.get("facts_hi") or []
+    facts_en_html = "\n".join(f'<div class="bullet">➤ {html.escape(f)}</div>' for f in facts_en[:3])
+    facts_hi_html = "\n".join(f'<div class="bullet">➤ {html.escape(f)}</div>' for f in facts_hi[:3])
+
+    facts_section = ""
+    if facts_en_html or facts_hi_html:
+        facts_section = f"""
+      <div class="box facts">
+        <div class="box-title">ADDITIONAL FACTS / अतिरिक्त तथ्य</div>
+        {facts_en_html}
+        {facts_hi_html}
+      </div>"""
+
+    return f"""<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>{_base_styles()}</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="badges">{_badges_html(post, "EN / HI")}</div>
+      <h2>ENGLISH</h2>
+      <h1>{html.escape(post.get("title_en") or "")}</h1>
+      <div class="box ans">
+        <div class="box-title">ANSWER</div>
+        <p>{html.escape(post.get("answer_en") or "")}</p>
+      </div>
+      <div class="divider"></div>
+      <h2>हिन्दी (HINDI)</h2>
+      <h1>{html.escape(post.get("title_hi") or "")}</h1>
+      <div class="box ans">
+        <div class="box-title">उत्तर</div>
+        <p>{html.escape(post.get("answer_hi") or "")}</p>
+      </div>
+      {facts_section}
+      <div class="footer">
+        <span>Up to Date - Current Affairs</span>
+        <span>Verify on .gov.in / .nic.in</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>"""
+
+
+def render_post_tiles(post: dict, out_dir: Path) -> list[Path]:
     out_dir.mkdir(parents=True, exist_ok=True)
-    post_id_safe = post["id"].replace(":", "_")
-    tiles: list[Path] = []
+    safe_id = "".join(c if c.isalnum() or c in "-_" else "_" for c in post["id"])
+    out_path = out_dir / f"{safe_id}.png"
+
+    kind = post.get("kind")
+    if kind == "detailed_single":
+        html_content = _build_detailed_single_html(post)
+    else:
+        html_content = _build_qa_html(post)
 
     with sync_playwright() as p:
         browser = p.chromium.launch()
-        try:
-            if post.get("kind") == "qa":
-                tiles.append(
-                    _render_qa_single_card(post, out_dir / f"{post_id_safe}_qa.png", footer_brand, browser)
-                )
-            else:
-                tiles.append(
-                    _render_detailed_lang_card(post, "en", out_dir / f"{post_id_safe}_en.png", footer_brand, browser)
-                )
-                tiles.append(
-                    _render_detailed_lang_card(post, "hi", out_dir / f"{post_id_safe}_hi.png", footer_brand, browser)
-                )
-        finally:
-            browser.close()
+        page = browser.new_page(viewport={"width": 1080, "height": 1080}, device_scale_factor=1)
+        page.set_content(html_content, wait_until="networkidle")
+        card_locator = page.locator(".wrap").first
+        card_locator.screenshot(path=str(out_path))
+        browser.close()
 
-    return tiles
+    return [out_path]
