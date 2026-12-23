@@ -362,7 +362,6 @@ def is_similar_to_posted(
     if not tokens or threshold >= 1.0:
         return False
     for entry in posted_fps[-500:]:
-        # Allow the Hindi half of a Detailed item to match its own English half's tokens.
         if entry.get("group") and entry.get("group") != similarity_group:
             continue
         prev_tokens = set(entry.get("tokens", []))
@@ -498,6 +497,9 @@ def main() -> None:
 
                     if USE_IMAGE_TILES:
                         tiles = render_post_tiles(post, tiles_dir)
+                        if post.get("kind") == "detailed_single":
+                            tiles = tiles[:1]
+                        print(f"Rendering {post_id} -> {len(tiles)} tile(s)")
                         publish_photo_carousel(page_id, token, tiles, post["caption"])
                     else:
                         publish_text_post(page_id, token, post["message"])
