@@ -148,15 +148,6 @@ def make_content_hash(kind: str, en_key: str, hi_key: str) -> str:
     return hashlib.sha256(raw.encode("utf-8")).hexdigest()[:16]
 
 
-def format_facts(facts_en: list[str], facts_hi: list[str]) -> str:
-    blocks = []
-    if facts_en:
-        blocks.append("Additional Facts (EN):\n" + "\n".join(f"➤ {f}" for f in facts_en[:3]))
-    if facts_hi:
-        blocks.append("अतिरिक्त तथ्य (HI):\n" + "\n".join(f"➤ {f}" for f in facts_hi[:3]))
-    return "\n\n".join(blocks)
-
-
 def build_header(region_label: str, category: str, kind_label: str) -> str:
     parts = [region_label]
     if category:
@@ -182,47 +173,78 @@ def build_qa_posts(source_filename: str, default_label: str, item: dict) -> list
 
     region_label = map_region_label(clean_text(item.get("region")), source_filename, default_label)
     category = clean_text(item.get("category"))
-    header = build_header(region_label, category, "Q&A")
-
-    en_block = f"🇬🇧 Q: {q_en}\nAns: {a_en}"
-    hi_block = f"🇮🇳 प्रश्न: {q_hi}\nउत्तर: {a_hi}"
-    facts_block = format_facts(facts_en, facts_hi)
     meta_line = f"🗓 {date_str}" if date_str else ""
+    base_id = make_entry_id(source_filename, "qa", date_str, q_en, q_hi)
 
-    parts = [f"{header}\n{en_block}", hi_block]
-    if facts_block:
-        parts.append(facts_block)
-    if meta_line:
-        parts.append(meta_line)
-    parts.append(DISCLAIMER)
+    facts_en_text = "Additional Facts:\n" + "\n".join(f"➤ {f}" for f in facts_en[:3]) if facts_en else ""
+    facts_hi_text = "अतिरिक्त तथ्य:\n" + "\n".join(f"➤ {f}" for f in facts_hi[:3]) if facts_hi else ""
 
-    caption = trim_to_limit(f"{header}\n\n🇬🇧 {q_en}\n🇮🇳 {q_hi}\n\n{DISCLAIMER}", MAX_FB_CHARS)
-    message = trim_to_limit("\n\n".join(parts), MAX_FB_CHARS)
-    tokens = sorted(normalize_tokens(f"{q_en} {a_en}"))
+    header_en = build_header(region_label, category, "Q&A • EN")
+    message_en = trim_to_limit(
+        "\n\n".join(
+            [p for p in [f"{header_en}\n🇬🇧 Q: {q_en}\nAns: {a_en}", facts_en_text, meta_line, DISCLAIMER] if p]
+        ),
+        MAX_FB_CHARS,
+    )
+    caption_en = trim_to_limit(f"{header_en}\n\n🇬🇧 {q_en}\n\n{DISCLAIMER}", MAX_FB_CHARS)
+
+    header_hi = build_header(region_label, category, "Q&A • HI")
+    message_hi = trim_to_limit(
+        "\n\n".join(
+            [p for p in [f"{header_hi}\n🇮🇳 प्रश्न: {q_hi}\nउत्तर: {a_hi}", facts_hi_text, meta_line, DISCLAIMER] if p]
+        ),
+        MAX_FB_CHARS,
+    )
+    caption_hi = trim_to_limit(f"{header_hi}\n\n🇮🇳 {q_hi}\n\n{DISCLAIMER}", MAX_FB_CHARS)
+
+    tokens_en = sorted(normalize_tokens(f"{q_en} {a_en}"))
+    tokens_hi = sorted(normalize_tokens(f"{q_hi} {a_hi}"))
 
     return [
         {
-            "id": make_entry_id(source_filename, "qa", date_str, q_en, q_hi),
-            "content_hash": make_content_hash("qa", f"{q_en} {a_en}", f"{q_hi} {a_hi}"),
-            "kind": "qa",
-            "lang": "bi",
+            "id": f"{base_id}:en",
+            "content_hash": make_content_hash("qa_en", f"{q_en} {a_en}", ""),
+            "kind": "qa_single",
+            "lang": "en",
             "kind_label": "Q&A",
             "label": region_label,
             "category": category,
             "title_en": f"Q: {q_en}",
-            "title_hi": f"प्रश्न: {q_hi}",
+            "title_hi": "",
             "answer_en": a_en,
-            "answer_hi": a_hi,
+            "answer_hi": "",
             "facts_en": facts_en,
+            "facts_hi": [],
+            "details_en": "",
+            "details_hi": "",
+            "message": message_en,
+            "caption": caption_en,
+            "tokens": tokens_en,
+            "similarity_group": f"{source_filename}:qa:en",
+            "date": date_str,
+        },
+        {
+            "id": f"{base_id}:hi",
+            "content_hash": make_content_hash("qa_hi", "", f"{q_hi} {a_hi}"),
+            "kind": "qa_single",
+            "lang": "hi",
+            "kind_label": "Q&A",
+            "label": region_label,
+            "category": category,
+            "title_en": "",
+            "title_hi": f"प्रश्न: {q_hi}",
+            "answer_en": "",
+            "answer_hi": a_hi,
+            "facts_en": [],
             "facts_hi": facts_hi,
             "details_en": "",
             "details_hi": "",
-            "message": message,
-            "caption": caption,
-            "tokens": tokens,
-            "similarity_group": f"{source_filename}:qa",
+            "message": message_hi,
+            "caption": caption_hi,
+            "tokens": tokens_hi,
+            "similarity_group": f"{source_filename}:qa:hi",
             "date": date_str,
-        }
+        },
     ]
 
 
@@ -242,8 +264,9 @@ def build_detailed_posts(source_filename: str, default_label: str, item: dict) -
     category = clean_text(item.get("category"))
     meta_line = f"🗓 {date_str}" if date_str else ""
     base_id = make_entry_id(source_filename, "detailed", date_str, title_en, title_hi)
-    tokens = sorted(normalize_tokens(title_en))
-    sim_group = f"{source_filename}:detailed"
+
+    tokens_en = sorted(normalize_tokens(f"{title_en} {details_en}"))
+    tokens_hi = sorted(normalize_tokens(f"{title_hi} {details_hi}"))
 
     header_en = build_header(region_label, category, "Detailed • EN")
     caption_en = trim_to_limit(f"{header_en}\n\n🇬🇧 {title_en}\n\n{DISCLAIMER}", MAX_FB_CHARS)
@@ -278,8 +301,8 @@ def build_detailed_posts(source_filename: str, default_label: str, item: dict) -
             "details_hi": "",
             "message": message_en,
             "caption": caption_en,
-            "tokens": tokens,
-            "similarity_group": sim_group,
+            "tokens": tokens_en,
+            "similarity_group": f"{source_filename}:detailed:en",
             "date": date_str,
         },
         {
@@ -300,8 +323,8 @@ def build_detailed_posts(source_filename: str, default_label: str, item: dict) -
             "details_hi": details_hi,
             "message": message_hi,
             "caption": caption_hi,
-            "tokens": tokens,
-            "similarity_group": sim_group,
+            "tokens": tokens_hi,
+            "similarity_group": f"{source_filename}:detailed:hi",
             "date": date_str,
         },
     ]
@@ -362,7 +385,8 @@ def is_similar_to_posted(
     if not tokens or threshold >= 1.0:
         return False
     for entry in posted_fps[-500:]:
-        if entry.get("group") and entry.get("group") != similarity_group:
+        entry_group = entry.get("group")
+        if not entry_group or entry_group != similarity_group:
             continue
         prev_tokens = set(entry.get("tokens", []))
         if jaccard_similarity(tokens, prev_tokens) >= threshold:
@@ -435,19 +459,8 @@ def upload_photo(page_id: str, token: str, image_path: Path, caption: str | None
     return str(media_id)
 
 
-def publish_photo_carousel(page_id: str, token: str, image_paths: list[Path], caption: str) -> None:
-    if len(image_paths) == 1:
-        upload_photo(page_id, token, image_paths[0], caption=caption)
-        return
-    media_ids = [upload_photo(page_id, token, p) for p in image_paths]
-    attached_media = json.dumps([{"media_fbid": mid} for mid in media_ids])
-    url = f"https://graph.facebook.com/{GRAPH_VERSION}/{page_id}/feed"
-    resp = requests.post(
-        url,
-        data={"message": caption, "attached_media": attached_media, "access_token": token},
-        timeout=60,
-    )
-    _check_graph_response(resp)
+def publish_single_photo_post(page_id: str, token: str, image_path: Path, caption: str) -> None:
+    upload_photo(page_id, token, image_path, caption=caption)
 
 
 def main() -> None:
@@ -497,10 +510,10 @@ def main() -> None:
 
                     if USE_IMAGE_TILES:
                         tiles = render_post_tiles(post, tiles_dir)
-                        if post.get("kind") == "detailed_single":
-                            tiles = tiles[:1]
-                        print(f"Rendering {post_id} -> {len(tiles)} tile(s)")
-                        publish_photo_carousel(page_id, token, tiles, post["caption"])
+                        if not tiles:
+                            raise RuntimeError(f"No image tile rendered for {post_id}")
+                        print(f"Rendering {post_id} -> 1 tile ({tiles[0].name})")
+                        publish_single_photo_post(page_id, token, tiles[0], post["caption"])
                     else:
                         publish_text_post(page_id, token, post["message"])
 
