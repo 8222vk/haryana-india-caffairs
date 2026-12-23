@@ -176,8 +176,8 @@ def build_qa_posts(source_filename: str, default_label: str, item: dict) -> list
     meta_line = f"🗓 {date_str}" if date_str else ""
     base_id = make_entry_id(source_filename, "qa", date_str, q_en, q_hi)
 
-    facts_en_text = "Additional Facts:\n" + "\n".join(f"➤ {f}" for f in facts_en[:3]) if facts_en else ""
-    facts_hi_text = "अतिरिक्त तथ्य:\n" + "\n".join(f"➤ {f}" for f in facts_hi[:3]) if facts_hi else ""
+    facts_en_text = "Additional Facts:\n" + "\n".join(f"➤ {f}" for f in facts_en[:2]) if facts_en else ""
+    facts_hi_text = "अतिरिक्त तथ्य:\n" + "\n".join(f"➤ {f}" for f in facts_hi[:2]) if facts_hi else ""
 
     header_en = build_header(region_label, category, "Q&A • EN")
     message_en = trim_to_limit(
