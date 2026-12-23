@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-23T00:00:55.927852+05:30",
-  "last_updated_ist": "23 Dec 2026, 12:00 AM IST",
+  "last_successful_run_ist": "2026-12-23T06:00:50.420216+05:30",
+  "last_updated_ist": "23 Dec 2026, 06:00 AM IST",
   "incremental_lookback_hours": 6,
   "window": "16 Dec 2026 to 23 Dec 2026",
   "short_notes_window": "16 Dec 2026 to 23 Dec 2026",
@@ -11,31 +11,11 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (16 Dec 2026 to 23 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 164,
-  "total_count": 112,
+  "short_notes_count": 175,
+  "total_count": 122,
   "long_form_count": 48,
-  "pib_count": 38,
+  "pib_count": 39,
   "short_notes_official_links": [
-    {
-      "domain": "mod.gov.in",
-      "label": "www.mod.gov.in",
-      "url": "https://www.mod.gov.in/"
-    },
-    {
-      "domain": "pib.gov.in",
-      "label": "www.pib.gov.in",
-      "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-    },
-    {
-      "domain": "india.gov.in",
-      "label": "www.india.gov.in",
-      "url": "https://www.india.gov.in/"
-    },
-    {
-      "domain": "csharyana.gov.in",
-      "label": "www.csharyana.gov.in",
-      "url": "https://csharyana.gov.in/"
-    },
     {
       "domain": "education.gov.in",
       "label": "www.education.gov.in",
@@ -45,6 +25,31 @@
       "domain": "rbi.org.in",
       "label": "www.rbi.org.in",
       "url": "https://www.rbi.org.in/"
+    },
+    {
+      "domain": "haryana.gov.in",
+      "label": "www.haryana.gov.in",
+      "url": "https://www.haryana.gov.in"
+    },
+    {
+      "domain": "csharyana.gov.in",
+      "label": "www.csharyana.gov.in",
+      "url": "https://csharyana.gov.in/"
+    },
+    {
+      "domain": "haryanaassembly.gov.in",
+      "label": "www.haryanaassembly.gov.in",
+      "url": "https://haryanaassembly.gov.in/"
+    },
+    {
+      "domain": "indiacode.gov.in",
+      "label": "www.indiacode.gov.in",
+      "url": "https://indiacode.gov.in"
+    },
+    {
+      "domain": "pib.gov.in",
+      "label": "www.pib.gov.in",
+      "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
     },
     {
       "domain": "mohfw.gov.in",
@@ -57,6 +62,16 @@
       "url": "https://www.icmr.gov.in/"
     },
     {
+      "domain": "moef.gov.in",
+      "label": "www.moef.gov.in",
+      "url": "https://moef.gov.in/"
+    },
+    {
+      "domain": "india.gov.in",
+      "label": "www.india.gov.in",
+      "url": "https://www.india.gov.in/"
+    },
+    {
       "domain": "yas.gov.in",
       "label": "www.yas.gov.in",
       "url": "http://yas.gov.in/"
@@ -65,6 +80,11 @@
       "domain": "kheloindia.gov.in",
       "label": "www.kheloindia.gov.in",
       "url": "https://www.kheloindia.gov.in/"
+    },
+    {
+      "domain": "mod.gov.in",
+      "label": "www.mod.gov.in",
+      "url": "https://www.mod.gov.in/"
     },
     {
       "domain": "commerce.gov.in",
@@ -82,19 +102,9 @@
       "url": "https://www.dst.gov.in/"
     },
     {
-      "domain": "haryana.gov.in",
-      "label": "www.haryana.gov.in",
-      "url": "https://www.haryana.gov.in"
-    },
-    {
       "domain": "indiabudget.gov.in",
       "label": "www.indiabudget.gov.in",
       "url": "https://www.indiabudget.gov.in/"
-    },
-    {
-      "domain": "indiacode.gov.in",
-      "label": "www.indiacode.gov.in",
-      "url": "https://indiacode.gov.in"
     },
     {
       "domain": "greentribunal.gov.in",
@@ -105,16 +115,6 @@
       "domain": "sci.gov.in",
       "label": "www.sci.gov.in",
       "url": "https://www.sci.gov.in/"
-    },
-    {
-      "domain": "moef.gov.in",
-      "label": "www.moef.gov.in",
-      "url": "https://moef.gov.in/"
-    },
-    {
-      "domain": "haryanaassembly.gov.in",
-      "label": "www.haryanaassembly.gov.in",
-      "url": "https://haryanaassembly.gov.in/"
     },
     {
       "domain": "agriwelfare.gov.in",
@@ -143,26 +143,26 @@
     }
   ],
   "short_notes_official_urls": [
-    "https://www.mod.gov.in/",
-    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-    "https://www.india.gov.in/",
-    "https://csharyana.gov.in/",
     "https://www.education.gov.in/",
     "https://www.rbi.org.in/",
+    "https://www.haryana.gov.in",
+    "https://csharyana.gov.in/",
+    "https://haryanaassembly.gov.in/",
+    "https://indiacode.gov.in",
+    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
     "https://www.mohfw.gov.in/",
     "https://www.icmr.gov.in/",
+    "https://moef.gov.in/",
+    "https://www.india.gov.in/",
     "http://yas.gov.in/",
     "https://www.kheloindia.gov.in/",
+    "https://www.mod.gov.in/",
     "https://www.commerce.gov.in/",
     "https://www.meity.gov.in/",
     "https://www.dst.gov.in/",
-    "https://www.haryana.gov.in",
     "https://www.indiabudget.gov.in/",
-    "https://indiacode.gov.in",
     "https://www.greentribunal.gov.in/",
     "https://www.sci.gov.in/",
-    "https://moef.gov.in/",
-    "https://haryanaassembly.gov.in/",
     "https://agriwelfare.gov.in/",
     "https://icar.org.in/",
     "https://www.isro.gov.in/",
@@ -172,6 +172,281 @@
   "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body, ministry, or official authority. It is made only for educational purposes. Always verify government schemes, policies, dates, and information through official government websites. We provide some links so you can verify information, and you can also verify information from other official government websites on your own.",
   "short_notes_disclaimer_hi": "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था, मंत्रालय या आधिकारिक प्राधिकरण का प्रतिनिधित्व नहीं करता है। यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, नीतियों, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट के माध्यम से पुष्टि करें। सुविधा के लिए हम कुछ लिंक देते हैं, और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं जानकारी सत्यापित कर सकते हैं।",
   "short_notes": [
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Economy",
+      "question": "To what percentage has the Reserve Bank of India (RBI) hiked the repo rate, marking an increase after a three-year hiatus?",
+      "question_hi": "भारतीय रिजर्व बैंक (RBI) ने तीन साल के अंतराल के बाद वृद्धि करते हुए रेपो दर को कितने प्रतिशत तक बढ़ा दिया है?",
+      "answer": "6 percent",
+      "answer_hi": "6 प्रतिशत",
+      "text": "To what percentage has the Reserve Bank of India (RBI) hiked the repo rate, marking an increase after a three-year hiatus?",
+      "text_hi": "भारतीय रिजर्व बैंक (RBI) ने तीन साल के अंतराल के बाद वृद्धि करते हुए रेपो दर को कितने प्रतिशत तक बढ़ा दिया है?",
+      "additional_facts": [
+        "The rate hike is aimed at reining in persistent inflationary pressures in the domestic economy.",
+        "A higher repo rate typically leads to an increase in home, car, and personal loan EMIs."
+      ],
+      "additional_facts_hi": [
+        "इस दर में वृद्धि का उद्देश्य घरेलू अर्थव्यवस्था में लगातार बनी हुई मुद्रास्फीति के दबावों पर अंकुश लगाना है।",
+        "उच्च रेपो दर से आम तौर पर घर, कार और व्यक्तिगत ऋण ईएमआई में वृद्धि होती है।"
+      ],
+      "verified_sources": [
+        "LiveMint",
+        "The Hindu"
+      ],
+      "cross_verified": true
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Healthcare & Welfare",
+      "question": "How much financial outlay has been earmarked by the Haryana Metro Corporation for bolstering healthcare services and medical welfare infrastructure within its operational jurisdiction?",
+      "question_hi": "हरियाणा मेट्रो निगम द्वारा अपने परिचालन क्षेत्र के भीतर स्वास्थ्य सेवाओं और चिकित्सा कल्याण बुनियादी ढांचे को मजबूत करने के लिए कितना वित्तीय आवंटन किया गया है?",
+      "answer": "₹16 Lakh",
+      "answer_hi": "₹16 लाख",
+      "text": "How much financial outlay has been earmarked by the Haryana Metro Corporation for bolstering healthcare services and medical welfare infrastructure within its operational jurisdiction?",
+      "text_hi": "हरियाणा मेट्रो निगम द्वारा अपने परिचालन क्षेत्र के भीतर स्वास्थ्य सेवाओं और चिकित्सा कल्याण बुनियादी ढांचे को मजबूत करने के लिए कितना वित्तीय आवंटन किया गया है?",
+      "additional_facts": [
+        "The outlay focuses on upgrading emergency medical facilities near major transit hubs.",
+        "Haryana Metro Corporation oversees rapid transit expansion across key urban clusters in the state."
+      ],
+      "additional_facts_hi": [
+        "यह आवंटन प्रमुख पारगमन केंद्रों के पास आपातकालीन चिकित्सा सुविधाओं के उन्नयन पर केंद्रित है।",
+        "हरियाणा मेट्रो निगम राज्य के प्रमुख शहरी समूहों में तीव्र पारगमन विस्तार की देखरेख करता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Agriculture & Procurement",
+      "question": "Which district's rice millers expressed deep apprehensions regarding potential target shortfalls amidst the fast-approaching Custom Milled Rice (CMR) delivery deadline?",
+      "question_hi": "कस्टम मिल्ड चावल (CMR) की डिलीवरी की समय सीमा नजदीक आने के बीच किस जिले के चावल मिल मालिकों ने निर्धारित लक्ष्य से चूकने की गहरी आशंका व्यक्त की है?",
+      "answer": "Karnal district",
+      "answer_hi": "करनाल जिला",
+      "text": "Which district's rice millers expressed deep apprehensions regarding potential target shortfalls amidst the fast-approaching Custom Milled Rice (CMR) delivery deadline?",
+      "text_hi": "कस्टम मिल्ड चावल (CMR) की डिलीवरी की समय सीमा नजदीक आने के बीच किस जिले के चावल मिल मालिकों ने निर्धारित लक्ष्य से चूकने की गहरी आशंका व्यक्त की है?",
+      "additional_facts": [
+        "Millers highlighted logistics bottlenecks and delayed paddy lifting as major hurdles in meeting the CMR deadline.",
+        "Karnal is widely recognized as the 'Rice Bowl of Haryana'."
+      ],
+      "additional_facts_hi": [
+        "मिल मालिकों ने सीएमआर समय सीमा को पूरा करने में रसद बाधाओं और धान के विलंबित उठान को मुख्य बाधाओं के रूप में उजागर किया।",
+        "करनाल को व्यापक रूप से 'हरियाणा का धान का कटोरा' के रूप में जाना जाता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Law & Order",
+      "question": "How many illicit liquor bottles and raw 'lahan' were destroyed by law enforcement agencies in Kurukshetra district during recent rural anti-narcotics operations?",
+      "question_hi": "हाल ही में ग्रामीण नार्कोटिक्स विरोधी अभियानों के दौरान कुरुक्षेत्र जिले में कानून प्रवर्तन एजेंसियों द्वारा कितनी अवैध शराब की बोतलें और कच्चा 'लाहन' नष्ट किया गया?",
+      "answer": "14,450 illicit liquor bottles and 400 litres of raw 'lahan'",
+      "answer_hi": "14,450 अवैध शराब की बोतलें और 400 लीटर कच्चा 'लाहन'",
+      "text": "How many illicit liquor bottles and raw 'lahan' were destroyed by law enforcement agencies in Kurukshetra district during recent rural anti-narcotics operations?",
+      "text_hi": "हाल ही में ग्रामीण नार्कोटिक्स विरोधी अभियानों के दौरान कुरुक्षेत्र जिले में कानून प्रवर्तन एजेंसियों द्वारा कितनी अवैध शराब की बोतलें और कच्चा 'लाहन' नष्ट किया गया?",
+      "additional_facts": [
+        "The crackdown was part of an intensified state-wide drive to curb illegal liquor syndicates in rural belts.",
+        "Kurukshetra police have stepped up surveillance using integrated emergency networks."
+      ],
+      "additional_facts_hi": [
+        "यह कार्रवाई ग्रामीण क्षेत्रों में अवैध शराब सिंडिकेट पर अंकुश लगाने के लिए एक तेज राज्यव्यापी अभियान का हिस्सा थी।",
+        "कुरुक्षेत्र पुलिस ने एकीकृत आपातकालीन नेटवर्क का उपयोग करके निगरानी बढ़ा दी है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Emergency & Health Services",
+      "question": "Which district administration in Haryana recently rolled out a dedicated free ambulance service integrated directly with the state-wide 112 emergency response helpline?",
+      "question_hi": "हरियाणा में किस जिला प्रशासन ने हाल ही में राज्यव्यापी 112 आपातकालीन प्रतिक्रिया हेल्पलाइन के साथ सीधे एकीकृत एक समर्पित मुफ्त एम्बुलेंस सेवा शुरू की है?",
+      "answer": "Kurukshetra district administration",
+      "answer_hi": "कुरुक्षेत्र जिला प्रशासन",
+      "text": "Which district administration in Haryana recently rolled out a dedicated free ambulance service integrated directly with the state-wide 112 emergency response helpline?",
+      "text_hi": "हरियाणा में किस जिला प्रशासन ने हाल ही में राज्यव्यापी 112 आपातकालीन प्रतिक्रिया हेल्पलाइन के साथ सीधे एकीकृत एक समर्पित मुफ्त एम्बुलेंस सेवा शुरू की है?",
+      "additional_facts": [
+        "The integrated service ensures rapid dispatch of medical help via the centralized emergency control room.",
+        "The 112 helpline consolidates police, fire, and health emergencies under a single umbrella in Haryana."
+      ],
+      "additional_facts_hi": [
+        "एकीकृत सेवा केंद्रीकृत आपातकालीन नियंत्रण कक्ष के माध्यम से चिकित्सा सहायता के त्वरित प्रेषण को सुनिश्चित करती है।",
+        "112 हेल्पलाइन हरियाणा में पुलिस, अग्नि और स्वास्थ्य आपात स्थितियों को एक ही छत्र के तहत एकीकृत करती है।"
+      ],
+      "verified_sources": [],
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Governance & Legislation",
+      "question": "Which state legislative assembly formally rejected the Constitution (132nd Amendment) Bill during its legislative session?",
+      "question_hi": "किस राज्य की विधानसभा ने अपने विधायी सत्र के दौरान संविधान (132वां संशोधन) विधेयक को औपचारिक रूप से खारिज कर दिया?",
+      "answer": "Jharkhand State Legislative Assembly",
+      "answer_hi": "झारखंड विधानसभा",
+      "text": "Which state legislative assembly formally rejected the Constitution (132nd Amendment) Bill during its legislative session?",
+      "text_hi": "किस राज्य की विधानसभा ने अपने विधायी सत्र के दौरान संविधान (132वां संशोधन) विधेयक को औपचारिक रूप से खारिज कर दिया?",
+      "additional_facts": [
+        "Chief Minister Hemant Soren led the opposition against the proposed constitutional amendments in the House.",
+        "Discussions centered around potential changes to legislative seat shares for tribal and dalit communities."
+      ],
+      "additional_facts_hi": [
+        "मुख्यमंत्री हेमंत सोरेन ने सदन में प्रस्तावित संवैधानिक संशोधनों के खिलाफ विरोध का नेतृत्व किया।",
+        "चर्चाएं आदिवासी और दलित समुदायों के लिए विधायी सीटों के शेयरों में संभावित परिवर्तनों के इर्द-गिर्द केंद्रित थीं।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Governance & Legislation",
+      "question": "Which state legislature passed a formal resolution welcoming 33% reservation for women while categorically rejecting the 132nd Constitution Amendment Bill linked to delimitation?",
+      "question_hi": "किस राज्य के विधानमंडल ने परिसीमन से जुड़े 132वें संविधान संशोधन विधेयक को स्पष्ट रूप से खारिज करते हुए महिलाओं के लिए 33% आरक्षण का स्वागत करने वाला औपचारिक प्रस्ताव पारित किया?",
+      "answer": "Karnataka legislature",
+      "answer_hi": "कर्नाटक विधानमंडल",
+      "text": "Which state legislature passed a formal resolution welcoming 33% reservation for women while categorically rejecting the 132nd Constitution Amendment Bill linked to delimitation?",
+      "text_hi": "किस राज्य के विधानमंडल ने परिसीमन से जुड़े 132वें संविधान संशोधन विधेयक को स्पष्ट रूप से खारिज करते हुए महिलाओं के लिए 33% आरक्षण का स्वागत करने वाला औपचारिक प्रस्ताव पारित किया?",
+      "additional_facts": [
+        "The resolution opposed the delimitation-linked framework over fears of representation reduction for southern states.",
+        "It welcomed the women's reservation policy in Lok Sabha and State Assemblies."
+      ],
+      "additional_facts_hi": [
+        "इस प्रस्ताव में दक्षिणी राज्यों के लिए प्रतिनिधित्व में कमी की आशंकाओं को लेकर परिसीमन-जुड़े ढांचे का विरोध किया गया।",
+        "इसने लोकसभा और राज्य विधानसभाओं में महिला आरक्षण नीति का स्वागत किया।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Health & Medical Education",
+      "question": "How many additional postgraduate (PG) medical seats were approved by the Union Government across seven states and UTs?",
+      "question_hi": "केंद्र सरकार द्वारा सात राज्यों और केंद्र शासित प्रदेशों में कितनी अतिरिक्त स्नातकोत्तर (PG) चिकित्सा सीटें स्वीकृत की गईं?",
+      "answer": "2,498 additional postgraduate medical seats",
+      "answer_hi": "2,498 अतिरिक्त स्नातकोत्तर चिकित्सा सीटें",
+      "text": "How many additional postgraduate (PG) medical seats were approved by the Union Government across seven states and UTs?",
+      "text_hi": "केंद्र सरकार द्वारा सात राज्यों और केंद्र शासित प्रदेशों में कितनी अतिरिक्त स्नातकोत्तर (PG) चिकित्सा सीटें स्वीकृत की गईं?",
+      "additional_facts": [
+        "The expansion aims to augment specialist doctors across government medical colleges and tertiary teaching hospitals.",
+        "This initiative supports the national objective of strengthening public health infrastructure."
+      ],
+      "additional_facts_hi": [
+        "इस विस्तार का उद्देश्य सरकारी मेडिकल कॉलेजों और तृतीयक शिक्षण अस्पतालों में विशेषज्ञ डॉक्टरों की संख्या बढ़ाना है।",
+        "यह पहल सार्वजनिक स्वास्थ्य बुनियादी ढांचे को मजबूत करने के राष्ट्रीय उद्देश्य का समर्थन करती है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Infrastructure & Environment",
+      "question": "What is the power generation capacity of the Sharavathi Pumped Storage Project which received statutory environmental and wildlife clearances from the Centre and National Wildlife Board?",
+      "question_hi": "शरावती पंपड स्टोरेज प्रोजेक्ट की बिजली उत्पादन क्षमता क्या है जिसे केंद्र और राष्ट्रीय वन्यजीव बोर्ड से वैधानिक पर्यावरण और वन्यजीव स्वीकृतियां प्राप्त हुई हैं?",
+      "answer": "2,000 MW",
+      "answer_hi": "2,000 मेगावाट",
+      "text": "What is the power generation capacity of the Sharavathi Pumped Storage Project which received statutory environmental and wildlife clearances from the Centre and National Wildlife Board?",
+      "text_hi": "शरावती पंपड स्टोरेज प्रोजेक्ट की बिजली उत्पादन क्षमता क्या है जिसे केंद्र और राष्ट्रीय वन्यजीव बोर्ड से वैधानिक पर्यावरण और वन्यजीव स्वीकृतियां प्राप्त हुई हैं?",
+      "additional_facts": [
+        "The hydroelectric pumped storage project is designed to meet peak power demands and boost renewable energy integration.",
+        "Pumped storage plants act as giant water batteries to stabilize grid fluctuations."
+      ],
+      "additional_facts_hi": [
+        "जलविद्युत पंपड स्टोरेज परियोजना को पीक पावर की मांग को पूरा करने और नवीकरणीय ऊर्जा एकीकरण को बढ़ावा देने के लिए डिज़ाइन किया गया है।",
+        "पंपड स्टोरेज प्लांट ग्रिड के उतार-चढ़ाव को स्थिर करने के लिए विशाल पानी की बैटरी के रूप में कार्य करते हैं।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Science & Technology",
+      "question": "Which official meteorological portal experienced a prolonged disruption lasting nearly a week due to a sophisticated cyberattack before being restored?",
+      "question_hi": "एक परिष्कृत साइबर हमले के कारण लगभग एक सप्ताह तक लंबे समय तक बाधित रहने के बाद किस आधिकारिक मौसम विज्ञान पोर्टल को बहाल किया गया?",
+      "answer": "India Meteorological Department (IMD) website (mausam.gov.in)",
+      "answer_hi": "भारत मौसम विज्ञान विभाग (IMD) की वेबसाइट (mausam.gov.in)",
+      "text": "Which official meteorological portal experienced a prolonged disruption lasting nearly a week due to a sophisticated cyberattack before being restored?",
+      "text_hi": "एक परिष्कृत साइबर हमले के कारण लगभग एक सप्ताह तक लंबे समय तक बाधित रहने के बाद किस आधिकारिक मौसम विज्ञान पोर्टल को बहाल किया गया?",
+      "additional_facts": [
+        "The landing page was restored after security teams deployed alternate hosting and mitigation protocols.",
+        "Public utility websites have faced a series of cyberattacks throughout the year."
+      ],
+      "additional_facts_hi": [
+        "सुरक्षा टीमों द्वारा वैकल्पिक होस्टिंग और शमन प्रोटोकॉल तैनात करने के बाद लैंडिंग पृष्ठ को बहाल किया गया।",
+        "सार्वजनिक उपयोगिता वेबसाइटों को पूरे वर्ष कई साइबर हमलों का सामना करना पड़ा है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "question": "Which state hosted the first edition of the Khelo India Youth Games, whose closing ceremony was addressed by President Droupadi Murmu and Chief Minister Revanth Reddy?",
+      "question_hi": "किस राज्य ने खेलो इंडिया यूथ गेम्स के पहले संस्करण की मेजबानी की, जिसके समापन समारोह को राष्ट्रपति द्रौपदी मुर्मू और मुख्यमंत्री रेवंत रेड्डी ने संबोधित किया?",
+      "answer": "Telangana",
+      "answer_hi": "तेलंगाना",
+      "text": "Which state hosted the first edition of the Khelo India Youth Games, whose closing ceremony was addressed by President Droupadi Murmu and Chief Minister Revanth Reddy?",
+      "text_hi": "किस राज्य ने खेलो इंडिया यूथ गेम्स के पहले संस्करण की मेजबानी की, जिसके समापन समारोह को राष्ट्रपति द्रौपदी मुर्मू और मुख्यमंत्री रेवंत रेड्डी ने संबोधित किया?",
+      "additional_facts": [
+        "Telangana's medal tally crossed 40 during the tournament.",
+        "Chief Minister Revanth Reddy highlighted plans for the Young India Sports University to groom future Olympic medallists."
+      ],
+      "additional_facts_hi": [
+        "टूर्नामेंट के दौरान तेलंगाना की पदक तालिका 40 से अधिक हो गई।",
+        "मुख्यमंत्री रेवंत रेड्डी ने भविष्य के ओलंपिक पदक विजेताओं को तैयार करने के लिए यंग इंडिया स्पोर्ट्स यूनिवर्सिटी की योजनाओं पर प्रकाश डाला।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "question": "How many matches did the Indian women's cricket team win against South Africa to complete a 3-0 clean sweep in the ODI series, powered by centuries from Smriti Mandhana and Shafali Verma?",
+      "question_hi": "स्मृति मंधाना और शेफाली वर्मा के शतकों की बदौलत भारतीय महिला क्रिकेट टीम ने दक्षिण अफ्रीका के खिलाफ वनडे सीरीज में 3-0 से क्लीन स्वीप करते हुए कितने मैच जीते?",
+      "answer": "3 matches (3-0 clean sweep)",
+      "answer_hi": "3 मैच (3-0 से क्लीन स्वीप)",
+      "text": "How many matches did the Indian women's cricket team win against South Africa to complete a 3-0 clean sweep in the ODI series, powered by centuries from Smriti Mandhana and Shafali Verma?",
+      "text_hi": "स्मृति मंधाना और शेफाली वर्मा के शतकों की बदौलत भारतीय महिला क्रिकेट टीम ने दक्षिण अफ्रीका के खिलाफ वनडे सीरीज में 3-0 से क्लीन स्वीप करते हुए कितने मैच जीते?",
+      "additional_facts": [
+        "Smriti Mandhana scored 137 off 117 balls and Shafali Verma scored 131 off 119 balls in the final match.",
+        "India piled up a massive total of 378 for 5 in 50 overs in the final encounter."
+      ],
+      "additional_facts_hi": [
+        "स्मृति मंधाना ने 117 गेंदों में 137 रन बनाए और शेफाली वर्मा ने अंतिम मैच में 119 गेंदों में 131 रन बनाए।",
+        "अंतिम मुकाबले में भारत ने 50 ओवर में 5 विकेट पर 378 रन का विशाल स्कोर बनाया।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
     {
       "date": "23 Dec 2026",
       "region": "India",
@@ -2720,30 +2995,6 @@
     },
     {
       "date": "19 Dec 2026",
-      "region": "India",
-      "category": "Economy",
-      "question": "What is the revised benchmark repo rate announced by the Reserve Bank of India (RBI) Monetary Policy Committee (MPC) in its December 2026 review meeting?",
-      "question_hi": "भारतीय रिजर्व बैंक (RBI) की मौद्रिक नीति समिति (MPC) द्वारा दिसंबर 2026 की समीक्षा बैठक में घोषित संशोधित बेंचमार्क रेपो रेट क्या है?",
-      "answer": "6.0 percent",
-      "answer_hi": "6.0 प्रतिशत",
-      "text": "What is the revised benchmark repo rate announced by the Reserve Bank of India (RBI) Monetary Policy Committee (MPC) in its December 2026 review meeting?",
-      "text_hi": "भारतीय रिजर्व बैंक (RBI) की मौद्रिक नीति समिति (MPC) द्वारा दिसंबर 2026 की समीक्षा बैठक में घोषित संशोधित बेंचमार्क रेपो रेट क्या है?",
-      "additional_facts": [
-        "The MPC voted with a 5-1 majority in favor of a calibrated tightening stance to address persistent inflationary pressures.",
-        "This policy rate hike marks a proactive central bank response to anchor inflation expectations amidst global economic cues."
-      ],
-      "additional_facts_hi": [
-        "एमपीसी ने लगातार बने हुए महंगाई के दबाव से निपटने के लिए कैलिब्रेटेड सख्ती के रुख के पक्ष में 5-1 के बहुमत से मतदान किया।",
-        "यह नीतिगत दर वृद्धि वैश्विक आर्थिक संकेतों के बीच मुद्रास्फीति की उम्मीदों को नियंत्रित करने के लिए केंद्रीय बैंक की एक सक्रिय प्रतिक्रिया को दर्शाती है।"
-      ],
-      "verified_sources": [
-        "LiveMint",
-        "The Hindu"
-      ],
-      "cross_verified": true
-    },
-    {
-      "date": "19 Dec 2026",
       "region": "Haryana",
       "category": "Sports",
       "question": "Who has been named as the marquee icon player originating from Jind district, Haryana for the Kurukshetra Knights squad for the Kabaddi Champions League?",
@@ -3934,6 +4185,830 @@
   ],
   "items": [
     {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Sports",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": true,
+      "title": "Haryana Medallists Roster: National Championships & Khelo India Youth Games",
+      "title_hi": "हरियाणा पदक विजेता सूची: राष्ट्रीय चैंपियनशिप और खेलो इंडिया यूथ गेम्स",
+      "details": "• Event Date & Context: Dec 2026 — Comprehensive compilation of Haryana athletes dominating premier national tournaments including the 19th NSCC, Senior National Wrestling Championships in Varanasi, National Boxing Championships, and Khelo India Youth Games in Telangana.\n• Major Highlights & Figures: Sarabjot Singh, Shiva Narwal & Vansh Mann won men's 10m Air Pistol gold (19th NSCC). Antim Panghal, Aman Sehrawat, and Manisha Bhanwala (57kg) secured wrestling gold, alongside boxers Jaismine Lamboria and Pooja Rani (Bhiwani).\n• Significance / Impact: This stellar performance reinforces Haryana's unyielding dominance across Olympic shooting, wrestling, boxing, and grassroots combat sports, validating state training efficacy.\n• Exam Point: Haryana’s Sports Department oversees the 'Padak Lao, Padak Pao' policy, providing lucrative cash awards, government jobs, and infrastructure for the LA28 Olympic cycle.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: दिसंबर 2026 — 19वीं NSCC, वाराणसी सीनियर नेशनल कुश्ती, राष्ट्रीय मुक्केबाजी और तेलंगाना में खेलो इंडिया यूथ गेम्स में दबदबा बनाने वाले हरियाणा के एथलीटों की सूची।\n• प्रमुख तथ्य व आँकड़े: सरबजोत सिंह, शिवा नरवाल व वंश मान ने 19वीं NSCC में 10 मीटर एयर पिस्टल स्वर्ण जीते। अंतिम पंघाल, अमन सहरावत और मनीषा भानवाला (57 किग्रा) ने कुश्ती स्वर्ण जीते, साथ ही मुक्केबाज जैस्मीन व पूजा (भिवानी) विजेता रहीं।\n• महत्व व प्रभाव: यह शानदार प्रदर्शन शूटिंग, कुश्ती, मुक्केबाजी और जमीनी स्तर के खेलों में हरियाणा के प्रभुत्व को मजबूत करता है, जो राज्य के प्रशिक्षण को दर्शाता है।\n• परीक्षा बिंदु: हरियाणा खेल विभाग 'पदक लाओ, पदक पाओ' नीति की देखरेख करता है, जो LA28 ओलंपिक चक्र के लिए नकद पुरस्कार, सरकारी नौकरियां और बुनियादी ढांचा प्रदान करती है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
+      "lang_hi": "हरियाणा पदक विजेता सूची: राष्ट्रीय चैंपियनशिप और खेलो इंडिया यूथ गेम्स",
+      "additional_facts": [
+        "Sarabjot Singh, Shiva Narwal, and Vansh Mann secured gold medals in the men's 10m Air Pistol event at the 19th NSCC.",
+        "Antim Panghal, Aman Sehrawat, and Manisha Bhanwala won gold at the Senior National Wrestling Championships in Varanasi.",
+        "Haryana contingent excelled across combat sports, athletics, and team disciplines at the Khelo India Youth Games in Telangana."
+      ],
+      "additional_facts_hi": [
+        "सरबजोत सिंह, शिवा नरवाल और वंश मान ने 19वीं NSCC में पुरुषों की 10 मीटर एयर पिस्टल स्पर्धा में स्वर्ण पदक जीते।",
+        "अंतिम पंघाल, अमन सहरावत और मनीषा भानवाला ने वाराणसी में सीनियर नेशनल कुश्ती चैंपियनशिप में स्वर्ण जीते।",
+        "हरियाणा दल ने तेलंगाना में आयोजित खेलो इंडिया यूथ गेम्स में कॉम्बैट स्पोर्ट्स और एथलेटिक्स में उत्कृष्ट प्रदर्शन किया।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.haryana.gov.in/"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Appointments & Reshuffles",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Justice Deepak Sibal Appointed Acting CJ of Punjab and Haryana HC and Landmark Adult Autonomy Ruling",
+      "title_hi": "न्यायमूर्ति दीपक सिबल पंजाब और हरियाणा उच्च न्यायालय के कार्यवाहक मुख्य न्यायाधीश नियुक्त और वयस्क स्वायत्तता पर महत्वपूर्ण फैसला",
+      "details": "• Event Date & Context: 22 Dec 2026 — Justice Deepak Sibal was officially appointed Acting Chief Justice of the Punjab and Haryana High Court, alongside a landmark ruling affirming adult autonomy.\n• Major Highlights & Figures: Justice Sibal takes over judicial leadership duties, while the bench ruled that constitutional protections under Article 21 supersede parental objections regarding residence, partner, or gender identity.\n• Significance / Impact: Ensures administrative continuity across Punjab, Haryana, and Chandigarh while reinforcing fundamental rights against familial harassment and honor-based vigilantism.\n• Exam Point: Article 223 empowers the President to appoint Acting Chief Justices, and Article 21 guarantees personal liberty and privacy.\n• Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — न्यायमूर्ति दीपक सिबल को पंजाब और हरियाणा उच्च न्यायालय का कार्यवाहक मुख्य न्यायाधीश नियुक्त किया गया, साथ ही वयस्क स्वायत्तता पर एक महत्वपूर्ण फैसला सुनाया गया।\n• प्रमुख तथ्य व आँकड़े: न्यायमूर्ति सिबल ने न्यायिक नेतृत्व संभाला, जबकि पीठ ने फैसला दिया कि निवास, साथी या लिंग पहचान पर अनुच्छेद 21 के तहत संवैधानिक सुरक्षा माता-पिता की आपत्तियों से ऊपर है।\n• महत्व व प्रभाव: पंजाब, हरियाणा और चंडीगढ़ में प्रशासनिक निरंतरता सुनिश्चित करता है और पारिवारिक उत्पीड़न के खिलाफ मौलिक अधिकारों को मजबूत करता है।\n• परीक्षा बिंदु: अनुच्छेद 223 राष्ट्रपति को कार्यवाहक मुख्य न्यायाधीश नियुक्त करने का अधिकार देता है, और अनुच्छेद 21 व्यक्तिगत स्वतंत्रता व निजता की गारंटी देता है।\n• आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
+      "lang_hi": "न्यायमूर्ति दीपक सिबल पंजाब और हरियाणा उच्च न्यायालय के कार्यवाहक मुख्य न्यायाधीश नियुक्त और वयस्क स्वायत्तता पर महत्वपूर्ण फैसला",
+      "additional_facts": [
+        "Justice Deepak Sibal appointed Acting Chief Justice under Article 223 by the President of India",
+        "Punjab and Haryana High Court rules that adult autonomy in residence and identity is protected under Article 21",
+        "Jurisdiction covers Punjab, Haryana, and the Union Territory of Chandigarh"
+      ],
+      "additional_facts_hi": [
+        "भारत के राष्ट्रपति द्वारा अनुच्छेद 223 के तहत न्यायमूर्ति दीपक सिबल को कार्यवाहक मुख्य न्यायाधीश नियुक्त किया गया",
+        "पंजाब और हरियाणा उच्च न्यायालय ने फैसला सुनाया कि निवास और पहचान में वयस्क स्वायत्तता अनुच्छेद 21 के तहत संरक्षित है",
+        "अधिकार क्षेत्र पंजाब, हरियाणा और केंद्र शासित प्रदेश चंडीगढ़ पर लागू होता है"
+      ],
+      "official_source_url": "https://csharyana.gov.in/",
+      "official_source_domain": "csharyana.gov.in",
+      "official_source_urls": [
+        "https://csharyana.gov.in/",
+        "https://haryanaassembly.gov.in/",
+        "https://www.haryana.gov.in/"
+      ],
+      "official_source_domains": [
+        "csharyana.gov.in",
+        "haryanaassembly.gov.in",
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "csharyana.gov.in",
+          "label": "www.csharyana.gov.in",
+          "url": "https://csharyana.gov.in/"
+        },
+        {
+          "domain": "haryanaassembly.gov.in",
+          "label": "www.haryanaassembly.gov.in",
+          "url": "https://haryanaassembly.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "RBI MPC Minutes and December 2026 Review Reveal 5-1 Majority Vote for 50-Bps Repo Rate Hike to 6 Percent",
+      "title_hi": "आरबीआई एमपीसी मिनट्स और दिसंबर 2026 समीक्षा बैठक में 50 आधार अंकों की वृद्धि के साथ रेपो रेट 6 प्रतिशत करने का खुलासा",
+      "details": "• Event Date & Context: 18-23 Dec 2026 — The Reserve Bank of India released Monetary Policy Committee minutes detailing a 5-1 majority vote for a 50-bps repo rate hike to 6.0%, marking an increase after a three-year hiatus.\n• Major Highlights & Figures: Governor Sanjay Malhotra and panel members cited persistent inflation risks near 6%, driving aggressive calibrated tightening to curb sticky inflationary pressures and align domestic conditions.\n• Significance / Impact: Borrowers face immediate financial adjustments through increased EMIs for retail loans, while SBI Research projects a rate status quo until Union Budget 2027-28.\n• Exam Point: Under Section 45ZB of the RBI Act, 1934, the six-member MPC is statutorily mandated to maintain retail inflation within the 4% (+/- 2%) target band.\n• Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 18-23 Dec 2026 — भारतीय रिजर्व बैंक ने एमपीसी मिनट्स जारी किए जिसमें 5-1 के बहुमत से रेपो रेट 50 आधार अंक बढ़ाकर 6.0% करने का निर्णय लिया गया, जो तीन साल के अंतराल के बाद वृद्धि है।\n• प्रमुख तथ्य व आँकड़े: गवर्नर संजय मल्होत्रा और पैनल सदस्यों ने 6% के करीब मुद्रास्फीति जोखिमों का हवाला दिया, जिसका उद्देश्य लगातार मुद्रास्फीति के दबाव को रोकना है।\n• महत्व व प्रभाव: वाणिज्यिक बैंकों द्वारा दरें बढ़ाने से उधारकर्ताओं को बढ़ी हुई ईएमआई का सामना करना पड़ेगा, जबकि एसबीआई रिसर्च का अनुमान है कि बजट 2027-28 तक यथास्थिति रहेगी।\n• परीक्षा बिंदु: आरबीआई अधिनियम, 1934 की धारा 45ZB के तहत, छह सदस्यीय एमपीसी खुदरा मुद्रास्फीति को 4% (+/- 2%) के दायरे में रखने के लिए वैधानिक रूप से बाध्य है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "lang_hi": "आरबीआई एमपीसी मिनट्स और दिसंबर 2026 समीक्षा बैठक में 50 आधार अंकों की वृद्धि के साथ रेपो रेट 6 प्रतिशत करने का खुलासा",
+      "additional_facts": [
+        "Governor Sanjay Malhotra and panel members cited persistent inflation risks near 6% for a 5-1 majority vote.",
+        "SBI Research projects a rate status quo until the Union Budget 2027-28 following the 50-bps hike.",
+        "Section 45ZB of the RBI Act, 1934 governs the six-member MPC retail inflation mandate."
+      ],
+      "additional_facts_hi": [
+        "गवर्नर संजय मल्होत्रा और पैनल सदस्यों ने 5-1 बहुमत के साथ 6% मुद्रास्फीति जोखिमों का हवाला दिया।",
+        "एसबीआई रिसर्च के अनुसार केंद्रीय बजट 2027-28 तक दरों में यथास्थिति रहने की संभावना है।",
+        "आरबीआई अधिनियम 1934 की धारा 45ZB छह सदस्यीय एमपीसी को 4% (+/- 2%) मुद्रास्फीति लक्ष्य का अधिकार देती है।"
+      ],
+      "official_source_url": "https://www.education.gov.in/",
+      "official_source_domain": "education.gov.in",
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://www.rbi.org.in/",
+        "https://indiacode.gov.in/"
+      ],
+      "official_source_domains": [
+        "education.gov.in",
+        "rbi.org.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false,
+      "merged_updated": true,
+      "no_word_cap": true
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Healthcare & Welfare",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Haryana Metro Corporation Healthcare Outlay",
+      "title_hi": "हरियाणा मेट्रो निगम स्वास्थ्य सेवा आवंटन",
+      "details": "• Event Date & Context: 22-23 Dec 2026 — The Haryana metro corporation has earmarked an outlay of ₹16 Lakh aimed at bolstering healthcare services and medical welfare infrastructure within its operational jurisdiction.\n• Major Highlights & Figures: A total financial allocation of ₹16 Lakh has been sanctioned specifically for enhancing healthcare facilities, addressing emergent medical needs, and upgrading basic health provisions.\n• Significance / Impact: The targeted funding bridges critical gaps in local occupational and community healthcare access, ensuring timely medical support and welfare delivery for workers and urban commuters.\n• Exam Point: State public sector enterprise healthcare outlays and corporate social/welfare commitments under Haryana urban infrastructure frameworks.\n• Additional Facts:\n➤ Financial allocation of 16 Lakh rupees sanctioned by the Haryana metro corporation\n➤ Aimed at bolstering healthcare services and medical welfare infrastructure within its operational jurisdiction\n➤ Targets occupational and community healthcare access for urban commuters and workers\n• Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22-23 Dec 2026 — हरियाणा मेट्रो निगम ने अपने परिचालन क्षेत्र के भीतर स्वास्थ्य सेवाओं और चिकित्सा कल्याण बुनियादी ढांचे को मजबूत करने के उद्देश्य से ₹16 लाख का वित्तीय आवंटन किया है।\n• प्रमुख तथ्य व आँकड़े: स्वास्थ्य सुविधाओं को बेहतर बनाने, तत्काल चिकित्सा आवश्यकताओं को पूरा करने और बुनियादी स्वास्थ्य प्रावधानों को अपग्रेड करने के लिए कुल ₹16 लाख की राशि स्वीकृत की गई है।\n• महत्व व प्रभाव: यह लक्षित वित्तपोषण स्थानीय व्यावसायिक और सामुदायिक स्वास्थ्य तक पहुंच में सुधार करता है, जिससे श्रमिकों और शहरी यात्रियों के लिए समय पर चिकित्सा सहायता सुनिश्चित होती है।\n• परीक्षा बिंदु: हरियाणा शहरी बुनियादी ढांचा ढांचे के तहत राज्य सार्वजनिक क्षेत्र के उपक्रमों के स्वास्थ्य सेवा आवंटन और कल्याणकारी प्रतिबद्धताएँ।\n• अतिरिक्त तथ्य:\n➤ हरियाणा मेट्रो निगम द्वारा 16 लाख रुपये के वित्तीय आवंटन की स्वीकृति दी गई\n➤ इसका उद्देश्य परिचालन क्षेत्र के भीतर स्वास्थ्य सेवाओं और चिकित्सा कल्याण बुनियादी ढांचे को मजबूत करना है\n➤ यह शहरी यात्रियों और श्रमिकों के लिए व्यावसायिक और सामुदायिक स्वास्थ्य पहुंच को लक्षित करता है\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "lang_hi": "हरियाणा मेट्रो निगम स्वास्थ्य सेवा आवंटन",
+      "additional_facts": [
+        "Financial allocation of 16 Lakh rupees sanctioned by the Haryana metro corporation",
+        "Aimed at bolstering healthcare services and medical welfare infrastructure within its operational jurisdiction",
+        "Targets occupational and community healthcare access for urban commuters and workers"
+      ],
+      "additional_facts_hi": [
+        "हरियाणा मेट्रो निगम द्वारा 16 लाख रुपये के वित्तीय आवंटन की स्वीकृति दी गई",
+        "इसका उद्देश्य परिचालन क्षेत्र के भीतर स्वास्थ्य सेवाओं और चिकित्सा कल्याण बुनियादी ढांचे को मजबूत करना है",
+        "यह शहरी यात्रियों और श्रमिकों के लिए व्यावसायिक और सामुदायिक स्वास्थ्य पहुंच को लक्षित करता है"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://www.mohfw.gov.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "mohfw.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Agriculture & Procurement",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Karnal CMR Deadline Concerns for Rice Millers",
+      "title_hi": "करनाल सीएमआर समय सीमा और चावल मिल मालिकों की चिंताएं",
+      "details": "• Event Date & Context: 22-23 Dec 2026 — Amidst the fast-approaching Custom Milled Rice (CMR) delivery deadline in Karnal, local rice millers have expressed deep apprehensions regarding potential target shortfalls.\n• Major Highlights & Figures: Millers highlighted logistical bottlenecks, storage constraints, and processing delays as primary deterrents in meeting the mandated state procurement and delivery quotas.\n• Significance / Impact: Failure to meet the CMR deadline risks penal actions and financial repercussions for millers, while simultaneously stalling official grain inventory management for the state food supplies department.\n• Exam Point: Food Corporation of India (FCI) and state food grain procurement policies, Custom Milled Rice (CMR) guidelines, and district-level agricultural supply chain bottlenecks.\n• Additional Facts:\n➤ Custom Milled Rice (CMR) delivery deadline concerns raised by local rice millers in Karnal\n➤ Primary deterrents include logistical bottlenecks, storage constraints, and processing delays\n➤ Involves Food Corporation of India (FCI) and state food grain procurement policies\n• Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22-23 Dec 2026 — करनाल में कस्टम मिल्ड चावल (CMR) की डिलीवरी की समय सीमा नजदीक आने के बीच, स्थानीय चावल मिल मालिकों ने निर्धारित लक्ष्य से चूकने की अपनी आशंकाओं को व्यक्त किया है।\n• प्रमुख तथ्य व आँकड़े: मिल मालिकों ने अनिवार्य राज्य खरीद और डिलीवरी कोटा को पूरा करने में रसद संबंधी बाधाओं, भंडारण की कमी और प्रसंस्करण में देरी को मुख्य बाधाओं के रूप में रेखांकित किया है।\n• महत्व व प्रभाव: सीएमआर समय सीमा को पूरा करने में विफलता से मिल मालिकों को दंडात्मक कार्रवाई और वित्तीय परिणामों का सामना करना पड़ सकता है, साथ ही राज्य खाद्य आपूर्ति विभाग के लिए आधिकारिक खाद्यान्न इन्वेंट्री प्रबंधन भी बाधित हो सकता है।\n• परीक्षा बिंदु: भारतीय खाद्य निगम (FCI) और राज्य खाद्यान्न खरीद नीतियां, कस्टम मिल्ड चावल (CMR) दिशा-निर्देश, और जिला-स्तरीय कृषि आपूर्ति श्रृंखला की बाधाएं।\n• अतिरिक्त तथ्य:\n➤ करनाल में स्थानीय चावल मिल मालिकों द्वारा कस्टम मिल्ड चावल (CMR) डिलीवरी की समय सीमा को लेकर चिंता जताई गई\n➤ प्राथमिक बाधाओं में रसद संबंधी अड़चनें, भंडारण की कमी और प्रसंस्करण में देरी शामिल हैं\n➤ इसमें भारतीय खाद्य निगम (FCI) और राज्य खाद्यान्न खरीद नीतियां शामिल हैं\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
+      "lang_hi": "करनाल सीएमआर समय सीमा और चावल मिल मालिकों की चिंताएं",
+      "additional_facts": [
+        "Custom Milled Rice (CMR) delivery deadline concerns raised by local rice millers in Karnal",
+        "Primary deterrents include logistical bottlenecks, storage constraints, and processing delays",
+        "Involves Food Corporation of India (FCI) and state food grain procurement policies"
+      ],
+      "additional_facts_hi": [
+        "करनाल में स्थानीय चावल मिल मालिकों द्वारा कस्टम मिल्ड चावल (CMR) डिलीवरी की समय सीमा को लेकर चिंता जताई गई",
+        "प्राथमिक बाधाओं में रसद संबंधी अड़चनें, भंडारण की कमी और प्रसंस्करण में देरी शामिल हैं",
+        "इसमें भारतीय खाद्य निगम (FCI) और राज्य खाद्यान्न खरीद नीतियां शामिल हैं"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://agriwelfare.gov.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "agriwelfare.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Civic Amenities & Infrastructure",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Fatehabad Traders Demand Enhanced Commission and Drainage",
+      "title_hi": "फतेहाबाद के व्यापारियों की बढ़ी हुई कमीशन और जल निकासी की मांग",
+      "details": "• Event Date & Context: 22-23 Dec 2026 — Trading associations in Fatehabad staged demonstrations pressing for an upward revision in their commission structures alongside urgent infrastructure fixes for chronic waterlogging.\n• Major Highlights & Figures: The traders pointed out that existing drainage systems collapse during monsoons and high-load periods, severely disrupting commercial establishments and local market access.\n• Significance / Impact: Addressing these twin demands is critical for sustaining commercial viability in district grain and commodity markets while mitigating civic health hazards caused by stagnant wastewater.\n• Exam Point: Mandi board commission structures, urban drainage management, and trader welfare issues in Haryana grain markets.\n• Additional Facts:\n➤ Trading associations in Fatehabad staged demonstrations demanding upward revision in commission structures\n➤ Addressed chronic waterlogging and collapsing drainage systems during monsoons\n➤ Focuses on Mandi board commission structures and trader welfare in Haryana grain markets\n• Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22-23 Dec 2026 — फतेहाबाद में व्यापारिक संघों ने अपनी कमीशन संरचना में संशोधन और लगातार जलभराव के लिए तत्काल बुनियादी ढांचा सुधार की मांग को लेकर प्रदर्शन किया।\n• प्रमुख तथ्य व आँकड़े: व्यापारियों ने बताया कि मानसून और उच्च भार अवधि के दौरान मौजूदा जल निकासी प्रणालियाँ विफल हो जाती हैं, जिससे व्यावसायिक प्रतिष्ठानों और स्थानीय बाजार की पहुंच गंभीर रूप से बाधित होती है।\n• महत्व व प्रभाव: जिला अनाज और कमोडिटी बाजारों में व्यावसायिक व्यवहार्यता को बनाए रखने के साथ-साथ रुके हुए गंदे पानी से होने वाले नागरिक स्वास्थ्य खतरों को कम करने के लिए इन दोनों मांगों का समाधान करना महत्वपूर्ण है।\n• परीक्षा बिंदु: मंडी बोर्ड कमीशन संरचनाएं, शहरी जल निकासी प्रबंधन, और हरियाणा अनाज बाजारों में व्यापारी कल्याण के मुद्दे।\n• अतिरिक्त तथ्य:\n➤ फतेहाबाद में व्यापारिक संघों ने कमीशन संरचना में संशोधन की मांग को लेकर प्रदर्शन किया\n➤ मानसून के दौरान लगातार जलभराव और ढहती जल निकासी प्रणालियों का मुद्दा उठाया गया\n➤ हरियाणा अनाज बाजारों में मंडी बोर्ड कमीशन संरचनाओं और व्यापारी कल्याण पर ध्यान केंद्रित करता है\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "lang_hi": "फतेहाबाद के व्यापारियों की बढ़ी हुई कमीशन और जल निकासी की मांग",
+      "additional_facts": [
+        "Trading associations in Fatehabad staged demonstrations demanding upward revision in commission structures",
+        "Addressed chronic waterlogging and collapsing drainage systems during monsoons",
+        "Focuses on Mandi board commission structures and trader welfare in Haryana grain markets"
+      ],
+      "additional_facts_hi": [
+        "फतेहाबाद में व्यापारिक संघों ने कमीशन संरचना में संशोधन की मांग को लेकर प्रदर्शन किया",
+        "मानसून के दौरान लगातार जलभराव और ढहती जल निकासी प्रणालियों का मुद्दा उठाया गया",
+        "हरियाणा अनाज बाजारों में मंडी बोर्ड कमीशन संरचनाओं और व्यापारी कल्याण पर ध्यान केंद्रित करता है"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://www.mohfw.gov.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "mohfw.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Law & Order",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Kurukshetra Anti-Narcotics Crackdown and Lahan Destruction",
+      "title_hi": "कुरुक्षेत्र में नार्कोटिक्स विरोधी कार्रवाई और लाहन का विष्टीकरण",
+      "details": "• Event Date & Context: 22-23 Dec 2026 — Intensifying the anti-drug campaign across rural belts, law enforcement agencies in Kurukshetra district destroyed 14,450 illicit liquor bottles and 400 litres of raw 'lahan'.\n• Major Highlights & Figures: The massive seizure and public disposal operation was conducted under special district-wide excise raids aimed at dismantling illicit distillation units operating in vulnerable pockets.\n• Significance / Impact: With mounting concerns over rural substance abuse in Haryana, such coordinated excise and police crackdowns act as a vital deterrent against illegal liquor syndicates.\n• Exam Point: Haryana Excise Act provisions, district-level anti-drug enforcement drives, and rural substance abuse mitigation strategies.\n• Additional Facts:\n➤ Law enforcement agencies in Kurukshetra destroyed 14,450 illicit liquor bottles and 400 litres of raw 'lahan'\n➤ Conducted under special district-wide excise raids targeting illegal distillation units\n➤ Governed by Haryana Excise Act provisions and anti-drug enforcement drives\n• Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 22-23 Dec 2026 — ग्रामीण इलाकों में नशीली दवाओं के खिलाफ अभियान को तेज करते हुए, कुरुक्षेत्र जिले में कानून प्रवर्तन एजेंसियों ने 14,450 अवैध शराब की बोतलें और 400 लीटर कच्चा 'लाहन' नष्ट किया।\n• प्रमुख तथ्य व आँकड़े: संवेदनशील जेबों में संचालित अवैध डिस्टिलरी इकाइयों को नष्ट करने के उद्देश्य से विशेष जिला-व्यापी आबकारी छापों के तहत यह भारी जब्ती और सार्वजनिक निपटान अभियान चलाया गया।\n• महत्व व प्रभाव: हरियाणा में ग्रामीण मादक पदार्थों के सेवन को लेकर बढ़ती चिंताओं के बीच, इस तरह के समन्वित आबकारी और पुलिस छापे अवैध शराब सिंडिकेट के खिलाफ एक महत्वपूर्ण निवारक के रूप में कार्य करते हैं।\n• परीक्षा बिंदु: हरियाणा आबकारी अधिनियम के प्रावधान, जिला स्तरीय मादक पदार्थ विरोधी प्रवर्तन अभियान, और ग्रामीण मादक पदार्थों के सेवन से निपटने की रणनीतियाँ।\n• अतिरिक्त तथ्य:\n➤ कुरुक्षेत्र में कानून प्रवर्तन एजेंसियों ने 14,450 अवैध शराब की बोतलें और 400 लीटर कच्चा 'लाहन' नष्ट किया\n➤ अवैध डिस्टिलरी इकाइयों को लक्षित करने वाले विशेष जिला-व्यापी आबकारी छापों के तहत संचालित\n➤ हरियाणा आबकारी अधिनियम के प्रावधानों और मादक पदार्थ विरोधी प्रवर्तन अभियानों द्वारा शासित\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "lang_hi": "कुरुक्षेत्र में नार्कोटिक्स विरोधी कार्रवाई और लाहन का विष्टीकरण",
+      "additional_facts": [
+        "Law enforcement agencies in Kurukshetra destroyed 14,450 illicit liquor bottles and 400 litres of raw 'lahan'",
+        "Conducted under special district-wide excise raids targeting illegal distillation units",
+        "Governed by Haryana Excise Act provisions and anti-drug enforcement drives"
+      ],
+      "additional_facts_hi": [
+        "कुरुक्षेत्र में कानून प्रवर्तन एजेंसियों ने 14,450 अवैध शराब की बोतलें और 400 लीटर कच्चा 'लाहन' नष्ट किया",
+        "अवैध डिस्टिलरी इकाइयों को लक्षित करने वाले विशेष जिला-व्यापी आबकारी छापों के तहत संचालित",
+        "हरियाणा आबकारी अधिनियम के प्रावधानों और मादक पदार्थ विरोधी प्रवर्तन अभियानों द्वारा शासित"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Emergency & Health Services",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Kurukshetra Launches Free Ambulance Service Linked to 112 Helpline",
+      "title_hi": "कुरुक्षेत्र में 112 हेल्पलाइन से जुड़ी मुफ्त एम्बुलेंस सेवा शुरू",
+      "details": "• Event Date & Context: 22-23 Dec 2026 — Kurukshetra district administration rolled out a dedicated free ambulance service integrated directly with the state-wide 112 emergency response helpline.\n• Major Highlights & Figures: The service ensures rapid dispatch of medical transport units to accident sites and medical emergencies by routing calls instantaneously through the unified emergency control room.\n• Significance / Impact: Seamless integration cuts down critical pre-hospital delay times, ensuring emergency trauma victims across Kurukshetra receive life-saving transit to tertiary health centres without fiscal barriers.\n• Exam Point: Haryana Emergency Response System (Dial 112), district emergency medical services integration, and golden-hour trauma care initiatives.\n• Additional Facts:\n➤ Kurukshetra district administration rolled out a dedicated free ambulance service\n➤ Integrated directly with the state-wide 112 emergency response helpline\n➤ Aimed at reducing critical pre-hospital delay times and golden-hour trauma care\n• Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22-23 Dec 2026 — कुरुक्षेत्र जिला प्रशासन ने राज्यव्यापी 112 आपातकालीन प्रतिक्रिया हेल्पलाइन के साथ सीधे एकीकृत एक समर्पित मुफ्त एम्बुलेंस सेवा की शुरुआत की।\n• प्रमुख तथ्य व आँकड़े: यह सेवा एकीकृत आपातकालीन नियंत्रण कक्ष के माध्यम से कॉल को तुरंत रूट करके दुर्घटना स्थल और चिकित्सा आपात स्थिति के लिए चिकित्सा परिवहन इकाइयों की त्वरित रवानगी सुनिश्चित करती है।\n• महत्व व प्रभाव: निर्बाध एकीकरण से महत्वपूर्ण पूर्व-अस्पताल देरी का समय कम हो जाता है, जिससे कुरुक्षेत्र में आपातकालीन आघात पीड़ितों को बिना किसी वित्तीय बाधा के तृतीयक स्वास्थ्य केंद्रों तक जीवन रक्षक पारगमन प्राप्त होता है।\n• परीक्षा बिंदु: हरियाणा आपातकालीन प्रतिक्रिया प्रणाली (डायल 112), जिला आपातकालीन चिकित्सा सेवाएं एकीकरण, और गोल्डन-आवर ट्रॉमा केयर पहल।\n• अतिरिक्त तथ्य:\n➤ कुरुक्षेत्र जिला प्रशासन ने एक समर्पित मुफ्त एम्बुलेंस सेवा शुरू की\n➤ राज्यव्यापी 112 आपातकालीन प्रतिक्रिया हेल्पलाइन के साथ सीधे एकीकृत\n➤ महत्वपूर्ण पूर्व-अस्पताल देरी के समय को कम करने और गोल्डन-आवर ट्रॉमा केयर का उद्देश्य\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "lang_hi": "कुरुक्षेत्र में 112 हेल्पलाइन से जुड़ी मुफ्त एम्बुलेंस सेवा शुरू",
+      "additional_facts": [
+        "Kurukshetra district administration rolled out a dedicated free ambulance service",
+        "Integrated directly with the state-wide 112 emergency response helpline",
+        "Aimed at reducing critical pre-hospital delay times and golden-hour trauma care"
+      ],
+      "additional_facts_hi": [
+        "कुरुक्षेत्र जिला प्रशासन ने एक समर्पित मुफ्त एम्बुलेंस सेवा शुरू की",
+        "राज्यव्यापी 112 आपातकालीन प्रतिक्रिया हेल्पलाइन के साथ सीधे एकीकृत",
+        "महत्वपूर्ण पूर्व-अस्पताल देरी के समय को कम करने और गोल्डन-आवर ट्रॉमा केयर का उद्देश्य"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://www.mohfw.gov.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "mohfw.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Governance & Legislation",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Jharkhand Assembly Rejects Constitution 132nd Amendment Bill",
+      "title_hi": "झारखंड विधानसभा ने संविधान 132वां संशोधन विधेयक खारिज किया",
+      "details": "• Event Date & Context: 22-23 Dec 2026 — The Jharkhand State Legislative Assembly formally rejected the Constitution (132nd Amendment) Bill during a heated legislative session.\n• Major Highlights & Figures: Chief Minister Hemant Soren led the opposition against the proposed legislative changes, demanding clear transparency from the opposition regarding precise seat allocations and protections for tribals and Dalits.\n• Significance / Impact: The rejection underscores deep federal and regional friction over proposed delimitation and constitutional structural modifications, highlighting the delicate political consensus required for constitutional amendments.\n• Exam Point: Article 368 of the Constitution, legislative assembly procedures, federal restructuring debates, and scheduled tribe/scheduled caste seat reservation provisions.\n• Additional Facts:\n➤ Jharkhand State Legislative Assembly formally rejected the Constitution (132nd Amendment) Bill\n➤ Led by Chief Minister Hemant Soren during a legislative session\n➤ Involves Article 368 of the Constitution and scheduled tribe/scheduled caste seat reservations\n• Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 22-23 Dec 2026 — झारखंड विधानसभा ने एक गर्मजोशी से भरे विधायी सत्र के दौरान संविधान (132वां संशोधन) विधेयक को औपचारिक रूप से खारिज कर दिया।\n• प्रमुख तथ्य व आँकड़े: मुख्यमंत्री हेमंत सोरेन ने प्रस्तावित विधायी परिवर्तनों के खिलाफ विरोध का नेतृत्व किया, जिसमें आदिम जनजातियों और दलितों के लिए सटीक सीट आवंटन और सुरक्षा के संबंध में विपक्ष से स्पष्ट पारदर्शिता की मांग की गई।\n• महत्व व प्रभाव: यह अस्वीकृति प्रस्तावित परिसीमन और संवैधानिक संरचनात्मक संशोधनों को लेकर गहरे संघीय और क्षेत्रीय तनाव को रेखांकित करती है, जो संवैधानिक संशोधनों के लिए आवश्यक नाजुक राजनीतिक आम सहमति को उजागर करती है।\n• परीक्षा बिंदु: संविधान का अनुच्छेद 368, विधान सभा प्रक्रियाएं, संघीय पुनर्गठन बहस, और अनुसूचित जनजाति/अनुसूचित जाति सीट आरक्षण प्रावधान।\n• अतिरिक्त तथ्य:\n➤ झारखंड विधानसभा ने संविधान (132वां संशोधन) विधेयक को औपचारिक रूप से खारिज किया\n➤ एक विधायी सत्र के दौरान मुख्यमंत्री हेमंत सोरेन द्वारा नेतृत्व किया गया\n➤ संविधान के अनुच्छेद 368 और अनुसूचित जनजाति/अनुसूचित जाति सीट आरक्षण से संबंधित\n• आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "झारखंड विधानसभा ने संविधान 132वां संशोधन विधेयक खारिज किया",
+      "additional_facts": [
+        "Jharkhand State Legislative Assembly formally rejected the Constitution (132nd Amendment) Bill",
+        "Led by Chief Minister Hemant Soren during a legislative session",
+        "Involves Article 368 of the Constitution and scheduled tribe/scheduled caste seat reservations"
+      ],
+      "additional_facts_hi": [
+        "झारखंड विधानसभा ने संविधान (132वां संशोधन) विधेयक को औपचारिक रूप से खारिज किया",
+        "एक विधायी सत्र के दौरान मुख्यमंत्री हेमंत सोरेन द्वारा नेतृत्व किया गया",
+        "संविधान के अनुच्छेद 368 और अनुसूचित जनजाति/अनुसूचित जाति सीट आरक्षण से संबंधित"
+      ],
+      "official_source_url": "https://csharyana.gov.in/",
+      "official_source_domain": "csharyana.gov.in",
+      "official_source_urls": [
+        "https://csharyana.gov.in/",
+        "https://haryanaassembly.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "csharyana.gov.in",
+        "haryanaassembly.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "csharyana.gov.in",
+          "label": "www.csharyana.gov.in",
+          "url": "https://csharyana.gov.in/"
+        },
+        {
+          "domain": "haryanaassembly.gov.in",
+          "label": "www.haryanaassembly.gov.in",
+          "url": "https://haryanaassembly.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Governance & Legislation",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Karnataka Legislature Passes Resolution Rejecting Delimitation-Linked Amendment",
+      "title_hi": "कर्नाटक विधानमंडल ने परिसीमन-जुड़े संशोधन को खारिज करने का प्रस्ताव पारित किया",
+      "details": "• Event Date & Context: 22-23 Dec 2026 — The Karnataka legislature passed a formal resolution welcoming 33% reservation for women in legislative bodies while categorically rejecting the 132nd Constitution Amendment Bill linked to delimitation.\n• Major Highlights & Figures: Lawmakers expressed grave concerns that population-based delimitation metrics would penalize southern states that successfully implemented family planning and population control measures.\n• Significance / Impact: The resolution crystallizes pan-Southern Indian political resistance against administrative centralization and parliamentary seat re-allocation formulas that disadvantage progressive states.\n• Exam Point: Lok Sabha seat delimitation controversies, Article 81, population control incentives, and Centre-State fiscal/political federalism.\n• Additional Facts:\n➤ Karnataka legislature passed a resolution welcoming 33% reservation for women while rejecting the 132nd Amendment Bill\n➤ Raised concerns that population-based delimitation metrics penalize southern states\n➤ Involves Lok Sabha seat delimitation controversies and Article 81\n• Official Website: https://www.education.gov.in/, https://www.indiabudget.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22-23 Dec 2026 — कर्नाटक विधानमंडल ने एक औपचारिक प्रस्ताव पारित किया जिसमें विधायी निकायों में महिलाओं के लिए 33% आरक्षण का स्वागत किया गया, जबकि परिसीमन से जुड़े 132वें संविधान संशोधन विधेयक को स्पष्ट रूप से खारिज कर दिया गया।\n• प्रमुख तथ्य व आँकड़े: कानून निर्माताओं ने गंभीर चिंता व्यक्त की कि जनसंख्या-आधारित परिसीमन मेट्रिक्स उन दक्षिणी राज्यों को दंडित करेंगे जिन्होंने परिवार नियोजन और जनसंख्या नियंत्रण उपायों को सफलतापूर्वक लागू किया है।\n• महत्व व प्रभाव: यह प्रस्ताव प्रशासनिक केंद्रीयकरण और संसदीय सीट पुनर्वितरण सूत्रों के खिलाफ अखिल दक्षिण भारतीय राजनीतिक प्रतिरोध को स्पष्ट करता है जो प्रगतिशील राज्यों को नुकसान पहुंचाते हैं।\n• परीक्षा बिंदु: लोकसभा सीट परिसीमन विवाद, अनुच्छेद 81, जनसंख्या नियंत्रण प्रोत्साहन, और केंद्र-राज्य राजकोषीय/राजनीतिक संघवाद।\n• अतिरिक्त तथ्य:\n➤ कर्नाटक विधानमंडल ने 132वें संशोधन विधेयक को खारिज करते हुए महिलाओं के लिए 33% आरक्षण का स्वागत करने का प्रस्ताव पारित किया\n➤ चिंता व्यक्त की कि जनसंख्या-आधारित परिसीमन मेट्रिक्स दक्षिणी राज्यों को दंडित करते हैं\n➤ लोकसभा सीट परिसीमन विवाद और अनुच्छेद 81 से संबंधित\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.indiabudget.gov.in/",
+      "lang_hi": "कर्नाटक विधानमंडल ने परिसीमन-जुड़े संशोधन को खारिज करने का प्रस्ताव पारित किया",
+      "additional_facts": [
+        "Karnataka legislature passed a resolution welcoming 33% reservation for women while rejecting the 132nd Amendment Bill",
+        "Raised concerns that population-based delimitation metrics penalize southern states",
+        "Involves Lok Sabha seat delimitation controversies and Article 81"
+      ],
+      "additional_facts_hi": [
+        "कर्नाटक विधानमंडल ने 132वें संशोधन विधेयक को खारिज करते हुए महिलाओं के लिए 33% आरक्षण का स्वागत करने का प्रस्ताव पारित किया",
+        "चिंता व्यक्त की कि जनसंख्या-आधारित परिसीमन मेट्रिक्स दक्षिणी राज्यों को दंडित करते हैं",
+        "लोकसभा सीट परिसीमन विवाद और अनुच्छेद 81 से संबंधित"
+      ],
+      "official_source_url": "https://www.education.gov.in/",
+      "official_source_domain": "education.gov.in",
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://www.indiabudget.gov.in/"
+      ],
+      "official_source_domains": [
+        "education.gov.in",
+        "indiabudget.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiabudget.gov.in",
+          "label": "www.indiabudget.gov.in",
+          "url": "https://www.indiabudget.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://www.indiabudget.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.indiabudget.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Health & Medical Education",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Centre Approves 2498 Additional Postgraduate Medical Seats",
+      "title_hi": "केंद्र ने 2,498 अतिरिक्त स्नातकोत्तर चिकित्सा सीटें स्वीकृत कीं",
+      "details": "• Event Date & Context: 22-23 Dec 2026 — The Union Government approved 2,498 additional postgraduate (PG) medical seats distributed across seven states and Union Territories.\n• Major Highlights & Figures: The expansion targets the augmentation of specialist doctor availability across government medical colleges and tertiary teaching hospitals nationwide.\n• Significance / Impact: This policy measure addresses the chronic shortage of medical specialists in public healthcare institutions, thereby expanding specialized healthcare access for underserved populations.\n• Exam Point: National Medical Commission (NMC) guidelines, medical education expansion schemes, and healthcare human resource management in India.\n• Additional Facts:\n➤ Union Government approved 2,498 additional postgraduate (PG) medical seats across seven states and UTs\n➤ Aimed at augmenting specialist doctor availability in government medical colleges\n➤ Governed by National Medical Commission (NMC) guidelines and medical education expansion schemes\n• Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22-23 Dec 2026 — केंद्र सरकार ने सात राज्यों और केंद्र शासित प्रदेशों में वितरित 2,498 अतिरिक्त स्नातकोत्तर (PG) चिकित्सा सीटों को मंजूरी दी।\n• प्रमुख तथ्य व आँकड़े: इस विस्तार का उद्देश्य देश भर के सरकारी मेडिकल कॉलेजों और तृतीयक शिक्षण अस्पतालों में विशेषज्ञ डॉक्टरों की उपलब्धता को बढ़ाना है।\n• महत्व व प्रभाव: यह नीतिगत उपाय सार्वजनिक स्वास्थ्य संस्थानों में चिकित्सा विशेषज्ञों की पुरानी कमी को दूर करता है, जिससे वंचित आबादी के लिए विशेष स्वास्थ्य देखभाल तक पहुंच का विस्तार होता है।\n• परीक्षा बिंदु: राष्ट्रीय आयुर्विज्ञान आयोग (NMC) के दिशानिर्देश, चिकित्सा शिक्षा विस्तार योजनाएं, और भारत में स्वास्थ्य सेवा मानव संसाधन प्रबंधन।\n• अतिरिक्त तथ्य:\n➤ केंद्र सरकार ने सात राज्यों और केंद्र शासित प्रदेशों में 2,498 अतिरिक्त स्नातकोत्तर (PG) चिकित्सा सीटें स्वीकृत कीं\n➤ सरकारी मेडिकल कॉलेजों में विशेषज्ञ डॉक्टरों की उपलब्धता बढ़ाने का उद्देश्य\n➤ राष्ट्रीय आयुर्विज्ञान आयोग (NMC) के दिशा-निर्देशों और चिकित्सा शिक्षा विस्तार योजनाओं द्वारा शासित\n• आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
+      "lang_hi": "केंद्र ने 2,498 अतिरिक्त स्नातकोत्तर चिकित्सा सीटें स्वीकृत कीं",
+      "additional_facts": [
+        "Union Government approved 2,498 additional postgraduate (PG) medical seats across seven states and UTs",
+        "Aimed at augmenting specialist doctor availability in government medical colleges",
+        "Governed by National Medical Commission (NMC) guidelines and medical education expansion schemes"
+      ],
+      "additional_facts_hi": [
+        "केंद्र सरकार ने सात राज्यों और केंद्र शासित प्रदेशों में 2,498 अतिरिक्त स्नातकोत्तर (PG) चिकित्सा सीटें स्वीकृत कीं",
+        "सरकारी मेडिकल कॉलेजों में विशेषज्ञ डॉक्टरों की उपलब्धता बढ़ाने का उद्देश्य",
+        "राष्ट्रीय आयुर्विज्ञान आयोग (NMC) के दिशा-निर्देशों और चिकित्सा शिक्षा विस्तार योजनाओं द्वारा शासित"
+      ],
+      "official_source_url": "https://www.mohfw.gov.in/",
+      "official_source_domain": "mohfw.gov.in",
+      "official_source_urls": [
+        "https://www.mohfw.gov.in/",
+        "https://www.icmr.gov.in/",
+        "https://www.education.gov.in/"
+      ],
+      "official_source_domains": [
+        "mohfw.gov.in",
+        "icmr.gov.in",
+        "education.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        },
+        {
+          "domain": "icmr.gov.in",
+          "label": "www.icmr.gov.in",
+          "url": "https://www.icmr.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Infrastructure & Environment",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Sharavathi Pumped Storage Project Gets Green Signal",
+      "title_hi": "शरावती पंपड स्टोरेज प्रोजेक्ट को हरी झंडी मिली",
+      "details": "• Event Date & Context: 22-23 Dec 2026 — The Central Government and the National Wildlife Board granted statutory environmental and wildlife clearances to the 2,000 MW Sharavathi Pumped Storage Project.\n• Major Highlights & Figures: The 2,000 MW hydroelectric pumped storage initiative is designed to balance peak power grid loads and store intermittent renewable energy generation.\n• Significance / Impact: The project will play a pivotal role in meeting rising electricity demands while advancing India's strategic target of expanding non-fossil fuel renewable energy capacities.\n• Exam Point: Pumped storage hydropower mechanics, National Wildlife Board statutory clearances, and India's renewable energy integration targets.\n• Additional Facts:\n➤ Central Government and National Wildlife Board cleared the 2,000 MW Sharavathi Pumped Storage Project\n➤ Designed to balance peak power grid loads and store intermittent renewable energy\n➤ Advances India's strategic target of expanding non-fossil fuel renewable energy capacities\n• Official Website: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 22-23 Dec 2026 — केंद्र सरकार और राष्ट्रीय वन्यजीव बोर्ड ने 2,000 मेगावाट की शरावती पंपड स्टोरेज परियोजना को वैधानिक पर्यावरण और वन्यजीव स्वीकृतियां प्रदान कीं।\n• प्रमुख तथ्य व आँकड़े: 2,000 मेगावाट की जलविद्युत पंपड स्टोरेज पहल को पीक पावर ग्रिड लोड को संतुलित करने और आंतरायिक नवीकरणीय ऊर्जा उत्पादन को संग्रहीत करने के लिए डिज़ाइन किया गया है।\n• महत्व व प्रभाव: यह परियोजना बढ़ती बिजली की मांग को पूरा करने में महत्वपूर्ण भूमिका निभाएगी और गैर-जीवाश्म ईंधन नवीकरणीय ऊर्जा क्षमताओं के विस्तार के भारत के रणनीतिक लक्ष्य को आगे बढ़ाएगी।\n• परीक्षा बिंदु: पंपड स्टोरेज जलविद्युत तंत्र, राष्ट्रीय वन्यजीव बोर्ड वैधानिक मंजूरी, और भारत के नवीकरणीय ऊर्जा एकीकरण लक्ष्य।\n• अतिरिक्त तथ्य:\n➤ केंद्र सरकार और राष्ट्रीय वन्यजीव बोर्ड ने 2,000 मेगावाट की शरावती पंपड स्टोरेज परियोजना को मंजूरी दी\n➤ पीक पावर ग्रिड लोड को संतुलित करने और आंतरायिक नवीकरणीय ऊर्जा को संग्रहीत करने के लिए डिज़ाइन किया गया\n➤ गैर-जीवाश्म ईंधन नवीकरणीय ऊर्जा क्षमताओं के विस्तार के भारत के रणनीतिक लक्ष्य को आगे बढ़ाता है\n• आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "शरावती पंपड स्टोरेज प्रोजेक्ट को हरी झंडी मिली",
+      "additional_facts": [
+        "Central Government and National Wildlife Board cleared the 2,000 MW Sharavathi Pumped Storage Project",
+        "Designed to balance peak power grid loads and store intermittent renewable energy",
+        "Advances India's strategic target of expanding non-fossil fuel renewable energy capacities"
+      ],
+      "additional_facts_hi": [
+        "केंद्र सरकार और राष्ट्रीय वन्यजीव बोर्ड ने 2,000 मेगावाट की शरावती पंपड स्टोरेज परियोजना को मंजूरी दी",
+        "पीक पावर ग्रिड लोड को संतुलित करने और आंतरायिक नवीकरणीय ऊर्जा को संग्रहीत करने के लिए डिज़ाइन किया गया",
+        "गैर-जीवाश्म ईंधन नवीकरणीय ऊर्जा क्षमताओं के विस्तार के भारत के रणनीतिक लक्ष्य को आगे बढ़ाता है"
+      ],
+      "official_source_url": "https://moef.gov.in/",
+      "official_source_domain": "moef.gov.in",
+      "official_source_urls": [
+        "https://moef.gov.in/",
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "moef.gov.in",
+        "education.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Science & Technology",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "IMD Websites Restored Following Severe Cyberattack",
+      "title_hi": "गंभीर साइबर हमले के बाद आईएमडी की वेबसाइटें बहाल",
+      "details": "• Event Date & Context: 22-23 Dec 2026 — The India Meteorological Department (IMD) official websites, including mausam.gov.in, experienced a prolonged disruption lasting nearly a week due to a sophisticated cyberattack.\n• Major Highlights & Figures: Primary portals were inaccessible for multiple days, prompting authorities to deploy alternate links before successfully restoring the main landing page.\n• Significance / Impact: The incident highlights vulnerabilities in critical public utility digital infrastructure, raising urgent concerns over cyber security preparedness for essential meteorological services.\n• Exam Point: National Critical Information Infrastructure Protection Centre (NCIIPC), cybersecurity resilience in public utilities, and IMD institutional framework.\n• Additional Facts:\n➤ India Meteorological Department (IMD) official websites experienced a week-long disruption due to a cyberattack\n➤ Prompted deployment of alternate links before restoring portals like mausam.gov.in\n➤ Highlighted vulnerabilities regulated by the National Critical Information Infrastructure Protection Centre (NCIIPC)\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mospi.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22-23 Dec 2026 — भारत मौसम विज्ञान विभाग (IMD) की आधिकारिक वेबसाइटें, जिनमें mausam.gov.in शामिल है, एक परिष्कृत साइबर हमले के कारण लगभग एक सप्ताह तक लंबे समय तक बाधित रहीं।\n• प्रमुख तथ्य व आँकड़े: मुख्य लैंडिंग पृष्ठ को सफलतापूर्वक पुनर्स्थापित करने से पहले अधिकारियों को वैकल्पिक लिंक तैनात करने के लिए प्रेरित करते हुए, प्राथमिक पोर्टल कई दिनों तक दुर्गम थे।\n• महत्व व प्रभाव: यह घटना महत्वपूर्ण सार्वजनिक उपयोगिता डिजिटल बुनियादी ढांचे में कमजोरियों को उजागर करती है, आवश्यक मौसम संबंधी सेवाओं के लिए साइबर सुरक्षा तैयारियों पर तत्काल चिंता पैदा करती है।\n• परीक्षा बिंदु: राष्ट्रीय महत्वपूर्ण सूचना बुनियादी ढांचा संरक्षण केंद्र (NCIIPC), सार्वजनिक उपयोगिताओं में साइबर सुरक्षा लचीलापन, और IMD संस्थागत ढांचा।\n• अतिरिक्त तथ्य:\n➤ साइबर हमले के कारण भारत मौसम विज्ञान विभाग (IMD) की आधिकारिक वेबसाइटें एक सप्ताह तक बाधित रहीं\n➤ mausam.gov.in जैसे पोर्टलों को बहाल करने से पहले वैकल्पिक लिंक तैनात किए गए\n➤ राष्ट्रीय महत्वपूर्ण सूचना बुनियादी ढांचा संरक्षण केंद्र (NCIIPC) द्वारा विनियमित कमजोरियों को उजागर किया\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mospi.gov.in/",
+      "lang_hi": "गंभीर साइबर हमले के बाद आईएमडी की वेबसाइटें बहाल",
+      "additional_facts": [
+        "India Meteorological Department (IMD) official websites experienced a week-long disruption due to a cyberattack",
+        "Prompted deployment of alternate links before restoring portals like mausam.gov.in",
+        "Highlighted vulnerabilities regulated by the National Critical Information Infrastructure Protection Centre (NCIIPC)"
+      ],
+      "additional_facts_hi": [
+        "साइबर हमले के कारण भारत मौसम विज्ञान विभाग (IMD) की आधिकारिक वेबसाइटें एक सप्ताह तक बाधित रहीं",
+        "mausam.gov.in जैसे पोर्टलों को बहाल करने से पहले वैकल्पिक लिंक तैनात किए गए",
+        "राष्ट्रीय महत्वपूर्ण सूचना बुनियादी ढांचा संरक्षण केंद्र (NCIIPC) द्वारा विनियमित कमजोरियों को उजागर किया"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.mospi.gov.in/"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "mospi.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "mospi.gov.in",
+          "label": "www.mospi.gov.in",
+          "url": "https://www.mospi.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mospi.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mospi.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Awards & Sports",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "President Murmu and CM Revanth Reddy Address Khelo India Youth Games Closing",
+      "title_hi": "राष्ट्रपति मुर्मू और सीएम रेवंत रेड्डी ने खेलो इंडिया यूथ गेम्स के समापन को संबोधित किया",
+      "details": "• Event Date & Context: 22-23 Dec 2026 — President Droupadi Murmu and Telangana Chief Minister Revanth Reddy addressed the grand closing ceremony of the first Khelo India Youth Games hosted in Telangana.\n• Major Highlights & Figures: President Murmu emphasized that investment in sports is vital for nation-building and urged parents to encourage girls, noting that daughters can accomplish anything. Telangana's medal tally crossed the 40-medal mark.\n• Significance / Impact: The successful hosting of the games highlights regional sports infrastructure expansion and reinforces India's trajectory toward grooming future Olympic medallists via institutional training hubs like the Young India Sports University.\n• Exam Point: Khelo India Youth Games objectives, women empowerment in sports, and sports infrastructure development in India.\n• Additional Facts:\n➤ President Droupadi Murmu and Telangana Chief Minister Revanth Reddy addressed the first Khelo India Youth Games closing ceremony\n➤ Telangana's medal tally crossed the 40-medal mark\n➤ Supported by institutional training hubs like the Young India Sports University\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22-23 Dec 2026 — राष्ट्रपति द्रौपदी मुर्मू और तेलंगाना के मुख्यमंत्री रेवंत रेड्डी ने तेलंगाना में आयोजित पहले खेलो इंडिया यूथ गेम्स के भव्य समापन समारोह को संबोधित किया।\n• प्रमुख तथ्य व आँकड़े: राष्ट्रपति मुर्मू ने इस बात पर जोर दिया कि खेल में निवेश राष्ट्र-निर्माण के लिए महत्वपूर्ण है और माता-पिता से आग्रह किया कि वे लड़कियों को प्रोत्साहित करें, यह नोट करते हुए कि बेटियां कुछ भी हासिल कर सकती हैं। तेलंगाना का पदक टैली 40 पदक के आंकड़े को पार कर गया।\n• महत्व व प्रभाव: खेलों की सफल मेजबानी क्षेत्रीय खेल बुनियादी ढांचे के विस्तार को उजागर करती है और यंग इंडिया स्पोर्ट्स यूनिवर्सिटी जैसे संस्थागत प्रशिक्षण केंद्रों के माध्यम से भविष्य के ओलंपिक पदक विजेताओं को तैयार करने की भारत की दिशा को मजबूत करती है।\n• परीक्षा बिंदु: खेलो इंडिया यूथ गेम्स के उद्देश्य, खेलों में महिला सशक्तिकरण, और भारत में खेल बुनियादी ढांचे का विकास।\n• अतिरिक्त तथ्य:\n➤ राष्ट्रपति द्रौपदी मुर्मू और तेलंगाना के मुख्यमंत्री रेवंत रेड्डी ने पहले खेलो इंडिया यूथ गेम्स के समापन समारोह को संबोधित किया\n➤ तेलंगाना का पदक टैली 40 पदक के आंकड़े को पार कर गया\n➤ यंग इंडिया स्पोर्ट्स यूनिवर्सिटी जैसे संस्थागत प्रशिक्षण केंद्रों द्वारा समर्थित\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
+      "lang_hi": "राष्ट्रपति मुर्मू और सीएम रेवंत रेड्डी ने खेलो इंडिया यूथ गेम्स के समापन को संबोधित किया",
+      "additional_facts": [
+        "President Droupadi Murmu and Telangana Chief Minister Revanth Reddy addressed the first Khelo India Youth Games closing ceremony",
+        "Telangana's medal tally crossed the 40-medal mark",
+        "Supported by institutional training hubs like the Young India Sports University"
+      ],
+      "additional_facts_hi": [
+        "राष्ट्रपति द्रौपदी मुर्मू और तेलंगाना के मुख्यमंत्री रेवंत रेड्डी ने पहले खेलो इंडिया यूथ गेम्स के समापन समारोह को संबोधित किया",
+        "तेलंगाना का पदक टैली 40 पदक के आंकड़े को पार कर गया",
+        "यंग इंडिया स्पोर्ट्स यूनिवर्सिटी जैसे संस्थागत प्रशिक्षण केंद्रों द्वारा समर्थित"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.education.gov.in/"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "education.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
       "date": "22 Dec 2026",
       "region": "India",
       "category": "Economy & Banking",
@@ -4249,69 +5324,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "region": "Haryana",
-      "category": "Sports",
-      "source_badge": "CA",
-      "is_pib": false,
-      "no_word_cap": true,
-      "is_haryana_roster": true,
-      "title": "Haryana Medallists Roster: National Shooting, Wrestling & Boxing Championships",
-      "title_hi": "हरियाणा पदक विजेता सूची: राष्ट्रीय शूटिंग, कुश्ती और मुक्केबाजी चैंपियनशिप",
-      "details": "• Event Date & Context: Dec 2026 — Comprehensive compilation of Haryana athletes dominating premier national tournaments, including the 19th NSCC, Senior National Wrestling Championships in Varanasi, and National Boxing Championships.\n• Major Highlights & Figures: Sarabjot Singh, Shiva Narwal & Vansh Mann swept men's 10m Air Pistol gold at the 19th NSCC. Antim Panghal (Hisar), Aman Sehrawat (Jhajjar), and Manisha Bhanwala (Sonipat - 57kg) secured freestyle wrestling gold, alongside boxers Jaismine Lamboria and Pooja Rani (Bhiwani).\n• Significance / Impact: This stellar performance reinforces Haryana's unyielding dominance as India's premier powerhouse across Olympic shooting, wrestling, and boxing disciplines.\n• Exam Point: Haryana’s Sports Department oversees the 'Padak Lao, Padak Pao' policy, providing lucrative cash awards, government jobs, and infrastructure for the LA28 Olympic cycle.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: दिसंबर 2026 — 19वीं NSCC, वाराणसी सीनियर नेशनल कुश्ती और राष्ट्रीय मुक्केबाजी चैंपियनशिप सहित प्रमुख राष्ट्रीय टूर्नामेंटों में दबदबा बनाने वाले हरियाणा के एथलीटों की सूची।\n• प्रमुख तथ्य व आँकड़े: सरबजोत सिंह, शिवा नरवाल व वंश मान ने 19वीं NSCC में 10 मीटर एयर पिस्टल स्वर्ण जीते। अंतिम पंघाल (हिसार), अमन सहरावत (झझर) और मनीषा भानवाला (सोनीपत - 57 किग्रा) ने कुश्ती स्वर्ण जीते, साथ ही मुक्केबाज जैस्मीन व पूजा (भिवानी) भी विजेता रहीं।\n• महत्व व प्रभाव: यह शानदार प्रदर्शन ओलंपिक शूटिंग, कुश्ती और मुक्केबाजी में भारत के प्रमुख पावरहाउस के रूप में हरियाणा के प्रभुत्व को मजबूत करता है।\n• परीक्षा बिंदु: हरियाणा खेल विभाग 'पदक लाओ, पदक पाओ' नीति की देखरेख करता है, जो LA28 ओलंपिक चक्र के लिए नकद पुरस्कार, सरकारी नौकरियां और बुनियादी ढांचा प्रदान करती है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
-      "lang_hi": "हरियाणा पदक विजेता सूची: राष्ट्रीय शूटिंग, कुश्ती और मुक्केबाजी चैंपियनशिप",
-      "additional_facts": [
-        "Sarabjot Singh, Shiva Narwal, and Vansh Mann secured gold medals in the men's 10m Air Pistol event at the 19th NSCC.",
-        "Antim Panghal (Hisar), Aman Sehrawat (Jhajjar), and Manisha Bhanwala (Sonipat) won gold at the Senior National Wrestling Championships in Varanasi.",
-        "Sports Department Haryana manages the 'Padak Lao, Padak Pao' scheme offering lucrative cash awards and government employment."
-      ],
-      "additional_facts_hi": [
-        "सरबजोत सिंह, शिवा नरवाल और वंश मान ने 19वीं NSCC में पुरुषों की 10 मीटर एयर पिस्टल स्पर्धा में स्वर्ण पदक जीते।",
-        "अंतिम पंघाल (हिसार), अमन सहरावत (झज्जर) और मनीषा भानवाला (सोनीपत) ने वाराणसी में सीनियर नेशनल कुश्ती चैंपियनशिप में स्वर्ण जीते।",
-        "हरियाणा खेल विभाग 'पदक लाओ, पदक पाओ' योजना का प्रबंधन करता है जो आकर्षक नकद पुरस्कार और सरकारी रोजगार प्रदान करती है।"
-      ],
-      "official_source_url": "http://yas.gov.in/",
-      "official_source_domain": "yas.gov.in",
-      "official_source_urls": [
-        "http://yas.gov.in/",
-        "https://www.kheloindia.gov.in/",
-        "https://www.haryana.gov.in/"
-      ],
-      "official_source_domains": [
-        "yas.gov.in",
-        "kheloindia.gov.in",
-        "haryana.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "yas.gov.in",
-          "label": "www.yas.gov.in",
-          "url": "http://yas.gov.in/"
-        },
-        {
-          "domain": "kheloindia.gov.in",
-          "label": "www.kheloindia.gov.in",
-          "url": "https://www.kheloindia.gov.in/"
-        },
-        {
-          "domain": "haryana.gov.in",
-          "label": "www.haryana.gov.in",
-          "url": "https://www.haryana.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false,
-      "merged_updated": true
-    },
-    {
-      "date": "22 Dec 2026",
       "region": "India",
       "category": "Economy & Banking",
       "source_badge": "CA",
@@ -4436,61 +5448,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "region": "Haryana",
-      "category": "Appointments & Reshuffles",
-      "source_badge": "CA",
-      "is_pib": false,
-      "no_word_cap": true,
-      "is_haryana_roster": false,
-      "title": "Justice Deepak Sibal Appointed Acting Chief Justice of Punjab and Haryana High Court",
-      "title_hi": "न्यायमूर्ति दीपक सिबल पंजाब और हरियाणा उच्च न्यायालय के कार्यवाहक मुख्य न्यायाधीश नियुक्त",
-      "details": "• Event Date & Context: 22 Dec 2026 — Justice Deepak Sibal has been officially named as the Acting Chief Justice of the Punjab and Haryana High Court, taking over administrative and judicial leadership duties.\n• Major Highlights & Figures: The appointment comes amidst judicial transitions in the High Court; Justice Sibal brings extensive experience on the bench handling crucial constitutional and civil matters.\n• Significance / Impact: Ensures continuity in the functioning and administration of justice at the high court level governing Punjab, Haryana, and the Union Territory of Chandigarh.\n• Exam Point: Under Article 223 of the Indian Constitution, the President of India appoints an Acting Chief Justice when the office of the Chief Justice of a High Court is vacant.\n• Additional Facts:\n➤ Justice Deepak Sibal appointed Acting Chief Justice of the Punjab and Haryana High Court\n➤ Governs jurisdiction over Punjab, Haryana, and the Union Territory of Chandigarh\n➤ Appointed under Article 223 of the Indian Constitution by the President of India\n• Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — न्यायमूर्ति दीपक सिबल को पंजाब और हरियाणा उच्च न्यायालय का कार्यवाहक मुख्य न्यायाधीश आधिकारिक रूप से नियुक्त किया गया है।\n• प्रमुख तथ्य व आँकड़े: यह नियुक्ति उच्च न्यायालय में न्यायिक बदलावों के बीच की गई है, जहाँ न्यायमूर्ति सिबल संवैधानिक और सिविल मामलों के निपटारे का व्यापक अनुभव रखते हैं।\n• महत्व व प्रभाव: पंजाब, हरियाणा और केंद्र शासित प्रदेश चंडीगढ़ के उच्च न्यायालय के सुचारू प्रशासन और न्याय वितरण को सुनिश्चित करता है।\n• परीक्षा बिंदु: भारतीय संविधान के अनुच्छेद 223 के तहत, जब उच्च न्यायालय के मुख्य न्यायाधीश का पद रिक्त होता है, तो भारत के राष्ट्रपति कार्यवाहक मुख्य न्यायाधीश की नियुक्ति करते हैं।\n• अतिरिक्त तथ्य:\n➤ न्यायमूर्ति दीपक सिबल पंजाब और हरियाणा उच्च न्यायालय के कार्यवाहक मुख्य न्यायाधीश नियुक्त\n➤ पंजाब, हरियाणा और केंद्र शासित प्रदेश चंडीगढ़ पर अधिकार क्षेत्र को नियंत्रित करता है\n➤ भारत के राष्ट्रपति द्वारा भारतीय संविधान के अनुच्छेद 223 के तहत नियुक्त किया गया\n• आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
-      "lang_hi": "न्यायमूर्ति दीपक सिबल पंजाब और हरियाणा उच्च न्यायालय के कार्यवाहक मुख्य न्यायाधीश नियुक्त",
-      "additional_facts": [
-        "Justice Deepak Sibal appointed Acting Chief Justice of the Punjab and Haryana High Court",
-        "Governs jurisdiction over Punjab, Haryana, and the Union Territory of Chandigarh",
-        "Appointed under Article 223 of the Indian Constitution by the President of India"
-      ],
-      "additional_facts_hi": [
-        "न्यायमूर्ति दीपक सिबल पंजाब और हरियाणा उच्च न्यायालय के कार्यवाहक मुख्य न्यायाधीश नियुक्त",
-        "पंजाब, हरियाणा और केंद्र शासित प्रदेश चंडीगढ़ पर अधिकार क्षेत्र को नियंत्रित करता है",
-        "भारत के राष्ट्रपति द्वारा भारतीय संविधान के अनुच्छेद 223 के तहत नियुक्त किया गया"
-      ],
-      "official_source_url": "https://csharyana.gov.in/",
-      "official_source_domain": "csharyana.gov.in",
-      "official_source_urls": [
-        "https://csharyana.gov.in/",
-        "https://haryanaassembly.gov.in/"
-      ],
-      "official_source_domains": [
-        "csharyana.gov.in",
-        "haryanaassembly.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "csharyana.gov.in",
-          "label": "www.csharyana.gov.in",
-          "url": "https://csharyana.gov.in/"
-        },
-        {
-          "domain": "haryanaassembly.gov.in",
-          "label": "www.haryanaassembly.gov.in",
-          "url": "https://haryanaassembly.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
-    },
-    {
-      "date": "22 Dec 2026",
       "region": "India",
       "category": "Appointments & Reshuffles",
       "source_badge": "CA",
@@ -4545,10 +5502,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4793,8 +5748,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -4970,54 +5927,6 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.indiabudget.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
-    },
-    {
-      "date": "22 Dec 2026",
-      "region": "Haryana",
-      "category": "Law & Judiciary",
-      "source_badge": "CA",
-      "is_pib": false,
-      "no_word_cap": false,
-      "is_haryana_roster": false,
-      "title": "Punjab and Haryana High Court Affirms Adult Autonomy in Residence and Gender Identity",
-      "title_hi": "पंजाब और हरियाणा उच्च न्यायालय ने निवास और लिंग पहचान में वयस्क स्वायत्तता की पुष्टि की",
-      "details": "• Event Date & Context: 22 Dec 2026 — In a landmark ruling, the Punjab and Haryana High Court reiterated that families cannot legally override or interfere with an adult individual's autonomous choice of residence, partner, or gender identity.\n• Major Highlights & Figures: The bench emphasized that constitutional protections guaranteeing personal liberty under Article 21 supersede parental objections once a citizen attains majority.\n• Significance / Impact: This judicial precedent reinforces fundamental rights against familial harassment and honor-based vigilantism, establishing robust safeguards for vulnerable adults and non-traditional identity choices.\n• Exam Point: Article 21 of the Constitution of India guarantees protection of life and personal liberty, which encompasses the right to privacy and autonomous bodily choice.\n• Additional Facts:\n➤ Punjab and Haryana High Court ruled that adult autonomy in residence and identity is protected.\n➤ Article 21 of the Constitution guarantees the right to life and personal liberty.\n➤ Judicial precedent protects adults against familial harassment and honor-based vigilantism.\n• Official Website: https://www.haryana.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — एक महत्वपूर्ण फैसले में, पंजाब और हरियाणा उच्च न्यायालय ने दोहराया कि परिवार कानूनी रूप से किसी वयस्क व्यक्ति के निवास, साथी या लिंग पहचान के स्वायत्त विकल्प को ओवरराइड या हस्तक्षेप नहीं कर सकते हैं।\n• प्रमुख तथ्य व आँकड़े: पीठ ने इस बात पर जोर दिया कि नागरिक के वयस्क होने के बाद अनुच्छेद 21 के तहत व्यक्तिगत स्वतंत्रता की गारंटी देने वाली संवैधानिक सुरक्षा उपाय माता-पिता की आपत्तियों से ऊपर हैं।\n• महत्व व प्रभाव: यह न्यायिक मिसाल पारिवारिक उत्पीड़न और सम्मान आधारित पहरेदारी के खिलाफ मौलिक अधिकारों को मजबूत करती है, और कमजोर वयस्कों और गैर-पारंपरिक पहचान विकल्पों के लिए मजबूत सुरक्षा उपाय स्थापित करती है।\n• परीक्षा बिंदु: भारत के संविधान का अनुच्छेद 21 जीवन और व्यक्तिगत स्वतंत्रता के संरक्षण की गारंटी देता है, जिसमें निजता का अधिकार और स्वायत्त शारीरिक विकल्प शामिल हैं।\n• अतिरिक्त तथ्य:\n➤ पंजाब और हरियाणा उच्च न्यायालय ने फैसला सुनाया कि निवास और पहचान में वयस्क स्वायत्तता संरक्षित है।\n➤ संविधान का अनुच्छेद 21 जीवन और व्यक्तिगत स्वतंत्रता के अधिकार की गारंटी देता है।\n➤ न्यायिक मिसाल वयस्कों को पारिवारिक उत्पीड़न और सम्मान आधारित पहरेदारी से बचाती है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in",
-      "lang_hi": "पंजाब और हरियाणा उच्च न्यायालय ने निवास और लिंग पहचान में वयस्क स्वायत्तता की पुष्टि की",
-      "additional_facts": [
-        "Punjab and Haryana High Court ruled that adult autonomy in residence and identity is protected.",
-        "Article 21 of the Constitution guarantees the right to life and personal liberty.",
-        "Judicial precedent protects adults against familial harassment and honor-based vigilantism."
-      ],
-      "additional_facts_hi": [
-        "पंजाब और हरियाणा उच्च न्यायालय ने फैसला सुनाया कि निवास और पहचान में वयस्क स्वायत्तता संरक्षित है।",
-        "संविधान का अनुच्छेद 21 जीवन और व्यक्तिगत स्वतंत्रता के अधिकार की गारंटी देता है।",
-        "न्यायिक मिसाल वयस्कों को पारिवारिक उत्पीड़न और सम्मान आधारित पहरेदारी से बचाती है।"
-      ],
-      "official_source_url": "https://www.haryana.gov.in",
-      "official_source_domain": "haryana.gov.in",
-      "official_source_urls": [
-        "https://www.haryana.gov.in"
-      ],
-      "official_source_domains": [
-        "haryana.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "haryana.gov.in",
-          "label": "www.haryana.gov.in",
-          "url": "https://www.haryana.gov.in"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.haryana.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in",
       "verified_sources": [
         "The Hindu"
       ],
@@ -5663,10 +6572,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -5975,10 +6882,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -6210,8 +7115,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6378,10 +7285,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6557,8 +7462,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.niti.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.niti.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6617,8 +7524,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6677,10 +7586,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://moef.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6864,11 +7771,10 @@
       "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "20 Dec 2026",
@@ -6985,10 +7891,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "merged_updated": true,
       "no_word_cap": true
@@ -7108,12 +8012,9 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
-      "verified_sources": [
-        "The Hindu",
-        "Economic Times"
-      ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false,
       "merged_updated": true
     },
     {
@@ -7701,10 +8602,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -7814,10 +8713,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -7874,73 +8771,9 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.rbi.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
-    },
-    {
-      "date": "19 Dec 2026",
-      "region": "India",
-      "category": "Economy & Banking",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "RBI MPC Minutes and December 2026 Review Reveal 5-1 Majority Vote for 50-Bps Repo Rate Hike to 6 Percent",
-      "title_hi": "आरबीआई एमपीसी मिनट्स और दिसंबर 2026 समीक्षा बैठक में 50 आधार अंकों की वृद्धि के साथ रेपो रेट 6 प्रतिशत करने का खुलासा",
-      "details": "• Event Date & Context: 18-19 Dec 2026 — The Reserve Bank of India released Monetary Policy Committee minutes and review outcomes detailing a decisive 5-1 majority vote for a 50-basis-point benchmark repo rate hike to 6.0%.\n• Major Highlights & Figures: Governor Sanjay Malhotra and panel members cited persistent inflation risks hovering near 6% across upcoming quarters, driving aggressive calibrated tightening and robust policy response.\n• Significance / Impact: This tightening aims to anchor inflation expectations and maintain macroeconomic stability, while SBI Research projects the RBI will likely maintain a rate status quo until the Union Budget 2027-28.\n• Exam Point: Under Section 45ZB of the RBI Act, 1934, the six-member MPC is statutorily mandated to maintain retail inflation within the 4% (+/- 2%) target band.\n• Additional Facts:\n➤ Governor Sanjay Malhotra and panel members cited persistent inflation risks near 6%.\n➤ SBI Research projects a rate status quo until the Union Budget 2027-28.\n➤ Section 45ZB of the RBI Act, 1934 governs the six-member MPC retail inflation mandate.\n• Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 18-19 Dec 2026 — भारतीय रिजर्व बैंक ने मौद्रिक नीति समिति के मिनट्स और समीक्षा परिणाम जारी किए, जिसमें 5-1 के बहुमत से बेंचमार्क रेपो रेट को 50 आधार अंक बढ़ाकर 6.0% करने का निर्णय लिया गया।\n• प्रमुख तथ्य व आँकड़े: गवर्नर संजय मल्होत्रा और पैनल सदस्यों ने आगामी तिमाहियों में 6% के करीब मंडराते मुद्रास्फीति जोखिमों का हवाला दिया, जिससे आक्रामक कैलिब्रेटेड सख्ती को बढ़ावा मिला।\n• महत्व व प्रभाव: इस सख्ती का उद्देश्य मुद्रास्फीति उम्मीदों और आर्थिक स्थिरता को बनाए रखना है, जबकि एसबीआई रिसर्च का अनुमान है कि आरबीआई आगामी केंद्रीय बजट 2027-28 तक दरों में यथास्थिति रखेगा।\n• परीक्षा बिंदु: आरबीआई अधिनियम, 1934 की धारा 45ZB के तहत, छह सदस्यीय एमपीसी खुदरा मुद्रास्फीति को 4% (+/- 2%) के दायरे में रखने के लिए वैधानिक रूप से बाध्य है।\n• अतिरिक्त तथ्य:\n➤ गवर्नर संजय मल्होत्रा और पैनल सदस्यों ने 6% के करीब मुद्रास्फीति जोखिमों का हवाला दिया।\n➤ एसबीआई रिसर्च के अनुसार केंद्रीय बजट 2027-28 तक दरों में यथास्थिति रहने की संभावना है।\n➤ आरबीआई अधिनियम 1934 की धारा 45ZB छह सदस्यीय एमपीसी को 4% (+/- 2%) मुद्रास्फीति लक्ष्य का अधिकार देती है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
-      "lang_hi": "आरबीआई एमपीसी मिनट्स और दिसंबर 2026 समीक्षा बैठक में 50 आधार अंकों की वृद्धि के साथ रेपो रेट 6 प्रतिशत करने का खुलासा",
-      "additional_facts": [
-        "Governor Sanjay Malhotra and panel members cited persistent inflation risks near 6%.",
-        "SBI Research projects a rate status quo until the Union Budget 2027-28.",
-        "Section 45ZB of the RBI Act, 1934 governs the six-member MPC retail inflation mandate."
-      ],
-      "additional_facts_hi": [
-        "गवर्नर संजय मल्होत्रा और पैनल सदस्यों ने 6% के करीब मुद्रास्फीति जोखिमों का हवाला दिया।",
-        "एसबीआई रिसर्च के अनुसार केंद्रीय बजट 2027-28 तक दरों में यथास्थिति रहने की संभावना है।",
-        "आरबीआई अधिनियम 1934 की धारा 45ZB छह सदस्यीय एमपीसी को 4% (+/- 2%) मुद्रास्फीति लक्ष्य का अधिकार देती है।"
-      ],
-      "official_source_url": "https://www.education.gov.in/",
-      "official_source_domain": "education.gov.in",
-      "official_source_urls": [
-        "https://www.education.gov.in/",
-        "https://www.rbi.org.in/",
-        "https://indiacode.gov.in/"
-      ],
-      "official_source_domains": [
-        "education.gov.in",
-        "rbi.org.in",
-        "indiacode.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "education.gov.in",
-          "label": "www.education.gov.in",
-          "url": "https://www.education.gov.in/"
-        },
-        {
-          "domain": "rbi.org.in",
-          "label": "www.rbi.org.in",
-          "url": "https://www.rbi.org.in/"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false,
-      "merged_updated": true,
-      "no_word_cap": true
     },
     {
       "date": "19 Dec 2026",
@@ -8273,8 +9106,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -8572,10 +9407,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -8692,10 +9525,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -9230,11 +10061,10 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.commerce.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "19 Dec 2026",
@@ -10054,8 +10884,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -10112,8 +10944,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -10290,10 +11124,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -10597,6 +11429,180 @@
   ],
   "long_form_items": [
     {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Economy & Infrastructure",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "PSU Disinvestment, MSME Sector Growth, SME Growth Fund and CII FTA Analysis",
+      "title_hi": "पीएसयू विनिवेश, एमएसएमई क्षेत्र का विकास, एसएमई विकास कोष और सीआईआई एफटीए विश्लेषण",
+      "details": "• Event Date & Context: 20-22 Dec 2026 — • PSU Disinvestment: India's PSU disinvestment has reached an 8-year high, totaling Rs 60,262 crore. The sale of IDBI Bank has emerged as the marquee deal of the fiscal year, signaling a major shift in government asset management.\n• MSME Sector Performance & Registrations: The MSME sector has shown robust growth with total registrations hitting 10.26 crore. Credit outstanding to the sector has soared to Rs 42.89 lakh crore, reflecting increased financial inclusion and capital access for small enterprises.\n• MSME Budget Announcements & Key Provisions (FY 2026-27): The Government of India has officially approved the implementation of major MSME budget announcements, along with the MSMED (Amendment) Act, 2026, to further strengthen the backbone of the Indian economy. Key provisions include:\n  1. Revised MSME Classification: Updated criteria to align with current economic requirements.\n  2. Enhanced Credit Guarantee: A new ₹10 Crore credit guarantee scheme to boost liquidity for small enterprises.\n  3. TReDS Integration: Full-scale integration of Trade Receivables Discounting System (TReDS) to streamline payment cycles.\n  4. SME Growth Fund: Approval of a ₹10,000 Crore SME Growth Fund to provide long-term capital support.\n• Policy Implementation & Strategic Context: These measures are part of the broader strategy to transition from welfare-based support to empowerment-led growth, aiming to formalize the MSME sector, improve access to formal credit, and ensure small businesses remain competitive despite global economic headwinds.\n• Economic Impact & Cost Efficiency: Expected to reduce the cost of borrowing, improve cash flow for small businesses, enhance the competitiveness of Indian manufacturing in the global supply chain, and maintain a resilient domestic growth trajectory.\n• CII FTA Analysis & Export Growth: A Confederation of Indian Industry (CII) analysis indicates that India's merchandise exports to major developed economies could increase by $162 billion, reaching approximately $350 billion following the full implementation of Free Trade Agreements (FTAs).\n• Job Creation Potential: The projected growth in exports is estimated to support the creation of 90 million new jobs, significantly boosting the domestic labor market.\n• Strategic Significance & Sectoral Focus: The analysis highlights the importance of FTAs in strengthening global supply chains, improving market access for Indian goods, and encouraging local investment through competitive trade frameworks, providing a fillip to manufacturing and service sectors in alignment with the 'Make in India' initiative.\n• Official Website: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 20-22 Dec 2026 — • पीएसयू विनिवेश: भारत का पीएसयू विनिवेश 8 साल के उच्चतम स्तर पर पहुंच गया है, जो कुल 60,262 करोड़ रुपये है। आईडीबीआई बैंक की बिक्री इस वित्तीय वर्ष का सबसे प्रमुख सौदा बनकर उभरी है, जो सरकारी संपत्ति प्रबंधन में एक बड़े बदलाव का संकेत है।\n• एमएसएमई क्षेत्र का प्रदर्शन और पंजीकरण: एमएसएमई क्षेत्र ने 10.26 करोड़ के कुल पंजीकरण के साथ मजबूत विकास दिखाया है। इस क्षेत्र में बकाया ऋण 42.89 लाख करोड़ रुपये तक पहुंच गया है, जो छोटे उद्यमों के लिए वित्तीय समावेशन और पूंजी तक पहुंच में वृद्धि को दर्शाता है।\n• एमएसएमई बजट घोषणाएं और प्रमुख प्रावधान (वित्त वर्ष 2026-27): भारत सरकार ने भारतीय अर्थव्यवस्था की रीढ़ को और मजबूत करने के लिए एमएसएमई बजट घोषणाओं के कार्यान्वयन को आधिकारिक मंजूरी दे दी है, साथ ही एमएसएमईडी (संशोधन) अधिनियम, 2026 को भी लागू किया जा रहा है। प्रमुख प्रावधानों में शामिल हैं:\n  1. संशोधित एमएसएमई वर्गीकरण: वर्तमान आर्थिक आवश्यकताओं के अनुरूप अद्यतन मानदंड।\n  2. संवर्धित क्रेडिट गारंटी: छोटे उद्यमों के लिए तरलता बढ़ाने हेतु ₹10 करोड़ की नई क्रेडिट गारंटी योजना।\n  3. टीआरईडीएस (TReDS) एकीकरण: भुगतान चक्र को सुव्यवस्थित करने के लिए ट्रेड रिसीवेबल्स डिस्काउंटिंग सिस्टम का पूर्ण एकीकरण।\n  4. एसएमई विकास कोष: दीर्घकालिक पूंजी सहायता प्रदान करने के लिए ₹10,000 करोड़ के एसएमई विकास कोष को मंजूरी।\n• नीतिगत कार्यान्वयन एवं रणनीतिक संदर्भ: ये उपाय कल्याण-आधारित समर्थन से सशक्तिकरण-आधारित विकास की ओर बढ़ने की व्यापक रणनीति का हिस्सा हैं, जिसका उद्देश्य एमएसएमई क्षेत्र को औपचारिक बनाना, औपचारिक ऋण तक पहुंच में सुधार करना और वैश्विक आर्थिक चुनौतियों के बावजूद छोटे व्यवसायों को प्रतिस्पर्धी बनाए रखना है।\n• आर्थिक प्रभाव एवं लागत दक्षता: इससे उधार लेने की लागत कम होने, छोटे व्यवसायों के लिए नकदी प्रवाह में सुधार होने, वैश्विक आपूर्ति श्रृंखला में भारतीय विनिर्माण की प्रतिस्पर्धात्मकता बढ़ने और एक लचीली घरेलू विकास दर बनाए रखने की उम्मीद है।\n• CII FTA विश्लेषण और निर्यात वृद्धि: भारतीय उद्योग परिसंघ (CII) के विश्लेषण के अनुसार, मुक्त व्यापार समझौतों (FTAs) के पूर्ण कार्यान्वयन के बाद भारत का प्रमुख विकसित अर्थव्यवस्थाओं को होने वाला मर्चेंडाइज निर्यात 162 बिलियन डॉलर बढ़कर लगभग 350 बिलियन डॉलर तक पहुँच सकता है।\n• रोजगार सृजन क्षमता: निर्यात में अनुमानित वृद्धि से 90 मिलियन नए रोजगार सृजित होने की संभावना है, जो घरेलू श्रम बाजार को काफी बढ़ावा देगा।\n• रणनीतिक महत्व और क्षेत्रीय फोकस: यह विश्लेषण वैश्विक आपूर्ति श्रृंखलाओं को मजबूत करने, भारतीय वस्तुओं के लिए बाजार पहुंच में सुधार करने और प्रतिस्पर्धी व्यापार ढांचे के माध्यम से स्थानीय निवेश को प्रोत्साहित करने में FTAs के महत्व पर प्रकाश डालता है, जो 'मेक in इंडिया' पहल के अनुरूप विनिर्माण और सेवा क्षेत्रों को बढ़ावा देता है।\n• आधिकारिक वेबसाइट: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
+      "lang_hi": "पीएसयू विनिवेश, एमएसएमई क्षेत्र का विकास, एसएमई विकास कोष और सीआईआई एफटीए विश्लेषण",
+      "official_source_url": "https://www.msme.gov.in/",
+      "official_source_domain": "msme.gov.in",
+      "official_source_urls": [
+        "https://www.msme.gov.in/",
+        "https://dipam.gov.in/",
+        "https://www.greentribunal.gov.in/"
+      ],
+      "official_source_domains": [
+        "msme.gov.in",
+        "dipam.gov.in",
+        "greentribunal.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "msme.gov.in",
+          "label": "www.msme.gov.in",
+          "url": "https://www.msme.gov.in/"
+        },
+        {
+          "domain": "dipam.gov.in",
+          "label": "www.dipam.gov.in",
+          "url": "https://dipam.gov.in/"
+        },
+        {
+          "domain": "greentribunal.gov.in",
+          "label": "www.greentribunal.gov.in",
+          "url": "https://www.greentribunal.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true,
+      "additional_facts": [
+        "IDBI Bank sale represents the marquee PSU disinvestment deal of fiscal year 2026-27, yielding an 8-year high of Rs 60,262 crore.",
+        "The Rs 10,000 Crore SME Growth Fund and the Rs 10 Crore credit guarantee scheme are introduced to facilitate transition from welfare to empowerment-led SME growth."
+      ],
+      "additional_facts_hi": [
+        "आईडीबीआई बैंक की बिक्री वित्त वर्ष 2026-27 का प्रमुख पीएसयू विनिवेश सौदा है, जिससे 60,262 करोड़ रुपये का 8 साल का उच्चतम स्तर हासिल हुआ है।",
+        "कल्याण से सशक्तिकरण-आधारित एसएमई विकास की ओर बढ़ने की सुविधा के लिए ₹10,000 करोड़ का एसएमई विकास कोष और ₹10 करोड़ की क्रेडिट गारंटी योजना शुरू की गई है।"
+      ],
+      "merged_updated": true
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Khelo India Youth Games 2026: Closing Ceremony, Performance Overview and Medal Tally",
+      "title_hi": "खेलो इंडिया यूथ गेम्स 2026: समापन समारोह, प्रदर्शन अवलोकन और पदक तालिका",
+      "details": "• Event Date & Context: 22 Dec 2026 — The first edition of the Khelo India Youth Games (KIYG) hosted by Telangana concluded with a strong emphasis on nurturing young talent for future Olympic cycles.\n• Key Event: Organized under the aegis of the Ministry of Youth Affairs and Sports, Government of India, promoting grassroots youth sports development.\n• Presidential Address: President Droupadi Murmu presided over the closing ceremony, emphasizing that 'our daughters can accomplish anything' and urging parents to provide unwavering support for girls in sports.\n• Championship & State Performance: Maharashtra consistently maintains a leading position in the national youth sports arena, clinching multiple successive championship titles. Telangana emerged as a significant host, with Chief Minister Revanth Reddy confirming that the state's medal tally crossed the 40-medal mark.\n• Future Roadmap & Infrastructure: Chief Minister Revanth Reddy announced the establishment of the 'Young India Sports University' specifically designed to groom future Olympic medallists, signaling a shift toward hosting larger, international-standard sporting events.\n• Key Highlights:\n  1. The games emphasize the pivotal role of sports in empowering youth, promoting inclusivity, and enhancing athletic participation across diverse demographics.\n  2. Expansion: The games have progressively broadened their scope to include indigenous sports, para sports, beach sports, water sports, and winter disciplines.\n  3. Government Focus: The Ministry of Youth Affairs and Sports has underscored the importance of transparent and optimal utilization of allocated funds at the grassroots level under the Khelo India scheme.\n• Strategic Objective & Policy Linkage: The event serves as a platform for nation-building through sports investment, aligning directly with the central government's 'Khelo India' mission, launched in 2018, to identify and nurture sporting talent from every corner of the country.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — तेलंगाना द्वारा आयोजित खेलो इंडिया यूथ गेम्स (KIYG) का पहला संस्करण भविष्य के ओलंपिक चक्रों के लिए युवा प्रतिभाओं को तैयार करने पर जोर देने के साथ संपन्न हुआ।\n• प्रमुख घटना: भारत सरकार के युवा मामले और खेल मंत्रालय के तत्वावधान में आयोजित, जो जमीनी स्तर पर युवा खेल विकास को बढ़ावा देता है।\n• राष्ट्रपति का संबोधन: राष्ट्रपति द्रौपदी मुर्मू ने समापन समारोह की अध्यक्षता की, जिसमें उन्होंने इस बात पर जोर दिया कि 'हमारी बेटियां कुछ भी हासिल कर सकती हैं' और माता-पिता से खेलों में लड़कियों के लिए अटूट समर्थन प्रदान करने का आग्रह किया।\n• चैंपियनशिप और राज्य प्रदर्शन: महाराष्ट्र ने राष्ट्रीय युवा खेल क्षेत्र में लगातार शीर्ष स्थान बनाए रखा है और कई क्रमिक चैंपियनशिप खिताब जीते हैं। तेलंगाना एक महत्वपूर्ण मेजबान के रूप में उभरा, मुख्यमंत्री रेवंत रेड्डी ने पुष्टि की कि राज्य का पदक तालिका 40 के आंकड़े को पार कर गया है।\n• भविष्य की रूपरेखा और बुनियादी ढांचा: मुख्यमंत्री रेवंत रेड्डी ने 'यंग इंडिया स्पोर्ट्स यूनिवर्सिटी' की स्थापना की घोषणा की, जिसे विशेष रूप से भविष्य के ओलंपिक पदक विजेताओं को तैयार करने के लिए डिज़ाइन किया गया है, जो बड़े, अंतरराष्ट्रीय स्तर के खेल आयोजनों की मेजबानी की दिशा में एक बदलाव का संकेत है।\n• मुख्य विशेषताएं:\n  1. खेल युवाओं को सशक्त बनाने, समावेशिता को बढ़ावा देने और विभिन्न जनसांख्यिकी में खेल भागीदारी को बढ़ाने में खेलों की महत्वपूर्ण भूमिका पर जोर देते हैं।\n  2. विस्तार: खेलों के दायरे को स्वदेशी खेलों, पैरा स्पोर्ट्स, बीच स्पोर्ट्स, वाटर स्पोर्ट्स और शीतकालीन विषयों को शामिल करने के लिए क्रमिक रूप से व्यापक बनाया गया है।\n  3. सरकारी फोकस: युवा मामले और खेल मंत्रालय ने खेलो इंडिया योजना के तहत जमीनी स्तर पर आवंटित धन के पारदर्शी और इष्टतम उपयोग के महत्व को रेखांकित किया है।\n• रणनीतिक उद्देश्य व नीतिगत संबंध: यह आयोजन खेल निवेश के माध्यम से राष्ट्र निर्माण के लिए एक मंच के रूप में कार्य करता है, जो देश के हर कोने से खेल प्रतिभाओं की पहचान करने और उन्हें निखारने के लिए 2018 में शुरू किए गए केंद्र सरकार के 'खेलो इंडिया' मिशन के साथ सीधे तौर पर संरेखित है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
+      "lang_hi": "खेलो इंडिया यूथ गेम्स 2026: समापन समारोह, प्रदर्शन अवलोकन और पदक तालिका",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.kheloindia.gov.in/",
+        "http://yas.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "kheloindia.gov.in",
+        "yas.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "additional_facts": [
+        "The Khelo India scheme was revamped in 2017-18 by merging erstwhile sports schemes like Rajiv Gandhi Khel Abhiyan (RGKA), Urban Sports Infrastructure Scheme (USIS), and National Sports Talent Search Scheme (NSTSS).",
+        "The inaugural edition of the Khelo India Youth Games (then Khelo India School Games) was held in New Delhi in 2018."
+      ],
+      "additional_facts_hi": [
+        "खेलो इंडिया योजना को 2017-18 में राजीव गांधी खेल अभियान (RGKA), शहरी खेल बुनियादी ढांचा योजना (USIS), और राष्ट्रीय खेल प्रतिभा खोज योजना (NSTSS) जैसी पूर्ववर्ती खेल योजनाओं को मिलाकर नया रूप दिया गया था।",
+        "खेलो इंडिया यूथ गेम्स (तब खेलो इंडिया स्कूल गेम्स) का उद्घाटन संस्करण 2018 में नई दिल्ली में आयोजित किया गया था।"
+      ],
+      "is_pib": false,
+      "no_word_cap": true,
+      "merged_updated": true
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Governance & Policy",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Delimitation and Constitution Amendment Bill: Legislative Developments and State Responses",
+      "title_hi": "परिसीमन और संविधान संशोधन विधेयक: विधायी घटनाक्रम और राज्य की प्रतिक्रियाएं",
+      "details": "• Event Date & Context: 23 Dec 2026 — • Legislative Context: The 132nd Constitution Amendment Bill, 2026, has triggered significant political debate regarding the future of parliamentary representation and federal structure.\n• Karnataka's Stance: The Karnataka legislature passed a formal resolution rejecting the delimitation-linked Constitution amendment. While the state welcomed the 33% reservation for women in Lok Sabha and State Assemblies, it expressed strong opposition to the broader delimitation framework.\n• Jharkhand's Stance: The Jharkhand Assembly rejected the Constitution (132nd Amendment) Bill. Chief Minister Hemant Soren demanded clarity from the Centre regarding the total number of seats and the specific allocation for tribal and Dalit communities.\n• Political Opposition: Dr. Farooq Abdullah criticized the Bill, alleging that the Centre is 'changing the Constitution, dismantling the federal structure, and playing communal politics' to secure long-term electoral dominance.\n• Parliamentary Schedule: The government has scheduled discussions on tribal issues in the Lok Sabha for Monday, followed by the Rajya Sabha on Tuesday to address the growing concerns from various states.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 23 Dec 2026 — • विधायी संदर्भ: संविधान (132वां संशोधन) विधेयक, 2026 ने संसदीय प्रतिनिधित्व और संघीय ढांचे के भविष्य के संबंध में महत्वपूर्ण राजनीतिक बहस छेड़ दी है।\n• कर्नाटक का रुख: कर्नाटक विधानसभा ने परिसीमन से जुड़े संविधान संशोधन को खारिज करने का औपचारिक प्रस्ताव पारित किया। हालांकि राज्य ने लोकसभा और राज्य विधानसभाओं में महिलाओं के लिए 33% आरक्षण का स्वागत किया, लेकिन उसने व्यापक परिसीमन ढांचे का कड़ा विरोध किया।\n• झारखंड का रुख: झारखंड विधानसभा ने संविधान (132वां संशोधन) विधेयक को खारिज कर दिया। मुख्यमंत्री हेमंत सोरेन ने केंद्र से सीटों की कुल संख्या और आदिवासी व दलित समुदायों के लिए विशिष्ट आवंटन के संबंध में स्पष्टता की मांग की।\n• राजनीतिक विरोध: डॉ. फारूक अब्दुल्ला ने विधेयक की आलोचना करते हुए आरोप लगाया कि केंद्र 'संविधान को बदल रहा है, संघीय ढांचे को नष्ट कर रहा है, और सांप्रदायिक राजनीति कर रहा है' ताकि दीर्घकालिक चुनावी प्रभुत्व सुरक्षित किया जा सके।\n• संसदीय कार्यक्रम: सरकार ने विभिन्न राज्यों की बढ़ती चिंताओं को दूर करने के लिए सोमवार को लोकसभा में और मंगलवार को राज्यसभा में आदिवासी मुद्दों पर चर्चा निर्धारित की है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "परिसीमन और संविधान संशोधन विधेयक: विधायी घटनाक्रम और राज्य की प्रतिक्रियाएं",
+      "official_source_url": "https://www.education.gov.in/",
+      "official_source_domain": "education.gov.in",
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "education.gov.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true
+    },
+    {
       "date": "22 Dec 2026",
       "region": "India",
       "category": "Governance & Judiciary",
@@ -10640,10 +11646,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.sci.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.sci.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -10701,61 +11705,6 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.gstcouncil.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.gstcouncil.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false,
-      "is_pib": false,
-      "no_word_cap": true,
-      "additional_facts": [],
-      "additional_facts_hi": [],
-      "merged_updated": true
-    },
-    {
-      "date": "22 Dec 2026",
-      "region": "India",
-      "category": "Economy & Infrastructure",
-      "source_badge": "CA",
-      "is_long_form": true,
-      "title": "PSU Disinvestment, MSME Sector Growth and CII FTA Analysis",
-      "title_hi": "पीएसयू विनिवेश, एमएसएमई क्षेत्र का विकास और सीआईआई एफटीए विश्लेषण",
-      "details": "• Event Date & Context: 20-21 Dec 2026 — • PSU Disinvestment: India's PSU disinvestment has reached an 8-year high, totaling Rs 60,262 crore. The sale of IDBI Bank has emerged as the marquee deal of the fiscal year, signaling a major shift in government asset management.\n• MSME Sector Performance: The MSME sector has shown robust growth with total registrations hitting 10.26 crore. Credit outstanding to the sector has soared to Rs 42.89 lakh crore, reflecting increased financial inclusion and capital access for small enterprises.\n• Policy Implementation: The government is actively implementing MSME budget announcements and the MSMED (Amendment) Act, 2026, to further strengthen the backbone of the Indian economy.\n• Financial & Economic Context: Despite global economic headwinds, the surge in credit and formalization of MSMEs indicates a resilient domestic growth trajectory. The government continues to prioritize credit flow to ensure that small businesses remain competitive.\n• CII FTA Analysis & Export Growth: A Confederation of Indian Industry (CII) analysis indicates that India's merchandise exports to major developed economies could increase by $162 billion, reaching approximately $350 billion following the full implementation of Free Trade Agreements (FTAs).\n• Job Creation Potential: The projected growth in exports is estimated to support the creation of 90 million new jobs, significantly boosting the domestic labor market.\n• Strategic Significance & Sectoral Focus: The analysis highlights the importance of FTAs in strengthening global supply chains, improving market access for Indian goods, and encouraging local investment through competitive trade frameworks, providing a fillip to manufacturing and service sectors in alignment with the 'Make in India' initiative.\n• Official Website: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 20-21 Dec 2026 — • पीएसयू विनिवेश: भारत का पीएसयू विनिवेश 8 साल के उच्चतम स्तर पर पहुंच गया है, जो कुल 60,262 करोड़ रुपये है। आईडीबीआई बैंक की बिक्री इस वित्तीय वर्ष का सबसे प्रमुख सौदा बनकर उभरी है, जो सरकारी संपत्ति प्रबंधन में एक बड़े बदलाव का संकेत है।\n• एमएसएमई क्षेत्र का प्रदर्शन: एमएसएमई क्षेत्र ने 10.26 करोड़ के कुल पंजीकरण के साथ मजबूत विकास दिखाया है। इस क्षेत्र में बकाया ऋण 42.89 लाख करोड़ रुपये तक पहुंच गया है, जो छोटे उद्यमों के लिए वित्तीय समावेशन और पूंजी तक पहुंच में वृद्धि को दर्शाता है।\n• नीति कार्यान्वयन: सरकार भारतीय अर्थव्यवस्था की रीढ़ को और मजबूत करने के लिए एमएसएमई बजट घोषणाओं और एमएसएमईडी (संशोधन) अधिनियम, 2026 को सक्रिय रूप से लागू कर रही है।\n• वित्तीय एवं आर्थिक संदर्भ: वैश्विक आर्थिक चुनौतियों के बावजूद, एमएसएमई के ऋण और औपचारिकीकरण में उछाल एक लचीली घरेलू विकास दर का संकेत देता है। सरकार यह सुनिश्चित करने के लिए ऋण प्रवाह को प्राथमिकता देना जारी रखे हुए है कि छोटे व्यवसाय प्रतिस्पर्धी बने रहें।\n• CII FTA विश्लेषण और निर्यात वृद्धि: भारतीय उद्योग परिसंघ (CII) के विश्लेषण के अनुसार, मुक्त व्यापार समझौतों (FTAs) के पूर्ण कार्यान्वयन के बाद भारत का प्रमुख विकसित अर्थव्यवस्थाओं को होने वाला मर्चेंडाइज निर्यात 162 बिलियन डॉलर बढ़कर लगभग 350 बिलियन डॉलर तक पहुँच सकता है।\n• रोजगार सृजन क्षमता: निर्यात में अनुमानित वृद्धि से 90 मिलियन नए रोजगार सृजित होने की संभावना है, जो घरेलू श्रम बाजार को काफी बढ़ावा देगा।\n• रणनीतिक महत्व और क्षेत्रीय फोकस: यह विश्लेषण वैश्विक आपूर्ति श्रृंखलाओं को मजबूत करने, भारतीय वस्तुओं के लिए बाजार पहुंच में सुधार करने और प्रतिस्पर्धी व्यापार ढांचे के माध्यम से स्थानीय निवेश को प्रोत्साहित करने में FTAs के महत्व पर प्रकाश डालता है, जो 'मेक इन इंडिया' पहल के अनुरूप विनिर्माण और सेवा क्षेत्रों को बढ़ावा देता है।\n• आधिकारिक वेबसाइट: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
-      "lang_hi": "पीएसयू विनिवेश, एमएसएमई क्षेत्र का विकास और सीआईआई एफटीए विश्लेषण",
-      "official_source_url": "https://www.msme.gov.in/",
-      "official_source_domain": "msme.gov.in",
-      "official_source_urls": [
-        "https://www.msme.gov.in/",
-        "https://dipam.gov.in/",
-        "https://www.greentribunal.gov.in/"
-      ],
-      "official_source_domains": [
-        "msme.gov.in",
-        "dipam.gov.in",
-        "greentribunal.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "msme.gov.in",
-          "label": "www.msme.gov.in",
-          "url": "https://www.msme.gov.in/"
-        },
-        {
-          "domain": "dipam.gov.in",
-          "label": "www.dipam.gov.in",
-          "url": "https://dipam.gov.in/"
-        },
-        {
-          "domain": "greentribunal.gov.in",
-          "label": "www.greentribunal.gov.in",
-          "url": "https://www.greentribunal.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
         "The Hindu"
       ],
@@ -10874,10 +11823,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.indiabudget.gov.in/, https://sansad.in/ls",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.indiabudget.gov.in/, https://sansad.in/ls",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -10892,118 +11839,6 @@
         "61 खनिकों को फंसाने वाली त्रासद विस्फोट घटना की चल रही जांच में बाधा डालने के लिए खनन स्थल पर सीसीटीवी कैमरों को नुकसान पहुंचाकर साक्ष्य नष्ट करने के प्रयास के आरोप में दो व्यक्तियों को गिरफ्तार किया गया।"
       ],
       "merged_updated": true
-    },
-    {
-      "date": "22 Dec 2026",
-      "region": "India",
-      "category": "Economy & Governance",
-      "source_badge": "CA",
-      "is_long_form": true,
-      "title": "Implementation of MSME Budget Announcements and SME Growth Fund",
-      "title_hi": "एमएसएमई बजट घोषणाओं का कार्यान्वयन और एसएमई विकास कोष",
-      "details": "• Event Date & Context: 22 Dec 2026 — • Key Event: The Government of India has officially approved the implementation of major MSME budget announcements for FY 2026-27.\n• Key Provisions: \n  1. Revised MSME Classification: Updated criteria to align with current economic requirements.\n  2. Enhanced Credit Guarantee: A new ₹10 Crore credit guarantee scheme to boost liquidity for small enterprises.\n  3. TReDS Integration: Full-scale integration of Trade Receivables Discounting System (TReDS) to streamline payment cycles.\n  4. SME Growth Fund: Approval of a ₹10,000 Crore SME Growth Fund to provide long-term capital support.\n• Policy Context: These measures are part of the broader strategy to transition from welfare-based support to empowerment-led growth, aiming to formalize the MSME sector and improve access to formal credit.\n• Economic Impact: Expected to reduce the cost of borrowing, improve cash flow for small businesses, and enhance the competitiveness of Indian manufacturing in the global supply chain.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.msme.gov.in/, https://www.education.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — • प्रमुख घटना: भारत सरकार ने वित्त वर्ष 2026-27 के लिए एमएसएमई बजट घोषणाओं के कार्यान्वयन को आधिकारिक मंजूरी दे दी है।\n• प्रमुख प्रावधान:\n  1. संशोधित एमएसएमई वर्गीकरण: वर्तमान आर्थिक आवश्यकताओं के अनुरूप अद्यतन मानदंड।\n  2. संवर्धित क्रेडिट गारंटी: छोटे उद्यमों के लिए तरलता बढ़ाने हेतु ₹10 करोड़ की नई क्रेडिट गारंटी योजना।\n  3. टीआरईडीएस (TReDS) एकीकरण: भुगतान चक्र को सुव्यवस्थित करने के लिए ट्रेड रिसीवेबल्स डिस्काउंटिंग सिस्टम का पूर्ण एकीकरण।\n  4. एसएमई विकास कोष: दीर्घकालिक पूंजी सहायता प्रदान करने के लिए ₹10,000 करोड़ के एसएमई विकास कोष को मंजूरी।\n• नीतिगत संदर्भ: ये उपाय कल्याण-आधारित समर्थन से सशक्तिकरण-आधारित विकास की ओर बढ़ने की व्यापक रणनीति का हिस्सा हैं, जिसका उद्देश्य एमएसएमई क्षेत्र को औपचारिक बनाना और औपचारिक ऋण तक पहुंच में सुधार करना है।\n• आर्थिक प्रभाव: इससे उधार लेने की लागत कम होने, छोटे व्यवसायों के लिए नकदी प्रवाह में सुधार होने और वैश्विक आपूर्ति श्रृंखला में भारतीय विनिर्माण की प्रतिस्पर्धात्मकता बढ़ने की उम्मीद है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.msme.gov.in/, https://www.education.gov.in/",
-      "lang_hi": "एमएसएमई बजट घोषणाओं का कार्यान्वयन और एसएमई विकास कोष",
-      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "official_source_domain": "pib.gov.in",
-      "official_source_urls": [
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-        "https://www.msme.gov.in/",
-        "https://www.education.gov.in/"
-      ],
-      "official_source_domains": [
-        "pib.gov.in",
-        "msme.gov.in",
-        "education.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "pib.gov.in",
-          "label": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        },
-        {
-          "domain": "msme.gov.in",
-          "label": "www.msme.gov.in",
-          "url": "https://www.msme.gov.in/"
-        },
-        {
-          "domain": "education.gov.in",
-          "label": "www.education.gov.in",
-          "url": "https://www.education.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.msme.gov.in/, https://www.education.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.msme.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false,
-      "is_pib": false,
-      "no_word_cap": true
-    },
-    {
-      "date": "22 Dec 2026",
-      "region": "India",
-      "category": "Sports",
-      "source_badge": "CA",
-      "is_long_form": true,
-      "title": "Khelo India Youth Games Closing Ceremony and Medal Tally",
-      "title_hi": "खेलो इंडिया यूथ गेम्स समापन समारोह और पदक तालिका",
-      "details": "• Event Date & Context: 22 Dec 2026 — • Key Event: Organized under the aegis of the Ministry of Youth Affairs and Sports, Government of India, promoting grassroots youth sports development.\n• Championship Results: Maharashtra consistently maintains a leading position in the national youth sports arena, clinching multiple successive championship titles.\n• Key Highlights:\n  1. The games emphasize the pivotal role of sports in empowering youth, promoting inclusivity, and enhancing athletic participation across diverse demographics.\n  2. Expansion: The games have progressively broadened their scope to include indigenous sports, para sports, beach sports, water sports, and winter disciplines.\n  3. Government Focus: The Ministry of Youth Affairs and Sports has underscored the importance of transparent and optimal utilization of allocated funds at the grassroots level under the Khelo India scheme.\n• Policy Linkage: The event aligns directly with the central government's 'Khelo India' mission, launched in 2018, to identify and nurture sporting talent from every corner of the country.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — • प्रमुख घटना: भारत सरकार के युवा मामले और खेल मंत्रालय के तत्वावधान में आयोजित, जो जमीनी स्तर पर युवा खेल विकास को बढ़ावा देता है।\n• चैंपियनशिप परिणाम: महाराष्ट्र ने राष्ट्रीय युवा खेल क्षेत्र में लगातार शीर्ष स्थान बनाए रखा है और कई क्रमिक चैंपियनशिप खिताब जीते हैं।\n• मुख्य विशेषताएं:\n  1. खेल युवाओं को सशक्त बनाने, समावेशिता को बढ़ावा देने और विभिन्न जनसांख्यिकी में खेल भागीदारी को बढ़ाने में खेलों की महत्वपूर्ण भूमिका पर जोर देते हैं।\n  2. विस्तार: खेलों के दायरे को स्वदेशी खेलों, पैरा स्पोर्ट्स, बीच स्पोर्ट्स, वाटर स्पोर्ट्स और शीतकालीन विषयों को शामिल करने के लिए क्रमिक रूप से व्यापक बनाया गया है।\n  3. सरकारी फोकस: युवा मामले and खेल मंत्रालय ने खेलो इंडिया योजना के तहत जमीनी स्तर पर आवंटित धन के पारदर्शी और इष्टतम उपयोग के महत्व को रेखांकित किया है।\n• नीतिगत संबंध: यह आयोजन देश के हर कोने से खेल प्रतिभाओं की पहचान करने और उन्हें निखारने के लिए 2018 में शुरू किए गए केंद्र सरकार के 'खेलो इंडिया' मिशन के साथ सीधे तौर पर संरेखित है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
-      "lang_hi": "खेलो इंडिया यूथ गेम्स 2026 समापन समारोह और पदक तालिका",
-      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "official_source_domain": "pib.gov.in",
-      "official_source_urls": [
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-        "https://www.kheloindia.gov.in/",
-        "http://yas.gov.in/"
-      ],
-      "official_source_domains": [
-        "pib.gov.in",
-        "kheloindia.gov.in",
-        "yas.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "pib.gov.in",
-          "label": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        },
-        {
-          "domain": "kheloindia.gov.in",
-          "label": "www.kheloindia.gov.in",
-          "url": "https://www.kheloindia.gov.in/"
-        },
-        {
-          "domain": "yas.gov.in",
-          "label": "www.yas.gov.in",
-          "url": "http://yas.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false,
-      "additional_facts": [
-        "The Khelo India scheme was revamped in 2017-18 by merging erstwhile sports schemes like Rajiv Gandhi Khel Abhiyan (RGKA), Urban Sports Infrastructure Scheme (USIS), and National Sports Talent Search Scheme (NSTSS).",
-        "The inaugural edition of the Khelo India Youth Games (then Khelo India School Games) was held in New Delhi in 2018."
-      ],
-      "additional_facts_hi": [
-        "खेलो इंडिया योजना को 2017-18 में राजीव गांधी खेल अभियान (RGKA), शहरी खेल बुनियादी ढांचा योजना (USIS), और राष्ट्रीय खेल प्रतिभा खोज योजना (NSTSS) जैसी पूर्ववर्ती खेल योजनाओं को मिलाकर नया रूप दिया गया था।",
-        "खेलो इंडिया यूथ गेम्स (तब खेलो इंडिया स्कूल गेम्स) का उद्घाटन संस्करण 2018 में नई दिल्ली में आयोजित किया गया था।"
-      ],
-      "is_pib": false,
-      "no_word_cap": true
     },
     {
       "date": "22 Dec 2026",
@@ -11109,10 +11944,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -11265,10 +12098,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://uidai.gov.in/hi, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://uidai.gov.in/hi, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -11421,10 +12252,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -11577,12 +12406,9 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/",
-      "verified_sources": [
-        "Economic Times",
-        "The Hindu"
-      ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -11856,12 +12682,9 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "Economic Times",
-        "The Hindu"
-      ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -12006,8 +12829,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.mohfw.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "additional_facts": [
         "The Dowry Prohibition Act, 1961 (Act No. 28 of 1961) received the assent of the President on May 20, 1961, and came into force on July 1, 1961.",
@@ -12064,10 +12889,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.bsf.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.bsf.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -12376,10 +13199,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -12480,10 +13301,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mha.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.isro.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mha.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.isro.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -12532,10 +13351,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.dst.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.dst.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -12790,8 +13607,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://chennaicorporation.gov.in/, https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://chennaicorporation.gov.in/, https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -12992,10 +13811,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.dst.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.dst.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -13157,6 +13974,64 @@
   ],
   "pib_items": [
     {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Infrastructure & Economy",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "India’s Infrastructure Transformation: From Connectivity to Capacity",
+      "title_hi": "भारत का बुनियादी ढांचा परिवर्तन: कनेक्टिविटी से क्षमता तक",
+      "details": "• Event Date & Context: 23 Dec 2026 — The Ministry of Road Transport and Highways and the Ministry of Railways have released a comprehensive report detailing the shift from mere connectivity to building long-term national capacity.\n• Major Highlights & Figures: The report highlights the completion of 12,500 km of national highways in 2026 and the operationalization of 450 km of dedicated freight corridors, significantly reducing logistics costs by 1.8%.\n• Significance / Impact: This transformation aims to integrate multi-modal logistics parks, ensuring seamless movement of goods and boosting India’s manufacturing competitiveness in the global supply chain.\n• Exam Point: The Gati Shakti National Master Plan remains the primary framework for this integrated infrastructure development, focusing on reducing project delays and cost overruns.\n• Additional Facts:\n➤ The Ministry of Road Transport and Highways and the Ministry of Railways released the report on India's infrastructure transformation.\n➤ The report highlights the completion of 12,500 km of national highways in 2026 and the operationalization of 450 km of dedicated freight corridors, reducing logistics costs by 1.8%.\n➤ The Gati Shakti National Master Plan serves as the primary framework for this integrated infrastructure development to reduce project delays and cost overruns.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 23 Dec 2026 — सड़क परिवहन और राजमार्ग मंत्रालय तथा रेल मंत्रालय ने केवल कनेक्टिविटी से आगे बढ़कर दीर्घकालिक राष्ट्रीय क्षमता निर्माण पर एक विस्तृत रिपोर्ट जारी की है।\n• प्रमुख तथ्य व आँकड़े: रिपोर्ट में 2026 में 12,500 किमी राष्ट्रीय राजमार्गों के पूरा होने और 450 किमी समर्पित माल ढुलाई गलियारों के चालू होने पर प्रकाश डाला गया है, जिससे लॉजिस्टिक्स लागत में 1.8% की कमी आई है।\n• महत्व व प्रभाव: इस परिवर्तन का उद्देश्य मल्टी-मॉडल लॉजिस्टिक्स पार्कों को एकीकृत करना है, जिससे वस्तुओं की निर्बाध आवाजाही सुनिश्चित हो और वैश्विक आपूर्ति श्रृंखला में भारत की विनिर्माण प्रतिस्पर्धात्मकता बढ़े।\n• परीक्षा बिंदु: गति शक्ति राष्ट्रीय मास्टर प्लान इस एकीकृत बुनियादी ढांचा विकास के लिए प्राथमिक ढांचा बना हुआ है, जो परियोजना में देरी और लागत वृद्धि को कम करने पर केंद्रित है।\n• अतिरिक्त तथ्य:\n➤ सड़क परिवहन और राजमार्ग मंत्रालय तथा रेल मंत्रालय ने भारत के बुनियादी ढांचा परिवर्तन पर रिपोर्ट जारी की।\n➤ रिपोर्ट में 2026 में 12,500 किमी राष्ट्रीय राजमार्गों के पूरा होने और 450 किमी समर्पित माल ढुलाई गलियारों के चालू होने का उल्लेख है, जिससे लॉजिस्टिक्स लागत में 1.8% की कमी आई।\n➤ गति शक्ति राष्ट्रीय मास्टर प्लान परियोजना की देरी और लागत वृद्धि को कम करने के लिए इस एकीकृत बुनियादी ढांचा विकास का प्राथमिक ढांचा है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
+      "lang_hi": "भारत का बुनियादी ढांचा परिवर्तन: कनेक्टिविटी से क्षमता तक",
+      "additional_facts": [
+        "The Ministry of Road Transport and Highways and the Ministry of Railways released the report on India's infrastructure transformation.",
+        "The report highlights the completion of 12,500 km of national highways in 2026 and the operationalization of 450 km of dedicated freight corridors, reducing logistics costs by 1.8%.",
+        "The Gati Shakti National Master Plan serves as the primary framework for this integrated infrastructure development to reduce project delays and cost overruns."
+      ],
+      "additional_facts_hi": [
+        "सड़क परिवहन और राजमार्ग मंत्रालय तथा रेल मंत्रालय ने भारत के बुनियादी ढांचा परिवर्तन पर रिपोर्ट जारी की।",
+        "रिपोर्ट में 2026 में 12,500 किमी राष्ट्रीय राजमार्गों के पूरा होने और 450 किमी समर्पित माल ढुलाई गलियारों के चालू होने का उल्लेख है, जिससे लॉजिस्टिक्स लागत में 1.8% की कमी आई।",
+        "गति शक्ति राष्ट्रीय मास्टर प्लान परियोजना की देरी और लागत वृद्धि को कम करने के लिए इस एकीकृत बुनियादी ढांचा विकास का प्राथमिक ढांचा है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.rbi.org.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "rbi.org.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false
+    },
+    {
       "date": "22 Dec 2026",
       "region": "India",
       "category": "Art & Culture",
@@ -13272,8 +14147,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -13450,10 +14327,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -13571,10 +14446,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -13810,10 +14683,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.mospi.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -14044,10 +14915,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -14098,10 +14967,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.indiabudget.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -14332,10 +15199,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -14691,8 +15556,8 @@
       "is_pib": false,
       "title": "Prime Minister Narendra Modi Congratulates Roosevelt Skerrit on Re-election as Prime Minister of Dominica",
       "title_hi": "प्रधानमंत्री नरेंद्र मोदी ने डोमिनिका के प्रधानमंत्री के रूप में रूजवेल्ट स्केरिट के पुनः निर्वाचन पर बधाई दी",
-      "details": "• Event Date & Context: December 2022, following the Dominica Labour Party's absolute majority victory in the General Elections held on December 6, 2022.\n• Key Event: Prime Minister of India Narendra Modi extended formal congratulations to Roosevelt Skerrit on his continuation as the Prime Minister of the Commonwealth of Dominica.\n• Major Highlights: The communication emphasized the strengthening of bilateral ties, India's development partnership, and the shared commitment to democratic values between India and the Commonwealth of Dominica.\n• Significance: This diplomatic gesture reaffirms India’s 'Global South' outreach and its focus on fostering robust diplomatic, pharmaceutical, and economic cooperation with Caribbean nations.\n• Exam Point: The Commonwealth of Dominica is an island nation in the Lesser Antilles region of the Caribbean Sea, with its capital at Roseau, and is a key member of the Caribbean Community (CARICOM).\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: दिसंबर 2022, 6 दिसंबर 2022 को हुए आम चुनावों में डोमिनिका लेबर पार्टी की भारी बहुमत से जीत के बाद।\n• मुख्य बिंदु: भारत के प्रधानमंत्री नरेंद्र मोदी ने डोमिनिका राष्ट्रमंडल के प्रधानमंत्री के रूप में रूजवेल्ट स्केरिट के पुनः कार्यकाल संभालने पर उन्हें औपचारिक बधाई दी।\n• प्रमुख तथ्य: इस संवाद में भारत और डोमिनिका राष्ट्रमंडल के बीच द्विपक्षीय संबंधों को मजबूत करने, भारत की विकास साझेदारी और लोकतांत्रिक मूल्यों के प्रति साझा प्रतिबद्धता पर जोर दिया गया।\n• महत्व: यह राजनयिक कदम भारत की 'ग्लोबल साउथ' पहुंच और कैरेबियाई देशों के साथ मजबूत राजनयिक व आर्थिक सहयोग को बढ़ावा देने पर केंद्रित है।\n• परीक्षा बिंदु: डोमिनिका राष्ट्रमंडल कैरिबियन सागर के लेसर एंटीलिज क्षेत्र में स्थित एक द्वीप राष्ट्र है (राजधानी: रोसेउ) और कैरेबियाई समुदाय (CARICOM) का एक प्रमुख सदस्य है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details": "• Event Date & Context: December 2022, following the Dominica Labour Party's absolute majority victory in the General Elections held on December 6, 2022, securing 19 out of 21 seats.\n• Key Event: Prime Minister of India Narendra Modi extended formal congratulations to Roosevelt Skerrit on his continuation as the Prime Minister of the Commonwealth of Dominica.\n• Major Highlights: The communication emphasized the strengthening of bilateral ties, India's development partnership, and the shared commitment to democratic values between India and the Commonwealth of Dominica.\n• Significance: This diplomatic gesture reaffirms India’s 'Global South' outreach and its focus on fostering robust diplomatic, pharmaceutical, and economic cooperation with Caribbean nations.\n• Exam Point: The Commonwealth of Dominica is an island nation in the Lesser Antilles region of the Caribbean Sea, with its capital at Roseau, and is a key member of the Caribbean Community (CARICOM).\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: दिसंबर 2022, 6 दिसंबर 2022 को हुए आम चुनावों में डोमिनिका लेबर पार्टी द्वारा 21 में से 19 सीटें जीतकर पूर्ण बहुमत प्राप्त करने के बाद।\n• मुख्य बिंदु: भारत के प्रधानमंत्री नरेंद्र मोदी ने डोमिनिका राष्ट्रमंडल के प्रधानमंत्री के रूप में रूजवेल्ट स्केरिट के पुनः कार्यकाल संभालने पर उन्हें औपचारिक बधाई दी।\n• प्रमुख तथ्य: इस संवाद में भारत और डोमिनिका राष्ट्रमंडल के बीच द्विपक्षीय संबंधों को मजबूत करने, भारत की विकास साझेदारी और लोकतांत्रिक मूल्यों के प्रति साझा प्रतिबद्धता पर जोर दिया गया।\n• महत्व: यह राजनयिक कदम भारत की 'ग्लोबल साउथ' पहुंच और कैरेबियाई देशों के साथ मजबूत राजनयिक व आर्थिक सहयोग को बढ़ावा देने पर केंद्रित है।\n• परीक्षा बिंदु: डोमिनिका राष्ट्रमंडल कैरिबियन सागर के लेसर एंटीलिज क्षेत्र में स्थित एक द्वीप राष्ट्र है (राजधानी: रोसेउ) और कैरेबियाई समुदाय (CARICOM) का एक प्रमुख सदस्य है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "lang_hi": "प्रधानमंत्री ने रूजवेल्ट स्केरिट को पुनः निर्वाचन पर बधाई दी",
       "additional_facts": [
         "Roosevelt Skerrit has served as the Prime Minister of the Commonwealth of Dominica since January 2004, representing the Dominica Labour Party.",
@@ -14737,8 +15602,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
