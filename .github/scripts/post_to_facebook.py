@@ -15,8 +15,8 @@ from render_card import render_post_tiles
 GRAPH_VERSION = "v27.0"
 STATE_FILE = Path(".github/fb_posted_ids.json")
 MAX_FB_CHARS = 6000
-MAX_POSTS_PER_RUN = int(os.environ.get("MAX_POSTS_PER_RUN", "3"))  # 0 = publish all new items in window
-POST_DELAY_SECONDS = float(os.environ.get("POST_DELAY_SECONDS", "60"))
+MAX_POSTS_PER_RUN = int(os.environ.get("MAX_POSTS_PER_RUN", "3"))  # 0 = publish all new posts in window
+POST_DELAY_SECONDS = float(os.environ.get("POST_DELAY_SECONDS", "20"))
 USE_IMAGE_TILES = os.environ.get("USE_IMAGE_TILES", "true").strip().lower() in {"1", "true", "yes"}
 MAX_AGE_HOURS = float(
     os.environ.get(
@@ -83,12 +83,10 @@ def is_within_window(date_str: str, max_age_hours: float) -> bool:
     if max_age_hours <= 0:
         return True
     dt = parse_item_date(date_str)
-    # Fail closed on missing/unparseable dates so old/undated backlog entries don't slip in.
     if dt is None:
         return False
     now_ist = datetime.now(IST)
     cutoff = now_ist - timedelta(hours=max_age_hours)
-    # Allow slight clock/timezone skew up to 12h into "today" for date-only strings.
     upper_bound = now_ist + timedelta(hours=12)
     return cutoff <= dt <= upper_bound
 
@@ -167,17 +165,17 @@ def build_header(region_label: str, category: str, kind_label: str) -> str:
     return "📌 " + " | ".join(parts)
 
 
-def build_qa_post(source_filename: str, default_label: str, item: dict) -> dict | None:
+def build_qa_posts(source_filename: str, default_label: str, item: dict) -> list[dict]:
     date_str = clean_text(item.get("date"))
     if not is_within_window(date_str, MAX_AGE_HOURS):
-        return None
+        return []
 
     q_en = clean_text(item.get("question"))
     q_hi = clean_text(item.get("question_hi"))
     a_en = clean_text(item.get("answer"))
     a_hi = clean_text(item.get("answer_hi"))
     if not (q_en and q_hi and a_en and a_hi):
-        return None
+        return []
 
     facts_en = clean_list(item.get("additional_facts"))
     facts_hi = clean_list(item.get("additional_facts_hi"))
@@ -200,77 +198,113 @@ def build_qa_post(source_filename: str, default_label: str, item: dict) -> dict 
 
     caption = trim_to_limit(f"{header}\n\n🇬🇧 {q_en}\n🇮🇳 {q_hi}\n\n{DISCLAIMER}", MAX_FB_CHARS)
     message = trim_to_limit("\n\n".join(parts), MAX_FB_CHARS)
-    tokens = normalize_tokens(f"{q_en} {a_en}")
-    return {
-        "id": make_entry_id(source_filename, "qa", date_str, q_en, q_hi),
-        "content_hash": make_content_hash("qa", f"{q_en} {a_en}", f"{q_hi} {a_hi}"),
-        "kind": "qa",
-        "kind_label": "Q&A",
-        "label": region_label,
-        "category": category,
-        "title_en": f"Q: {q_en}",
-        "title_hi": f"प्रश्न: {q_hi}",
-        "answer_en": a_en,
-        "answer_hi": a_hi,
-        "facts_en": facts_en,
-        "facts_hi": facts_hi,
-        "details_en": "",
-        "details_hi": "",
-        "message": message,
-        "caption": caption,
-        "tokens": sorted(tokens),
-        "date": date_str,
-    }
+    tokens = sorted(normalize_tokens(f"{q_en} {a_en}"))
+
+    return [
+        {
+            "id": make_entry_id(source_filename, "qa", date_str, q_en, q_hi),
+            "content_hash": make_content_hash("qa", f"{q_en} {a_en}", f"{q_hi} {a_hi}"),
+            "kind": "qa",
+            "lang": "bi",
+            "kind_label": "Q&A",
+            "label": region_label,
+            "category": category,
+            "title_en": f"Q: {q_en}",
+            "title_hi": f"प्रश्न: {q_hi}",
+            "answer_en": a_en,
+            "answer_hi": a_hi,
+            "facts_en": facts_en,
+            "facts_hi": facts_hi,
+            "details_en": "",
+            "details_hi": "",
+            "message": message,
+            "caption": caption,
+            "tokens": tokens,
+            "similarity_group": f"{source_filename}:qa",
+            "date": date_str,
+        }
+    ]
 
 
-def build_detailed_post(source_filename: str, default_label: str, item: dict) -> dict | None:
+def build_detailed_posts(source_filename: str, default_label: str, item: dict) -> list[dict]:
     date_str = clean_text(item.get("date"))
     if not is_within_window(date_str, MAX_AGE_HOURS):
-        return None
+        return []
 
     title_en = clean_text(item.get("title"))
     title_hi = clean_text(item.get("title_hi"))
     details_en = strip_pib_urls(clean_text(item.get("details")))
     details_hi = strip_pib_urls(clean_text(item.get("details_hi")))
     if not (title_en and title_hi and details_en and details_hi):
-        return None
+        return []
 
     region_label = map_region_label(clean_text(item.get("region")), source_filename, default_label)
     category = clean_text(item.get("category"))
-    header = build_header(region_label, category, "Detailed")
-
-    en_block = f"🇬🇧 {title_en}\n{details_en}"
-    hi_block = f"🇮🇳 {title_hi}\n{details_hi}"
     meta_line = f"🗓 {date_str}" if date_str else ""
+    base_id = make_entry_id(source_filename, "detailed", date_str, title_en, title_hi)
+    tokens = sorted(normalize_tokens(title_en))
+    sim_group = f"{source_filename}:detailed"
 
-    parts = [f"{header}\n{en_block}", hi_block]
-    if meta_line:
-        parts.append(meta_line)
-    parts.append(DISCLAIMER)
+    header_en = build_header(region_label, category, "Detailed • EN")
+    caption_en = trim_to_limit(f"{header_en}\n\n🇬🇧 {title_en}\n\n{DISCLAIMER}", MAX_FB_CHARS)
+    message_en = trim_to_limit(
+        "\n\n".join([p for p in [f"{header_en}\n🇬🇧 {title_en}\n{details_en}", meta_line, DISCLAIMER] if p]),
+        MAX_FB_CHARS,
+    )
 
-    caption = trim_to_limit(f"{header}\n\n🇬🇧 {title_en}\n🇮🇳 {title_hi}\n\n{DISCLAIMER}", MAX_FB_CHARS)
-    message = trim_to_limit("\n\n".join(parts), MAX_FB_CHARS)
-    tokens = normalize_tokens(title_en)
-    return {
-        "id": make_entry_id(source_filename, "detailed", date_str, title_en, title_hi),
-        "content_hash": make_content_hash("detailed", f"{title_en} {details_en}", f"{title_hi} {details_hi}"),
-        "kind": "detailed",
-        "kind_label": "Detailed",
-        "label": region_label,
-        "category": category,
-        "title_en": title_en,
-        "title_hi": title_hi,
-        "answer_en": "",
-        "answer_hi": "",
-        "facts_en": [],
-        "facts_hi": [],
-        "details_en": details_en,
-        "details_hi": details_hi,
-        "message": message,
-        "caption": caption,
-        "tokens": sorted(tokens),
-        "date": date_str,
-    }
+    header_hi = build_header(region_label, category, "Detailed • HI")
+    caption_hi = trim_to_limit(f"{header_hi}\n\n🇮🇳 {title_hi}\n\n{DISCLAIMER}", MAX_FB_CHARS)
+    message_hi = trim_to_limit(
+        "\n\n".join([p for p in [f"{header_hi}\n🇮🇳 {title_hi}\n{details_hi}", meta_line, DISCLAIMER] if p]),
+        MAX_FB_CHARS,
+    )
+
+    return [
+        {
+            "id": f"{base_id}:en",
+            "content_hash": make_content_hash("detailed_en", f"{title_en} {details_en}", ""),
+            "kind": "detailed_single",
+            "lang": "en",
+            "kind_label": "Detailed",
+            "label": region_label,
+            "category": category,
+            "title_en": title_en,
+            "title_hi": "",
+            "answer_en": "",
+            "answer_hi": "",
+            "facts_en": [],
+            "facts_hi": [],
+            "details_en": details_en,
+            "details_hi": "",
+            "message": message_en,
+            "caption": caption_en,
+            "tokens": tokens,
+            "similarity_group": sim_group,
+            "date": date_str,
+        },
+        {
+            "id": f"{base_id}:hi",
+            "content_hash": make_content_hash("detailed_hi", "", f"{title_hi} {details_hi}"),
+            "kind": "detailed_single",
+            "lang": "hi",
+            "kind_label": "Detailed",
+            "label": region_label,
+            "category": category,
+            "title_en": "",
+            "title_hi": title_hi,
+            "answer_en": "",
+            "answer_hi": "",
+            "facts_en": [],
+            "facts_hi": [],
+            "details_en": "",
+            "details_hi": details_hi,
+            "message": message_hi,
+            "caption": caption_hi,
+            "tokens": tokens,
+            "similarity_group": sim_group,
+            "date": date_str,
+        },
+    ]
 
 
 def load_posts_from_source(source_filename: str, default_label: str) -> list[dict]:
@@ -282,14 +316,12 @@ def load_posts_from_source(source_filename: str, default_label: str) -> list[dic
         return []
 
     posts: list[dict] = []
-    for key, builder in (("short_notes", build_qa_post), ("items", build_detailed_post)):
+    for key, builder in (("short_notes", build_qa_posts), ("items", build_detailed_posts)):
         entries = data.get(key)
         if isinstance(entries, list):
             for item in entries:
                 if isinstance(item, dict):
-                    built = builder(source_filename, default_label, item)
-                    if built:
-                        posts.append(built)
+                    posts.extend(builder(source_filename, default_label, item))
     return posts
 
 
@@ -315,16 +347,24 @@ def save_state(path: Path, posted_ids: set[str], content_hashes: set[str], poste
     path.parent.mkdir(parents=True, exist_ok=True)
     saved_state = {
         "posted_ids": sorted(posted_ids),
-        "content_hashes": sorted(content_hashes)[-2000:],
-        "fingerprints": posted_fps[-1000:],
+        "content_hashes": sorted(content_hashes)[-4000:],
+        "fingerprints": posted_fps[-1500:],
     }
     path.write_text(json.dumps(saved_state, indent=2) + "\n", encoding="utf-8")
 
 
-def is_similar_to_posted(tokens: set[str], posted_fps: list[dict], threshold: float) -> bool:
+def is_similar_to_posted(
+    tokens: set[str],
+    similarity_group: str,
+    posted_fps: list[dict],
+    threshold: float,
+) -> bool:
     if not tokens or threshold >= 1.0:
         return False
     for entry in posted_fps[-500:]:
+        # Allow the Hindi half of a Detailed item to match its own English half's tokens.
+        if entry.get("group") and entry.get("group") != similarity_group:
+            continue
         prev_tokens = set(entry.get("tokens", []))
         if jaccard_similarity(tokens, prev_tokens) >= threshold:
             return True
@@ -375,24 +415,32 @@ def publish_text_post(page_id: str, token: str, message: str) -> None:
     _check_graph_response(resp)
 
 
-def upload_unpublished_photo(page_id: str, token: str, image_path: Path) -> str:
+def upload_photo(page_id: str, token: str, image_path: Path, caption: str | None = None) -> str:
     url = f"https://graph.facebook.com/{GRAPH_VERSION}/{page_id}/photos"
+    data = {"access_token": token}
+    if caption is None:
+        data["published"] = "false"
+    else:
+        data["message"] = caption
     with image_path.open("rb") as fh:
         resp = requests.post(
             url,
-            data={"published": "false", "access_token": token},
+            data=data,
             files={"source": (image_path.name, fh, "image/png")},
             timeout=60,
         )
-    data = _check_graph_response(resp)
-    media_id = data.get("id")
+    resp_data = _check_graph_response(resp)
+    media_id = resp_data.get("id")
     if not media_id:
-        raise RuntimeError(f"Graph API photo upload missing id: {data}")
+        raise RuntimeError(f"Graph API photo upload missing id: {resp_data}")
     return str(media_id)
 
 
 def publish_photo_carousel(page_id: str, token: str, image_paths: list[Path], caption: str) -> None:
-    media_ids = [upload_unpublished_photo(page_id, token, p) for p in image_paths]
+    if len(image_paths) == 1:
+        upload_photo(page_id, token, image_paths[0], caption=caption)
+        return
+    media_ids = [upload_photo(page_id, token, p) for p in image_paths]
     attached_media = json.dumps([{"media_fbid": mid} for mid in media_ids])
     url = f"https://graph.facebook.com/{GRAPH_VERSION}/{page_id}/feed"
     resp = requests.post(
@@ -441,7 +489,7 @@ def main() -> None:
                         continue
 
                     token_set = set(post["tokens"])
-                    if is_similar_to_posted(token_set, posted_fps, SIMILARITY_THRESHOLD):
+                    if is_similar_to_posted(token_set, post["similarity_group"], posted_fps, SIMILARITY_THRESHOLD):
                         skipped_sim += 1
                         posted_ids.add(post_id)
                         content_hashes.add(content_hash)
@@ -456,10 +504,14 @@ def main() -> None:
 
                     posted_ids.add(post_id)
                     content_hashes.add(content_hash)
-                    posted_fps.append({"date": post["date"], "tokens": post["tokens"]})
+                    posted_fps.append({
+                        "date": post["date"],
+                        "group": post["similarity_group"],
+                        "tokens": post["tokens"],
+                    })
                     published_count += 1
                     state_dirty = True
-                    print(f"Published {post_id} [{post['label']}] tiles={USE_IMAGE_TILES}")
+                    print(f"Published {post_id} [{post['label']}/{post['lang']}] tiles={USE_IMAGE_TILES}")
                     save_state(STATE_FILE, posted_ids, content_hashes, posted_fps)
 
                     if POST_DELAY_SECONDS > 0:
