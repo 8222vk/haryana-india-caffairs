@@ -118,6 +118,8 @@
     "c_affairs.json:qa:a89267c265e22503",
     "c_affairs.json:qa:ae8c7938d254f603",
     "c_affairs.json:qa:b0e9ed5662c79b00",
+    "c_affairs.json:qa:b0e9ed5662c79b00:en",
+    "c_affairs.json:qa:b0e9ed5662c79b00:hi",
     "c_affairs.json:qa:bc21887a746dc58b",
     "c_affairs.json:qa:ccc2fec88351b598",
     "c_affairs.json:qa:cf8d7109f829ce56",
@@ -173,6 +175,7 @@
     "4f5c7e21e394e266",
     "4fbae70d0f8817fe",
     "547952e1faa0013d",
+    "55ae1b23760b16f9",
     "56adca20d9d73387",
     "58337e6c83b05344",
     "589de79ac9d9b116",
@@ -245,6 +248,7 @@
     "c7c7c4fb30b7a03b",
     "ca220eed779e9540",
     "cda664ef7a5ea01e",
+    "cdad995d2315a9a6",
     "d066b9f62b7fc742",
     "d13e7c07f11b8b94",
     "d14d9ab644440e3f",
@@ -2089,6 +2093,49 @@
         "games",
         "khelo",
         "youth"
+      ]
+    },
+    {
+      "date": "23 Dec 2026",
+      "group": "c_affairs.json:qa:en",
+      "tokens": [
+        "after",
+        "bank",
+        "hiatus",
+        "hiked",
+        "increase",
+        "marking",
+        "percent",
+        "percentage",
+        "rate",
+        "rbi",
+        "repo",
+        "reserve",
+        "three",
+        "what",
+        "year"
+      ]
+    },
+    {
+      "date": "23 Dec 2026",
+      "group": "c_affairs.json:qa:hi",
+      "tokens": [
+        "rbi",
+        "\u0905\u0902\u0924\u0930\u093e\u0932",
+        "\u0915\u0930\u0924\u0947",
+        "\u0915\u093f\u0924\u0928\u0947",
+        "\u0924\u0940\u0928",
+        "\u0926\u093f\u092f\u093e",
+        "\u092a\u094d\u0930\u0924\u093f\u0936\u0924",
+        "\u092c\u0922\u093c\u093e",
+        "\u092c\u093e\u0926",
+        "\u092c\u0948\u0902\u0915",
+        "\u092d\u093e\u0930\u0924\u0940\u092f",
+        "\u0930\u093f\u091c\u0930\u094d\u0935",
+        "\u0930\u0947\u092a\u094b",
+        "\u0935\u0943\u0926\u094d\u0927\u093f",
+        "\u0938\u093e\u0932",
+        "\u0939\u0941\u090f"
       ]
     }
   ]
