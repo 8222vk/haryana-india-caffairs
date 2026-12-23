@@ -161,7 +161,51 @@ def _build_detailed_single_html(post: dict) -> str:
 </html>"""
 
 
-def _build_qa_html(post: dict) -> str:
+def _build_qa_single_html(post: dict) -> str:
+    is_hi = post.get("lang") == "hi"
+    lang_badge = "HI / हिन्दी" if is_hi else "EN / English"
+    question = (post.get("title_hi") if is_hi else post.get("title_en")) or ""
+    answer = (post.get("answer_hi") if is_hi else post.get("answer_en")) or ""
+    facts = (post.get("facts_hi") if is_hi else post.get("facts_en")) or []
+    ans_label = "उत्तर" if is_hi else "ANSWER"
+    facts_label = "अतिरिक्त तथ्य" if is_hi else "ADDITIONAL FACTS"
+
+    facts_html = ""
+    if facts:
+        bullets = "\n".join(f'<div class="bullet">➤ {html.escape(f)}</div>' for f in facts[:3])
+        facts_html = f"""
+      <div class="box facts">
+        <div class="box-title">{html.escape(facts_label)}</div>
+        {bullets}
+      </div>"""
+
+    return f"""<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>{_base_styles()}</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="badges">{_badges_html(post, lang_badge)}</div>
+      <h1>{html.escape(question)}</h1>
+      <div class="box ans">
+        <div class="box-title">{html.escape(ans_label)}</div>
+        <p>{html.escape(answer)}</p>
+      </div>
+      {facts_html}
+      <div class="footer">
+        <span>Up to Date - Current Affairs</span>
+        <span>Verify on .gov.in / .nic.in</span>
+      </div>
+    </div>
+  </div>
+</body>
+</html>"""
+
+
+def _build_qa_bilingual_html(post: dict) -> str:
     facts_en = post.get("facts_en") or []
     facts_hi = post.get("facts_hi") or []
     facts_en_html = "\n".join(f'<div class="bullet">➤ {html.escape(f)}</div>' for f in facts_en[:3])
@@ -218,8 +262,10 @@ def render_post_tiles(post: dict, out_dir: Path) -> list[Path]:
     kind = post.get("kind")
     if kind == "detailed_single":
         html_content = _build_detailed_single_html(post)
+    elif kind == "qa_single":
+        html_content = _build_qa_single_html(post)
     else:
-        html_content = _build_qa_html(post)
+        html_content = _build_qa_bilingual_html(post)
 
     with sync_playwright() as p:
         browser = p.chromium.launch()
