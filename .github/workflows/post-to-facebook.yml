@@ -8,12 +8,12 @@ on:
       max_posts_per_run:
         description: "0 = all new in 36h window, or small cap (e.g. 3)"
         required: false
-        default: "3"
+        default: "0"
         type: string
       post_delay_seconds:
-        description: "Seconds between posts (e.g. 60)"
+        description: "Seconds between posts (e.g. 20)"
         required: false
-        default: "60"
+        default: "20"
         type: string
       use_image_tiles:
         description: "true = render EN/HI PNG tiles via Playwright, false = text post"
@@ -53,8 +53,8 @@ jobs:
         env:
           FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
           FACEBOOK_ACCESS_TOKEN: ${{ secrets.FACEBOOK_ACCESS_TOKEN }}
-          MAX_POSTS_PER_RUN: ${{ inputs.max_posts_per_run || '3' }}
-          POST_DELAY_SECONDS: ${{ inputs.post_delay_seconds || '60' }}
+          MAX_POSTS_PER_RUN: ${{ inputs.max_posts_per_run || '0' }}
+          POST_DELAY_SECONDS: ${{ inputs.post_delay_seconds || '20' }}
           USE_IMAGE_TILES: ${{ inputs.use_image_tiles || 'true' }}
           MAX_AGE_HOURS: "36"
           SIMILARITY_THRESHOLD: "0.72"
