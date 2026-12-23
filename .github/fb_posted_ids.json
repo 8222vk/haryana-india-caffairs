@@ -1,8 +1,17 @@
 {
   "posted_ids": [
     "c_affairs.json:detailed:0d3e3da42a261686",
+    "c_affairs.json:detailed:0d3e3da42a261686:en",
+    "c_affairs.json:detailed:0d3e3da42a261686:hi",
     "c_affairs.json:detailed:20fc7e87bd4c2633",
+    "c_affairs.json:detailed:20fc7e87bd4c2633:en",
+    "c_affairs.json:detailed:20fc7e87bd4c2633:hi",
+    "c_affairs.json:detailed:6bb13d7f808b5af3:en",
+    "c_affairs.json:detailed:6bb13d7f808b5af3:hi",
+    "c_affairs.json:detailed:79cc7bc87e330020:en",
     "c_affairs.json:detailed:b45642a93799a1fa",
+    "c_affairs.json:detailed:b45642a93799a1fa:en",
+    "c_affairs.json:detailed:b45642a93799a1fa:hi",
     "c_affairs.json:qa:035992d58a64022a",
     "c_affairs.json:qa:05d1b6e7356489bb",
     "c_affairs.json:qa:072f9ae2d60122bb",
@@ -58,6 +67,7 @@
   ],
   "content_hashes": [
     "0c417ab32ef60930",
+    "101444780e8c3740",
     "15befd6392d1fee8",
     "1640ccd323186ffb",
     "1e42da71846fa03c",
@@ -77,6 +87,7 @@
     "6057c32ed88fb099",
     "63d32619ccd94d7c",
     "66535d72e3900be7",
+    "6698ecde9df6e2c3",
     "680d5843e0633eae",
     "6d3e2ac1b435935a",
     "6e0171e1bed468a6",
@@ -89,23 +100,30 @@
     "93c223edcdb11c45",
     "9707636ceb8d6838",
     "97a36e835180eef9",
+    "99afbfd6b5097c10",
     "9dd12caf3722610a",
+    "9e1dcfae9322a4ca",
     "9e25880f5e04a582",
     "a34e88f905b8bf14",
+    "a80b530b3c2bc4bc",
     "a9f80dea7c1506b4",
     "addf0786ee87b9d6",
     "b1bdee013c15ab0f",
+    "b3798a1e1b434ed3",
     "bc1f862775f14a44",
+    "bd9584d184f82cb3",
     "c28577f520e7769e",
     "c4cc64d90f9cfb68",
     "c7c7c4fb30b7a03b",
     "ca220eed779e9540",
+    "d13e7c07f11b8b94",
     "d88224795959830b",
     "d98e5a770b5d0f54",
     "e0a7b5dc49dca2a9",
     "e1b938ebf1436cd2",
     "e4838155f4b65c83",
     "ea885d4adbb028d2",
+    "f0543e44cb00b788",
     "f233c7fe72c81173",
     "f2df26656ce547db",
     "f5f08a2b721966f7",
@@ -1381,6 +1399,29 @@
         "reveal",
         "review",
         "vote"
+      ]
+    },
+    {
+      "date": "23 Dec 2026",
+      "group": "c_affairs.json:detailed",
+      "tokens": [
+        "corporation",
+        "haryana",
+        "healthcare",
+        "metro",
+        "outlay"
+      ]
+    },
+    {
+      "date": "23 Dec 2026",
+      "group": "c_affairs.json:detailed",
+      "tokens": [
+        "cmr",
+        "concerns",
+        "deadline",
+        "karnal",
+        "millers",
+        "rice"
       ]
     }
   ]
