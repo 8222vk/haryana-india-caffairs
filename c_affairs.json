@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-23T12:00:45.935772+05:30",
-  "last_updated_ist": "23 Dec 2026, 12:00 PM IST",
+  "last_successful_run_ist": "2026-12-23T18:00:47.992241+05:30",
+  "last_updated_ist": "23 Dec 2026, 06:00 PM IST",
   "incremental_lookback_hours": 6,
   "window": "16 Dec 2026 to 23 Dec 2026",
   "short_notes_window": "16 Dec 2026 to 23 Dec 2026",
@@ -11,20 +11,45 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (16 Dec 2026 to 23 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 183,
-  "total_count": 125,
+  "short_notes_count": 186,
+  "total_count": 128,
   "long_form_count": 50,
-  "pib_count": 41,
+  "pib_count": 43,
   "short_notes_official_links": [
     {
-      "domain": "moef.gov.in",
-      "label": "www.moef.gov.in",
-      "url": "https://moef.gov.in/"
+      "domain": "mohfw.gov.in",
+      "label": "www.mohfw.gov.in",
+      "url": "https://www.mohfw.gov.in/"
+    },
+    {
+      "domain": "icmr.gov.in",
+      "label": "www.icmr.gov.in",
+      "url": "https://www.icmr.gov.in/"
+    },
+    {
+      "domain": "haryana.gov.in",
+      "label": "www.haryana.gov.in",
+      "url": "https://www.haryana.gov.in"
+    },
+    {
+      "domain": "commerce.gov.in",
+      "label": "www.commerce.gov.in",
+      "url": "https://www.commerce.gov.in/"
     },
     {
       "domain": "pib.gov.in",
       "label": "www.pib.gov.in",
       "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+    },
+    {
+      "domain": "indiacode.gov.in",
+      "label": "www.indiacode.gov.in",
+      "url": "https://indiacode.gov.in"
+    },
+    {
+      "domain": "moef.gov.in",
+      "label": "www.moef.gov.in",
+      "url": "https://moef.gov.in/"
     },
     {
       "domain": "education.gov.in",
@@ -35,21 +60,6 @@
       "domain": "india.gov.in",
       "label": "www.india.gov.in",
       "url": "https://www.india.gov.in/"
-    },
-    {
-      "domain": "haryana.gov.in",
-      "label": "www.haryana.gov.in",
-      "url": "https://www.haryana.gov.in"
-    },
-    {
-      "domain": "mohfw.gov.in",
-      "label": "www.mohfw.gov.in",
-      "url": "https://www.mohfw.gov.in/"
-    },
-    {
-      "domain": "icmr.gov.in",
-      "label": "www.icmr.gov.in",
-      "url": "https://www.icmr.gov.in/"
     },
     {
       "domain": "meity.gov.in",
@@ -97,19 +107,9 @@
       "url": "https://haryanaassembly.gov.in/"
     },
     {
-      "domain": "indiacode.gov.in",
-      "label": "www.indiacode.gov.in",
-      "url": "https://indiacode.gov.in"
-    },
-    {
       "domain": "mod.gov.in",
       "label": "www.mod.gov.in",
       "url": "https://www.mod.gov.in/"
-    },
-    {
-      "domain": "commerce.gov.in",
-      "label": "www.commerce.gov.in",
-      "url": "https://www.commerce.gov.in/"
     },
     {
       "domain": "indiabudget.gov.in",
@@ -143,13 +143,15 @@
     }
   ],
   "short_notes_official_urls": [
-    "https://moef.gov.in/",
-    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-    "https://www.education.gov.in/",
-    "https://www.india.gov.in/",
-    "https://www.haryana.gov.in",
     "https://www.mohfw.gov.in/",
     "https://www.icmr.gov.in/",
+    "https://www.haryana.gov.in",
+    "https://www.commerce.gov.in/",
+    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+    "https://indiacode.gov.in",
+    "https://moef.gov.in/",
+    "https://www.education.gov.in/",
+    "https://www.india.gov.in/",
     "https://www.meity.gov.in/",
     "https://www.dst.gov.in/",
     "https://agriwelfare.gov.in/",
@@ -159,9 +161,7 @@
     "https://www.rbi.org.in/",
     "https://csharyana.gov.in/",
     "https://haryanaassembly.gov.in/",
-    "https://indiacode.gov.in",
     "https://www.mod.gov.in/",
-    "https://www.commerce.gov.in/",
     "https://www.indiabudget.gov.in/",
     "https://www.greentribunal.gov.in/",
     "https://www.sci.gov.in/",
@@ -172,6 +172,164 @@
   "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body, ministry, or official authority. It is made only for educational purposes. Always verify government schemes, policies, dates, and information through official government websites. We provide some links so you can verify information, and you can also verify information from other official government websites on your own.",
   "short_notes_disclaimer_hi": "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था, मंत्रालय या आधिकारिक प्राधिकरण का प्रतिनिधित्व नहीं करता है। यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, नीतियों, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट के माध्यम से पुष्टि करें। सुविधा के लिए हम कुछ लिंक देते हैं, और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं जानकारी सत्यापित कर सकते हैं।",
   "short_notes": [
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Education",
+      "question": "The Union government has approved the third phase of a scheme to expand postgraduate medical seats by how many numbers?",
+      "question_hi": "केंद्र सरकार ने स्नातकोत्तर चिकित्सा सीटों का विस्तार करने के लिए किस योजना के तीसरे चरण को मंजूरी दी है, जिसमें कितनी सीटें बढ़ाई जाएंगी?",
+      "answer": "5,000 seats",
+      "answer_hi": "5,000 सीटें",
+      "text": "The Union government has approved the third phase of a scheme to expand postgraduate medical seats by how many numbers?",
+      "text_hi": "केंद्र सरकार ने स्नातकोत्तर चिकित्सा सीटों का विस्तार करने के लिए किस योजना के तीसरे चरण को मंजूरी दी है, जिसमें कितनी सीटें बढ़ाई जाएंगी?",
+      "additional_facts": [
+        "This initiative is part of the government's effort to address the shortage of specialists in the healthcare sector.",
+        "The expansion is expected to improve the doctor-patient ratio across India."
+      ],
+      "additional_facts_hi": [
+        "यह पहल स्वास्थ्य सेवा क्षेत्र में विशेषज्ञों की कमी को दूर करने के सरकार के प्रयास का हिस्सा है।",
+        "इस विस्तार से पूरे भारत में डॉक्टर-रोगी अनुपात में सुधार होने की उम्मीद है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Culture & Heritage",
+      "question": "Approximately how many students participated in the recitation of Bhagavad Gita verses at the International Gita Jayanti Festival in Kurukshetra?",
+      "question_hi": "कुरुक्षेत्र में अंतर्राष्ट्रीय गीता जयंती महोत्सव के दौरान लगभग कितने छात्रों ने भगवद गीता के श्लोकों का पाठ किया?",
+      "answer": "27,000 students",
+      "answer_hi": "27,000 छात्र",
+      "text": "Approximately how many students participated in the recitation of Bhagavad Gita verses at the International Gita Jayanti Festival in Kurukshetra?",
+      "text_hi": "कुरुक्षेत्र में अंतर्राष्ट्रीय गीता जयंती महोत्सव के दौरान लगभग कितने छात्रों ने भगवद गीता के श्लोकों का पाठ किया?",
+      "additional_facts": [
+        "The event highlights Kurukshetra's historical significance as the birthplace of the Bhagavad Gita.",
+        "The International Gita Jayanti Festival is a major annual cultural event promoted by the Haryana government."
+      ],
+      "additional_facts_hi": [
+        "यह कार्यक्रम भगवद गीता के जन्मस्थान के रूप में कुरुक्षेत्र के ऐतिहासिक महत्व को उजागर करता है।",
+        "अंतर्राष्ट्रीय गीता जयंती महोत्सव हरियाणा सरकार द्वारा प्रचारित एक प्रमुख वार्षिक सांस्कृतिक कार्यक्रम है।"
+      ],
+      "verified_sources": [],
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Economy & Trade",
+      "question": "Which city has been selected to host the opening rounds of the FIDE World Chess Championship/Total Chess World Championship events in upcoming editions, aligning with agreements announced following meetings with chess legend Viswanathan Anand and the Government of Tamil Nadu?",
+      "question_hi": "शतरंज के दिग्गज विश्वनाथन आनंद और तमिलनाडु सरकार के साथ बैठकों के बाद घोषित समझौतों के तहत, आगामी संस्करणों में FIDE विश्व शतरंज चैंपियनशिप/टोटल शतरंज विश्व चैंपियनशिप के शुरुआती दौर की मेजबानी के लिए किस शहर को चुना गया है?",
+      "answer": "Chennai, Tamil Nadu",
+      "answer_hi": "चेन्नई, तमिलनाडु",
+      "text": "Which city has been selected to host the opening rounds of the FIDE World Chess Championship/Total Chess World Championship events in upcoming editions, aligning with agreements announced following meetings with chess legend Viswanathan Anand and the Government of Tamil Nadu?",
+      "text_hi": "शतरंज के दिग्गज विश्वनाथन आनंद और तमिलनाडु सरकार के साथ बैठकों के बाद घोषित समझौतों के तहत, आगामी संस्करणों में FIDE विश्व शतरंज चैंपियनशिप/टोटल शतरंज विश्व चैंपियनशिप के शुरुआती दौर की मेजबानी के लिए किस शहर को चुना गया है?",
+      "additional_facts": [
+        "The official announcement followed strategic discussions between FIDE representatives, chess legend Viswanathan Anand, and the Government of Tamil Nadu.",
+        "Chennai is officially recognized as the 'Chess Capital of India' due to its rich legacy and hosting of prestigious international events like the 44th Chess Olympiad 2022."
+      ],
+      "additional_facts_hi": [
+        "आधिकारिक घोषणा FIDE प्रतिनिधियों, शतरंज के दिग्गज विश्वनाथन आनंद और तमिलनाडु सरकार के बीच रणनीतिक चर्चा के बाद हुई।",
+        "चेन्नई को इसकी समृद्ध विरासत और 44वें शतरंज ओलंपियाड 2022 जैसे प्रतिष्ठित अंतरराष्ट्रीय आयोजनों की मेजबानी के कारण आधिकारिक तौर पर 'भारत की शतरंज राजधानी' के रूप में मान्यता प्राप्त है।"
+      ],
+      "verified_sources": [
+        "Economic Times",
+        "The Hindu"
+      ],
+      "cross_verified": true
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Infrastructure",
+      "question": "Japan has extended a loan of how much amount for the development of new Delhi Metro lines?",
+      "question_hi": "जापान ने दिल्ली मेट्रो की नई लाइनों के विकास के लिए कितनी राशि का ऋण दिया है?",
+      "answer": "¥111.949 billion",
+      "answer_hi": "111.949 बिलियन येन",
+      "text": "Japan has extended a loan of how much amount for the development of new Delhi Metro lines?",
+      "text_hi": "जापान ने दिल्ली मेट्रो की नई लाइनों के विकास के लिए कितनी राशि का ऋण दिया है?",
+      "additional_facts": [
+        "The loan is provided through the Japan International Cooperation Agency (JICA).",
+        "JICA has been a long-term partner in the expansion of the Delhi Metro network since its inception."
+      ],
+      "additional_facts_hi": [
+        "यह ऋण जापान इंटरनेशनल कोऑपरेशन एजेंसी (JICA) के माध्यम से प्रदान किया गया है।",
+        "JICA अपनी स्थापना के बाद से दिल्ली मेट्रो नेटवर्क के विस्तार में एक दीर्घकालिक भागीदार रहा है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Governance",
+      "question": "Which city witnessed an emergency landing of Haryana Chief Minister Nayab Saini's helicopter on December 23, 2026, due to adverse weather conditions?",
+      "question_hi": "23 दिसंबर 2026 को खराब मौसम के कारण हरियाणा के मुख्यमंत्री नायब सैनी के हेलीकॉप्टर की आपातकालीन लैंडिंग किस शहर में हुई?",
+      "answer": "Rohtak",
+      "answer_hi": "रोहतक",
+      "text": "Which city witnessed an emergency landing of Haryana Chief Minister Nayab Saini's helicopter on December 23, 2026, due to adverse weather conditions?",
+      "text_hi": "23 दिसंबर 2026 को खराब मौसम के कारण हरियाणा के मुख्यमंत्री नायब सैनी के हेलीकॉप्टर की आपातकालीन लैंडिंग किस शहर में हुई?",
+      "additional_facts": [
+        "The emergency landing was necessitated by dense fog and poor visibility conditions across the state.",
+        "Rohtak is home to the Post Graduate Institute of Medical Sciences (PGIMS), which is currently undergoing a major faculty recruitment drive."
+      ],
+      "additional_facts_hi": [
+        "आपातकालीन लैंडिंग राज्य भर में घने कोहरे और कम दृश्यता के कारण आवश्यक हो गई थी।",
+        "रोहतक पोस्ट ग्रेजुएट इंस्टीट्यूट ऑफ मेडिकल साइंसेज (PGIMS) का घर है, जहाँ वर्तमान में एक बड़ा संकाय भर्ती अभियान चल रहा है।"
+      ],
+      "verified_sources": [],
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Education",
+      "question": "How many faculty positions have been advertised by Rohtak Health University for PGIMS and PGIDS to address the ongoing faculty crunch?",
+      "question_hi": "रोहतक स्वास्थ्य विश्वविद्यालय ने संकाय की कमी को दूर करने के लिए PGIMS और PGIDS के लिए कितने संकाय पदों का विज्ञापन जारी किया है?",
+      "answer": "154 faculty positions",
+      "answer_hi": "154 संकाय पद",
+      "text": "How many faculty positions have been advertised by Rohtak Health University for PGIMS and PGIDS to address the ongoing faculty crunch?",
+      "text_hi": "रोहतक स्वास्थ्य विश्वविद्यालय ने संकाय की कमी को दूर करने के लिए PGIMS और PGIDS के लिए कितने संकाय पदों का विज्ञापन जारी किया है?",
+      "additional_facts": [
+        "The recruitment drive aims to strengthen the medical education infrastructure in Haryana.",
+        "PGIMS and PGIDS are the premier medical and dental institutions under the Rohtak Health University."
+      ],
+      "additional_facts_hi": [
+        "भर्ती अभियान का उद्देश्य हरियाणा में चिकित्सा शिक्षा के बुनियादी ढांचे को मजबूत करना है।",
+        "PGIMS और PGIDS रोहतक स्वास्थ्य विश्वविद्यालय के तहत प्रमुख चिकित्सा और दंत चिकित्सा संस्थान हैं।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Law & Order",
+      "question": "From which district jail in Haryana did three undertrial prisoners escape on December 23, 2026, taking advantage of dense fog?",
+      "question_hi": "23 दिसंबर 2026 को घने कोहरे का फायदा उठाकर हरियाणा की किस जिला जेल से तीन विचाराधीन कैदी फरार हो गए?",
+      "answer": "Jind District Jail",
+      "answer_hi": "जींद जिला जेल",
+      "text": "From which district jail in Haryana did three undertrial prisoners escape on December 23, 2026, taking advantage of dense fog?",
+      "text_hi": "23 दिसंबर 2026 को घने कोहरे का फायदा उठाकर हरियाणा की किस जिला जेल से तीन विचाराधीन कैदी फरार हो गए?",
+      "additional_facts": [
+        "The escape was discovered during the morning head count, prompting the formation of special police teams for tracking.",
+        "Dense fog has been a recurring challenge for security surveillance in Haryana during the winter months."
+      ],
+      "additional_facts_hi": [
+        "फरार होने का पता सुबह की गिनती के दौरान चला, जिसके बाद पुलिस ने विशेष टीमें गठित कीं।",
+        "सर्दियों के महीनों के दौरान हरियाणा में सुरक्षा निगरानी के लिए घना कोहरा एक आवर्ती चुनौती रही है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
     {
       "date": "23 Dec 2026",
       "region": "India",
@@ -245,12 +403,12 @@
       "date": "23 Dec 2026",
       "region": "Haryana",
       "category": "Infrastructure",
-      "question": "Which major railway infrastructure project in Haryana, implemented by the Haryana Rail Infrastructure Development Corporation (HRIDC), has officially entered its construction phase following the award of two major civil work contracts?",
-      "question_hi": "हरियाणा रेल अवसंरचना विकास निगम (HRIDC) द्वारा कार्यान्वित हरियाणा की किस प्रमुख रेलवे बुनियादी ढांचा परियोजना ने दो बड़े सिविल कार्य अनुबंध दिए जाने के बाद आधिकारिक तौर पर निर्माण चरण में प्रवेश कर लिया है?",
-      "answer": "The Rs 5,617-crore Haryana Orbital Rail Corridor (HORC) project.",
-      "answer_hi": "5,617 करोड़ रुपये की हरियाणा ऑर्बिटल रेल कॉरिडोर (HORC) परियोजना।",
-      "text": "Which major railway infrastructure project in Haryana, implemented by the Haryana Rail Infrastructure Development Corporation (HRIDC), has officially entered its construction phase following the award of two major civil work contracts?",
-      "text_hi": "हरियाणा रेल अवसंरचना विकास निगम (HRIDC) द्वारा कार्यान्वित हरियाणा की किस प्रमुख रेलवे बुनियादी ढांचा परियोजना ने दो बड़े सिविल कार्य अनुबंध दिए जाने के बाद आधिकारिक तौर पर निर्माण चरण में प्रवेश कर लिया है?",
+      "question": "Which major railway infrastructure project in Haryana, implemented by the Haryana Rail Infrastructure Development Corporation (HRIDC) as a joint venture between the Ministry of Railways and the Government of Haryana, officially entered its construction phase with a sanctioned cost of Rs 5,617 crore?",
+      "question_hi": "रेल मंत्रालय और हरियाणा सरकार के बीच एक संयुक्त उद्यम के रूप में हरियाणा रेल अवसंरचना विकास निगम (HRIDC) द्वारा कार्यान्वित हरियाणा की किस प्रमुख रेलवे बुनियादी ढांचा परियोजना ने 5,617 करोड़ रुपये की स्वीकृत लागत के साथ आधिकारिक तौर पर अपने निर्माण चरण में प्रवेश किया?",
+      "answer": "The Rs 5,617-crore Haryana Orbital Rail Corridor (HORC) project, implemented by the Haryana Rail Infrastructure Development Corporation (HRIDC).",
+      "answer_hi": "हरियाणा रेल अवसंरचना विकास निगम (HRIDC) द्वारा कार्यान्वित 5,617 करोड़ रुपये की हरियाणा ऑर्बिटल रेल कॉरिडोर (HORC) परियोजना।",
+      "text": "Which major railway infrastructure project in Haryana, implemented by the Haryana Rail Infrastructure Development Corporation (HRIDC) as a joint venture between the Ministry of Railways and the Government of Haryana, officially entered its construction phase with a sanctioned cost of Rs 5,617 crore?",
+      "text_hi": "रेल मंत्रालय और हरियाणा सरकार के बीच एक संयुक्त उद्यम के रूप में हरियाणा रेल अवसंरचना विकास निगम (HRIDC) द्वारा कार्यान्वित हरियाणा की किस प्रमुख रेलवे बुनियादी ढांचा परियोजना ने 5,617 करोड़ रुपये की स्वीकृत लागत के साथ आधिकारिक तौर पर अपने निर्माण चरण में प्रवेश किया?",
       "additional_facts": [
         "The HORC project is a 121.7 km long double-line electrified railway track connecting Palwal to Sonipat via Sohna, Manesar, and Kharkhoda.",
         "The project is designed to decongest the Delhi rail network by providing a high-speed freight and passenger bypass for the National Capital Region (NCR)."
@@ -264,29 +422,6 @@
         "LiveMint"
       ],
       "cross_verified": true
-    },
-    {
-      "date": "23 Dec 2026",
-      "region": "India",
-      "category": "Education",
-      "question": "How many total new postgraduate (PG) medical seats have been approved by the Union Cabinet nationwide to address the shortage of specialists, including those under CSS Phase III?",
-      "question_hi": "विशेषज्ञों की कमी को दूर करने के लिए केंद्रीय मंत्रिमंडल ने देश भर में कुल कितनी नई स्नातकोत्तर (PG) मेडिकल सीटों को मंजूरी दी है, जिसमें CSS चरण III के तहत शामिल सीटें भी शामिल हैं?",
-      "answer": "5,000 postgraduate medical seats.",
-      "answer_hi": "5,000 स्नातकोत्तर मेडिकल सीटें।",
-      "text": "How many total new postgraduate (PG) medical seats have been approved by the Union Cabinet nationwide to address the shortage of specialists, including those under CSS Phase III?",
-      "text_hi": "विशेषज्ञों की कमी को दूर करने के लिए केंद्रीय मंत्रिमंडल ने देश भर में कुल कितनी नई स्नातकोत्तर (PG) मेडिकल सीटों को मंजूरी दी है, जिसमें CSS चरण III के तहत शामिल सीटें भी शामिल हैं?",
-      "additional_facts": [
-        "Out of the total, 2,498 new PG medical seats were cleared across seven states and UTs under CSS (Centrally Sponsored Scheme) Phase III.",
-        "The initiative is designed to significantly boost medical specialist availability across government healthcare institutions."
-      ],
-      "additional_facts_hi": [
-        "कुल सीटों में से, केंद्रीय प्रायोजित योजना (CSS) चरण III के तहत सात राज्यों और केंद्र शासित प्रदेशों में 2,498 नई पीजी मेडिकल सीटें मंजूर की गई हैं।",
-        "इस पहल का उद्देश्य सरकारी स्वास्थ्य संस्थानों में मेडिकल विशेषज्ञों की उपलब्धता को काफी बढ़ाना है।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
     },
     {
       "date": "23 Dec 2026",
@@ -819,12 +954,12 @@
       "date": "22 Dec 2026",
       "region": "India",
       "category": "Sports",
-      "question": "Which ministry reconstituted the Mission Olympic Cell (MOC) under the Target Olympic Podium Scheme (TOPS) to streamline India's preparations for the 2028 Los Angeles Olympics?",
-      "question_hi": "किस मंत्रालय ने 2028 लॉस एंजिल्स ओलंपिक के लिए भारत की तैयारियों को सुव्यवस्थित करने हेतु टारगेट ओलंपिक पोडियम स्कीम (TOPS) के तहत मिशन ओलंपिक सेल (MOC) का पुनर्गठन किया है?",
+      "question": "Which specific Union ministry reconstituted the Mission Olympic Cell (MOC) under the Target Olympic Podium Scheme (TOPS) to streamline India's elite sports preparations for the 2028 Los Angeles Olympics?",
+      "question_hi": "2028 लॉस एंजिल्स ओलंपिक के लिए भारत की कुलीन खेल तैयारियों को सुव्यवस्थित करने हेतु किस विशिष्ट केंद्रीय मंत्रालय ने टारगेट ओलंपिक पोडियम स्कीम (TOPS) के तहत मिशन ओलंपिक सेल (MOC) का पुनर्गठन किया?",
       "answer": "Ministry of Youth Affairs and Sports (MYAS), Government of India.",
       "answer_hi": "युवा मामले और खेल मंत्रालय (MYAS), भारत सरकार।",
-      "text": "Which ministry reconstituted the Mission Olympic Cell (MOC) under the Target Olympic Podium Scheme (TOPS) to streamline India's preparations for the 2028 Los Angeles Olympics?",
-      "text_hi": "किस मंत्रालय ने 2028 लॉस एंजिल्स ओलंपिक के लिए भारत की तैयारियों को सुव्यवस्थित करने हेतु टारगेट ओलंपिक पोडियम स्कीम (TOPS) के तहत मिशन ओलंपिक सेल (MOC) का पुनर्गठन किया है?",
+      "text": "Which specific Union ministry reconstituted the Mission Olympic Cell (MOC) under the Target Olympic Podium Scheme (TOPS) to streamline India's elite sports preparations for the 2028 Los Angeles Olympics?",
+      "text_hi": "2028 लॉस एंजिल्स ओलंपिक के लिए भारत की कुलीन खेल तैयारियों को सुव्यवस्थित करने हेतु किस विशिष्ट केंद्रीय मंत्रालय ने टारगेट ओलंपिक पोडियम स्कीम (TOPS) के तहत मिशन ओलंपिक सेल (MOC) का पुनर्गठन किया?",
       "additional_facts": [
         "The MOC is chaired by the Director General of the Sports Authority of India (SAI).",
         "The cell is responsible for the identification of elite athletes, approval of customized training programs, and sanctioning of financial assistance for international competitions."
@@ -1510,12 +1645,12 @@
       "date": "22 Dec 2026",
       "region": "India",
       "category": "Economy & Banking",
-      "question": "Under Section 21 and Section 35A of the Banking Regulation Act, 1949, what specific regulatory directive did the Reserve Bank of India (RBI) issue to banks and NBFCs regarding gold loan portfolios?",
-      "question_hi": "बैंकिंग विनियमन अधिनियम, 1949 की धारा 21 और धारा 35A के तहत, भारतीय रिजर्व बैंक (RBI) ने बैंकों और NBFCs को स्वर्ण ऋण पोर्टफोलियो के संबंध में क्या विशिष्ट विनियामक निर्देश जारी किया?",
-      "answer": "RBI directed lenders to ensure strict adherence to Loan-to-Value (LTV) ratios and to prioritize transparent, systematic recovery processes over immediate auctioning of pledged gold ornaments.",
-      "answer_hi": "RBI ने ऋणदाताओं को ऋण-से-मूल्य (LTV) अनुपात का सख्ती से पालन सुनिश्चित करने और गिरवी रखे गए सोने के आभूषणों की तत्काल नीलामी के बजाय पारदर्शी, व्यवस्थित वसूली प्रक्रियाओं को प्राथमिकता देने का निर्देश दिया।",
-      "text": "Under Section 21 and Section 35A of the Banking Regulation Act, 1949, what specific regulatory directive did the Reserve Bank of India (RBI) issue to banks and NBFCs regarding gold loan portfolios?",
-      "text_hi": "बैंकिंग विनियमन अधिनियम, 1949 की धारा 21 और धारा 35A के तहत, भारतीय रिजर्व बैंक (RBI) ने बैंकों और NBFCs को स्वर्ण ऋण पोर्टफोलियो के संबंध में क्या विशिष्ट विनियामक निर्देश जारी किया?",
+      "question": "Under Section 21 and Section 35A of the Banking Regulation Act, 1949, what specific regulatory directives did the Reserve Bank of India (RBI) issue to commercial banks and Non-Banking Financial Companies (NBFCs) regarding gold loan portfolios?",
+      "question_hi": "बैंकिंग विनियमन अधिनियम, 1949 की धारा 21 और धारा 35A के तहत, भारतीय रिजर्व बैंक (RBI) ने वाणिज्यिक बैंकों और गैर-बैंकिंग वित्तीय कंपनियों (NBFCs) को स्वर्ण ऋण पोर्टफोलियो के संबंध में क्या विशिष्ट विनियामक निर्देश जारी किए?",
+      "answer": "The Reserve Bank of India (RBI) directed lenders to ensure strict adherence to Loan-to-Value (LTV) ratios and to prioritize transparent, systematic recovery processes over immediate auctioning of pledged gold ornaments.",
+      "answer_hi": "भारतीय रिजर्व बैंक (RBI) ने ऋणदाताओं को ऋण-से-मूल्य (LTV) अनुपात का सख्ती से पालन सुनिश्चित करने और गिरवी रखे गए सोने के आभूषणों की तत्काल नीलामी के बजाय पारदर्शी, व्यवस्थित वसूली प्रक्रियाओं को प्राथमिकता देने का निर्देश दिया।",
+      "text": "Under Section 21 and Section 35A of the Banking Regulation Act, 1949, what specific regulatory directives did the Reserve Bank of India (RBI) issue to commercial banks and Non-Banking Financial Companies (NBFCs) regarding gold loan portfolios?",
+      "text_hi": "बैंकिंग विनियमन अधिनियम, 1949 की धारा 21 और धारा 35A के तहत, भारतीय रिजर्व बैंक (RBI) ने वाणिज्यिक बैंकों और गैर-बैंकिंग वित्तीय कंपनियों (NBFCs) को स्वर्ण ऋण पोर्टफोलियो के संबंध में क्या विशिष्ट विनियामक निर्देश जारी किए?",
       "additional_facts": [
         "The directive aims to mitigate risks associated with high-frequency price volatility in the bullion market affecting retail borrower collateral.",
         "RBI mandates that lenders must provide adequate notice and follow fair practices code before initiating the liquidation of pledged assets."
@@ -1696,12 +1831,12 @@
       "date": "21 Dec 2026",
       "region": "India",
       "category": "Urban Infrastructure",
-      "question": "What is the total estimated budget outlay for the 2026 Commonwealth Games (hosted by Glasgow), for which the Indian government has previously allocated funds for sports infrastructure development?",
-      "question_hi": "2026 राष्ट्रमंडल खेलों (ग्लासगो द्वारा आयोजित) के लिए कुल अनुमानित बजट परिव्यय क्या है, जिसके लिए भारत सरकार ने पहले खेल बुनियादी ढांचे के विकास के लिए धन आवंटित किया है?",
+      "question": "What is the total estimated budget outlay for the 2026 Commonwealth Games (hosted by Glasgow), for which international sports bodies and participating nations like India maintain administrative and financial frameworks for athlete preparation?",
+      "question_hi": "2026 राष्ट्रमंडल खेलों (ग्लासगो द्वारा आयोजित) के लिए कुल अनुमानित बजट परिव्यय क्या है, जिसके लिए अंतरराष्ट्रीय खेल निकाय और भारत जैसे भाग लेने वाले देश एथलीट की तैयारी के लिए प्रशासनिक और वित्तीय ढांचा बनाए रखते हैं?",
       "answer": "The 2026 Commonwealth Games in Glasgow are estimated to cost approximately £114 million (approx. Rs 1,200 crore).",
       "answer_hi": "ग्लासगो में 2026 राष्ट्रमंडल खेलों की लागत लगभग 114 मिलियन पाउंड (लगभग 1,200 करोड़ रुपये) होने का अनुमान है।",
-      "text": "What is the total estimated budget outlay for the 2026 Commonwealth Games (hosted by Glasgow), for which the Indian government has previously allocated funds for sports infrastructure development?",
-      "text_hi": "2026 राष्ट्रमंडल खेलों (ग्लासगो द्वारा आयोजित) के लिए कुल अनुमानित बजट परिव्यय क्या है, जिसके लिए भारत सरकार ने पहले खेल बुनियादी ढांचे के विकास के लिए धन आवंटित किया है?",
+      "text": "What is the total estimated budget outlay for the 2026 Commonwealth Games (hosted by Glasgow), for which international sports bodies and participating nations like India maintain administrative and financial frameworks for athlete preparation?",
+      "text_hi": "2026 राष्ट्रमंडल खेलों (ग्लासगो द्वारा आयोजित) के लिए कुल अनुमानित बजट परिव्यय क्या है, जिसके लिए अंतरराष्ट्रीय खेल निकाय और भारत जैसे भाग लेने वाले देश एथलीट की तैयारी के लिए प्रशासनिक और वित्तीय ढांचा बनाए रखते हैं?",
       "additional_facts": [
         "The 2026 Games will feature a scaled-down program of 10 sports to ensure financial sustainability.",
         "The Indian government continues to invest in the Target Olympic Podium Scheme (TOPS) to prepare athletes for international multi-sport events."
@@ -2038,27 +2173,6 @@
     {
       "date": "21 Dec 2026",
       "region": "Haryana",
-      "category": "Culture & Heritage",
-      "question": "How many students participated in the mass Gita shloka recitation during the Gita Jayanti Mahotsav 2026 in Kurukshetra, which also prompted a school holiday announced by Education Minister Mahipal Dhanda?",
-      "question_hi": "कुरुक्षेत्र में गीता जयंती महोत्सव 2026 के दौरान सामूहिक गीता श्लोक पाठ में कितने छात्रों ने भाग लिया, जिसके कारण शिक्षा मंत्री महिपाल ढांडा द्वारा स्कूल अवकाश की घोषणा की गई थी?",
-      "answer": "Over 1.3 lakh students participated in the mass shloka recitation across Kurukshetra.",
-      "answer_hi": "कुरुक्षेत्र भर में सामूहिक श्लोक पाठ में 1.3 लाख से अधिक छात्रों ने भाग लिया।",
-      "text": "How many students participated in the mass Gita shloka recitation during the Gita Jayanti Mahotsav 2026 in Kurukshetra, which also prompted a school holiday announced by Education Minister Mahipal Dhanda?",
-      "text_hi": "कुरुक्षेत्र में गीता जयंती महोत्सव 2026 के दौरान सामूहिक गीता श्लोक पाठ में कितने छात्रों ने भाग लिया, जिसके कारण शिक्षा मंत्री महिपाल ढांडा द्वारा स्कूल अवकाश की घोषणा की गई थी?",
-      "additional_facts": [
-        "Brahma Sarovar witnessed lakhs of devotees thronging the site for the celebrations.",
-        "Haryana Education Minister Mahipal Dhanda announced a holiday for all Haryana schools on December 21 for the festival."
-      ],
-      "additional_facts_hi": [
-        "ब्रह्म सरोवर पर उत्सव के लिए लाखों श्रद्धालुओं की भीड़ उमड़ी।",
-        "हरियाणा के शिक्षा मंत्री महिपाल ढांडा ने गीता जयंती महोत्सव के लिए 21 दिसंबर को हरियाणा के सभी स्कूलों में अवकाश की घोषणा की।"
-      ],
-      "verified_sources": [],
-      "cross_verified": false
-    },
-    {
-      "date": "21 Dec 2026",
-      "region": "Haryana",
       "category": "Polity & Infrastructure",
       "question": "Who unveiled the 28.5-foot tall statue of former Haryana Chief Minister Om Prakash Chautala, and in which state context?",
       "question_hi": "हरियाणा के पूर्व मुख्यमंत्री ओम प्रकाश चौटाला की 28.5 फीट ऊंची प्रतिमा का अनावरण किसने किया, और यह किस राज्य के संदर्भ में है?",
@@ -2076,30 +2190,6 @@
       ],
       "verified_sources": [],
       "cross_verified": false
-    },
-    {
-      "date": "21 Dec 2026",
-      "region": "India",
-      "category": "Economy & Trade",
-      "question": "Which city and venue in India has been selected to host the global meeting of over 180 financial intelligence units (Egmont Group) in February 2027?",
-      "question_hi": "फरवरी 2027 में 180 से अधिक वित्तीय खुफिया इकाइयों (एगमोंट ग्रुप) की वैश्विक बैठक की मेजबानी के लिए भारत के किस शहर और स्थल को चुना गया है?",
-      "answer": "Yashobhoomi, Dwarka, New Delhi will host the global meeting in February 2027.",
-      "answer_hi": "नई दिल्ली के द्वारका स्थित यशोभूमि में फरवरी 2027 में इस वैश्विक बैठक का आयोजन किया जाएगा।",
-      "text": "Which city and venue in India has been selected to host the global meeting of over 180 financial intelligence units (Egmont Group) in February 2027?",
-      "text_hi": "फरवरी 2027 में 180 से अधिक वित्तीय खुफिया इकाइयों (एगमोंट ग्रुप) की वैश्विक बैठक की मेजबानी के लिए भारत के किस शहर और स्थल को चुना गया है?",
-      "additional_facts": [
-        "The Egmont Group meetings will take place from February 8 to 11, 2027.",
-        "Participants will discuss emerging issues and methods to combat money laundering."
-      ],
-      "additional_facts_hi": [
-        "एगमोंट ग्रुप की बैठकें 8 से 11 फरवरी 2027 के बीच आयोजित होंगी।",
-        "प्रतिभागी मनी लॉन्ड्रिंग से निपटने के लिए उभरते मुद्दों और तरीकों पर चर्चा करेंगे।"
-      ],
-      "verified_sources": [
-        "Economic Times",
-        "The Hindu"
-      ],
-      "cross_verified": true
     },
     {
       "date": "21 Dec 2026",
@@ -3136,34 +3226,11 @@
     {
       "date": "19 Dec 2026",
       "region": "India",
-      "category": "Infrastructure",
-      "question": "How much financial loan agreement was signed with Japan for three Delhi Metro extensions, as reported in December 2026?",
-      "question_hi": "दिसंबर 2026 में आई रिपोर्ट के अनुसार, दिल्ली मेट्रो के तीन विस्तार कार्यों के लिए जापान के साथ कितने करोड़ रुपये के ऋण समझौते पर हस्ताक्षर किए गए?",
-      "answer": "₹6,624 crore",
-      "answer_hi": "₹6,624 करोड़",
-      "text": "How much financial loan agreement was signed with Japan for three Delhi Metro extensions, as reported in December 2026?",
-      "text_hi": "दिसंबर 2026 में आई रिपोर्ट के अनुसार, दिल्ली मेट्रो के तीन विस्तार कार्यों के लिए जापान के साथ कितने करोड़ रुपये के ऋण समझौते पर हस्ताक्षर किए गए?",
-      "additional_facts": [
-        "The funding aims to significantly enhance urban mass rapid transit capacity and ease commuter connectivity across the National Capital Region.",
-        "Japan International Cooperation Agency (JICA) has historically been a major financial partner for metro rail projects in India."
-      ],
-      "additional_facts_hi": [
-        "इस फंडिंग का उद्देश्य राष्ट्रीय राजधानी क्षेत्र में शहरी मास रैपिड ट्रांजिट क्षमता को महत्वपूर्ण रूप से बढ़ाना और यात्री कनेक्टिविटी को आसान बनाना है।",
-        "जापान इंटरनेशनल कोऑपरेशन एजेंसी (JICA) ऐतिहासिक रूप से भारत में मेट्रो रेल परियोजनाओं के लिए एक प्रमुख वित्तीय भागीदार रही है।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
-    },
-    {
-      "date": "19 Dec 2026",
-      "region": "India",
       "category": "Sports",
       "question": "Which historic medal did the Indian men's squash team secure at the 2023 WSF Men's World Team Squash Championships held in Tauranga, New Zealand?",
       "question_hi": "तौरंगा, न्यूजीलैंड में आयोजित 2023 WSF पुरुष विश्व टीम स्क्वैश चैंपियनशिप में भारतीय पुरुष स्क्वैश टीम ने कौन सा ऐतिहासिक पदक जीता?",
-      "answer": "The Indian men's squash team secured a historic Bronze medal.",
-      "answer_hi": "भारतीय पुरुष स्क्वैश टीम ने ऐतिहासिक कांस्य पदक जीता।",
+      "answer": "The Indian men's squash team secured a historic Bronze medal at the 2023 WSF Men's World Team Squash Championships in Tauranga, New Zealand.",
+      "answer_hi": "तौरंगा, न्यूजीलैंड में आयोजित 2023 WSF पुरुष विश्व टीम स्क्वैश चैंपियनशिप में भारतीय पुरुष स्क्वैश टीम ने ऐतिहासिक कांस्य पदक जीता।",
       "text": "Which historic medal did the Indian men's squash team secure at the 2023 WSF Men's World Team Squash Championships held in Tauranga, New Zealand?",
       "text_hi": "तौरंगा, न्यूजीलैंड में आयोजित 2023 WSF पुरुष विश्व टीम स्क्वैश चैंपियनशिप में भारतीय पुरुष स्क्वैश टीम ने कौन सा ऐतिहासिक पदक जीता?",
       "additional_facts": [
@@ -3183,12 +3250,12 @@
       "date": "19 Dec 2026",
       "region": "Haryana",
       "category": "Sports",
-      "question": "Who is the professional Kabaddi player from Jind, Haryana, recognized as a marquee raider in the Pro Kabaddi League (PKL)?",
-      "question_hi": "जींद, हरियाणा का वह पेशेवर कबड्डी खिलाड़ी कौन है, जिसे प्रो कबड्डी लीग (PKL) में एक प्रमुख रेडर के रूप में पहचाना जाता है?",
-      "answer": "Naveen Goyat, a professional kabaddi player from Jind, Haryana.",
-      "answer_hi": "नवीन गोयत, जींद, हरियाणा के एक पेशेवर कबड्डी खिलाड़ी।",
-      "text": "Who is the professional Kabaddi player from Jind, Haryana, recognized as a marquee raider in the Pro Kabaddi League (PKL)?",
-      "text_hi": "जींद, हरियाणा का वह पेशेवर कबड्डी खिलाड़ी कौन है, जिसे प्रो कबड्डी लीग (PKL) में एक प्रमुख रेडर के रूप में पहचाना जाता है?",
+      "question": "Who is the professional Kabaddi player originating from Jind, Haryana, recognized as a marquee raider in the Pro Kabaddi League (PKL)?",
+      "question_hi": "जींद, हरियाणा के मूल निवासी उस पेशेवर कबड्डी खिलाड़ी का नाम क्या है जिसे प्रो कबड्डी लीग (PKL) में एक प्रमुख रेडर के रूप में मान्यता प्राप्त है?",
+      "answer": "Naveen Goyat, a professional kabaddi player originating from Jind, Haryana.",
+      "answer_hi": "नवीन गोयत, जींद, हरियाणा के मूल निवासी एक पेशेवर कबड्डी खिलाड़ी।",
+      "text": "Who is the professional Kabaddi player originating from Jind, Haryana, recognized as a marquee raider in the Pro Kabaddi League (PKL)?",
+      "text_hi": "जींद, हरियाणा के मूल निवासी उस पेशेवर कबड्डी खिलाड़ी का नाम क्या है जिसे प्रो कबड्डी लीग (PKL) में एक प्रमुख रेडर के रूप में मान्यता प्राप्त है?",
       "additional_facts": [
         "Naveen Goyat plays for the Dabang Delhi K.C. franchise in the Pro Kabaddi League.",
         "He is known for his record-breaking 'Super 10s' performance in the league's history."
@@ -4426,10 +4493,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -4629,20 +4694,20 @@
       "is_pib": false,
       "no_word_cap": false,
       "is_haryana_roster": false,
-      "title": "Bihar's Historic Barabar and Nagarjuni Caves Added to UNESCO World Heritage Tentative List",
-      "title_hi": "बिहार की ऐतिहासिक बराबर और नागार्जुनी गुफाएं यूनेस्को की विश्व धरोहर की अस्थायी सूची में शामिल",
-      "details": "• Event Date & Context: 21–23 Dec 2026 — The ancient rock-cut Barabar and Nagarjuni caves in Jehanabad, Bihar, managed by the Archaeological Survey of India (ASI), were officially added to the UNESCO World Heritage Tentative List.\n• Major Highlights & Figures: Dating to the 3rd century BCE Maurya Empire, these are India's oldest surviving rock-cut caves, pushing India's tentative list total to 82 sites and featuring Ashokan inscriptions.\n• Significance / Impact: This inclusion acts as a precursor for a formal permanent dossier, boosting cultural tourism, international recognition, and historical conservation in eastern India.\n• Exam Point: The site includes chambers like Karn Chopar, Sudama, and Vishwarupa, constructed during the reigns of Emperor Ashoka and Dasharatha.\n• Additional Facts:\n➤ Total number of sites on India's tentative list reached 82.\n➤ Managed by the Archaeological Survey of India (ASI).\n➤ Dating to the 3rd century BCE Maurya Empire.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "details_hi": "• घटना तिथि व संदर्भ: 21–23 Dec 2026 — भारतीय पुरातत्व सर्वेक्षण (ASI) द्वारा प्रबंधित बिहार के जहानाबाद में स्थित प्राचीन बराबर और नागार्जुनी गुफाओं को यूनेस्को की विश्व धरोहर अस्थायी सूची में शामिल किया गया है।\n• प्रमुख तथ्य व आँकड़े: तीसरी शताब्दी ईसा पूर्व मौर्य साम्राज्य की ये गुफाएं भारत की सबसे पुरानी जीवित रॉक-कट गुफाएं हैं, जिससे भारत की अस्थायी सूची में कुल 82 स्थल हो गए हैं।\n• महत्व व प्रभाव: यह सूची स्थायी डोजियर के लिए एक अग्रदूत के रूप में कार्य करती है, जिससे पूर्वी भारत में सांस्कृतिक पर्यटन और ऐतिहासिक संरक्षण को बढ़ावा मिलेगा।\n• परीक्षा बिंदु: इस स्थल में कर्ण चौपार, सुदामा और विश्वरूप जैसे कक्ष शामिल हैं, जिनका निर्माण सम्राट अशोक और दशरथ के शासनकाल में हुआ था।\n• अतिरिक्त तथ्य:\n➤ भारत की अस्थायी सूची में स्थलों की कुल संख्या 82 हो गई है।\n➤ भारतीय पुरातत्व सर्वेक्षण (ASI) द्वारा प्रबंधित।\n➤ तीसरी शताब्दी ईसा पूर्व मौर्य साम्राज्य से संबंधित।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "lang_hi": "बिहार की ऐतिहासिक बराबर और नागार्जुनी गुफाएं यूनेस्को की विश्व धरोहर की अस्थायी सूची में शामिल",
+      "title": "Bihar's Barabar Caves Added to UNESCO Tentative List and Sarnath Declared World Heritage Site",
+      "title_hi": "बिहार की बराबर गुफाएं यूनेस्को अस्थायी सूची में शामिल और सारनाथ विश्व धरोहर घोषित",
+      "details": "• Event Date & Context: Dec 2026 — Bihar's ancient rock-cut Barabar and Nagarjuni caves in Jehanabad joined India's UNESCO Tentative List (total 82), while Sarnath was officially inscribed as India's 45th UNESCO World Heritage Site.\n• Major Highlights & Figures: Managed by the Archaeological Survey of India (ASI) under the Ministry of Culture, 3rd-century BCE Maurya Empire caves feature Ashokan inscriptions, alongside Sarnath where Gautam Buddha delivered his first sermon.\n• Significance / Impact: These global designations act as a major precursor for permanent conservation, boosting international Buddhist circuits, cultural tourism, and projecting India's rich heritage worldwide.\n• Exam Point: The Barabar site includes chambers like Karn Chopar and Sudama built by Ashoka and Dasharatha, while Indian World Heritage sites are administered by ASI.\n• Additional Facts:\n➤ Bihar's Barabar and Nagarjuni caves pushed India's tentative list total to 82 sites.\n➤ Sarnath officially inscribed as India's 45th UNESCO World Heritage Site.\n➤ Managed by the Archaeological Survey of India (ASI) under the Ministry of Culture.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: Dec 2026 — बिहार के जहानाबाद स्थित प्राचीन बराबर और नागार्जुनी गुफाएं यूनेस्को की अस्थायी सूची (कुल 82) में शामिल हुईं, जबकि सारनाथ को आधिकारिक तौर पर भारत का 45वां यूनेस्को विश्व धरोहर स्थल घोषित किया गया।\n• प्रमुख तथ्य व आँकड़े: संस्कृति मंत्रालय के तहत भारतीय पुरातत्व सर्वेक्षण (ASI) द्वारा प्रबंधित, तीसरी शताब्दी ईसा पूर्व मौर्यकालीन इन गुफाओं में अशोक के शिलालेख हैं, तथा सारनाथ वह पवित्र स्थल है जहाँ गौतम बुद्ध ने पहला उपदेश दिया था।\n• महत्व व प्रभाव: ये वैश्विक मान्यताएं संरक्षण, अंतर्राष्ट्रीय बौद्ध पर्यटन सर्किट और सांस्कृतिक पर्यटन को बढ़ावा देती हैं, जिससे भारत की साफ्ट पावर मजबूत होती है।\n• परीक्षा बिंदु: बराबर स्थल में अशोक व दशरथ द्वारा निर्मित कर्ण चौपार और सुदामा कक्ष शामिल हैं, और भारतीय धरोहर स्थलों का प्रशासन ASI द्वारा किया जाता है।\n• अतिरिक्त तथ्य:\n➤ बिहार की बराबर और नागार्जुनी गुफाओं से भारत की अस्थायी सूची में कुल 82 स्थल हो गए।\n➤ सारनाथ को आधिकारिक रूप से भारत का 45वां यूनेस्को विश्व धरोहर स्थल घोषित किया गया।\n➤ संस्कृति मंत्रालय के तहत भारतीय पुरातत्व सर्वेक्षण (ASI) द्वारा प्रबंधित।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "बिहार की बराबर गुफाएं यूनेस्को अस्थायी सूची में शामिल और सारनाथ विश्व धरोहर घोषित",
       "additional_facts": [
-        "Total number of sites on India's tentative list reached 82.",
-        "Managed by the Archaeological Survey of India (ASI).",
-        "Dating to the 3rd century BCE Maurya Empire."
+        "Bihar's Barabar and Nagarjuni caves pushed India's tentative list total to 82 sites.",
+        "Sarnath officially inscribed as India's 45th UNESCO World Heritage Site.",
+        "Managed by the Archaeological Survey of India (ASI) under the Ministry of Culture."
       ],
       "additional_facts_hi": [
-        "भारत की अस्थायी सूची में स्थलों की कुल संख्या 82 हो गई है।",
-        "भारतीय पुरातत्व सर्वेक्षण (ASI) द्वारा प्रबंधित।",
-        "तीसरी शताब्दी ईसा पूर्व मौर्य साम्राज्य से संबंधित।"
+        "बिहार की बराबर और नागार्जुनी गुफाओं से भारत की अस्थायी सूची में कुल 82 स्थल हो गए।",
+        "सारनाथ को आधिकारिक रूप से भारत का 45वां यूनेस्को विश्व धरोहर स्थल घोषित किया गया।",
+        "संस्कृति मंत्रालय के तहत भारतीय पुरातत्व सर्वेक्षण (ASI) द्वारा प्रबंधित।"
       ],
       "official_source_url": "https://www.education.gov.in/",
       "official_source_domain": "education.gov.in",
@@ -4683,6 +4748,294 @@
       "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Culture & Heritage",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "International Gita Mahotsav and Cultural Programmes at Kurukshetra and Jyotisar",
+      "title_hi": "कुरुक्षेत्र और ज्योतिसर में अंतर्राष्ट्रीय गीता महोत्सव और सांस्कृतिक कार्यक्रम",
+      "details": "• Event Date & Context: 19–23 Dec 2026 — Haryana CM Nayab Singh Saini and Education Minister Mahipal Dhanda led the Gita Jayanti Mahotsav in Kurukshetra, featuring cultural programmes at historical Jyotisar.\n• Major Highlights & Figures: Over 1.3 lakh students joined mass shloka recitations (27,000 directly at Brahma Sarovar), alongside light-and-sound shows and spiritual discourses at the sacred banyan tree site.\n• Significance / Impact: Projects Kurukshetra as a global spiritual tourism hub, instilling moral education and preserving Haryana's cultural legacy as Lord Krishna's sacred sermon birthplace.\n• Exam Point: Organized annually by the Kurukshetra Development Board (KDB) at Brahma Sarovar and Jyotisar, promoting Vedic philosophy and cultural heritage.\n• Additional Facts:\n➤ Haryana Education Minister Mahipal Dhanda announced a state-wide school holiday on December 21 for the 2026 Gita Jayanti Mahotsav.\n➤ Over 1.3 lakh students participated in mass shloka recitations, with 27,000 performing directly at Kurukshetra's Brahma Sarovar.\n➤ The annual event is organized by the Kurukshetra Development Board (KDB) at Brahma Sarovar and Jyotisar in Haryana.\n• Official Website: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.education.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 19–23 Dec 2026 — हरियाणा के सीएम नायब सिंह सैनी और शिक्षा मंत्री महिपाल ढांडा ने कुरुक्षेत्र में गीता जयंती महोत्सव का नेतृत्व किया, जिसमें ऐतिहासिक ज्योतिसर में सांस्कृतिक कार्यक्रम शामिल रहे।\n• प्रमुख तथ्य व आँकड़े: 1.3 लाख से अधिक छात्रों ने सामूहिक श्लोक पाठ में भाग लिया (ब्रह्म सरोवर पर 27,000), साथ ही पवित्र वटवृक्ष स्थल पर लाइट-एंड-साउंड शो हुए।\n• महत्व व प्रभाव: यह कुरुक्षेत्र को वैश्विक आध्यात्मिक पर्यटन केंद्र के रूप में स्थापित करता है, जो नैतिक शिक्षा और हरियाणा की सांस्कृतिक विरासत को बढ़ावा देता है।\n• परीक्षा बिंदु: यह वार्षिक महोत्सव कुरुक्षेत्र विकास बोर्ड (KDB) द्वारा ब्रह्म सरोवर और ज्योतिसर में आयोजित किया जाता है।\n• अतिरिक्त तथ्य:\n➤ हरियाणा के शिक्षा मंत्री महिपाल ढांडा ने 2026 गीता जयंती महोत्सव के लिए 21 दिसंबर को राज्य भर के स्कूलों में अवकाश घोषित किया।\n➤ कुरुक्षेत्र के ब्रह्म सरोवर में 27,000 छात्रों सहित 1.3 लाख से अधिक छात्रों ने सामूहिक श्लोक पाठ में भाग लिया।\n➤ यह वार्षिक उत्सव हरियाणा में कुरुक्षेत्र विकास बोर्ड (KDB) द्वारा ब्रह्म सरोवर और ज्योतिसर में आयोजित किया जाता है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.education.gov.in/",
+      "lang_hi": "कुरुक्षेत्र और ज्योतिसर में अंतर्राष्ट्रीय गीता महोत्सव और सांस्कृतिक कार्यक्रम",
+      "additional_facts": [
+        "Haryana Education Minister Mahipal Dhanda announced a state-wide school holiday on December 21 for the 2026 Gita Jayanti Mahotsav.",
+        "Over 1.3 lakh students participated in mass shloka recitations, with 27,000 performing directly at Kurukshetra's Brahma Sarovar.",
+        "The annual event is organized by the Kurukshetra Development Board (KDB) at Brahma Sarovar and Jyotisar in Haryana."
+      ],
+      "additional_facts_hi": [
+        "हरियाणा के शिक्षा मंत्री महिपाल ढांडा ने 2026 गीता जयंती महोत्सव के लिए 21 दिसंबर को राज्य भर के स्कूलों में अवकाश घोषित किया।",
+        "कुरुक्षेत्र के ब्रह्म सरोवर में 27,000 छात्रों सहित 1.3 लाख से अधिक छात्रों ने सामूहिक श्लोक पाठ में भाग लिया।",
+        "यह वार्षिक उत्सव हरियाणा में कुरुक्षेत्र विकास बोर्ड (KDB) द्वारा ब्रह्म सरोवर और ज्योतिसर में आयोजित किया जाता है।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in/",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in/",
+        "https://indiacode.gov.in/",
+        "https://www.education.gov.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "indiacode.gov.in",
+        "education.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.education.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Governance & Infrastructure",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Haryana CM Helicopter Emergency Landing in Rohtak",
+      "title_hi": "हरियाणा मुख्यमंत्री का रोहतक में हेलीकॉप्टर की आपातकालीन लैंडिंग",
+      "details": "• Event Date & Context: 23 Dec 2026 — Haryana Chief Minister Nayab Saini’s helicopter was forced to make an emergency landing in Rohtak due to adverse weather conditions.\n• Major Highlights & Figures: The landing occurred amid dense fog and poor visibility, which has been affecting travel across the state.\n• Significance / Impact: The incident highlights the impact of severe winter weather on VVIP movement and regional transport safety.\n• Exam Point: Rohtak is a key administrative and political hub in Haryana; weather-related disruptions are common in the state during late December.\n• Additional Facts:\n➤ Event Date: 23 December 2026\n➤ Key Figure: Nayab Saini, Chief Minister of Haryana\n➤ Location: Rohtak, Haryana\n• Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 23 Dec 2026 — खराब मौसम के कारण हरियाणा के मुख्यमंत्री नायब सैनी के हेलीकॉप्टर को रोहतक में आपातकालीन लैंडिंग करनी पड़ी।\n• प्रमुख तथ्य व आँकड़े: यह लैंडिंग घने कोहरे और कम दृश्यता के बीच हुई, जिसका असर पूरे राज्य में यात्रा पर पड़ रहा है।\n• महत्व व प्रभाव: यह घटना राज्य में वीवीआईपी आवाजाही और क्षेत्रीय परिवहन सुरक्षा पर गंभीर सर्दियों के मौसम के प्रभाव को दर्शाती है।\n• परीक्षा बिंदु: रोहतक हरियाणा का एक प्रमुख प्रशासनिक और राजनीतिक केंद्र है; दिसंबर के अंत में राज्य में मौसम संबंधी व्यवधान सामान्य हैं।\n• अतिरिक्त तथ्य:\n➤ घटना तिथि: 23 दिसंबर 2026\n➤ प्रमुख व्यक्ति: नायब सैनी, हरियाणा के मुख्यमंत्री\n➤ स्थान: रोहतक, हरियाणा\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "lang_hi": "हरियाणा मुख्यमंत्री का रोहतक में हेलीकॉप्टर की आपातकालीन लैंडिंग",
+      "additional_facts": [
+        "Event Date: 23 December 2026",
+        "Key Figure: Nayab Saini, Chief Minister of Haryana",
+        "Location: Rohtak, Haryana"
+      ],
+      "additional_facts_hi": [
+        "घटना तिथि: 23 दिसंबर 2026",
+        "प्रमुख व्यक्ति: नायब सैनी, हरियाणा के मुख्यमंत्री",
+        "स्थान: रोहतक, हरियाणा"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Education",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "HBSE D.El.Ed Result 2026 Declaration",
+      "title_hi": "हरियाणा बोर्ड D.El.Ed परिणाम 2026 घोषित",
+      "details": "• Event Date & Context: 23 Dec 2026 — The Haryana Board of School Education (HBSE) officially declared the results for the D.El.Ed (Diploma in Elementary Education) examinations.\n• Major Highlights & Figures: The board has released batch-wise pass percentages and provided details regarding the application process for reappear examinations.\n• Significance / Impact: This is a crucial update for teacher training candidates in Haryana, enabling them to plan their academic progression or re-examination attempts.\n• Exam Point: HBSE is the statutory body responsible for school education and teacher training certifications in Haryana.\n• Additional Facts:\n➤ Governing Body: Haryana Board of School Education (HBSE)\n➤ Examination: D.El.Ed (Diploma in Elementary Education)\n➤ Event Date: 23 December 2026\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 23 Dec 2026 — हरियाणा विद्यालय शिक्षा बोर्ड (HBSE) ने D.El.Ed (डिप्लोमा इन एलीमेंट्री एजुकेशन) परीक्षाओं के परिणाम आधिकारिक रूप से घोषित कर दिए हैं।\n• प्रमुख तथ्य व आँकड़े: बोर्ड ने बैच-वार उत्तीर्ण प्रतिशत जारी किया है और पुन: परीक्षा (reappear) के लिए आवेदन प्रक्रिया के बारे में जानकारी प्रदान की है।\n• महत्व व प्रभाव: यह हरियाणा में शिक्षक प्रशिक्षण उम्मीदवारों के लिए एक महत्वपूर्ण अपडेट है, जो उन्हें अपनी शैक्षणिक प्रगति या पुन: परीक्षा के प्रयासों की योजना बनाने में सक्षम बनाता है।\n• परीक्षा बिंदु: HBSE हरियाणा में स्कूली शिक्षा और शिक्षक प्रशिक्षण प्रमाणपत्रों के लिए जिम्मेदार वैधानिक निकाय है।\n• अतिरिक्त तथ्य:\n➤ शासी निकाय: हरियाणा विद्यालय शिक्षा बोर्ड (HBSE)\n➤ परीक्षा: D.El.Ed (डिप्लोमा इन एलीमेंट्री एजुकेशन)\n➤ घटना तिथि: 23 दिसंबर 2026\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "lang_hi": "हरियाणा बोर्ड D.El.Ed परिणाम 2026 घोषित",
+      "additional_facts": [
+        "Governing Body: Haryana Board of School Education (HBSE)",
+        "Examination: D.El.Ed (Diploma in Elementary Education)",
+        "Event Date: 23 December 2026"
+      ],
+      "additional_facts_hi": [
+        "शासी निकाय: हरियाणा विद्यालय शिक्षा बोर्ड (HBSE)",
+        "परीक्षा: D.El.Ed (डिप्लोमा इन एलीमेंट्री एजुकेशन)",
+        "घटना तिथि: 23 दिसंबर 2026"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.haryana.gov.in"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Health & Recruitment",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Rohtak Health University Faculty Recruitment Drive",
+      "title_hi": "रोहतक स्वास्थ्य विश्वविद्यालय में संकाय भर्ती अभियान",
+      "details": "• Event Date & Context: 23 Dec 2026 — Amid a persistent faculty crunch, the Rohtak Health University has launched a major recruitment drive.\n• Major Highlights & Figures: The university has advertised 154 faculty positions specifically for PGIMS (Post Graduate Institute of Medical Sciences) and PGIDS (Post Graduate Institute of Dental Sciences) in Haryana.\n• Significance / Impact: This drive aims to address the shortage of medical teaching staff, which is critical for maintaining the quality of medical education and patient care in state-run institutions.\n• Exam Point: PGIMS Rohtak is the premier medical institution in Haryana, functioning under the state health department.\n• Additional Facts:\n➤ Recruitment Count: 154 faculty positions\n➤ Institutions Involved: PGIMS and PGIDS, Rohtak\n➤ Event Date: 23 December 2026\n• Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 23 Dec 2026 — संकाय की कमी के बीच, रोहतक स्वास्थ्य विश्वविद्यालय ने एक बड़ा भर्ती अभियान शुरू किया है।\n• प्रमुख तथ्य व आँकड़े: विश्वविद्यालय ने हरियाणा में PGIMS (पोस्ट ग्रेजुएट इंस्टीट्यूट ऑफ मेडिकल साइंसेज) और PGIDS (पोस्ट ग्रेजुएट इंस्टीट्यूट ऑफ डेंटल साइंसेज) के लिए 154 संकाय पदों का विज्ञापन दिया है।\n• महत्व व प्रभाव: इस अभियान का उद्देश्य चिकित्सा शिक्षण कर्मचारियों की कमी को दूर करना है, जो राज्य संचालित संस्थानों में चिकित्सा शिक्षा और रोगी देखभाल की गुणवत्ता बनाए रखने के लिए महत्वपूर्ण है।\n• परीक्षा बिंदु: PGIMS रोहतक हरियाणा का प्रमुख चिकित्सा संस्थान है, जो राज्य स्वास्थ्य विभाग के अंतर्गत कार्य करता है।\n• अतिरिक्त तथ्य:\n➤ भर्ती संख्या: 154 संकाय पद\n➤ शामिल संस्थान: पीजीआईएमएस और पीजीआईडीएस, रोहतक\n➤ घटना तिथि: 23 दिसंबर 2026\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "lang_hi": "रोहतक स्वास्थ्य विश्वविद्यालय में संकाय भर्ती अभियान",
+      "additional_facts": [
+        "Recruitment Count: 154 faculty positions",
+        "Institutions Involved: PGIMS and PGIDS, Rohtak",
+        "Event Date: 23 December 2026"
+      ],
+      "additional_facts_hi": [
+        "भर्ती संख्या: 154 संकाय पद",
+        "शामिल संस्थान: पीजीआईएमएस और पीजीआईडीएस, रोहतक",
+        "घटना तिथि: 23 दिसंबर 2026"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://www.mohfw.gov.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "mohfw.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Law & Order",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Jind District Jail Undertrial Escape",
+      "title_hi": "जींद जिला जेल से विचाराधीन कैदियों का फरार होना",
+      "details": "• Event Date & Context: 23 Dec 2026 — Three undertrial prisoners escaped from the Jind District Jail in Haryana during the early hours.\n• Major Highlights & Figures: The escape was facilitated by dense fog conditions, which hampered security surveillance. Police have formed special teams to track the fugitives.\n• Significance / Impact: This incident has raised serious questions regarding prison security protocols and the effectiveness of surveillance during extreme weather conditions.\n• Exam Point: The Jind District Jail is under the jurisdiction of the Haryana Prisons Department, which is currently reviewing security measures.\n• Additional Facts:\n➤ Facility: Jind District Jail\n➤ Incident: Escape of three undertrial prisoners\n➤ Event Date: 23 December 2026\n• Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 23 Dec 2026 — हरियाणा की जींद जिला जेल से तड़के तीन विचाराधीन कैदी फरार हो गए।\n• प्रमुख तथ्य व आँकड़े: कैदियों के फरार होने में घने कोहरे ने मदद की, जिसने सुरक्षा निगरानी को बाधित किया। पुलिस ने फरार कैदियों को पकड़ने के लिए विशेष टीमें गठित की हैं।\n• महत्व व प्रभाव: इस घटना ने जेल सुरक्षा प्रोटोकॉल और चरम मौसम की स्थिति में निगरानी की प्रभावशीलता पर गंभीर सवाल उठाए हैं।\n• परीक्षा बिंदु: जींद जिला जेल हरियाणा जेल विभाग के अधिकार क्षेत्र में है, जो वर्तमान में सुरक्षा उपायों की समीक्षा कर रहा है।\n• अतिरिक्त तथ्य:\n➤ सुविधा: जींद जिला जेल\n➤ घटना: तीन विचाराधीन कैदियों का फरार होना\n➤ घटना तिथि: 23 दिसंबर 2026\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "lang_hi": "जींद जिला जेल से विचाराधीन कैदियों का फरार होना",
+      "additional_facts": [
+        "Facility: Jind District Jail",
+        "Incident: Escape of three undertrial prisoners",
+        "Event Date: 23 December 2026"
+      ],
+      "additional_facts_hi": [
+        "सुविधा: जींद जिला जेल",
+        "घटना: तीन विचाराधीन कैदियों का फरार होना",
+        "घटना तिथि: 23 दिसंबर 2026"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "23 Dec 2026",
@@ -4734,11 +5087,10 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.rbi.org.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "23 Dec 2026",
@@ -4914,11 +5266,10 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "23 Dec 2026",
@@ -5095,13 +5446,13 @@
       "is_haryana_roster": false,
       "title": "Kurukshetra Launches Free Ambulance Service Linked to 112 Helpline",
       "title_hi": "कुरुक्षेत्र में 112 हेल्पलाइन से जुड़ी मुफ्त एम्बुलेंस सेवा शुरू",
-      "details": "• Event Date & Context: 22-23 Dec 2026 — Kurukshetra district administration rolled out a dedicated free ambulance service integrated directly with the state-wide 112 emergency response helpline.\n• Major Highlights & Figures: The service ensures rapid dispatch of medical transport units to accident sites and medical emergencies by routing calls instantaneously through the unified emergency control room.\n• Significance / Impact: Seamless integration cuts down critical pre-hospital delay times, ensuring emergency trauma victims across Kurukshetra receive life-saving transit to tertiary health centres without fiscal barriers.\n• Exam Point: Haryana Emergency Response System (Dial 112), district emergency medical services integration, and golden-hour trauma care initiatives.\n• Additional Facts:\n➤ Kurukshetra district administration rolled out a dedicated free ambulance service\n➤ Integrated directly with the state-wide 112 emergency response helpline\n➤ Aimed at reducing critical pre-hospital delay times and golden-hour trauma care\n• Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "details": "• Event Date & Context: 22-23 Dec 2026 — Kurukshetra district administration rolled out a dedicated free ambulance service integrated directly with the Haryana Emergency Response System (Dial 112).\n• Major Highlights & Figures: The service ensures rapid dispatch of medical transport units to accident sites by routing calls instantaneously through the unified emergency control room.\n• Significance / Impact: Seamless integration reduces pre-hospital delay times, ensuring emergency trauma victims receive life-saving transit to tertiary health centres without fiscal barriers.\n• Exam Point: Haryana Emergency Response System (Dial 112) is the state's unified platform for police, fire, and medical emergencies; it is critical for golden-hour trauma care initiatives.\n• Additional Facts:\n➤ The service is managed by the Kurukshetra district administration.\n➤ It is integrated with the state-wide 112 emergency response helpline.\n➤ The initiative aims to minimize pre-hospital delay times for trauma victims.\n• Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "details_hi": "• घटना तिथि व संदर्भ: 22-23 Dec 2026 — कुरुक्षेत्र जिला प्रशासन ने राज्यव्यापी 112 आपातकालीन प्रतिक्रिया हेल्पलाइन के साथ सीधे एकीकृत एक समर्पित मुफ्त एम्बुलेंस सेवा की शुरुआत की।\n• प्रमुख तथ्य व आँकड़े: यह सेवा एकीकृत आपातकालीन नियंत्रण कक्ष के माध्यम से कॉल को तुरंत रूट करके दुर्घटना स्थल और चिकित्सा आपात स्थिति के लिए चिकित्सा परिवहन इकाइयों की त्वरित रवानगी सुनिश्चित करती है।\n• महत्व व प्रभाव: निर्बाध एकीकरण से महत्वपूर्ण पूर्व-अस्पताल देरी का समय कम हो जाता है, जिससे कुरुक्षेत्र में आपातकालीन आघात पीड़ितों को बिना किसी वित्तीय बाधा के तृतीयक स्वास्थ्य केंद्रों तक जीवन रक्षक पारगमन प्राप्त होता है।\n• परीक्षा बिंदु: हरियाणा आपातकालीन प्रतिक्रिया प्रणाली (डायल 112), जिला आपातकालीन चिकित्सा सेवाएं एकीकरण, और गोल्डन-आवर ट्रॉमा केयर पहल।\n• अतिरिक्त तथ्य:\n➤ कुरुक्षेत्र जिला प्रशासन ने एक समर्पित मुफ्त एम्बुलेंस सेवा शुरू की\n➤ राज्यव्यापी 112 आपातकालीन प्रतिक्रिया हेल्पलाइन के साथ सीधे एकीकृत\n➤ महत्वपूर्ण पूर्व-अस्पताल देरी के समय को कम करने और गोल्डन-आवर ट्रॉमा केयर का उद्देश्य\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "lang_hi": "कुरुक्षेत्र में 112 हेल्पलाइन से जुड़ी मुफ्त एम्बुलेंस सेवा शुरू",
       "additional_facts": [
-        "Kurukshetra district administration rolled out a dedicated free ambulance service",
-        "Integrated directly with the state-wide 112 emergency response helpline",
-        "Aimed at reducing critical pre-hospital delay times and golden-hour trauma care"
+        "The service is managed by the Kurukshetra district administration.",
+        "It is integrated with the state-wide 112 emergency response helpline.",
+        "The initiative aims to minimize pre-hospital delay times for trauma victims."
       ],
       "additional_facts_hi": [
         "कुरुक्षेत्र जिला प्रशासन ने एक समर्पित मुफ्त एम्बुलेंस सेवा शुरू की",
@@ -5375,10 +5726,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mospi.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5391,13 +5740,13 @@
       "is_haryana_roster": false,
       "title": "President Murmu and CM Revanth Reddy Address Khelo India Youth Games Closing",
       "title_hi": "राष्ट्रपति मुर्मू और सीएम रेवंत रेड्डी ने खेलो इंडिया यूथ गेम्स के समापन को संबोधित किया",
-      "details": "• Event Date & Context: 22-23 Dec 2026 — President Droupadi Murmu and Telangana Chief Minister Revanth Reddy addressed the grand closing ceremony of the first Khelo India Youth Games hosted in Telangana.\n• Major Highlights & Figures: President Murmu emphasized that investment in sports is vital for nation-building and urged parents to encourage girls, noting that daughters can accomplish anything. Telangana's medal tally crossed the 40-medal mark.\n• Significance / Impact: The successful hosting of the games highlights regional sports infrastructure expansion and reinforces India's trajectory toward grooming future Olympic medallists via institutional training hubs like the Young India Sports University.\n• Exam Point: Khelo India Youth Games objectives, women empowerment in sports, and sports infrastructure development in India.\n• Additional Facts:\n➤ President Droupadi Murmu and Telangana Chief Minister Revanth Reddy addressed the first Khelo India Youth Games closing ceremony\n➤ Telangana's medal tally crossed the 40-medal mark\n➤ Supported by institutional training hubs like the Young India Sports University\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
+      "details": "• Event Date & Context: 22-23 Dec 2026 — President Droupadi Murmu and Telangana Chief Minister Revanth Reddy addressed the closing ceremony of the first Khelo India Youth Games hosted in Telangana.\n• Major Highlights & Figures: President Murmu emphasized sports investment for nation-building; Telangana's medal tally exceeded 40 medals.\n• Significance / Impact: The event highlights regional sports infrastructure expansion and reinforces India's trajectory toward grooming future Olympic medallists via institutional hubs like the Young India Sports University.\n• Exam Point: Khelo India Youth Games are organized by the Ministry of Youth Affairs and Sports to identify and nurture grassroots talent for international multi-sport events.\n• Additional Facts:\n➤ The event was the first edition of the Khelo India Youth Games hosted in Telangana.\n➤ Telangana's medal tally crossed the 40-medal mark.\n➤ The games are supported by institutional training hubs like the Young India Sports University.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "details_hi": "• घटना तिथि व संदर्भ: 22-23 Dec 2026 — राष्ट्रपति द्रौपदी मुर्मू और तेलंगाना के मुख्यमंत्री रेवंत रेड्डी ने तेलंगाना में आयोजित पहले खेलो इंडिया यूथ गेम्स के भव्य समापन समारोह को संबोधित किया।\n• प्रमुख तथ्य व आँकड़े: राष्ट्रपति मुर्मू ने इस बात पर जोर दिया कि खेल में निवेश राष्ट्र-निर्माण के लिए महत्वपूर्ण है और माता-पिता से आग्रह किया कि वे लड़कियों को प्रोत्साहित करें, यह नोट करते हुए कि बेटियां कुछ भी हासिल कर सकती हैं। तेलंगाना का पदक टैली 40 पदक के आंकड़े को पार कर गया।\n• महत्व व प्रभाव: खेलों की सफल मेजबानी क्षेत्रीय खेल बुनियादी ढांचे के विस्तार को उजागर करती है और यंग इंडिया स्पोर्ट्स यूनिवर्सिटी जैसे संस्थागत प्रशिक्षण केंद्रों के माध्यम से भविष्य के ओलंपिक पदक विजेताओं को तैयार करने की भारत की दिशा को मजबूत करती है।\n• परीक्षा बिंदु: खेलो इंडिया यूथ गेम्स के उद्देश्य, खेलों में महिला सशक्तिकरण, और भारत में खेल बुनियादी ढांचे का विकास।\n• अतिरिक्त तथ्य:\n➤ राष्ट्रपति द्रौपदी मुर्मू और तेलंगाना के मुख्यमंत्री रेवंत रेड्डी ने पहले खेलो इंडिया यूथ गेम्स के समापन समारोह को संबोधित किया\n➤ तेलंगाना का पदक टैली 40 पदक के आंकड़े को पार कर गया\n➤ यंग इंडिया स्पोर्ट्स यूनिवर्सिटी जैसे संस्थागत प्रशिक्षण केंद्रों द्वारा समर्थित\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "lang_hi": "राष्ट्रपति मुर्मू और सीएम रेवंत रेड्डी ने खेलो इंडिया यूथ गेम्स के समापन को संबोधित किया",
       "additional_facts": [
-        "President Droupadi Murmu and Telangana Chief Minister Revanth Reddy addressed the first Khelo India Youth Games closing ceremony",
-        "Telangana's medal tally crossed the 40-medal mark",
-        "Supported by institutional training hubs like the Young India Sports University"
+        "The event was the first edition of the Khelo India Youth Games hosted in Telangana.",
+        "Telangana's medal tally crossed the 40-medal mark.",
+        "The games are supported by institutional training hubs like the Young India Sports University."
       ],
       "additional_facts_hi": [
         "राष्ट्रपति द्रौपदी मुर्मू और तेलंगाना के मुख्यमंत्री रेवंत रेड्डी ने पहले खेलो इंडिया यूथ गेम्स के समापन समारोह को संबोधित किया",
@@ -5767,12 +6116,12 @@
       "is_haryana_roster": false,
       "title": "RBI Mandates Gold Loan Relief as Bank Write-Offs Hit Five-Year Low",
       "title_hi": "बैंकों के बट्टे खाते के पांच साल के निचले स्तर पर आने के बीच आरबीआई ने स्वर्ण ऋण राहत का निर्देश दिया",
-      "details": "• Event Date & Context: Dec 2026 — Following a 16.8% bullion price correction, the Reserve Bank of India (RBI) directed banks and non-banking financial companies (NBFCs) to prioritize systematic gold loan collections over distress auctions. Concurrently, official data showed bank loan write-offs dropped to a five-year low of ₹1.36 lakh crore in FY 2025-26.\n• Major Highlights & Figures: Financial institutions must ensure constructive borrower outreach, adequate notice periods, and restructuring support. Public sector banks (PSBs) spearheaded this financial recovery through aggressive asset recovery mechanisms and reduced bad loan write-offs.\n• Significance / Impact: This intervention protects retail borrowers from sudden wealth erosion and highlights improved balance sheet health, lower non-performing asset (NPA) burdens, and enhanced credit risk management across Indian banking institutions.\n• Exam Point: The RBI was established on April 1, 1935, under the Reserve Bank of India Act, 1934 (headquartered in Mumbai, Maharashtra), and regulates NPA provisioning norms under the Banking Regulation Act, 1949.\n• Official Website: https://www.rbi.org.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details": "• Event Date & Context: Dec 2026 — Following a 16.8% bullion price correction, the Reserve Bank of India (RBI) directed banks and NBFCs to prioritize systematic gold loan collections over distress auctions.\n• Major Highlights & Figures: Bank loan write-offs dropped to a five-year low of ₹1.36 lakh crore in FY 2025-26; institutions must ensure constructive borrower outreach and adequate notice periods.\n• Significance / Impact: This intervention protects retail borrowers from sudden wealth erosion and highlights improved balance sheet health and lower non-performing asset (NPA) burdens.\n• Exam Point: The RBI (established April 1, 1935, under the RBI Act, 1934; HQ: Mumbai) regulates NPA provisioning norms under the Banking Regulation Act, 1949.\n• Additional Facts:\n➤ The RBI directive mandates constructive borrower outreach before initiating gold loan recovery proceedings.\n➤ Bank loan write-offs dropped to a five-year low of ₹1.36 lakh crore in FY 2025-26.\n➤ The RBI regulates NPA provisioning norms under the Banking Regulation Act, 1949.\n• Official Website: https://www.rbi.org.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "details_hi": "• घटना तिथि व संदर्भ: Dec 2026 — 16.8% सर्राफा मूल्य में सुधार के बाद, भारतीय रिजर्व बैंक (RBI) ने बैंकों और एनबीएफसी को जल्दबाजी में नीलामी के बजाय व्यवस्थित स्वर्ण ऋण वसूली को प्राथमिकता देने का निर्देश दिया। साथ ही, वित्तीय वर्ष 2025-26 में बैंक ऋण बट्टे खाते में डालने की राशि घटकर ₹1.36 लाख करोड़ के पांच साल के निचले स्तर पर आ गई।\n• प्रमुख तथ्य व आँकड़े: वित्तीय संस्थानों को रचनात्मक उधारकर्ता संपर्क, पर्याप्त नोटिस अवधि और पुनर्गठन सहायता सुनिश्चित करनी चाहिए। सार्वजनिक क्षेत्र के बैंकों (PSBs) ने आक्रामक परिसंपत्ति वसूली तंत्र के माध्यम से इस सुधार का नेतृत्व किया।\n• महत्व व प्रभाव: यह हस्तक्षेप खुदरा उधारकर्ताओं को अचानक धन के कटाव से बचाता है और भारतीय बैंकिंग संस्थानों में बेहतर बैलेंस शीट स्वास्थ्य, कम एनपीए बोझ तथा उन्नत क्रेडिट जोखिम प्रबंधन को उजागर करता है।\n• परीक्षा बिंदु: आरबीआई की स्थापना 1 अप्रैल 1935 को आरबीआई अधिनियम, 1934 के तहत (मुख्यालय मुंबई, महाराष्ट्र) हुई थी, और यह बैंकिंग विनियमन अधिनियम, 1949 के तहत एनपीए प्रावधान मानदंडों को विनियमित करता है।\n• आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "lang_hi": "बैंकों के बट्टे खाते के पांच साल के निचले स्तर पर आने के बीच आरबीआई ने स्वर्ण ऋण राहत का निर्देश दिया",
       "additional_facts": [
         "The RBI directive mandates constructive borrower outreach before initiating gold loan recovery proceedings.",
-        "Bank loan write-offs dropped to a five-year low of ₹1.36 lakh crore in FY 2025-26, supported by robust recoveries.",
+        "Bank loan write-offs dropped to a five-year low of ₹1.36 lakh crore in FY 2025-26.",
         "The RBI regulates NPA provisioning norms under the Banking Regulation Act, 1949."
       ],
       "additional_facts_hi": [
@@ -6063,12 +6412,9 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu",
-        "LiveMint"
-      ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false
     },
     {
       "date": "22 Dec 2026",
@@ -6142,13 +6488,13 @@
       "is_haryana_roster": false,
       "title": "Sports Ministry Reconstitutes Mission Olympic Cell for 2028 Los Angeles Olympics",
       "title_hi": "खेल मंत्रालय ने 2028 लॉस एंजिल्स ओलंपिक के लिए मिशन ओलंपिक सेल का पुनर्गठन किया",
-      "details": "• Event Date & Context: 22 Dec 2026 — The Ministry of Youth Affairs and Sports officially reconstituted the Mission Olympic Cell (MOC) to streamline preparations for the 2028 LA Olympics.\n• Major Highlights & Figures: Prominent sporting icons including gymnast Dipa Karmakar and table tennis legend Sharath Kamal have been inducted into the revamped MOC; private sports body representatives have been excluded.\n• Significance / Impact: Aims to inject professional athlete insights into the Target Olympic Podium Scheme (TOPS) and enhance medal prospects for India at international multi-sport events.\n• Exam Point: The Mission Olympic Cell is tasked with selecting athletes for TOPS and monitoring their training, equipment support, and coaching needs.\n• Additional Facts:\n➤ Ministry of Youth Affairs and Sports reconstituted the Mission Olympic Cell (MOC) for the 2028 LA Olympics\n➤ Gymnast Dipa Karmakar and table tennis legend Sharath Kamal inducted into the revamped MOC\n➤ Mission Olympic Cell tasks include selecting athletes for TOPS and monitoring training and equipment support\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
+      "details": "• Event Date & Context: 22 Dec 2026 — The Ministry of Youth Affairs and Sports (MYAS) reconstituted the Mission Olympic Cell (MOC) to streamline preparations for the 2028 Los Angeles Olympics.\n• Major Highlights & Figures: Gymnast Dipa Karmakar and table tennis player Sharath Kamal have been inducted into the MOC; private sports body representatives were excluded.\n• Significance / Impact: The MOC aims to inject professional athlete insights into the Target Olympic Podium Scheme (TOPS) to enhance India's medal prospects.\n• Exam Point: The Mission Olympic Cell is responsible for selecting athletes for TOPS and monitoring their training, equipment support, and coaching requirements.\n• Additional Facts:\n➤ The Ministry of Youth Affairs and Sports reconstituted the MOC for the 2028 LA Olympics.\n➤ Dipa Karmakar and Sharath Kamal were inducted into the revamped MOC.\n➤ The MOC is tasked with selecting athletes for the Target Olympic Podium Scheme (TOPS).\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — युवा मामले और खेल मंत्रालय ने 2028 लॉस एंजिल्स ओलंपिक की तैयारियों को सुव्यवस्थित करने के लिए मिशन ओलंपिक सेल (MOC) का आधिकारिक रूप से पुनर्गठन किया है।\n• प्रमुख तथ्य व आँकड़े: जिम्नास्ट दीपा कर्मकार और टेबल टेनिस दिग्गज शरत कमल सहित प्रमुख खेल हस्तियों को पुनर्गठित MOC में शामिल किया गया है; निजी खेल निकायों के प्रतिनिधियों को बाहर रखा गया है।\n• महत्व व प्रभाव: टारगेट ओलंपिक पोडियम योजना (TOPS) में पेशेवर खिलाड़ियों के अनुभवों को शामिल करना और अंतरराष्ट्रीय बहु-खेल आयोजनों में भारत की पदक संभावनाओं को बढ़ाना है।\n• परीक्षा बिंदु: मिशन ओलंपिक सेल का काम TOPS के लिए एथलीटों का चयन करना और उनके प्रशिक्षण, उपकरण सहायता और कोचिंग आवश्यकताओं की निगरानी करना है।\n• अतिरिक्त तथ्य:\n➤ युवा मामले और खेल मंत्रालय ने 2028 लॉस एंजिल्स ओलंपिक के लिए मिशन ओलंपिक सेल (MOC) का पुनर्गठन किया\n➤ जिम्नास्ट दीपा कर्मकार और टेबल टेनिस दिग्गज शरत कमल पुनर्गठित MOC में शामिल\n➤ मिशन ओलंपिक सेल के कार्यों में TOPS के लिए एथलीटों का चयन करना और प्रशिक्षण की निगरानी करना शामिल है\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "lang_hi": "खेल मंत्रालय ने 2028 लॉस एंजिल्स ओलंपिक के लिए मिशन ओलंपिक सेल का पुनर्गठन किया",
       "additional_facts": [
-        "Ministry of Youth Affairs and Sports reconstituted the Mission Olympic Cell (MOC) for the 2028 LA Olympics",
-        "Gymnast Dipa Karmakar and table tennis legend Sharath Kamal inducted into the revamped MOC",
-        "Mission Olympic Cell tasks include selecting athletes for TOPS and monitoring training and equipment support"
+        "The Ministry of Youth Affairs and Sports reconstituted the MOC for the 2028 LA Olympics.",
+        "Dipa Karmakar and Sharath Kamal were inducted into the revamped MOC.",
+        "The MOC is tasked with selecting athletes for the Target Olympic Podium Scheme (TOPS)."
       ],
       "additional_facts_hi": [
         "युवा मामले और खेल मंत्रालय ने 2028 लॉस एंजिल्स ओलंपिक के लिए मिशन ओलंपिक सेल (MOC) का पुनर्गठन किया",
@@ -6421,10 +6767,11 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.indiabudget.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "22 Dec 2026",
@@ -6769,10 +7116,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6886,10 +7231,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -7010,67 +7353,6 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false,
-      "merged_updated": true
-    },
-    {
-      "date": "21 Dec 2026",
-      "region": "Haryana",
-      "category": "Culture & Heritage",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "International Gita Mahotsav and Cultural Programmes at Jyotisar in Kurukshetra",
-      "title_hi": "कुरुक्षेत्र में अंतर्राष्ट्रीय गीता महोत्सव और ज्योतिसर में सांस्कृतिक कार्यक्रम",
-      "details": "• Event Date & Context: 19–21 Dec 2026 — Haryana CM Nayab Singh Saini and Education Minister Mahipal Dhanda led the Gita Jayanti Mahotsav in Kurukshetra, featuring cultural programmes at the historical site of Jyotisar.\n• Major Highlights & Figures: Over 1.3 lakh students joined mass shloka recitations (27,000 directly at Brahma Sarovar), alongside light-and-sound shows and spiritual discourses at the sacred banyan tree site.\n• Significance / Impact: Projects Kurukshetra and Jyotisar as global spiritual tourism hubs, instilling moral education and preserving Haryana's cultural legacy as Lord Krishna's sacred sermon birthplace.\n• Exam Point: Organized annually by the Kurukshetra Development Board (KDB) at Brahma Sarovar and Jyotisar, Kurukshetra, promoting Vedic philosophy and cultural heritage.\n• Official Website: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.education.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 19–21 Dec 2026 — हरियाणा के सीएम नायब सिंह सैनी और शिक्षा मंत्री महिपाल ढांडा ने कुरुक्षेत्र में गीता जयंती महोत्सव का नेतृत्व किया, जिसमें ऐतिहासिक ज्योतिसर में सांस्कृतिक कार्यक्रम भी शामिल रहे।\n• प्रमुख तथ्य व आँकड़े: 1.3 लाख से अधिक छात्रों ने सामूहिक श्लोक पाठ में भाग लिया (ब्रह्म सरोवर पर 27,000), साथ ही पवित्र वटवृक्ष स्थल पर लाइट-एंड-साउंड शो और आध्यात्मिक प्रवचन हुए।\n• महत्व व प्रभाव: यह कुरुक्षेत्र और ज्योतिसर को वैश्विक आध्यात्मिक पर्यटन केंद्रों के रूप में स्थापित करता है, जो नैतिक शिक्षा और हरियाणा की सांस्कृतिक विरासत को बढ़ावा देता है।\n• परीक्षा बिंदु: यह वार्षिक महोत्सव कुरुक्षेत्र विकास बोर्ड (KDB) द्वारा कुरुक्षेत्र के ब्रह्म सरोवर और ज्योतिसर में आयोजित किया जाता है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.education.gov.in/",
-      "lang_hi": "कुरुक्षेत्र में अंतर्राष्ट्रीय गीता महोत्सव और ज्योतिसर में सांस्कृतिक कार्यक्रम",
-      "additional_facts": [
-        "Haryana Education Minister Mahipal Dhanda announced a state-wide school holiday on December 21 for the 2026 Gita Jayanti Mahotsav.",
-        "Over 1.3 lakh students participated in mass shloka recitations, with 27,000 performing directly at Kurukshetra's Brahma Sarovar.",
-        "The annual event is organized by the Kurukshetra Development Board (KDB) at Brahma Sarovar and Jyotisar in Haryana."
-      ],
-      "additional_facts_hi": [
-        "हरियाणा के शिक्षा मंत्री महिपाल ढांडा ने 2026 गीता जयंती महोत्सव के लिए 21 दिसंबर को राज्य भर के स्कूलों में अवकाश घोषित किया।",
-        "कुरुक्षेत्र के ब्रह्म सरोवर में 27,000 छात्रों सहित 1.3 लाख से अधिक छात्रों ने सामूहिक श्लोक पाठ में भाग लिया।",
-        "यह वार्षिक उत्सव हरियाणा में कुरुक्षेत्र विकास बोर्ड (KDB) द्वारा ब्रह्म सरोवर और ज्योतिसर में आयोजित किया जाता है।"
-      ],
-      "official_source_url": "https://www.haryana.gov.in/",
-      "official_source_domain": "haryana.gov.in",
-      "official_source_urls": [
-        "https://www.haryana.gov.in/",
-        "https://indiacode.gov.in/",
-        "https://www.education.gov.in/"
-      ],
-      "official_source_domains": [
-        "haryana.gov.in",
-        "indiacode.gov.in",
-        "education.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "haryana.gov.in",
-          "label": "www.haryana.gov.in",
-          "url": "https://www.haryana.gov.in/"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in/"
-        },
-        {
-          "domain": "education.gov.in",
-          "label": "www.education.gov.in",
-          "url": "https://www.education.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.education.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.education.gov.in/",
       "verified_sources": [
         "The Hindu"
       ],
@@ -7259,8 +7541,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -7493,10 +7777,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -7507,14 +7789,15 @@
       "is_pib": false,
       "no_word_cap": true,
       "is_haryana_roster": false,
-      "title": "Ahmedabad 2030 Commonwealth Games Projected to Cost Rs 4,000 Crore with Centre Sanctioning Rs 130 Crore Host Fee",
+      "title": "Ahmedabad 2030 Commonwealth Games Projected to Cost Rs 4,000 Crore",
       "title_hi": "अहमदाबाद 2030 राष्ट्रमंडल खेलों की अनुमानित लागत 4,000 करोड़ रुपये, केंद्र ने पहले मेजबान शुल्क के रूप में 130 करोड़ रुपये किए स्वीकृत",
-      "details": "• Event Date & Context: 21 Dec 2026 — Financial planning by the Ministry of Youth Affairs and Sports (MYAS) for India's bid to host the 2030 Commonwealth Games in Ahmedabad, Gujarat indicates a total projected expenditure of ₹4,000 crore for the event.\n• Major Highlights & Figures: The Union Government has sanctioned an initial installment of ₹130 crore as the first host city fee to facilitate mega-infrastructure development and the construction of the athletes' village.\n• Significance / Impact: Hosting this multi-sport event is intended to demonstrate India's world-class sports infrastructure, accelerate urban development in Gujarat, and strengthen the nation's profile for future Olympic bids.\n• Exam Point: The Commonwealth Games are a quadrennial multi-sport event organized by the Commonwealth Games Federation (CGF); India last hosted the games in New Delhi in 2010.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "details": "• Event Date & Context: 21 Dec 2026 — The Ministry of Youth Affairs and Sports (MYAS) projected a total expenditure of ₹4,000 crore for India's bid to host the 2030 Commonwealth Games in Ahmedabad, Gujarat.\n• Major Highlights & Figures: The Union Government sanctioned an initial installment of ₹130 crore as the first host city fee for infrastructure development and the athletes' village.\n• Significance / Impact: Hosting aims to showcase India's sports infrastructure, accelerate urban development in Gujarat, and strengthen the nation's profile for future Olympic bids.\n• Exam Point: The Commonwealth Games are a quadrennial multi-sport event organized by the Commonwealth Games Federation (CGF); India last hosted the games in 2010.\n• Additional Facts:\n➤ The 2030 Commonwealth Games in Ahmedabad have a projected total expenditure of ₹4,000 crore.\n➤ The Union Government sanctioned ₹130 crore as the first host city fee.\n➤ The Commonwealth Games Federation (CGF) is the governing body for the event.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "details_hi": "• घटना तिथि व संदर्भ: 21 Dec 2026 — युवा कार्यक्रम और खेल मंत्रालय (MYAS) द्वारा अहमदाबाद, गुजरात में 2030 राष्ट्रमंडल खेलों की मेजबानी के लिए भारत की बोली हेतु वित्तीय योजना के अनुसार, आयोजन के लिए कुल अनुमानित व्यय ₹4,000 करोड़ है।\n• प्रमुख तथ्य व आँकड़े: केंद्र सरकार ने मेगा-बुनियादी ढांचे के विकास और एथलीट विलेज के निर्माण को सुविधाजनक बनाने के लिए पहले मेजबान शहर शुल्क के रूप में ₹130 करोड़ की शुरुआती किस्त स्वीकृत की है।\n• महत्व व प्रभाव: इस बहु-खेल आयोजन की मेजबानी का उद्देश्य भारत के विश्व स्तरीय खेल बुनियादी ढांचे को प्रदर्शित करना, गुजरात में शहरी विकास में तेजी लाना और भविष्य की ओलंपिक बोलियों के लिए देश की स्थिति को मजबूत करना है।\n• परीक्षा बिंदु: राष्ट्रमंडल खेल राष्ट्रमंडल खेल महासंघ (CGF) द्वारा आयोजित एक चार वर्षीय बहु-खेल आयोजन है; भारत ने आखिरी बार 2010 में नई दिल्ली में खेलों की मेजबानी की थी।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "lang_hi": "अहमदाबाद 2030 राष्ट्रमंडल खेलों की अनुमानित लागत 4,000 करोड़ रुपये, केंद्र ने पहले मेजबान शुल्क के रूप में 130 करोड़ रुपये किए स्वीकृत",
       "additional_facts": [
         "The 2030 Commonwealth Games in Ahmedabad have a projected total expenditure of ₹4,000 crore.",
-        "The Commonwealth Games Federation (CGF) is the governing body responsible for the quadrennial multi-sport event."
+        "The Union Government sanctioned ₹130 crore as the first host city fee.",
+        "The Commonwealth Games Federation (CGF) is the governing body for the event."
       ],
       "additional_facts_hi": [
         "अहमदाबाद में 2030 राष्ट्रमंडल खेलों के लिए कुल अनुमानित व्यय ₹4,000 करोड़ है।",
@@ -7553,10 +7836,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -7609,10 +7890,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "21 Dec 2026",
@@ -7780,10 +8062,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -7842,8 +8122,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.niti.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.niti.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -7903,11 +8185,10 @@
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "21 Dec 2026",
@@ -7966,11 +8247,10 @@
       "official_source_label": "Official Website: https://moef.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/",
       "verified_sources": [
-        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "21 Dec 2026",
@@ -8153,11 +8433,10 @@
       "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "20 Dec 2026",
@@ -8274,10 +8553,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "merged_updated": true,
       "no_word_cap": true
@@ -8398,10 +8675,12 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 3,
+      "cross_verified": true,
       "merged_updated": true
     },
     {
@@ -8515,10 +8794,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -8529,14 +8806,15 @@
       "is_pib": false,
       "no_word_cap": true,
       "is_haryana_roster": false,
-      "title": "International Elites Geay and Alemayehu Seize Crowns at Tata Steel World 25K Marathon",
+      "title": "International Elites Geay and Alemayehu Win Tata Steel World 25K Marathon",
       "title_hi": "अंतरराष्ट्रीय धावक गे और अलेमाहू ने टाटा स्टील वर्ल्ड 25K मैराथन में खिताब जीते",
-      "details": "• Event Date & Context: 20 Dec 2026 — The Tata Steel World 25K marathon featured elite international and domestic endurance runners competing in Kolkata, West Bengal.\n• Major Highlights & Figures: International athletes Geay and Alemayehu secured first place in their respective categories. Indian Olympian Ankita Dhyani finished 10th overall and secured the top position among Indian women with a debut timing of 1:26:49.\n• Significance / Impact: The event provides a critical platform for Indian distance runners to compete against world-class athletes, fostering the development of long-distance running in India under World Athletics guidelines.\n• Exam Point: The World Athletics Label Road Races program is a classification system for international road races administered by World Athletics based on strict organizational, medical, and broadcasting standards.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mohfw.gov.in/",
+      "details": "• Event Date & Context: 20 Dec 2026 — The Tata Steel World 25K marathon was held in Kolkata, West Bengal, featuring elite international and domestic runners.\n• Major Highlights & Figures: International athletes Geay and Alemayehu won their respective categories; Indian Olympian Ankita Dhyani finished 10th overall and 1st among Indian women with a time of 1:26:49.\n• Significance / Impact: The event provides a platform for Indian distance runners to compete against world-class athletes under World Athletics guidelines.\n• Exam Point: The World Athletics Label Road Races program is a classification system for international road races based on strict organizational, medical, and broadcasting standards.\n• Additional Facts:\n➤ Ankita Dhyani finished 10th overall and 1st among Indian women with a timing of 1:26:49.\n➤ The event was held in Kolkata, West Bengal.\n➤ The World Athletics Label Road Races program classifies events based on strict standards.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mohfw.gov.in/",
       "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — टाटा स्टील वर्ल्ड 25K मैराथन में कोलकाता, पश्चिम बंगाल में अंतरराष्ट्रीय और घरेलू सहनशक्ति धावकों ने भाग लिया।\n• प्रमुख तथ्य व आँकड़े: अंतरराष्ट्रीय एथलीटों गे और अलेमाहू ने अपनी-अपनी श्रेणियों में प्रथम स्थान प्राप्त किया। भारतीय ओलंपियन अंकिता ध्यानी कुल 10वें स्थान पर रहीं और 1:26:49 के समय के साथ भारतीय महिलाओं में शीर्ष स्थान हासिल किया।\n• महत्व व प्रभाव: यह आयोजन भारतीय दूरी के धावकों को विश्व स्तरीय एथलीटों के खिलाफ प्रतिस्पर्धा करने के लिए एक महत्वपूर्ण मंच प्रदान करता है, जिससे वर्ल्ड एथलेटिक्स के दिशा-निर्देशों के तहत भारत में लंबी दूरी की दौड़ के विकास को बढ़ावा मिलता है।\n• परीक्षा बिंदु: वर्ल्ड एथलेटिक्स लेबल रोड रेस कार्यक्रम कठोर संगठनात्मक, चिकित्सा और प्रसारण मानकों के आधार पर विश्व एथलेटिक्स द्वारा प्रशासित अंतरराष्ट्रीय सड़क दौड़ के लिए एक वर्गीकरण प्रणाली है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mohfw.gov.in/",
       "lang_hi": "अंतरराष्ट्रीय धावक गे और अलेमाहू ने टाटा स्टील वर्ल्ड 25K मैराथन में खिताब जीते",
       "additional_facts": [
         "Ankita Dhyani finished 10th overall and 1st among Indian women with a timing of 1:26:49.",
-        "The World Athletics Label Road Races program classifies international events based on strict organizational and medical standards."
+        "The event was held in Kolkata, West Bengal.",
+        "The World Athletics Label Road Races program classifies events based on strict standards."
       ],
       "additional_facts_hi": [
         "अंकिता ध्यानी 1:26:49 के समय के साथ कुल 10वें और भारतीय महिलाओं में पहले स्थान पर रहीं।",
@@ -8938,8 +9216,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -8952,12 +9232,13 @@
       "is_haryana_roster": false,
       "title": "Socio-Economic Persistence of Dowry Among Educated Elites in India",
       "title_hi": "भारत में शिक्षित अभिजात्य वर्ग के बीच दहेज का सामाजिक-आर्थिक प्रभाव",
-      "details": "• Event Date & Context: 20 Dec 2026 — Sociological analysis indicates that the practice of dowry persists among India's educated elite, often modernizing into sophisticated financial transactions overseen by families rather than traditional cash or gold exchanges.\n• Major Highlights & Figures: Modern dowry demands now frequently include funding for start-up businesses, repayment of overseas student loans, or down payments for residential real estate.\n• Significance / Impact: This persistence highlights the resilience of patriarchal economic structures, which continue to undermine the legal prohibitions and penal provisions established by the Dowry Prohibition Act, 1961.\n• Exam Point: The Dowry Prohibition Act, 1961 (Act No. 28 of 1961), is the primary legislation in India that prohibits the giving or taking of dowry, relevant for UPSC GS Paper I (Social Empowerment) and GS Paper II (Social Justice).\n• Official Website: https://www.mod.gov.in/, https://www.education.gov.in/",
+      "details": "• Event Date & Context: 20 Dec 2026 — Sociological analysis indicates that dowry persists among India's educated elite, evolving into sophisticated financial transactions rather than traditional cash or gold exchanges.\n• Major Highlights & Figures: Modern dowry demands include funding for start-ups, repayment of overseas student loans, or down payments for real estate.\n• Significance / Impact: This persistence highlights the resilience of patriarchal economic structures that undermine the legal prohibitions established by the Dowry Prohibition Act, 1961.\n• Exam Point: The Dowry Prohibition Act, 1961 (Act No. 28 of 1961), is the primary legislation in India that prohibits the giving or taking of dowry.\n• Additional Facts:\n➤ The Dowry Prohibition Act, 1961, is the primary legislation prohibiting dowry in India.\n➤ Modern dowry practices often involve financial demands like funding start-ups and clearing student loans.\n➤ The practice persists despite legal prohibitions and penal provisions.\n• Official Website: https://www.mod.gov.in/, https://www.education.gov.in/",
       "details_hi": "• घटना तिथि व संदर्भ: 20 Dec 2026 — समाजशास्त्रीय विश्लेषण इंगित करता है कि भारत के शिक्षित अभिजात्य वर्ग के बीच दहेज प्रथा बनी हुई है, जो पारंपरिक नकद या सोने के आदान-प्रदान के बजाय परिवारों द्वारा संचालित परिष्कृत वित्तीय लेनदेन में आधुनिक हो रही है।\n• प्रमुख तथ्य व आँकड़े: आधुनिक दहेज मांगों में अब अक्सर स्टार्टअप व्यवसायों के लिए फंडिंग, विदेशी छात्र ऋण का पुनर्भुगतान, या आवासीय अचल संपत्ति के लिए डाउन पेमेंट शामिल हैं।\n• महत्व व प्रभाव: यह निरंतरता पितृसत्तात्मक आर्थिक संरचनाओं के लचीलेपन को उजागर करती है, जो दहेज निषेध अधिनियम, 1961 द्वारा स्थापित कानूनी प्रतिबंधों और दंडात्मक प्रावधानों को कमजोर करना जारी रखती है।\n• परीक्षा बिंदु: दहेज निषेध अधिनियम, 1961 (अधिनियम संख्या 28, 1961) भारत में प्राथमिक कानून है जो दहेज लेने या देने पर रोक लगाता है, जो यूपीएससी जीएस पेपर I (सामाजिक सशक्तिकरण) और जीएस पेपर II (सामाजिक न्याय) के लिए प्रासंगिक है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/",
       "lang_hi": "भारत में शिक्षित अभिजात्य वर्ग के बीच दहेज का सामाजिक-आर्थिक प्रभाव",
       "additional_facts": [
-        "The Dowry Prohibition Act, 1961, is the primary legislation prohibiting the giving or taking of dowry in India.",
-        "Modern dowry practices often involve financial demands such as funding start-ups and clearing overseas student loans."
+        "The Dowry Prohibition Act, 1961, is the primary legislation prohibiting dowry in India.",
+        "Modern dowry practices often involve financial demands like funding start-ups and clearing student loans.",
+        "The practice persists despite legal prohibitions and penal provisions."
       ],
       "additional_facts_hi": [
         "दहेज निषेध अधिनियम, 1961 भारत में दहेज लेने या देने पर रोक लगाने वाला प्राथमिक कानून है।",
@@ -9048,11 +9329,10 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "20 Dec 2026",
@@ -9161,10 +9441,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.rbi.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -9173,13 +9451,14 @@
       "category": "Sports",
       "source_badge": "CA",
       "is_pib": false,
-      "title": "India Men's Squash Team Scripts History with Maiden Bronze at World Squash Team Championships",
+      "title": "India Men's Squash Team Wins Maiden Bronze at World Squash Team Championships",
       "title_hi": "भारतीय पुरुष स्क्वैश टीम ने विश्व स्क्वैश टीम चैंपियनशिप में पहला कांस्य पदक जीतकर रचा इतिहास",
-      "details": "• Event Date & Context: December 2026 — The Indian men's squash team, featuring Velavan Senthilkumar and Abhay Singh, secured a historic maiden bronze medal at the World Squash Team Championships held in Cairo, Egypt.\n• Major Highlights & Figures: Despite a 1-2 semi-final loss to France, Velavan Senthilkumar secured a victory against Baptiste Masotti (8-11, 11-9, 11-6, 11-4), contributing to the team's historic podium finish.\n• Significance / Impact: This achievement marks a significant milestone for Indian racquet sports and enhances the nation's competitive standing ahead of the LA 2028 Olympic cycle where squash makes its debut.\n• Exam Point: The World Squash Team Championships are governed by the World Squash Federation (WSF), the global governing body for the sport of squash headquartered in Hastings, United Kingdom.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
+      "details": "• Event Date & Context: December 2026 — The Indian men's squash team, featuring Velavan Senthilkumar and Abhay Singh, secured a maiden bronze medal at the World Squash Team Championships in Cairo, Egypt.\n• Major Highlights & Figures: Despite a 1-2 semi-final loss to France, Velavan Senthilkumar defeated Baptiste Masotti (8-11, 11-9, 11-6, 11-4).\n• Significance / Impact: This achievement marks a milestone for Indian racquet sports ahead of the LA 2028 Olympic cycle where squash will debut.\n• Exam Point: The World Squash Team Championships are governed by the World Squash Federation (WSF), headquartered in Hastings, United Kingdom.\n• Additional Facts:\n➤ India won its first-ever team medal at the Men's World Squash Team Championships in 2026.\n➤ The event was held in Cairo, Egypt.\n➤ The World Squash Federation (WSF) is the international governing body for squash.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
       "details_hi": "• घटना तिथि व संदर्भ: दिसंबर 2026 — वेलवन सेंथिलकुमार और अभय सिंह की भारतीय पुरुष स्क्वैश टीम ने काहिरा, मिस्र में आयोजित विश्व स्क्वैश टीम चैंपियनशिप में ऐतिहासिक पहला कांस्य पदक जीता।\n• प्रमुख तथ्य व आँकड़े: फ्रांस से 1-2 की सेमीफाइनल हार के बावजूद, वेलवन सेंथिलकुमार ने बैप्टिस्ट मासोटी (8-11, 11-9, 11-6, 11-4) के खिलाफ जीत हासिल की, जिसने टीम के ऐतिहासिक पोडियम फिनिश में योगदान दिया।\n• महत्व व प्रभाव: यह उपलब्धि भारतीय रैकेट खेलों के लिए एक महत्वपूर्ण मील का पत्थर है और LA 2028 ओलंपिक चक्र से पहले देश की प्रतिस्पर्धी स्थिति को मजबूत करती है, जहां स्क्वैश अपनी शुरुआत कर रहा है।\n• परीक्षा बिंदु: विश्व स्क्वैश टीम चैंपियनशिप विश्व स्क्वैश महासंघ (WSF) द्वारा शासित है, जो हेस्टिंग्स, यूनाइटेड किंगडम में स्थित स्क्वैश खेल के लिए वैश्विक शासी निकाय है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
       "lang_hi": "भारतीय पुरुष स्क्वैश टीम ने विश्व चैंपियनशिप में पहला कांस्य पदक जीतकर रचा इतिहास",
       "additional_facts": [
         "India won its first-ever team medal at the Men's World Squash Team Championships in 2026.",
+        "The event was held in Cairo, Egypt.",
         "The World Squash Federation (WSF) is the international governing body for squash."
       ],
       "additional_facts_hi": [
@@ -9328,11 +9607,10 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "19 Dec 2026",
@@ -9397,70 +9675,18 @@
     {
       "date": "19 Dec 2026",
       "region": "India",
-      "category": "Environment & Heritage",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Sarnath Declared India's 45th UNESCO World Heritage Site",
-      "title_hi": "सारनाथ भारत का 45वां UNESCO विश्व धरोहर स्थल घोषित",
-      "details": "• Event Date & Context: 19 Dec 2026 — In a momentous cultural milestone, Sarnath has officially been inscribed as India's 45th UNESCO World Heritage Site, alongside international recognition for indigenous henna traditions.\n• Major Highlights & Figures: Sarnath, renowned globally as the hallowed site where Gautam Buddha delivered his first sermon, received this prestigious designation for its unmatched archaeological and historical significance.\n• Significance / Impact: The global heritage tag will boost international Buddhist tourism circuits, stimulate local heritage conservation funding, and project India's soft power worldwide.\n• Exam Point: UNESCO (United Nations Educational, Scientific and Cultural Organization) World Heritage Sites in India are managed by the Archaeological Survey of India (ASI) under the Ministry of Culture.\n• Additional Facts:\n➤ Sarnath was officially inscribed as India's 45th UNESCO World Heritage Site on 19 Dec 2026.\n➤ Sarnath is internationally renowned as the site where Gautam Buddha delivered his first sermon.\n➤ UNESCO World Heritage Sites in India are managed by the Archaeological Survey of India (ASI) under the Ministry of Culture.\n• Official Website: https://www.mod.gov.in/, https://moef.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — एक महत्वपूर्ण सांस्कृतिक उपलब्धि के तहत, सारनाथ को आधिकारिक तौर पर भारत का 45वां यूनेस्को (UNESCO) विश्व धरोहर स्थल घोषित किया गया है, साथ ही स्वदेशी मेहंदी परंपराओं को भी वैश्विक मान्यता मिली है।\n• प्रमुख तथ्य व आँकड़े: गौतम बुद्ध द्वारा अपना पहला उपदेश देने वाले पवित्र स्थल के रूप में विश्व प्रसिद्ध सारनाथ को इसके बेजोड़ पुरातात्विक और ऐतिहासिक महत्व के लिए यह प्रतिष्ठित दर्जा मिला है।\n• महत्व व प्रभाव: इस वैश्विक धरोहर टैग से अंतर्राष्ट्रीय बौद्ध पर्यटन सर्किट को बढ़ावा मिलेगा और स्थानीय विरासत संरक्षण निधि को प्रोत्साहन मिलेगा।\n• परीक्षा बिंदु: भारत में यूनेस्को विश्व धरोहर स्थलों का प्रबंधन संस्कृति मंत्रालय के तहत भारतीय पुरातत्व सर्वेक्षण (ASI) द्वारा किया जाता है।\n• अतिरिक्त तथ्य:\n➤ सारनाथ को 19 दिसंबर 2026 को आधिकारिक तौर पर भारत का 45वां यूनेस्को (UNESCO) विश्व धरोहर स्थल घोषित किया गया।\n➤ सारनाथ वह पवित्र स्थल है जहां गौतम बुद्ध ने अपना पहला उपदेश दिया था।\n➤ भारत में यूनेस्को विश्व धरोहर स्थलों का प्रबंधन संस्कृति मंत्रालय के तहत भारतीय पुरातत्व सर्वेक्षण (ASI) द्वारा किया जाता है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://moef.gov.in/",
-      "lang_hi": "सारनाथ भारत का 45वां UNESCO विश्व धरोहर स्थल घोषित",
-      "additional_facts": [
-        "Sarnath was officially inscribed as India's 45th UNESCO World Heritage Site on 19 Dec 2026.",
-        "Sarnath is internationally renowned as the site where Gautam Buddha delivered his first sermon.",
-        "UNESCO World Heritage Sites in India are managed by the Archaeological Survey of India (ASI) under the Ministry of Culture."
-      ],
-      "additional_facts_hi": [
-        "सारनाथ को 19 दिसंबर 2026 को आधिकारिक तौर पर भारत का 45वां यूनेस्को (UNESCO) विश्व धरोहर स्थल घोषित किया गया।",
-        "सारनाथ वह पवित्र स्थल है जहां गौतम बुद्ध ने अपना पहला उपदेश दिया था।",
-        "भारत में यूनेस्को विश्व धरोहर स्थलों का प्रबंधन संस्कृति मंत्रालय के तहत भारतीय पुरातत्व सर्वेक्षण (ASI) द्वारा किया जाता है।"
-      ],
-      "official_source_url": "https://www.mod.gov.in/",
-      "official_source_domain": "mod.gov.in",
-      "official_source_urls": [
-        "https://www.mod.gov.in/",
-        "https://moef.gov.in/"
-      ],
-      "official_source_domains": [
-        "mod.gov.in",
-        "moef.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "mod.gov.in",
-          "label": "www.mod.gov.in",
-          "url": "https://www.mod.gov.in/"
-        },
-        {
-          "domain": "moef.gov.in",
-          "label": "www.moef.gov.in",
-          "url": "https://moef.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.mod.gov.in/, https://moef.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://moef.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
-    },
-    {
-      "date": "19 Dec 2026",
-      "region": "India",
       "category": "Sports",
       "source_badge": "CA",
       "is_pib": false,
-      "title": "Xtreme Martial Arts India Triumphs with 30 Medals at the 12th Commonwealth Karate Championship",
+      "title": "Xtreme Martial Arts India Wins 30 Medals at 12th Commonwealth Karate Championship",
       "title_hi": "एक्सट्रीम मार्शल आर्ट्स इंडिया ने 12वीं कॉमनवेल्थ कराटे चैंपियनशिप में 30 पदक जीते",
-      "details": "• Event Date & Context: 19 Dec 2026 — The Indian contingent, Xtreme Martial Arts India, secured 30 medals at the 12th Commonwealth Karate Championship held in Glasgow, Scotland.\n• Major Highlights & Figures: Athletes from the Indian team competed across various weight classes and age categories, achieving success against international competitors.\n• Significance / Impact: This performance underscores the growing proficiency and competitiveness of Indian martial artists on the international stage under official commonwealth sporting formats.\n• Exam Point: The Commonwealth Karate Championships are sanctioned by the Commonwealth Karate Federation and are affiliated with the World Karate Federation (WKF), which is recognized by the International Olympic Committee (IOC).\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "details": "• Event Date & Context: 19 Dec 2026 — The Indian contingent, Xtreme Martial Arts India, secured 30 medals at the 12th Commonwealth Karate Championship held in Glasgow, Scotland.\n• Major Highlights & Figures: Athletes competed across various weight classes and age categories against international competitors.\n• Significance / Impact: The performance underscores the growing competitiveness of Indian martial artists under official commonwealth sporting formats.\n• Exam Point: The Commonwealth Karate Championships are sanctioned by the Commonwealth Karate Federation and affiliated with the World Karate Federation (WKF), which is recognized by the International Olympic Committee (IOC).\n• Additional Facts:\n➤ The 12th Commonwealth Karate Championship 2026 was hosted in Glasgow, Scotland.\n➤ The Indian contingent secured 30 medals at the event.\n➤ The World Karate Federation (WKF) is the global governing body for karate.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — भारतीय दल, एक्सट्रीम मार्शल आर्ट्स इंडिया ने ग्लासगो, स्कॉटलैंड में आयोजित 12वीं कॉमनवेल्थ कराटे चैंपियनशिप में 30 पदक जीते।\n• प्रमुख तथ्य व आँकड़े: भारतीय team के एथलीटों ने विभिन्न भार वर्गों और आयु श्रेणियों में प्रतिस्पर्धा की और अंतरराष्ट्रीय प्रतिस्पर्धियों के खिलाफ सफलता प्राप्त की।\n• महत्व व प्रभाव: यह प्रदर्शन आधिकारिक राष्ट्रमंडल खेल प्रारूपों के तहत अंतरराष्ट्रीय मंच पर भारतीय मार्शल कलाकारों की बढ़ती दक्षता और प्रतिस्पर्धात्मकता को रेखांकित करता है।\n• परीक्षा बिंदु: कॉमनवेल्थ कराटे चैंपियनशिप कॉमनवेल्थ कराटे फेडरेशन द्वारा स्वीकृत है और विश्व कराटे महासंघ (WKF) से संबद्ध है, जिसे अंतर्राष्ट्रीय ओलंपिक समिति (IOC) द्वारा मान्यता प्राप्त है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "lang_hi": "एक्सट्रीम मार्शल आर्ट्स इंडिया ने कॉमनवेल्थ कराटे चैंपियनशिप में 30 पदक जीते",
       "additional_facts": [
         "The 12th Commonwealth Karate Championship 2026 was hosted in Glasgow, Scotland.",
-        "The World Karate Federation (WKF) is the global governing body for the sport of karate."
+        "The Indian contingent secured 30 medals at the event.",
+        "The World Karate Federation (WKF) is the global governing body for karate."
       ],
       "additional_facts_hi": [
         "12वीं कॉमनवेल्थ कराटे चैंपियनशिप 2026 की मेजबानी ग्लासगो, स्कॉटलैंड ने की थी।",
@@ -9695,12 +9921,13 @@
       "is_pib": false,
       "title": "Naveen Goyat Named Icon Player for Kurukshetra Knights in Kabaddi Champions League Season 2",
       "title_hi": "कबड्डी चैंपियंस लीग सीजन 2 के लिए नवीन गोयत को कुरुक्षेत्र नाइट्स का प्रमुख खिलाड़ी बनाया गया",
-      "details": "• Event Date & Context: 19 Dec 2026 — Naveen Goyat, a professional kabaddi raider originating from Jind district, Haryana, has been appointed as the icon player for the Kurukshetra Knights franchise for the Kabaddi Champions League Season 2.\n• Major Highlights & Figures: Goyat will lead the raiding department for the Kurukshetra-based franchise, utilizing his extensive elite experience from the Pro Kabaddi League (PKL).\n• Significance / Impact: His participation is expected to elevate the tournament's competitive standard and encourage youth engagement in professional kabaddi across Haryana and northern India.\n• Exam Point: Naveen Goyat is a prominent professional kabaddi player known for his exceptional raiding skills in the Pro Kabaddi League, representing Haryana's rich legacy in combat and contact sports.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "details": "• Event Date & Context: 19 Dec 2026 — Naveen Goyat, a professional kabaddi raider from Jind district, Haryana, was appointed as the icon player for the Kurukshetra Knights franchise for the Kabaddi Champions League Season 2.\n• Major Highlights & Figures: Goyat will lead the raiding department for the Kurukshetra-based franchise, leveraging his experience from the Pro Kabaddi League (PKL).\n• Significance / Impact: His participation is expected to elevate the tournament's competitive standard and encourage youth engagement in professional kabaddi.\n• Exam Point: Naveen Goyat is a professional kabaddi player known for his raiding skills in the Pro Kabaddi League, representing Haryana's legacy in contact sports.\n• Additional Facts:\n➤ Naveen Goyat originates from the Jind district of Haryana.\n➤ He is appointed as the icon player for the Kurukshetra Knights.\n➤ The Kabaddi Champions League Season 2 features regional franchises in a professional format.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "details_hi": "• घटना तिथि व संदर्भ: 19 Dec 2026 — हरियाणा के जींद जिले के पेशेवर कबड्डी रेडर नवीन गोयत को आगामी कबड्डी चैंपियंस लीग सीजन 2 के लिए कुरुक्षेत्र नाइट्स फ्रेंचाइजी का आइकन खिलाड़ी नियुक्त किया गया है।\n• प्रमुख तथ्य व आँकड़े: गोयत प्रो कबड्डी लीग (PKL) से अपने व्यापक अनुभव का उपयोग करते हुए कुरुक्षेत्र स्थित फ्रेंचाइजी के लिए रेडिंग विभाग का नेतृत्व करेंगे।\n• महत्व व प्रभाव: उनके भाग लेने से टूर्नामेंट के प्रतिस्पर्धी स्तर के बढ़ने और पूरे हरियाणा और उत्तर भारत में पेशेवर कबड्डी में युवाओं की भागीदारी को प्रोत्साहित करने की उम्मीद है।\n• परीक्षा बिंदु: नवीन गोयत एक प्रमुख पेशेवर कबड्डी खिलाड़ी हैं जो प्रो कबड्डी लीग में अपने असाधारण रेडिंग कौशल के लिए जाने जाते हैं, जो लड़ाकू और संपर्क खेलों में हरियाणा की समृद्ध विरासत का प्रतिनिधित्व करते हैं।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "lang_hi": "कबड्डी चैंपियंस लीग सीजन 2 के लिए नवीन गोयत को कुरुक्षेत्र नाइट्स का प्रमुख खिलाड़ी बनाया गया",
       "additional_facts": [
         "Naveen Goyat originates from the Jind district of Haryana.",
-        "The Kabaddi Champions League Season 2 features regional franchises competing in a professional format."
+        "He is appointed as the icon player for the Kurukshetra Knights.",
+        "The Kabaddi Champions League Season 2 features regional franchises in a professional format."
       ],
       "additional_facts_hi": [
         "नवीन गोयत हरियाणा के जींद जिले से संबंधित हैं।",
@@ -9801,10 +10028,11 @@
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "19 Dec 2026",
@@ -9920,10 +10148,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -10279,8 +10505,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -10398,11 +10626,10 @@
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "19 Dec 2026",
@@ -10459,10 +10686,11 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.commerce.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "19 Dec 2026",
@@ -10692,8 +10920,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -11164,11 +11394,10 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "18 Dec 2026",
@@ -11526,11 +11755,10 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "verified_sources": [
-        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "18 Dec 2026",
@@ -11585,11 +11813,10 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "verified_sources": [
-        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "no_word_cap": true
     },
     {
@@ -11647,11 +11874,10 @@
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "18 Dec 2026",
@@ -11882,7 +12108,7 @@
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
         "The Hindu",
-        "LiveMint"
+        "Economic Times"
       ],
       "source_verification_count": 2,
       "cross_verified": true,
@@ -11955,6 +12181,66 @@
       ],
       "is_pib": false,
       "no_word_cap": true,
+      "merged_updated": true
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Economy & Trade",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "India-EU Free Trade Agreement Framework and Export Surge to FTA Partners",
+      "title_hi": "भारत-यूरोपीय संघ मुक्त व्यापार समझौता ढांचा और एफटीए साझेदार देशों को निर्यात में वृद्धि",
+      "details": "• Key Event Date(s) & Timeline: Announced and structured around December 2026 for the India-EU framework; Commerce Ministry released its year-end review data on 23 Dec 2026 highlighting trade performance figures for the April-September period of FY27, marking critical milestones in bilateral and multilateral economic relations.\n• Key Provisions, Figures & Category Breakdown: Under the terms of the emerging India-EU Free Trade Agreement (FTA), India has agreed to allow the establishment of 15 European Union bank branches over a phased four-year period. In a reciprocal strategic move, Indian payment and financial technology firms are granted pathways to enter the European market, capitalizing heavily on India's global leadership and technological strength in the Unified Payments Interface (UPI). Furthermore, India’s exports to all FTA partner countries registered a robust 15.7% year-on-year growth, touching $123.1 billion during the April-September period of FY27. Over a span of nine years, exports to these specific partner markets have expanded by nearly 89%, surging from baseline levels of around $65 billion.\n• Background & Context: The negotiations balance European banking expansion into South Asia with India's persistent demands for digital financial service penetration and high-tech payment infrastructure deployment in Western markets. Concurrently, India's strategic push towards diversifying trade partnerships and strengthening bilateral and multilateral free trade agreements (FTAs) has yielded robust long-term results, mitigating external shocks such as global supply chain disruptions and geopolitical conflicts.\n• Institutional, Policy & Legal Linkages: Aligns with RBI regulatory frameworks for foreign bank branches in India, FEMA guidelines, and cross-border digital trade agreements under WTO frameworks. Driven by the Ministry of Commerce and Industry, these trade expansions reflect the successful execution of modern comprehensive economic partnership agreements (CEPAs) and free trade frameworks that ensure preferential tariff access, streamlined rules of origin, and lower non-tariff barriers.\n• Regional & Sectoral Impact: Expected to boost bilateral banking investments, streamline cross-border remittances, lower transaction costs for trade, and provide robust institutional backing to Indian fintech enterprises across European jurisdictions. The broader FTA export surge directly benefits domestic manufacturing, engineering goods, pharmaceuticals, textiles, and agricultural sectors by providing diversified access to international consumer bases and integrating Indian MSMEs into global value chains (GVCs).\n• Additional Points: The integration underscores the shift from traditional goods-based FTAs to high-value digital service and banking reciprocity. The resilience of India's external sector has also been heavily supported by complementary policy measures, such as the absorption of West Asian conflict impacts on fertilizer subsidies and strategic raw material procurement.\n• Exam Perspective: Essential for UPSC Civil Services Mains (GS Paper III - International Relations, Bilateral Groupings, Agreements involving India; and Economy, Export Promotion, International Trade Agreements). Focus on UPI globalization, banking sector reforms, FTA dynamics, export diversification trends, and bilateral trade indicators.\n• Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
+      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: भारत-यूरोपीय संघ ढांचे के लिए दिसंबर 2026 के दौरान घोषित और संरचित; वाणिज्य मंत्रालय ने 23 दिसंबर 2026 को अपने वर्ष-अंत की समीक्षा डेटा जारी की, जिसमें वित्त वर्ष 27 की अप्रैल-सितंबर अवधि के व्यापार प्रदर्शन के आँकड़े सामने आए, जो द्विपक्षीय और बहुपक्षीय आर्थिक संबंधों में महत्वपूर्ण मील के पत्थर हैं।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: उभरते हुए भारत-यूरोपीय संघ मुक्त व्यापार समझौते (FTA) के तहत, भारत चार साल की चरणबद्ध अवधि में 15 यूरोपीय संघ के बैंक शाखाओं की स्थापना की अनुमति देने पर सहमत हुआ है। इसके बदले में एक रणनीतिक और पारस्परिक कदम के रूप में, भारतीय भुगतान और वित्तीय प्रौद्योगिकी फर्मों को यूरोपीय बाजार में प्रवेश करने का मार्ग मिल गया है, जो यूनिफाइड पेमेंट्स इंटरफेस (UPI) में भारत की वैश्विक ताकत और तकनीकी विशेषज्ञता पर आधारित है। इसके अलावा, वित्त वर्ष 27 की अप्रैल-सितंबर अवधि के दौरान भारत का एफटीए साझीदार देशों को निर्यात 15.7% की मजबूत साल-दर-साल वृद्धि के साथ 123.1 बिलियन डॉलर पर पहुँच गया। नौ वर्षों की अवधि में इन विशिष्ट साझीदार बाजारों को होने वाले निर्यात में लगभग 89% की वृद्धि हुई है, जो लगभग 65 बिलियन डॉलर के आधार स्तर से बढ़कर यहाँ तक पहुँचा है।\n• पृष्ठभूमि एवं संदर्भ: यह समझौता दक्षिण एशिया में यूरोपीय बैंकिंग के विस्तार और पश्चिमी बाजारों में भारत की डिजिटल वित्तीय सेवा पहुंच एवं यूपीआई अवसंरचना की मांग के बीच संतुलन स्थापित करता है। साथ ही, भारत के व्यापारिक साझेदारियों में विविधता लाने और द्विपक्षीय व बहुपक्षीय मुक्त व्यापार समझौतों (एफटीए) को मजबूत करने के रणनीतिक प्रयासों ने वैश्विक आपूर्ति श्रृंखला के व्यवधानों और भू-राजनीतिक संघर्षों के बीच ठोस दीर्घकालिक परिणाम दिए हैं।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: यह भारत में विदेशी बैंक शाखाओं के लिए आरबीआई के विनियामक ढांचे, फेमा (FEMA) दिशा-निर्देशों और डब्ल्यूटीओ (WTO) के तहत सीमा पार डिजिटल व्यापार समझौतों के अनुरूप है। वाणिज्य और उद्योग मंत्रालय द्वारा संचालित, ये व्यापार विस्तार आधुनिक व्यापक आर्थिक भागीदारी समझौतों (CEPA) और मुक्त व्यापार ढाँचों के सफल क्रियान्वयन को दर्शाते हैं जो तरजीही टैरिफ पहुँच, उत्पत्ति के सुव्यवस्थित नियमों और कम गैर-टैरिफ बाधाओं को सुनिश्चित करते हैं।\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: इससे द्विपक्षीय बैंकिंग निवेश को बढ़ावा मिलने, सीमा पार प्रेषण (remittances) को सुव्यवस्थित करने, व्यापार के लिए लेनदेन लागत कम होने और पूरे यूरोपीय क्षेत्रों में भारतीय फिनटेक उद्यमों को मजबूत संस्थागत समर्थन मिलने की उम्मीद है। व्यापक एफटीए निर्यात वृद्धि से घरेलू विनिर्माण, इंजीनियरिंग सामान, फार्मास्यूटिकल्स, वस्त्र और कृषि क्षेत्रों को अंतर्राष्ट्रीय उपभोक्ता आधार तक विविध पहुँच प्रदान करके और भारतीय सूक्ष्म, लघु एवं मध्यम उद्यमों (MSME) को वैश्विक मूल्य श्रृंखलाओं (GVC) में एकीकृत करके प्रत्यक्ष लाभ मिलता है।\n• अतिरिक्त बिंदु: यह एकीकरण पारंपरिक वस्तुओं आधारित एफटीए से उच्च मूल्य वाली डिजिटल सेवा और बैंकिंग पारस्परिकता की ओर बदलाव को रेखांकित करता है। भारत के बाहरी क्षेत्र के लचीलेपन को पूरक नीतिगत उपायों द्वारा भी भारी समर्थन मिला है, जैसे कि उर्वरक सब्सिडी और रणनीतिक कच्चे माल की खरीद पर पश्चिम एशियाई संघर्ष के प्रभावों को अवशोषित करना।\n• परीक्षा दृष्टिकोण: यूपीएससी सीएसई मुख्य परीक्षा (जीएस पेपर III - अंतर्राष्ट्रीय संबंध, द्विपक्षीय समूह, भारत से जुड़े समझौते; और अर्थव्यवस्था, निर्यात प्रोत्साहन, अंतर्राष्ट्रीय व्यापार समझौते) के लिए अत्यंत महत्वपूर्ण। UPI के वैश्विक प्रसार, बैंकिंग क्षेत्र के सुधारों, एफटीए गतिशीलता, निर्यात विविधता के रुझान और द्विपक्षीय व्यापार संकेतकों पर ध्यान दें।\n• आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
+      "lang_hi": "भारत-यूरोपीय संघ मुक्त व्यापार समझौता ढांचा और एफटीए साझेदार देशों को निर्यात में वृद्धि",
+      "official_source_url": "https://www.commerce.gov.in/",
+      "official_source_domain": "commerce.gov.in",
+      "official_source_urls": [
+        "https://www.commerce.gov.in/",
+        "https://www.rbi.org.in/",
+        "https://www.greentribunal.gov.in/"
+      ],
+      "official_source_domains": [
+        "commerce.gov.in",
+        "rbi.org.in",
+        "greentribunal.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "greentribunal.gov.in",
+          "label": "www.greentribunal.gov.in",
+          "url": "https://www.greentribunal.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
+      "verified_sources": [
+        "Economic Times",
+        "The Hindu"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true,
+      "is_pib": false,
+      "no_word_cap": true,
+      "additional_facts": [
+        "The integration of digital trade frameworks within modern FTAs highlights India's transition towards a service-led export model alongside traditional manufacturing and merchandise trade."
+      ],
+      "additional_facts_hi": [
+        "आधुनिक एफटीए के भीतर डिजिटल व्यापार ढाँचों का एकीकरण पारंपरिक विनिर्माण और वस्तु व्यापार के साथ-साथ सेवा-आधारित निर्यात मॉडल की ओर भारत के संक्रमण को उजागर करता है।"
+      ],
       "merged_updated": true
     },
     {
@@ -12047,11 +12333,10 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.rbi.org.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -12451,10 +12736,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -12556,10 +12839,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -12712,10 +12996,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, http://yas.gov.in/",
       "verified_sources": [
+        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -12815,10 +13100,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mha.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mha.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -12920,10 +13203,11 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/",
       "verified_sources": [
+        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -12981,11 +13265,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.indiapost.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.indiapost.gov.in/, https://www.education.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -13043,11 +13326,10 @@
       "official_source_label": "Official Website: https://fiuindia.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://fiuindia.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -13200,8 +13482,8 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "Economic Times",
+        "The Hindu"
       ],
       "source_verification_count": 2,
       "cross_verified": true,
@@ -13349,8 +13631,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.mohfw.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "additional_facts": [
         "The Dowry Prohibition Act, 1961 (Act No. 28 of 1961) received the assent of the President on May 20, 1961, and came into force on July 1, 1961.",
@@ -13460,11 +13744,10 @@
       "official_source_label": "Official Website: https://www.eci.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.eci.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -13617,11 +13900,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, https://www.indiabudget.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -13669,58 +13951,6 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.isro.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.isro.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false,
-      "is_pib": false,
-      "no_word_cap": true
-    },
-    {
-      "date": "19 Dec 2026",
-      "region": "India",
-      "category": "Economy & Trade",
-      "source_badge": "CA",
-      "is_long_form": true,
-      "title": "India-EU Free Trade Agreement Framework and Financial Services Integration",
-      "title_hi": "भारत-यूरोपीय संघ मुक्त व्यापार समझौता ढांचा और वित्तीय सेवा एकीकरण",
-      "details": "• Key Event Date(s) & Timeline: Announced and structured around December 2026, marking a critical milestone in bilateral economic relations between India and the European Union.\n• Key Provisions, Figures & Category Breakdown: Under the terms of the emerging Free Trade Agreement (FTA), India has agreed to allow the establishment of 15 European Union bank branches over a phased four-year period. In a reciprocal strategic move, Indian payment and financial technology firms are granted pathways to enter the European market, capitalizing heavily on India's global leadership and technological strength in the Unified Payments Interface (UPI).\n• Background & Context: The negotiations balance European banking expansion into South Asia with India's persistent demands for digital financial service penetration and high-tech payment infrastructure deployment in Western markets.\n• Institutional, Policy & Legal Linkages: Aligns with RBI regulatory frameworks for foreign bank branches in India, FEMA guidelines, and cross-border digital trade agreements under WTO frameworks.\n• Regional & Sectoral Impact: Expected to boost bilateral banking investments, streamline cross-border remittances, lower transaction costs for trade, and provide robust institutional backing to Indian fintech enterprises across European jurisdictions.\n• Additional Points: The integration underscores the shift from traditional goods-based FTAs to high-value digital service and banking reciprocity.\n• Exam Perspective: Essential for UPSC Civil Services Mains (GS Paper III - International Relations, Bilateral Groupings, Agreements involving India and/or affecting India's interests). Focus on UPI globalization and banking sector reforms.\n• Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
-      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: दिसंबर 2026 के दौरान घोषित, जो भारत और यूरोपीय संघ के बीच द्विपक्षीय आर्थिक संबंधों में एक महत्वपूर्ण मील का पत्थर है।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: उभरते हुए मुक्त व्यापार समझौते (FTA) के तहत, भारत चार साल की चरणबद्ध अवधि में 15 यूरोपीय संघ के बैंक शाखाओं की स्थापना की अनुमति देने पर सहमत हुआ है। इसके बदले में एक रणनीतिक और पारस्परिक कदम के रूप में, भारतीय भुगतान और वित्तीय प्रौद्योगिकी फर्मों को यूरोपीय बाजार में प्रवेश करने का मार्ग मिल गया है, जो यूनिफाइड पेमेंट्स इंटरफेस (UPI) में भारत की वैश्विक ताकत और तकनीकी विशेषज्ञता पर आधारित है।\n• पृष्ठभूमि एवं संदर्भ: यह समझौता दक्षिण एशिया में यूरोपीय बैंकिंग के विस्तार और पश्चिमी बाजारों में भारत की डिजिटल वित्तीय सेवा पहुंच एवं यूपीआई अवसंरचना की मांग के बीच संतुलन स्थापित करता है।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: यह भारत में विदेशी बैंक शाखाओं के लिए आरबीआई के विनियामक ढांचे, फेमा (FEMA) दिशा-निर्देशों और डब्ल्यूटीओ (WTO) के तहत सीमा पार डिजिटल व्यापार समझौतों के अनुरूप है।\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: इससे द्विपक्षीय बैंकिंग निवेश को बढ़ावा मिलने, सीमा पार प्रेषण (remittances) को सुव्यवस्थित करने, व्यापार के लिए लेनदेन लागत कम होने और पूरे यूरोपीय क्षेत्रों में भारतीय फिनटेक उद्यमों को मजबूत संस्थागत समर्थन मिलने की उम्मीद है।\n• अतिरिक्त बिंदु: यह एकीकरण पारंपरिक वस्तुओं आधारित एफटीए से उच्च मूल्य वाली डिजिटल सेवा और बैंकिंग पारस्परिकता की ओर बदलाव को रेखांकित करता है।\n• परीक्षा दृष्टिकोण: यूपीएससी सिविल सेवा मुख्य परीक्षा (सामान्य अध्ययन प्रश्नपत्र III - अंतर्राष्ट्रीय संबंध, द्विपक्षीय समूह, भारत से जुड़े समझौते) के लिए अत्यंत महत्वपूर्ण। UPI के वैश्विक प्रसार और बैंकिंग क्षेत्र के सुधारों पर ध्यान केंद्रित करें।\n• आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
-      "lang_hi": "भारत-यूरोपीय संघ मुक्त व्यापार समझौता ढांचा और वित्तीय सेवा एकीकरण",
-      "official_source_url": "https://www.commerce.gov.in/",
-      "official_source_domain": "commerce.gov.in",
-      "official_source_urls": [
-        "https://www.commerce.gov.in/",
-        "https://www.rbi.org.in/",
-        "https://www.greentribunal.gov.in/"
-      ],
-      "official_source_domains": [
-        "commerce.gov.in",
-        "rbi.org.in",
-        "greentribunal.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "commerce.gov.in",
-          "label": "www.commerce.gov.in",
-          "url": "https://www.commerce.gov.in/"
-        },
-        {
-          "domain": "rbi.org.in",
-          "label": "www.rbi.org.in",
-          "url": "https://www.rbi.org.in/"
-        },
-        {
-          "domain": "greentribunal.gov.in",
-          "label": "www.greentribunal.gov.in",
-          "url": "https://www.greentribunal.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
         "The Hindu"
       ],
@@ -13877,8 +14107,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.dst.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.dst.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -14083,8 +14315,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://dbtindia.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://dbtindia.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -14134,11 +14368,10 @@
       "official_source_label": "Official Website: https://chennaicorporation.gov.in/, https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://chennaicorporation.gov.in/, https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -14288,10 +14521,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [
-        "LiveMint"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -14341,7 +14572,7 @@
       "official_source_label": "Official Website: https://www.dst.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.dst.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "verified_sources": [
-        "LiveMint"
+        "The Hindu"
       ],
       "source_verification_count": 1,
       "cross_verified": false,
@@ -14393,11 +14624,10 @@
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -14498,16 +14728,136 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     }
   ],
   "pib_items": [
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Education & Research",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Advancement Made in R&D by Higher Education Institutions",
+      "title_hi": "उच्च शिक्षा संस्थानों द्वारा अनुसंधान और विकास में प्रगति",
+      "details": "• Event Date & Context: 23 Dec 2026 — Parliament addressed regarding the recent advancements and funding status of research and development in Higher Education Institutions.\n• Major Highlights & Figures: Increased allocation of institutional grants targeting cutting-edge research facilities and publication metrics across central universities.\n• Significance / Impact: Aims to foster an indigenous innovation ecosystem, bridging the gap between academic research and commercial applications.\n• Exam Point: Focuses on institutional frameworks governing research funding and Higher Education R&D indices in India.\n• Additional Facts:\n➤ Focuses on institutional frameworks governing research funding and Higher Education R&D indices in India\n➤ Aims to foster an indigenous innovation ecosystem by bridging academic research and commercial applications\n➤ Involves increased allocation of institutional grants targeting cutting-edge research facilities across central universities\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 23 Dec 2026 — उच्च शिक्षा संस्थानों में अनुसंधान और विकास में हालिया प्रगति और निधि स्थिति के संबंध में संसद को अवगत कराया गया।\n• प्रमुख तथ्य व आँकड़े: केंद्रीय विश्वविद्यालयों में अत्याधुनिक अनुसंधान सुविधाओं और प्रकाशन मेट्रिक्स को लक्षित करने वाले संस्थागत अनुदानों में वृद्धि।\n• महत्व व प्रभाव: शैक्षणिक अनुसंधान और व्यावसायिक अनुप्रयोगों के बीच की खाई को पाटने के लिए एक स्वदेशी नवाचार पारिस्थितिकी तंत्र को बढ़ावा देना।\n• परीक्षा बिंदु: भारत में अनुसंधान निधि और उच्च शिक्षा आरएंडडी सूचकांकों को नियंत्रित करने वाले संस्थागत ढांचे पर केंद्रित।\n• अतिरिक्त तथ्य:\n➤ भारत में अनुसंधान निधि और उच्च शिक्षा आरएंडडी सूचकांकों को नियंत्रित करने वाले संस्थागत ढांचे पर केंद्रित\n➤ शैक्षणिक अनुसंधान और व्यावसायिक अनुप्रयोगों के बीच की खाई को पाटने के लिए स्वदेशी नवाचार पारिस्थितिकी तंत्र को बढ़ावा देना\n➤ केंद्रीय विश्वविद्यालयों में अत्याधुनिक अनुसंधान सुविधाओं और प्रकाशन मेट्रिक्स को लक्षित करने वाले संस्थागत अनुदानों में वृद्धि\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "उच्च शिक्षा संस्थानों द्वारा अनुसंधान और विकास में प्रगति",
+      "additional_facts": [
+        "Focuses on institutional frameworks governing research funding and Higher Education R&D indices in India",
+        "Aims to foster an indigenous innovation ecosystem by bridging academic research and commercial applications",
+        "Involves increased allocation of institutional grants targeting cutting-edge research facilities across central universities"
+      ],
+      "additional_facts_hi": [
+        "भारत में अनुसंधान निधि और उच्च शिक्षा आरएंडडी सूचकांकों को नियंत्रित करने वाले संस्थागत ढांचे पर केंद्रित",
+        "शैक्षणिक अनुसंधान और व्यावसायिक अनुप्रयोगों के बीच की खाई को पाटने के लिए स्वदेशी नवाचार पारिस्थितिकी तंत्र को बढ़ावा देना",
+        "केंद्रीय विश्वविद्यालयों में अत्याधुनिक अनुसंधान सुविधाओं और प्रकाशन मेट्रिक्स को लक्षित करने वाले संस्थागत अनुदानों में वृद्धि"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "education.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu",
+        "LiveMint"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Education & Higher Education",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Parliament Question on One Nation One Subscription",
+      "title_hi": "वन नेशन वन सब्सक्रिप्शन पर संसद प्रश्न",
+      "details": "• Event Date & Context: 23 Dec 2026 — Details of the 'One Nation One Subscription' initiative were presented in Parliament during the ongoing session.\n• Major Highlights & Figures: The nationwide initiative aims to provide unified, centralized access to international scholarly journals and academic research databases for all higher education institutions.\n• Significance / Impact: Significantly reduces financial burdens on individual universities and democratizes access to global academic resources for students and researchers.\n• Exam Point: Key national educational schemes aimed at promoting digital equity and enhanced resource sharing across universities.\n• Additional Facts:\n➤ Aims to provide unified, centralized access to international scholarly journals and academic research databases for all higher education institutions\n➤ Significantly reduces financial burdens on individual universities and democratizes access to global academic resources\n➤ Serves as a key national educational scheme aimed at promoting digital equity and enhanced resource sharing across universities\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 23 Dec 2026 — चल रहे सत्र के दौरान संसद में 'वन नेशन वन सब्सक्रिप्शन' पहल का विवरण प्रस्तुत किया गया।\n• प्रमुख तथ्य व आँकड़े: इस राष्ट्रव्यापी पहल का उद्देश्य सभी उच्च शिक्षा संस्थानों के लिए अंतरराष्ट्रीय विद्वान पत्रिकाओं और अकादमिक अनुसंधान डेटाबेस तक एकीकृत, केंद्रीकृत पहुंच प्रदान करना है।\n• महत्व व प्रभाव: व्यक्तिगत विश्वविद्यालयों पर वित्तीय बोझ को काफी हद तक कम करता है और छात्रों तथा शोधकर्ताओं के लिए वैश्विक अकादमिक संसाधनों तक पहुंच का लोकतंत्रीकरण करता है।\n• परीक्षा बिंदु: विश्वविद्यालयों में डिजिटल इक्विटी और उन्नत संसाधन साझाकरण को बढ़ावा देने के उद्देश्य से प्रमुख राष्ट्रीय शैक्षणिक योजनाएं।\n• अतिरिक्त तथ्य:\n➤ सभी उच्च शिक्षा संस्थानों के लिए अंतरराष्ट्रीय विद्वान पत्रिकाओं और अकादमिक अनुसंधान डेटाबेस तक एकीकृत, केंद्रीकृत पहुंच प्रदान करना\n➤ व्यक्तिगत विश्वविद्यालयों पर वित्तीय बोझ को कम करता है और वैश्विक अकादमिक संसाधनों तक पहुंच का लोकतंत्रीकरण करता है\n➤ विश्वविद्यालयों में डिजिटल इक्विटी और उन्नत संसाधन साझाकरण को बढ़ावा देने के उद्देश्य से प्रमुख राष्ट्रीय शैक्षणिक योजना\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "वन नेशन वन सब्सक्रिप्शन पर संसद प्रश्न",
+      "additional_facts": [
+        "Aims to provide unified, centralized access to international scholarly journals and academic research databases for all higher education institutions",
+        "Significantly reduces financial burdens on individual universities and democratizes access to global academic resources",
+        "Serves as a key national educational scheme aimed at promoting digital equity and enhanced resource sharing across universities"
+      ],
+      "additional_facts_hi": [
+        "सभी उच्च शिक्षा संस्थानों के लिए अंतरराष्ट्रीय विद्वान पत्रिकाओं और अकादमिक अनुसंधान डेटाबेस तक एकीकृत, केंद्रीकृत पहुंच प्रदान करना",
+        "व्यक्तिगत विश्वविद्यालयों पर वित्तीय बोझ को कम करता है और वैश्विक अकादमिक संसाधनों तक पहुंच का लोकतंत्रीकरण करता है",
+        "विश्वविद्यालयों में डिजिटल इक्विटी और उन्नत संसाधन साझाकरण को बढ़ावा देने के उद्देश्य से प्रमुख राष्ट्रीय शैक्षणिक योजना"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "education.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
     {
       "date": "23 Dec 2026",
       "region": "India",
@@ -14804,10 +15154,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -14865,11 +15213,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/",
       "verified_sources": [
-        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "22 Dec 2026",
@@ -14985,8 +15332,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -15044,10 +15393,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -15104,8 +15451,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -15220,8 +15569,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -15627,10 +15978,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.indiabudget.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -15748,10 +16097,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.mohfw.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -15809,11 +16156,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "20 Dec 2026",
@@ -15862,8 +16208,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -15983,7 +16331,7 @@
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "verified_sources": [
         "The Hindu",
-        "LiveMint"
+        "Economic Times"
       ],
       "source_verification_count": 2,
       "cross_verified": true
@@ -16222,18 +16570,16 @@
       "is_pib": false,
       "title": "Prime Minister Narendra Modi Congratulates Roosevelt Skerrit on Re-election as Prime Minister of Dominica",
       "title_hi": "प्रधानमंत्री नरेंद्र मोदी ने डोमिनिका के प्रधानमंत्री के रूप में रूजवेल्ट स्केरिट के पुनः निर्वाचन पर बधाई दी",
-      "details": "• Event Date & Context: December 2022, following the Dominica Labour Party's absolute majority victory in the General Elections held on December 6, 2022, securing 19 out of 21 seats in the House of Assembly.\n• Key Event: Prime Minister of India Narendra Modi extended formal congratulations to Roosevelt Skerrit on his continuation as the Prime Minister of the Commonwealth of Dominica.\n• Major Highlights: The communication emphasized the strengthening of bilateral ties, India's development partnership, and the shared commitment to democratic values between India and the Commonwealth of Dominica.\n• Significance: This diplomatic gesture reaffirms India’s 'Global South' outreach and its focus on fostering robust diplomatic, pharmaceutical, and economic cooperation with Caribbean nations.\n• Exam Point: The Commonwealth of Dominica is an island nation in the Lesser Antilles region of the Caribbean Sea, with its capital at Roseau, and is a key member of the Caribbean Community (CARICOM).\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: दिसंबर 2022, 6 दिसंबर 2022 को हुए आम चुनावों में डोमिनिका लेबर पार्टी द्वारा हाउस ऑफ एसेम्ब्ली की 21 में से 19 सीटें जीतकर पूर्ण बहुमत प्राप्त करने के बाद।\n• मुख्य बिंदु: भारत के प्रधानमंत्री नरेंद्र मोदी ने डोमिनिका राष्ट्रमंडल के प्रधानमंत्री के रूप में रूजवेल्ट स्केरिट के पुनः कार्यकाल संभालने पर उन्हें औपचारिक बधाई दी।\n• प्रमुख तथ्य: इस संवाद में भारत और डोमिनिका राष्ट्रमंडल के बीच द्विपक्षीय संबंधों को मजबूत करने, भारत की विकास साझेदारी और लोकतांत्रिक मूल्यों के प्रति साझा प्रतिबद्धता पर जोर दिया गया।\n• महत्व: यह राजनयिक कदम भारत की 'ग्लोबल साउथ' पहुंच और कैरेबियाई देशों के साथ मजबूत राजनयिक व आर्थिक सहयोग को बढ़ावा देने पर केंद्रित है।\n• परीक्षा बिंदु: डोमिनिका राष्ट्रमंडल कैरिबियन सागर के लेसर एंटीलिज क्षेत्र में स्थित एक द्वीप राष्ट्र है (राजधानी: रोसेउ) और कैरेबियाई समुदाय (CARICOM) का एक प्रमुख सदस्य है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details": "• Event Date & Context: December 2022, following the Dominica Labour Party's absolute majority victory in the General Elections held on December 6, 2022, securing 19 out of 21 seats in the House of Assembly.\n• Key Event: Prime Minister of India Narendra Modi extended formal congratulations to Roosevelt Skerrit on his continuation as the Prime Minister of the Commonwealth of Dominica.\n• Major Highlights: The communication emphasized the strengthening of bilateral ties, India's development partnership, and the shared commitment to democratic values between India and the Commonwealth of Dominica.\n• Significance: This diplomatic gesture reaffirms India’s 'Global South' outreach and its focus on fostering robust diplomatic, pharmaceutical, and economic cooperation with Caribbean nations.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: दिसंबर 2022, 6 दिसंबर 2022 को हुए आम चुनावों में डोमिनिका लेबर पार्टी द्वारा हाउस ऑफ एसेम्ब्ली की 21 में से 19 सीटें जीतकर पूर्ण बहुमत प्राप्त करने के बाद।\n• मुख्य बिंदु: भारत के प्रधानमंत्री नरेंद्र मोदी ने डोमिनिका राष्ट्रमंडल के प्रधानमंत्री के रूप में रूजवेल्ट स्केरिट के पुनः कार्यकाल संभालने पर उन्हें औपचारिक बधाई दी।\n• प्रमुख तथ्य: इस संवाद में भारत और डोमिनिका राष्ट्रमंडल के बीच द्विपक्षीय संबंधों को मजबूत करने, भारत की विकास साझेदारी और लोकतांत्रिक मूल्यों के प्रति साझा प्रतिबद्धता पर जोर दिया गया।\n• महत्व: यह राजनयिक कदम भारत की 'ग्लोबल साउथ' पहुंच और कैरेबियाई देशों के साथ मजबूत राजनयिक व आर्थिक सहयोग को बढ़ावा देने पर केंद्रित है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "lang_hi": "प्रधानमंत्री ने रूजवेल्ट स्केरिट को पुनः निर्वाचन पर बधाई दी",
       "additional_facts": [
         "Roosevelt Skerrit has served as the Prime Minister of the Commonwealth of Dominica since January 2004, representing the Dominica Labour Party.",
-        "Dominica's capital is Roseau, located in the Lesser Antilles region of the Caribbean Sea.",
-        "The diplomatic communication highlights India's foreign policy focus on Global South outreach and bilateral development partnership."
+        "Dominica's capital is Roseau, located in the Lesser Antilles region of the Caribbean Sea."
       ],
       "additional_facts_hi": [
         "रूजवेल्ट स्केरिट जनवरी 2004 से डोमिनिका लेबर पार्टी का प्रतिनिधित्व करते हुए डोमिनिका राष्ट्रमंडल के प्रधानमंत्री के रूप में कार्यरत हैं।",
-        "डोमिनिका की राजधानी रोसेउ है, जो कैरिबियन सागर के लेसर एंटीलिज क्षेत्र में स्थित है।",
-        "यह राजनयिक संवाद कैरेबियाई देशों के प्रति भारत की ग्लोबल साउथ पहुंच और विकास साझेदारी पर केंद्रित है।"
+        "डोमिनिका की राजधानी रोसेउ है, जो कैरिबियन सागर के लेसर एंटीलिज क्षेत्र में स्थित है।"
       ],
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_domain": "pib.gov.in",
@@ -16382,8 +16728,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -16552,8 +16900,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -16601,10 +16951,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -16659,10 +17007,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -16776,10 +17122,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -16897,10 +17241,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.indiabudget.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "no_word_cap": true
     }
