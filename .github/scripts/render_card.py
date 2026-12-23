@@ -30,29 +30,35 @@ def _format_paragraphs_html(text: str) -> str:
 
 def _styles(variant: str) -> str:
     if variant == "qa":
-        h1_size = "52px"
+        h1_size = "54px"
         h1_lh = "1.24"
-        body_size = "36px"
+        body_size = "38px"
         body_lh = "1.42"
-        ans_size = "38px"
-        fact_size = "31px"
-        box_title_size = "24px"
-        badge_size = "23px"
+        ans_size = "46px"
+        ans_lh = "1.34"
+        fact_size = "38px"
+        fact_lh = "1.42"
+        box_title_size = "26px"
+        badge_size = "24px"
         card_pad = "32px 34px"
-        box_pad = "22px 26px"
-        footer_size = "23px"
+        box_pad = "24px 28px"
+        footer_size = "24px"
+        wrap_min_h = "1350px"
     else:
         h1_size = "44px"
         h1_lh = "1.26"
-        body_size = "30px"
-        body_lh = "1.40"
-        ans_size = "32px"
-        fact_size = "28px"
-        box_title_size = "22px"
+        body_size = "31px"
+        body_lh = "1.42"
+        ans_size = "34px"
+        ans_lh = "1.38"
+        fact_size = "30px"
+        fact_lh = "1.42"
+        box_title_size = "23px"
         badge_size = "22px"
-        card_pad = "26px 30px"
-        box_pad = "18px 22px"
+        card_pad = "28px 32px"
+        box_pad = "20px 24px"
         footer_size = "22px"
+        wrap_min_h = "0px"
 
     return f"""
   * {{ box-sizing: border-box; }}
@@ -68,7 +74,7 @@ def _styles(variant: str) -> str:
   .wrap {{
     padding: 28px;
     width: 1080px;
-    min-height: 1350px;
+    min-height: {wrap_min_h};
     display: flex;
   }}
   .card {{
@@ -83,63 +89,72 @@ def _styles(variant: str) -> str:
   }}
   .content {{
     flex: 1 1 auto;
+    display: flex;
+    flex-direction: column;
   }}
   .badges {{
     display: flex;
     flex-wrap: wrap;
     gap: 8px;
-    margin-bottom: 18px;
+    margin-bottom: 20px;
   }}
   .badge {{
     background: #eef2ff;
     color: #1e3a8a;
     font-weight: 600;
     font-size: {badge_size};
-    padding: 6px 14px;
+    padding: 7px 15px;
     border-radius: 999px;
   }}
   h1 {{
-    margin: 0 0 18px 0;
+    margin: 0 0 22px 0;
     font-size: {h1_size};
     line-height: {h1_lh};
     color: #0f172a;
     word-break: break-word;
   }}
   h2 {{
-    margin: 0 0 10px 0;
-    font-size: 26px;
+    margin: 0 0 12px 0;
+    font-size: 28px;
     color: #1e3a8a;
   }}
+  p, .bullet {{
+    margin: 0 0 14px 0;
+    font-size: {body_size};
+    line-height: {body_lh};
+    word-break: break-word;
+  }}
+  p:last-child, .bullet:last-child {{
+    margin-bottom: 0;
+  }}
   .box {{
-    border-left: 6px solid #2563eb;
+    border-left: 7px solid #2563eb;
     background: #f8fafc;
     padding: {box_pad};
     border-radius: 12px;
-    margin-bottom: 16px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }}
+  .box:last-child {{
+    margin-bottom: 0;
   }}
   .box.ans {{
     border-left-color: #16a34a;
     background: #f0fdf4;
   }}
-  .box.ans p {{
-    font-size: {ans_size};
-    line-height: {body_lh};
-    font-weight: 600;
-  }}
   .box.facts {{
     border-left-color: #d97706;
     background: #fffbeb;
-  }}
-  .box.facts .bullet {{
-    font-size: {fact_size};
-    line-height: {body_lh};
+    flex: 1 1 auto;
   }}
   .box-title {{
     font-size: {box_title_size};
     font-weight: 700;
     letter-spacing: 0.03em;
     color: #1d4ed8;
-    margin-bottom: 10px;
+    margin-bottom: 12px;
   }}
   .box.ans .box-title {{
     color: #15803d;
@@ -147,13 +162,21 @@ def _styles(variant: str) -> str:
   .box.facts .box-title {{
     color: #b45309;
   }}
-  p, .bullet {{
-    margin: 0 0 12px 0;
-    font-size: {body_size};
-    line-height: {body_lh};
-    word-break: break-word;
+  .card .box.ans p,
+  .card .box.ans .bullet {{
+    font-size: {ans_size};
+    line-height: {ans_lh};
+    font-weight: 700;
   }}
-  p:last-child, .bullet:last-child {{
+  .card .box.facts p,
+  .card .box.facts .bullet {{
+    font-size: {fact_size};
+    line-height: {fact_lh};
+    font-weight: 500;
+    margin-bottom: 18px;
+  }}
+  .card .box.facts p:last-child,
+  .card .box.facts .bullet:last-child {{
     margin-bottom: 0;
   }}
   .divider {{
@@ -164,8 +187,8 @@ def _styles(variant: str) -> str:
   .footer {{
     display: flex;
     justify-content: space-between;
-    margin-top: 20px;
-    padding-top: 12px;
+    margin-top: 22px;
+    padding-top: 14px;
     border-top: 1px solid #e5e7eb;
     font-size: {footer_size};
     font-weight: 600;
