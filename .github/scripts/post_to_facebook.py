@@ -460,7 +460,15 @@ def upload_photo(page_id: str, token: str, image_path: Path, caption: str | None
 
 
 def publish_single_photo_post(page_id: str, token: str, image_path: Path, caption: str) -> None:
-    upload_photo(page_id, token, image_path, caption=caption)
+    media_id = upload_photo(page_id, token, image_path, caption=None)
+    url = f"https://graph.facebook.com/{GRAPH_VERSION}/{page_id}/feed"
+    payload = {
+        "message": caption,
+        "attached_media[0]": json.dumps({"media_fbid": media_id}),
+        "access_token": token,
+    }
+    resp = requests.post(url, data=payload, timeout=30)
+    _check_graph_response(resp)
 
 
 def main() -> None:
