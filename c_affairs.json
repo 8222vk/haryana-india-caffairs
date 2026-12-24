@@ -1,21 +1,61 @@
 {
-  "last_successful_run_ist": "2026-12-23T18:00:47.992241+05:30",
-  "last_updated_ist": "23 Dec 2026, 06:00 PM IST",
-  "incremental_lookback_hours": 6,
-  "window": "16 Dec 2026 to 23 Dec 2026",
-  "short_notes_window": "16 Dec 2026 to 23 Dec 2026",
-  "long_form_window": "23 Nov 2026 to 23 Dec 2026",
-  "pib_window": "16 Dec 2026 to 23 Dec 2026",
+  "last_successful_run_ist": "2026-12-24T06:00:45.150501+05:30",
+  "last_updated_ist": "24 Dec 2026, 06:00 AM IST",
+  "incremental_lookback_hours": 12,
+  "window": "17 Dec 2026 to 24 Dec 2026",
+  "short_notes_window": "17 Dec 2026 to 24 Dec 2026",
+  "long_form_window": "24 Nov 2026 to 24 Dec 2026",
+  "pib_window": "17 Dec 2026 to 24 Dec 2026",
   "short_notes_mode": "qa",
-  "short_notes_description": "1-Week Exam Q&A (16 Dec 2026 to 23 Dec 2026): Tap 'A' beside the language toggle to show or hide answers & additional facts.",
-  "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (16 Dec 2026 to 23 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
+  "short_notes_description": "1-Week Exam Q&A (17 Dec 2026 to 24 Dec 2026): Tap 'A' beside the language toggle to show or hide answers & additional facts.",
+  "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (17 Dec 2026 to 24 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 186,
-  "total_count": 128,
-  "long_form_count": 50,
-  "pib_count": 43,
+  "short_notes_count": 192,
+  "total_count": 135,
+  "long_form_count": 52,
+  "pib_count": 44,
   "short_notes_official_links": [
+    {
+      "domain": "pib.gov.in",
+      "label": "www.pib.gov.in",
+      "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+    },
+    {
+      "domain": "india.gov.in",
+      "label": "www.india.gov.in",
+      "url": "https://www.india.gov.in/"
+    },
+    {
+      "domain": "education.gov.in",
+      "label": "www.education.gov.in",
+      "url": "https://www.education.gov.in/"
+    },
+    {
+      "domain": "mod.gov.in",
+      "label": "www.mod.gov.in",
+      "url": "https://www.mod.gov.in/"
+    },
+    {
+      "domain": "moef.gov.in",
+      "label": "www.moef.gov.in",
+      "url": "https://moef.gov.in/"
+    },
+    {
+      "domain": "haryana.gov.in",
+      "label": "www.haryana.gov.in",
+      "url": "https://www.haryana.gov.in"
+    },
+    {
+      "domain": "yas.gov.in",
+      "label": "www.yas.gov.in",
+      "url": "http://yas.gov.in/"
+    },
+    {
+      "domain": "kheloindia.gov.in",
+      "label": "www.kheloindia.gov.in",
+      "url": "https://www.kheloindia.gov.in/"
+    },
     {
       "domain": "mohfw.gov.in",
       "label": "www.mohfw.gov.in",
@@ -27,39 +67,14 @@
       "url": "https://www.icmr.gov.in/"
     },
     {
-      "domain": "haryana.gov.in",
-      "label": "www.haryana.gov.in",
-      "url": "https://www.haryana.gov.in"
-    },
-    {
       "domain": "commerce.gov.in",
       "label": "www.commerce.gov.in",
       "url": "https://www.commerce.gov.in/"
     },
     {
-      "domain": "pib.gov.in",
-      "label": "www.pib.gov.in",
-      "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-    },
-    {
       "domain": "indiacode.gov.in",
       "label": "www.indiacode.gov.in",
       "url": "https://indiacode.gov.in"
-    },
-    {
-      "domain": "moef.gov.in",
-      "label": "www.moef.gov.in",
-      "url": "https://moef.gov.in/"
-    },
-    {
-      "domain": "education.gov.in",
-      "label": "www.education.gov.in",
-      "url": "https://www.education.gov.in/"
-    },
-    {
-      "domain": "india.gov.in",
-      "label": "www.india.gov.in",
-      "url": "https://www.india.gov.in/"
     },
     {
       "domain": "meity.gov.in",
@@ -82,16 +97,6 @@
       "url": "https://icar.org.in/"
     },
     {
-      "domain": "yas.gov.in",
-      "label": "www.yas.gov.in",
-      "url": "http://yas.gov.in/"
-    },
-    {
-      "domain": "kheloindia.gov.in",
-      "label": "www.kheloindia.gov.in",
-      "url": "https://www.kheloindia.gov.in/"
-    },
-    {
       "domain": "rbi.org.in",
       "label": "www.rbi.org.in",
       "url": "https://www.rbi.org.in/"
@@ -105,11 +110,6 @@
       "domain": "haryanaassembly.gov.in",
       "label": "www.haryanaassembly.gov.in",
       "url": "https://haryanaassembly.gov.in/"
-    },
-    {
-      "domain": "mod.gov.in",
-      "label": "www.mod.gov.in",
-      "url": "https://www.mod.gov.in/"
     },
     {
       "domain": "indiabudget.gov.in",
@@ -143,25 +143,25 @@
     }
   ],
   "short_notes_official_urls": [
+    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+    "https://www.india.gov.in/",
+    "https://www.education.gov.in/",
+    "https://www.mod.gov.in/",
+    "https://moef.gov.in/",
+    "https://www.haryana.gov.in",
+    "http://yas.gov.in/",
+    "https://www.kheloindia.gov.in/",
     "https://www.mohfw.gov.in/",
     "https://www.icmr.gov.in/",
-    "https://www.haryana.gov.in",
     "https://www.commerce.gov.in/",
-    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
     "https://indiacode.gov.in",
-    "https://moef.gov.in/",
-    "https://www.education.gov.in/",
-    "https://www.india.gov.in/",
     "https://www.meity.gov.in/",
     "https://www.dst.gov.in/",
     "https://agriwelfare.gov.in/",
     "https://icar.org.in/",
-    "http://yas.gov.in/",
-    "https://www.kheloindia.gov.in/",
     "https://www.rbi.org.in/",
     "https://csharyana.gov.in/",
     "https://haryanaassembly.gov.in/",
-    "https://www.mod.gov.in/",
     "https://www.indiabudget.gov.in/",
     "https://www.greentribunal.gov.in/",
     "https://www.sci.gov.in/",
@@ -172,6 +172,190 @@
   "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body, ministry, or official authority. It is made only for educational purposes. Always verify government schemes, policies, dates, and information through official government websites. We provide some links so you can verify information, and you can also verify information from other official government websites on your own.",
   "short_notes_disclaimer_hi": "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था, मंत्रालय या आधिकारिक प्राधिकरण का प्रतिनिधित्व नहीं करता है। यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, नीतियों, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट के माध्यम से पुष्टि करें। सुविधा के लिए हम कुछ लिंक देते हैं, और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं जानकारी सत्यापित कर सकते हैं।",
   "short_notes": [
+    {
+      "date": "24 Dec 2026",
+      "region": "India",
+      "category": "Economy & Policy",
+      "question": "What is the total financial outlay approved by the Union Cabinet for the GOBARdhan Scheme aimed at scaling up compressed biogas (CBG) production?",
+      "question_hi": "संपीड़ित बायोगैस (सीबीजी) उत्पादन को बढ़ाने के उद्देश्य से गोवर्धन योजना के लिए केंद्रीय मंत्रिमंडल द्वारा स्वीकृत कुल वित्तीय परिव्यय कितना है?",
+      "answer": "Rs 23,731 crore.",
+      "answer_hi": "23,731 करोड़ रुपये।",
+      "text": "What is the total financial outlay approved by the Union Cabinet for the GOBARdhan Scheme aimed at scaling up compressed biogas (CBG) production?",
+      "text_hi": "संपीड़ित बायोगैस (सीबीजी) उत्पादन को बढ़ाने के उद्देश्य से गोवर्धन योजना के लिए केंद्रीय मंत्रिमंडल द्वारा स्वीकृत कुल वित्तीय परिव्यय कितना है?",
+      "additional_facts": [
+        "The scheme is designed to convert organic waste, particularly cattle dung and agricultural residue, into compressed biogas and organic fertilizer.",
+        "The cabinet nod aims to accelerate India's transition toward sustainable clean energy and rural waste management."
+      ],
+      "additional_facts_hi": [
+        "इस योजना को जैविक कचरे, विशेष रूप से पशुओं के गोबर और कृषि अवशेषों को संपीड़ित बायोगैस और जैविक उर्वरक में बदलने के लिए डिज़ाइन किया गया है।",
+        "मंत्रिमंडल की मंजूरी का उद्देश्य भारत के संधारणीय स्वच्छ ऊर्जा और ग्रामीण अपशिष्ट प्रबंधन की ओर संक्रमण को तेज करना है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "24 Dec 2026",
+      "region": "India",
+      "category": "Civics & Governance",
+      "question": "What provisional voter turnout percentage was recorded during the recently held Chandigarh Municipal Corporation elections?",
+      "question_hi": "हाल ही में संपन्न चंडीगढ़ नगर निगम चुनावों के दौरान कितना अनंतिम मतदान प्रतिशत दर्ज किया गया?",
+      "answer": "75.3% (representing a sharp increase from 60.8% in 2021).",
+      "answer_hi": "75.3% (जो 2021 के 60.8% से एक तेज वृद्धि को दर्शाता है)।",
+      "text": "What provisional voter turnout percentage was recorded during the recently held Chandigarh Municipal Corporation elections?",
+      "text_hi": "हाल ही में संपन्न चंडीगढ़ नगर निगम चुनावों के दौरान कितना अनंतिम मतदान प्रतिशत दर्ज किया गया?",
+      "additional_facts": [
+        "The turnout represents a notable 15.5 percentage point increase compared to the previous municipal elections held in 2021.",
+        "Polling took place smoothly across various wards, witnessing high civic engagement among residents."
+      ],
+      "additional_facts_hi": [
+        "यह मतदान 2021 में हुए पिछले नगर निगम चुनावों की तुलना में 15.5 प्रतिशत अंकों की उल्लेखनीय वृद्धि का प्रतिनिधित्व करता है।",
+        "विभिन्न वार्डों में शांतिपूर्ण ढंग से मतदान हुआ, जिसमें निवासियों के बीच उच्च नागरिक भागीदारी देखी गई।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "24 Dec 2026",
+      "region": "India",
+      "category": "Infrastructure & Defence",
+      "question": "Which strategic valley in Ladakh, flanked by Pakistan and China, has been allotted 1.5 acres of defence land for the construction of a civilian airport?",
+      "question_hi": "पाकिस्तान और चीन से घिरी लद्दाख की किस रणनीतिक घाटी को नागरिक हवाई अड्डे के निर्माण के लिए 1.5 एकड़ रक्षा भूमि आवंटित की गई है?",
+      "answer": "Nubra Valley.",
+      "answer_hi": "नुब्रा घाटी (Nubra Valley)।",
+      "text": "Which strategic valley in Ladakh, flanked by Pakistan and China, has been allotted 1.5 acres of defence land for the construction of a civilian airport?",
+      "text_hi": "पाकिस्तान और चीन से घिरी लद्दाख की किस रणनीतिक घाटी को नागरिक हवाई अड्डे के निर्माण के लिए 1.5 एकड़ रक्षा भूमि आवंटित की गई है?",
+      "additional_facts": [
+        "Located around 160 km from Leh, the Nubra Valley is renowned for its sand dunes and heavy tourist footfall, attracting over 4.91 lakh tourists between January and October.",
+        "The transfer of defence land facilitates civilian aviation integration and boosts regional connectivity in the border sector."
+      ],
+      "additional_facts_hi": [
+        "लेह से लगभग 160 किमी दूर स्थित, नुब्रा घाटी अपने रेत के टीलों और भारी पर्यटकों की आवाजाही के लिए प्रसिद्ध है, जिसने जनवरी और अक्टूबर के बीच 4.91 लाख से अधिक पर्यटकों को आकर्षित किया है।",
+        "रक्षा भूमि का यह हस्तांतरण नागरिक उड्डयन एकीकरण की सुविधा प्रदान करता है और सीमा क्षेत्र में क्षेत्रीय कनेक्टिविटी को बढ़ावा देता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Governance & Budget",
+      "question": "Which state recently involved students for the first time in shaping its upcoming education budget during pre-budget consultations held in Gurugram?",
+      "question_hi": "हाल ही में गुरुग्राम में आयोजित प्री-बजट परामर्श के दौरान किस राज्य ने आगामी शिक्षा बजट को आकार देने में पहली बार छात्रों को शामिल किया है?",
+      "answer": "Haryana (under Chief Minister Nayab Singh Saini, alongside a Rs 5,000-crore environmental initiative).",
+      "answer_hi": "हरियाणा (मुख्यमंत्री नायब सिंह सैनी के नेतृत्व में, 5,000 करोड़ रुपये की पर्यावरण पहल के साथ)।",
+      "text": "Which state recently involved students for the first time in shaping its upcoming education budget during pre-budget consultations held in Gurugram?",
+      "text_hi": "हाल ही में गुरुग्राम में आयोजित प्री-बजट परामर्श के दौरान किस राज्य ने आगामी शिक्षा बजट को आकार देने में पहली बार छात्रों को शामिल किया है?",
+      "additional_facts": [
+        "The pre-budget consultations were organized in Gurugram on December 23, 2026, aiming to incorporate aspirations of students, experience of teachers, and expectations of parents.",
+        "Chief Minister Nayab Singh Saini also highlighted a Rs 5,000-crore environmental initiative during these consultations."
+      ],
+      "additional_facts_hi": [
+        "प्री-बजट परामर्श बैठकें 23 दिसंबर 2026 को गुरुग्राम में आयोजित की गईं, जिनका उद्देश्य छात्रों की आकांक्षाओं, शिक्षकों के अनुभव और माता-पिता की अपेक्षाओं को शामिल करना था।",
+        "मुख्यमंत्री नायब सिंह सैनी ने इन वार्ताओं के दौरान 5,000 करोड़ रुपये की पर्यावरण पहल पर भी प्रकाश डाला।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Security & Infrastructure",
+      "question": "What is the total financial outlay approved by the Haryana government for its police infrastructure revamp and housing plan targeting 10,000 new houses by 2030-31?",
+      "question_hi": "2030-31 तक 10,000 नए घरों के लक्ष्य के साथ पुलिस बुनियादी ढांचा सुधार और आवास योजना के लिए हरियाणा सरकार द्वारा स्वीकृत कुल वित्तीय परिव्यय कितना है?",
+      "answer": "Rs 4,845 crore.",
+      "answer_hi": "4,845 करोड़ रुपये।",
+      "text": "What is the total financial outlay approved by the Haryana government for its police infrastructure revamp and housing plan targeting 10,000 new houses by 2030-31?",
+      "text_hi": "2030-31 तक 10,000 नए घरों के लक्ष्य के साथ पुलिस बुनियादी ढांचा सुधार और आवास योजना के लिए हरियाणा सरकार द्वारा स्वीकृत कुल वित्तीय परिव्यय कितना है?",
+      "additional_facts": [
+        "The comprehensive modernization plan aims to overhaul the state's security apparatus and construct 10,000 new houses for police personnel by the financial year 2030-31.",
+        "The announcement was formally detailed on December 23, 2026, boosting police welfare and infrastructural readiness."
+      ],
+      "additional_facts_hi": [
+        "इस व्यापक आधुनिकीकरण योजना का उद्देश्य 2030-31 वित्तीय वर्ष तक राज्य के सुरक्षा तंत्र को ओवरहॉल करना और पुलिस कर्मियों के लिए 10,000 नए घरों का निर्माण करना है।",
+        "इस घोषणा का विवरण औपचारिक रूप से 23 दिसंबर 2026 को सामने आया, जिससे पुलिस कल्याण और बुनियादी ढांचे की तैयारी को बढ़ावा मिला।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Welfare & Transportation",
+      "question": "Which specific category of patients was recently granted free travel concessions on all Haryana Roadways buses by the state government?",
+      "question_hi": "राज्य सरकार द्वारा हाल ही में किस विशेष श्रेणी के रोगियों को सभी हरियाणा रोडवेज बसों में मुफ्त यात्रा रियायतें प्रदान की गई हैं?",
+      "answer": "Dialysis patients (chronic kidney disease patients undergoing regular dialysis).",
+      "answer_hi": "डायलिसिस मरीज (नियमित डायलिसिस कराने वाले क्रोनिक किडनी रोग के मरीज)।",
+      "text": "Which specific category of patients was recently granted free travel concessions on all Haryana Roadways buses by the state government?",
+      "text_hi": "राज्य सरकार द्वारा हाल ही में किस विशेष श्रेणी के रोगियों को सभी हरियाणा रोडवेज बसों में मुफ्त यात्रा रियायतें प्रदान की गई हैं?",
+      "additional_facts": [
+        "This welfare measure provides significant financial relief to chronic kidney patients who require frequent travel to medical centers for regular dialysis sessions.",
+        "The decision was officially promulgated by the Haryana government to enhance healthcare accessibility through public transport."
+      ],
+      "additional_facts_hi": [
+        "यह कल्याणकारी उपाय नियमित डायलिसिस सत्रों के लिए चिकित्सा केंद्रों की बार-बार यात्रा करने वाले क्रोनिक किडनी रोगियों को महत्वपूर्ण वित्तीय राहत प्रदान करता है।",
+        "सार्वजनिक परिवहन के माध्यम से स्वास्थ्य सेवा की पहुंच को बढ़ाने के लिए हरियाणा सरकार द्वारा इस निर्णय को आधिकारिक रूप से लागू किया गया।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Sports & Legislation",
+      "question": "Which bill was passed by the Rajya Sabha to criminalize organized and commercial doping activities with provisions including imprisonment?",
+      "question_hi": "संगठित और वाणिज्यिक डोपिंग गतिविधियों को कारावास सहित प्रावधानों के साथ अपराध बनाने के लिए राज्यसभा द्वारा कौन सा विधेयक पारित किया गया?",
+      "answer": "National Anti-Doping Amendment Bill.",
+      "answer_hi": "राष्ट्रीय डोपिंग रोधी संशोधन विधेयक (National Anti-Doping Amendment Bill)।",
+      "text": "Which bill was passed by the Rajya Sabha to criminalize organized and commercial doping activities with provisions including imprisonment?",
+      "text_hi": "संगठित और वाणिज्यिक डोपिंग गतिविधियों को कारावास सहित प्रावधानों के साथ अपराध बनाने के लिए राज्यसभा द्वारा कौन सा विधेयक पारित किया गया?",
+      "additional_facts": [
+        "Sports Minister Mansukh Mandaviya noted that the Bill has been amended to adapt to evolving paradigms in tackling sports doping over the last four years.",
+        "The legislation introduces stringent penal actions, targeting syndicates and commercial networks involved in supplying prohibited substances to athletes."
+      ],
+      "additional_facts_hi": [
+        "खेल मंत्री मनसुख मंडाविया ने उल्लेख किया कि पिछले चार वर्षों में खेल डोपिंग से निपटने में विकसित हो रहे प्रतिमानों के अनुकूल होने के लिए इस विधेयक में संशोधन किया गया है।",
+        "यह कानून एथलीटों को प्रतिबंधित पदार्थ की आपूर्ति करने में शामिल सिंडिकेट और वाणिज्यिक नेटवर्क को लक्षित करते हुए कड़े दंडात्मक उपाय पेश करता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Energy & Infrastructure",
+      "question": "How many beneficiary households have been covered under the PM Surya Ghar: Muft Bijli Yojana as of December 2026, adding 22 GW of rooftop solar capacity?",
+      "question_hi": "दिसंबर 2026 तक पीएम सूर्य घर: मुफ्त बिजली योजना के तहत कितने लाभार्थी परिवारों को कवर किया गया है, जिससे 22 गीगावॉट की छत पर सौर क्षमता जुड़ गई है?",
+      "answer": "75 lakh households.",
+      "answer_hi": "75 लाख परिवार।",
+      "text": "How many beneficiary households have been covered under the PM Surya Ghar: Muft Bijli Yojana as of December 2026, adding 22 GW of rooftop solar capacity?",
+      "text_hi": "दिसंबर 2026 तक पीएम सूर्य घर: मुफ्त बिजली योजना के तहत कितने लाभार्थी परिवारों को कवर किया गया है, जिससे 22 गीगावॉट की छत पर सौर क्षमता जुड़ गई है?",
+      "additional_facts": [
+        "The scheme has seen rapid implementation with cumulative subsidy payouts crossing significant financial milestones.",
+        "It promotes rooftop solar installations across Indian households to reduce electricity bills and promote green energy."
+      ],
+      "additional_facts_hi": [
+        "संचयी सब्सिडी भुगतान महत्वपूर्ण वित्तीय मील के पत्थर को पार करने के साथ इस योजना का तेजी से कार्यान्वयन देखा गया है।",
+        "यह बिजली बिलों को कम करने और हरित ऊर्जा को बढ़ावा देने के लिए भारतीय घरों में रूफटॉप सोलर इंस्टॉलेशन को बढ़ावा देता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
     {
       "date": "23 Dec 2026",
       "region": "India",
@@ -220,12 +404,12 @@
       "date": "23 Dec 2026",
       "region": "India",
       "category": "Economy & Trade",
-      "question": "Which city has been selected to host the opening rounds of the FIDE World Chess Championship/Total Chess World Championship events in upcoming editions, aligning with agreements announced following meetings with chess legend Viswanathan Anand and the Government of Tamil Nadu?",
-      "question_hi": "शतरंज के दिग्गज विश्वनाथन आनंद और तमिलनाडु सरकार के साथ बैठकों के बाद घोषित समझौतों के तहत, आगामी संस्करणों में FIDE विश्व शतरंज चैंपियनशिप/टोटल शतरंज विश्व चैंपियनशिप के शुरुआती दौर की मेजबानी के लिए किस शहर को चुना गया है?",
+      "question": "Which city has been selected to host the opening rounds of the FIDE World Chess Championship events in upcoming editions, aligning with agreements announced following meetings with chess legend Viswanathan Anand (Padma Vibhushan) and the Government of Tamil Nadu?",
+      "question_hi": "शतरंज के दिग्गज विश्वनाथन आनंद (पद्म विभूषण) और तमिलनाडु सरकार के साथ बैठकों के बाद घोषित समझौतों के तहत, आगामी संस्करणों में FIDE विश्व शतरंज चैंपियनशिप के शुरुआती दौर की मेजबानी के लिए किस शहर को चुना गया है?",
       "answer": "Chennai, Tamil Nadu",
       "answer_hi": "चेन्नई, तमिलनाडु",
-      "text": "Which city has been selected to host the opening rounds of the FIDE World Chess Championship/Total Chess World Championship events in upcoming editions, aligning with agreements announced following meetings with chess legend Viswanathan Anand and the Government of Tamil Nadu?",
-      "text_hi": "शतरंज के दिग्गज विश्वनाथन आनंद और तमिलनाडु सरकार के साथ बैठकों के बाद घोषित समझौतों के तहत, आगामी संस्करणों में FIDE विश्व शतरंज चैंपियनशिप/टोटल शतरंज विश्व चैंपियनशिप के शुरुआती दौर की मेजबानी के लिए किस शहर को चुना गया है?",
+      "text": "Which city has been selected to host the opening rounds of the FIDE World Chess Championship events in upcoming editions, aligning with agreements announced following meetings with chess legend Viswanathan Anand (Padma Vibhushan) and the Government of Tamil Nadu?",
+      "text_hi": "शतरंज के दिग्गज विश्वनाथन आनंद (पद्म विभूषण) और तमिलनाडु सरकार के साथ बैठकों के बाद घोषित समझौतों के तहत, आगामी संस्करणों में FIDE विश्व शतरंज चैंपियनशिप के शुरुआती दौर की मेजबानी के लिए किस शहर को चुना गया है?",
       "additional_facts": [
         "The official announcement followed strategic discussions between FIDE representatives, chess legend Viswanathan Anand, and the Government of Tamil Nadu.",
         "Chennai is officially recognized as the 'Chess Capital of India' due to its rich legacy and hosting of prestigious international events like the 44th Chess Olympiad 2022."
@@ -370,29 +554,6 @@
       "additional_facts_hi": [
         "इस समावेश से वैश्विक UNESCO अस्थायी धरोहर रजिस्टर में भारत का प्रतिनिधित्व बढ़ गया है।",
         "इन रॉक-कट गुफाओं का अत्यधिक वास्तुकलात्मक, ऐतिहासिक और पुरातात्विक महत्व है।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
-    },
-    {
-      "date": "23 Dec 2026",
-      "region": "India",
-      "category": "Economy & Policy",
-      "question": "What is the total financial outlay approved by the Central Government for the VISTAR scheme aimed at building an AI-enabled statistical system?",
-      "question_hi": "AI-सक्षम सांख्यिकीय प्रणाली के निर्माण के उद्देश्य से शुरू की गई VISTAR योजना के लिए केंद्र सरकार द्वारा स्वीकृत कुल वित्तीय परिव्यय कितना है?",
-      "answer": "Rs 4,371 crore.",
-      "answer_hi": "4,371 करोड़ रुपये।",
-      "text": "What is the total financial outlay approved by the Central Government for the VISTAR scheme aimed at building an AI-enabled statistical system?",
-      "text_hi": "AI-सक्षम सांख्यिकीय प्रणाली के निर्माण के उद्देश्य से शुरू की गई VISTAR योजना के लिए केंद्र सरकार द्वारा स्वीकृत कुल वित्तीय परिव्यय कितना है?",
-      "additional_facts": [
-        "The VISTAR scheme focuses on modernizing data collection capabilities across India using artificial intelligence.",
-        "It aims to improve policy formulation through real-time, robust statistical analytics."
-      ],
-      "additional_facts_hi": [
-        "VISTAR योजना कृत्रिम बुद्धिमत्ता (AI) का उपयोग करके पूरे भारत में डेटा संग्रह क्षमताओं के आधुनिकीकरण पर केंद्रित है।",
-        "इसका उद्देश्य वास्तविक समय और मजबूत सांख्यिकीय विश्लेषिकी के माध्यम से नीति निर्माण में सुधार करना है।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -4411,32 +4572,126 @@
         "The Hindu"
       ],
       "cross_verified": true
-    },
-    {
-      "date": "16 Dec 2026",
-      "region": "Haryana",
-      "category": "Agriculture",
-      "question": "What is the amount of bonus per acre announced by Haryana CM Nayab Singh Saini for sugarcane farmers?",
-      "question_hi": "हरियाणा के मुख्यमंत्री नायब सिंह सैनी द्वारा गन्ना किसानों के लिए प्रति एकड़ कितनी बोनस राशि की घोषणा की गई है?",
-      "answer": "Rs 5,001 per acre.",
-      "answer_hi": "5,001 रुपये प्रति एकड़।",
-      "text": "What is the amount of bonus per acre announced by Haryana CM Nayab Singh Saini for sugarcane farmers?",
-      "text_hi": "हरियाणा के मुख्यमंत्री नायब सिंह सैनी द्वारा गन्ना किसानों के लिए प्रति एकड़ कितनी बोनस राशि की घोषणा की गई है?",
-      "additional_facts": [
-        "The announcement aims to provide financial support to sugarcane cultivators in the state.",
-        "This initiative is part of the government's broader efforts to boost agricultural income."
-      ],
-      "additional_facts_hi": [
-        "इस घोषणा का उद्देश्य राज्य में गन्ना उत्पादकों को वित्तीय सहायता प्रदान करना है।",
-        "यह पहल कृषि आय को बढ़ावा देने के लिए सरकार के व्यापक प्रयासों का हिस्सा है।"
-      ],
-      "verified_sources": [
-        "Economic Times"
-      ],
-      "cross_verified": false
     }
   ],
   "items": [
+    {
+      "date": "24 Dec 2026",
+      "region": "India",
+      "category": "Civics & Governance",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Chandigarh Municipal Corporation Elections Record 75.3% Voter Turnout",
+      "title_hi": "चंडीगढ़ नगर निगम चुनाव में 75.3% मतदान दर्ज किया गया",
+      "details": "• Event Date & Context: 24 Dec 2026 — The Chandigarh Municipal Corporation elections witnessed a robust voter participation, registering a provisional turnout of 75.3% across polling booths.\n• Major Highlights & Figures: This year's turnout represents a sharp increase of 15.5 percentage points compared to the 60.8% voter turnout recorded during the previous municipal corporation elections held in 2021.\n• Significance / Impact: The surge in voter engagement highlights heightened civic awareness and active democratic participation among urban residents in local self-government institutions.\n• Exam Point: Urban local body election statistics and voter turnout trends are important for regional administrative exams.\n• Additional Facts:\n➤ The Chandigarh Municipal Corporation elections recorded a provisional voter turnout of 75.3%.\n➤ Voter turnout increased by 15.5 percentage points compared to the 60.8% recorded in the 2021 elections.\n➤ The surge highlights heightened civic awareness among urban residents in local self-government institutions.\n• Official Website: https://www.education.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 24 दिसंबर 2026 — चंडीगढ़ नगर निगम चुनावों में मजबूत मतदाताओं की भागीदारी देखी गई, जिसमें मतदान केंद्रों पर 75.3% का अनंतिम मतदान दर्ज किया गया।\n• प्रमुख तथ्य व आँकड़े: इस वर्ष का मतदान 2021 में हुए पिछले नगर निगम चुनावों के दौरान दर्ज किए गए 60.8% मतदान की तुलना में 15.5 प्रतिशत अंकों की तेज वृद्धि को दर्शाता है।\n• महत्व व प्रभाव: मतदाता जुड़ाव में यह वृद्धि स्थानीय स्वशासन संस्थानों में शहरी निवासियों के बीच बढ़ी हुई नागरिक जागरूकता और सक्रिय लोकतांत्रिक भागीदारी को उजागर करती है।\n• परीक्षा बिंदु: शहरी स्थानीय निकाय चुनाव के आंकड़े और मतदान के रुझान क्षेत्रीय प्रशासनिक परीक्षाओं के लिए महत्वपूर्ण हैं।\n• अतिरिक्त तथ्य:\n➤ चंडीगढ़ नगर निगम चुनावों में 75.3% का अनंतिम मतदान दर्ज किया गया।\n➤ 2021 के चुनावों में दर्ज 60.8% की तुलना में मतदान में 15.5 प्रतिशत अंकों की वृद्धि हुई।\n➤ यह उछाल स्थानीय स्वशासन संस्थानों में शहरी निवासियों के बीच बढ़ी हुई नागरिक जागरूकता को उजागर करता है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
+      "lang_hi": "चंडीगढ़ नगर निगम चुनाव में 75.3% मतदान दर्ज किया गया",
+      "additional_facts": [
+        "The Chandigarh Municipal Corporation elections recorded a provisional voter turnout of 75.3%.",
+        "Voter turnout increased by 15.5 percentage points compared to the 60.8% recorded in the 2021 elections.",
+        "The surge highlights heightened civic awareness among urban residents in local self-government institutions."
+      ],
+      "additional_facts_hi": [
+        "चंडीगढ़ नगर निगम चुनावों में 75.3% का अनंतिम मतदान दर्ज किया गया।",
+        "2021 के चुनावों में दर्ज 60.8% की तुलना में मतदान में 15.5 प्रतिशत अंकों की वृद्धि हुई।",
+        "यह उछाल स्थानीय स्वशासन संस्थानों में शहरी निवासियों के बीच बढ़ी हुई नागरिक जागरूकता को उजागर करता है।"
+      ],
+      "official_source_url": "https://www.education.gov.in/",
+      "official_source_domain": "education.gov.in",
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://www.mospi.gov.in/",
+        "https://esankhyiki.mospi.gov.in/"
+      ],
+      "official_source_domains": [
+        "education.gov.in",
+        "mospi.gov.in",
+        "esankhyiki.mospi.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "mospi.gov.in",
+          "label": "www.mospi.gov.in",
+          "url": "https://www.mospi.gov.in/"
+        },
+        {
+          "domain": "esankhyiki.mospi.gov.in",
+          "label": "www.esankhyiki.mospi.gov.in",
+          "url": "https://esankhyiki.mospi.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "24 Dec 2026",
+      "region": "India",
+      "category": "Infrastructure & Defence",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Nubra Valley in Ladakh Allotted Defence Land for New Civil Airport",
+      "title_hi": "लद्दाख की नुब्रा घाटी में नए नागरिक हवाई अड्डे के लिए रक्षा भूमि आवंटित",
+      "details": "• Event Date & Context: 24 Dec 2026 — Strategic Nubra Valley in Ladakh, flanked by international borders with Pakistan and China, received an allotment of 1.5 acres of defence land for the construction of a civilian airport.\n• Major Highlights & Figures: Located approximately 160 km from Leh, the valley witnessed an influx of 4.91 lakh tourists between January and October, driving the need for enhanced regional connectivity.\n• Significance / Impact: The civil airport will bolster all-weather connectivity, boost local tourism economies, and strengthen strategic logistical supply lines in the high-altitude border region.\n• Exam Point: Strategic border infrastructure projects and regional tourism data are vital for UPSC geography and current affairs.\n• Additional Facts:\n➤ Nubra Valley in Ladakh received an allotment of 1.5 acres of defence land for a civilian airport.\n➤ The valley is located approximately 160 km from Leh.\n➤ Between January and October, the valley witnessed an influx of 4.91 lakh tourists.\n• Official Website: https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 24 दिसंबर 2026 — पाकिस्तान और चीन के साथ अंतरराष्ट्रीय सीमाओं से घिरी लद्दाख की रणनीतिक नुब्रा घाटी को नागरिक हवाई अड्डे के निर्माण के लिए 1.5 एकड़ रक्षा भूमि का आवंटन प्राप्त हुआ।\n• प्रमुख तथ्य व आँकड़े: लेह से लगभग 160 किमी दूर स्थित, इस घाटी में जनवरी और अक्टूबर के बीच 4.91 लाख पर्यटकों का आगमन हुआ, जिससे बेहतर क्षेत्रीय संपर्क की आवश्यकता बढ़ गई।\n• महत्व व प्रभाव: नागरिक हवाई अड्डा सभी मौसमों में संपर्क को बढ़ावा देगा, स्थानीय पर्यटन अर्थव्यवस्था को बढ़ावा देगा और उच्च ऊंचाई वाले सीमावर्ती क्षेत्र में रणनीतिक रसद आपूर्ति लाइनों को मजबूत करेगा।\n• परीक्षा बिंदु: रणनीतिक सीमा बुनियादी ढांचा परियोजनाएं और क्षेत्रीय पर्यटन डेटा यूपीएससी भूगोल और करंट अफेयर्स के लिए महत्वपूर्ण हैं।\n• अतिरिक्त तथ्य:\n➤ लद्दाख की नुब्रा घाटी को नागरिक हवाई अड्डे के लिए 1.5 एकड़ रक्षा भूमि का आवंटन प्राप्त हुआ।\n➤ यह घाटी लेह से लगभग 160 किमी दूर स्थित है।\n➤ जनवरी और अक्टूबर के बीच, इस घाटी में 4.91 लाख पर्यटकों का आगमन हुआ।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
+      "lang_hi": "लद्दाख की नुब्रा घाटी में नए नागरिक हवाई अड्डे के लिए रक्षा भूमि आवंटित",
+      "additional_facts": [
+        "Nubra Valley in Ladakh received an allotment of 1.5 acres of defence land for a civilian airport.",
+        "The valley is located approximately 160 km from Leh.",
+        "Between January and October, the valley witnessed an influx of 4.91 lakh tourists."
+      ],
+      "additional_facts_hi": [
+        "लद्दाख की नुब्रा घाटी को नागरिक हवाई अड्डे के लिए 1.5 एकड़ रक्षा भूमि का आवंटन प्राप्त हुआ।",
+        "यह घाटी लेह से लगभग 160 किमी दूर स्थित है।",
+        "जनवरी और अक्टूबर के बीच, इस घाटी में 4.91 लाख पर्यटकों का आगमन हुआ।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.greentribunal.gov.in/"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "greentribunal.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "greentribunal.gov.in",
+          "label": "www.greentribunal.gov.in",
+          "url": "https://www.greentribunal.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
     {
       "date": "23 Dec 2026",
       "region": "Haryana",
@@ -4493,8 +4748,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -4809,6 +5066,378 @@
       "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Governance & Budget",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Haryana Pre-Budget Consultations Involves Students and Rs 5,000-Crore Environmental Initiative",
+      "title_hi": "हरियाणा प्री-बजट परामर्श में छात्रों की भागीदारी और 5,000 करोड़ रुपये की पर्यावरण पहल",
+      "details": "• Event Date & Context: 23 Dec 2026 — Haryana Chief Minister Nayab Singh Saini held pre-budget consultations with diverse stakeholders in Gurugram, making a pioneering move to directly involve students in shaping the upcoming state education budget.\n• Major Highlights & Figures: The state government announced a massive Rs 5,000-crore environmental initiative. Chief Minister Saini emphasized that the budget will reflect the aspirations of students, the practical experience of teachers, and the expectations of parents.\n• Significance / Impact: This grassroots participatory approach in policy formulation ensures that educational reforms and financial allocations directly address ground-level academic requirements and modern learning needs.\n• Exam Point: State pre-budget student engagement and sustainability outlays are key pillars in HCS and UPSC governance evaluations.\n• Additional Facts:\n➤ Haryana Chief Minister Nayab Singh Saini held pre-budget consultations in Gurugram on 23 Dec 2026.\n➤ The state government announced a massive environmental initiative with an outlay of Rs 5,000 crore.\n➤ The initiative directly involves students, teachers, and parents in shaping the state education budget.\n• Official Website: https://prms.prharyana.gov.in/, https://moef.gov.in/, https://www.haryana.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 23 दिसंबर 2026 — हरियाणा के मुख्यमंत्री नायब सिंह सैनी ने गुरुग्राम में विभिन्न हितधारकों के साथ प्री-बजट परामर्श बैठक की, जिसमें आगामी शिक्षा बजट को आकार देने के लिए पहली बार छात्रों को शामिल किया गया।\n• प्रमुख तथ्य व आँकड़े: राज्य सरकार ने 5,000 करोड़ रुपये की एक बड़ी पर्यावरण पहल की घोषणा की। मुख्यमंत्री सैनी ने रेखांकित किया कि बजट छात्रों की आकांक्षाओं, शिक्षकों के अनुभवों और अभिभावकों की अपेक्षाओं को प्रतिबिंबित करेगा।\n• महत्व व प्रभाव: नीति निर्माण में इस प्रकार की जमीनी स्तर की सहभागी दृष्टिकोण से यह सुनिश्चित होता है कि शैक्षिक सुधार और वित्तीय आवंटन सीधे तौर पर अकादमिक आवश्यकताओं को पूरा करें।\n• परीक्षा बिंदु: राज्य प्री-बजट छात्र जुड़ाव और स्थिरता परिव्यय एचसीएस और यूपीएससी शासन मूल्यांकन में महत्वपूर्ण हैं।\n• अतिरिक्त तथ्य:\n➤ हरियाणा के मुख्यमंत्री नायब सिंह सैनी ने 23 दिसंबर 2026 को गुरुग्राम में प्री-बजट परामर्श बैठक की।\n➤ राज्य सरकार ने 5,000 करोड़ रुपये के परिव्यय के साथ एक बड़ी पर्यावरण पहल की घोषणा की।\n➤ इस पहल में राज्य के शिक्षा बजट को आकार देने के लिए सीधे छात्रों, शिक्षकों और अभिभावकों को शामिल किया गया है।\n• आधिकारिक वेबसाइट: https://prms.prharyana.gov.in/, https://moef.gov.in/, https://www.haryana.gov.in",
+      "lang_hi": "हरियाणा प्री-बजट परामर्श में छात्रों की भागीदारी और 5,000 करोड़ रुपये की पर्यावरण पहल",
+      "additional_facts": [
+        "Haryana Chief Minister Nayab Singh Saini held pre-budget consultations in Gurugram on 23 Dec 2026.",
+        "The state government announced a massive environmental initiative with an outlay of Rs 5,000 crore.",
+        "The initiative directly involves students, teachers, and parents in shaping the state education budget."
+      ],
+      "additional_facts_hi": [
+        "हरियाणा के मुख्यमंत्री नायब सिंह सैनी ने 23 दिसंबर 2026 को गुरुग्राम में प्री-बजट परामर्श बैठक की।",
+        "राज्य सरकार ने 5,000 करोड़ रुपये के परिव्यय के साथ एक बड़ी पर्यावरण पहल की घोषणा की।",
+        "इस पहल में राज्य के शिक्षा बजट को आकार देने के लिए सीधे छात्रों, शिक्षकों और अभिभावकों को शामिल किया गया है।"
+      ],
+      "official_source_url": "https://prms.prharyana.gov.in/",
+      "official_source_domain": "prms.prharyana.gov.in",
+      "official_source_urls": [
+        "https://prms.prharyana.gov.in/",
+        "https://moef.gov.in/",
+        "https://www.haryana.gov.in"
+      ],
+      "official_source_domains": [
+        "prms.prharyana.gov.in",
+        "moef.gov.in",
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "prms.prharyana.gov.in",
+          "label": "www.prms.prharyana.gov.in",
+          "url": "https://prms.prharyana.gov.in/"
+        },
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://prms.prharyana.gov.in/, https://moef.gov.in/, https://www.haryana.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://prms.prharyana.gov.in/, https://moef.gov.in/, https://www.haryana.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Security & Infrastructure",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Haryana Charts Rs 4,845 Crore Police Infrastructure Revamp and Housing Plan",
+      "title_hi": "हरियाणा ने 4,845 करोड़ रुपये के पुलिस बुनियादी ढांचा सुधार और आवास योजना की रूपरेखा तैयार की",
+      "details": "• Event Date & Context: 23 Dec 2026 — The Haryana government unveiled a comprehensive infrastructure revamp plan for its police department, aiming to modernize security apparatus and housing facilities across the state.\n• Major Highlights & Figures: The comprehensive modernization project involves an outlay of Rs 4,845 crore and targets the construction of 10,000 new residential houses for police personnel by the financial year 2030-31.\n• Significance / Impact: The initiative addresses critical housing shortages and infrastructural bottlenecks within the law enforcement machinery, thereby boosting operational efficiency and morale.\n• Exam Point: Capital outlay for state police modernization and housing targets are crucial metrics for Haryana recruitment and administrative examinations.\n• Additional Facts:\n➤ The Haryana government unveiled a police infrastructure revamp project involving an outlay of Rs 4,845 crore.\n➤ The project targets the construction of 10,000 new residential houses for police personnel by the financial year 2030-31.\n➤ The plan aims to modernize the security apparatus and housing facilities across the state.\n• Official Website: https://prms.prharyana.gov.in/, https://www.haryana.gov.in, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 23 दिसंबर 2026 — हरियाणा सरकार ने राज्य भर में सुरक्षा तंत्र और आवास सुविधाओं को आधुनिक बनाने के लिए अपने पुलिस विभाग के वास्ते एक व्यापक बुनियादी ढांचा सुधार योजना का अनावरण किया।\n• प्रमुख तथ्य व आँकड़े: इस व्यापक आधुनिकीकरण परियोजना में 4,845 करोड़ रुपये का परिव्यय शामिल है और वित्तीय वर्ष 2030-31 तक पुलिस कर्मियों के लिए 10,000 नए आवासीय मकानों के निर्माण का लक्ष्य है।\n• महत्व व प्रभाव: यह पहल कानून प्रवर्तन तंत्र के भीतर गंभीर आवास की कमी और बुनियादी ढांचे की बाधाओं को दूर करती है, जिससे परिचालन दक्षता और मनोबल बढ़ता है।\n• परीक्षा बिंदु: राज्य पुलिस आधुनिकीकरण और आवास लक्ष्यों के लिए पूंजीगत परिव्यय हरियाणा भर्ती और प्रशासनिक परीक्षाओं के लिए महत्वपूर्ण मेट्रिक्स हैं।\n• अतिरिक्त तथ्य:\n➤ हरियाणा सरकार ने 4,845 करोड़ रुपये के परिव्यय वाली पुलिस बुनियादी ढांचा सुधार परियोजना का अनावरण किया।\n➤ इस परियोजना का लक्ष्य वित्तीय वर्ष 2030-31 तक पुलिस कर्मियों के लिए 10,000 नए आवासीय मकानों का निर्माण करना है।\n➤ इस योजना का उद्देश्य पूरे राज्य में सुरक्षा तंत्र और आवास सुविधाओं को आधुनिक बनाना है।\n• आधिकारिक वेबसाइट: https://prms.prharyana.gov.in/, https://www.haryana.gov.in, https://indiacode.gov.in",
+      "lang_hi": "हरियाणा ने 4,845 करोड़ रुपये के पुलिस बुनियादी ढांचा सुधार और आवास योजना की रूपरेखा तैयार की",
+      "additional_facts": [
+        "The Haryana government unveiled a police infrastructure revamp project involving an outlay of Rs 4,845 crore.",
+        "The project targets the construction of 10,000 new residential houses for police personnel by the financial year 2030-31.",
+        "The plan aims to modernize the security apparatus and housing facilities across the state."
+      ],
+      "additional_facts_hi": [
+        "हरियाणा सरकार ने 4,845 करोड़ रुपये के परिव्यय वाली पुलिस बुनियादी ढांचा सुधार परियोजना का अनावरण किया।",
+        "इस परियोजना का लक्ष्य वित्तीय वर्ष 2030-31 तक पुलिस कर्मियों के लिए 10,000 नए आवासीय मकानों का निर्माण करना है।",
+        "इस योजना का उद्देश्य पूरे राज्य में सुरक्षा तंत्र और आवास सुविधाओं को आधुनिक बनाना है।"
+      ],
+      "official_source_url": "https://prms.prharyana.gov.in/",
+      "official_source_domain": "prms.prharyana.gov.in",
+      "official_source_urls": [
+        "https://prms.prharyana.gov.in/",
+        "https://www.haryana.gov.in",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "prms.prharyana.gov.in",
+        "haryana.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "prms.prharyana.gov.in",
+          "label": "www.prms.prharyana.gov.in",
+          "url": "https://prms.prharyana.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://prms.prharyana.gov.in/, https://www.haryana.gov.in, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://prms.prharyana.gov.in/, https://www.haryana.gov.in, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Welfare & Transportation",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Free Travel Facility on Haryana Roadways Buses for Dialysis Patients",
+      "title_hi": "डायलिसिस मरीजों के लिए हरियाणा रोडवेज बसों में मुफ्त यात्रा की सुविधा",
+      "details": "• Event Date & Context: 23 Dec 2026 — In a major social welfare announcement, the Haryana government authorized free travel concessions for chronic kidney disease patients undergoing regular dialysis on all Haryana Roadways buses.\n• Major Highlights & Figures: The scheme is designed to ease the financial and logistical burden on economically weaker patients who require frequent inter-district and intra-district transit for life-saving medical procedures.\n• Significance / Impact: This targeted healthcare mobility support reflects the administration's commitment to universal health coverage and accessible palliative care for vulnerable sections.\n• Exam Point: Public transport welfare exemptions and health welfare schemes are vital topics for HSSC and HCS general studies.\n• Additional Facts:\n➤ The Haryana government authorized free travel concessions on all Haryana Roadways buses for chronic kidney disease patients.\n➤ The scheme is specifically tailored for patients undergoing regular dialysis.\n➤ It aims to ease the financial and logistical burden on economically weaker patients requiring frequent transit for medical procedures.\n• Official Website: https://prms.prharyana.gov.in/, https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 23 दिसंबर 2026 — एक बड़ी सामाजिक कल्याण घोषणा में, हरियाणा सरकार ने सभी हरियाणा रोडवेज बसों में नियमित डायलिसिस कराने वाले क्रोनिक किडनी रोग के रोगियों के लिए मुफ्त यात्रा रियायतें अधिकृत कीं।\n• प्रमुख तथ्य व आँकड़े: इस योजना को आर्थिक रूप से कमजोर रोगियों पर वित्तीय और तार्किक बोझ को कम करने के लिए तैयार किया गया है जिन्हें जीवन रक्षक चिकित्सा प्रक्रियाओं के लिए लगातार अंतर-जिला और अंतर-राज्यीय पारगमन की आवश्यकता होती है।\n• महत्व व प्रभाव: यह लक्षित स्वास्थ्य देखभाल गतिशीलता समर्थन सार्वभौमिक स्वास्थ्य कवरेज और कमजोर वर्गों के लिए सुलभ उपशामक देखभाल के प्रति प्रशासन की प्रतिबद्धता को दर्शाता है।\n• परीक्षा बिंदु: सार्वजनिक परिवहन कल्याण छूट और स्वास्थ्य कल्याण योजनाएं एचएसएससी और एचसीएस सामान्य अध्ययन के लिए महत्वपूर्ण विषय हैं।\n• अतिरिक्त तथ्य:\n➤ हरियाणा सरकार ने क्रोनिक किडनी रोग से पीड़ित मरीजों के लिए सभी हरियाणा रोडवेज बसों में मुफ्त यात्रा रियायतें अधिकृत कीं।\n➤ यह योजना विशेष रूप से नियमित डायलिसिस कराने वाले रोगियों के लिए तैयार की गई है।\n➤ इसका उद्देश्य चिकित्सा प्रक्रियाओं के लिए बार-बार यात्रा करने वाले आर्थिक रूप से कमजोर मरीजों पर वित्तीय और तार्किक बोझ को कम करना है।\n• आधिकारिक वेबसाइट: https://prms.prharyana.gov.in/, https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "lang_hi": "डायलिसिस मरीजों के लिए हरियाणा रोडवेज बसों में मुफ्त यात्रा की सुविधा",
+      "additional_facts": [
+        "The Haryana government authorized free travel concessions on all Haryana Roadways buses for chronic kidney disease patients.",
+        "The scheme is specifically tailored for patients undergoing regular dialysis.",
+        "It aims to ease the financial and logistical burden on economically weaker patients requiring frequent transit for medical procedures."
+      ],
+      "additional_facts_hi": [
+        "हरियाणा सरकार ने क्रोनिक किडनी रोग से पीड़ित मरीजों के लिए सभी हरियाणा रोडवेज बसों में मुफ्त यात्रा रियायतें अधिकृत कीं।",
+        "यह योजना विशेष रूप से नियमित डायलिसिस कराने वाले रोगियों के लिए तैयार की गई है।",
+        "इसका उद्देश्य चिकित्सा प्रक्रियाओं के लिए बार-बार यात्रा करने वाले आर्थिक रूप से कमजोर मरीजों पर वित्तीय और तार्किक बोझ को कम करना है।"
+      ],
+      "official_source_url": "https://prms.prharyana.gov.in/",
+      "official_source_domain": "prms.prharyana.gov.in",
+      "official_source_urls": [
+        "https://prms.prharyana.gov.in/",
+        "https://www.haryana.gov.in",
+        "https://www.mohfw.gov.in/"
+      ],
+      "official_source_domains": [
+        "prms.prharyana.gov.in",
+        "haryana.gov.in",
+        "mohfw.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "prms.prharyana.gov.in",
+          "label": "www.prms.prharyana.gov.in",
+          "url": "https://prms.prharyana.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://prms.prharyana.gov.in/, https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://prms.prharyana.gov.in/, https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Economy & Agriculture",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Union Cabinet Approves Rs 23,731-Crore GOBARdhan Scheme for Biogas Scaling",
+      "title_hi": "केंद्रीय मंत्रिमंडल ने बायोगैस के विस्तार के लिए 23,731 करोड़ रुपये की गोवर्धन योजना को मंजूरी दी",
+      "details": "• Event Date & Context: 23 Dec 2026 — The Union Cabinet approved a massive financial outlay of Rs 23,731 crore for the GOBARdhan Scheme to scale up compressed biogas (CBG) production across the nation.\n• Major Highlights & Figures: The scheme aims to convert organic waste, cattle dung, and agricultural residue into clean energy, thereby augmenting rural income and reducing fossil fuel dependency.\n• Significance / Impact: It provides a strong impetus to India’s circular economy, waste-to-wealth initiatives, and net-zero carbon emission targets by promoting decentralized clean energy infrastructure.\n• Exam Point: Financial outlays and objectives of the GOBARdhan Scheme are recurrent themes in UPSC and SSC economic current affairs.\n• Additional Facts:\n➤ The Union Cabinet approved a financial outlay of Rs 23,731 crore for the GOBARdhan Scheme.\n➤ The scheme focuses on scaling up compressed biogas (CBG) production across the nation.\n➤ It aims to convert organic waste, cattle dung, and agricultural residue into clean energy.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 23 दिसंबर 2026 — केंद्रीय मंत्रिमंडल ने देश भर में संपीड़ित बायोगैस (सीबीजी) उत्पादन को बढ़ाने के लिए गोवर्धन योजना के तहत 23,731 करोड़ रुपये के भारी वित्तीय परिव्यय को मंजूरी दी।\n• प्रमुख तथ्य व आँकड़े: इस योजना का उद्देश्य जैविक कचरे, पशुओं के गोबर और कृषि अवशेषों को स्वच्छ ऊर्जा में परिवर्तित करना है, जिससे ग्रामीण आय में वृद्धि हो और जीवाश्म ईंधन पर निर्भरता कम हो।\n• महत्व व प्रभाव: यह विकेंद्रीकृत स्वच्छ ऊर्जा बुनियादी ढांचे को बढ़ावा देकर भारत की चक्रीय अर्थव्यवस्था, कचरे से धन पहल और शुद्ध-शून्य कार्बन उत्सर्जन लक्ष्यों को मजबूत गति प्रदान करता है।\n• परीक्षा बिंदु: गोवर्धन योजना के वित्तीय परिव्यय और उद्देश्य यूपीएससी और एसएससी आर्थिक करंट अफेयर्स में आवर्ती विषय हैं।\n• अतिरिक्त तथ्य:\n➤ केंद्रीय मंत्रिमंडल ने गोवर्धन योजना के लिए 23,731 करोड़ रुपये के वित्तीय परिव्यय को मंजूरी दी।\n➤ यह योजना देश भर में संपीड़ित बायोगैस (सीबीजी) उत्पादन को बढ़ाने पर केंद्रित है।\n➤ इसका उद्देश्य जैविक कचरे, पशुओं के गोबर और कृषि अवशेषों को स्वच्छ ऊर्जा में बदलना है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "lang_hi": "केंद्रीय मंत्रिमंडल ने बायोगैस के विस्तार के लिए 23,731 करोड़ रुपये की गोवर्धन योजना को मंजूरी दी",
+      "additional_facts": [
+        "The Union Cabinet approved a financial outlay of Rs 23,731 crore for the GOBARdhan Scheme.",
+        "The scheme focuses on scaling up compressed biogas (CBG) production across the nation.",
+        "It aims to convert organic waste, cattle dung, and agricultural residue into clean energy."
+      ],
+      "additional_facts_hi": [
+        "केंद्रीय मंत्रिमंडल ने गोवर्धन योजना के लिए 23,731 करोड़ रुपये के वित्तीय परिव्यय को मंजूरी दी।",
+        "यह योजना देश भर में संपीड़ित बायोगैस (सीबीजी) उत्पादन को बढ़ाने पर केंद्रित है।",
+        "इसका उद्देश्य जैविक कचरे, पशुओं के गोबर और कृषि अवशेषों को स्वच्छ ऊर्जा में बदलना है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://agriwelfare.gov.in/",
+        "https://icar.org.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "agriwelfare.gov.in",
+        "icar.org.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        },
+        {
+          "domain": "icar.org.in",
+          "label": "www.icar.org.in",
+          "url": "https://icar.org.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Sports & Legislation",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Rajy Sabha Passes National Anti-Doping Amendment Bill Criminalizing Commercial Doping",
+      "title_hi": "राज्यसभा ने वाणिज्यिक डोपिंग को अपराध बनाने वाले राष्ट्रीय डोपिंग रोधी संशोधन विधेयक को पारित किया",
+      "details": "• Event Date & Context: 23 Dec 2026 — The Rajya Sabha successfully passed the National Anti-Doping Amendment Bill, introducing stringent penal provisions including imprisonment for organized and commercial doping offences.\n• Major Highlights & Figures: Sports Minister Mansukh Mandaviya stated that the legislation has been updated to align with evolving global anti-doping standards and international compliance frameworks over the past four years.\n• Significance / Impact: The amendment criminalizes commercial and organized doping rings, safeguarding athletes' health and reinforcing India's integrity in international sporting events.\n• Exam Point: Key statutory bodies like NADA and amendments to anti-doping laws are high-yield questions for competitive exams.\n• Additional Facts:\n➤ The Rajya Sabha passed the National Anti-Doping Amendment Bill to criminalize commercial and organized doping.\n➤ Sports Minister Mansukh Mandaviya highlighted that the legislation aligns with evolving global anti-doping standards.\n➤ The amendment introduces stringent penal provisions including imprisonment for doping offences.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 23 दिसंबर 2026 — राज्यसभा ने संगठित और वाणिज्यिक डोपिंग अपराधों के लिए कारावास सहित कड़े दंड प्रावधान पेश करते हुए राष्ट्रीय डोपिंग रोधी संशोधन विधेयक सफलतापूर्वक पारित किया।\n• प्रमुख तथ्य व आँकड़े: खेल मंत्री मनसुख मंडाविया ने कहा कि पिछले चार वर्षों में उभरते वैश्विक डोपिंग रोधी मानकों और अंतरराष्ट्रीय अनुपालन चौखटों के अनुरूप कानून को अपडेट किया गया है।\n• महत्व व प्रभाव: यह संशोधन वाणिज्यिक और संगठित डोपिंग रैकेट को अपराध की श्रेणी में लाता है, जिससे एथलीटों के स्वास्थ्य की सुरक्षा होती है और अंतरराष्ट्रीय खेल आयोजनों में भारत की अखंडता मजबूत होती है।\n• परीक्षा बिंदु: नाडा (NADA) जैसे प्रमुख वैधानिक निकाय और डोपिंग रोधी कानूनों में संशोधन प्रतियोगी परीक्षाओं के लिए उच्च उपज वाले प्रश्न हैं।\n• अतिरिक्त तथ्य:\n➤ राज्यसभा ने वाणिज्यिक और संगठित डोपिंग को अपराध बनाने के लिए राष्ट्रीय डोपिंग रोधी संशोधन विधेयक पारित किया।\n➤ खेल मंत्री मनसुख मंडाविया ने रेखांकित किया कि यह कानून उभरते वैश्विक डोपिंग रोधी मानकों के अनुरूप है।\n➤ यह संशोधन डोपिंग अपराधों के लिए कारावास सहित कड़े दंड प्रावधान पेश करता है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "lang_hi": "राज्यसभा ने वाणिज्यिक डोपिंग को अपराध बनाने वाले राष्ट्रीय डोपिंग रोधी संशोधन विधेयक को पारित किया",
+      "additional_facts": [
+        "The Rajya Sabha passed the National Anti-Doping Amendment Bill to criminalize commercial and organized doping.",
+        "Sports Minister Mansukh Mandaviya highlighted that the legislation aligns with evolving global anti-doping standards.",
+        "The amendment introduces stringent penal provisions including imprisonment for doping offences."
+      ],
+      "additional_facts_hi": [
+        "राज्यसभा ने वाणिज्यिक और संगठित डोपिंग को अपराध बनाने के लिए राष्ट्रीय डोपिंग रोधी संशोधन विधेयक पारित किया।",
+        "खेल मंत्री मनसुख मंडाविया ने रेखांकित किया कि यह कानून उभरते वैश्विक डोपिंग रोधी मानकों के अनुरूप है।",
+        "यह संशोधन डोपिंग अपराधों के लिए कारावास सहित कड़े दंड प्रावधान पेश करता है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "yas.gov.in",
+        "kheloindia.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Energy & Infrastructure",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "PM Surya Ghar Scheme Crosses 75-Lakh Household Milestone with Massive Subsidies",
+      "title_hi": "पीएम सूर्य घर योजना ने भारी सब्सिडी के साथ 75 लाख परिवारों का मील का पत्थर पार किया",
+      "details": "• Event Date & Context: 23 Dec 2026 — The flagship PM Surya Ghar: Muft Bijli Yojana achieved a major milestone by crossing 75 lakh household installations, successfully adding 22 GW of rooftop solar capacity nationwide.\n• Major Highlights & Figures: Cumulative subsidy payouts under the initiative have surpassed Rs 39,522 crore, with current deployment trends facilitating approximately 1 lakh solar installations every five days.\n• Significance / Impact: The scheme accelerates India’s transition toward renewable energy independence, lowers household electricity expenditures, and empowers residential consumers as power producers.\n• Exam Point: Data regarding PM Surya Ghar capacity additions and subsidy figures are critical for current economic evaluations.\n• Additional Facts:\n➤ The PM Surya Ghar: Muft Bijli Yojana crossed the milestone of 75 lakh household installations.\n➤ The initiative successfully added 22 GW of rooftop solar capacity nationwide.\n➤ Cumulative subsidy payouts under the scheme have surpassed Rs 39,522 crore.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 23 दिसंबर 2026 — प्रमुख पीएम सूर्य घर: मुफ्त बिजली योजना ने 75 लाख से अधिक घरेलू स्थापनाओं को पार करके एक बड़ा मील का पत्थर हासिल किया, जिससे देश भर में 22 गीगावॉट की छत पर सौर क्षमता सफलतापूर्वक जुड़ गई।\n• प्रमुख तथ्य व आँकड़े: इस पहल के तहत संचयी सब्सिडी भुगतान 39,522 करोड़ रुपये को पार कर गया है, वर्तमान तैनाती के रुझान के साथ हर पांच दिन में लगभग 1 लाख सौर स्थापनाओं को सुविधा मिल रही है।\n• महत्व व प्रभाव: यह योजना नवीकरणीय ऊर्जा स्वतंत्रता की ओर भारत के संक्रमण को तेज करती है, घरेलू बिजली खर्च को कम करती है और आवासीय उपभोक्ताओं को बिजली उत्पादकों के रूप में सशक्त बनाती है।\n• परीक्षा बिंदु: पीएम सूर्य घर क्षमता वृद्धि और सब्सिडी के आंकड़ों से संबंधित डेटा वर्तमान आर्थिक मूल्यांकनों के लिए महत्वपूर्ण हैं।\n• अतिरिक्त तथ्य:\n➤ पीएम सूर्य घर: मुफ्त बिजली योजना ने 75 लाख घरेलू स्थापनाओं का मील का पत्थर पार किया।\n➤ इस पहल ने देश भर में सफलतापूर्वक 22 गीगावॉट की छत पर सौर क्षमता जोड़ी है।\n➤ इस योजना के तहत संचयी सब्सिडी भुगतान 39,522 करोड़ रुपये को पार कर गया है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
+      "lang_hi": "पीएम सूर्य घर योजना ने भारी सब्सिडी के साथ 75 लाख परिवारों का मील का पत्थर पार किया",
+      "additional_facts": [
+        "The PM Surya Ghar: Muft Bijli Yojana crossed the milestone of 75 lakh household installations.",
+        "The initiative successfully added 22 GW of rooftop solar capacity nationwide.",
+        "Cumulative subsidy payouts under the scheme have surpassed Rs 39,522 crore."
+      ],
+      "additional_facts_hi": [
+        "पीएम सूर्य घर: मुफ्त बिजली योजना ने 75 लाख घरेलू स्थापनाओं का मील का पत्थर पार किया।",
+        "इस पहल ने देश भर में सफलतापूर्वक 22 गीगावॉट की छत पर सौर क्षमता जोड़ी है।",
+        "इस योजना के तहत संचयी सब्सिडी भुगतान 39,522 करोड़ रुपये को पार कर गया है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://indiacode.gov.in",
+        "https://www.india.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "indiacode.gov.in",
+        "india.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "23 Dec 2026",
@@ -5726,8 +6355,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mospi.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6412,8 +7043,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6534,8 +7167,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6767,11 +7402,10 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.indiabudget.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "22 Dec 2026",
@@ -7008,8 +7642,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -7116,8 +7752,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -7231,8 +7869,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -7836,8 +8476,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -7890,11 +8532,10 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "21 Dec 2026",
@@ -8062,8 +8703,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -8553,8 +9196,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "no_word_cap": true
@@ -8675,12 +9320,10 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 3,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "merged_updated": true
     },
     {
@@ -8794,8 +9437,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -9156,10 +9801,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -9270,8 +9913,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -9441,8 +10086,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.rbi.org.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -10028,11 +10675,10 @@
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "19 Dec 2026",
@@ -10148,8 +10794,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -10686,11 +11334,10 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.commerce.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "19 Dec 2026",
@@ -10920,10 +11567,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://dbtindia.gov.in/, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -11999,66 +12644,6 @@
       "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
-    },
-    {
-      "date": "16 Dec 2026",
-      "region": "Haryana",
-      "category": "Agriculture",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Sugarcane Farmers Bonus Announcement",
-      "title_hi": "गन्ना किसानों के लिए बोनस की घोषणा",
-      "details": "• Event Date & Context: 16 Dec 2026 — Key Event / Context: Haryana Chief Minister Nayab Singh Saini announced a financial incentive for sugarcane farmers in the state.\n• Major Highlights & Figures: The government has declared a bonus of Rs 5,001 per acre for sugarcane cultivators.\n• Significance / Impact: This move aims to provide direct financial relief and boost the income of farmers engaged in sugarcane production.\n• Exam Point: The bonus is part of the state's ongoing efforts to support the agricultural sector and enhance farmer welfare.\n• Additional Facts:\n➤ Haryana Chief Minister Nayab Singh Saini announced the bonus.\n➤ The declared bonus is Rs 5,001 per acre for sugarcane cultivators.\n➤ Aims to provide direct financial relief and boost agricultural income in Haryana.\n• Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 16 Dec 2026 — मुख्य बिंदु / संदर्भ: हरियाणा के मुख्यमंत्री नायब सिंह सैनी ने राज्य में गन्ना किसानों के लिए वित्तीय प्रोत्साहन की घोषणा की है।\n• प्रमुख तथ्य व आँकड़े: सरकार ने गन्ना उत्पादकों के लिए 5,001 रुपये प्रति एकड़ के बोनस की घोषणा की है।\n• महत्व व प्रभाव: इस कदम का उद्देश्य किसानों को प्रत्यक्ष वित्तीय राहत प्रदान करना और उनकी आय में वृद्धि करना है।\n• परीक्षा बिंदु: यह बोनस राज्य सरकार द्वारा कृषि क्षेत्र को समर्थन देने और किसान कल्याण को बढ़ावा देने के प्रयासों का हिस्सा है।\n• अतिरिक्त तथ्य:\n➤ हरियाणा के मुख्यमंत्री नायब सिंह सैनी ने बोनस की घोषणा की।\n➤ गन्ना उत्पादकों के लिए 5,001 रुपये प्रति एकड़ का बोनस घोषित किया गया है।\n➤ इसका उद्देश्य किसानों को प्रत्यक्ष वित्तीय राहत प्रदान करना और कृषि आय को बढ़ाना है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
-      "lang_hi": "गन्ना किसानों के लिए बोनस की घोषणा",
-      "additional_facts": [
-        "Haryana Chief Minister Nayab Singh Saini announced the bonus.",
-        "The declared bonus is Rs 5,001 per acre for sugarcane cultivators.",
-        "Aims to provide direct financial relief and boost agricultural income in Haryana."
-      ],
-      "additional_facts_hi": [
-        "हरियाणा के मुख्यमंत्री नायब सिंह सैनी ने बोनस की घोषणा की।",
-        "गन्ना उत्पादकों के लिए 5,001 रुपये प्रति एकड़ का बोनस घोषित किया गया है।",
-        "इसका उद्देश्य किसानों को प्रत्यक्ष वित्तीय राहत प्रदान करना और कृषि आय को बढ़ाना है।"
-      ],
-      "official_source_url": "https://www.haryana.gov.in",
-      "official_source_domain": "haryana.gov.in",
-      "official_source_urls": [
-        "https://www.haryana.gov.in",
-        "https://prharyana.gov.in/",
-        "https://agriwelfare.gov.in/"
-      ],
-      "official_source_domains": [
-        "haryana.gov.in",
-        "prharyana.gov.in",
-        "agriwelfare.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "haryana.gov.in",
-          "label": "www.haryana.gov.in",
-          "url": "https://www.haryana.gov.in"
-        },
-        {
-          "domain": "prharyana.gov.in",
-          "label": "www.prharyana.gov.in",
-          "url": "https://prharyana.gov.in/"
-        },
-        {
-          "domain": "agriwelfare.gov.in",
-          "label": "www.agriwelfare.gov.in",
-          "url": "https://agriwelfare.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://agriwelfare.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
     }
   ],
   "long_form_items": [
@@ -12107,11 +12692,10 @@
       "official_source_label": "Official Website: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -12168,8 +12752,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "additional_facts": [
         "The Khelo India scheme was revamped in 2017-18 by merging erstwhile sports schemes like Rajiv Gandhi Khel Abhiyan (RGKA), Urban Sports Infrastructure Scheme (USIS), and National Sports Talent Search Scheme (NSTSS).",
@@ -12228,11 +12814,10 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
-        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -12242,6 +12827,110 @@
         "आधुनिक एफटीए के भीतर डिजिटल व्यापार ढाँचों का एकीकरण पारंपरिक विनिर्माण और वस्तु व्यापार के साथ-साथ सेवा-आधारित निर्यात मॉडल की ओर भारत के संक्रमण को उजागर करता है।"
       ],
       "merged_updated": true
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "Haryana",
+      "category": "Budget & Governance",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Haryana Pre-Budget Consultations 2027-28 Involves Students, Teachers and Rs 5,000-Crore Environmental Initiative",
+      "title_hi": "हरियाणा के 2027-28 के प्री-बजट परामर्श में छात्र-शिक्षक शामिल और 5,000 करोड़ रुपये की पर्यावरण पहल",
+      "details": "• Key Event Date(s) & Timeline: Pre-budget consultations held in Gurugram on 23 December 2026 for framing the upcoming financial year 2027-28 state budget.\n• Background & Context: In a historic departure from traditional bureaucratic practices, the Haryana government under Chief Minister Nayab Singh Saini has initiated direct stakeholder engagement, notably incorporating students, teachers, and parents to shape the education budget.\n• Key Provisions, Figures & Category Breakdown: Chief Minister Nayab Singh Saini announced a massive Rs 5,000-crore environmental initiative aimed at sustainable development and green growth. The state is also designing specialized centres to support rural entrepreneurs in securing their maiden market orders and establishing rural 'haats' across all districts.\n• Institutional, Policy & Legal Linkages: The consultative approach seeks to reflect ground-level expectations, merging student aspirations with educator experience and parental expectations to bridge policy implementation gaps.\n• Regional & Sectoral Impact: Enhanced focus on education sector reforms, localized rural industrialization through haats, and robust ecological investments across districts of Haryana.\n• Additional Points: The state is also overhauling police infrastructure with a comprehensive Rs 4,845-crore plan targeting the construction of 10,000 new housing units by 2030-31.\n• Exam Perspective: Useful for Haryana Civil Services (HCS) questions regarding decentralized budgetary planning, innovative stakeholder inclusion, and state-level capital expenditure strategies.\n• Official Website: https://prms.prharyana.gov.in/, https://www.haryana.gov.in/, https://moef.gov.in/",
+      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: आगामी वित्तीय वर्ष 2027-28 के राज्य बजट के निर्माण के लिए 23 दिसंबर 2026 को गुरुग्राम में प्री-बजट परामर्श आयोजित किए गए।\n• पृष्ठभूमि एवं संदर्भ: पारंपरिक नौकरशाही प्रथाओं से हटकर मुख्यमंत्री नायब सिंह Saini के नेतृत्व में हरियाणा सरकार ने प्रत्यक्ष हितधारक जुड़ाव की शुरुआत की है, जिसमें शिक्षा बजट को आकार देने के लिए विशेष रूप से छात्रों, शिक्षकों और अभिभावकों को शामिल किया गया है।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: मुख्यमंत्री नायब सिंह सैनी ने सतत विकास और हरित विकास के उद्देश्य से 5,000 करोड़ रुपये की एक बड़ी पर्यावरण पहल की घोषणा की। राज्य ग्रामीण उद्यमियों को उनके पहले बाजार ऑर्डर सुरक्षित करने में मदद करने के लिए विशेष केंद्र और सभी जिलों में ग्रामीण 'हाट' भी स्थापित कर रहा है।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: यह परामर्श दृष्टिकोण जमीनी स्तर की अपेक्षाओं को प्रतिबिंबित करना चाहता है, जिसमें नीतिगत कार्यान्वयन के अंतरालों को पाटने के लिए छात्रों की आकांक्षाओं को शिक्षकों के अनुभव और अभिभावकों की अपेक्षाओं के साथ जोड़ा गया है।\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: शिक्षा क्षेत्र के सुधारों पर विशेष ध्यान, हाट के माध्यम से विकेन्द्रीकृत ग्रामीण औद्योगीकरण और हरियाणा के जिलों में मजबूत पारिस्थितिक निवेश।\n• अतिरिक्त बिंदु: राज्य सरकार ने 2030-31 तक 10,000 नए आवास इकाइयों के निर्माण के लक्ष्य के साथ 4,845 करोड़ रुपये की व्यापक पुलिस बुनियादी ढांचा योजना भी तैयार की है।\n• परीक्षा दृष्टिकोण: विकेंद्रीकृत बजटीय योजना, अभिनव हितधारक समावेशन और राज्य स्तरीय पूंजीगत व्यय रणनीतियों से संबंधित हरियाणा सिविल सेवा (HCS) प्रश्नों के लिए उपयोगी।\n• आधिकारिक वेबसाइट: https://prms.prharyana.gov.in/, https://www.haryana.gov.in/, https://moef.gov.in/",
+      "lang_hi": "हरियाणा के 2027-28 के प्री-बजट परामर्श में छात्र-शिक्षक शामिल और 5,000 करोड़ रुपये की पर्यावरण पहल",
+      "official_source_url": "https://prms.prharyana.gov.in/",
+      "official_source_domain": "prms.prharyana.gov.in",
+      "official_source_urls": [
+        "https://prms.prharyana.gov.in/",
+        "https://www.haryana.gov.in/",
+        "https://moef.gov.in/"
+      ],
+      "official_source_domains": [
+        "prms.prharyana.gov.in",
+        "haryana.gov.in",
+        "moef.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "prms.prharyana.gov.in",
+          "label": "www.prms.prharyana.gov.in",
+          "url": "https://prms.prharyana.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in/"
+        },
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://prms.prharyana.gov.in/, https://www.haryana.gov.in/, https://moef.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://prms.prharyana.gov.in/, https://www.haryana.gov.in/, https://moef.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
+      "category": "Governance & Social Welfare",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Parliament Passes National Anti-Doping Amendment Bill and PM Surya Ghar Scheme Reaches 75-Lakh Household Milestone",
+      "title_hi": "संसद ने राष्ट्रीय डोपिंग विरोधी संशोधन विधेयक पारित किया और पीएम सूर्य घर योजना ने 75 लाख परिवारों का मील का पत्थर छुआ",
+      "details": "• Key Event Date(s) & Timeline: Developments passed and announced during the ongoing winter session of Parliament on 23 December 2026.\n• Background & Context: The Rajya Sabha passed key legislative amendments to criminalize organized and commercial doping activities, while the government highlighted major flagship welfare achievements.\n• Key Provisions, Figures & Category Breakdown: \n  1. Anti-Doping Bill: Amended to establish stricter deterrents, proposing jail terms and criminalizing organized commercial doping networks, reflecting a paradigm shift in sports integrity since 2022.\n  2. PM Surya Ghar: Muft Bijli Yojana crossed the milestone of 75 lakh beneficiary households, with cumulative subsidy payouts topping Rs 39,522 crore and adding 22 GW of rooftop solar capacity.\n  3. GOBARdhan Scheme: The Union Cabinet approved Rs 23,731 crore to scale up compressed biogas (CBG) production nationwide.\n• Institutional, Policy & Legal Linkages: Aligns national regulatory frameworks with international anti-doping standards and bolsters India’s renewable energy capacity commitments under climate goals.\n• Regional & Sectoral Impact: Widespread pan-India adoption of rooftop solar systems, cleaner rural energy transitions via GOBARdhan, and heightened legal penalties for doping offenders in professional sports.\n• Additional Points: The census questionnaire for the upcoming census includes enumeration for all 21 recognized disabilities across 9 broad classes.\n• Exam Perspective: Essential for UPSC Civil Services examination on governance schemes (PM Surya Ghar), legislative enactments (Anti-Doping Bill), and budgetary allocations.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, http://yas.gov.in/",
+      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: संसद के शीतकालीन सत्र के दौरान 23 दिसंबर 2026 को प्रमुख विधायी और कल्याणकारी घोषणाएं की गईं।\n• पृष्ठभूमि एवं संदर्भ: राज्यसभा ने संगठित और व्यावसायिक डोपिंग गतिविधियों को अपराध की श्रेणी में लाने के लिए प्रमुख विधायी संशोधन पारित किए, जबकि सरकार ने अपनी प्रमुख कल्याणकारी उपलब्धियों पर प्रकाश डाला।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण:\n  1. डोपिंग रोधी विधेयक: कड़े निवारक उपाय स्थापित करने के लिए संशोधित किया गया, जिसमें जेल की सजा का प्रस्ताव है और संगठित व्यावसायिक डोपिंग नेटवर्क को अपराध घोषित किया गया है, जो 2022 के बाद से खेल अखंडता में बदलाव को दर्शाता है।\n  2. पीएम सूर्य घर: मुफ्त बिजली योजना ने 75 लाख लाभार्थी परिवारों का मील का पत्थर पार कर लिया है, जिसमें संचयी सब्सिडी भुगतान 39,522 करोड़ रुपये से अधिक है और 22 GW रूफटॉप सौर क्षमता जुड़ी है।\n  3. गोबरधन योजना: केंद्रीय मंत्रिमंडल ने देश भर में संपीड़ित बायोगैस (CBG) उत्पादन को बढ़ाने के लिए 23,731 करोड़ रुपये मंजूर किए।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: राष्ट्रीय नियामक ढांचों को अंतरराष्ट्रीय डोपिंग रोधी मानकों के साथ संरेखित करता है और जलवायु लक्ष्यों के तहत भारत की नवीकरणीय ऊर्जा क्षमता प्रतिबद्धताओं को मजबूत करता है।\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: रूफटॉप सौर प्रणालियों को पूरे देश में व्यापक रूप से अपनाना, गोबरधन के माध्यम से स्वच्छ ग्रामीण ऊर्जा संक्रमण, और पेशेवर खेलों में डोपिंग अपराधियों के लिए कठोर कानूनी दंड।\n• अतिरिक्त बिंदु: आगामी जनगणना के लिए जनगणना प्रश्नावली में 9 व्यापक वर्गों के तहत सभी 21 मान्यता प्राप्त विकलांगताओं की गणना शामिल है।\n• परीक्षा दृष्टिकोण: शासन योजनाओं (पीएम सूर्य घर), विधायी अधिनियमों (डोपिंग रोधी विधेयक) और बजटीय आवंटन पर यूपीएससी सिविल सेवा परीक्षा के लिए आवश्यक।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, http://yas.gov.in/",
+      "lang_hi": "संसद ने राष्ट्रीय डोपिंग विरोधी संशोधन विधेयक पारित किया और पीएम सूर्य घर योजना ने 75 लाख परिवारों का मील का पत्थर छुआ",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.india.gov.in/",
+        "http://yas.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "india.gov.in",
+        "yas.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
+        },
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, http://yas.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, http://yas.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "23 Dec 2026",
@@ -12678,8 +13367,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "additional_facts": [
         "The Target Olympic Podium Scheme (TOPS) was formulated under the National Sports Development Fund (NSDF) by the Ministry of Youth Affairs and Sports in September 2014.",
@@ -12736,8 +13427,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -12839,11 +13532,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -12996,11 +13688,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, http://yas.gov.in/",
       "verified_sources": [
-        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -13100,8 +13791,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mha.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mha.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -13203,11 +13896,10 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/",
       "verified_sources": [
-        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -13482,11 +14174,10 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -14471,8 +15162,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/, https://www.indiabudget.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -14521,8 +15214,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mea.gov.in/, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -14740,6 +15435,66 @@
     {
       "date": "23 Dec 2026",
       "region": "India",
+      "category": "Science & Technology",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Scientists Unveil Novel Phase Behaviour Switching Mechanism",
+      "title_hi": "वैज्ञानिकों ने चरण व्यवहार स्विच करने के लिए नवीन तंत्र का अनावरण किया",
+      "details": "• Event Date & Context: 23 Dec 2026 — • Key Event: Researchers have identified a unique, unconventional method to manipulate and switch phase behaviour in materials, marking a significant advancement in condensed matter physics.\n• Major Highlights: The study explores non-equilibrium dynamics, demonstrating how external stimuli can trigger rapid phase transitions that were previously considered thermodynamically improbable.\n• Significance: This discovery provides a new framework for developing smart materials, high-speed memory storage devices, and advanced sensors that require precise phase control at the atomic level.\n• Exam Point: The research focuses on phase transition kinetics and non-equilibrium thermodynamics, which are critical for future nanotechnology and material science applications.\n• Additional Facts:\n➤ Focuses on phase transition kinetics and non-equilibrium thermodynamics in condensed matter physics.\n➤ Enables the development of smart materials, high-speed memory storage devices, and advanced sensors.\n➤ Demonstrates how external stimuli trigger rapid phase transitions previously considered thermodynamically improbable.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 23 Dec 2026 — • मुख्य बिंदु: शोधकर्ताओं ने सामग्रियों में चरण व्यवहार को नियंत्रित करने और स्विच करने के लिए एक अद्वितीय, अपरंपरागत विधि की पहचान की है, जो संघनित पदार्थ भौतिकी में एक महत्वपूर्ण प्रगति है।\n• प्रमुख तथ्य: यह अध्ययन गैर-संतुलन गतिशीलता की पड़ताल करता है, जो यह दर्शाता है कि बाहरी उत्तेजनाएं तेजी से चरण संक्रमण को कैसे ट्रिगर कर सकती हैं।\n• महत्व: यह खोज स्मार्ट सामग्री, उच्च गति मेमोरी स्टोरेज डिवाइस और उन्नत सेंसर विकसित करने के लिए एक नया ढांचा प्रदान करती है।\n• परीक्षा बिंदु: यह शोध चरण संक्रमण गतिज और गैर-संतुलन ऊष्मागतिकी पर केंद्रित है, जो नैनो तकनीक के लिए महत्वपूर्ण है।\n• अतिरिक्त तथ्य:\n➤ संघनित पदार्थ भौतिकी में चरण संक्रमण गतिज और गैर-संतुलन ऊष्मागतिकी पर केंद्रित है।\n➤ स्मार्ट सामग्री, उच्च गति मेमोरी स्टोरेज डिवाइस और उन्नत सेंसर के विकास को सक्षम बनाता है।\n➤ यह प्रदर्शित करता है कि बाहरी उत्तेजनाएं तेजी से चरण संक्रमण को कैसे ट्रिगर करती हैं जो पहले थर्मोडायनामिक रूप से असंभव माने जाते थे।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
+      "lang_hi": "वैज्ञानिकों ने चरण व्यवहार स्विच करने के लिए नवीन तंत्र का अनावरण किया",
+      "additional_facts": [
+        "Focuses on phase transition kinetics and non-equilibrium thermodynamics in condensed matter physics.",
+        "Enables the development of smart materials, high-speed memory storage devices, and advanced sensors.",
+        "Demonstrates how external stimuli trigger rapid phase transitions previously considered thermodynamically improbable."
+      ],
+      "additional_facts_hi": [
+        "संघनित पदार्थ भौतिकी में चरण संक्रमण गतिज और गैर-संतुलन ऊष्मागतिकी पर केंद्रित है।",
+        "स्मार्ट सामग्री, उच्च गति मेमोरी स्टोरेज डिवाइस और उन्नत सेंसर के विकास को सक्षम बनाता है।",
+        "यह प्रदर्शित करता है कि बाहरी उत्तेजनाएं तेजी से चरण संक्रमण को कैसे ट्रिगर करती हैं जो पहले थर्मोडायनामिक रूप से असंभव माने जाते थे।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://indiacode.gov.in",
+        "https://www.india.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "indiacode.gov.in",
+        "india.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "23 Dec 2026",
+      "region": "India",
       "category": "Education & Research",
       "source_badge": "CA",
       "is_pib": false,
@@ -14792,11 +15547,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "23 Dec 2026",
@@ -15154,8 +15908,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -15393,8 +16149,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -15511,8 +16269,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://agriwelfare.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -15978,8 +16738,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.indiabudget.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -16097,8 +16859,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.mohfw.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -16330,11 +17094,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "20 Dec 2026",
@@ -16951,8 +17714,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://dbtindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -17007,8 +17772,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -17122,8 +17889,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -17241,8 +18010,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.indiabudget.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     }
