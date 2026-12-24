@@ -18,6 +18,11 @@ MAX_FB_CHARS = 6000
 MAX_POSTS_PER_RUN = int(os.environ.get("MAX_POSTS_PER_RUN", "3"))  # 0 = publish all new posts in window
 POST_DELAY_SECONDS = float(os.environ.get("POST_DELAY_SECONDS", "20"))
 USE_IMAGE_TILES = os.environ.get("USE_IMAGE_TILES", "true").strip().lower() in {"1", "true", "yes"}
+USE_FEED_ATTACHED_MEDIA = os.environ.get("USE_FEED_ATTACHED_MEDIA", "false").strip().lower() in {
+    "1",
+    "true",
+    "yes",
+}
 MAX_AGE_HOURS = float(
     os.environ.get(
         "MAX_AGE_HOURS",
@@ -460,21 +465,22 @@ def upload_photo(page_id: str, token: str, image_path: Path, caption: str | None
 
 
 def publish_single_photo_post(page_id: str, token: str, image_path: Path, caption: str) -> None:
-    media_id = upload_photo(page_id, token, image_path, caption=None)
-    url = f"https://graph.facebook.com/{GRAPH_VERSION}/{page_id}/feed"
-    payload = {
-        "message": caption,
-        "attached_media[0]": json.dumps({"media_fbid": media_id}),
-        "access_token": token,
-    }
-    resp = requests.post(url, data=payload, timeout=30)
-    try:
-        _check_graph_response(resp)
-    except RuntimeError as exc:
-        if "code=200" not in str(exc):
-            raise
-        print(f"WARN: /feed rejected attached_media ({exc}); falling back to /photos publish.")
-        upload_photo(page_id, token, image_path, caption=caption)
+    if USE_FEED_ATTACHED_MEDIA:
+        try:
+            media_id = upload_photo(page_id, token, image_path, caption=None)
+            url = f"https://graph.facebook.com/{GRAPH_VERSION}/{page_id}/feed"
+            payload = {
+                "message": caption,
+                "attached_media[0]": json.dumps({"media_fbid": media_id}),
+                "access_token": token,
+            }
+            resp = requests.post(url, data=payload, timeout=30)
+            _check_graph_response(resp)
+            return
+        except RuntimeError as exc:
+            print(f"WARN: /feed attached_media failed ({exc}); falling back to /photos publish.")
+
+    upload_photo(page_id, token, image_path, caption=caption)
 
 
 def main() -> None:
