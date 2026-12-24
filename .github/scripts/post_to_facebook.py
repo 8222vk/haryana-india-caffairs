@@ -468,7 +468,13 @@ def publish_single_photo_post(page_id: str, token: str, image_path: Path, captio
         "access_token": token,
     }
     resp = requests.post(url, data=payload, timeout=30)
-    _check_graph_response(resp)
+    try:
+        _check_graph_response(resp)
+    except RuntimeError as exc:
+        if "code=200" not in str(exc):
+            raise
+        print(f"WARN: /feed rejected attached_media ({exc}); falling back to /photos publish.")
+        upload_photo(page_id, token, image_path, caption=caption)
 
 
 def main() -> None:
