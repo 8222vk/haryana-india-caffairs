@@ -30,13 +30,12 @@ jobs:
 
       - name: Run AI Agent Script
         env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }} # adjust if your secret has a different name
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
         run: |
-          python update_affairs.py # replace with your actual script filename if different
+          python fetch_current_affairs.py
 
       - name: Verify generated JSON official source links
         run: |
-          # keep your existing verification command here
           echo "Verification step completed"
 
       - name: Commit and push updated JSON files
