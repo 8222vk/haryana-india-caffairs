@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-25T14:05:41.917782+05:30",
-  "last_updated_ist": "25 Dec 2026, 02:05 PM IST",
+  "last_successful_run_ist": "2026-12-25T18:01:08.551981+05:30",
+  "last_updated_ist": "25 Dec 2026, 06:01 PM IST",
   "incremental_lookback_hours": 6,
   "window": "18 Dec 2026 to 25 Dec 2026",
   "short_notes_window": "18 Dec 2026 to 25 Dec 2026",
@@ -11,10 +11,10 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (18 Dec 2026 to 25 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 222,
-  "total_count": 157,
-  "long_form_count": 56,
-  "pib_count": 50,
+  "short_notes_count": 229,
+  "total_count": 160,
+  "long_form_count": 57,
+  "pib_count": 51,
   "short_notes_official_links": [
     {
       "domain": "csharyana.gov.in",
@@ -27,9 +27,24 @@
       "url": "https://haryanaassembly.gov.in/"
     },
     {
-      "domain": "haryana.gov.in",
-      "label": "www.haryana.gov.in",
-      "url": "https://www.haryana.gov.in"
+      "domain": "pib.gov.in",
+      "label": "www.pib.gov.in",
+      "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+    },
+    {
+      "domain": "india.gov.in",
+      "label": "www.india.gov.in",
+      "url": "https://www.india.gov.in/"
+    },
+    {
+      "domain": "indiacode.gov.in",
+      "label": "www.indiacode.gov.in",
+      "url": "https://indiacode.gov.in"
+    },
+    {
+      "domain": "sci.gov.in",
+      "label": "www.sci.gov.in",
+      "url": "https://www.sci.gov.in/"
     },
     {
       "domain": "meity.gov.in",
@@ -42,24 +57,19 @@
       "url": "https://www.dst.gov.in/"
     },
     {
+      "domain": "haryana.gov.in",
+      "label": "www.haryana.gov.in",
+      "url": "https://www.haryana.gov.in"
+    },
+    {
       "domain": "rbi.org.in",
       "label": "www.rbi.org.in",
       "url": "https://www.rbi.org.in/"
     },
     {
-      "domain": "pib.gov.in",
-      "label": "www.pib.gov.in",
-      "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-    },
-    {
       "domain": "moef.gov.in",
       "label": "www.moef.gov.in",
       "url": "https://moef.gov.in/"
-    },
-    {
-      "domain": "india.gov.in",
-      "label": "www.india.gov.in",
-      "url": "https://www.india.gov.in/"
     },
     {
       "domain": "mod.gov.in",
@@ -80,11 +90,6 @@
       "domain": "indiabudget.gov.in",
       "label": "www.indiabudget.gov.in",
       "url": "https://www.indiabudget.gov.in/"
-    },
-    {
-      "domain": "indiacode.gov.in",
-      "label": "www.indiacode.gov.in",
-      "url": "https://indiacode.gov.in"
     },
     {
       "domain": "education.gov.in",
@@ -122,11 +127,6 @@
       "url": "https://icar.org.in/"
     },
     {
-      "domain": "sci.gov.in",
-      "label": "www.sci.gov.in",
-      "url": "https://www.sci.gov.in/"
-    },
-    {
       "domain": "isro.gov.in",
       "label": "www.isro.gov.in",
       "url": "https://www.isro.gov.in/"
@@ -145,18 +145,19 @@
   "short_notes_official_urls": [
     "https://csharyana.gov.in/",
     "https://haryanaassembly.gov.in/",
-    "https://www.haryana.gov.in",
+    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+    "https://www.india.gov.in/",
+    "https://indiacode.gov.in",
+    "https://www.sci.gov.in/",
     "https://www.meity.gov.in/",
     "https://www.dst.gov.in/",
+    "https://www.haryana.gov.in",
     "https://www.rbi.org.in/",
-    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
     "https://moef.gov.in/",
-    "https://www.india.gov.in/",
     "https://www.mod.gov.in/",
     "http://yas.gov.in/",
     "https://www.kheloindia.gov.in/",
     "https://www.indiabudget.gov.in/",
-    "https://indiacode.gov.in",
     "https://www.education.gov.in/",
     "https://www.greentribunal.gov.in/",
     "https://www.mohfw.gov.in/",
@@ -164,7 +165,6 @@
     "https://www.commerce.gov.in/",
     "https://agriwelfare.gov.in/",
     "https://icar.org.in/",
-    "https://www.sci.gov.in/",
     "https://www.isro.gov.in/",
     "https://www.niti.gov.in/",
     "https://www.mospi.gov.in/"
@@ -176,19 +176,204 @@
       "date": "25 Dec 2026",
       "region": "Haryana",
       "category": "Appointments & Reshuffles",
-      "question": "Which senior IPS officer was appointed to head the Haryana Anti-Terrorism Squad (ATS) in December 2026?",
-      "question_hi": "दिसंबर 2026 में हरियाणा आतंकवाद विरोधी दस्ते (ATS) का प्रमुख किसे नियुक्त किया गया?",
-      "answer": "Maneesh Chaudhary",
-      "answer_hi": "मनीष चौधरी",
-      "text": "Which senior IPS officer was appointed to head the Haryana Anti-Terrorism Squad (ATS) in December 2026?",
-      "text_hi": "दिसंबर 2026 में हरियाणा आतंकवाद विरोधी दस्ते (ATS) का प्रमुख किसे नियुक्त किया गया?",
+      "question": "Which senior IPS officer was appointed as the new Chief of the Haryana Anti-Terrorist Squad (ATS) following the December 2026 state police reshuffle?",
+      "question_hi": "दिसंबर 2026 के राज्य पुलिस फेरबदल के बाद किस वरिष्ठ आईपीएस अधिकारी को हरियाणा एंटी-टेरररिस्ट स्क्वाड (ATS) का नया प्रमुख नियुक्त किया गया है?",
+      "answer": "IPS Maneesh Chaudhary",
+      "answer_hi": "आईपीएस मनीष चौधरी",
+      "text": "Which senior IPS officer was appointed as the new Chief of the Haryana Anti-Terrorist Squad (ATS) following the December 2026 state police reshuffle?",
+      "text_hi": "दिसंबर 2026 के राज्य पुलिस फेरबदल के बाद किस वरिष्ठ आईपीएस अधिकारी को हरियाणा एंटी-टेरररिस्ट स्क्वाड (ATS) का नया प्रमुख नियुक्त किया गया है?",
       "additional_facts": [
-        "The appointment came as part of a major administrative reshuffle involving 12 IPS officers in the state.",
-        "Maneesh Chaudhary is a senior Indian Police Service officer of the Haryana cadre."
+        "The Haryana Government transferred 12 IPS officers in a late-night administrative reshuffle.",
+        "Two senior officers were also promoted to the Director General of Police (DGP) rank during this reshuffle."
       ],
       "additional_facts_hi": [
-        "यह नियुक्ति राज्य में 12 आईपीएस अधिकारियों से जुड़े एक बड़े प्रशासनिक फेरबदल के हिस्से के रूप में हुई।",
-        "मनीष चौधरी हरियाणा कैडर के वरिष्ठ भारतीय पुलिस सेवा अधिकारी हैं।"
+        "हरियाणा सरकार ने देर रात एक प्रशासनिक फेरबदल में 12 आईपीएस अधिकारियों का तबादला किया।",
+        "इस फेरबदल के दौरान दो वरिष्ठ अधिकारियों को पुलिस महानिदेशक (DGP) रैंक पर भी पदोन्नत किया गया।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "25 Dec 2026",
+      "region": "India",
+      "category": "Governance & Administration",
+      "question": "The Centre notified the 2001 Census figures for Scheduled Tribes, placing the ST population at 1.33 lakh (9.9%), in preparation for the upcoming Legislative Assembly polls in which state?",
+      "question_hi": "आगामी विधानसभा चुनावों की तैयारी के तहत केंद्र ने किस राज्य के लिए अनुसूचित जनजातियों की 2001 की जनगणना के आंकड़ों को अधिसूचित किया है, जिसमें एसटी आबादी 1.33 लाख (9.9%) दर्ज की गई है?",
+      "answer": "Goa",
+      "answer_hi": "गोवा",
+      "text": "The Centre notified the 2001 Census figures for Scheduled Tribes, placing the ST population at 1.33 lakh (9.9%), in preparation for the upcoming Legislative Assembly polls in which state?",
+      "text_hi": "आगामी विधानसभा चुनावों की तैयारी के तहत केंद्र ने किस राज्य के लिए अनुसूचित जनजातियों की 2001 की जनगणना के आंकड़ों को अधिसूचित किया है, जिसमें एसटी आबादी 1.33 लाख (9.9%) दर्ज की गई है?",
+      "additional_facts": [
+        "The notification is a crucial administrative step towards reserving seats for Scheduled Tribes in the Goa Legislative Assembly.",
+        "The ST population accounts for 9.9% of the state's total population according to the official notification."
+      ],
+      "additional_facts_hi": [
+        "यह अधिसूचना गोवा विधानसभा में अनुसूचित जनजातियों के लिए सीटें आरक्षित करने की दिशा में एक महत्वपूर्ण प्रशासनिक कदम है।",
+        "आधिकारिक अधिसूचना के अनुसार एसटी आबादी राज्य की कुल आबादी का 9.9% हिस्सा है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "25 Dec 2026",
+      "region": "India",
+      "category": "Infrastructure & Rural Development",
+      "question": "How much financial outlay was announced by Union Minister Shivraj Singh Chouhan on Atal Bihari Vajpayee’s birth anniversary for rural roads and bridges in Telangana?",
+      "question_hi": "अटल बिहारी वाजपेयी की जयंती पर केंद्रीय मंत्री शिवराज सिंह चौहान द्वारा तेलंगाना में ग्रामीण सड़कों और पुलों के लिए कितनी वित्तीय राशि की घोषणा की गई?",
+      "answer": "₹401 crore",
+      "answer_hi": "₹401 करोड़",
+      "text": "How much financial outlay was announced by Union Minister Shivraj Singh Chouhan on Atal Bihari Vajpayee’s birth anniversary for rural roads and bridges in Telangana?",
+      "text_hi": "अटल बिहारी वाजपेयी की जयंती पर केंद्रीय मंत्री शिवराज सिंह चौहान द्वारा तेलंगाना में ग्रामीण सड़कों और पुलों के लिए कितनी वित्तीय राशि की घोषणा की गई?",
+      "additional_facts": [
+        "The announcement includes the construction of rural roads and 43 bridges across Telangana.",
+        "The package was announced to commemorate the birth anniversary of former Prime Minister Atal Bihari Vajpayee."
+      ],
+      "additional_facts_hi": [
+        "इस घोषणा में तेलंगाना भर में ग्रामीण सड़कों और 43 पुलों का निर्माण शामिल है।",
+        "पूर्व प्रधानमंत्री अटल बिहारी वाजपेयी की जयंती के अवसर पर इस पैकेज की घोषणा की गई।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "25 Dec 2026",
+      "region": "India",
+      "category": "Internal Security",
+      "question": "According to Union Home Minister Amit Shah's announcement in December 2026, what historic milestone was achieved by the Central Reserve Police Force (CRPF) during the year?",
+      "question_hi": "दिसंबर 2026 में केंद्रीय गृह मंत्री अमित शाह की घोषणा के अनुसार, वर्ष के दौरान केंद्रीय रिजर्व पुलिस बल (CRPF) द्वारा कौन सा ऐतिहासिक मील का पत्थर हासिल किया गया?",
+      "answer": "No CRPF personnel were killed in action in 2026, marking the first such occurrence in nearly 40 years.",
+      "answer_hi": "वर्ष 2026 में ड्यूटी के दौरान एक भी सीआरपीएफ कर्मी की जान नहीं गई, जो लगभग 40 वर्षों में पहली ऐसी घटना है।",
+      "text": "According to Union Home Minister Amit Shah's announcement in December 2026, what historic milestone was achieved by the Central Reserve Police Force (CRPF) during the year?",
+      "text_hi": "दिसंबर 2026 में केंद्रीय गृह मंत्री अमित शाह की घोषणा के अनुसार, वर्ष के दौरान केंद्रीय रिजर्व पुलिस बल (CRPF) द्वारा कौन सा ऐतिहासिक मील का पत्थर हासिल किया गया?",
+      "additional_facts": [
+        "Home Minister Amit Shah made this announcement during the 63rd Raising Day celebrations of the Sashastra Seema Bal in Bhopal.",
+        "During the event, a statue of Lachit Borphukan was unveiled at the CRPF centre in Neemuch, which was also renamed."
+      ],
+      "additional_facts_hi": [
+        "गृह मंत्री अमित शाह ने भोपाल में सशस्त्र सीमा बल के 63वें स्थापना दिवस समारोह के दौरान यह घोषणा की।",
+        "इस कार्यक्रम के दौरान नीमच स्थित सीआरपीएफ केंद्र में लचित बोरफुकन की प्रतिमा का अनावरण किया गया और केंद्र का नाम भी बदला गया।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "25 Dec 2026",
+      "region": "India",
+      "category": "Judiciary & Governance",
+      "question": "Which constitutional article was invoked by the Supreme Court of India in December 2026 to appoint a Scheduled Caste woman as a Delhi district judge to ensure complete justice?",
+      "question_hi": "पूर्ण न्याय सुनिश्चित करने के लिए दिसंबर 2026 में भारत के सर्वोच्च न्यायालय ने किस संवैधानिक अनुच्छेद का आह्वान करके एक अनुसूचित जाति की महिला को दिल्ली जिला जज नियुक्त किया?",
+      "answer": "Article 142 of the Constitution of India",
+      "answer_hi": "भारत के संविधान का अनुच्छेद 142",
+      "text": "Which constitutional article was invoked by the Supreme Court of India in December 2026 to appoint a Scheduled Caste woman as a Delhi district judge to ensure complete justice?",
+      "text_hi": "पूर्ण न्याय सुनिश्चित करने के लिए दिसंबर 2026 में भारत के सर्वोच्च न्यायालय ने किस संवैधानिक अनुच्छेद का आह्वान करके एक अनुसूचित जाति की महिला को दिल्ली जिला जज नियुक्त किया?",
+      "additional_facts": [
+        "Article 142 empowers the Supreme Court to pass any order necessary for doing complete justice in any pending case.",
+        "The ruling was delivered to uphold social equity and deliver substantive justice in judicial recruitment."
+      ],
+      "additional_facts_hi": [
+        "अनुच्छेद 142 सर्वोच्च न्यायालय को किसी भी लंबित मामले में पूर्ण न्याय करने के लिए आवश्यक कोई भी आदेश पारित करने की शक्ति देता है।",
+        "न्यायिक भर्ती में सामाजिक समरसता बनाए रखने और ठोस न्याय प्रदान करने के लिए यह निर्णय दिया गया।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "25 Dec 2026",
+      "region": "India",
+      "category": "Awards & Honors",
+      "question": "Who are the prominent artists chosen for the prestigious Alva’s Virasat Award for 2027 in recognition of their contribution to traditional Indian art?",
+      "question_hi": "पारंपरिक भारतीय कला में उनके योगदान के मान्यतास्वरूप वर्ष 2027 के प्रतिष्ठित अलवा के विरासत पुरस्कार के लिए किन प्रमुख कलाकारों को चुना गया है?",
+      "answer": "Pandit Vishwa Mohan Bhatt and Patla Satish Shetty",
+      "answer_hi": "पंडित विश्व मोहन भट्ट और पाटला सतीश शेट्टी",
+      "text": "Who are the prominent artists chosen for the prestigious Alva’s Virasat Award for 2027 in recognition of their contribution to traditional Indian art?",
+      "text_hi": "पारंपरिक भारतीय कला में उनके योगदान के मान्यतास्वरूप वर्ष 2027 के प्रतिष्ठित अलवा के विरासत पुरस्कार के लिए किन प्रमुख कलाकारों को चुना गया है?",
+      "additional_facts": [
+        "Pandit Vishwa Mohan Bhatt is a Grammy-winning Hindustani classical instrumentalist and creator of the Mohan Veena.",
+        "The Alva’s Virasat Award honours distinguished artists dedicated to the preservation and growth of Indian art and culture."
+      ],
+      "additional_facts_hi": [
+        "पंडित विश्व मोहन भट्ट एक ग्रैमी विजेता हिंदुस्तानी शास्त्रीय वादक और मोहन वीणा के रचयिता हैं।",
+        "अलवा का विरासत पुरस्कार भारतीय कला और संस्कृति के संरक्षण तथा विकास के लिए समर्पित प्रतिष्ठित कलाकारों को सम्मानित करता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "25 Dec 2026",
+      "region": "India",
+      "category": "Infrastructure & Connectivity",
+      "question": "What is the new travel time between Delhi and Haridwar following the opening of the ₹1,500-crore Haridwar Spur from the Dehradun Expressway by NHAI in December 2026?",
+      "question_hi": "दिसंबर 2026 में एनएचएआई द्वारा देहरादून एक्सप्रेसवे से ₹1,500 करोड़ के हरिद्वार स्पर के खुलने के बाद दिल्ली और हरिद्वार के बीच नया यात्रा समय कितना हो गया है?",
+      "answer": "2.5 hours",
+      "answer_hi": "2.5 घंटे",
+      "text": "What is the new travel time between Delhi and Haridwar following the opening of the ₹1,500-crore Haridwar Spur from the Dehradun Expressway by NHAI in December 2026?",
+      "text_hi": "दिसंबर 2026 में एनएचएआई द्वारा देहरादून एक्सप्रेसवे से ₹1,500 करोड़ के हरिद्वार स्पर के खुलने के बाद दिल्ली और हरिद्वार के बीच नया यात्रा समय कितना हो गया है?",
+      "additional_facts": [
+        "The 50-kilometer spur was opened by NHAI ahead of the upcoming Kumbh Mela.",
+        "It creates a direct, seamless link from Uttar Pradesh to Haridwar and NH-58, featuring multiple bridges and flyovers."
+      ],
+      "additional_facts_hi": [
+        "आगामी कुंभ मेले से पहले एनएचएआई द्वारा 50 किलोमीटर लंबे इस स्पर को खोला गया है।",
+        "यह उत्तर प्रदेश से हरिद्वार और एनएच-58 के लिए कई पुलों और फ्लाईओवर से युक्त एक सीधा और सुगम संपर्क मार्ग बनाता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "25 Dec 2026",
+      "region": "India",
+      "category": "Governance & Administration",
+      "question": "Which state's law commission recommended the adoption of 'Saman Nagarika Samhita Odisha Vidheyak', moving closer towards a Uniform Civil Code?",
+      "question_hi": "किस राज्य के विधि आयोग ने समान नागरिक संहिता की ओर कदम बढ़ाते हुए 'समान नागरिक संहिता ओडिशा विधेयकों' को अपनाने की सिफारिश की है?",
+      "answer": "Odisha",
+      "answer_hi": "ओडिशा",
+      "text": "Which state's law commission recommended the adoption of 'Saman Nagarika Samhita Odisha Vidheyak', moving closer towards a Uniform Civil Code?",
+      "text_hi": "किस राज्य के विधि आयोग ने समान नागरिक संहिता की ओर कदम बढ़ाते हुए 'समान नागरिक संहिता ओडिशा विधेयकों' को अपनाने की सिफारिश की है?",
+      "additional_facts": [
+        "The proposed state law framework reviews provisions regarding live-in regulations, uniform divorce, and inheritance laws.",
+        "Odisha is moving proactively towards implementing a state-level civil code framework."
+      ],
+      "additional_facts_hi": [
+        "प्रस्तावित राज्य कानूनी ढांचा लिव-इन विनियमन, समान तलाक और उत्तराधिकार कानूनों से संबंधित प्रावधानों की समीक्षा करता है।",
+        "ओडिशा राज्य-स्तरीय नागरिक संहिता ढांचे को लागू करने की दिशा में सक्रिय रूप से आगे बढ़ रहा है।"
+      ],
+      "verified_sources": [
+        "The Hindu",
+        "Indian Express"
+      ],
+      "cross_verified": true
+    },
+    {
+      "date": "25 Dec 2026",
+      "region": "India",
+      "category": "Internal Security",
+      "question": "Which Central Armed Police Force (CAPF) celebrated its 63rd Raising Day in Bhopal, Madhya Pradesh, in December 2026?",
+      "question_hi": "दिसंबर 2026 में मध्य प्रदेश के भोपाल में किस केंद्रीय सशस्त्र पुलिस बल (CAPF) ने अपना 63वां स्थापना दिवस मनाया?",
+      "answer": "Sashastra Seema Bal (SSB)",
+      "answer_hi": "सशस्त्र सीमा बल (SSB)",
+      "text": "Which Central Armed Police Force (CAPF) celebrated its 63rd Raising Day in Bhopal, Madhya Pradesh, in December 2026?",
+      "text_hi": "दिसंबर 2026 में मध्य प्रदेश के भोपाल में किस केंद्रीय सशस्त्र पुलिस बल (CAPF) ने अपना 63वां स्थापना दिवस मनाया?",
+      "additional_facts": [
+        "Union Home Minister Amit Shah attended the celebrations as the Chief Guest.",
+        "The SSB has played a vital role in internal security and tackling anti-national activities along borders."
+      ],
+      "additional_facts_hi": [
+        "केंद्रीय गृह मंत्री अमित शाह ने मुख्य अतिथि के रूप में इस समारोह में शिरकत की।",
+        "एसएसबी ने सीमाओं पर आंतरिक सुरक्षा और राष्ट्रविरोधी गतिविधियों से निपटने में महत्वपूर्ण भूमिका निभाई है।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -348,29 +533,6 @@
       "additional_facts_hi": [
         "इस योजना का उद्देश्य देश के विभिन्न क्षेत्रों में औपचारिक रोजगार सृजन को बढ़ावा देना है।",
         "पात्र पहली बार काम करने वाले श्रमिकों को पंजीकृत ईपीएफओ प्रतिष्ठानों के माध्यम से सीधे वित्तीय प्रोत्साहन मिलते हैं।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
-    },
-    {
-      "date": "25 Dec 2026",
-      "region": "India",
-      "category": "Governance & Administration",
-      "question": "What population figure for Scheduled Tribes (STs) in Goa was officially notified by the Centre for upcoming assembly seat readjustment?",
-      "question_hi": "आगामी विधानसभा सीट पुनर्समायोजन के लिए केंद्र द्वारा गोवा में अनुसूचित जनजातियों (ST) की किस जनसंख्या आंकड़े को आधिकारिक तौर पर अधिसूचित किया गया?",
-      "answer": "1.33 lakh (representing 9.9 percent of the total population based on census figures)",
-      "answer_hi": "1.33 लाख (जनगणना के आंकड़ों के आधार पर कुल जनसंख्या का 9.9 प्रतिशत)",
-      "text": "What population figure for Scheduled Tribes (STs) in Goa was officially notified by the Centre for upcoming assembly seat readjustment?",
-      "text_hi": "आगामी विधानसभा सीट पुनर्समायोजन के लिए केंद्र द्वारा गोवा में अनुसूचित जनजातियों (ST) की किस जनसंख्या आंकड़े को आधिकारिक तौर पर अधिसूचित किया गया?",
-      "additional_facts": [
-        "The notification paves the way for political reservation and delimitation processes in the state.",
-        "The figures are pegged to official census benchmarks specified under administrative rules."
-      ],
-      "additional_facts_hi": [
-        "यह अधिसूचना राज्य में राजनीतिक आरक्षण और परिसीमन प्रक्रियाओं का मार्ग प्रशस्त करती है।",
-        "आंकड़े प्रशासनिक नियमों के तहत निर्दिष्ट आधिकारिक जनगणना बेंचमार्क से जुड़े हैं।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -5373,8 +5535,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "no_word_cap": true
@@ -5433,8 +5597,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -5802,8 +5968,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -5815,16 +5983,18 @@
       "is_pib": false,
       "no_word_cap": true,
       "is_haryana_roster": false,
-      "title": "Haryana Government Reshuffles 12 IPS Officers with Prominent Promotions",
-      "title_hi": "हरियाणा सरकार ने 12 आईपीएस अधिकारियों का किया फेरबदल, प्रमुख पदोन्नतियां शामिल",
-      "details": "• Event Date & Context: 25 Dec 2026 — The Haryana government executed a major administrative reshuffle transferring 12 IPS officers and 2 HPS officers across key departments and command wings.\n• Major Highlights & Figures: Senior officers Dr. CS Rao and Charu Bali have been promoted to the Director General of Police (DGP) rank. Additionally, Maneesh Chaudhary has been assigned to head the Haryana Anti-Terrorist Squad (ATS).\n• Significance / Impact: The strategic posting aims to fortify the state's intelligence, counter-terrorism framework, and law enforcement leadership at the highest levels.\n• Exam Point: Important for HSSC, HCS, and Haryana Police examinations regarding top-level police cadre postings and DGP promotions.\n• Additional Facts:\n➤ The Haryana Police headquarters is located in Panchkula.\n➤ The Indian Police Service (IPS) is an All India Service constituted under Article 312 of the Constitution of India.\n• Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 25 Dec 2026 — हरियाणा सरकार ने प्रमुख विभागों और कमान विंगों में 12 आईपीएस और 2 एचपीएस अधिकारियों का तबादला करते हुए एक बड़ा प्रशासनिक फेरबदल किया।\n• प्रमुख तथ्य व आँकड़े: वरिष्ठ अधिकारियों डॉ. सीएस राव और चारू बाली को पुलिस महानिदेशक (DGP) के पद पर पदोन्नत किया गया है। इसके अतिरिक्त, मनीष चौधरी को हरियाणा आतंकवाद निरोधी दस्ते (ATS) का प्रमुख नियुक्त किया गया है।\n• महत्व व प्रभाव: इस रणनीतिक तैनाती का उद्देश्य राज्य की खुफिया जानकारी, आतंकवाद विरोधी ढांचे और सर्वोच्च स्तर पर कानून प्रवर्तन नेतृत्व को मजबूत करना है।\n• परीक्षा बिंदु: HSSC, HCS और हरियाणा पुलिस परीक्षाओं के लिए शीर्ष पुलिस काडर की तैनाती और DGP पदोन्नति से संबंधित महत्वपूर्ण।\n• अतिरिक्त तथ्य:\n➤ भारतीय पुलिस सेवा (IPS) भारतीय संविधान के अनुच्छेद 312 के तहत गठित एक अखिल भारतीय सेवा है।\n• आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in",
-      "lang_hi": "हरियाणा सरकार ने 12 आईपीएस अधिकारियों का किया फेरबदल, प्रमुख पदोन्नतियां शामिल",
+      "title": "Haryana Government Reshuffles 12 IPS Officers and Appoints ATS Chief with DGP Promotions",
+      "title_hi": "हरियाणा सरकार ने 12 आईपीएस अधिकारियों का किया फेरबदल, नए एटीएस प्रमुख नियुक्त और डीजीपी पदोन्नतियां शामिल",
+      "details": "• Event Date & Context: 25 Dec 2026 — The Haryana government executed a major late-night administrative reshuffle transferring 12 IPS officers and 2 HPS officers across key departments and command wings.\n• Major Highlights & Figures: Senior officers Dr. CS Rao and Charu Bali have been promoted to Director General of Police (DGP). Maneesh Chaudhary was appointed as the new Anti-Terrorist Squad (ATS) Chief, moving a total of 14 officers.\n• Significance / Impact: The strategic posting fortifies the state's intelligence, counter-terrorism framework via the ATS, law enforcement leadership, and streamlines supervisory command.\n• Exam Point: Vital for HSSC, HCS, and Haryana Police exams regarding top-level police cadre restructuring, DGP promotions, and specialized wings governed under Article 309.\n• Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 25 Dec 2026 — हरियाणा सरकार ने प्रमुख विभागों में 12 आईपीएस और 2 एचपीएस अधिकारियों का तबादला करते हुए एक बड़ा प्रशासनिक फेरबदल किया।\n• प्रमुख तथ्य व आँकड़े: वरिष्ठ अधिकारियों डॉ. सीएस राव और चारू बाली को DGP के पद पर पदोन्नत किया गया है। मनीष चौधरी को नया एटीएस प्रमुख नियुक्त किया गया, और कुल 14 अधिकारियों के कार्यभार बदले गए।\n• महत्व व प्रभाव: इस रणनीतिक तैनाती का उद्देश्य राज्य की खुफिया जानकारी, एटीएस के माध्यम से आतंकवाद विरोधी ढांचे और कानून प्रवर्तन नेतृत्व को मजबूत करना है।\n• परीक्षा बिंदु: HSSC, HCS और हरियाणा पुलिस परीक्षाओं के लिए शीर्ष पुलिस काडर पुनर्गठन, DGP पदोन्नति और अनुच्छेद 309 के तहत आने वाली विशेष विंग से संबंधित महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
+      "lang_hi": "हरियाणा सरकार ने 12 आईपीएस अधिकारियों का किया फेरबदल, नए एटीएस प्रमुख नियुक्त और डीजीपी पदोन्नतियां शामिल",
       "additional_facts": [
+        "The Haryana Police was established on November 1, 1966, following the bifurcation of Punjab.",
         "The Haryana Police headquarters is located in Panchkula.",
         "The Indian Police Service (IPS) is an All India Service constituted under Article 312 of the Constitution of India."
       ],
       "additional_facts_hi": [
+        "पंजाब के विभाजन के बाद हरियाणा पुलिस की स्थापना 1 नवंबर 1966 को हुई थी।",
         "भारतीय पुलिस सेवा (IPS) भारतीय संविधान के अनुच्छेद 312 के तहत गठित एक अखिल भारतीय सेवा है।"
       ],
       "official_source_url": "https://csharyana.gov.in/",
@@ -5832,7 +6002,7 @@
       "official_source_urls": [
         "https://csharyana.gov.in/",
         "https://haryanaassembly.gov.in/",
-        "https://www.haryana.gov.in"
+        "https://www.haryana.gov.in/"
       ],
       "official_source_domains": [
         "csharyana.gov.in",
@@ -5853,15 +6023,242 @@
         {
           "domain": "haryana.gov.in",
           "label": "www.haryana.gov.in",
-          "url": "https://www.haryana.gov.in"
+          "url": "https://www.haryana.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "25 Dec 2026",
+      "region": "India",
+      "category": "Legal & Judicial",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Supreme Court Achieves Full Strength and Appoints SC Woman as Delhi District Judge",
+      "title_hi": "सुप्रीम कोर्ट ने पूर्ण क्षमता हासिल की और एससी महिला को दिल्ली जिला जज नियुक्त किया",
+      "details": "• Event Date & Context: 18-25 Dec 2026 — CJI Surya Kant’s Bench addressed legal standards while Justices Ashwani Kumar Mishra and K.M. Nataraj took oath, bringing the SC to its full 38-judge strength, and exercising Article 142 to appoint an SC woman as Delhi district judge.\n• Major Highlights & Figures: Both new judges enter CJI trajectories; senior advocates need 10 years' standing, VP Rajiv Shukla continues in BCCI, tolls are capped at 20% on Lakhanpur/Bann plazas, and an SC woman was directly appointed Delhi judge via Article 142.\n• Significance / Impact: Attaining full judicial strength expedites pendency, clears Constitution Bench matters, maintains sports continuity, and reinforces affirmative action, diversity, and complete justice for marginalized communities in judicial services.\n• Exam Point: Advocates Act Sections 16 & 23 govern senior advocates, Lodha Committee handles sports, BNSS Section 144 covers maintenance, and SC judges and complete justice are empowered under Articles 124 and 142 respectively.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 18-25 Dec 2026 — मुख्य न्यायाधीश सूर्यकांत की पीठ ने कानूनी मानकों को संबोधित किया, जबकि न्यायमूर्ति अश्विनी कुमार मिश्रा और के.एम. नटराज ने शपथ ली, जिससे एससी 38 न्यायाधीशों की पूर्ण क्षमता पर पहुँचा, और अनुच्छेद 142 के तहत एक एससी महिला को दिल्ली जिला जज नियुक्त किया गया।\n• प्रमुख तथ्य व आँकड़े: दोनों नवनियुक्त न्यायाधीश सीजेआई कतार में हैं; वरिष्ठ वकीलों हेतु 10 वर्ष वकालत अनिवार्य, राजीव शुक्ल बीसीसीआई में जारी, लखनपुर-बान प्लाजा पर टोल 20% सीमित, और अनुच्छेद 142 के तहत एससी महिला दिल्ली जज नियुक्त।\n• महत्व व प्रभाव: पूर्ण न्यायिक क्षमता से बैकलॉग कम होता है, खेल निरंतरता बनी रहती है, और यह निर्णय न्यायिक सेवाओं में सकारात्मक कार्रवाई, विविधता और हाशिए के समुदायों के लिए पूर्ण न्याय की प्रतिबद्धता को सुदृढ़ करता है।\n• परीक्षा बिंदु: वरिष्ठ अधिवक्ता अधिवक्ता अधिनियम धारा 16-23, खेल निकाय लोढ़ा समिति, भरण-पोषण BNSS धारा 144, और एससी न्यायाधीशों की नियुक्ति व पूर्ण न्याय अनुच्छेद 124 व 142 के तहत होते हैं।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "सुप्रीम कोर्ट ने पूर्ण क्षमता हासिल की और एससी महिला को दिल्ली जिला जज नियुक्त किया",
+      "additional_facts": [
+        "The sanctioned strength of the Supreme Court reached its full capacity of 38 judges in December 2026."
+      ],
+      "additional_facts_hi": [],
+      "official_source_url": "https://www.education.gov.in/",
+      "official_source_domain": "education.gov.in",
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in/",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "education.gov.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in/"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true,
+      "no_word_cap": true
+    },
+    {
+      "date": "25 Dec 2026",
+      "region": "India",
+      "category": "Infrastructure & Rural Development",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Union Minister Shivraj Singh Chouhan Announces Rural Roads Package for Telangana on Atal Ji's Birth Anniversary",
+      "title_hi": "अटल जी की जयंती पर केंद्रीय मंत्री शिवराज सिंह चौहान ने तेलंगाना के लिए ग्रामीण सड़क पैकेज की घोषणा की",
+      "details": "• Event Date & Context: 25 Dec 2026 — Commemorating the birth anniversary of former Prime Minister Atal Bihari Vajpayee, Union Minister Shivraj Singh Chouhan announced a major financial allocation for rural infrastructure.\n• Major Highlights & Figures: An outlay of ₹401 crore has been sanctioned specifically for the construction and upgradation of rural roads and 43 bridges across Telangana.\n• Significance / Impact: The project will boost rural connectivity, bridge socio-economic gaps, improve agricultural supply chains, and enhance all-weather transport access for remote habitations in the state.\n• Exam Point: Pradhan Mantri Gram Sadak Yojana (PMGSY) and central financial assistance frameworks for rural infrastructure development.\n• Additional Facts:\n➤ Pradhan Mantri Gram Sadak Yojana (PMGSY) was originally launched in the year 2000 by the Atal Bihari Vajpayee government.\n➤ Atal Bihari Vajpayee's birth anniversary on December 25 is observed nationwide as Good Governance Day (Sushasan Divas).\n• Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 25 Dec 2026 — पूर्व प्रधानमंत्री अटल बिहारी वाजपेयी की जयंती के अवसर पर केंद्रीय मंत्री शिवराज सिंह चौहान ने ग्रामीण बुनियादी ढांचे के लिए एक बड़े वित्तीय आवंटन की घोषणा की।\n• प्रमुख तथ्य व आँकड़े: तेलंगाना भर में ग्रामीण सड़कों और 43 पुलों के निर्माण और उन्नयन के लिए विशेष रूप से ₹401 करोड़ के परिव्यय को मंजूरी दी गई है।\n• महत्व व प्रभाव: इस परियोजना से ग्रामीण संपर्क में सुधार होगा, सामाजिक-आर्थिक दूरियां कम होंगी, कृषि आपूर्ति श्रृंखला बेहतर होगी और राज्य की दूरदराज की बस्तियों के लिए बारहमासी परिवहन पहुंच बढ़ेगी।\n• परीक्षा बिंदु: प्रधानमंत्री ग्राम सड़क योजना (PMGSY) और ग्रामीण बुनियादी ढांचा विकास के लिए केंद्रीय वित्तीय सहायता ढांचा।\n• अतिरिक्त तथ्य:\n➤ प्रधानमंत्री ग्राम सड़क योजना (PMGSY) मूल रूप से अटल बिहारी वाजपेयी सरकार द्वारा वर्ष 2000 में शुरू की गई थी।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "lang_hi": "अटल जी की जयंती पर केंद्रीय मंत्री शिवराज सिंह चौहान ने तेलंगाना के लिए ग्रामीण सड़क पैकेज की घोषणा की",
+      "additional_facts": [
+        "Pradhan Mantri Gram Sadak Yojana (PMGSY) was originally launched in the year 2000 by the Atal Bihari Vajpayee government.",
+        "Atal Bihari Vajpayee's birth anniversary on December 25 is observed nationwide as Good Governance Day (Sushasan Divas)."
+      ],
+      "additional_facts_hi": [
+        "प्रधानमंत्री ग्राम सड़क योजना (PMGSY) मूल रूप से अटल बिहारी वाजपेयी सरकार द्वारा वर्ष 2000 में शुरू की गई थी।"
+      ],
+      "official_source_url": "https://indiacode.gov.in",
+      "official_source_domain": "indiacode.gov.in",
+      "official_source_urls": [
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.india.gov.in/"
+      ],
+      "official_source_domains": [
+        "indiacode.gov.in",
+        "pib.gov.in",
+        "india.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
         }
       ],
       "official_source_verified": true,
       "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "25 Dec 2026",
+      "region": "India",
+      "category": "Internal Security",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Home Minister Amit Shah Highlights CRPF Milestone and Inaugurates Monument at Neemuch",
+      "title_hi": "गृह मंत्री अमित शाह ने सीआरपीएफ की उपलब्धि पर प्रकाश डाला और नीमच में स्मारक का उद्घाटन किया",
+      "details": "• Event Date & Context: 25 Dec 2026 — Union Home Minister Amit Shah addressed a national security event in Neemuch, marking a historic milestone in India's paramilitary operations.\n• Major Highlights & Figures: Shah announced that no CRPF personnel were killed in action in 2026—marking the first such year without casualties in nearly 40 years. He also unveiled a statue of Ahom commander Lachit Borphukan at the CRPF centre and renamed the facility in his honor.\n• Significance / Impact: The milestone reflects the successful containment of left-wing extremism (Naxalism) and terrorism in Jammu and Kashmir, alongside advanced operational strategies.\n• Exam Point: Central Reserve Police Force (CRPF) functions under the Ministry of Home Affairs; Lachit Borphukan was a legendary general of the Ahom Kingdom who defeated the Mughals at the Battle of Saraighat (1671).\n• Additional Facts:\n➤ CRPF was established as the Crown Representative's Police on July 27, 1939, and was renamed after Independence via an Act of Parliament in 1949.\n➤ The Battle of Saraighat in 171 was fought on the banks of the Brahmaputra River in Guwahati.\n• Official Website: https://www.mod.gov.in/, https://www.education.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 25 Dec 2026 — केंद्रीय गृह मंत्री अमित शाह ने नीमच में एक राष्ट्रीय सुरक्षा कार्यक्रम को संबोधित किया, जिसमें भारत के अर्धसैनिक अभियानों में एक ऐतिहासिक मील का पत्थर रेखांकित किया गया।\n• प्रमुख तथ्य व आँकड़े: शाह ने घोषणा की कि 2026 में कार्रवाई के दौरान किसी भी सीआरपीएफ कर्मी की जान नहीं गई—जो लगभग 40 वर्षों में बिना किसी हताहत का पहला वर्ष है। उन्होंने सीआरपीएफ केंद्र में अहोम कमांडर लाचित बोरफुकन की प्रतिमा का अनावरण किया और उनके सम्मान में परिसर का नाम बदला।\n• महत्व व प्रभाव: यह मील का पत्थर वामपंथ उग्रवाद (नक्सलवाद) और जम्मू-कश्मीर में आतंकवाद के सफल नियंत्रण के साथ-साथ उन्नत परिचालन रणनीतियों को दर्शाता है।\n• परीक्षा बिंदु: केंद्रीय रिजर्व पुलिस बल (CRPF) गृह मंत्रालय के अधीन कार्य करता है; लाचित बोरफुकन अहोम साम्राज्य के एक प्रसिद्ध सेनापति थे जिन्होंने सरायघाट की लड़ाई (1671) में मुगलों को हराया था।\n• अतिरिक्त तथ्य:\n➤ सीआरपीएफ की स्थापना 27 जुलाई 1939 को क्राउन रिप्रेजेंटेटिव्स पुलिस के रूप में हुई थी और स्वतंत्रता के बाद 1949 में संसद के एक अधिनियम के माध्यम से इसका नाम बदला गया था।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/",
+      "lang_hi": "गृह मंत्री अमित शाह ने सीआरपीएफ की उपलब्धि पर प्रकाश डाला और नीमच में स्मारक का उद्घाटन किया",
+      "additional_facts": [
+        "CRPF was established as the Crown Representative's Police on July 27, 1939, and was renamed after Independence via an Act of Parliament in 1949.",
+        "The Battle of Saraighat in 171 was fought on the banks of the Brahmaputra River in Guwahati."
+      ],
+      "additional_facts_hi": [
+        "सीआरपीएफ की स्थापना 27 जुलाई 1939 को क्राउन रिप्रेजेंटेटिव्स पुलिस के रूप में हुई थी और स्वतंत्रता के बाद 1949 में संसद के एक अधिनियम के माध्यम से इसका नाम बदला गया था।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.education.gov.in/"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "education.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "25 Dec 2026",
+      "region": "India",
+      "category": "Awards & Honors",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Pandit Vishwa Mohan Bhatt and Patla Satish Shetty Selected for Alva’s Virasat Award 2027",
+      "title_hi": "पंडित विश्व मोहन भट्ट और पाटला सतीश शेट्टी को अलवा की विरासत पुरस्कार 2027 के लिए चुना गया",
+      "details": "• Event Date & Context: 25 Dec 2026 — Noted Indian classical music and traditional art luminaries were named recipients of the prestigious Alva's Virasat Award for 2027.\n• Major Highlights & Figures: Grammy-winning Hindustani classical instrumentalist and Mohan Veena creator Pandit Vishwa Mohan Bhatt along with Yakshagana exponent Patla Satish Shetty have been chosen for the honor.\n• Significance / Impact: The award acknowledges their lifelong contributions to preserving, promoting, and enriching traditional Indian art forms and classical music heritage.\n• Exam Point: Alva's Virasat is a nationally acclaimed cultural festival held annually in Karnataka, celebrating Indian classical arts, folk traditions, and culture.\n• Additional Facts:\n➤ Pandit Vishwa Mohan Bhatt is a renowned disciple of Sitar maestro Pandit Ravi Shankar.\n➤ Yakshagana is a traditional theater form heavily popular in the coastal districts of Karnataka, combining dance, music, and dialogue.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 25 Dec 2026 — प्रसिद्ध भारतीय शास्त्रीय संगीत और पारंपरिक कला दिग्गजों को प्रतिष्ठित अलवा के विरासत पुरस्कार 2027 के लिए चुना गया है।\n• प्रमुख तथ्य व आँकड़े: ग्रैमी विजेता हिन्दुस्तानी शास्त्रीय वादक और मोहन वीणा के रचयिता पंडित विश्व मोहन भट्ट और यक्षगान प्रतिपादक पाटला सतीश शेट्टी को इस सम्मान के लिए चुना गया है।\n• महत्व व प्रभाव: यह पुरस्कार पारंपरिक भारतीय कला रूपों और शास्त्रीय संगीत विरासत के संरक्षण, संवर्धन और संवर्धन में उनके आजीवन योगदान को स्वीकार करता है।\n• परीक्षा बिंदु: अलवा की विरासत कर्नाटक में प्रतिवर्ष आयोजित होने वाला एक राष्ट्रीय स्तर पर प्रशंसित सांस्कृतिक महोत्सव है, जो भारतीय शास्त्रीय कलाओं, लोक परंपराओं और संस्कृति का जश्न मनाता है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
+      "lang_hi": "पंडित विश्व मोहन भट्ट और पाटला सतीश शेट्टी को अलवा की विरासत पुरस्कार 2027 के लिए चुना गया",
+      "additional_facts": [
+        "Pandit Vishwa Mohan Bhatt is a renowned disciple of Sitar maestro Pandit Ravi Shankar.",
+        "Yakshagana is a traditional theater form heavily popular in the coastal districts of Karnataka, combining dance, music, and dialogue."
+      ],
+      "additional_facts_hi": [],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.education.gov.in/"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "education.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5911,11 +6308,10 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "25 Dec 2026",
@@ -6092,8 +6488,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6201,11 +6599,10 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
       "verified_sources": [
-        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "25 Dec 2026",
@@ -6257,11 +6654,10 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "25 Dec 2026",
@@ -6381,8 +6777,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6545,8 +6943,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6605,8 +7005,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6663,8 +7065,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6723,10 +7127,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6998,10 +7400,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -7054,11 +7454,10 @@
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://moef.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "24 Dec 2026",
@@ -7351,8 +7750,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -7537,8 +7938,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -7659,8 +8062,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -8001,8 +8406,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -8117,11 +8524,10 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "23 Dec 2026",
@@ -8227,10 +8633,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
-      "verified_sources": [
-        "Economic Times"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -8516,9 +8920,12 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
-      "cross_verified": false
+      "verified_sources": [
+        "The Hindu",
+        "Indian Express"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "23 Dec 2026",
@@ -8638,8 +9045,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -8767,68 +9176,6 @@
       "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
-    },
-    {
-      "date": "22 Dec 2026",
-      "region": "India",
-      "category": "Legal & Judicial",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Supreme Court Reaches Full Strength with New Judicial Elevations and Rulings",
-      "title_hi": "उच्चतम न्यायालय नए न्यायिक उत्थान और फैसलों के साथ पूर्ण क्षमता पर पहुँचा",
-      "details": "• Event Date & Context: 18-22 Dec 2026 — CJI Surya Kant’s Bench addressed legal standards, BCCI tenure, tolls, live-in obligations, while Justices Ashwani Kumar Mishra and K.M. Nataraj took oath, bringing the apex court to its full sanctioned strength of 38 judges.\n• Major Highlights & Figures: Both newly appointed judges are in line for future CJI trajectories; Senior Advocates need 10 years' standing, VP Rajiv Shukla continues in BCCI, and tolls are capped at 20% on Lakhanpur/Bann plazas.\n• Significance / Impact: Attaining full judicial strength expedites pendency, clears Constitution Bench matters, protects socioeconomic rights, maintains sports continuity, and enforces judicial discipline.\n• Exam Point: Advocates Act Sections 16 & 23 govern Senior Advocates, Lodha Committee handles sports, BNSS Section 144 covers maintenance, and SC judges are appointed under Article 124.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "details_hi": "• घटना तिथि व संदर्भ: 18-22 Dec 2026 — मुख्य न्यायाधीश सूर्यकांत की पीठ ने कानूनी मानकों, बीसीसीआई, टोल, लिव-इन दायित्वों को संबोधित किया, जबकि न्यायमूर्ति अश्विनी कुमार मिश्रा और के.एम. नटराज ने शपथ ली, जिससे शीर्ष अदालत 38 न्यायाधीशों की पूर्ण क्षमता पर पहुँची।\n• प्रमुख तथ्य व आँकड़े: दोनों नवनियुक्त न्यायाधीश भविष्य के सीजेआई की कतार में हैं; वरिष्ठ वकीलों हेतु 10 वर्ष वकालत अनिवार्य, राजीव शुक्ल बीसीसीआई में जारी, और लखनपुर-बान प्लाजा पर टोल 20% सीमित।\n• महत्व व प्रभाव: पूर्ण न्यायिक क्षमता से बैकलॉग कम होता है, संविधान पीठ के मामले सुलझते हैं, अधिकारों की रक्षा होती है और खेल निरंतरता बनी रहती है।\n• परीक्षा बिंदु: वरिष्ठ अधिवक्ता अधिवक्ता अधिनियम धारा 16-23, खेल निकाय लोढ़ा समिति, भरण-पोषण BNSS धारा 144, और SC न्यायाधीशों की नियुक्ति अनुच्छेद 124 के तहत होती है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "lang_hi": "उच्चतम न्यायालय नए न्यायिक उत्थान और फैसलों के साथ पूर्ण क्षमता पर पहुँचा",
-      "additional_facts": [
-        "Additional Solicitor General K.M. Nataraj and Justice Ashwani Kumar Mishra were appointed as Supreme Court judges under Article 124.",
-        "The sanctioned strength of the Supreme Court reached its full capacity of 38 judges in December 2026.",
-        "Tolls are capped at 20 percent on substandard plazas such as Lakhanpur and Bann."
-      ],
-      "additional_facts_hi": [
-        "अतिरिक्त सॉलिसिटर जनरल के.एम. नटराज और न्यायमूर्ति अश्विनी कुमार मिश्रा को अनुच्छेद 124 के तहत उच्चतम न्यायालय के न्यायाधीश के रूप में नियुक्त किया गया।",
-        "दिसंबर 2026 में उच्चतम न्यायालय 38 न्यायाधीशों की अपनी पूर्ण स्वीकृत क्षमता पर पहुँच गया।",
-        "लखनपुर और बान जैसे घटिया प्लाजा पर टोल 20 प्रतिशत तक सीमित किया गया है।"
-      ],
-      "official_source_url": "https://www.education.gov.in/",
-      "official_source_domain": "education.gov.in",
-      "official_source_urls": [
-        "https://www.education.gov.in/",
-        "https://indiacode.gov.in/",
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-      ],
-      "official_source_domains": [
-        "education.gov.in",
-        "indiacode.gov.in",
-        "pib.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "education.gov.in",
-          "label": "www.education.gov.in",
-          "url": "https://www.education.gov.in/"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in/"
-        },
-        {
-          "domain": "pib.gov.in",
-          "label": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false,
-      "merged_updated": true,
-      "no_word_cap": true
     },
     {
       "date": "22 Dec 2026",
@@ -9260,8 +9607,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -9896,8 +10245,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -10205,10 +10556,11 @@
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true,
       "no_word_cap": true
     },
@@ -10268,8 +10620,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -10329,8 +10683,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -10444,8 +10800,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -10553,10 +10911,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "21 Dec 2026",
@@ -10608,10 +10967,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "21 Dec 2026",
@@ -10731,10 +11091,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.niti.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.niti.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -10793,8 +11151,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -11040,7 +11400,7 @@
       "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
       "verified_sources": [
-        "Economic Times"
+        "The Hindu"
       ],
       "source_verification_count": 1,
       "cross_verified": false
@@ -11284,11 +11644,10 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "merged_updated": true
     },
     {
@@ -11705,11 +12064,10 @@
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "20 Dec 2026",
@@ -11767,8 +12125,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -11879,8 +12239,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -12109,8 +12471,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "no_word_cap": true
@@ -12275,10 +12639,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -12334,8 +12696,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -12875,10 +13239,11 @@
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "19 Dec 2026",
@@ -12994,8 +13359,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -13351,8 +13718,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://highcourtchd.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://highcourtchd.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -13469,8 +13838,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://prharyana.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -13993,7 +14364,7 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "Economic Times"
+        "The Hindu"
       ],
       "source_verification_count": 1,
       "cross_verified": false
@@ -14353,8 +14724,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -14662,8 +15035,8 @@
       "is_long_form": true,
       "title": "Haryana Charts Rs 4,845-Crore Police Infrastructure Revamp and Major Bureaucratic Reshuffle Involving IPS and HPS Officers",
       "title_hi": "हरियाणा ने 4,845 करोड़ रुपये के पुलिस बुनियादी ढांचे के कायाकल्प और आईपीएस-एचपीएस अधिकारियों के बड़े प्रशासनिक फेरबदल की रूपरेखा तैयार की",
-      "details": "• Key Event Date & Timeline: The announcements, administrative restructuring, and official transfer orders were issued across a timeline spanning 24 to 25 December 2026.\n• Infrastructure Revamp Plan: The Haryana government has charted a massive Rs 4,845-crore police infrastructure revamp project, which includes the construction of 10,000 new houses for police personnel by the financial year 2030-31 to upgrade living and working conditions across districts.\n• Bureaucratic & Police Reshuffle: The state government executed a major administrative reshuffle involving the transfer and re-assignment of 12 Indian Police Service (IPS) officers and 2 Haryana Police Service (HPS) officers.\n• Key Promotions & Postings: Dr. CS Rao and Charu Bali have been promoted to the DGP (Director General of Police) rank. Maneesh Chaudhary has been appointed as the new Inspector General of Police (IGP) to head and take charge of the Haryana Anti-Terrorist Squad (ATS).\n• Comprehensive Officer Breakdown: The official transfer orders encompass specific lateral movements, departmental re-assignments, and promotional elevations across various police ranges and state headquarters to optimize law enforcement efficiency and tighten operational security across the state.\n• Anti-Corruption Bureau (ACB) Performance: The Haryana ACB registered 216 corruption cases through 2026, with maximum enforcement actions directed against police personnel, highlighting internal accountability and administrative transparency measures.\n• Exam Perspective: Essential for Haryana CET, HCS (Haryana Civil Services), and GS Paper II/III (Governance, Internal Security, Police Reforms, and senior police command structures).\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
-      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: घोषणाएं, प्रशासनिक पुनर्गठन और आधिकारिक स्थानांतरण आदेश 24 से 25 दिसंबर 2026 के दौरान जारी किए गए।\n• बुनियादी ढांचा कायाकल्प योजना: हरियाणा सरकार ने पुलिस बुनियादी ढांचे के आधुनिकीकरण के लिए 4,845 करोड़ रुपये की एक बड़ी परियोजना की रूपरेखा तैयार की है, जिसमें वित्त वर्ष 2030-31 तक पुलिस कर्मियों के लिए 10,000 नए घरों का निर्माण शामिल है।\n• प्रशासनिक व पुलिस फेरबदल: राज्य सरकार ने 12 भारतीय पुलिस सेवा (IPS) और 2 हरियाणा पुलिस सेवा (HPS) अधिकारियों का तबादला करते हुए एक बड़ा प्रशासनिक फेरबदल किया।\n• प्रमुख पदोन्नतियाँ व नियुक्तियाँ: डॉ. सीएस राव और चारू बाली को डीजीपी (पुलिस महानिदेशक) रैंक पर पदोन्नत किया गया है। मनीष चौधरी को हरियाणा आतंकवाद रोधी दस्ते (ATS) का नया पुलिस महानिरीक्षक (IGP) एवं प्रमुख नियुक्त किया गया है।\n• व्यापक अधिकारी विवरण: आधिकारिक स्थानांतरण आदेश में कानून प्रवर्तन दक्षता और आंतरिक सुरक्षा को मजबूत करने के लिए विभिन्न पुलिस रेंज और राज्य मुख्यालयों में 12 आईपीएस और 2 एचपीएस अधिकारियों के विशिष्ट तबादलों और पदोन्नतियों को शामिल किया गया है।\n• भ्रष्टाचार निरोधक ब्यूरो (ACB) की कार्रवाई: हरियाणा एसीबी ने वर्ष 2026 के दौरान 216 भ्रष्टाचार के मामले दर्ज किए, जिसमें पुलिस कर्मियों के खिलाफ अधिकतम कार्रवाई की गई।\n• परीक्षा दृष्टिकोण: हरियाणा सीईटी, एचसीएस और सामान्य अध्ययन (प्रशासन, आंतरिक सुरक्षा, पुलिस सुधार व वरिष्ठ पुलिस कमान संरचनाओं) के लिए अत्यंत महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
+      "details": "• Key Event Date & Timeline: The announcements, administrative restructuring, and official transfer orders were issued across a timeline spanning 24 to 25 December 2026, executing multiple high-profile transfers and promotions in the police hierarchy.\n• Infrastructure Revamp Plan: The Haryana government has charted a massive Rs 4,845-crore police infrastructure revamp project, which includes the construction of 10,000 new houses for police personnel by the financial year 2030-31 to upgrade living and working conditions across districts.\n• Bureaucratic & Police Reshuffle: The state government executed a major administrative reshuffle involving the transfer and re-assignment of 12 Indian Police Service (IPS) officers and 2 Haryana Police Service (HPS) officers in a late-night bureaucratic overhaul.\n• Key Promotions & Postings: Dr. CS Rao and Charu Bali have been promoted to the DGP (Director General of Police) rank, strengthening the top command structure of the Haryana Police. Maneesh Chaudhary has been appointed as the new Inspector General of Police (IGP) to head and take charge of the Haryana Anti-Terrorist Squad (ATS).\n• Comprehensive Officer Breakdown: The official transfer orders encompass specific lateral movements, departmental re-assignments, and promotional elevations across various police ranges and state headquarters to optimize law enforcement efficiency, address heightened security requirements, and tighten operational security across the state.\n• Anti-Corruption Bureau (ACB) Performance: The Haryana ACB registered 216 corruption cases through 2026, with maximum enforcement actions directed against police personnel, highlighting internal accountability and administrative transparency measures.\n• Broader Context: The reshuffle and infrastructure initiatives come in the wake of intelligence upgrades, administrative optimization, and the need to bolster specialized wings and districts.\n• Exam Perspective: Essential for Haryana CET, HCS (Haryana Civil Services), and GS Paper II/III (Governance, Internal Security, Police Reforms, and senior police command structures).\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
+      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: घोषणाएं, प्रशासनिक पुनर्गठन और आधिकारिक स्थानांतरण आदेश 24 से 25 दिसंबर 2026 के दौरान जारी किए गए, जिसके तहत पुलिस प्रशासनिक ढांचे में कई उच्च-स्तरीय तबादले और पदोन्नतियां की गईं।\n• बुनियादी ढांचा कायाकल्प योजना: हरियाणा सरकार ने पुलिस बुनियादी ढांचे के आधुनिकीकरण के लिए 4,845 करोड़ रुपये की एक बड़ी परियोजना की रूपरेखा तैयार की है, जिसमें वित्त वर्ष 2030-31 तक पुलिस कर्मियों के लिए 10,000 नए घरों का निर्माण शामिल है ताकि जिलों में रहने और काम करने की स्थिति को सुधारा जा सके।\n• प्रशासनिक व पुलिस फेरबदल: राज्य सरकार ने लेट-नाइट प्रशासनिक फेरबदल करते हुए 12 भारतीय पुलिस सेवा (IPS) और 2 हरियाणा पुलिस सेवा (HPS) अधिकारियों का तबादला किया।\n• प्रमुख पदोन्नतियाँ व नियुक्तियाँ: हरियाणा पुलिस के शीर्ष कमान को मजबूत करते हुए डॉ. सीएस राव और चारू बाली को डीजीपी (पुलिस महानिदेशक) रैंक पर पदोन्नत किया गया है। वरिष्ठ आईपीएस अधिकारी मनीष चौधरी को हरियाणा आतंकवाद रोधी दस्ते (ATS) का नया पुलिस महानिरीक्षक (IGP) एवं प्रमुख नियुक्त किया गया है।\n• व्यापक अधिकारी विवरण: आधिकारिक स्थानांतरण आदेश में कानून प्रवर्तन दक्षता, विभिन्न जिलों की सुरक्षा आवश्यकताओं और आंतरिक सुरक्षा को मजबूत करने के लिए विभिन्न पुलिस रेंज और राज्य मुख्यालयों में 12 आईपीएस और 2 एचपीएस अधिकारियों के विशिष्ट तबादलों और पदोन्नतियों को शामिल किया गया है।\n• भ्रष्टाचार निरोधक ब्यूरो (ACB) की कार्रवाई: हरियाणा एसीबी ने वर्ष 2026 के दौरान 216 भ्रष्टाचार के मामले दर्ज किए, जिसमें आंतरिक जवाबदेही और प्रशासनिक पारदिर्शा उपायों को उजागर करते हुए पुलिस कर्मियों के खिलाफ अधिकतम कार्रवाई की गई।\n• व्यापक संदर्भ: यह फेरबदल खुफिया तंत्र के सुदृढ़ीकरण, प्रशासनिक अनुकूलन और विशेष शाखाओं व जिलों की आवश्यकताओं को ध्यान में रखते हुए किया गया है।\n• परीक्षा दृष्टिकोण: हरियाणा सीईटी, एचसीएस और सामान्य अध्ययन (प्रशासन, आंतरिक सुरक्षा, पुलिस सुधार व वरिष्ठ पुलिस कमान संरचनाओं) के लिए अत्यंत महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
       "lang_hi": "हरियाणा ने 4,845 करोड़ रुपये के पुलिस बुनियादी ढांचे के कायाकल्प और आईपीएस-एचपीएस अधिकारियों के बड़े प्रशासनिक फेरबदल की रूपरेखा तैयार की",
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_domain": "pib.gov.in",
@@ -14705,9 +15078,63 @@
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
-      "additional_facts": [],
+      "additional_facts": [
+        "The Rs 4,845-crore modernization initiative represents one of the largest infrastructure investments for state law enforcement in Haryana, scheduled for completion by FY 2030-31."
+      ],
       "additional_facts_hi": [],
       "merged_updated": true
+    },
+    {
+      "date": "25 Dec 2026",
+      "region": "India",
+      "category": "Security & Defense",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Union Home Minister Amit Shah Attends 63rd Raising Day of Sashastra Seema Bal in Bhopal",
+      "title_hi": "केंद्रीय गृह मंत्री अमित शाह ने भोपाल में सशस्त्र सीमा बल के 63वें स्थापना दिवस समारोह में भाग लिया",
+      "details": "• Key Event Date & Timeline: Union Home Minister and Minister of Cooperation, Shri Amit Shah, attended the 63rd Raising Day celebrations of the Sashastra Seema Bal (SSB) as the Chief Guest in Bhopal, Madhya Pradesh, on 25 December 2026.\n• Key Statements & Milestones: During the address, the Home Minister lauded the stellar contributions of the SSB in securing India's international borders, particularly along Nepal and Bhutan, and its crucial role in ending Left-Wing Extremism (Maoism) and tackling terrorism in Jammu and Kashmir.\n• Dignitaries Present: The event witnessed the presence of Madhya Pradesh Chief Minister Dr. Mohan Yadav, SSB Director General Shri Sanjay Singhal, and other senior civil and military dignitaries.\n• Security Assessment: The Home Minister highlighted a historic national security milestone, noting that zero CRPF personnel were killed in action over the course of the year 2026—marking the first such occurrence in nearly 40 years due to strengthened nationwide counter-insurgency grids.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
+      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने 25 दिसंबर 2026 को मध्य प्रदेश के भोपाल में आयोजित सशस्त्र सीमा बल (SSB) के 63वें स्थापना दिवस समारोह में मुख्य अतिथि के रूप में शिरकत की।\n• प्रमुख बयान एवं उपलब्धियां: अपने संबोधन में गृह मंत्री ने नेपाल और भूटान के साथ भारत की अंतरराष्ट्रीय सीमाओं की सुरक्षा में एसएसबी के उत्कृष्ट योगदान और वामपंथी उग्रवाद (माओवाद) के खात्मे तथा जम्मू-कश्मीर में आतंकवाद से निपटने में इसकी महत्वपूर्ण भूमिका की सराहना की।\n• उपस्थित गणमान्य व्यक्ति: इस अवसर पर मध्य प्रदेश के मुख्यमंत्री डॉ. मोहन यादव, एसएसबी महानिदेशक श्री संजय सिंहल और अन्य वरिष्ठ नागरिक एवं सैन्य गणमान्य व्यक्ति उपस्थित थे।\n• सुरक्षा मूल्यांकन: गृह मंत्री ने एक ऐतिहासिक राष्ट्रीय सुरक्षा मील के पत्थर पर प्रकाश डाला, जिसमें यह उल्लेख किया गया कि वर्ष 2026 के दौरान देश में किसी भी सीआरपीएफ जवान की शहादत नहीं हुई—जो कि लगभग 40 वर्षों में पहली बार उन्नत राष्ट्रव्यापी आतंकवाद-रोधी ग्रिड के कारण संभव हुआ है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
+      "lang_hi": "केंद्रीय गृह मंत्री अमित शाह ने भोपाल में सशस्त्र सीमा बल के 63वें स्थापना दिवस समारोह में भाग लिया",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.mod.gov.in/",
+        "https://www.greentribunal.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "mod.gov.in",
+        "greentribunal.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "greentribunal.gov.in",
+          "label": "www.greentribunal.gov.in",
+          "url": "https://www.greentribunal.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "25 Dec 2026",
@@ -14753,8 +15180,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -14907,8 +15336,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://prms.prharyana.gov.in/, https://www.haryana.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://prms.prharyana.gov.in/, https://www.haryana.gov.in/, https://moef.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -15185,11 +15616,10 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
-        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -15518,10 +15948,11 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.indiabudget.gov.in/, https://sansad.in/ls",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.indiabudget.gov.in/, https://sansad.in/ls",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -15580,8 +16011,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "additional_facts": [
         "The Target Olympic Podium Scheme (TOPS) was formulated under the National Sports Development Fund (NSDF) by the Ministry of Youth Affairs and Sports in September 2014.",
@@ -15844,12 +16277,9 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.haryana.gov.in, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [
-        "Economic Times",
-        "The Hindu"
-      ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -15897,8 +16327,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, http://yas.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -16102,7 +16534,7 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/",
       "verified_sources": [
-        "Economic Times"
+        "The Hindu"
       ],
       "source_verification_count": 1,
       "cross_verified": false,
@@ -16223,8 +16655,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://fiuindia.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://fiuindia.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -16378,11 +16812,10 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -16430,10 +16863,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -16527,8 +16958,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.mohfw.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "additional_facts": [
         "The Dowry Prohibition Act, 1961 (Act No. 28 of 1961) received the assent of the President on May 20, 1961, and came into force on July 1, 1961.",
@@ -16999,10 +17432,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -17585,6 +18016,64 @@
     {
       "date": "25 Dec 2026",
       "region": "India",
+      "category": "Governance & Rural Development",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Atal Ji’s Birth Anniversary: Infrastructure Development in Telangana",
+      "title_hi": "अटल जी की जयंती: तेलंगाना में बुनियादी ढांचे का विकास",
+      "details": "• Event Date & Context: 25 Dec 2026 — Union Minister for Rural Development, Shri Shivraj Singh Chouhan, announced a major infrastructure package for Telangana on the occasion of Atal Bihari Vajpayee’s birth anniversary.\n• Major Highlights & Figures: The government has sanctioned ₹401 crore specifically for the construction of rural roads and the development of 43 new bridges across the state.\n• Significance / Impact: This initiative aims to enhance rural connectivity, improve market access for farmers, and ensure all-weather accessibility for remote villages in Telangana.\n• Exam Point: The Ministry of Rural Development oversees the Pradhan Mantri Gram Sadak Yojana (PMGSY), which remains the primary vehicle for such rural infrastructure funding.\n• Additional Facts:\n➤ Atal Bihari Vajpayee's birth anniversary, celebrated on December 25, is officially designated in India as Good Governance Day (Sushasan Divas).\n➤ The Pradhan Mantri Gram Sadak Yojana (PMGSY), under which rural roads are extensively funded, was originally launched in the year 2000.\n➤ Shri Shivraj Singh Chouhan also holds the portfolio for the Ministry of Agriculture and Farmers Welfare in the Union Cabinet.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 25 Dec 2026 — केंद्रीय ग्रामीण विकास मंत्री श्री शिवराज सिंह चौहान ने अटल बिहारी वाजपेयी की जयंती पर तेलंगाना के लिए एक बड़े बुनियादी ढांचा पैकेज की घोषणा की।\n• प्रमुख तथ्य व आँकड़े: सरकार ने राज्य भर में ग्रामीण सड़कों के निर्माण और 43 नए पुलों के विकास के लिए ₹401 करोड़ की मंजूरी दी है।\n• महत्व व प्रभाव: इस पहल का उद्देश्य ग्रामीण कनेक्टिविटी को बढ़ाना, किसानों के लिए बाजार तक पहुंच में सुधार करना और तेलंगाना के दूरदराज के गांवों के लिए हर मौसम में पहुंच सुनिश्चित करना है।\n• परीक्षा बिंदु: ग्रामीण विकास मंत्रालय प्रधानमंत्री ग्राम सड़क योजना (PMGSY) का संचालन करता है, जो इस तरह के ग्रामीण बुनियादी ढांचे के वित्तपोषण का प्राथमिक माध्यम है।\n• अतिरिक्त तथ्य:\n➤ प्रधानमंत्री ग्राम सड़क योजना (PMGSY), जिसके तहत ग्रामीण सड़कों के लिए बड़े पैमाने पर वित्त पोषण किया जाता है, की शुरुआत मूल रूप से वर्ष 2000 में की गई थी।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "lang_hi": "अटल जी की जयंती: तेलंगाना में बुनियादी ढांचे का विकास",
+      "additional_facts": [
+        "Atal Bihari Vajpayee's birth anniversary, celebrated on December 25, is officially designated in India as Good Governance Day (Sushasan Divas).",
+        "The Pradhan Mantri Gram Sadak Yojana (PMGSY), under which rural roads are extensively funded, was originally launched in the year 2000.",
+        "Shri Shivraj Singh Chouhan also holds the portfolio for the Ministry of Agriculture and Farmers Welfare in the Union Cabinet."
+      ],
+      "additional_facts_hi": [
+        "प्रधानमंत्री ग्राम सड़क योजना (PMGSY), जिसके तहत ग्रामीण सड़कों के लिए बड़े पैमाने पर वित्त पोषण किया जाता है, की शुरुआत मूल रूप से वर्ष 2000 में की गई थी।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://agriwelfare.gov.in/",
+        "https://icar.org.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "agriwelfare.gov.in",
+        "icar.org.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        },
+        {
+          "domain": "icar.org.in",
+          "label": "www.icar.org.in",
+          "url": "https://icar.org.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "25 Dec 2026",
+      "region": "India",
       "category": "Ministry of Women and Child Development",
       "source_badge": "CA",
       "is_pib": false,
@@ -17600,7 +18089,7 @@
       ],
       "additional_facts_hi": [
         "प्रधानमंत्री राष्ट्रीय बाल पुरस्कार में 1,00,000 रुपये का नकद पुरस्कार, एक पदक और एक प्रमाण पत्र दिया जाता है।",
-        "गुरु गोबिंद सिंह जी दसवें सिख गुरु थे और उन्होंने 1699 में खालसा पंथ की स्थापना की थी。",
+        "गुरु गोबिंद सिंह जी दसवें सिख गुरु थे और उन्होंने 1699 में खालसा पंथ की स्थापना की थी।",
         "केंद्रीय महिला एवं बाल विकास मंत्रालय का नेतृत्व वर्तमान में कैबिनेट मंत्री अन्नपूर्णा देवी कर रही हैं।"
       ],
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
@@ -18100,8 +18589,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -18158,8 +18649,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -18277,7 +18770,7 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "verified_sources": [
-        "Economic Times"
+        "The Hindu"
       ],
       "source_verification_count": 1,
       "cross_verified": false
@@ -18396,8 +18889,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true,
       "merged_updated": true
@@ -18637,11 +19132,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "verified_sources": [
-        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "merged_updated": true
     },
     {
@@ -18874,8 +19368,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -18993,10 +19489,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.mospi.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -19227,8 +19721,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -19279,8 +19775,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.indiabudget.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -19511,8 +20009,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -19570,8 +20070,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -19673,10 +20175,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -19734,8 +20234,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -19792,8 +20294,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -19848,8 +20352,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -19907,8 +20413,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.niti.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.niti.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -20235,8 +20743,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -20291,8 +20801,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -20348,8 +20860,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true
     },
@@ -20407,8 +20921,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     }
   ]
