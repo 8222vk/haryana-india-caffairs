@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-26T12:00:46.463886+05:30",
-  "last_updated_ist": "26 Dec 2026, 12:00 PM IST",
+  "last_successful_run_ist": "2026-12-26T18:00:45.140631+05:30",
+  "last_updated_ist": "26 Dec 2026, 06:00 PM IST",
   "incremental_lookback_hours": 6,
   "window": "19 Dec 2026 to 26 Dec 2026",
   "short_notes_window": "19 Dec 2026 to 26 Dec 2026",
@@ -11,15 +11,20 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (19 Dec 2026 to 26 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 126,
-  "total_count": 96,
-  "long_form_count": 28,
+  "short_notes_count": 131,
+  "total_count": 99,
+  "long_form_count": 29,
   "pib_count": 44,
   "short_notes_official_links": [
     {
       "domain": "haryana.gov.in",
       "label": "www.haryana.gov.in",
       "url": "https://www.haryana.gov.in"
+    },
+    {
+      "domain": "rbi.org.in",
+      "label": "www.rbi.org.in",
+      "url": "https://www.rbi.org.in/"
     },
     {
       "domain": "pib.gov.in",
@@ -30,6 +35,26 @@
       "domain": "india.gov.in",
       "label": "www.india.gov.in",
       "url": "https://www.india.gov.in/"
+    },
+    {
+      "domain": "csharyana.gov.in",
+      "label": "www.csharyana.gov.in",
+      "url": "https://csharyana.gov.in/"
+    },
+    {
+      "domain": "haryanaassembly.gov.in",
+      "label": "www.haryanaassembly.gov.in",
+      "url": "https://haryanaassembly.gov.in/"
+    },
+    {
+      "domain": "yas.gov.in",
+      "label": "www.yas.gov.in",
+      "url": "http://yas.gov.in/"
+    },
+    {
+      "domain": "kheloindia.gov.in",
+      "label": "www.kheloindia.gov.in",
+      "url": "https://www.kheloindia.gov.in/"
     },
     {
       "domain": "mod.gov.in",
@@ -47,24 +72,9 @@
       "url": "https://www.icmr.gov.in/"
     },
     {
-      "domain": "yas.gov.in",
-      "label": "www.yas.gov.in",
-      "url": "http://yas.gov.in/"
-    },
-    {
-      "domain": "kheloindia.gov.in",
-      "label": "www.kheloindia.gov.in",
-      "url": "https://www.kheloindia.gov.in/"
-    },
-    {
       "domain": "moef.gov.in",
       "label": "www.moef.gov.in",
       "url": "https://moef.gov.in/"
-    },
-    {
-      "domain": "rbi.org.in",
-      "label": "www.rbi.org.in",
-      "url": "https://www.rbi.org.in/"
     },
     {
       "domain": "education.gov.in",
@@ -80,16 +90,6 @@
       "domain": "icar.org.in",
       "label": "www.icar.org.in",
       "url": "https://icar.org.in/"
-    },
-    {
-      "domain": "csharyana.gov.in",
-      "label": "www.csharyana.gov.in",
-      "url": "https://csharyana.gov.in/"
-    },
-    {
-      "domain": "haryanaassembly.gov.in",
-      "label": "www.haryanaassembly.gov.in",
-      "url": "https://haryanaassembly.gov.in/"
     },
     {
       "domain": "indiacode.gov.in",
@@ -129,20 +129,20 @@
   ],
   "short_notes_official_urls": [
     "https://www.haryana.gov.in",
+    "https://www.rbi.org.in/",
     "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
     "https://www.india.gov.in/",
+    "https://csharyana.gov.in/",
+    "https://haryanaassembly.gov.in/",
+    "http://yas.gov.in/",
+    "https://www.kheloindia.gov.in/",
     "https://www.mod.gov.in/",
     "https://www.mohfw.gov.in/",
     "https://www.icmr.gov.in/",
-    "http://yas.gov.in/",
-    "https://www.kheloindia.gov.in/",
     "https://moef.gov.in/",
-    "https://www.rbi.org.in/",
     "https://www.education.gov.in/",
     "https://agriwelfare.gov.in/",
     "https://icar.org.in/",
-    "https://csharyana.gov.in/",
-    "https://haryanaassembly.gov.in/",
     "https://indiacode.gov.in",
     "https://www.sci.gov.in/",
     "https://www.meity.gov.in/",
@@ -154,6 +154,165 @@
   "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body, ministry, or official authority. It is made only for educational purposes. Always verify government schemes, policies, dates, and information through official government websites. We provide some links so you can verify information, and you can also verify information from other official government websites on your own.",
   "short_notes_disclaimer_hi": "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था, मंत्रालय या आधिकारिक प्राधिकरण का प्रतिनिधित्व नहीं करता है। यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, नीतियों, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट के माध्यम से पुष्टि करें। सुविधा के लिए हम कुछ लिंक देते हैं, और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं जानकारी सत्यापित कर सकते हैं।",
   "short_notes": [
+    {
+      "date": "26 Dec 2026",
+      "region": "Haryana",
+      "category": "Culture & Heritage",
+      "question": "The Haryana government recently opened the newly developed Saraswati Riverfront for tourists in which district, built at a cost of Rs 2.40 crore?",
+      "question_hi": "हरियाणा सरकार ने हाल ही में किस जिले में 2.40 करोड़ रुपये की लागत से नवविकसित सरस्वती रिवरफ्रंट पर्यटकों के लिए खोला है?",
+      "answer": "Kurukshetra district.",
+      "answer_hi": "कुरुक्षेत्र जिला।",
+      "text": "The Haryana government recently opened the newly developed Saraswati Riverfront for tourists in which district, built at a cost of Rs 2.40 crore?",
+      "text_hi": "हरियाणा सरकार ने हाल ही में किस जिले में 2.40 करोड़ रुपये की लागत से नवविकसित सरस्वती रिवरफ्रंट पर्यटकों के लिए खोला है?",
+      "additional_facts": [
+        "The project aims to boost religious, cultural, and eco-tourism along the historic Saraswati river belt.",
+        "Kurukshetra is globally renowned for hosting the Mahabharata war and the divine revelation of the Bhagavad Gita."
+      ],
+      "additional_facts_hi": [
+        "इस परियोजना का उद्देश्य ऐतिहासिक सरस्वती नदी बेल्ट के साथ धार्मिक, सांस्कृतिक और इको-पर्यटन को बढ़ावा देना है।",
+        "कुरुक्षेत्र महाभारत युद्ध के आयोजन और भगवत गीता के दिव्य संदेश के लिए विश्व स्तर पर प्रसिद्ध है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "question": "Which new model bilateral treaty framework was formally approved by the Union Cabinet in December 2026 to modernize investment frameworks and boost foreign direct investment (FDI) inflows?",
+      "question_hi": "निवेश ढांचे को आधुनिक बनाने और प्रत्यक्ष विदेशी निवेश (FDI) के प्रवाह को बढ़ावा देने के लिए दिसंबर 2026 में केंद्रीय मंत्रिमंडल द्वारा किस नए मॉडल द्विपक्षीय संधि ढांचे को औपचारिक रूप से मंजूरी दी गई?",
+      "answer": "Model Bilateral Investment Treaty (BIT) 4.0.",
+      "answer_hi": "मॉडल द्विपक्षीय निवेश संधि (BIT) 4.0।",
+      "text": "Which new model bilateral treaty framework was formally approved by the Union Cabinet in December 2026 to modernize investment frameworks and boost foreign direct investment (FDI) inflows?",
+      "text_hi": "निवेश ढांचे को आधुनिक बनाने और प्रत्यक्ष विदेशी निवेश (FDI) के प्रवाह को बढ़ावा देने के लिए दिसंबर 2026 में केंद्रीय मंत्रिमंडल द्वारा किस नए मॉडल द्विपक्षीय संधि ढांचे को औपचारिक रूप से मंजूरी दी गई?",
+      "additional_facts": [
+        "Model BITs serve as the baseline template for India when negotiating bilateral investment promotion agreements with foreign nations.",
+        "Foreign Direct Investment (FDI) is a crucial driver of capital formation and technological advancement in India."
+      ],
+      "additional_facts_hi": [
+        "मॉडल BIT विदेशी राष्ट्रों के साथ द्विपक्षीय निवेश संवर्धन समझौतों पर बातचीत करते समय भारत के लिए आधार रेखा टेम्पलेट के रूप में कार्य करते हैं।",
+        "प्रत्यक्ष विदेशी निवेश (FDI) भारत में पूंजी निर्माण और तकनीकी प्रगति का एक महत्वपूर्ण चालक है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
+      "category": "Governance & Appointments",
+      "question": "By how many months did the Central Government extend the tenure of the Bhakra Beas Management Board (BBMB) chief in December 2026?",
+      "question_hi": "दिसंबर 2026 में केंद्र सरकार ने भाखड़ा ब्यास प्रबंधन बोर्ड (BBMB) के प्रमुख का कार्यकाल कितने महीनों के लिए बढ़ा दिया?",
+      "answer": "Six months.",
+      "answer_hi": "छह महीने।",
+      "text": "By how many months did the Central Government extend the tenure of the Bhakra Beas Management Board (BBMB) chief in December 2026?",
+      "text_hi": "दिसंबर 2026 में केंद्र सरकार ने भाखड़ा ब्यास प्रबंधन बोर्ड (BBMB) के प्रमुख का कार्यकाल कितने महीनों के लिए बढ़ा दिया?",
+      "additional_facts": [
+        "The extension ensures administrative continuity in power and water sharing management among partner states.",
+        "BBMB regulates water and power supply from major dams like Bhakra and Pong."
+      ],
+      "additional_facts_hi": [
+        "इस विस्तार से भागीदार राज्यों के बीच बिजली और जल साझाकरण प्रबंधन में प्रशासनिक निरंतरता सुनिश्चित होती है।",
+        "BBMB भाखड़ा और पोंग जैसे प्रमुख बांधों से पानी और बिजली की आपूर्ति को नियंत्रित करता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "Haryana",
+      "category": "Governance & Administration",
+      "question": "How many senior Indian Police Service (IPS) officers were transferred in a major bureaucratic reshuffle by the Haryana Government in December 2026?",
+      "question_hi": "दिसंबर 2026 में हरियाणा सरकार द्वारा किए गए एक बड़े प्रशासनिक फेरबदल में कितने वरिष्ठ भारतीय पुलिस सेवा (IPS) अधिकारियों का तबादला किया गया?",
+      "answer": "12 senior IPS officers, with two officers promoted to the DGP rank.",
+      "answer_hi": "12 वरिष्ठ IPS अधिकारी, जिनमें दो अधिकारियों को डीजीपी रैंक पर पदोन्नत किया गया।",
+      "text": "How many senior Indian Police Service (IPS) officers were transferred in a major bureaucratic reshuffle by the Haryana Government in December 2026?",
+      "text_hi": "दिसंबर 2026 में हरियाणा सरकार द्वारा किए गए एक बड़े प्रशासनिक फेरबदल में कितने वरिष्ठ भारतीय पुलिस सेवा (IPS) अधिकारियों का तबादला किया गया?",
+      "additional_facts": [
+        "The reshuffle is part of routine administrative streamlining and law enforcement strengthening across the state.",
+        "Director General of Police (DGP) is the highest-ranking police officer in the state police force."
+      ],
+      "additional_facts_hi": [
+        "यह फेरबदल पूरे राज्य में नियमित प्रशासनिक सुव्यवस्थितीकरण और कानून प्रवर्तन को मजबूत करने का हिस्सा है।",
+        "पुलिस महानिदेशक (DGP) राज्य पुलिस बल में सर्वोच्च रैंक वाला पुलिस अधिकारी होता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "question": "Which Indian cricketer set a world record in women's List A cricket by hitting 31 runs in a single over in December 2026?",
+      "question_hi": "किस भारतीय क्रिकेटर ने दिसंबर 2026 में महिला लिस्ट ए क्रिकेट में एक ही ओवर में 31 रन बनाकर विश्व रिकॉर्ड बनाया?",
+      "answer": "Shreyanka Patil (representing Karnataka, hitting 31 runs in the 48th over).",
+      "answer_hi": "श्रेयंका पाटिल (कर्नाटक का प्रतिनिधित्व करते हुए, 48वें ओवर में 31 रन बनाए)।",
+      "text": "Which Indian cricketer set a world record in women's List A cricket by hitting 31 runs in a single over in December 2026?",
+      "text_hi": "किस भारतीय क्रिकेटर ने दिसंबर 2026 में महिला लिस्ट ए क्रिकेट में एक ही ओवर में 31 रन बनाकर विश्व रिकॉर्ड बनाया?",
+      "additional_facts": [
+        "She surpassed the previous record held by Australian cricketer Annabel Sutherland, who scored 29 runs in an over.",
+        "Shreyanka scored 124 runs off 59 balls batting at No. 7 in the domestic List A encounter."
+      ],
+      "additional_facts_hi": [
+        "उन्होंने ऑस्ट्रेलियाई क्रिकेटर एनाबेल सदरलैंड के पिछले रिकॉर्ड को पीछे छोड़ा, जिन्होंने एक ओवर में 29 रन बनाए थे।",
+        "श्रेयंका ने घरेलू लिस्ट ए मुकाबले में नंबर 7 पर बल्लेबाजी करते हुए 59 गेंदों में 124 रन बनाए।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
+      "category": "Awards & Honours",
+      "question": "How many exceptional children were conferred the prestigious Pradhan Mantri Rashtriya Bal Puraskar by President Droupadi Murmu in December 2026?",
+      "question_hi": "दिसंबर 2026 में राष्ट्रपति द्रौपदी मुर्मु द्वारा कितने असाधारण बच्चों को प्रतिष्ठित प्रधानमंत्री राष्ट्रीय बाल पुरस्कार प्रदान किया गया?",
+      "answer": "22 children.",
+      "answer_hi": "22 बच्चे।",
+      "text": "How many exceptional children were conferred the prestigious Pradhan Mantri Rashtriya Bal Puraskar by President Droupadi Murmu in December 2026?",
+      "text_hi": "दिसंबर 2026 में राष्ट्रपति द्रौपदी मुर्मु द्वारा कितने असाधारण बच्चों को प्रतिष्ठित प्रधानमंत्री राष्ट्रीय बाल पुरस्कार प्रदान किया गया?",
+      "additional_facts": [
+        "The award recognizes extraordinary achievements by children in fields such as bravery, social service, innovation, sports, and arts.",
+        "Pradhan Mantri Rashtriya Bal Puraskar is one of India's highest civilian honours for citizens under the age of 18."
+      ],
+      "additional_facts_hi": [
+        "यह पुरस्कार बहादुरी, समाज सेवा, नवाचार, खेल और कला जैसे क्षेत्रों में बच्चों की असाधारण उपलब्धियों को मान्यता देता है।",
+        "प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 18 वर्ष से कम आयु के नागरिकों के लिए भारत के सर्वोच्च नागरिक सम्मानों में से एक है।"
+      ],
+      "verified_sources": [],
+      "cross_verified": false
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "question": "What new recovery route was introduced by the Reserve Bank of India (RBI) in December 2026 to assist Indian banks in tackling bad loans?",
+      "question_hi": "भारतीय रिजर्व बैंक (RBI) द्वारा दिसंबर 2026 में भारतीय बैंकों को खराब ऋणों से निपटने में मदद करने के लिए कौन सा नया वसूली मार्ग शुरू किया गया?",
+      "answer": "Permitting foreign litigation funders to assist Indian banks in recovering non-performing assets (NPAs).",
+      "answer_hi": "भारतीय बैंकों को गैर-निष्पादित संपत्तियों (NPA) को वसूलने में मदद करने के लिए विदेशी मुकदमेबाजी फंडर्स को अनुमति देना।",
+      "text": "What new recovery route was introduced by the Reserve Bank of India (RBI) in December 2026 to assist Indian banks in tackling bad loans?",
+      "text_hi": "भारतीय रिजर्व बैंक (RBI) द्वारा दिसंबर 2026 में भारतीय बैंकों को खराब ऋणों से निपटने में मदद करने के लिए कौन सा नया वसूली मार्ग शुरू किया गया?",
+      "additional_facts": [
+        "This framework aims to enhance recoveries from sticky and complex legal default cases involving domestic and international jurisdictions.",
+        "Non-Performing Assets (NPAs) refer to loans or advances that are in default or in arrears for a specified principal or interest period."
+      ],
+      "additional_facts_hi": [
+        "इस ढांचे का उद्देश्य घरेलू और अंतरराष्ट्रीय दोनों न्यायक्षेत्रों से जुड़े फंसे हुए और जटिल कानूनी डिफ़ॉल्ट मामलों से वसूली को बढ़ाना है।",
+        "गैर-निष्पादित संपत्तियां (NPA) उन ऋणों या अग्रिमों को संदर्भित करती हैं जो एक निर्दिष्ट मूलधन या ब्याज अवधि के लिए डिफ़ॉल्ट या बकाया हैं।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
     {
       "date": "26 Dec 2026",
       "region": "Haryana",
@@ -387,29 +546,6 @@
     {
       "date": "26 Dec 2026",
       "region": "Haryana",
-      "category": "Culture & Heritage",
-      "question": "In which district and location was the newly developed Saraswati Riverfront project formally opened to the public in December 2026?",
-      "question_hi": "दिसंबर 2026 में नव-विकसित सरस्वती रिवरफ्रंट परियोजना को औपचारिक रूप से किस जिले और स्थान पर जनता के लिए खोला गया?",
-      "answer": "Pipli in Kurukshetra district.",
-      "answer_hi": "कुरुक्षेत्र जिले का पिपली।",
-      "text": "In which district and location was the newly developed Saraswati Riverfront project formally opened to the public in December 2026?",
-      "text_hi": "दिसंबर 2026 में नव-विकसित सरस्वती रिवरफ्रंट परियोजना को औपचारिक रूप से किस जिले और स्थान पर जनता के लिए खोला गया?",
-      "additional_facts": [
-        "The project features aesthetically designed landscaped pathways, traditional ghats, and dedicated water conservation structures.",
-        "It aims to revive the civilizational heritage associated with the sacred Saraswati river."
-      ],
-      "additional_facts_hi": [
-        "इस परियोजना में सौंदर्य की दृष्टि से डिजाइन किए गए लैंडस्केप मार्ग, पारंपरिक घाट और समर्पित जल संरक्षण संरचनाएं शामिल हैं।",
-        "इसका उद्देश्य पवित्र सरस्वती नदी से जुड़ी सभ्यतागत विरासत को पुनर्जीवित करना है।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
-    },
-    {
-      "date": "26 Dec 2026",
-      "region": "Haryana",
       "category": "Agriculture",
       "question": "What is the yield potential per acre of the new red rot-resistant sugarcane variety developed by CCS Haryana Agricultural University (HAU)?",
       "question_hi": "सीसीएस हरियाणा कृषि विश्वविद्यालय (HAU) द्वारा विकसित की गई नई लाल सड़न रोधी गन्ने की किस्म की प्रति एकड़ उपज क्षमता कितनी है?",
@@ -491,29 +627,6 @@
       "additional_facts_hi": [
         "ये परीक्षण भारत की स्वायत्त नौसैनिक पानी के नीचे की क्षमताओं में एक महत्वपूर्ण मील का पत्थर साबित होते हैं।",
         "HEAUV को विस्तारित निगरानी, ​​टोही और पनडुब्बी रोधी युद्ध सहायता मिशन शुरू करने के लिए डिज़ाइन किया गया है।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
-    },
-    {
-      "date": "25 Dec 2026",
-      "region": "India",
-      "category": "Economy & Banking",
-      "question": "The Union Cabinet recently approved a revamped model Bilateral Investment Treaty (BIT) to boost foreign direct investment, replacing which earlier year's text?",
-      "question_hi": "केंद्रीय मंत्रिमंडल ने हाल ही में प्रत्यक्ष विदेशी निवेश को बढ़ावा देने के लिए किस वर्ष के पुराने पाठ को प्रतिस्थापित करते हुए एक संशोधित मॉडल द्विपक्षीय निवेश संधि (BIT) को मंजूरी दी?",
-      "answer": "2015",
-      "answer_hi": "2015",
-      "text": "The Union Cabinet recently approved a revamped model Bilateral Investment Treaty (BIT) to boost foreign direct investment, replacing which earlier year's text?",
-      "text_hi": "केंद्रीय मंत्रिमंडल ने हाल ही में प्रत्यक्ष विदेशी निवेश को बढ़ावा देने के लिए किस वर्ष के पुराने पाठ को प्रतिस्थापित करते हुए एक संशोधित मॉडल द्विपक्षीय निवेश संधि (BIT) को मंजूरी दी?",
-      "additional_facts": [
-        "The older Bilateral Investment Treaty text was approved in 2015 under the Union Cabinet headed by Prime Minister Narendra Modi.",
-        "The revamped treaty aims to boost foreign investment and provide faster resolution for investor disputes."
-      ],
-      "additional_facts_hi": [
-        "पुरानी द्विपक्षीय निवेश संधि का पाठ प्रधानमंत्री नरेंद्र मोदी की अध्यक्षता वाले केंद्रीय मंत्रिमंडल के तहत 2015 में अनुमोदित किया गया था।",
-        "संशोधित संधि का उद्देश्य विदेशी निवेश को बढ़ावा देना और निवेशक विवादों का तेजी से समाधान प्रदान करना है।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -1625,19 +1738,19 @@
       "date": "23 Dec 2026",
       "region": "India",
       "category": "Economy & Trade",
-      "question": "Which city has been selected by the International Chess Federation (FIDE) to host the opening rounds of the FIDE World Chess Championship events, aligning with agreements announced following meetings with chess legend Viswanathan Anand (Padma Vibhushan) and the Government of Tamil Nadu?",
-      "question_hi": "शतरंज के दिग्गज विश्वनाथन आनंद (पद्म विभूषण) और तमिलनाडु सरकार के साथ बैठकों के बाद घोषित समझौतों के तहत, FIDE विश्व शतरंज चैंपियनशिप के शुरुआती दौर की मेजबानी के लिए अंतर्राष्ट्रीय शतरंज महासंघ (FIDE) द्वारा किस शहर को चुना गया है?",
+      "question": "Which city has been selected by the International Chess Federation (FIDE) to host major international chess events and initiatives, aligning with agreements announced following meetings with chess legend Viswanathan Anand (Padma Vibhushan) and the Government of Tamil Nadu?",
+      "question_hi": "शतरंज के दिग्गज विश्वनाथन आनंद (पद्म विभूषण) और तमिलनाडु सरकार के साथ बैठकों के बाद घोषित समझौतों के तहत, अंतर्राष्ट्रीय शतरंज महासंघ (FIDE) द्वारा प्रमुख अंतरराष्ट्रीय शतरंज आयोजनों और पहलों की मेजबानी के लिए किस शहर को चुना गया है?",
       "answer": "Chennai, Tamil Nadu",
       "answer_hi": "चेन्नई, तमिलनाडु",
-      "text": "Which city has been selected by the International Chess Federation (FIDE) to host the opening rounds of the FIDE World Chess Championship events, aligning with agreements announced following meetings with chess legend Viswanathan Anand (Padma Vibhushan) and the Government of Tamil Nadu?",
-      "text_hi": "शतरंज के दिग्गज विश्वनाथन आनंद (पद्म विभूषण) और तमिलनाडु सरकार के साथ बैठकों के बाद घोषित समझौतों के तहत, FIDE विश्व शतरंज चैंपियनशिप के शुरुआती दौर की मेजबानी के लिए अंतर्राष्ट्रीय शतरंज महासंघ (FIDE) द्वारा किस शहर को चुना गया है?",
+      "text": "Which city has been selected by the International Chess Federation (FIDE) to host major international chess events and initiatives, aligning with agreements announced following meetings with chess legend Viswanathan Anand (Padma Vibhushan) and the Government of Tamil Nadu?",
+      "text_hi": "शतरंज के दिग्गज विश्वनाथन आनंद (पद्म विभूषण) और तमिलनाडु सरकार के साथ बैठकों के बाद घोषित समझौतों के तहत, अंतर्राष्ट्रीय शतरंज महासंघ (FIDE) द्वारा प्रमुख अंतरराष्ट्रीय शतरंज आयोजनों और पहलों की मेजबानी के लिए किस शहर को चुना गया है?",
       "additional_facts": [
         "The official announcement followed strategic discussions between the International Chess Federation (FIDE), chess legend Viswanathan Anand, and the Government of Tamil Nadu.",
-        "Chennai is officially recognized as the 'Chess Capital of India' due to its rich legacy and successful hosting of the 44th FIDE Chess Olympiad in 2022."
+        "Chennai successfully hosted the historic 44th FIDE Chess Olympiad in July-August 2022 at Mamallapuram, cementing its status as India's premier chess hub."
       ],
       "additional_facts_hi": [
         "आधिकारिक घोषणा अंतर्राष्ट्रीय शतरंज महासंघ (FIDE), शतरंज के दिग्गज विश्वनाथन आनंद और तमिलनाडु सरकार के बीच रणनीतिक चर्चा के बाद हुई।",
-        "चेन्नई को इसकी समृद्ध विरासत और 2022 में 44वें FIDE शतरंज ओलंपियाड की सफल मेजबानी के कारण आधिकारिक तौर पर 'भारत की शतरंज राजधानी' के रूप में मान्यता प्राप्त है।"
+        "चेन्नई ने जुलाई-अगस्त 2022 में महाबलीपुरम में ऐतिहासिक 44वें FIDE शतरंज ओलंपियाड की सफलतापूर्वक मेजबानी की, जिससे भारत के प्रमुख शतरंज केंद्र के रूप में इसकी स्थिति मजबूत हुई।"
       ],
       "verified_sources": [
         "Economic Times",
@@ -2359,18 +2472,18 @@
       "date": "22 Dec 2026",
       "region": "India",
       "category": "Sports",
-      "question": "Which specific Union ministry reconstituted the Mission Olympic Cell (MOC) under the Target Olympic Podium Scheme (TOPS) to streamline India's elite sports preparations for the 2028 Los Angeles Olympics?",
-      "question_hi": "2028 लॉस एंजिल्स ओलंपिक के लिए भारत की कुलीन खेल तैयारियों को सुव्यवस्थित करने हेतु किस विशिष्ट केंद्रीय मंत्रालय ने टारगेट ओलंपिक पोडियम स्कीम (TOPS) के तहत मिशन ओलंपिक सेल (MOC) का पुनर्गठन किया?",
+      "question": "Which specific Union ministry reconstituted the Mission Olympic Cell (MOC) under the Target Olympic Podium Scheme (TOPS) to streamline India's elite sports preparations for international multi-sport events including the 2028 Los Angeles Olympics?",
+      "question_hi": "2028 लॉस एंजिल्स ओलंपिक सहित अंतरराष्ट्रीय बहु-खेल आयोजनों के लिए भारत की कुलीन खेल तैयारियों को सुव्यवस्थित करने हेतु किस विशिष्ट केंद्रीय मंत्रालय ने टारगेट ओलंपिक पोडियम स्कीम (TOPS) के तहत मिशन ओलंपिक सेल (MOC) का पुनर्गठन किया?",
       "answer": "Ministry of Youth Affairs and Sports (MYAS), Government of India",
       "answer_hi": "युवा मामले और खेल मंत्रालय (MYAS), भारत सरकार",
-      "text": "Which specific Union ministry reconstituted the Mission Olympic Cell (MOC) under the Target Olympic Podium Scheme (TOPS) to streamline India's elite sports preparations for the 2028 Los Angeles Olympics?",
-      "text_hi": "2028 लॉस एंजिल्स ओलंपिक के लिए भारत की कुलीन खेल तैयारियों को सुव्यवस्थित करने हेतु किस विशिष्ट केंद्रीय मंत्रालय ने टारगेट ओलंपिक पोडियम स्कीम (TOPS) के तहत मिशन ओलंपिक सेल (MOC) का पुनर्गठन किया?",
+      "text": "Which specific Union ministry reconstituted the Mission Olympic Cell (MOC) under the Target Olympic Podium Scheme (TOPS) to streamline India's elite sports preparations for international multi-sport events including the 2028 Los Angeles Olympics?",
+      "text_hi": "2028 लॉस एंजिल्स ओलंपिक सहित अंतरराष्ट्रीय बहु-खेल आयोजनों के लिए भारत की कुलीन खेल तैयारियों को सुव्यवस्थित करने हेतु किस विशिष्ट केंद्रीय मंत्रालय ने टारगेट ओलंपिक पोडियम स्कीम (TOPS) के तहत मिशन ओलंपिक सेल (MOC) का पुनर्गठन किया?",
       "additional_facts": [
-        "The Mission Olympic Cell (MOC) is chaired by the Director General of the Sports Authority of India (DG-SAI).",
+        "The Mission Olympic Cell (MOC) is chaired by the Director General of the Sports Authority of India (DG-SAI), Government of India.",
         "The cell is responsible for the direct identification of elite athletes, approval of customized training budgets, and financial sanctioning under the Target Olympic Podium Scheme (TOPS)."
       ],
       "additional_facts_hi": [
-        "मिशन ओलंपिक सेल (MOC) की अध्यक्षता भारतीय खेल प्राधिकरण के महानिदेशक (DG-SAI) करते हैं।",
+        "मिशन ओलंपिक सेल (MOC) की अध्यक्षता भारतीय खेल प्राधिकरण (DG-SAI), भारत सरकार के महानिदेशक करते हैं।",
         "यह सेल टारगेट ओलंपिक पोडियम स्कीम (TOPS) के तहत कुलीन एथलीटों की प्रत्यक्ष पहचान, अनुकूलित प्रशिक्षण बजट के अनुमोदन और वित्तीय स्वीकृति के लिए जिम्मेदार है।"
       ],
       "verified_sources": [],
@@ -3048,6 +3161,429 @@
   "items": [
     {
       "date": "26 Dec 2026",
+      "region": "Haryana",
+      "category": "Governance & Administration",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Haryana Government Reshuffles 12 IPS and 2 HPS Officers, Appoints ATS Chief and Promotes Two to DGP",
+      "title_hi": "हरियाणा सरकार ने 12 आईपीएस और 2 एचपीएस अधिकारियों का फेरबदल किया, एटीएस प्रमुख नियुक्त किया और दो को डीजीपी पदोन्नत किया",
+      "details": "• Event Date & Context: 24-26 Dec 2026 — The Haryana Home Department executed a major administrative bureaucratic overhaul transferring 12 IPS and 2 HPS officers, alongside two DGP promotions and new ATS postings.\n• Major Highlights & Figures: Senior officers Dr. CS Rao and Charu Bali were promoted to DGP, and Maneesh Chaudhary took charge as IGP Anti-Terrorist Squad (ATS) Chief, optimizing police hierarchy.\n• Significance / Impact: The strategic postings fortify state intelligence, counter-terrorism via specialized ATS units, and streamline supervisory command structures, enhancing public safety across sensitive districts.\n• Exam Point: Vital for HSSC, HCS, and police exams regarding top-level police cadre restructuring, DGP promotions, and All-India Services under Articles 309 and 312 administered by MHA.\n• Official Website: https://csharyana.gov.in/, https://www.haryana.gov.in/, https://www.meity.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 24-26 Dec 2026 — हरियाणा गृह विभाग ने 12 आईपीएस और 2 एचपीएस अधिकारियों का तबादला करते हुए बड़ा प्रशासनिक फेरबदल किया, जिसमें दो डीजीपी पदोन्नतियां और नई एटीएस तैनाती शामिल हैं।\n• प्रमुख तथ्य व आँकड़े: वरिष्ठ अधिकारियों डॉ. सीएस राव और चारू बाली को DGP बनाया गया और मनीष चौधरी ने IGP एंटी-टेररिस्ट स्क्वाड (एटीएस) प्रमुख के रूप में पदभार संभाला।\n• महत्व व प्रभाव: इस रणनीतिक तैनाती का उद्देश्य खुफिया जानकारी, एटीएस के माध्यम से आतंकवाद विरोधी ढांचे को मजबूत करना और संवेदनशील जिलों में लोक सुरक्षा को बेहतर बनाना है।\n• परीक्षा बिंदु: HSSC, HCS और पुलिस परीक्षाओं के लिए शीर्ष पुलिस काडर पुनर्गठन, DGP पदोन्नति और MHA द्वारा प्रशासित अनुच्छेद 309 व 312 के तहत अखिल भारतीय सेवाएं।\n• आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://www.haryana.gov.in/, https://www.meity.gov.in/",
+      "lang_hi": "हरियाणा सरकार ने 12 आईपीएस और 2 एचपीएस अधिकारियों का फेरबदल किया, एटीएस प्रमुख नियुक्त किया और दो को डीजीपी पदोन्नत किया",
+      "additional_facts": [
+        "The Haryana Police was established on November 1, 1966, following the bifurcation of Punjab.",
+        "The Indian Police Service (IPS) is an All-India Service administered by the Ministry of Home Affairs (MHA).",
+        "The Sardar Vallabhbhai Patel National Police Academy (SVPNPA) is located in Hyderabad."
+      ],
+      "additional_facts_hi": [
+        "पंजाब के विभाजन के बाद हरियाणा पुलिस की स्थापना 1 नवंबर 1966 को हुई थी।",
+        "भारतीय पुलिस सेवा (IPS) गृह मंत्रालय (MHA) द्वारा प्रशासित एक अखिल भारतीय सेवा है।",
+        "सदर वल्लभभाई पटेल राष्ट्रीय पुलिस अकादमी (SVPNPA) हैदराबाद में स्थित है।"
+      ],
+      "official_source_url": "https://csharyana.gov.in/",
+      "official_source_domain": "csharyana.gov.in",
+      "official_source_urls": [
+        "https://csharyana.gov.in/",
+        "https://www.haryana.gov.in/",
+        "https://www.meity.gov.in/"
+      ],
+      "official_source_domains": [
+        "csharyana.gov.in",
+        "haryana.gov.in",
+        "meity.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "csharyana.gov.in",
+          "label": "www.csharyana.gov.in",
+          "url": "https://csharyana.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in/"
+        },
+        {
+          "domain": "meity.gov.in",
+          "label": "www.meity.gov.in",
+          "url": "https://www.meity.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://csharyana.gov.in/, https://www.haryana.gov.in/, https://www.meity.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://www.haryana.gov.in/, https://www.meity.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true,
+      "event_date": "25 Dec 2026"
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "Haryana",
+      "category": "Tourism & Infrastructure",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Kurukshetra Saraswati Riverfront Development and Inauguration",
+      "title_hi": "कुरुक्षेत्र सरस्वती रिवरफ्रंट विकास और उद्घाटन",
+      "details": "• Event Date & Context: 26 Dec 2026 — The Haryana CM inaugurated the Saraswati riverfront project in Pipli, Kurukshetra, built at Rs 2.40 crore to boost religious and eco-tourism.\n• Major Highlights & Figures: Rejuvenates the mythical Saraswati basin with boating facilities, modern cafeterias, landscaped walkways, lighting, aesthetic ghats, and water conservation structures.\n• Significance / Impact: Boosts religious heritage tourism in Kurukshetra, generating local employment, fostering regional economic growth, and driving environmental consciousness.\n• Exam Point: HSHDB oversees revival initiatives tied to the sacred Saraswati river basin, Mahabharata history, and Brahma Sarovar in Haryana.\n• Official Website: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.isro.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — हरियाणा के सीएम ने धार्मिक और इको-पर्यटन को बढ़ावा देने के लिए 2.40 करोड़ रुपये की लागत से कुरुक्षेत्र के पिपली में सरस्वती रिवरफ्रंट का उद्घाटन किया।\n• प्रमुख तथ्य व आँकड़े: इसमें बोटिंग, कैफेटेरिया, लैंडस्केप वॉकवे, प्रकाश व्यवस्था, घाट और जल संरक्षण के लिए सौंदर्य ढांचे शामिल हैं।\n• महत्व व प्रभाव: कुरुक्षेत्र में धार्मिक पर्यटन को बढ़ावा मिलता है, जिससे स्थानीय रोजगार, क्षेत्रीय आर्थिक विकास और पर्यावरण जागरूकता को प्रोत्साहन मिलता है।\n• परीक्षा बिंदु: हरियाणा सरस्वती हेरिटेज डेवलपमेंट बोर्ड (HSHDB) पवित्र सरस्वती नदी बेसिन पुनरुद्धार पहलों की देखरेख करता है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.isro.gov.in/",
+      "lang_hi": "कुरुक्षेत्र सरस्वती रिवरफ्रंट विकास और उद्घाटन",
+      "additional_facts": [
+        "The Saraswati Riverfront in Kurukshetra was built at a cost of Rs 2.40 crore.",
+        "HSHDB oversees revival initiatives tied to the sacred Saraswati river basin in Haryana."
+      ],
+      "additional_facts_hi": [
+        "कुरुक्षेत्र में सरस्वती रिवरफ्रंट का निर्माण 2.40 करोड़ रुपये की लागत से किया गया था।",
+        "HSHDB हरियाणा में पवित्र सरस्वती नदी बेसिन से जुड़ी पुनरुद्धार पहलों की देखरेख करता है।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in/",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in/",
+        "https://www.education.gov.in/",
+        "https://www.isro.gov.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "education.gov.in",
+        "isro.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "isro.gov.in",
+          "label": "www.isro.gov.in",
+          "url": "https://www.isro.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.isro.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.isro.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true,
+      "event_date": "25 Dec 2026"
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Union Cabinet Approves Revamped Model Bilateral Investment Treaty 4.0 to Boost FDI",
+      "title_hi": "केंद्रीय मंत्रिमंडल ने एफडीआई को बढ़ावा देने के लिए संशोधित मॉडल द्विपक्षीय निवेश संधि 4.0 को दी मंजूरी",
+      "details": "• Event Date & Context: 25-26 Dec 2026 — The Union Cabinet approved the revamped Model Bilateral Investment Treaty (BIT) 4.0, replacing the 2015 framework approved under Prime Minister Narendra Modi to modernize investment norms.\n• Major Highlights & Figures: Model BIT 4.0 introduces refined dispute resolution mechanisms, robust legal safeguards, streamlined compliance, and enhanced investor protection while preserving national regulatory autonomy to boost FDI inflows.\n• Significance / Impact: The strategic framework instills global investor confidence, addresses contemporary economic challenges, and facilitates smoother negotiation of comprehensive economic partnerships and free trade pacts.\n• Exam Point: Vital for UPSC and banking exams covering international trade, BITs, FDI policies, economic reforms, and cross-border investment protection frameworks.\n• Official Website: https://www.mod.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 25-26 Dec 2026 — केंद्रीय मंत्रिमंडल ने निवेश मानदंडों को आधुनिक बनाने के लिए प्रधानमंत्री नरेंद्र मोदी के तहत 2015 में स्वीकृत ढांचे की जगह संशोधित मॉडल द्विपक्षीय निवेश संधि (BIT) 4.0 को मंजूरी दी।\n• प्रमुख तथ्य व आँकड़े: मॉडल BIT 4.0 एफडीआई प्रवाह को बढ़ावा देने के लिए राष्ट्रीय विनियामक स्वायत्तता की रक्षा करते हुए परिष्कृत विवाद समाधान तंत्र, मजबूत कानूनी सुरक्षा, सुव्यवस्थित अनुपालन और बेहतर निवेशक सुरक्षा पेश करता है।\n• महत्व व प्रभाव: यह रणनीतिक ढांचा वैश्विक निवेशक विश्वास पैदा करता है, समकालीन आर्थिक चुनौतियों का समाधान करता है, और व्यापक आर्थिक साझेदारियों व मुक्त व्यापार समझौतों की सुचारू बातचीत को सुविधाजनक बनाता है।\n• परीक्षा बिंदु: यूपीएससी और बैंकिंग परीक्षाओं के लिए अंतरराष्ट्रीय व्यापार, BITs, एफडीआई नीतियों, आर्थिक सुधारों और सीमा पार निवेश संरक्षण को कवर करने हेतु महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in/",
+      "lang_hi": "केंद्रीय मंत्रिमंडल ने एफडीआई को बढ़ावा देने के लिए संशोधित मॉडल द्विपक्षीय निवेश संधि 4.0 को दी मंजूरी",
+      "additional_facts": [
+        "Bilateral Investment Treaties (BITs) are reciprocal agreements between two countries to promote and protect foreign investments.",
+        "India's first Bilateral Investment Promotion and Protection Agreement (BIPA) was signed with the United Kingdom in 1994.",
+        "Model BIT 4.0 aims to accelerate foreign investor dispute resolution and catalyze economic growth."
+      ],
+      "additional_facts_hi": [
+        "द्विपक्षीय निवेश संधियाँ (BITs) दो देशों के बीच विदेशी निवेश को बढ़ावा देने और उनकी रक्षा करने के लिए पारस्परिक समझौते हैं।",
+        "भारत का पहला द्विपक्षीय निवेश प्रोत्साहन और संरक्षण समझौता (BIPA) 1994 में यूनाइटेड किंगडम के साथ हस्ताक्षरित किया गया था।",
+        "मॉडल BIT 4.0 का उद्देश्य विदेशी निवेशक विवाद समाधान में तेजी लाना और आर्थिक विकास को उत्प्रेरित करना है।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://www.commerce.gov.in/",
+        "https://indiacode.gov.in/"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "commerce.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "event_date": "25 Dec 2026",
+      "merged_updated": true
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
+      "category": "Governance & Appointments",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Centre Extends BBMB Chairman Tenure by Six Months",
+      "title_hi": "केंद्र ने बीबीएमबी अध्यक्ष का कार्यकाल छह महीने बढ़ाया",
+      "details": "• Event Date & Context: 26 Dec 2026 — The Central Government has approved the extension of the Bhakra Beas Management Board (BBMB) chief's tenure by an additional six months to ensure administrative continuity in power and water sharing management.\n• Major Highlights & Figures: The extension order comes into immediate effect, retaining the incumbent leadership to oversee ongoing multi-state hydrological and hydroelectric projects across northern India.\n• Significance / Impact: BBMB plays a critical role in the regulation and distribution of water and power resources from Bhakra Nangal and Beas projects to partner states including Haryana, Punjab, and Rajasthan.\n• Exam Point: The Bhakra Beas Management Board (BBMB) was constituted under Section 97 of the Punjab Reorganisation Act, 1966, headquartered in Chandigarh.\n• Additional Facts:\n➤ The Bhakra Beas Management Board (BBMB) was constituted under Section 97 of the Punjab Reorganisation Act, 1966, headquartered in Chandigarh.\n➤ BBMB plays a critical role in the regulation and distribution of water and power resources from Bhakra Nangal and Beas projects to partner states including Haryana, Punjab, and Rajasthan.\n• Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — केंद्र सरकार ने बिजली और जल साझाकरण प्रबंधन में प्रशासनिक निरंतरता सुनिश्चित करने के लिए भाखड़ा ब्यास प्रबंधन बोर्ड (BBMB) के प्रमुख के कार्यकाल को अतिरिक्त छह महीने के लिए बढ़ाने की मंजूरी दे दी है।\n• प्रमुख तथ्य व आँकड़े: यह विस्तार आदेश तत्काल प्रभाव से लागू होता है, जिसमें उत्तर भारत में चल रही बहु-राज्यीय जल विज्ञान और पनबिजली परियोजनाओं की देखरेख के लिए वर्तमान नेतृत्व को बनाए रखा गया है।\n• महत्व व प्रभाव: बीबीएमबी हरियाणा, पंजाब और राजस्थान सहित साझेदार राज्यों को भाखड़ा नंगल और ब्यास परियोजनाओं से पानी और बिजली संसाधनों के विनियमन और वितरण में महत्वपूर्ण भूमिका निभाता है।\n• परीक्षा बिंदु: भाखड़ा ब्यास प्रबंधन बोर्ड (BBMB) का गठन पंजाब पुनर्गठन अधिनियम, 1966 की धारा 97 के तहत किया गया था, जिसका मुख्यालय चंडीगढ़ में है।\n• अतिरिक्त तथ्य:\n➤ भाखड़ा ब्यास प्रबंधन बोर्ड (BBMB) का गठन पंजाब पुनर्गठन अधिनियम, 1966 की धारा 97 के तहत किया गया था, जिसका मुख्यालय चंडीगढ़ में है।\n➤ बीबीएमबी हरियाणा, पंजाब और राजस्थान सहित साझेदार राज्यों को भाखड़ा नंगल और ब्यास परियोजनाओं से पानी और बिजली संसाधनों के विनियमन और वितरण में महत्वपूर्ण भूमिका निभाता है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "lang_hi": "केंद्र ने बीबीएमबी अध्यक्ष का कार्यकाल छह महीने बढ़ाया",
+      "additional_facts": [
+        "The Bhakra Beas Management Board (BBMB) was constituted under Section 97 of the Punjab Reorganisation Act, 1966, headquartered in Chandigarh.",
+        "BBMB plays a critical role in the regulation and distribution of water and power resources from Bhakra Nangal and Beas projects to partner states including Haryana, Punjab, and Rajasthan."
+      ],
+      "additional_facts_hi": [
+        "भाखड़ा ब्यास प्रबंधन बोर्ड (BBMB) का गठन पंजाब पुनर्गठन अधिनियम, 1966 की धारा 97 के तहत किया गया था, जिसका मुख्यालय चंडीगढ़ में है।",
+        "बीबीएमबी हरियाणा, पंजाब और राजस्थान सहित साझेदार राज्यों को भाखड़ा नंगल और ब्यास परियोजनाओं से पानी और बिजली संसाधनों के विनियमन और वितरण में महत्वपूर्ण भूमिका निभाता है।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Shreyanka Patil Sets World Record in Women List A Cricket with 31 Runs in an Over",
+      "title_hi": "श्रेयंका पाटिल ने महिला लिस्ट ए क्रिकेट में एक ओवर में 31 रन बनाकर विश्व रिकॉर्ड बनाया",
+      "details": "• Event Date & Context: 26 Dec 2026 — Karnataka all-rounder Shreyanka Patil etched her name in cricket history by hitting 31 runs in a single over during a domestic women's List A match.\n• Major Highlights & Figures: Batting at No. 7, Shreyanka smashed five successive sixes in the 48th over, finishing with an unbeaten 124 off 59 balls and surpassing Australia's Annabel Sutherland's previous record of 29 runs in an over.\n• Significance / Impact: This remarkable power-hitting milestone highlights the rising standard and aggressive dynamism of women's domestic cricket in India.\n• Exam Point: List A cricket classification includes limited-overs matches consisting of a 40 or 50-overs-per-side format played at the domestic or international level.\n• Additional Facts:\n➤ Karnataka all-rounder Shreyanka Patil scored an unbeaten 124 off 59 balls and hit 31 runs in a single over during a domestic women's List A match.\n➤ List A cricket classification includes limited-overs matches consisting of a 40 or 50-overs-per-side format played at the domestic or international level.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — कर्नाटक की ऑलराउंडर श्रेयंका पाटिल ने घरेलू महिला लिस्ट ए मैच के दौरान एक ही ओवर में 31 रन बनाकर क्रिकेट इतिहास में अपना नाम दर्ज करा लिया।\n• प्रमुख तथ्य व आँकड़े: नंबर 7 पर बल्लेबाजी करते हुए, श्रेयंका ने 48वें ओवर में लगातार पांच छक्के जड़े, 59 गेंदों पर नाबाद 124 रन बनाए और एक ओवर में 29 रन के ऑस्ट्रेलिया की एनाबेल सदरलैंड के पिछले रिकॉर्ड को तोड़ दिया।\n• महत्व व प्रभाव: यह उल्लेखनीय पावर-हिटिंग मील का पत्थर भारत में महिला घरेलू क्रिकेट के बढ़ते स्तर और आक्रामक गतिशीलता को उजागर करता है।\n• परीक्षा बिंदु: लिस्ट ए क्रिकेट वर्गीकरण में सीमित ओवरों के मैच शामिल होते हैं जिसमें घरेलू या अंतरराष्ट्रीय स्तर पर खेले जाने वाले 40 या 50-ओवर-प्रति-पक्ष प्रारूप शामिल होते हैं।\n• अतिरिक्त तथ्य:\n➤ कर्नाटक की ऑलराउंडर श्रेयंका पाटिल ने घरेलू महिला लिस्ट ए मैच के दौरान 59 गेंदों पर नाबाद 124 रन बनाए और एक ही ओवर में 31 रन बनाए।\n➤ लिस्ट ए क्रिकेट वर्गीकरण में सीमित ओवरों के मैच शामिल होते हैं जिसमें घरेलू या अंतरराष्ट्रीय स्तर पर खेले जाने वाले 40 या 50-ओवर-प्रति-पक्ष प्रारूप शामिल होते हैं।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "श्रेयंका पाटिल ने महिला लिस्ट ए क्रिकेट में एक ओवर में 31 रन बनाकर विश्व रिकॉर्ड बनाया",
+      "additional_facts": [
+        "Karnataka all-rounder Shreyanka Patil scored an unbeaten 124 off 59 balls and hit 31 runs in a single over during a domestic women's List A match.",
+        "List A cricket classification includes limited-overs matches consisting of a 40 or 50-overs-per-side format played at the domestic or international level."
+      ],
+      "additional_facts_hi": [
+        "कर्नाटक की ऑलराउंडर श्रेयंका पाटिल ने घरेलू महिला लिस्ट ए मैच के दौरान 59 गेंदों पर नाबाद 124 रन बनाए और एक ही ओवर में 31 रन बनाए।",
+        "लिस्ट ए क्रिकेट वर्गीकरण में सीमित ओवरों के मैच शामिल होते हैं जिसमें घरेलू या अंतरराष्ट्रीय स्तर पर खेले जाने वाले 40 या 50-ओवर-प्रति-पक्ष प्रारूप शामिल होते हैं।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
+      "category": "Awards & Honours",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "President Droupadi Murmu Confers Pradhan Mantri Rashtriya Bal Puraskar on 22 Children",
+      "title_hi": "राष्ट्रपति द्रौपदी मुर्मु ने 22 बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार प्रदान किया",
+      "details": "• Event Date & Context: 26 Dec 2026 — President Droupadi Murmu conferred the prestigious Pradhan Mantri Rashtriya Bal Puraskar upon 22 exceptional children in recognition of their extraordinary achievements.\n• Major Highlights & Figures: The awards span multiple categories including bravery, social service, innovation, sports, art, and culture, honoring young achievers from diverse states and Union Territories.\n• Significance / Impact: The award acknowledges the remarkable talents and public service contributions of children, inspiring youth nationwide toward civic engagement and excellence.\n• Exam Point: The Pradhan Mantri Rashtriya Bal Puraskar is instituted by the Ministry of Women and Child Development, Government of India.\n• Additional Facts:\n➤ President Droupadi Murmu conferred the Pradhan Mantri Rashtriya Bal Puraskar upon 22 exceptional children.\n➤ The Pradhan Mantri Rashtriya Bal Puraskar is instituted by the Ministry of Women and Child Development, Government of India.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — राष्ट्रपति द्रौपदी मुर्मु ने उनकी असाधारण उपलब्धियों के मान्यता स्वरूप 22 असाधारण बच्चों को प्रतिष्ठित प्रधानमंत्री राष्ट्रीय बाल पुरस्कार प्रदान किया।\n• प्रमुख तथ्य व आँकड़े: ये पुरस्कार बहादुरी, समाज सेवा, नवाचार, खेल, कला और संस्कृति सहित कई श्रेणियों में प्रदान किए गए हैं, जिसमें विभिन्न राज्यों और केंद्र शासित प्रदेशों के युवा achievers को सम्मानित किया गया है।\n• महत्व व प्रभाव: यह पुरस्कार बच्चों की उल्लेखनीय प्रतिभाओं और जनसेवा के योगदान को स्वीकार करता है, और देश भर के युवाओं को नागरिक जुड़ाव और उत्कृष्टता की ओर प्रेरित करता है।\n• परीक्षा बिंदु: प्रधानमंत्री राष्ट्रीय बाल पुरस्कार भारत सरकार के महिला एवं बाल विकास मंत्रालय द्वारा स्थापित किया गया है।\n• अतिरिक्त तथ्य:\n➤ राष्ट्रपति द्रौपदी मुर्मु ने 22 असाधारण बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार प्रदान किया।\n➤ प्रधानमंत्री राष्ट्रीय बाल पुरस्कार भारत सरकार के महिला एवं बाल विकास मंत्रालय द्वारा स्थापित किया गया है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "राष्ट्रपति द्रौपदी मुर्मु ने 22 बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार प्रदान किया",
+      "additional_facts": [
+        "President Droupadi Murmu conferred the Pradhan Mantri Rashtriya Bal Puraskar upon 22 exceptional children.",
+        "The Pradhan Mantri Rashtriya Bal Puraskar is instituted by the Ministry of Women and Child Development, Government of India."
+      ],
+      "additional_facts_hi": [
+        "राष्ट्रपति द्रौपदी मुर्मु ने 22 असाधारण बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार प्रदान किया।",
+        "प्रधानमंत्री राष्ट्रीय बाल पुरस्कार भारत सरकार के महिला एवं बाल विकास मंत्रालय द्वारा स्थापित किया गया है।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "RBI Opens New Recovery Route Allowing Foreign Litigation Funders for Bad Loans",
+      "title_hi": "RBI ने विदेशी मुक़दमा वित्तपोषकों को एनपीए वसूली की अनुमति देने वाला नया मार्ग खोला",
+      "details": "• Event Date & Context: 26 Dec 2026 — The Reserve Bank of India (RBI) introduced a novel framework permitting foreign litigation funders to assist Indian banks in recovering sticky non-performing assets (NPAs).\n• Major Highlights & Figures: Under this mechanism, specialized third-party litigation funders can finance legal battles and asset recovery proceedings globally where defaulting borrowers hold overseas assets.\n• Significance / Impact: This policy shift aims to enhance recovery rates for Indian lenders by tapping into international legal jurisdictions and financial resources to trace complex offshore wealth.\n• Exam Point: The Reserve Bank of India (RBI) was established on April 1, 1935, under the Reserve Bank of India Act, 1934, with its central office in Mumbai.\n• Additional Facts:\n➤ The Reserve Bank of India (RBI) introduced a framework permitting foreign litigation funders to assist Indian banks in recovering non-performing assets (NPAs).\n➤ The Reserve Bank of India (RBI) was established on April 1, 1935, under the Reserve Bank of India Act, 1934, with its central office in Mumbai.\n• Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — भारतीय रिजर्व बैंक (RBI) ने विदेशी मुकदमेबाजी फंडर्स को भारतीय बैंकों को फंसे हुए गैर-निष्पादित संपत्तियों (NPA) को वसूलने में मदद करने की अनुमति देने वाला एक नया ढांचा पेश किया है।\n• प्रमुख तथ्य व आँकड़े: इस तंत्र के तहत, विशेष तीसरे पक्ष के मुकदमेबाजी फंडर्स वैश्विक स्तर पर कानूनी लड़ाइयों और संपत्ति की वसूली की कार्यवाही को वित्तपोषित कर सकते हैं जहां डिफ़ॉल्ट करने वाले उधारकर्ताओं के पास विदेशी संपत्ति है।\n• महत्व व प्रभाव: इस नीतिगत बदलाव का उद्देश्य जटिल अपतटीय संपत्तियों का पता लगाने के लिए अंतरराष्ट्रीय कानूनी क्षेत्राधिकारों और वित्तीय संसाधनों का उपयोग करके भारतीय ऋणदाताओं के लिए वसूली दरों को बढ़ाना है।\n• परीक्षा बिंदु: भारतीय रिजर्व बैंक (RBI) की स्थापना 1 अप्रैल 1935 को भारतीय रिजर्व बैंक अधिनियम, 1934 के तहत मुंबई में इसके केंद्रीय कार्यालय के साथ की गई थी।\n• अतिरिक्त तथ्य:\n➤ भारतीय रिजर्व बैंक (RBI) ने विदेशी मुकदमेबाजी फंडर्स को भारतीय बैंकों को गैर-निष्पादित संपत्तियों (NPA) को वसूलने में मदद करने की अनुमति देने वाला एक ढांचा पेश किया।\n➤ भारतीय रिजर्व बैंक (RBI) की स्थापना 1 अप्रैल 1935 को भारतीय रिजर्व बैंक अधिनियम, 1934 के तहत मुंबई में इसके केंद्रीय कार्यालय के साथ की गई थी।\n• आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "RBI ने विदेशी मुक़दमा वित्तपोषकों को एनपीए वसूली की अनुमति देने वाला नया मार्ग खोला",
+      "additional_facts": [
+        "The Reserve Bank of India (RBI) introduced a framework permitting foreign litigation funders to assist Indian banks in recovering non-performing assets (NPAs).",
+        "The Reserve Bank of India (RBI) was established on April 1, 1935, under the Reserve Bank of India Act, 1934, with its central office in Mumbai."
+      ],
+      "additional_facts_hi": [
+        "भारतीय रिजर्व बैंक (RBI) ने विदेशी मुकदमेबाजी फंडर्स को भारतीय बैंकों को गैर-निष्पादित संपत्तियों (NPA) को वसूलने में मदद करने की अनुमति देने वाला एक ढांचा पेश किया।",
+        "भारतीय रिजर्व बैंक (RBI) की स्थापना 1 अप्रैल 1935 को भारतीय रिजर्व बैंक अधिनियम, 1934 के तहत मुंबई में इसके केंद्रीय कार्यालय के साथ की गई थी।"
+      ],
+      "official_source_url": "https://www.rbi.org.in/",
+      "official_source_domain": "rbi.org.in",
+      "official_source_urls": [
+        "https://www.rbi.org.in/",
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "rbi.org.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "26 Dec 2026",
       "region": "India",
       "category": "National Events",
       "source_badge": "CA",
@@ -3180,23 +3716,23 @@
       "is_haryana_roster": false,
       "title": "Avalanche Hits Gurez Subdivision in Bandipora",
       "title_hi": "बांदीपोरा के गुरेज उपखंड में हिमस्खलन",
-      "details": "• Event Date & Context: 26 Dec 2026 — At least three people were killed and a seven-year-old girl went missing following an avalanche that struck Angayikot village in the Tulail area of Gurez subdivision in north Kashmir.\n• Major Highlights & Figures: The severe avalanche completely damaged at least eight residential houses in the remote village, triggering immediate rescue operations by local authorities.\n• Significance / Impact: Highlights the extreme vulnerability of high-altitude Himalayan settlements during heavy winter snowfalls and adverse weather conditions.\n• Exam Point: Gurez subdivision is situated in the Bandipora district of Jammu and Kashmir, known for frequent winter avalanches.\n• Additional Facts:\n➤ An avalanche struck Angayikot village in the Tulail area of Gurez subdivision.\n➤ Gurez subdivision is situated in the Bandipora district of Jammu and Kashmir.\n➤ The high-altitude Himalayan region is highly vulnerable to severe winter avalanches.\n• Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — उत्तर कश्मीर के बांदीपोरा जिले के गुरेज उपखंड के तुैल क्षेत्र स्थित अंगायिकोट गांव में एक भारी हिमस्खलन की चपेट में आने से कम से कम तीन लोगों की मौत हो गई और एक सात साल की बच्ची लापता हो गई।\n• प्रमुख तथ्य व आँकड़े: इस भीषण हिमस्खलन के कारण दूरदराज के इस गांव में कम से कम आठ रिहायशी मकान पूरी तरह क्षतिग्रस्त हो गए, जिसके बाद स्थानीय प्रशासन द्वारा तुरंत राहत और बचाव कार्य शुरू किए गए।\n• महत्व व प्रभाव: यह घटना सर्दियों में भारी बर्फबारी और प्रतिकूल मौसम के दौरान उच्च हिमालयी बस्तियों की अत्यधिक संवेदनशीलता को उजागर करती है।\n• परीक्षा बिंदु: गुरेज उपखंड जम्मू-कश्मीर के बांदीपोरा जिले में स्थित है, जो सर्दियों में लगातार आने वाले हिमस्खलन के लिए जाना जाता है।\n• अतिरिक्त तथ्य:\n➤ गुरेज उपखंड के तुैल क्षेत्र स्थित अंगायिकोट गांव में भारी हिमस्खलन की घटना घटी।\n➤ गुरेज उपखंड जम्मू-कश्मीर के बांदीपोरा जिले में स्थित है।\n➤ यह उच्च हिमालयी क्षेत्र सर्दियों में भीषण हिमस्खलन के प्रति अत्यधिक संवेदनशील है।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details": "• Event Date & Context: 26 Dec 2026 — An avalanche struck Angayikot village in the Tulail area of Gurez subdivision, north Kashmir, causing three deaths and one missing child.\n• Major Highlights & Figures: The disaster completely damaged at least eight residential houses in the remote village, prompting immediate rescue operations by local authorities.\n• Significance / Impact: It highlights the extreme vulnerability of high-altitude Himalayan settlements during heavy winter snowfalls and adverse weather conditions.\n• Exam Point: Gurez subdivision is situated in the Bandipora district of Jammu and Kashmir, known for frequent winter avalanches.\n• Additional Facts:\n➤ An avalanche struck Angayikot village in the Tulail area of Gurez subdivision.\n➤ Gurez subdivision is situated in the Bandipora district of Jammu and Kashmir.\n➤ At least eight residential houses were completely damaged in the remote village.\n• Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — उत्तर कश्मीर के गुरेज उपखंड के तुैल क्षेत्र स्थित अंगायिकोट गांव में हिमस्खलन से तीन लोगों की मौत और एक बच्ची लापता हुई।\n• प्रमुख तथ्य व आँकड़े: इस आपदा में दूरदराज के गांव के कम से कम आठ रिहायशी मकान पूरी तरह क्षतिग्रस्त हुए, जिससे स्थानीय प्रशासन द्वारा तुरंत बचाव कार्य शुरू किए गए।\n• महत्व व प्रभाव: यह घटना सर्दियों में भारी बर्फबारी और प्रतिकूल मौसम के दौरान उच्च हिमालयी बस्तियों की अत्यधिक संवेदनशीलता को उजागर करती है।\n• परीक्षा बिंदु: गुरेज उपखंड जम्मू-कश्मीर के बांदीपोरा जिले में स्थित है, जो सर्दियों में लगातार आने वाले हिमस्खलन के लिए जाना जाता है।\n• अतिरिक्त तथ्य:\n➤ गुरेज उपखंड के तुैल क्षेत्र स्थित अंगायिकोट गांव में हिमस्खलन की घटना घटी।\n➤ गुरेज उपखंड जम्मू-कश्मीर के बांदीपोरा जिले में स्थित है।\n➤ इस आपदा में कम से कम आठ रिहायशी मकान पूरी तरह क्षतिग्रस्त हो गए।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "lang_hi": "बांदीपोरा के गुरेज उपखंड में हिमस्खलन",
       "additional_facts": [
         "An avalanche struck Angayikot village in the Tulail area of Gurez subdivision.",
         "Gurez subdivision is situated in the Bandipora district of Jammu and Kashmir.",
-        "The high-altitude Himalayan region is highly vulnerable to severe winter avalanches."
+        "At least eight residential houses were completely damaged in the remote village."
       ],
       "additional_facts_hi": [
-        "गुरेज उपखंड के तुैल क्षेत्र स्थित अंगायिकोट गांव में भारी हिमस्खलन की घटना घटी।",
+        "गुरेज उपखंड के तुैल क्षेत्र स्थित अंगायिकोट गांव में हिमस्खलन की घटना घटी।",
         "गुरेज उपखंड जम्मू-कश्मीर के बांदीपोरा जिले में स्थित है।",
-        "यह उच्च हिमालयी क्षेत्र सर्दियों में भीषण हिमस्खलन के प्रति अत्यधिक संवेदनशील है।"
+        "इस आपदा में कम से कम आठ रिहायशी मकान पूरी तरह क्षतिग्रस्त हो गए।"
       ],
-      "official_source_url": "https://indiacode.gov.in",
+      "official_source_url": "https://indiacode.gov.in/",
       "official_source_domain": "indiacode.gov.in",
       "official_source_urls": [
-        "https://indiacode.gov.in",
+        "https://indiacode.gov.in/",
         "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
         "https://www.india.gov.in/"
       ],
@@ -3209,7 +3745,7 @@
         {
           "domain": "indiacode.gov.in",
           "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
+          "url": "https://indiacode.gov.in/"
         },
         {
           "domain": "pib.gov.in",
@@ -3223,9 +3759,9 @@
         }
       ],
       "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
         "The Hindu"
       ],
@@ -3297,17 +3833,17 @@
       "is_haryana_roster": false,
       "title": "Bombay High Court Permitted 23-Week Pregnancy Termination",
       "title_hi": "बॉम्बे उच्च कोर्ट ने 23 सप्ताह के गर्भपात की अनुमति दी",
-      "details": "• Event Date & Context: 26 Dec 2026 — A three-judge Bench of the Bombay High Court permitted a woman to terminate her 23-week pregnancy after reviewing medical and legal parameters.\n• Major Highlights & Figures: The larger Bench held that the order of a previous two-judge Bench denying her relief lacked proper legal grounding and expressed serious concern over the hospital's handling of the petitioner's request.\n• Significance / Impact: Reinforces reproductive rights and clarifies judicial interpretation concerning the Medical Termination of Pregnancy (MTP) Act frameworks.\n• Exam Point: The Medical Termination of Pregnancy (MTP) Act governs legal abortion limits in India, subject to judicial interventions for exceptional cases.\n• Additional Facts:\n➤ A three-judge Bench of the Bombay High Court permitted a 23-week pregnancy termination.\n➤ The ruling addressed and rectified the order of a previous two-judge Bench.\n➤ Legal abortion limits in India are governed by the Medical Termination of Pregnancy (MTP) Act.\n• Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — बॉम्बे उच्च न्यायालय की तीन न्यायाधीशों की एक पीठ ने चिकित्सा और कानूनी मापदंडों की समीक्षा के बाद एक महिला को 23 सप्ताह के गर्भ को समाप्त करने की अनुमति दे दी।\n• प्रमुख तथ्य व आँकड़े: वृहद पीठ ने फैसला सुनाया कि राहत देने से इनकार करने वाली पिछली दो-न्यायाधीशों की पीठ के आदेश में उचित कानूनी आधार का अभाव था और उसने याचिकाकर्ता के अनुरोध को संभालने के तरीके पर अस्पताल की कार्यप्रणाली पर गंभीर चिंता व्यक्त की।\n• महत्व व प्रभाव: यह निर्णय reproductive rights (प्रजनन अधिकारों) को मजबूत करता है और मेडिकल टर्मिनेशन ऑफ प्रेगनेंसी (MTP) अधिनियम के दायरे से जुड़े न्यायिक दृष्टिकोण को स्पष्ट करता है।\n• परीक्षा बिंदु: भारत में गर्भपात की कानूनी सीमाएं मेडिकल टर्मिनेशन ऑफ प्रेगनेंसी (MTP) अधिनियम द्वारा नियंत्रित होती हैं, जिन पर असाधारण मामलों में अदालतें निर्णय देती हैं।\n• अतिरिक्त तथ्य:\n➤ बॉम्बे उच्च न्यायालय की तीन न्यायाधीशों की पीठ ने 23 सप्ताह के गर्भपात की अनुमति दी।\n➤ इस फैसले ने पिछली दो-न्यायाधीशों की पीठ के आदेश की कानूनी समीक्षा की।\n➤ भारत में गर्भपात की कानूनी सीमाएं मेडिकल टर्मिनेशन ऑफ प्रेगनेंसी (MTP) अधिनियम द्वारा नियंत्रित होती हैं।\n• आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
+      "details": "• Event Date & Context: 26 Dec 2026 — A three-judge Bench of the Bombay High Court permitted a woman to terminate her 23-week pregnancy following medical and legal reviews.\n• Major Highlights & Figures: The larger Bench ruled that a previous two-judge Bench order denying relief lacked legal grounding and criticized the hospital's handling of the petitioner's request.\n• Significance / Impact: Reinforces reproductive autonomy and clarifies judicial interpretation concerning the Medical Termination of Pregnancy (MTP) Act frameworks.\n• Exam Point: The Medical Termination of Pregnancy (MTP) Act governs legal abortion limits in India, subject to judicial intervention in exceptional cases.\n• Additional Facts:\n➤ A three-judge Bench of the Bombay High Court permitted the 23-week pregnancy termination.\n➤ The ruling reviewed and corrected the order issued by a previous two-judge Bench.\n➤ Legal abortion limits in India are regulated by the Medical Termination of Pregnancy (MTP) Act.\n• Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — बॉम्बे उच्च न्यायालय की तीन-न्यायाधीशों की पीठ ने चिकित्सा व कानूनी समीक्षा के बाद महिला को 23 सप्ताह के गर्भ को समाप्त करने की अनुमति दी।\n• प्रमुख तथ्य व आँकड़े: वृहद पीठ ने फैसला सुनाया कि राहत से इनकार करने वाली पूर्व पीठ के आदेश में कानूनी आधार का अभाव था और अस्पताल की कार्यप्रणाली पर चिंता जताई।\n• महत्व व प्रभाव: यह प्रजनन अधिकारों को मजबूत करता है तथा मेडिकल टर्मिनेशन ऑफ प्रेगनेंसी (MTP) अधिनियम के दायरे से जुड़े न्यायिक दृष्टिकोण को स्पष्ट करता है।\n• परीक्षा बिंदु: भारत में गर्भपात की कानूनी सीमाएं मेडिकल टर्मिनेशन ऑफ प्रेगनेंसी (MTP) अधिनियम द्वारा नियंत्रित होती हैं, जिन पर असाधारण मामलों में अदालतें निर्णय देती हैं।\n• अतिरिक्त तथ्य:\n➤ बॉम्बे उच्च न्यायालय की तीन-न्यायाधीशों की पीठ ने 23 सप्ताह के गर्भपात की अनुमति दी।\n➤ इस फैसले ने पिछली दो-न्यायाधीशों की पीठ के आदेश की कानूनी समीक्षा कर उसे सुधारा।\n➤ भारत में गर्भपात की कानूनी सीमाएं मेडिकल टर्मिनेशन ऑफ प्रेगनेंसी (MTP) अधिनियम द्वारा नियंत्रित होती हैं।\n• आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in/",
       "lang_hi": "बॉम्बे उच्च कोर्ट ने 23 सप्ताह के गर्भपात की अनुमति दी",
       "additional_facts": [
-        "A three-judge Bench of the Bombay High Court permitted a 23-week pregnancy termination.",
-        "The ruling addressed and rectified the order of a previous two-judge Bench.",
-        "Legal abortion limits in India are governed by the Medical Termination of Pregnancy (MTP) Act."
+        "A three-judge Bench of the Bombay High Court permitted the 23-week pregnancy termination.",
+        "The ruling reviewed and corrected the order issued by a previous two-judge Bench.",
+        "Legal abortion limits in India are regulated by the Medical Termination of Pregnancy (MTP) Act."
       ],
       "additional_facts_hi": [
-        "बॉम्बे उच्च न्यायालय की तीन न्यायाधीशों की पीठ ने 23 सप्ताह के गर्भपात की अनुमति दी।",
-        "इस फैसले ने पिछली दो-न्यायाधीशों की पीठ के आदेश की कानूनी समीक्षा की।",
+        "बॉम्बे उच्च न्यायालय की तीन-न्यायाधीशों की पीठ ने 23 सप्ताह के गर्भपात की अनुमति दी।",
+        "इस फैसले ने पिछली दो-न्यायाधीशों की पीठ के आदेश की कानूनी समीक्षा कर उसे सुधारा।",
         "भारत में गर्भपात की कानूनी सीमाएं मेडिकल टर्मिनेशन ऑफ प्रेगनेंसी (MTP) अधिनियम द्वारा नियंत्रित होती हैं।"
       ],
       "official_source_url": "https://www.mohfw.gov.in/",
@@ -3315,7 +3851,7 @@
       "official_source_urls": [
         "https://www.mohfw.gov.in/",
         "https://www.icmr.gov.in/",
-        "https://indiacode.gov.in"
+        "https://indiacode.gov.in/"
       ],
       "official_source_domains": [
         "mohfw.gov.in",
@@ -3336,13 +3872,13 @@
         {
           "domain": "indiacode.gov.in",
           "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
+          "url": "https://indiacode.gov.in/"
         }
       ],
       "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in/",
       "verified_sources": [
         "The Hindu"
       ],
@@ -3488,11 +4024,11 @@
       "lang_hi": "रोहतक बाईपास मुठभेड़ में मिलन ढाबा गोलीबारी के आरोपी का ढेर होना",
       "additional_facts": [
         "Haryana Police neutralized the fifth accused shooter, Lovepreet, in an encounter on the Rohtak Bypass.",
-        "The encounter was linked to the Milan Hotel/Dhaba shootout case."
+        "The encounter was linked to the Milan Hotel/Dhaba shootout case monitored under special Haryana anti-gangster operations."
       ],
       "additional_facts_hi": [
         "हरियाणा पुलिस ने रोहतक बाईपास पर हुई मुठभेड़ में शूटर लवप्रीत को ढेर कर दिया।",
-        "यह मुठभेड़ मिलन होटल/ढाबा गोलीबारी मामले से जुड़ी हुई थी।"
+        "यह मुठभेड़ विशेष हरियाणा एंटी-गैंगस्टर अभियानों के तहत निगरानी में रखे गए मिलन होटल/ढाबा गोलीबारी मामले से जुड़ी हुई थी।"
       ],
       "official_source_url": "http://yas.gov.in/",
       "official_source_domain": "yas.gov.in",
@@ -3534,8 +4070,8 @@
       "cross_verified": false,
       "question": "Which accused was neutralized by the Haryana Police in December 2026 on the Rohtak Bypass in connection with the Milan Hotel/Dhaba shootout case?",
       "question_hi": "मिलन होटल/ढाबा गोलीबारी मामले के संबंध में दिसंबर 2026 में हरियाणा पुलिस द्वारा रोहतक बाईपास पर किस आरोपी को ढेर किया गया था?",
-      "answer": "The fifth accused shooter, Lovepreet, was neutralized by the Haryana Police in an encounter on the Rohtak Bypass in connection with the Milan Hotel/Dhaba shootout case.",
-      "answer_hi": "मिलन होटल/ढाबा गोलीबारी मामले के सिलसिले में हरियाणा पुलिस द्वारा रोहतक बाईपास पर हुई मुठभेड़ में पांचवें आरोपी शूटर लवप्रीत को ढेर कर दिया गया था।"
+      "answer": "The fifth accused shooter, Lovepreet, belonging to Rohtak district, was neutralized by the Haryana Police in an encounter on the Rohtak Bypass on 26 December 2026 in connection with the Milan Hotel/Dhaba shootout case.",
+      "answer_hi": "मिलन होटल/ढाबा गोलीबारी मामले के सिलसिले में 26 दिसंबर 2026 को हरियाणा पुलिस द्वारा रोहतक बाईपास पर हुई मुठभेड़ में रोहतक जिले के पांचवें आरोपी शूटर लवप्रीत को ढेर कर दिया गया था।"
     },
     {
       "date": "26 Dec 2026",
@@ -3635,10 +4171,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3744,8 +4278,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -3863,127 +4399,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "region": "Haryana",
-      "category": "Governance & Administration",
-      "source_badge": "CA",
-      "is_pib": false,
-      "no_word_cap": true,
-      "is_haryana_roster": false,
-      "title": "Haryana Government Reshuffles 12 IPS Officers, Appoints ATS Chief and Promotes Two to DGP",
-      "title_hi": "हरियाणा सरकार ने 12 आईपीएस अधिकारियों का फेरबदल किया, एटीएस प्रमुख नियुक्त किया और दो को डीजीपी पदोन्नत किया",
-      "details": "• Event Date & Context: 25 Dec 2026 — The Haryana government executed a major administrative reshuffle transferring 12 IPS and 2 HPS officers through the Home Department, including two DGP promotions and new ATS postings.\n• Major Highlights & Figures: Senior officers Dr. CS Rao and Charu Bali were promoted to DGP, while Maneesh Chaudhary took charge as the new ATS Chief, optimizing command wings across ranges and commissionerates.\n• Significance / Impact: The strategic posting fortifies state intelligence, counter-terrorism via the ATS, and streamlines supervisory control, directly impacting district-level policing strategies and operational readiness.\n• Exam Point: Vital for HSSC, HCS, and Haryana Police exams regarding top-level police cadre restructuring, DGP promotions, and specialized wings governed under Article 309 and 312.\n• Official Website: https://csharyana.gov.in/, https://www.haryana.gov.in/, https://www.meity.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 25 Dec 2026 — हरियाणा सरकार ने गृह विभाग के माध्यम से 12 आईपीएस और 2 एचपीएस अधिकारियों का तबादला करते हुए बड़ा प्रशासनिक फेरबदल किया, जिसमें दो डीजीपी पदोन्नतियां शामिल हैं।\n• प्रमुख तथ्य व आँकड़े: वरिष्ठ अधिकारियों डॉ. सीएस राव और चारू बाली को DGP बनाया गया और मनीष चौधरी को नया एटीएस प्रमुख नियुक्त किया गया, जिससे रेंज और कमिश्नरेट की व्यवस्था मजबूत हुई।\n• महत्व व प्रभाव: इस रणनीतिक तैनाती का उद्देश्य खुफिया जानकारी, एटीएस के माध्यम से आतंकवाद विरोधी ढांचे को मजबूत करना और जिला स्तरीय पुलिसिंग व कार्यकुशलता को बेहतर बनाना है।\n• परीक्षा बिंदु: HSSC, HCS और हरियाणा पुलिस परीक्षाओं के लिए शीर्ष पुलिस काडर पुनर्गठन, DGP पदोन्नति और अनुच्छेद 309 व 312 के तहत आने वाली विशेष विंग से संबंधित महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://www.haryana.gov.in/, https://www.meity.gov.in/",
-      "lang_hi": "हरियाणा सरकार ने 12 आईपीएस अधिकारियों का फेरबदल किया, एटीएस प्रमुख नियुक्त किया और दो को डीजीपी पदोन्नत किया",
-      "additional_facts": [
-        "The Haryana Police was established on November 1, 1966, following the bifurcation of Punjab.",
-        "The Indian Police Service (IPS) was established under Article 312 of the Constitution of India.",
-        "The Sardar Vallabhbhai Patel National Police Academy (SVPNPA) is located in Hyderabad."
-      ],
-      "additional_facts_hi": [
-        "पंजाब के विभाजन के बाद हरियाणा पुलिस की स्थापना 1 नवंबर 1966 को हुई थी।",
-        "भारतीय पुलिस सेवा (IPS) की स्थापना भारतीय संविधान के अनुच्छेद 312 के तहत की गई थी।",
-        "सदर वल्लभभाई पटेल राष्ट्रीय पुलिस अकादमी (SVPNPA) हैदराबाद में स्थित है।"
-      ],
-      "official_source_url": "https://csharyana.gov.in/",
-      "official_source_domain": "csharyana.gov.in",
-      "official_source_urls": [
-        "https://csharyana.gov.in/",
-        "https://www.haryana.gov.in/",
-        "https://www.meity.gov.in/"
-      ],
-      "official_source_domains": [
-        "csharyana.gov.in",
-        "haryana.gov.in",
-        "meity.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "csharyana.gov.in",
-          "label": "www.csharyana.gov.in",
-          "url": "https://csharyana.gov.in/"
-        },
-        {
-          "domain": "haryana.gov.in",
-          "label": "www.haryana.gov.in",
-          "url": "https://www.haryana.gov.in/"
-        },
-        {
-          "domain": "meity.gov.in",
-          "label": "www.meity.gov.in",
-          "url": "https://www.meity.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://csharyana.gov.in/, https://www.haryana.gov.in/, https://www.meity.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://www.haryana.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false,
-      "merged_updated": true,
-      "event_date": "25 Dec 2026"
-    },
-    {
-      "date": "25 Dec 2026",
-      "region": "Haryana",
-      "category": "Tourism & Infrastructure",
-      "source_badge": "CA",
-      "is_pib": false,
-      "no_word_cap": true,
-      "is_haryana_roster": false,
-      "title": "Kurukshetra Saraswati Riverfront Development and Inauguration",
-      "title_hi": "कुरुक्षेत्र सरस्वती रिवरफ्रंट विकास और उद्घाटन",
-      "details": "• Event Date & Context: Dec 2025/2026 — Haryana CM inaugurated the Saraswati riverfront project in Pipli, Kurukshetra, featuring boating facilities, modern cafeterias, and landscaped pathways.\n• Major Highlights & Figures: Rejuvenates the mythical Saraswati basin with ghats, aesthetic infrastructure, recreational spaces, and water conservation structures for ecological restoration.\n• Significance / Impact: Boosts religious heritage tourism in Kurukshetra, generating local employment, fostering regional economic growth, and driving environmental consciousness.\n• Exam Point: HSHDB oversees revival initiatives tied to the sacred Saraswati river basin and Mahabharata history in Kurukshetra.\n• Official Website: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.isro.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: दिसंबर 2025/2026 — हरियाणा के सीएम ने कुरुक्षेत्र के पिपली में बोटिंग, कैफेटेरिया और लैंडस्केप मार्गों से युक्त सरस्वती रिवरफ्रंट प्रोजेक्ट का उद्घाटन किया।\n• प्रमुख तथ्य व आँकड़े: इसमें पारिस्थितिक पुनरुद्धार और जल संरक्षण के लिए घाट, सौंदर्य ढांचे और मनोरंजक स्थान शामिल हैं।\n• महत्व व प्रभाव: कुरुक्षेत्र में धार्मिक पर्यटन को बढ़ावा मिलता है, जिससे स्थानीय रोजगार, क्षेत्रीय आर्थिक विकास और पर्यावरण जागरूकता को प्रोत्साहन मिलता है।\n• परीक्षा बिंदु: हरियाणा सरस्वती हेरिटेज डेवलपमेंट बोर्ड (HSHDB) पौराणिक सरस्वती नदी बेसिन पुनरुद्धार पहलों की देखरेख करता है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.isro.gov.in/",
-      "lang_hi": "कुरुक्षेत्र सरस्वती रिवरफ्रंट विकास और उद्घाटन",
-      "additional_facts": [
-        "Kurukshetra is famously known as the Land of the Bhagavad Gita and the site of the Mahabharata war.",
-        "The Saraswati River is traditionally considered a sacred holy river in Vedic literature, originating from the Himalayas."
-      ],
-      "additional_facts_hi": [],
-      "official_source_url": "https://www.haryana.gov.in/",
-      "official_source_domain": "haryana.gov.in",
-      "official_source_urls": [
-        "https://www.haryana.gov.in/",
-        "https://www.education.gov.in/",
-        "https://www.isro.gov.in/"
-      ],
-      "official_source_domains": [
-        "haryana.gov.in",
-        "education.gov.in",
-        "isro.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "haryana.gov.in",
-          "label": "www.haryana.gov.in",
-          "url": "https://www.haryana.gov.in/"
-        },
-        {
-          "domain": "education.gov.in",
-          "label": "www.education.gov.in",
-          "url": "https://www.education.gov.in/"
-        },
-        {
-          "domain": "isro.gov.in",
-          "label": "www.isro.gov.in",
-          "url": "https://www.isro.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.isro.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.isro.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
-      "cross_verified": false,
-      "merged_updated": true,
-      "event_date": "25 Dec 2026"
-    },
-    {
-      "date": "25 Dec 2026",
       "region": "India",
       "category": "Economy & Banking",
       "source_badge": "CA",
@@ -4032,8 +4447,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.indiabudget.gov.in/, https://www.niti.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.indiabudget.gov.in/, https://www.niti.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026",
       "merged_updated": true
@@ -4117,10 +4534,11 @@
       "lang_hi": "RBI ने विलंबित उलटफेर के लिए मुआवजा अनिवार्य किया और ऋण समापन अंतराल का समाधान किया",
       "additional_facts": [
         "The Reserve Bank of India was established on April 1, 1935, following the recommendations of the Hilton Young Commission.",
-        "The central office of the RBI was initially established in Kolkata but was permanently moved to Mumbai in 1937."
+        "The central office of the RBI was initially established in Kolkata but was permanently moved to Mumbai in 1937 under the RBI Act, 1934."
       ],
       "additional_facts_hi": [
-        "RBI का केंद्रीय कार्यालय शुरू में कोलकाता में स्थापित किया गया था लेकिन 1937 में इसे स्थायी रूप से मुंबई स्थानांतरित कर दिया गया था।"
+        "भारतीय रिजर्व बैंक की स्थापना 1 अप्रैल 1935 को हिल्टन यंग आयोग की सिफारिशों के आधार पर की गई थी।",
+        "RBI का केंद्रीय कार्यालय शुरू में कोलकाता में स्थापित किया गया था लेकिन RBI अधिनियम, 1934 के तहत 1937 में इसे स्थायी रूप से मुंबई स्थानांतरित कर दिया गया था।"
       ],
       "official_source_url": "https://www.education.gov.in/",
       "official_source_domain": "education.gov.in",
@@ -4156,16 +4574,17 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true,
       "event_date": "25 Dec 2026",
       "question": "What is the penalty mandated by the Reserve Bank of India (RBI) in December 2026 for delayed failed digital payment reversals, and what was the five-year low figure for bank loan write-offs?",
       "question_hi": "दिसंबर 2026 में विफल डिजिटल भुगतान उलटफेर में देरी के लिए भारतीय रिजर्व बैंक (RBI) द्वारा क्या जुर्माना अनिवार्य किया गया था, और बैंक ऋण बट्टे खाते में डालने का पांच साल का निचला आंकड़ा क्या था?",
-      "answer": "The Reserve Bank of India mandated Rs 100 daily financial compensation for delayed failed digital payment reversals, and bank loan write-offs dropped to a five-year low of ₹1.36 lakh crore in FY 2025-26.",
-      "answer_hi": "भारतीय रिजर्व बैंक ने विफल डिजिटल भुगतान उलटफेर में देरी के लिए 100 रुपये प्रतिदिन का वित्तीय मुआवजा अनिवार्य किया, और वित्त वर्ष 2025-26 में बैंक ऋण बट्टे खाते में डालने की राशि घटकर पांच साल के निचले स्तर ₹1.36 लाख करोड़ पर आ गई।"
+      "answer": "The Reserve Bank of India (HQ: Mumbai; Governor: Shaktikanta Das) mandated Rs 100 daily financial compensation for delayed failed digital payment reversals in December 2026, and bank loan write-offs dropped to a five-year low of ₹1.36 lakh crore in FY 2025-26.",
+      "answer_hi": "भारतीय रिजर्व बैंक (मुख्यालय: मुंबई; गवर्नर: शक्तिकांत दास) ने दिसंबर 2026 में विफल डिजिटल भुगतान उलटफेर में देरी के लिए 100 रुपये प्रतिदिन का वित्तीय मुआवजा अनिवार्य किया, और वित्त वर्ष 2025-26 में बैंक ऋण बट्टे खाते में डालने की राशि घटकर पांच साल के निचले स्तर ₹1.36 लाख करोड़ पर आ गई।"
     },
     {
       "date": "25 Dec 2026",
@@ -4289,59 +4708,6 @@
     {
       "date": "25 Dec 2026",
       "region": "India",
-      "category": "Economy & Banking",
-      "source_badge": "CA",
-      "is_pib": false,
-      "no_word_cap": true,
-      "is_haryana_roster": false,
-      "title": "Union Cabinet Approves Revamped Model Bilateral Investment Treaty to Boost Foreign Direct Investment",
-      "title_hi": "केंद्रीय मंत्रिमंडल ने प्रत्यक्ष विदेशी निवेश को बढ़ावा देने के लिए संशोधित मॉडल द्विपक्षीय निवेश संधि को दी मंजूरी",
-      "details": "• Event Date & Context: 25 Dec 2026 — The Union Cabinet formally approved a revamped model Bilateral Investment Treaty (BIT), which replaces the older text that was originally approved by the Union Cabinet headed by Prime Minister Narendra Modi in 2015.\n• Major Highlights & Figures: The updated treaty framework is engineered to accelerate the resolution of foreign investor disputes, provide robust legal safeguards, enhance investor confidence, and catalyze a substantial influx of Foreign Direct Investment (FDI) into diverse sectors of the Indian economy.\n• Significance / Impact: By balancing investor protection with the state's sovereign right to regulate, this strategic modification addresses modern economic challenges and aligns India's international trade agreements with contemporary global standards.\n• Exam Point: Crucial for UPSC and banking exams covering international trade, Bilateral Investment Treaties (BITs), FDI policies, and economic reforms.\n• Additional Facts:\n➤ Bilateral Investment Treaties (BITs) are reciprocal agreements between two countries to promote and protect foreign investments in each other's territories.\n➤ India's first Bilateral Investment Promotion and Protection Agreement (BIPA) was signed with the United Kingdom in 1994.\n• Official Website: https://www.mod.gov.in/, https://www.commerce.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 25 Dec 2026 — केंद्रीय मंत्रिमंडल ने औपचारिक रूप से एक संशोधित मॉडल द्विपक्षीय निवेश संधि (BIT) को मंजूरी दी, जो प्रधानमंत्री नरेंद्र मोदी की अध्यक्षता में 2015 में अनुमोदित पुराने पाठ का स्थान लेगी।\n• प्रमुख तथ्य व आँकड़े: अद्यतन संधि ढांचे को विदेशी निवेशकों के विवादों के समाधान में तेजी लाने, मजबूत कानूनी सुरक्षा प्रदान करने, निवेशक विश्वास बढ़ाने और भारतीय अर्थव्यवस्था के विभिन्न क्षेत्रों में प्रत्यक्ष विदेशी निवेश (FDI) के पर्याप्त प्रवाह को उत्प्रेरित करने के लिए तैयार किया गया है।\n• महत्व व प्रभाव: निवेशक संरक्षण को राज्य के विनियमन के संप्रभु अधिकार के साथ संतुलित करके, यह रणनीतिक संशोधन आधुनिक आर्थिक चुनौतियों का समाधान करता है और भारत के अंतरराष्ट्रीय व्यापार समझौतों को समकालीन वैश्विक मानकों के अनुरूप बनाता है।\n• परीक्षा बिंदु: यूपीएससी और बैंकिंग परीक्षाओं के लिए अंतरराष्ट्रीय व्यापार, द्विपक्षीय निवेश संधियों (BITs), एफडीआई नीतियों और आर्थिक सुधारों को कवर करने वाला महत्वपूर्ण।\n• अतिरिक्त तथ्य:\n➤ भारत का पहला द्विपक्षीय निवेश प्रोत्साहन और संरक्षण समझौता (BIPA) 1994 में यूनाइटेड किंगडम के साथ हस्ताक्षरित किया गया था।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.commerce.gov.in/",
-      "lang_hi": "केंद्रीय मंत्रिमंडल ने प्रत्यक्ष विदेशी निवेश को बढ़ावा देने के लिए संशोधित मॉडल द्विपक्षीय निवेश संधि को दी मंजूरी",
-      "additional_facts": [
-        "Bilateral Investment Treaties (BITs) are reciprocal agreements between two countries to promote and protect foreign investments in each other's territories.",
-        "India's first Bilateral Investment Promotion and Protection Agreement (BIPA) was signed with the United Kingdom in 1994."
-      ],
-      "additional_facts_hi": [
-        "भारत का पहला द्विपक्षीय निवेश प्रोत्साहन और संरक्षण समझौता (BIPA) 1994 में यूनाइटेड किंगडम के साथ हस्ताक्षरित किया गया था।"
-      ],
-      "official_source_url": "https://www.mod.gov.in/",
-      "official_source_domain": "mod.gov.in",
-      "official_source_urls": [
-        "https://www.mod.gov.in/",
-        "https://www.commerce.gov.in/"
-      ],
-      "official_source_domains": [
-        "mod.gov.in",
-        "commerce.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "mod.gov.in",
-          "label": "www.mod.gov.in",
-          "url": "https://www.mod.gov.in/"
-        },
-        {
-          "domain": "commerce.gov.in",
-          "label": "www.commerce.gov.in",
-          "url": "https://www.commerce.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.commerce.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.commerce.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false,
-      "event_date": "25 Dec 2026"
-    },
-    {
-      "date": "25 Dec 2026",
-      "region": "India",
       "category": "Governance & Administration",
       "source_badge": "CA",
       "is_pib": false,
@@ -4392,8 +4758,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -4621,10 +4989,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -4682,10 +5048,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -4745,10 +5109,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -5361,60 +5723,6 @@
     {
       "date": "24 Dec 2026",
       "region": "Haryana",
-      "category": "Appointments & Reshuffles",
-      "source_badge": "CA",
-      "is_pib": false,
-      "no_word_cap": true,
-      "is_haryana_roster": false,
-      "title": "Haryana Police Department Major IPS and HPS Reshuffle",
-      "title_hi": "हरियाणा पुलिस विभाग का बड़ा आईपीएस और एचपीएस फेरबदल",
-      "details": "• Event Date & Context: 24 Dec 2026 — The Haryana government executed a major administrative reshuffle transferring 12 Indian Police Service (IPS) and 2 Haryana Police Service (HPS) officers across key sensitive commands.\n• Major Highlights & Figures: Senior IPS officer Maneesh Chaudhary has been appointed as the new Inspector General of Police (IGP) for the Anti-Terrorist Squad (ATS), taking over critical internal security responsibilities.\n• Significance / Impact: The strategic reallocation aims to streamline law enforcement, strengthen specialized counter-terror units, and improve administrative oversight across various police ranges and commissionerates.\n• Exam Point: Maneesh Chaudhary assumes charge as IGP Anti-Terrorist Squad (ATS) in a reshuffle encompassing 12 IPS and 2 HPS officers.\n• Additional Facts:\n➤ Senior IPS officer Maneesh Chaudhary has been appointed as the new Inspector General of Police (IGP) for the Anti-Terrorist Squad (ATS).\n➤ The administrative reshuffle encompassed a total of 12 Indian Police Service (IPS) and 2 Haryana Police Service (HPS) officers.\n• Official Website: https://www.greentribunal.gov.in/, https://csharyana.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 24 Dec 2026 — हरियाणा सरकार ने प्रमुख संवेदनशील कमानों में 12 भारतीय पुलिस सेवा (IPS) और 2 हरियाणा पुलिस सेवा (HPS) अधिकारियों का तबादला करते हुए एक बड़ा प्रशासनिक फेरबदल किया।\n• प्रमुख तथ्य व आँकड़े: वरिष्ठ आईपीएस अधिकारी मनीष चौधरी को आतंकवाद निरोधी दस्ते (ATS) के नए पुलिस महानिरीक्षक (IGP) के रूप में नियुक्त किया गया है, जो महत्वपूर्ण आंतरिक सुरक्षा जिम्मेदारियां संभालेंगे।\n• महत्व व प्रभाव: इस रणनीतिक पुनर्वितरण का उद्देश्य कानून प्रवर्तन को सुव्यवस्थित करना, विशेष आतंकवाद-रोधी इकाइयों को मजबूत करना और विभिन्न पुलिस श्रेणियों और आयुक्तालयों में प्रशासनिक निगरानी में सुधार करना है।\n• परीक्षा बिंदु: 12 आईपीएस और 2 एचपीएस अधिकारियों के फेरबदल में मनीष चौधरी ने आईजीपी एंटी-टेररिस्ट स्क्वाड (एटीएस) का पदभार संभाला है।\n• अतिरिक्त तथ्य:\n➤ वरिष्ठ आईपीएस अधिकारी मनीष चौधरी को आतंकवाद निरोधी दस्ते (ATS) के नए पुलिस महानिरीक्षक (IGP) के रूप में नियुक्त किया गया है।\n➤ प्रशासनिक फेरबदल में कुल 12 भारतीय पुलिस सेवा (IPS) और 2 हरियाणा पुलिस सेवा (HPS) अधिकारी शामिल थे।\n• आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://csharyana.gov.in/",
-      "lang_hi": "हरियाणा पुलिस विभाग का बड़ा आईपीएस और एचपीएस फेरबदल",
-      "additional_facts": [
-        "Senior IPS officer Maneesh Chaudhary has been appointed as the new Inspector General of Police (IGP) for the Anti-Terrorist Squad (ATS).",
-        "The administrative reshuffle encompassed a total of 12 Indian Police Service (IPS) and 2 Haryana Police Service (HPS) officers."
-      ],
-      "additional_facts_hi": [
-        "वरिष्ठ आईपीएस अधिकारी मनीष चौधरी को आतंकवाद निरोधी दस्ते (ATS) के नए पुलिस महानिरीक्षक (IGP) के रूप में नियुक्त किया गया है।",
-        "प्रशासनिक फेरबदल में कुल 12 भारतीय पुलिस सेवा (IPS) और 2 हरियाणा पुलिस सेवा (HPS) अधिकारी शामिल थे।"
-      ],
-      "official_source_url": "https://www.greentribunal.gov.in/",
-      "official_source_domain": "greentribunal.gov.in",
-      "official_source_urls": [
-        "https://www.greentribunal.gov.in/",
-        "https://csharyana.gov.in/"
-      ],
-      "official_source_domains": [
-        "greentribunal.gov.in",
-        "csharyana.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "greentribunal.gov.in",
-          "label": "www.greentribunal.gov.in",
-          "url": "https://www.greentribunal.gov.in/"
-        },
-        {
-          "domain": "csharyana.gov.in",
-          "label": "www.csharyana.gov.in",
-          "url": "https://csharyana.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://csharyana.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://csharyana.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false,
-      "event_date": "24 Dec 2026"
-    },
-    {
-      "date": "24 Dec 2026",
-      "region": "Haryana",
       "category": "Governance & Administration",
       "source_badge": "CA",
       "is_pib": false,
@@ -5583,8 +5891,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -5705,8 +6015,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -6281,8 +6593,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "23 Dec 2026"
@@ -7003,10 +7317,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "verified_sources": [
+        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "23 Dec 2026"
     },
     {
@@ -7190,11 +7505,11 @@
       "lang_hi": "कुरुक्षेत्र में 112 हेल्पलाइन से जुड़ी मुफ्त एम्बुलेंस सेवा शुरू",
       "additional_facts": [
         "The service is managed directly by the Kurukshetra district administration under state emergency health guidelines.",
-        "The Haryana Emergency Response System (Dial 112) integrates police, fire, and health emergency services into a single command center."
+        "The Haryana Emergency Response System (Dial 112) integrates police, fire, and health emergency services into a single command center across Haryana."
       ],
       "additional_facts_hi": [
         "इस सेवा का प्रबंधन राज्य आपातकालीन स्वास्थ्य दिशानिर्देशों के तहत कुरुक्षेत्र जिला प्रशासन द्वारा किया जाता है।",
-        "हरियाणा आपातकालीन प्रतिक्रिया प्रणाली (डायल 112) पुलिस, अग्नि और स्वास्थ्य आपातकालीन सेवाओं को एक एकल कमान केंद्र में एकीकृत करती है।"
+        "हरियाणा आपातकालीन प्रतिक्रिया प्रणाली (डायल 112) पूरे हरियाणा में पुलिस, अग्नि और स्वास्थ्य आपातकालीन सेवाओं को एक एकल कमान केंद्र में एकीकृत करती है।"
       ],
       "official_source_url": "https://www.haryana.gov.in",
       "official_source_domain": "haryana.gov.in",
@@ -7230,8 +7545,8 @@
       "event_date": "23 Dec 2026",
       "question": "What free emergency service was rolled out by the Kurukshetra district administration in December 2026, and which state system is it integrated with?",
       "question_hi": "दिसंबर 2026 में कुरुक्षेत्र जिला प्रशासन द्वारा कौन सी मुफ्त आपातकालीन सेवा शुरू की गई थी, और यह किस राज्य प्रणाली के साथ एकीकृत है?",
-      "answer": "The Kurukshetra district administration rolled out a dedicated free ambulance service integrated directly with the Haryana Emergency Response System (Dial 112).",
-      "answer_hi": "कुरुक्षेत्र जिला प्रशासन ने हरियाणा आपातकालीन प्रतिक्रिया प्रणाली (डायल 112) के साथ सीधे एकीकृत एक समर्पित मुफ्त एम्बुलेंस सेवा शुरू की।"
+      "answer": "The Kurukshetra district administration rolled out a dedicated free ambulance service in December 2026, integrated directly with the Haryana Emergency Response System (Dial 112).",
+      "answer_hi": "कुरुक्षेत्र जिला प्रशासन ने दिसंबर 2026 में हरियाणा आपातकालीन प्रतिक्रिया प्रणाली (डायल 112) के साथ सीधे एकीकृत एक समर्पित मुफ्त एम्बुलेंस सेवा शुरू की।"
     },
     {
       "date": "23 Dec 2026",
@@ -7374,11 +7689,11 @@
       "lang_hi": "राष्ट्रपति मुर्मू और सीएम रेवंत रेड्डी ने खेलो इंडिया यूथ गेम्स के समापन को संबोधित किया",
       "additional_facts": [
         "The event was the first edition of the Khelo India Youth Games hosted in the state of Telangana.",
-        "The Khelo India scheme is implemented by the Ministry of Youth Affairs and Sports, Government of India."
+        "The Khelo India scheme is implemented by the Ministry of Youth Affairs and Sports, Government of India, to nurture grassroots sports talent."
       ],
       "additional_facts_hi": [
         "यह आयोजन तेलंगाना राज्य में आयोजित खेलो इंडिया यूथ गेम्स का पहला संस्करण था।",
-        "खेलो इंडिया योजना भारत सरकार के युवा मामले और खेल मंत्रालय द्वारा कार्यान्वित की जाती है।"
+        "खेलो इंडिया योजना जमीनी स्तर की खेल प्रतिभाओं को निखारने के लिए भारत सरकार के युवा मामले और खेल मंत्रालय द्वारा कार्यान्वित की जाती है।"
       ],
       "official_source_url": "http://yas.gov.in/",
       "official_source_domain": "yas.gov.in",
@@ -7421,8 +7736,8 @@
       "event_date": "23 Dec 2026",
       "question": "Who addressed the closing ceremony of the first Khelo India Youth Games hosted in Telangana in December 2026, and what milestone did Telangana's medal tally cross?",
       "question_hi": "दिसंबर 2026 में तेलंगाना में आयोजित पहले खेलो इंडिया यूथ गेम्स के समापन समारोह को किसने संबोधित किया, और तेलंगाना का पदक टैली किस आंकड़े को पार कर गया?",
-      "answer": "President Droupadi Murmu and Telangana Chief Minister Revanth Reddy addressed the closing ceremony, and Telangana's medal tally exceeded 40 medals.",
-      "answer_hi": "राष्ट्रपति द्रौपदी मुर्मू और तेलंगाना के मुख्यमंत्री रेवंत रेड्डी ने समापन समारोह को संबोधित किया, और तेलंगाना का पदक टैली 40 पदक के आंकड़े को पार कर गया।"
+      "answer": "President Droupadi Murmu and Telangana Chief Minister Revanth Reddy addressed the closing ceremony of the first Khelo India Youth Games in December 2026, where Telangana's medal tally exceeded 40 medals.",
+      "answer_hi": "राष्ट्रपति द्रौपदी मुर्मू और तेलंगाना के मुख्यमंत्री रेवंत रेड्डी ने दिसंबर 2026 में पहले खेलो इंडिया यूथ गेम्स के समापन समारोह को संबोधित किया, जहां तेलंगाना का पदक टैली 40 पदक के आंकड़े को पार कर गया।"
     },
     {
       "date": "22 Dec 2026",
@@ -7606,8 +7921,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "22 Dec 2026"
@@ -7860,8 +8177,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "22 Dec 2026",
       "merged_updated": true
@@ -8070,11 +8389,11 @@
       "lang_hi": "खेल मंत्रालय ने 2028 लॉस एंजिल्स ओलंपिक के लिए मिशन ओलंपिक सेल का पुनर्गठन किया",
       "additional_facts": [
         "The Mission Olympic Cell functions under the aegis of the Sports Authority of India (SAI) and the Ministry of Youth Affairs and Sports.",
-        "The Target Olympic Podium Scheme (TOPS) was formulated in 2014 to provide financial assistance and customized training to elite athletes."
+        "The Target Olympic Podium Scheme (TOPS) was formulated in 2014 by the Ministry of Youth Affairs and Sports to provide financial assistance and customized training to elite athletes."
       ],
       "additional_facts_hi": [
         "मिशन ओलंपिक सेल भारतीय खेल प्राधिकरण (SAI) और युवा मामले और खेल मंत्रालय के तत्वावधान में कार्य करता है।",
-        "टारगेट ओलंपिक पोडियम योजना (TOPS) की शुरुआत 2014 में कुलीन एथलीटों को वित्तीय सहायता और अनुकूलित प्रशिक्षण प्रदान करने के लिए की गई थी।"
+        "टारगेट ओलंपिक पोडियम योजना (TOPS) की शुरुआत 2014 में युवा मामले और खेल मंत्रालय द्वारा कुलीन एथलीटों को वित्तीय सहायता और अनुकूलित प्रशिक्षण प्रदान करने के लिए की गई थी।"
       ],
       "official_source_url": "http://yas.gov.in/",
       "official_source_domain": "yas.gov.in",
@@ -8117,8 +8436,8 @@
       "event_date": "22 Dec 2026",
       "question": "Which ministry reconstituted the Mission Olympic Cell in December 2026 for the 2028 Los Angeles Olympics, and which prominent sportspersons were inducted?",
       "question_hi": "किस मंत्रालय ने 2028 लॉस एंजिल्स ओलंपिक के लिए दिसंबर 2026 में मिशन ओलंपिक सेल का पुनर्गठन किया, और किन प्रमुख खिलाड़ियों को शामिल किया गया?",
-      "answer": "The Ministry of Youth Affairs and Sports (MYAS) reconstituted the Mission Olympic Cell, inducting gymnast Dipa Karmakar and table tennis player Sharath Kamal.",
-      "answer_hi": "युवा मामले और खेल मंत्रालय (MYAS) ने मिशन ओलंपिक सेल का पुनर्गठन किया, जिसमें जिम्नास्ट दीपा कर्मकार और टेबल टेनिस खिलाड़ी शरत कमल को शामिल किया गया।"
+      "answer": "The Ministry of Youth Affairs and Sports (MYAS) reconstituted the Mission Olympic Cell in December 2026 for the 2028 Los Angeles Olympics, inducting gymnast Dipa Karmakar and table tennis player Sharath Kamal.",
+      "answer_hi": "युवा मामले और खेल मंत्रालय (MYAS) ने 2028 लॉस एंजिल्स ओलंपिक के लिए दिसंबर 2026 में मिशन ओलंपिक सेल का पुनर्गठन किया, जिसमें जिम्नास्ट दीपा कर्मकार और टेबल टेनिस खिलाड़ी शरत कमल को शामिल किया गया।"
     },
     {
       "date": "22 Dec 2026",
@@ -8783,6 +9102,66 @@
     {
       "date": "26 Dec 2026",
       "region": "India",
+      "category": "Awards & Honours",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "President of India Confers Pradhan Mantri Rashtriya Bal Puraskar 2026 on 22 Exceptional Children",
+      "title_hi": "भारत की राष्ट्रपति ने 22 असाधारण बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 प्रदान किया",
+      "details": "• Key Event Date & Timeline: The Pradhan Mantri Rashtriya Bal Puraskar 2026 was formally presented by the President of India on 26 Dec 2026, honoring extraordinary achievements of young minds across the nation.\n• Background & Context: Instituted by the Ministry of Women and Child Development, the award recognizes children residing in India who exhibit exceptional abilities and outstanding accomplishments in fields such as bravery, art and culture, environment, innovation, science and technology, social service, and sports.\n• Key Provisions, Figures & Category Breakdown: A total of 22 children from diverse states and Union Territories were selected for the prestigious 2026 edition after rigorous screening by a national selection committee. The award comprises a cash prize of Rs 1,00,000, a medal, and a certificate.\n• Institutional, Policy & Legal Linkages: Administered under the aegis of the Ministry of Women and Child Development, Government of India, highlighting national commitment towards child rights, talent nurturing, and youthful leadership.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: भारत की राष्ट्रपति द्वारा 26 दिसंबर 2026 को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 प्रदान किए गए, जिसमें देश भर के प्रतिभावान बच्चों को सम्मानित किया गया।\n• पृष्ठभूमि एवं संदर्भ: महिला एवं बाल विकास मंत्रालय द्वारा स्थापित यह पुरस्कार उन बच्चों को मान्यता देता है जो वीरता, कला और संस्कृति, पर्यावरण, नवाचार, विज्ञान और प्रौद्योगिकी, समाज सेवा और खेल जैसे क्षेत्रों में असाधारण क्षमता और उत्कृष्ट प्रदर्शन करते हैं।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: राष्ट्रीय चयन समिति द्वारा कठोर जांच के बाद 2026 संस्करण के लिए देश के विभिन्न राज्यों और केंद्र शासित प्रदेशों से कुल 22 बच्चों का चयन किया गया। इस पुरस्कार में 1,00,000 रुपये का नकद पुरस्कार, एक पदक और एक प्रमाण पत्र शामिल है।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: यह भारत सरकार के महिला एवं बाल विकास मंत्रालय के तत्वावधान में प्रशासित होता है, जो बाल अधिकारों और प्रतिभा को पोषित करने की राष्ट्रीय प्रतिबद्धता को दर्शाता है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "lang_hi": "भारत की राष्ट्रपति ने 22 असाधारण बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 प्रदान किया",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "yas.gov.in",
+        "kheloindia.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "additional_facts": [
+        "The Pradhan Mantri Rashtriya Bal Puraskar carries a cash prize of Rs 1,00,000, a medal, and a certificate for each awardee, conferred by the President of India at New Delhi.",
+        "The award categories span bravery, art and culture, environment, innovation, science and technology, social service, and sports, administered by the Ministry of Women and Child Development."
+      ],
+      "additional_facts_hi": [
+        "प्रधानमंत्री राष्ट्रीय बाल पुरस्कार के तहत प्रत्येक पुरस्कार विजेता को भारत की राष्ट्रपति द्वारा नई दिल्ली में 1,00,000 रुपये का नकद पुरस्कार, एक पदक और एक प्रमाण पत्र प्रदान किया जाता है।",
+        "यह पुरस्कार वीरता, कला और संस्कृति, पर्यावरण, नवाचार, विज्ञान और प्रौद्योगिकी, समाज सेवा और खेल श्रेणियों में महिला एवं बाल विकास मंत्रालय द्वारा प्रदान किया जाता है।"
+      ],
+      "is_pib": false,
+      "no_word_cap": true
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
       "category": "Governance & Commemoration",
       "source_badge": "CA",
       "is_long_form": true,
@@ -9257,8 +9636,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.isro.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.isro.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -9582,10 +9963,11 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -9741,10 +10123,11 @@
       "official_source_label": "Official Website: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -9766,8 +10149,8 @@
       "is_long_form": true,
       "title": "Khelo India Youth Games 2026: Closing Ceremony, Performance Overview and Medal Tally",
       "title_hi": "खेलो इंडिया यूथ गेम्स 2026: समापन समारोह, प्रदर्शन अवलोकन और पदक तालिका",
-      "details": "• Event Date & Context: 22 Dec 2026 — The 2026 edition of the Khelo India Youth Games (KIYG) hosted by Telangana concluded with a strong emphasis on nurturing young talent for future Olympic cycles under the aegis of the Ministry of Youth Affairs and Sports, Government of India.\n• Presidential Address: President Droupadi Murmu presided over the closing ceremony, emphasizing that 'our daughters can accomplish anything' and urging parents to provide unwavering support for girls in sports.\n• Championship & State Performance: Maharashtra consistently maintains a leading position in the national youth sports arena, clinching multiple successive championship titles. Telangana emerged as a significant host, with Chief Minister Revanth Reddy confirming that the state's medal tally crossed the 40-medal mark.\n• Future Roadmap & Infrastructure: Chief Minister Revanth Reddy announced the establishment of the 'Young India Sports University' specifically designed to groom future Olympic medallists, signaling a shift toward hosting larger, international-standard sporting events.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — भारत सरकार के युवा मामले और खेल मंत्रालय के तत्वावधान में तेलंगाना द्वारा आयोजित खेलो इंडिया यूथ गेम्स (KIYG) का 2026 संस्करण भविष्य के ओलंपिक चक्रों के लिए युवा प्रतिभाओं को तैयार करने पर जोर देने के साथ संपन्न हुआ।\n• राष्ट्रपति का संबोधन: राष्ट्रपति द्रौपदी मुर्मू ने समापन समारोह की अध्यक्षता की, जिसमें उन्होंने इस बात पर जोर दिया कि 'हमारी बेटियां कुछ भी हासिल कर सकती हैं' और माता-पिता से खेलों में लड़कियों के लिए अटूट समर्थन प्रदान करने का आग्रह किया।\n• चैंपियनशिप और राज्य प्रदर्शन: महाराष्ट्र ने राष्ट्रीय युवा खेल क्षेत्र में लगातार शीर्ष स्थान बनाए रखा है और कई क्रमिक चैंपियनशिप खिताब जीते हैं। तेलंगाना एक महत्वपूर्ण मेजबान के रूप में उभरा, मुख्यमंत्री रेवंत रेड्डी ने पुष्टि की कि राज्य का पदक तालिका 40 के आंकड़े को पार कर गया है।\n• भविष्य की रूपरेखा और बुनियादी ढांचा: मुख्यमंत्री रेवंत रेड्डी ने 'यंग इंडिया स्पोर्ट्स यूनिवर्सिटी' की स्थापना की घोषणा की, जिसे विशेष रूप से भविष्य के ओलंपिक पदक विजेताओं को तैयार करने के लिए डिज़ाइन किया गया है, जो बड़े, अंतरराष्ट्रीय स्तर के खेल आयोजनों की मेजबानी की दिशा में एक बदलाव का संकेत है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
+      "details": "• Event Date & Context: 22 Dec 2026 — The 2026 edition of the Khelo India Youth Games (KIYG) hosted by Telangana concluded under the aegis of the Ministry of Youth Affairs and Sports, Government of India.\n• Presidential Address: President Droupadi Murmu presided over the closing ceremony, emphasizing that 'our daughters can accomplish anything' and urging parents to provide unwavering support for girls in sports.\n• Championship & State Performance: Maharashtra maintained its leading position by clinching the championship title, while host state Telangana crossed the 40-medal mark as confirmed by Chief Minister Revanth Reddy.\n• Future Roadmap & Infrastructure: Chief Minister Revanth Reddy announced the establishment of the 'Young India Sports University' to groom future Olympic medallists and host international-standard sporting events.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — भारत सरकार के युवा मामले और खेल मंत्रालय के तत्वावधान में तेलंगाना द्वारा आयोजित खेलो इंडिया यूथ गेम्स (KIYG) का 2026 संस्करण संपन्न हुआ।\n• राष्ट्रपति का संबोधन: राष्ट्रपति द्रौपदी मुर्मू ने समापन समारोह की अध्यक्षता की, जिसमें उन्होंने इस बात पर जोर दिया कि 'हमारी बेटियां कुछ भी हासिल कर सकती हैं'।\n• चैंपियनशिप और राज्य प्रदर्शन: महाराष्ट्र ने चैंपियनशिप खिताब जीतकर अपना शीर्ष स्थान बरकरार रखा, जबकि मुख्यमंत्री रेवंत रेड्डी ने पुष्टि की कि मेजबान राज्य तेलंगाना ने 40 से अधिक पदक जीते।\n• भविष्य की रूपरेखा और बुनियादी ढांचा: मुख्यमंत्री रेवंत रेड्डी ने भविष्य के ओलंपिक पदक विजेताओं को तैयार करने के लिए 'यंग इंडिया स्पोर्ट्स यूनिवर्सिटी' की स्थापना की घोषणा की।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
       "lang_hi": "खेलो इंडिया यूथ गेम्स 2026: समापन समारोह, प्रदर्शन अवलोकन और पदक तालिका",
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_domain": "pib.gov.in",
@@ -9802,8 +10185,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "additional_facts": [
         "The Khelo India scheme was revamped in 2017-18 by the Ministry of Youth Affairs and Sports by merging erstwhile sports schemes like Rajiv Gandhi Khel Abhiyan (RGKA), Urban Sports Infrastructure Scheme (USIS), and National Sports Talent Search Scheme (NSTSS).",
@@ -9862,8 +10247,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "additional_facts": [
         "The Target Olympic Podium Scheme (TOPS) was formulated under the National Sports Development Fund (NSDF) by the Ministry of Youth Affairs and Sports in September 2014.",
@@ -10306,6 +10693,68 @@
     {
       "date": "26 Dec 2026",
       "region": "India",
+      "category": "Ministry of Women and Child Development",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Ministry of Women and Child Development and Leaders Observe Veer Baal Diwas and Pradhan Mantri Rashtriya Bal Puraskar",
+      "title_hi": "महिला एवं बाल विकास मंत्रालय और नेताओं द्वारा वीर बाल दिवस का आयोजन एवं प्रधानमंत्री राष्ट्रीय बाल पुरस्कार प्रदान",
+      "details": "• Event Date & Context: 25 Dec 2026 — The Ministry of Women and Child Development along with Raksha Mantri Shri Rajnath Singh observed 'Veer Baal Diwas' at the national level, paying solemn tributes to the four Sahibzades of Guru Gobind Singh Ji and Mata Gujri Ji.\n• Major Highlights & Figures: The nationwide event honors exceptional achievements of youth across bravery, innovation, social service, sports, art, and culture, commemorating the unmatched valor and supreme sacrifices of Sahibzada Zorawar Singh and Sahibzada Fateh Singh.\n• Significance / Impact: The initiative inspires younger generations with deep values of fearlessness, patriotism, and moral integrity against tyranny and injustice for national development.\n• Exam Point: Veer Baal Diwas is observed annually on December 26th to honor the martyrdom of the younger sons of the tenth Sikh Guru; relevant for UPSC GS Paper I.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 25 Dec 2026 — महिला एवं बाल विकास मंत्रालय ने रक्षा मंत्री श्री राजनाथ सिंह के साथ राष्ट्रीय स्तर पर 'वीर बाल दिवस' मनाया, जिसमें गुरु गोबिंद सिंह जी के चार साहिबजादों और माता गुजरी जी को श्रद्धांजलि अर्पित की गई।\n• प्रमुख तथ्य व आँकड़े: यह राष्ट्रव्यापी आयोजन वीरता, नवाचार, सामाजिक सेवा, खेल, कला और संस्कृति में बच्चों की असाधारण उपलब्धियों को सम्मानित करता है और साहिबजादा जोरावर सिंह तथा साहिबजादा फतेह सिंह के अद्वितीय बलिदान को याद करता है।\n• महत्व व प्रभाव: यह पहल युवाओं को अन्याय के खिलाफ निडरता, देशभक्ति तथा नैतिक मूल्यों के लिए प्रेरित करती है।\n• परीक्षा बिंदु: सिखों के दसवें गुरु के छोटे पुत्रों के शहादत को सम्मानित करने के लिए 26 दिसंबर को वीर बाल दिवस मनाया जाता है; यूपीएससी जीएस पेपर I के लिए प्रासंगिक।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "lang_hi": "महिला एवं बाल विकास मंत्रालय और नेताओं द्वारा वीर बाल दिवस का आयोजन एवं प्रधानमंत्री राष्ट्रीय बाल पुरस्कार प्रदान",
+      "additional_facts": [
+        "The Pradhan Mantri Rashtriya Bal Puraskar carries a cash prize of Rs. 1,00,000, a medal, and a certificate.",
+        "Guru Gobind Singh Ji was the tenth Sikh Guru and the founder of the Khalsa panth in 1699.",
+        "Baba Zorawar Singh Ji and Baba Fateh Singh Ji attained martyrdom at Sirhind, Punjab, under Mughal governor Wazir Khan."
+      ],
+      "additional_facts_hi": [
+        "प्रधानमंत्री राष्ट्रीय बाल पुरस्कार में 1,00,000 रुपये का नकद पुरस्कार, एक पदक और एक प्रमाण पत्र दिया जाता है।",
+        "गुरु गोबिंद सिंह जी दसवें सिख गुरु थे और उन्होंने 1699 में खालसा पंथ की स्थापना की थी।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "yas.gov.in",
+        "kheloindia.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "no_word_cap": true,
+      "event_date": "25 Dec 2026",
+      "merged_updated": true
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
       "category": "Governance & Rural Development",
       "source_badge": "CA",
       "is_pib": false,
@@ -10412,8 +10861,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.commerce.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -10470,68 +10921,6 @@
       ],
       "source_verification_count": 1,
       "cross_verified": false,
-      "event_date": "25 Dec 2026",
-      "merged_updated": true
-    },
-    {
-      "date": "25 Dec 2026",
-      "region": "India",
-      "category": "Ministry of Women and Child Development",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Ministry of Women and Child Development and Prime Minister Observe Veer Baal Diwas and Pradhan Mantri Rashtriya Bal Puraskar",
-      "title_hi": "महिला एवं बाल विकास मंत्रालय और प्रधानमंत्री द्वारा वीर बाल दिवस का आयोजन एवं प्रधानमंत्री राष्ट्रीय बाल पुरस्कार प्रदान",
-      "details": "• Event Date & Context: 25 Dec 2026 — The Ministry of Women and Child Development is observing 'Veer Baal Diwas' at the national level alongside the Prime Minister paying solemn tributes to the supreme sacrifices of Sahibzades (Baba Zorawar Singh Ji and Baba Fateh Singh Ji) and Mata Gujri Ji.\n• Major Highlights & Figures: The nationwide event honors exceptional achievements of youth across bravery, innovation, social service, sports, art, and culture, commemorating the unmatched valor and steadfast righteousness of the young martyrs.\n• Significance / Impact: The initiative honors Guru Gobind Singh Ji's Sahibzades, inspiring younger generations with deep values of fearlessness, patriotism, and moral integrity against tyranny and injustice for national development.\n• Exam Point: Veer Baal Diwas is observed annually on 26th December to honor the martyrdom of Guru Gobind Singh's younger sons; relevant for UPSC GS Paper I (Indian Heritage and Culture).\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 25 Dec 2026 — महिला एवं बाल विकास मंत्रालय राष्ट्रीय स्तर पर 'वीर बाल दिवस' मना रहा है, साथ ही प्रधानमंत्री ने साहिबजादों (बाबा जोरावर सिंह जी और बाबा फतेह सिंह जी) तथा माता गुजरी जी के सर्वोच्च बलिदान को नमन किया।\n• प्रमुख तथ्य व आँकड़े: यह राष्ट्रव्यापी आयोजन वीरता, नवाचार, सामाजिक सेवा, खेल, कला और संस्कृति में बच्चों की असाधारण उपलब्धियों को सम्मानित करता है और युवा शहीदों की अद्वितीय वीरता को याद करता है।\n• महत्व व प्रभाव: यह पहल गुरु गोबिंद सिंह जी के साहिबजादों के बलिदान का स्मरण करती है और युवाओं को अन्याय के खिलाफ निडरता, देशभक्ति तथा नैतिक मूल्यों के लिए प्रेरित करती है।\n• परीक्षा बिंदु: गुरु गोबिंद सिंह के छोटे पुत्रों के बलिदान को सम्मान देने के लिए 26 दिसंबर को वीर बाल दिवस मनाया जाता है; यूपीएससी जीएस पेपर I के लिए प्रासंगिक।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "lang_hi": "महिला एवं बाल विकास मंत्रालय और प्रधानमंत्री द्वारा वीर बाल दिवस का आयोजन एवं प्रधानमंत्री राष्ट्रीय बाल पुरस्कार प्रदान",
-      "additional_facts": [
-        "The Pradhan Mantri Rashtriya Bal Puraskar carries a cash prize of Rs. 1,00,000, a medal, and a certificate.",
-        "Guru Gobind Singh Ji was the tenth Sikh Guru and the founder of the Khalsa panth in 1699.",
-        "Baba Zorawar Singh Ji and Baba Fateh Singh Ji attained martyrdom at Sirhind, Punjab, under Mughal governor Wazir Khan."
-      ],
-      "additional_facts_hi": [
-        "प्रधानमंत्री राष्ट्रीय बाल पुरस्कार में 1,00,000 रुपये का नकद पुरस्कार, एक पदक और एक प्रमाण पत्र दिया जाता है।",
-        "गुरु गोबिंद सिंह जी दसवें सिख गुरु थे और उन्होंने 1699 में खालसा पंथ की स्थापना की थी।"
-      ],
-      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "official_source_domain": "pib.gov.in",
-      "official_source_urls": [
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-        "http://yas.gov.in/",
-        "https://www.kheloindia.gov.in/"
-      ],
-      "official_source_domains": [
-        "pib.gov.in",
-        "yas.gov.in",
-        "kheloindia.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "pib.gov.in",
-          "label": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        },
-        {
-          "domain": "yas.gov.in",
-          "label": "www.yas.gov.in",
-          "url": "http://yas.gov.in/"
-        },
-        {
-          "domain": "kheloindia.gov.in",
-          "label": "www.kheloindia.gov.in",
-          "url": "https://www.kheloindia.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false,
-      "no_word_cap": true,
       "event_date": "25 Dec 2026",
       "merged_updated": true
     },
@@ -10778,12 +11167,12 @@
       "lang_hi": "सड़क दुर्घटना पीड़ितों के लिए कैशलेस उपचार योजना",
       "additional_facts": [
         "Provides cashless medical care up to a financial limit of Rs 1.5 lakh per accident per person utilizing the Motor Vehicle Accident Fund.",
-        "Aimed at ensuring immediate medical intervention during the golden hour to reduce fatalities under MoRTH guidelines.",
+        "Aimed at ensuring immediate medical intervention during the golden hour to reduce fatalities under Ministry of Road Transport and Highways (MoRTH) guidelines.",
         "Designed under the statutory provisions of Section 162 of the Motor Vehicles (Amendment) Act, 2019, integrated with the National Health Authority (NHA) IT platform."
       ],
       "additional_facts_hi": [
         "यह योजना मोटर वाहन दुर्घटना कोष का उपयोग करते हुए प्रति व्यक्ति प्रति दुर्घटना 1.5 लाख रुपये तक की वित्तीय सीमा तक कैशलेस चिकित्सा देखभाल प्रदान करती है।",
-        "इसका उद्देश्य MoRTH के दिशानिर्देशों के तहत मौतों को कम करने के लिए गोल्डन ऑवर के दौरान तत्काल चिकित्सा हस्तक्षेप सुनिश्चित करना है।",
+        "इसका उद्देश्य सड़क परिवहन और राजमार्ग मंत्रालय (MoRTH) के दिशानिर्देशों के तहत मौतों को कम करने के लिए गोल्डन ऑवर के दौरान तत्काल चिकित्सा हस्तक्षेप सुनिश्चित करना है।",
         "इसे राष्ट्रीय स्वास्थ्य प्राधिकरण (NHA) आईटी प्लेटफॉर्म के साथ एकीकृत मोटर वाहन (संशोधन) अधिनियम, 2019 की धारा 162 के वैधानिक प्रावधानों के तहत तैयार किया गया है।"
       ],
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
@@ -10881,8 +11270,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -11062,8 +11453,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -11360,8 +11753,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "22 Dec 2026",
       "merged_updated": true
@@ -11666,8 +12061,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "21 Dec 2026"
     },
@@ -11907,8 +12304,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "20 Dec 2026"
@@ -11967,8 +12366,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.mospi.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "20 Dec 2026"
     },
@@ -12027,10 +12428,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.indiabudget.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "no_word_cap": true,
       "event_date": "20 Dec 2026"
     },
@@ -12494,8 +12896,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true,
       "event_date": "20 Dec 2026"
@@ -12785,8 +13189,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "19 Dec 2026"
     },
