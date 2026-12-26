@@ -183,14 +183,6 @@ SPECIFICITY_PATTERNS = {
     ),
 }
 
-ONGOING_ROSTER_KEYWORDS = (
-    "commonwealth", "asian games", "olympic", "paralympic", "world cup", "championship",
-    "tournament", "khel mahakumbh", "medal tally", "medals", "reshuffle", "transfer",
-    "posting", "postings", "padma", "budget",
-    "राष्ट्रमंडल", "एशियाई खेल", "ओलंपिक", "पैराओलंपिक", "चैंपियनशिप", "पदक तालिका",
-    "फेरबदल", "तबादल", "नियुक्ति", "बजट",
-)
-
 MAX_DETAILED_BULLETS = 4
 MAX_WORDS_PER_EN_BULLET = 42
 MAX_WORDS_PER_HI_BULLET = 45
@@ -214,13 +206,6 @@ PLACEHOLDER_MARKERS = (
     "कोई नई घटना नहीं",
 )
 
-# Active models only (removed deprecated gemini-2.5-flash & gemini-2.5-flash-lite)
-ACTIVE_GEMINI_MODELS = [
-    "gemini-3.5-flash-lite",
-    "gemini-3.1-flash-lite",
-    "gemini-3.6-flash",
-]
-
 
 def is_placeholder_record(record: dict) -> bool:
     blob = " ".join(
@@ -239,7 +224,6 @@ def has_dns_record(host: str) -> bool:
         return True
     except OSError:
         return False
-
 
 _URL_VERIFY_CACHE: dict[str, str] = {}
 
@@ -262,101 +246,6 @@ def make_dedupe_key(text: str) -> str:
 def topic_tokens(text: str) -> set[str]:
     words = re.findall(r"[a-z0-9]{3,}", (text or "").lower())
     return {w for w in words if w not in STOPWORDS}
-
-
-def extract_numbers_set(text: str) -> set[str]:
-    return set(re.findall(r"\d+(?:[.,]\d+)?", text or ""))
-
-
-def extract_event_date_from_text(text: str):
-    """Extract an explicit event date mentioned inside details text (e.g., '24 Dec 2026')."""
-    if not text:
-        return None
-    m = re.search(
-        r"\b(\d{1,2}\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\s+20\d{2})\b",
-        text,
-        flags=re.IGNORECASE,
-    )
-    return parse_dd_mmm_yyyy(m.group(1)) if m else None
-
-
-def resolve_effective_event_date(record: dict, fallback_date: str) -> str:
-    """Prefer the actual event date over today's publish/run date."""
-    for field in ("event_date", "date"):
-        parsed = parse_dd_mmm_yyyy(record.get(field, ""))
-        if parsed:
-            return parsed.strftime("%d %b %Y")
-    parsed_body = extract_event_date_from_text(
-        f"{record.get('details', '')} {record.get('details_hi', '')}"
-    )
-    if parsed_body:
-        return parsed_body.strftime("%d %b %Y")
-    return fallback_date
-
-
-def build_event_fingerprint(record: dict) -> str:
-    """Create a stable fingerprint combining event date, top title tokens, and numeric values."""
-    ev_date = resolve_effective_event_date(record, "")
-    title = str(record.get("title") or record.get("question") or "")
-    toks = sorted(topic_tokens(title))[:5]
-    nums = sorted(extract_numbers_set(f"{title} {record.get('answer', '')}"))[:4]
-    return f"{ev_date}|{'-'.join(toks)}|{'-'.join(nums)}"
-
-
-def is_ongoing_roster_topic(record: dict) -> bool:
-    blob = " ".join(
-        str(record.get(k, ""))
-        for k in ("title", "title_hi", "category", "details")
-    ).lower()
-    return any(k in blob for k in ONGOING_ROSTER_KEYWORDS)
-
-
-def has_meaningful_new_addition(existing_item: dict, new_item: dict) -> bool:
-    """Return True only when new_item contributes materially new facts/tokens/numbers."""
-    ex_blob = " ".join([
-        str(existing_item.get("title", "")),
-        str(existing_item.get("question", "")),
-        str(existing_item.get("answer", "")),
-        str(existing_item.get("details", "")),
-    ])
-    nw_blob = " ".join([
-        str(new_item.get("title", "")),
-        str(new_item.get("question", "")),
-        str(new_item.get("answer", "")),
-        str(new_item.get("details", "")),
-    ])
-    ex_tokens = topic_tokens(ex_blob)
-    nw_tokens = topic_tokens(nw_blob)
-    if not nw_tokens:
-        return False
-    novel_tokens = nw_tokens - ex_tokens
-    novel_nums = extract_numbers_set(nw_blob) - extract_numbers_set(ex_blob)
-    return len(novel_tokens) >= 5 or len(novel_nums) >= 2
-
-
-def is_duplicate_question(existing_notes: list[dict], candidate: dict) -> bool:
-    cand_q = make_dedupe_key(candidate.get("question", ""))
-    cand_tok = topic_tokens(f"{candidate.get('question', '')} {candidate.get('answer', '')}")
-    for ex in existing_notes:
-        ex_q = make_dedupe_key(ex.get("question", ""))
-        if cand_q and ex_q and cand_q == ex_q:
-            return True
-        ex_tok = topic_tokens(f"{ex.get('question', '')} {ex.get('answer', '')}")
-        if cand_tok and ex_tok:
-            if (len(cand_tok & ex_tok) / max(1, len(cand_tok | ex_tok))) >= 0.55:
-                return True
-    return False
-
-
-def build_previous_knowledge_digest(records: list[dict], limit: int = 75) -> str:
-    """Compact digest of already-covered titles/questions with event dates for prompt-level dedupe."""
-    lines = []
-    for r in records[:limit]:
-        ev = resolve_effective_event_date(r, "")
-        label = str(r.get("title") or r.get("question") or "").strip()
-        if label:
-            lines.append(f"- [{ev}] {label}")
-    return "\n".join(lines) if lines else "- None"
 
 
 def is_candidate_same_topic(title_a: str, title_b: str, details_a: str = "", details_b: str = "") -> bool:
@@ -393,31 +282,13 @@ def strip_official_and_additional(details_text: str) -> str:
     return text
 
 
-def is_incomplete_tile(tile: dict) -> bool:
-    """Reject headline-only shells that lack actual body text in both EN and HI."""
-    if is_placeholder_record(tile):
-        return True
-    body_en = re.sub(
-        r"•\s*Event Date & Context:[^\n]*",
-        "",
-        strip_official_and_additional(tile.get("details", "")),
-        flags=re.IGNORECASE,
-    ).strip()
-    body_hi = re.sub(
-        r"•\s*घटना तिथि व संदर्भ:[^\n]*",
-        "",
-        strip_official_and_additional(tile.get("details_hi", "")),
-        flags=re.IGNORECASE,
-    ).strip()
-    return len(body_en.split()) < 15 and len(body_hi.split()) < 15
-
-
 def count_additional_fact_headers(details_text: str) -> int:
     return len(re.findall(r"•\s*(?:Additional\s*Facts?|अतिरिक्त\s*तथ्य)\s*:", details_text or "", flags=re.IGNORECASE))
 
 
 def count_arrow_bullets(details_text: str) -> int:
     return len(re.findall(r"(?:^|\n)\s*➤", details_text or ""))
+
 
 
 NO_CAP_KEYWORDS = (
@@ -1042,7 +913,7 @@ def sort_latest_first(records: list[dict], fallback_date) -> list[dict]:
     return sorted(
         records,
         key=lambda r: (
-            parse_dd_mmm_yyyy(r.get("event_date") or r.get("date", "")) or fallback_date,
+            parse_dd_mmm_yyyy(r.get("date", "")) or fallback_date,
             1 if r.get("_is_new_or_updated") or r.get("merged_updated") else 0,
         ),
         reverse=True,
@@ -1070,26 +941,6 @@ def normalize_additional_facts(raw_facts, max_facts: int = MAX_ADDITIONAL_FACTS)
         if len(cleaned) >= max_facts:
             break
     return cleaned
-
-
-def filter_non_repeating_facts(details_text: str, facts_list: list[str], overlap_threshold: float = 0.55) -> list[str]:
-    """Drop any additional fact that merely paraphrases/repeats text already in the main bullets."""
-    base_body = strip_official_and_additional(details_text)
-    base_tokens = topic_tokens(base_body)
-    base_nums = set(re.findall(r"\d+(?:[.,]\d+)?", base_body))
-
-    kept = []
-    for fact in facts_list:
-        f_tokens = topic_tokens(fact)
-        f_nums = set(re.findall(r"\d+(?:[.,]\d+)?", fact))
-        if not f_tokens:
-            continue
-        overlap_ratio = len(f_tokens & base_tokens) / max(1, len(f_tokens))
-        has_new_number = bool(f_nums - base_nums)
-        if overlap_ratio >= overlap_threshold and not has_new_number:
-            continue
-        kept.append(fact)
-    return kept
 
 
 def append_additional_facts_to_details(
@@ -1124,8 +975,8 @@ def normalize_oversized_existing_tiles(tiles: list[dict], call_gemini_fn, max_li
         )
         if only_facts_dirty:
             t_copy = dict(tile)
-            t_copy["additional_facts"] = filter_non_repeating_facts(body_en, existing_facts_en)[:MAX_ADDITIONAL_FACTS]
-            t_copy["additional_facts_hi"] = filter_non_repeating_facts(body_hi, existing_facts_hi)[:MAX_ADDITIONAL_FACTS]
+            t_copy["additional_facts"] = existing_facts_en[:MAX_ADDITIONAL_FACTS]
+            t_copy["additional_facts_hi"] = existing_facts_hi[:MAX_ADDITIONAL_FACTS]
             t_copy["details"] = append_additional_facts_to_details(body_en, t_copy["additional_facts"], "Additional Facts", MAX_ADDITIONAL_FACTS)
             t_copy["details_hi"] = append_additional_facts_to_details(body_hi, t_copy["additional_facts_hi"], "अतिरिक्त तथ्य", MAX_ADDITIONAL_FACTS)
             result.append(attach_official_source_fields(t_copy, candidate_urls=t_copy.get("official_source_urls"), search_if_missing=False, max_links=max_links))
@@ -1139,7 +990,7 @@ HI: • घटना तिथि व संदर्भ: <DD MMM YYYY या �
 
 STRICT RULES:
 - ~110–145 words total across all 4 bullets (max ~35–40 words per bullet).
-- Return AT MOST 3 major, brand-new items in 'additional_facts' and 'additional_facts_hi' that do NOT repeat facts already in 'details' or 'details_hi'.
+- Return AT MOST 3 major, high-value items in 'additional_facts' and 'additional_facts_hi' (include exact departments/vibhags, post/designation names, cadres/batches, village/district, sports events/medals/scores, figures, or statutes; no generic filler).
 - Do NOT include '• Additional Facts:' / '• अतिरिक्त तथ्य:' or '• Official Website:' / '• आधिकारिक वेबसाइट:' inside 'details' or 'details_hi'.
 
 TILE:
@@ -1161,10 +1012,10 @@ Return ONLY a valid JSON array with 1 object:
         t_copy = dict(tile)
         if res and isinstance(res[0], dict):
             r = res[0]
+            add_en = normalize_additional_facts(r.get("additional_facts") or existing_facts_en, max_facts=MAX_ADDITIONAL_FACTS)[:MAX_ADDITIONAL_FACTS]
+            add_hi = normalize_additional_facts(r.get("additional_facts_hi") or existing_facts_hi, max_facts=MAX_ADDITIONAL_FACTS)[:MAX_ADDITIONAL_FACTS]
             det_en = enforce_detailed_tile_cap(str(r.get("details", body_en)).strip(), MAX_DETAILED_BULLETS, MAX_WORDS_PER_EN_BULLET)
             det_hi = enforce_detailed_tile_cap(str(r.get("details_hi", body_hi)).strip(), MAX_DETAILED_BULLETS, MAX_WORDS_PER_HI_BULLET)
-            add_en = filter_non_repeating_facts(det_en, normalize_additional_facts(r.get("additional_facts") or existing_facts_en, max_facts=MAX_ADDITIONAL_FACTS))[:MAX_ADDITIONAL_FACTS]
-            add_hi = filter_non_repeating_facts(det_hi, normalize_additional_facts(r.get("additional_facts_hi") or existing_facts_hi, max_facts=MAX_ADDITIONAL_FACTS))[:MAX_ADDITIONAL_FACTS]
             t_copy["title"] = str(r.get("title", t_copy.get("title", ""))).strip()
             t_copy["title_hi"] = str(r.get("title_hi", t_copy.get("title_hi", ""))).strip()
             t_copy["lang_hi"] = t_copy["title_hi"]
@@ -1175,8 +1026,8 @@ Return ONLY a valid JSON array with 1 object:
         else:
             det_en = enforce_detailed_tile_cap(body_en, MAX_DETAILED_BULLETS, MAX_WORDS_PER_EN_BULLET)
             det_hi = enforce_detailed_tile_cap(body_hi, MAX_DETAILED_BULLETS, MAX_WORDS_PER_HI_BULLET)
-            t_copy["additional_facts"] = filter_non_repeating_facts(det_en, existing_facts_en)[:MAX_ADDITIONAL_FACTS]
-            t_copy["additional_facts_hi"] = filter_non_repeating_facts(det_hi, existing_facts_hi)[:MAX_ADDITIONAL_FACTS]
+            t_copy["additional_facts"] = existing_facts_en[:MAX_ADDITIONAL_FACTS]
+            t_copy["additional_facts_hi"] = existing_facts_hi[:MAX_ADDITIONAL_FACTS]
             t_copy["details"] = append_additional_facts_to_details(det_en, t_copy["additional_facts"], "Additional Facts", MAX_ADDITIONAL_FACTS)
             t_copy["details_hi"] = append_additional_facts_to_details(det_hi, t_copy["additional_facts_hi"], "अतिरिक्त तथ्य", MAX_ADDITIONAL_FACTS)
 
@@ -1192,20 +1043,14 @@ def merge_same_topic_tiles(
     max_links: int = 3,
     is_long_form: bool = False,
 ) -> list[dict]:
-    working_existing = [dict(t) for t in existing_tiles if not is_incomplete_tile(t)]
+    working_existing = [dict(t) for t in existing_tiles]
     untouched_new: list[dict] = []
 
     for new_t in new_tiles:
-        if is_incomplete_tile(new_t):
-            continue
         match_idx = -1
-        new_fp = build_event_fingerprint(new_t)
         for idx, ex_t in enumerate(working_existing):
-            if ex_t.get("region") != new_t.get("region") and not is_ongoing_roster_topic(ex_t):
+            if ex_t.get("region") != new_t.get("region"):
                 continue
-            if build_event_fingerprint(ex_t) == new_fp and new_fp.split("|")[0]:
-                match_idx = idx
-                break
             if is_candidate_same_topic(
                 ex_t.get("title", ""), new_t.get("title", ""),
                 ex_t.get("details", ""), new_t.get("details", ""),
@@ -1214,42 +1059,10 @@ def merge_same_topic_tiles(
                 break
 
         if match_idx == -1:
-            ev_dt = resolve_effective_event_date(new_t, today_str)
-            new_t["event_date"] = ev_dt
-            new_t["date"] = ev_dt
             untouched_new.append(new_t)
             continue
 
         prev_t = working_existing[match_idx]
-        # Prevent re-posting or re-churning unchanged events/matches
-        if not has_meaningful_new_addition(prev_t, new_t):
-            continue
-
-        preserved_event_date = resolve_effective_event_date(prev_t, resolve_effective_event_date(new_t, today_str))
-
-        # Ongoing tournaments/rosters: preserve all previous winners/officers and append only new additions
-        if is_ongoing_roster_topic(prev_t) or is_ongoing_roster_topic(new_t):
-            prev_en = strip_official_line(prev_t.get("details", ""))
-            prev_hi = strip_official_line(prev_t.get("details_hi", ""))
-            new_en = strip_official_and_additional(new_t.get("details", ""))
-            new_hi = strip_official_and_additional(new_t.get("details_hi", ""))
-            merged_tile = dict(prev_t)
-            merged_tile.update({
-                "date": preserved_event_date,
-                "event_date": preserved_event_date,
-                "details": f"{prev_en}\n• New Addition ({today_str}): {new_en}",
-                "details_hi": f"{prev_hi}\n• नया जुड़ा विवरण ({today_str}): {new_hi}",
-                "merged_updated": True,
-                "_is_new_or_updated": True,
-            })
-            combined_urls = list(dict.fromkeys(
-                (prev_t.get("official_source_urls") or []) + (new_t.get("official_source_urls") or [])
-            ))
-            working_existing[match_idx] = attach_official_source_fields(
-                merged_tile, candidate_urls=combined_urls, search_if_missing=False, max_links=max_links
-            )
-            continue
-
         length_rule = (
             "Write an exhaustive, multi-category Long Form note with NO upper word limit."
             if is_long_form
@@ -1258,7 +1071,7 @@ def merge_same_topic_tiles(
                 "'• Major Highlights & Figures:', '• Significance / Impact:', '• Exam Point:') in EN and HI. "
                 "STRICT SIZE LIMIT: Rewrite and condense concisely so the ENTIRE merged tile is roughly the SAME length "
                 "as ONE normal detailed tile (~110–145 words total across all 4 bullets; max ~35–40 words per bullet). "
-                "Return AT MOST 3 major, brand-new items in 'additional_facts' and 'additional_facts_hi' that do NOT repeat facts already in 'details' or 'details_hi'. "
+                "Return AT MOST 3 major, specific items in 'additional_facts' and 'additional_facts_hi' (include exact departments/vibhags, post/designation names, cadres/batches, sports events/medals, figures, and statutes; never generic filler). "
                 "NEVER include '• Additional Facts:' / '• अतिरिक्त तथ्य:' or '• Official Website:' / '• आधिकारिक वेबसाइट:' inside 'details' or 'details_hi'."
             )
         )
@@ -1292,21 +1105,19 @@ Return ONLY a valid JSON array with 1 object:
             combined_urls = list(dict.fromkeys(
                 (prev_t.get("official_source_urls") or []) + (new_t.get("official_source_urls") or [])
             ))
-            det_en = strip_official_and_additional(str(merged_raw.get("details", "")).strip() or new_t.get("details", ""))
-            det_hi = strip_official_and_additional(str(merged_raw.get("details_hi", "")).strip() or new_t.get("details_hi", ""))
-
-            raw_add_en = normalize_additional_facts(
+            add_en = normalize_additional_facts(
                 merged_raw.get("additional_facts")
                 or (prev_t.get("additional_facts", []) + new_t.get("additional_facts", [])),
                 max_facts=MAX_ADDITIONAL_FACTS,
-            )
-            raw_add_hi = normalize_additional_facts(
+            )[:MAX_ADDITIONAL_FACTS]
+            add_hi = normalize_additional_facts(
                 merged_raw.get("additional_facts_hi")
                 or (prev_t.get("additional_facts_hi", []) + new_t.get("additional_facts_hi", [])),
                 max_facts=MAX_ADDITIONAL_FACTS,
-            )
-            add_en = filter_non_repeating_facts(det_en, raw_add_en)[:MAX_ADDITIONAL_FACTS]
-            add_hi = filter_non_repeating_facts(det_hi, raw_add_hi)[:MAX_ADDITIONAL_FACTS]
+            )[:MAX_ADDITIONAL_FACTS]
+
+            det_en = strip_official_and_additional(str(merged_raw.get("details", "")).strip() or new_t.get("details", ""))
+            det_hi = strip_official_and_additional(str(merged_raw.get("details_hi", "")).strip() or new_t.get("details_hi", ""))
 
             preserve_no_cap = is_long_form or is_no_cap_tile(prev_t) or is_no_cap_tile(new_t)
             if not preserve_no_cap:
@@ -1317,8 +1128,7 @@ Return ONLY a valid JSON array with 1 object:
 
             merged_tile = dict(prev_t)
             merged_tile.update({
-                "date": preserved_event_date,
-                "event_date": preserved_event_date,
+                "date": today_str,
                 "title": str(merged_raw.get("title", new_t.get("title", prev_t.get("title", "")))).strip(),
                 "title_hi": str(merged_raw.get("title_hi", new_t.get("title_hi", prev_t.get("title_hi", "")))).strip(),
                 "lang_hi": str(merged_raw.get("title_hi", new_t.get("title_hi", prev_t.get("title_hi", "")))).strip(),
@@ -1352,10 +1162,8 @@ def self_dedupe_existing_tiles(
 def merge_same_topic_short_notes(
     existing_notes: list[dict], new_notes: list[dict], today_str: str
 ) -> list[dict]:
-    working = [dict(n) for n in existing_notes if not is_placeholder_record(n)]
+    working = [dict(n) for n in existing_notes]
     for nn in new_notes:
-        if is_placeholder_record(nn) or is_duplicate_question(working, nn):
-            continue
         match_idx = -1
         for idx, ex in enumerate(working):
             if ex.get("region") != nn.get("region"):
@@ -1368,9 +1176,6 @@ def merge_same_topic_short_notes(
                 break
         if match_idx != -1:
             ex = working[match_idx]
-            if not has_meaningful_new_addition(ex, nn):
-                continue
-            preserved_event_date = resolve_effective_event_date(ex, resolve_effective_event_date(nn, today_str))
             merged_facts_en = normalize_additional_facts(
                 (nn.get("additional_facts") or []) + (ex.get("additional_facts") or []), max_facts=2
             )
@@ -1379,8 +1184,7 @@ def merge_same_topic_short_notes(
             )
             updated = dict(ex)
             updated.update({
-                "date": preserved_event_date,
-                "event_date": preserved_event_date,
+                "date": today_str,
                 "question": nn.get("question", ex.get("question", "")),
                 "question_hi": nn.get("question_hi", ex.get("question_hi", "")),
                 "answer": nn.get("answer", ex.get("answer", "")),
@@ -1394,9 +1198,6 @@ def merge_same_topic_short_notes(
             working[match_idx] = updated
         else:
             nn_copy = dict(nn)
-            ev_dt = resolve_effective_event_date(nn_copy, today_str)
-            nn_copy["date"] = ev_dt
-            nn_copy["event_date"] = ev_dt
             nn_copy["_is_new_or_updated"] = True
             working.append(nn_copy)
     return working
@@ -1416,7 +1217,7 @@ def backfill_short_notes_additional_facts(short_notes: list[dict], call_gemini_f
             for idx, sn in chunk
         ]
         prompt = f"""
-For each Q&A item below, provide UP TO 2 major, specific exam facts in English ("additional_facts") and Hindi ("additional_facts_hi") that do NOT repeat the answer itself.
+For each Q&A item below, provide UP TO 2 major, specific exam facts in English ("additional_facts") and Hindi ("additional_facts_hi").
 - Appointments/transfers/boards: ALWAYS include exact department/vibhag, post/designation name, cadre/batch, and predecessor if relevant.
 - Sports: ALWAYS include exact event/discipline, medal, score/distance, venue, and edition/year.
 - Schemes/awards/indices/budgets: Include ministry/body, year/edition, outlay/rank, previous-year comparison, or Haryana static-current anchor.
@@ -1438,7 +1239,6 @@ ITEMS:
 
 
 def enrich_tiles_with_additional_facts(tiles: list[dict], call_gemini_fn) -> list[dict]:
-    """Generate brand-new, non-repeating Additional Facts and filter out any paraphrased duplicates."""
     if not tiles:
         return tiles
     batch_size = 30
@@ -1451,21 +1251,16 @@ def enrich_tiles_with_additional_facts(tiles: list[dict], call_gemini_fn) -> lis
                 "idx": start_idx + i,
                 "title": t.get("title", ""),
                 "title_hi": t.get("title_hi", ""),
-                "details": strip_official_and_additional(t.get("details", "")),
-                "details_hi": strip_official_and_additional(t.get("details_hi", "")),
+                "details": t.get("details", ""),
+                "details_hi": t.get("details_hi", ""),
             }
             for i, t in enumerate(chunk)
         ]
         enrich_prompt = f"""
-For each tile below, provide UP TO 3 brand-new, high-value exam facts in English ("additional_facts") and Hindi ("additional_facts_hi").
-
-STRICT ANTI-REPETITION RULE:
-- Do NOT repeat, paraphrase, or copy ANY figure, target, date, sentence, or fact that is ALREADY written in the tile's `details` or `details_hi` above.
-- If a number (e.g., 4,845 crore, 10,000 houses, 1.3 lakh students, 13 issues / 6 resolved) is already in `details`, do NOT repeat it in `additional_facts`.
-- ONLY include genuinely NEW context: e.g., related static GK, previous-year comparison, headquarter/statutory body, parent scheme/act, launch year, or extra officer/player/district detail not mentioned above.
-- If there are NO genuinely new facts to add without repeating, return empty lists `[]`.
+For each tile below, provide UP TO 3 major, high-value exam facts in English ("additional_facts") and Hindi ("additional_facts_hi").
+- Prioritize exact departments/vibhags, post/designation names, officer cadres/batches, village/district, sports events/medals/distances, major figures, base years, statutes/articles, committees, and key outcomes.
+- For appointments/reshuffles, explicitly distinguish department-specific roles from Principal Secretary to the CM.
 - Do NOT include leading labels or bullets inside the strings.
-
 Output ONLY a valid JSON array:
 [{{"idx": 0, "additional_facts": [], "additional_facts_hi": []}}]
 
@@ -1484,8 +1279,8 @@ TILES:
     for idx, tile in enumerate(tiles):
         tile_copy = dict(tile)
         found = facts_by_idx.get(idx, {"en": [], "hi": []})
-        facts_en = filter_non_repeating_facts(tile_copy.get("details", ""), found["en"])[:MAX_ADDITIONAL_FACTS]
-        facts_hi = filter_non_repeating_facts(tile_copy.get("details_hi", ""), found["hi"])[:MAX_ADDITIONAL_FACTS]
+        facts_en = found["en"][:MAX_ADDITIONAL_FACTS]
+        facts_hi = found["hi"][:MAX_ADDITIONAL_FACTS]
         tile_copy["additional_facts"] = facts_en
         tile_copy["additional_facts_hi"] = facts_hi
         tile_copy["details"] = append_additional_facts_to_details(
@@ -1566,7 +1361,7 @@ Rules:
 - Sports: ALWAYS include Athlete/Team + district/origin (if Haryana) + EXACT event/sport/weight category + EXACT medal/result (Gold/Silver/Bronze) + score/distance (if known) + Edition/City/Year.
 - Schemes/Awards/Indices/Budgets: Include exact ministry/conferring body, edition/year, rank/outlay/base year, target deadline, and key distinguishing facts.
 - For Q&A (is_qa={str(is_qa).lower()}): keep exact qualifying details in BOTH question/answer and up to 2 concrete additional_facts (no generic filler).
-- For Detailed/Long Form: keep standard 4-bullet structure (Detailed) with max 3 concrete non-repeating additional_facts.
+- For Detailed/Long Form: keep standard 4-bullet structure (Detailed) with max 3 concrete additional_facts.
 Return ONLY a valid JSON array of objects with "idx" and the updated fields.
 
 RECORDS:
@@ -1590,12 +1385,12 @@ RECORDS:
     return updated
 
 
+
+
 def ensure_event_date_key_point(record: dict, fallback_date: str) -> dict:
     """Ensure Detailed and Long Form tiles explicitly include an Event Date key point without double labels."""
     updated = dict(record)
-    ev_date = resolve_effective_event_date(updated, fallback_date)
-    updated["date"] = ev_date
-    updated["event_date"] = ev_date
+    ev_date = str(updated.get("date") or fallback_date).strip() or fallback_date
 
     det_en = str(updated.get("details") or "").strip()
     det_hi = str(updated.get("details_hi") or "").strip()
@@ -1623,6 +1418,7 @@ def ensure_event_date_key_point(record: dict, fallback_date: str) -> dict:
     return updated
 
 
+
 DEVANAGARI_RE = re.compile(r"[ऀ-ॿ]")
 
 
@@ -1634,32 +1430,39 @@ def repair_missing_hindi_short_notes(short_notes: list[dict], call_gemini_fn) ->
     """Fix existing or newly generated Q&A items that have missing/empty Hindi questions or answers."""
     if not short_notes:
         return short_notes
-    updated = [dict(sn) for sn in short_notes]
-    batch_size = 20
-    max_passes = 5
+    targets = []
+    for idx, sn in enumerate(short_notes):
+        q_en = (sn.get("question") or "").strip()
+        q_hi = (sn.get("question_hi") or "").strip()
+        a_en = (sn.get("answer") or "").strip()
+        a_hi = (sn.get("answer_hi") or "").strip()
+        if (q_en and not has_hindi_text(q_hi)) or (a_en and not has_hindi_text(a_hi)):
+            targets.append((idx, sn))
 
-    for _ in range(max_passes):
-        targets = [
-            (idx, sn) for idx, sn in enumerate(updated)
-            if (sn.get("question") and not has_hindi_text(sn.get("question_hi", "")))
-            or (sn.get("answer") and not has_hindi_text(sn.get("answer_hi", "")))
+    if not targets:
+        updated = []
+        for sn in short_notes:
+            sc = dict(sn)
+            if sc.get("question_hi"):
+                sc["text_hi"] = sc["question_hi"]
+            updated.append(sc)
+        return updated
+
+    updated = [dict(sn) for sn in short_notes]
+    batch_size = 15
+    for start in range(0, len(targets), batch_size):
+        chunk = targets[start:start + batch_size]
+        payload = [
+            {
+                "idx": idx,
+                "question": sn.get("question", ""),
+                "question_hi": sn.get("question_hi", ""),
+                "answer": sn.get("answer", ""),
+                "answer_hi": sn.get("answer_hi", ""),
+            }
+            for idx, sn in chunk
         ]
-        if not targets:
-            break
-        progressed = False
-        for start in range(0, len(targets), batch_size):
-            chunk = targets[start:start + batch_size]
-            payload = [
-                {
-                    "idx": idx,
-                    "question": sn.get("question", ""),
-                    "question_hi": sn.get("question_hi", ""),
-                    "answer": sn.get("answer", ""),
-                    "answer_hi": sn.get("answer_hi", ""),
-                }
-                for idx, sn in chunk
-            ]
-            prompt = f"""
+        prompt = f"""
 Translate the missing Hindi fields accurately for competitive exam Q&A (HSSC, HCS, SSC, UPSC style).
 Rules:
 - If "question_hi" is empty or non-Hindi, provide natural, accurate Hindi in "question_hi".
@@ -1671,22 +1474,17 @@ Return ONLY a valid JSON array:
 ITEMS:
 {json.dumps(payload, ensure_ascii=False)}
 """
-            res = call_gemini_fn(prompt) or []
-            for entry in res:
-                if isinstance(entry, dict) and isinstance(entry.get("idx"), int):
-                    i = entry["idx"]
-                    if 0 <= i < len(updated):
-                        q_hi_new = re.sub(r"\s+", " ", str(entry.get("question_hi") or "")).strip()
-                        a_hi_new = re.sub(r"\s+", " ", str(entry.get("answer_hi") or "")).strip()
-                        if has_hindi_text(q_hi_new) and not has_hindi_text(updated[i].get("question_hi", "")):
-                            updated[i]["question_hi"] = q_hi_new
-                            updated[i]["text_hi"] = q_hi_new
-                            progressed = True
-                        if has_hindi_text(a_hi_new) and not has_hindi_text(updated[i].get("answer_hi", "")):
-                            updated[i]["answer_hi"] = a_hi_new
-                            progressed = True
-        if not progressed:
-            break
+        res = call_gemini_fn(prompt) or []
+        for entry in res:
+            if isinstance(entry, dict) and isinstance(entry.get("idx"), int):
+                i = entry["idx"]
+                if 0 <= i < len(updated):
+                    q_hi_new = re.sub(r"\s+", " ", str(entry.get("question_hi") or "")).strip()
+                    a_hi_new = re.sub(r"\s+", " ", str(entry.get("answer_hi") or "")).strip()
+                    if has_hindi_text(q_hi_new) and not has_hindi_text(updated[i].get("question_hi", "")):
+                        updated[i]["question_hi"] = q_hi_new
+                    if has_hindi_text(a_hi_new) and not has_hindi_text(updated[i].get("answer_hi", "")):
+                        updated[i]["answer_hi"] = a_hi_new
 
     for sc in updated:
         if sc.get("question_hi"):
@@ -1698,8 +1496,6 @@ def sanitize_pib_records(records: list[dict]) -> list[dict]:
     """Keep pib.gov.in verification URLs while removing visible 'PIB' badge text and dead domains."""
     cleaned = []
     for r in records:
-        if is_incomplete_tile(r):
-            continue
         rc = dict(r)
         rc["source_badge"] = "CA"
         rc["is_pib"] = False
@@ -1723,15 +1519,17 @@ def sanitize_pib_records(records: list[dict]) -> list[dict]:
     return cleaned
 
 
+
 def call_gemini_grounded_json(client, models_to_try: list[str], prompt_text: str):
     """
     Two-step grounded fetch:
-    1) Call Gemini with Google Search grounding WITHOUT response_mime_type="application/json".
+    1) Call Gemini with Google Search grounding WITHOUT response_mime_type="application/json"
+       (avoids 400 INVALID_ARGUMENT / empty JSON parse failures on grounded endpoints).
     2) Extract/normalize the grounded text into a JSON array via a clean JSON call.
     """
     grounded_text = ""
     for model_name in models_to_try:
-        for attempt in range(2):
+        for attempt in range(3):
             try:
                 response = client.models.generate_content(
                     model=model_name,
@@ -1752,10 +1550,8 @@ def call_gemini_grounded_json(client, models_to_try: list[str], prompt_text: str
                 print(f"[GROUNDING ERR] model={model_name} attempt={attempt+1}: {err_str[:220]}")
                 if "404" in err_str or "NOT_FOUND" in err_str:
                     break
-                if ("429" in err_str or "RESOURCE_EXHAUSTED" in err_str) and attempt < 1:
-                    time.sleep(15 * (attempt + 1))
-                elif any(code in err_str for code in ("503", "500", "504", "UNAVAILABLE")) and attempt < 1:
-                    time.sleep(5 * (attempt + 1))
+                if any(code in err_str for code in ("503", "429", "500", "504", "UNAVAILABLE")) and attempt < 2:
+                    time.sleep(3 * (attempt + 1))
                 else:
                     break
         if grounded_text:
@@ -1764,6 +1560,7 @@ def call_gemini_grounded_json(client, models_to_try: list[str], prompt_text: str
     if not grounded_text:
         return None
 
+    # Try direct JSON parse first in case the grounded response is already JSON
     cleaned = grounded_text
     if cleaned.startswith("```"):
         cleaned = re.sub(r"^```(?:json)?\s*|\s*```$", "", cleaned, flags=re.IGNORECASE).strip()
@@ -1776,6 +1573,7 @@ def call_gemini_grounded_json(client, models_to_try: list[str], prompt_text: str
     except Exception:
         pass
 
+    # Convert grounded text into strict bilingual JSON array
     struct_prompt = f"""
 Convert the following grounded search findings into a valid JSON array with 1 object.
 Preserve EVERY officer/player name, batch/cadre, department, additional charge, medal, category, venue, date, and official .gov.in/.nic.in URL without summarizing or dropping rows.
@@ -1820,91 +1618,70 @@ Return ONLY a JSON array:
 
 
 ROSTER_TRIGGER_KEYWORDS = (
-    # Postings / Reshuffles / Transfers
-    "reshuffle", "transfer", "posting", "postings", "additional charge",
-    "ias", "hcs", "ips", "ifos", "तबादल", "फेरबदल", "अतिरिक्त प्रभार",
-    # Sports / Medals
-    "medal", "medallist", "medalist", "gold", "silver", "bronze", "championship",
-    "tournament", "khel mahakumbh", "commonwealth", "asian games", "olympic", "paralympic",
-    "पदक", "स्वर्ण", "रजत", "कांस्य", "खेल महाकुंभ", "चैंपियनशिप",
-    # Major Multi-Entry Lists (Awards & Budget)
-    "padma", "award", "bharat ratna", "khel ratna", "arjuna", "budget", "outlay",
-    "पुरस्कार", "पद्म", "बजट",
+    "reshuffle", "transfer", "posting", "ias", "hcs", "ips", "ifos",
+    "medal", "medallist", "medalist", "championship", "karate", "commonwealth",
+    "asian games", "olympic", "award", "padma",
+    "तबादल", "फेरबदल", "नियुक्ति", "अधिकारी", "आईएएस", "एचसीएस", "पदक", "चैंपियनशिप",
 )
 
 
 def needs_full_roster_enrichment(tile: dict, force_recheck: bool = False) -> bool:
-    """Only run Google Search for high-importance list topics (postings, sports medals, awards, budgets)."""
+    """Detect high-importance tiles (postings, reshuffles, medals, awards) that still lack full rosters."""
     if not is_no_cap_tile(tile):
         return False
     blob = " ".join([
         str(tile.get("title", "")),
         str(tile.get("title_hi", "")),
         str(tile.get("category", "")),
+        str(tile.get("details", "")),
+        str(tile.get("details_hi", "")),
     ]).lower()
     is_roster_topic = any(k in blob for k in ROSTER_TRIGGER_KEYWORDS)
     if not is_roster_topic:
         return False
-    if force_recheck:
-        return True
     det_en = (tile.get("details") or "").strip()
     det_hi = (tile.get("details_hi") or "").strip()
-    return not tile.get("roster_enriched") or len(det_en.split()) < 260 or len(det_hi.split()) < 260
+    too_short = len(det_en.split()) < 260 or len(det_hi.split()) < 260
+    if force_recheck and too_short:
+        return True
+    if tile.get("roster_enriched") and not too_short:
+        return False
+    return too_short
 
 
 def enrich_no_cap_rosters_with_search(
-    tiles: list[dict],
-    client,
-    models_to_try: list[str],
-    force_recheck: bool = False,
-    max_search_calls: int = 5,
+    tiles: list[dict], client, models_to_try: list[str], force_recheck: bool = True
 ) -> list[dict]:
-    """
-    Use Google Search ONLY on important list tiles (postings, medals, awards, budgets).
-    KEEP all previous winners/officers already in the tile and APPEND only newly found ones.
-    """
+    """Expand summary postings/reshuffles/medal tiles into complete verified rosters (NO word cap)."""
     if not tiles:
         return tiles
-
     updated_tiles = []
-    search_calls_used = 0
-
     for tile in tiles:
-        if search_calls_used >= max_search_calls or not needs_full_roster_enrichment(tile, force_recheck=force_recheck):
+        if not needs_full_roster_enrichment(tile, force_recheck=force_recheck):
             updated_tiles.append(tile)
             continue
 
-        search_calls_used += 1
         title = tile.get("title", "")
         title_hi = tile.get("title_hi", "")
         region = tile.get("region", "India")
-        ev_date = resolve_effective_event_date(tile, tile.get("date", ""))
-        existing_en = strip_official_line(tile.get("details", ""))
-        existing_hi = strip_official_line(tile.get("details_hi", ""))
-
+        ev_date = tile.get("date", "")
         prompt = f"""
-Use Google Search to check for NEW additions and missing entries for this important list topic:
+Use Google Search to find the COMPLETE, official, verified roster for this news item:
 Topic (EN): {title}
 Topic (HI): {title_hi}
 Region: {region}
 Event Date: {ev_date}
 
-EXISTING INFORMATION ALREADY IN THE TILE (MUST BE 100% PRESERVED):
-EN:
-{existing_en}
-
-HI:
-{existing_hi}
-
-CRITICAL RULES:
-1. KEEP EVERY SINGLE previously listed officer, player, medal, awardee, and figure from the EXISTING INFORMATION above. Do NOT delete any existing winner or posting.
-2. Search Google ONLY for:
-   - If POSTINGS / RESHUFFLES: any additional officers transferred/posted or given additional charge in the same order/reshuffle (Officer Name | Cadre/Batch | Exact Post / Department / Additional Charge | Order Date).
-   - If SPORTS / MEDALS: any newly won medals or additional confirmed medal winners (Player Name | Gold/Silver/Bronze | Event/Category | Score/Distance | Village/District if stated | Tournament/Dates).
-   - If BUDGET / AWARDS: any missing key allocations, schemes, or awardees.
-3. APPEND the new entries cleanly without repeating or duplicating rows that are already present.
-4. Never invent names, batches, villages, or medals.
-5. Return ONLY a valid JSON array with 1 object containing the COMPLETE merged EN ("details") and HI ("details_hi") lists:
+CRITICAL RULES (NO WORD LIMIT — BE 100% EXHAUSTIVE):
+1. If this is an administrative reshuffle / transfer / posting order (e.g., Haryana IAS/HCS/IPS/IFoS):
+   - Include order number(s), order date(s), and signatory if found.
+   - List EVERY officer in that order with: Officer Name | Cadre/Batch (if stated) | Exact New Post / Department / Additional Charge | Previous/Vice officer (if stated).
+2. If this is a sports tournament / championship / medal event:
+   - List EVERY confirmed medal winner with: Player Name | Medal (Gold/Silver/Bronze) | Exact Sport / Weight or Event Category | Score/Distance (if stated) | Village/District (only if stated in source, otherwise "Not specified") | Tournament, Venue & Dates.
+   - Include medal table / overall tally if available.
+3. Never invent names, batches, villages, or medals. Only include verified facts from search results.
+4. Provide BOTH complete English ("details") and complete Hindi ("details_hi") using clean "• " bullets. Start with "• Event Date & Context: {ev_date} — ..." (EN) and "• घटना तिथि व संदर्भ: {ev_date} — ..." (HI).
+5. Return ONLY a valid JSON array with 1 object:
 [
   {{
     "title": "{title}",
@@ -1921,7 +1698,9 @@ CRITICAL RULES:
             r = res[0]
             new_det_en = str(r.get("details") or "").strip()
             new_det_hi = str(r.get("details_hi") or "").strip()
-            if new_det_en and has_meaningful_new_addition({"details": existing_en}, {"details": new_det_en}):
+            old_len = max(len((t_copy.get("details") or "").split()), len((t_copy.get("details_hi") or "").split()))
+            new_len = max(len(new_det_en.split()), len(new_det_hi.split()))
+            if new_len > old_len and new_det_en:
                 t_copy["title"] = str(r.get("title") or t_copy.get("title", "")).strip()
                 t_copy["title_hi"] = str(r.get("title_hi") or t_copy.get("title_hi", "")).strip()
                 t_copy["lang_hi"] = t_copy["title_hi"]
@@ -1929,15 +1708,11 @@ CRITICAL RULES:
                 t_copy["details_hi"] = new_det_hi or t_copy.get("details_hi", "")
                 t_copy["no_word_cap"] = True
                 t_copy["roster_enriched"] = True
-                t_copy["_is_new_or_updated"] = True
                 extra_urls = [u for u in (r.get("official_source_urls") or []) if isinstance(u, str) and is_official_url(u)]
                 if extra_urls:
                     merged_urls = list(dict.fromkeys((t_copy.get("official_source_urls") or []) + extra_urls))
                     t_copy = attach_official_source_fields(t_copy, candidate_urls=merged_urls, search_if_missing=False, max_links=3)
         updated_tiles.append(t_copy)
-        time.sleep(2)
-
-    print(f"[ROSTER SEARCH] Used {search_calls_used}/{max_search_calls} Google Search calls on important list topics.")
     return updated_tiles
 
 
@@ -1999,19 +1774,15 @@ def build_short_notes_disclaimer(short_notes: list[dict]) -> tuple[list[dict], l
 def build_short_notes_prompt(
     win_start: str, win_end: str, h_text: str, i_text: str, p_text: str,
     newspaper_text: str, detailed_reference_text: str = "",
-    target_count: int = 70, incremental_note: str = "", blacklist_text: str = "",
+    target_count: int = 70, incremental_note: str = "",
 ) -> str:
     return f"""
 Role: Competitive Exam Current Affairs Question-Answer Compiler (HSSC, HCS, SSC, Railways, Defence & UPSC style — matching top Hindi/English exam PDFs).
 Active Section Window: {win_start} to {win_end}.
 {incremental_note}
 
-ALREADY COVERED (DO NOT REPEAT unless a genuinely new fact/number/medal/posting was added):
-{blacklist_text or "- None"}
-
 RULES:
 - Convert every high-yield exam fact — both BIG national events and SMALL state/district-level events — from the raw headlines, newspapers, AND detailed tiles below into crisp, self-contained **Q&A pairs** (`question`, `question_hi`, `answer`, `answer_hi`).
-- Use each item's ACTUAL EVENT DATE in `date` (DD MMM YYYY), NOT today's publish date.
 - QUESTION VARIETY (mirroring exam PDFs):
   * Who / Appointments / Boards: exact name + cadre/batch + post/designation + department/vibhag + predecessor.
   * Where / Infrastructure & Firsts: exact district/village + acreage/capacity/cost (e.g., first in India/Haryana).
@@ -2019,7 +1790,7 @@ RULES:
   * What Rank / Reports: publishing agency + rank/score + previous-year rank comparison.
   * Sports: athlete + district/state + tournament + edition/host + weight/event category + medal + score/distance.
   * Awards, Culture, Books, Days & Portals: conferring body, edition, theme, partner country/state, author, app/chatbot department.
-- For EVERY Q&A item, include UP TO 2 major, specific **`additional_facts`** (EN) and **`additional_facts_hi`** (HI) with comparative/historical/static-current anchors—never repeat the answer itself or write generic filler.
+- For EVERY Q&A item, include UP TO 2 major, specific **`additional_facts`** (EN) and **`additional_facts_hi`** (HI) with comparative/historical/static-current anchors—never generic filler.
 - Avoid duplicate questions on the same topic; no job/recruitment notices, no crime/accidents, no political speeches, no coaching/Telegram promos, and no URLs inside fields.
 - Aim for up to {target_count}+ distinct Q&A items across Haryana and National/International GS.
 
@@ -2058,19 +1829,15 @@ Output ONLY a valid JSON array:
 
 def build_ca_prompt(
     win_start: str, win_end: str, h_text: str, i_text: str,
-    target_items: int = 60, incremental_note: str = "", blacklist_text: str = "",
+    target_items: int = 60, incremental_note: str = "",
 ) -> str:
     return f"""
 Role: Exam-Oriented General Studies & Current Affairs Compiler (RWA GS Sudha, Drishti IAS, HSSC, HCS, SSC, UPSC style).
 Active Section Window: {win_start} to {win_end}.
 {incremental_note}
 
-ALREADY COVERED (DO NOT REPEAT unchanged matches/events unless a new medal/winner/posting was added):
-{blacklist_text or "- None"}
-
 RULES:
 - Include every distinct, verified current event (both major national events and smaller Haryana district/institutional updates) from the supplied headlines (aim for {target_items}+ items on full runs; NO upper cap). Do NOT create duplicate tiles for the same topic.
-- Use each item's ACTUAL EVENT DATE in `date` (DD MMM YYYY), NOT today's publish date.
 - For NORMAL topics, use 4 "• " bullet points (~110–145 words total).
 - **NO WORD LIMIT / NO BULLET CAP FOR HIGH-IMPORTANCE TOPICS** (sports medal winners, tournament tallies, IAS/HCS/IPS/IFoS postings & reshuffles, multi-category awards, budgets):
   * SPORTS & MEDAL ROSTERS: List EVERY confirmed medal winner in the source with: Player Name | Medal (Gold/Silver/Bronze) | Exact Sport / Weight or Event Category | Score/Distance (if given) | Village/District (if stated in source; otherwise write 'Not specified') | Tournament, Dates & Venue.
@@ -2107,15 +1874,12 @@ Output ONLY a valid JSON array:
 
 def build_long_form_prompt(
     win_start: str, win_end: str, h_text: str, i_text: str, p_text: str,
-    incremental_note: str = "", blacklist_text: str = "",
+    incremental_note: str = "",
 ) -> str:
     return f"""
 Role: Comprehensive Long-Form Current Affairs & GS Compiler inspired by Union/State Budgets (Pariksha Prahar), Grand Slams, Award Compilations (Pariksha Bindu), and Major Summits.
 Active Section Window (Rolling 1 Month): {win_start} to {win_end}.
 {incremental_note}
-
-ALREADY COVERED (DO NOT REPEAT unchanged topics unless a new medal/winner/posting/allocation was added):
-{blacklist_text or "- None"}
 
 STRICT SELECTIVITY & UNLIMITED LENGTH RULE:
 - Include ONLY major, data-heavy, multi-dimensional topics that contain far too much information to fit in a Standard Detailed tile (e.g., Budgets, major FTAs, flagship schemes, Grand Slams, multi-category awards, Ramsar/UNESCO compilations, major state/national summits).
@@ -2158,17 +1922,11 @@ Output ONLY a valid JSON array:
 """
 
 
-def build_pib_prompt(
-    win_start: str, win_end: str, p_text: str,
-    incremental_note: str = "", blacklist_text: str = "",
-) -> str:
+def build_pib_prompt(win_start: str, win_end: str, p_text: str, incremental_note: str = "") -> str:
     return f"""
 Role: Official PIB Exam Notes Compiler for UPSC, SSC, Railways, and State PCS/HSSC.
 Active Section Window: {win_start} to {win_end}.
 {incremental_note}
-
-ALREADY COVERED (DO NOT REPEAT unchanged releases):
-{blacklist_text or "- None"}
 
 Generate concise PIB tiles in the exact same 4-bullet structure as Standard Detailed Notes (~110–145 words total across all 4 bullets) without using "PIB" as a visible badge or category label. Include exact ministries, departments, designations, figures, and statutory details.
 PIB HEADLINES:
@@ -2195,7 +1953,7 @@ Output ONLY a valid JSON array:
 def format_detailed_tiles_for_short_notes(tiles: list[dict], limit: int = 85) -> str:
     lines = []
     for t in tiles[:limit]:
-        dt = str(t.get("event_date") or t.get("date", "")).strip()
+        dt = str(t.get("date", "")).strip()
         reg = str(t.get("region", "")).strip()
         cat = str(t.get("category", "")).strip()
         title_en = str(t.get("title", "")).strip()
@@ -2247,24 +2005,20 @@ def main():
 
     retained_short_notes = [
         dict(sn) for sn in prev_ca_data.get("short_notes", [])
-        if isinstance(sn, dict) and sn.get("question") and not is_placeholder_record(sn)
-        and is_within_window(resolve_effective_event_date(sn, today_str), start_1w_date, today_date)
+        if isinstance(sn, dict) and sn.get("question") and not is_placeholder_record(sn) and is_within_window(sn.get("date", ""), start_1w_date, today_date)
     ]
     retained_standard_items = [
         dict(it) for it in prev_ca_data.get("items", [])
-        if isinstance(it, dict) and not is_incomplete_tile(it)
-        and is_within_window(resolve_effective_event_date(it, today_str), start_1w_date, today_date)
+        if isinstance(it, dict) and not is_placeholder_record(it) and is_within_window(it.get("date", ""), start_1w_date, today_date)
     ]
     retained_long_form_items = [
         dict(lf) for lf in prev_ca_data.get("long_form_items", [])
-        if isinstance(lf, dict) and not is_incomplete_tile(lf)
-        and is_within_window(resolve_effective_event_date(lf, today_str), start_1m_date, today_date)
+        if isinstance(lf, dict) and not is_placeholder_record(lf) and is_within_window(lf.get("date", ""), start_1m_date, today_date)
     ]
     prev_pib_list = prev_pib_data.get("items", []) or prev_ca_data.get("pib_items", [])
     retained_pib_items = [
         dict(pb) for pb in prev_pib_list
-        if isinstance(pb, dict) and not is_incomplete_tile(pb)
-        and is_within_window(resolve_effective_event_date(pb, today_str), start_1w_date, today_date)
+        if isinstance(pb, dict) and not is_placeholder_record(pb) and is_within_window(pb.get("date", ""), start_1w_date, today_date)
     ]
 
     haryana_queries = [
@@ -2309,11 +2063,11 @@ def main():
     if not api_key:
         raise RuntimeError("GEMINI_API_KEY environment variable is not set.")
     client = genai.Client(api_key=api_key)
-    models_to_try = ACTIVE_GEMINI_MODELS
+    models_to_try = ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.6-flash"]
 
     def call_gemini_json(prompt_text: str):
         for model_name in models_to_try:
-            for attempt in range(2):
+            for attempt in range(3):
                 try:
                     response = client.models.generate_content(
                         model=model_name,
@@ -2335,10 +2089,8 @@ def main():
                     err_str = str(e)
                     if "404" in err_str or "NOT_FOUND" in err_str:
                         break
-                    if ("429" in err_str or "RESOURCE_EXHAUSTED" in err_str) and attempt < 1:
-                        time.sleep(15 * (attempt + 1))
-                    elif any(code in err_str for code in ("503", "500", "504", "UNAVAILABLE")) and attempt < 1:
-                        time.sleep(5 * (attempt + 1))
+                    if any(code in err_str for code in ("503", "429", "500", "504", "UNAVAILABLE")) and attempt < 2:
+                        time.sleep(3 * (attempt + 1))
                     else:
                         break
         return None
@@ -2347,23 +2099,16 @@ def main():
     retained_standard_items = normalize_oversized_existing_tiles(
         retained_standard_items, call_gemini_json, max_links=3
     )
-    ca_blacklist = build_previous_knowledge_digest(retained_standard_items)
-    qa_blacklist = build_previous_knowledge_digest(retained_short_notes)
-    lf_blacklist = build_previous_knowledge_digest(retained_long_form_items)
-    pib_blacklist = build_previous_knowledge_digest(retained_pib_items)
 
     new_standard_final: list[dict] = []
     if (h_count + i_count + np_count) > 0:
         combined_india_src = "\n".join(filter(None, [india_news, newspaper_news]))
         ca_items = call_gemini_json(
-            build_ca_prompt(
-                start_date_1w, end_date, haryana_news, combined_india_src,
-                target_items=min_tiles, incremental_note=incremental_prompt_note, blacklist_text=ca_blacklist,
-            )
+            build_ca_prompt(start_date_1w, end_date, haryana_news, combined_india_src, target_items=min_tiles, incremental_note=incremental_prompt_note)
         ) or []
         new_standard_raw = []
         for item in ca_items:
-            st_date = resolve_effective_event_date(item, today_str)
+            st_date = str(item.get("date", today_str)).strip()
             if not is_within_window(st_date, start_1w_date, today_date):
                 continue
             title_en = str(item.get("title", "")).strip()
@@ -2371,7 +2116,6 @@ def main():
                 continue
             new_standard_raw.append({
                 "date": st_date,
-                "event_date": st_date,
                 "region": "Haryana" if str(item.get("region", "")).strip().lower() == "haryana" else "India",
                 "category": str(item.get("category", "General Studies")).strip(),
                 "source_badge": "CA",
@@ -2393,7 +2137,7 @@ def main():
             cands = [raw_url] if raw_url else []
             cands.extend(match_candidate_official_urls(row["title"], discovered_official_urls))
             verified_row = attach_official_source_fields(row, candidate_urls=cands, search_if_missing=True, max_links=3)
-            if not is_incomplete_tile(verified_row):
+            if not is_placeholder_record(verified_row):
                 new_standard_final.append(cross_verify_item_across_sources(verified_row, verification_index))
 
     merged_ca_items = merge_same_topic_tiles(
@@ -2415,12 +2159,11 @@ def main():
         raw_short_notes = call_gemini_json(
             build_short_notes_prompt(
                 start_date_1w, end_date, haryana_news, india_news, pib_news, newspaper_news,
-                detailed_reference_text=tiles_ref, target_count=min_short_notes,
-                incremental_note=incremental_prompt_note, blacklist_text=qa_blacklist,
+                detailed_reference_text=tiles_ref, target_count=min_short_notes, incremental_note=incremental_prompt_note,
             )
         ) or []
         for sn in raw_short_notes:
-            sn_date = resolve_effective_event_date(sn, today_str)
+            sn_date = str(sn.get("date", today_str)).strip()
             if not is_within_window(sn_date, start_1w_date, today_date):
                 continue
             sn_q = re.sub(r"\s+", " ", str(sn.get("question", "")).strip())
@@ -2439,7 +2182,6 @@ def main():
             )
             sn_record = cross_verify_item_across_sources({
                 "date": sn_date,
-                "event_date": sn_date,
                 "region": sn_region,
                 "category": str(sn.get("category", "Exam Q&A")).strip(),
                 "question": sn_q,
@@ -2470,8 +2212,7 @@ def main():
 
     clean_short_notes = [
         {
-            "date": sn.get("event_date") or sn.get("date", today_str),
-            "event_date": sn.get("event_date") or sn.get("date", today_str),
+            "date": sn.get("date", today_str),
             "region": sn.get("region", "India"),
             "category": sn.get("category", "Exam Q&A"),
             "question": sn.get("question", ""),
@@ -2503,13 +2244,10 @@ def main():
 
     if lf_has_headlines:
         raw_long_form = call_gemini_json(
-            build_long_form_prompt(
-                start_date_1m, end_date, haryana_lf_src, india_lf_src, pib_news,
-                incremental_note=incremental_prompt_note, blacklist_text=lf_blacklist,
-            )
+            build_long_form_prompt(start_date_1m, end_date, haryana_lf_src, india_lf_src, pib_news, incremental_note=incremental_prompt_note)
         ) or []
         for lf in raw_long_form:
-            lf_date = resolve_effective_event_date(lf, today_str)
+            lf_date = str(lf.get("date", today_str)).strip()
             if not is_within_window(lf_date, start_1m_date, today_date):
                 continue
             lf_title = str(lf.get("title", "")).strip()
@@ -2520,7 +2258,6 @@ def main():
             cands.extend(match_candidate_official_urls(lf_title, discovered_official_urls))
             lf_record = {
                 "date": lf_date,
-                "event_date": lf_date,
                 "region": "Haryana" if str(lf.get("region", "")).strip().lower() == "haryana" else "India",
                 "category": str(lf.get("category", "In-Depth GS")).strip(),
                 "source_badge": "LONG_FORM",
@@ -2533,7 +2270,7 @@ def main():
                 "_is_new_or_updated": True,
             }
             verified_lf = attach_official_source_fields(lf_record, candidate_urls=cands, search_if_missing=True, max_links=3)
-            if not is_incomplete_tile(verified_lf):
+            if not is_placeholder_record(verified_lf):
                 new_long_form_final.append(cross_verify_item_across_sources(verified_lf, verification_index))
 
     merged_lf_items = merge_same_topic_tiles(
@@ -2554,14 +2291,11 @@ def main():
     new_pib_final: list[dict] = []
     if p_count > 0:
         raw_pib_items = call_gemini_json(
-            build_pib_prompt(
-                start_date_1w, end_date, pib_news,
-                incremental_note=incremental_prompt_note, blacklist_text=pib_blacklist,
-            )
+            build_pib_prompt(start_date_1w, end_date, pib_news, incremental_note=incremental_prompt_note)
         ) or []
         new_pib_raw = []
         for p_item in raw_pib_items:
-            p_date_str = resolve_effective_event_date(p_item, today_str)
+            p_date_str = str(p_item.get("date", today_str)).strip()
             if not is_within_window(p_date_str, start_1w_date, today_date):
                 continue
             p_title = str(p_item.get("title", "")).strip()
@@ -2569,7 +2303,6 @@ def main():
                 continue
             new_pib_raw.append({
                 "date": p_date_str,
-                "event_date": p_date_str,
                 "region": "Haryana" if str(p_item.get("region", "")).strip().lower() == "haryana" else "India",
                 "category": str(p_item.get("category", "General Studies")).strip(),
                 "source_badge": "CA",
@@ -2588,7 +2321,7 @@ def main():
             p_cands = [raw_url, "https://pib.gov.in/"] if raw_url else ["https://pib.gov.in/"]
             p_cands.extend(match_candidate_official_urls(p_row["title"], discovered_official_urls))
             verified_pib = attach_official_source_fields(p_row, candidate_urls=p_cands, search_if_missing=True, max_links=3)
-            if not is_incomplete_tile(verified_pib):
+            if not is_placeholder_record(verified_pib):
                 new_pib_final.append(cross_verify_item_across_sources(verified_pib, verification_index))
 
     merged_pib_items = merge_same_topic_tiles(
@@ -2601,13 +2334,9 @@ def main():
         today_date,
     )
 
-    # Selective Google Search ONLY for important list topics (postings, sports medals, awards, budgets)
-    final_ca_items = enrich_no_cap_rosters_with_search(
-        final_ca_items, client, models_to_try, force_recheck=False, max_search_calls=5
-    )
-    final_long_form_items = enrich_no_cap_rosters_with_search(
-        final_long_form_items, client, models_to_try, force_recheck=False, max_search_calls=3
-    )
+    # Upgrade any short summary postings/reshuffles/medal tiles into complete verified rosters via Google Search
+    final_ca_items = enrich_no_cap_rosters_with_search(final_ca_items, client, models_to_try)
+    final_long_form_items = enrich_no_cap_rosters_with_search(final_long_form_items, client, models_to_try)
 
     final_ca_items = [ensure_event_date_key_point(t, today_str) for t in final_ca_items]
     final_long_form_items = [ensure_event_date_key_point(t, today_str) for t in final_long_form_items]
@@ -2687,11 +2416,11 @@ def repair_existing_json_rosters(path: str = "c_affairs.json") -> None:
     if not api_key:
         raise RuntimeError("GEMINI_API_KEY environment variable is not set.")
     client = genai.Client(api_key=api_key)
-    models_to_try = ACTIVE_GEMINI_MODELS
+    models_to_try = ["gemini-2.5-flash", "gemini-2.5-flash-lite", "gemini-3.5-flash-lite", "gemini-3.1-flash-lite", "gemini-3.6-flash"]
 
-    items = enrich_no_cap_rosters_with_search(data.get("items") or [], client, models_to_try, force_recheck=True, max_search_calls=5)
-    lf_items = enrich_no_cap_rosters_with_search(data.get("long_form_items") or [], client, models_to_try, force_recheck=True, max_search_calls=3)
-    pib_items = enrich_no_cap_rosters_with_search(data.get("pib_items") or [], client, models_to_try, force_recheck=True, max_search_calls=2)
+    items = enrich_no_cap_rosters_with_search(data.get("items") or [], client, models_to_try, force_recheck=True)
+    lf_items = enrich_no_cap_rosters_with_search(data.get("long_form_items") or [], client, models_to_try, force_recheck=True)
+    pib_items = enrich_no_cap_rosters_with_search(data.get("pib_items") or [], client, models_to_try, force_recheck=True)
 
     data["items"] = sanitize_pib_records(items)
     data["long_form_items"] = sanitize_pib_records(lf_items)
