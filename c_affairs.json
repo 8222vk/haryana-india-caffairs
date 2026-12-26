@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-26T10:46:55.963064+05:30",
-  "last_updated_ist": "26 Dec 2026, 10:46 AM IST",
+  "last_successful_run_ist": "2026-12-26T12:00:46.463886+05:30",
+  "last_updated_ist": "26 Dec 2026, 12:00 PM IST",
   "incremental_lookback_hours": 6,
   "window": "19 Dec 2026 to 26 Dec 2026",
   "short_notes_window": "19 Dec 2026 to 26 Dec 2026",
@@ -11,25 +11,15 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (19 Dec 2026 to 26 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 118,
-  "total_count": 88,
-  "long_form_count": 26,
-  "pib_count": 43,
+  "short_notes_count": 126,
+  "total_count": 96,
+  "long_form_count": 28,
+  "pib_count": 44,
   "short_notes_official_links": [
     {
       "domain": "haryana.gov.in",
       "label": "www.haryana.gov.in",
       "url": "https://www.haryana.gov.in"
-    },
-    {
-      "domain": "yas.gov.in",
-      "label": "www.yas.gov.in",
-      "url": "http://yas.gov.in/"
-    },
-    {
-      "domain": "kheloindia.gov.in",
-      "label": "www.kheloindia.gov.in",
-      "url": "https://www.kheloindia.gov.in/"
     },
     {
       "domain": "pib.gov.in",
@@ -42,14 +32,34 @@
       "url": "https://www.india.gov.in/"
     },
     {
-      "domain": "moef.gov.in",
-      "label": "www.moef.gov.in",
-      "url": "https://moef.gov.in/"
-    },
-    {
       "domain": "mod.gov.in",
       "label": "www.mod.gov.in",
       "url": "https://www.mod.gov.in/"
+    },
+    {
+      "domain": "mohfw.gov.in",
+      "label": "www.mohfw.gov.in",
+      "url": "https://www.mohfw.gov.in/"
+    },
+    {
+      "domain": "icmr.gov.in",
+      "label": "www.icmr.gov.in",
+      "url": "https://www.icmr.gov.in/"
+    },
+    {
+      "domain": "yas.gov.in",
+      "label": "www.yas.gov.in",
+      "url": "http://yas.gov.in/"
+    },
+    {
+      "domain": "kheloindia.gov.in",
+      "label": "www.kheloindia.gov.in",
+      "url": "https://www.kheloindia.gov.in/"
+    },
+    {
+      "domain": "moef.gov.in",
+      "label": "www.moef.gov.in",
+      "url": "https://moef.gov.in/"
     },
     {
       "domain": "rbi.org.in",
@@ -112,16 +122,6 @@
       "url": "https://www.greentribunal.gov.in/"
     },
     {
-      "domain": "mohfw.gov.in",
-      "label": "www.mohfw.gov.in",
-      "url": "https://www.mohfw.gov.in/"
-    },
-    {
-      "domain": "icmr.gov.in",
-      "label": "www.icmr.gov.in",
-      "url": "https://www.icmr.gov.in/"
-    },
-    {
       "domain": "commerce.gov.in",
       "label": "www.commerce.gov.in",
       "url": "https://www.commerce.gov.in/"
@@ -129,12 +129,14 @@
   ],
   "short_notes_official_urls": [
     "https://www.haryana.gov.in",
-    "http://yas.gov.in/",
-    "https://www.kheloindia.gov.in/",
     "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
     "https://www.india.gov.in/",
-    "https://moef.gov.in/",
     "https://www.mod.gov.in/",
+    "https://www.mohfw.gov.in/",
+    "https://www.icmr.gov.in/",
+    "http://yas.gov.in/",
+    "https://www.kheloindia.gov.in/",
+    "https://moef.gov.in/",
     "https://www.rbi.org.in/",
     "https://www.education.gov.in/",
     "https://agriwelfare.gov.in/",
@@ -147,8 +149,6 @@
     "https://www.dst.gov.in/",
     "https://www.indiabudget.gov.in/",
     "https://www.greentribunal.gov.in/",
-    "https://www.mohfw.gov.in/",
-    "https://www.icmr.gov.in/",
     "https://www.commerce.gov.in/"
   ],
   "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body, ministry, or official authority. It is made only for educational purposes. Always verify government schemes, policies, dates, and information through official government websites. We provide some links so you can verify information, and you can also verify information from other official government websites on your own.",
@@ -156,7 +156,190 @@
   "short_notes": [
     {
       "date": "26 Dec 2026",
-      "event_date": "26 Dec 2026",
+      "region": "Haryana",
+      "category": "Law and Order",
+      "question": "Which accused in the Rohtak Milan Dhaba/Hotel shootout case was neutralized by the Haryana Police in an encounter on the Rohtak Bypass?",
+      "question_hi": "रोहतक के मिलन ढाबा/होटल गोलीबारी मामले में किस आरोपी को हरियाणा पुलिस ने रोहतक बाईपास पर हुई मुठभेड़ में ढेर कर दिया?",
+      "answer": "Lovepreet (shooter)",
+      "answer_hi": "लवप्रीत (शूटर)",
+      "text": "Which accused in the Rohtak Milan Dhaba/Hotel shootout case was neutralized by the Haryana Police in an encounter on the Rohtak Bypass?",
+      "text_hi": "रोहतक के मिलन ढाबा/होटल गोलीबारी मामले में किस आरोपी को हरियाणा पुलिस ने रोहतक बाईपास पर हुई मुठभेड़ में ढेर कर दिया?",
+      "additional_facts": [
+        "He was the fifth accused neutralized by the police in connection with the high-profile Rohtak shootout incident.",
+        "The encounter took place on the Rohtak Bypass following intense police tracking of the suspects."
+      ],
+      "additional_facts_hi": [
+        "वह बहुचर्चित रोहतक गोलीबारी की घटना के सिलसिले में पुलिस द्वारा ढेर किए गए पांचवें आरोपी थे।",
+        "यह मुठभेड़ संदिग्धों की सघन पुलिस तलाश के बाद रोहतक बाईपास पर हुई।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
+      "category": "Days & Anniversaries",
+      "question": "Veer Baal Diwas is observed annually across India on which date to honor the martyrdom of Sahibzada Zorawar Singh and Sahibzada Fateh Singh?",
+      "question_hi": "साहिबजादा जोरावर सिंह और साहिबजादा फतेह सिंह की शहादत के सम्मान में पूरे भारत में प्रतिवर्ष 'वीर बाल दिवस' किस तिथि को मनाया जाता है?",
+      "answer": "December 26",
+      "answer_hi": "26 दिसंबर",
+      "text": "Veer Baal Diwas is observed annually across India on which date to honor the martyrdom of Sahibzada Zorawar Singh and Sahibzada Fateh Singh?",
+      "text_hi": "साहिबजादा जोरावर सिंह और साहिबजादा फतेह सिंह की शहादत के सम्मान में पूरे भारत में प्रतिवर्ष 'वीर बाल दिवस' किस तिथि को मनाया जाता है?",
+      "additional_facts": [
+        "Sahibzada Zorawar Singh and Sahibzada Fateh Singh were the two youngest sons of Guru Gobind Singh.",
+        "The day commemorates their supreme sacrifice and unwavering courage at a tender age."
+      ],
+      "additional_facts_hi": [
+        "साहिबजादा जोरावर सिंह और साहिबजादा फतेह सिंह गुरु गोबिंद सिंह के दो सबसे छोटे पुत्र थे।",
+        "यह दिवस कम उम्र में उनके सर्वोच्च बलिदान और अटूट साहस की याद दिलाता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "28-29 Dec 2026",
+      "region": "India",
+      "category": "Culture & Events",
+      "question": "Which city is hosting the State-level scientific conference on December 28-29, 2026, coinciding with the birth anniversary of Rashtrakavi Kuvempu and Rationalist Day?",
+      "question_hi": "राष्ट्रकवि कुवेंपु की जयंती और विवेकवादी दिवस (रेशनलिस्ट डे) के अवसर पर 28-29 दिसंबर 2026 को राज्य स्तरीय वैज्ञानिक सम्मेलन की मेजबानी कौन सा शहर कर रहा है?",
+      "answer": "Belagavi",
+      "answer_hi": "बेलगावी",
+      "text": "Which city is hosting the State-level scientific conference on December 28-29, 2026, coinciding with the birth anniversary of Rashtrakavi Kuvempu and Rationalist Day?",
+      "text_hi": "राष्ट्रकवि कुवेंपु की जयंती और विवेकवादी दिवस (रेशनलिस्ट डे) के अवसर पर 28-29 दिसंबर 2026 को राज्य स्तरीय वैज्ञानिक सम्मेलन की मेजबानी कौन सा शहर कर रहा है?",
+      "additional_facts": [
+        "The conference marks both the birth anniversary of renowned poet Rashtrakavi Kuvempu and Rationalist Day.",
+        "It aims to promote scientific temperament and rational thinking among the public."
+      ],
+      "additional_facts_hi": [
+        "यह सम्मेलन प्रसिद्ध कवि राष्ट्रकवि कुवेंपु की जयंती और रेशनलिस्ट डे दोनों का प्रतीक है।",
+        "इसका उद्देश्य जनता के बीच वैज्ञानिक स्वभाव और तार्किक सोच को बढ़ावा देना है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
+      "category": "Disaster Management",
+      "question": "An avalanche struck Angayikot village in the Tulail area of Gurez subdivision, resulting in casualties and missing persons. In which district is this subdivision located?",
+      "question_hi": "गुरेज उपखंड के टुलैड क्षेत्र के अंगायिकोट गांव में एक हिमस्खलन आया, जिससे जनहानि और लोग लापता हुए। यह उपखंड किस जिले में स्थित है?",
+      "answer": "Bandipora district",
+      "answer_hi": "बांदीपोरा जिला",
+      "text": "An avalanche struck Angayikot village in the Tulail area of Gurez subdivision, resulting in casualties and missing persons. In which district is this subdivision located?",
+      "text_hi": "गुरेज उपखंड के टुलैड क्षेत्र के अंगायिकोट गांव में एक हिमस्खलन आया, जिससे जनहानि और लोग लापता हुए। यह उपखंड किस जिले में स्थित है?",
+      "additional_facts": [
+        "The avalanche severely damaged eight houses in the north Kashmir region.",
+        "NDRF and local administration launched immediate search operations for the missing 7-year-old girl."
+      ],
+      "additional_facts_hi": [
+        "इस हिमस्खलन से उत्तर कश्मीर क्षेत्र में आठ मकानों को गंभीर नुकसान पहुंचा।",
+        "एनडीआरएफ और स्थानीय प्रशासन ने लापता 7 वर्षीय बच्ची की तलाश के लिए तत्काल अभियान शुरू किया।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
+      "category": "Disaster Management",
+      "question": "Following a rat-hole coal mine blast in Meghalaya, which specialized disaster response forces were extensively deployed for search operations?",
+      "question_hi": "मेघालय में रैट-होल कोयला खदान विस्फोट के बाद, खोज अभियान के लिए किन विशेष आपदा प्रतिक्रिया बलों को बड़े पैमाने पर तैनात किया गया है?",
+      "answer": "NDRF (National Disaster Response Force) and SDRF (State Disaster Response Force)",
+      "answer_hi": "एनडीआरएफ (राष्ट्रीय आपदा मोचन बल) और एसडीआरएफ (राज्य आपदा मोचन बल)",
+      "text": "Following a rat-hole coal mine blast in Meghalaya, which specialized disaster response forces were extensively deployed for search operations?",
+      "text_hi": "मेघालय में रैट-होल कोयला खदान विस्फोट के बाद, खोज अभियान के लिए किन विशेष आपदा प्रतिक्रिया बलों को बड़े पैमाने पर तैनात किया गया है?",
+      "additional_facts": [
+        "The incident raised serious concerns regarding the safety hazards of illegal rat-hole mining.",
+        "Meghalaya police teams also visited neighboring Assam districts following reports of victims' bodies reaching villages there."
+      ],
+      "additional_facts_hi": [
+        "इस घटना ने अवैध रैट-होल खनन के सुरक्षा खतरों के संबंध में गंभीर चिंताएं पैदा कीं।",
+        "पीड़ितों के शवों के वहां के गांवों में पहुंचने की रिपोर्ट के बाद मेघालय पुलिस की टीमों ने असम के पड़ोसी जिलों का भी दौरा किया।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
+      "category": "Judiciary",
+      "question": "A three-judge Bench of which High Court permitted a woman to terminate her 23-week pregnancy after reviewing medical and legal parameters?",
+      "question_hi": "किस उच्च न्यायालय की तीन न्यायाधीशों की पीठ ने चिकित्सा और कानूनी मापदंडों की समीक्षा के बाद एक महिला को 23 सप्ताह के गर्भ को समाप्त करने की अनुमति दी?",
+      "answer": "Bombay High Court",
+      "answer_hi": "बॉम्बे उच्च न्यायालय",
+      "text": "A three-judge Bench of which High Court permitted a woman to terminate her 23-week pregnancy after reviewing medical and legal parameters?",
+      "text_hi": "किस उच्च न्यायालय की तीन न्यायाधीशों की पीठ ने चिकित्सा और कानूनी मापदंडों की समीक्षा के बाद एक महिला को 23 सप्ताह के गर्भ को समाप्त करने की अनुमति दी?",
+      "additional_facts": [
+        "The larger Bench held that the order of a previous two-judge Bench denying relief lacked proper legal reasoning.",
+        "The court expressed concern over hospital handling and delays in processing the request."
+      ],
+      "additional_facts_hi": [
+        "वृहद पीठ ने माना कि राहत देने से इनकार करने वाली पिछली दो-न्यायाधीशों की पीठ के आदेश में उचित कानूनी तर्क का अभाव था।",
+        "अकोर्ट ने अस्पताल के कामकाज और अनुरोध पर कार्रवाई में देरी पर चिंता व्यक्त की।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
+      "category": "Internal Security",
+      "question": "How many Pakistani nationals—comprising a father and his sons—were detained at the Delhi airport for allegedly living in India for nearly 12 years using forged documents?",
+      "question_hi": "फर्जी दस्तावेजों का उपयोग करके लगभग 12 वर्षों से भारत में रहने के आरोप में दिल्ली हवाई अड्डे पर कितने पाकिस्तानी नागरिकों (एक पिता और उसके पुत्रों) को हिरासत में लिया गया?",
+      "answer": "Four (A father and his three sons)",
+      "answer_hi": "चार (एक पिता और उसके तीन बेटे)",
+      "text": "How many Pakistani nationals—comprising a father and his sons—were detained at the Delhi airport for allegedly living in India for nearly 12 years using forged documents?",
+      "text_hi": "फर्जी दस्तावेजों का उपयोग करके लगभग 12 वर्षों से भारत में रहने के आरोप में दिल्ली हवाई अड्डे पर कितने पाकिस्तानी नागरिकों (एक पिता और उसके पुत्रों) को हिरासत में लिया गया?",
+      "additional_facts": [
+        "The accused were apprehended on December 11 while attempting to board a flight bound for Johannesburg.",
+        "They had managed to fraudulently acquire Indian passports during their illegal stay."
+      ],
+      "additional_facts_hi": [
+        "आरोपियों को 11 दिसंबर को जोहान्सबर्ग जाने वाली उड़ान में सवार होने का प्रयास करते समय पकड़ा गया था।",
+        "वे अपने अवैध प्रवास के दौरान धोखाधड़ी से भारतीय पासपोर्ट हासिल करने में सफल रहे थे।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
+      "category": "Internal Security",
+      "question": "How many juvenile inmates successfully escaped from an observation home in Chhattisgarh after chipping away at a bathroom wall to create a breakout hole?",
+      "question_hi": "छत्तीसगढ़ में एक बाल सुधार गृह की बाथरूम की दीवार को तोड़कर उसमें छेद बनाकर कितने किशोर कैदी वहां से फरार होने में सफल रहे?",
+      "answer": "Twenty-three (23)",
+      "answer_hi": "तेईस (23)",
+      "text": "How many juvenile inmates successfully escaped from an observation home in Chhattisgarh after chipping away at a bathroom wall to create a breakout hole?",
+      "text_hi": "छत्तीसगढ़ में एक बाल सुधार गृह की बाथरूम की दीवार को तोड़कर उसमें छेद बनाकर कितने किशोर कैदी वहां से फरार होने में सफल रहे?",
+      "additional_facts": [
+        "Prompt police action led to the swift recapture and return of nine of the escaped inmates.",
+        "Search operations continued to track down the remaining fugitives from the observation home."
+      ],
+      "additional_facts_hi": [
+        "त्वरित पुलिस कार्रवाई के कारण फरार कैदियों में से नौ को तुरंत पकड़कर वापस लाया गया।",
+        "बाल सुधार गृह से भागे शेष फरार कैदियों की तलाश के लिए अभियान जारी रहा।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "26 Dec 2026",
       "region": "Haryana",
       "category": "Economy & Infrastructure",
       "question": "How many rural startup centres are planned to be established by the Haryana government to help emerging entrepreneurs secure their first business orders?",
@@ -180,7 +363,6 @@
     },
     {
       "date": "26 Dec 2026",
-      "event_date": "26 Dec 2026",
       "region": "Haryana",
       "category": "Economy & Infrastructure",
       "question": "What is the total financial value of the development projects unveiled by Haryana Chief Minister Nayab Singh Saini on December 26, 2026?",
@@ -204,7 +386,6 @@
     },
     {
       "date": "26 Dec 2026",
-      "event_date": "26 Dec 2026",
       "region": "Haryana",
       "category": "Culture & Heritage",
       "question": "In which district and location was the newly developed Saraswati Riverfront project formally opened to the public in December 2026?",
@@ -228,7 +409,6 @@
     },
     {
       "date": "26 Dec 2026",
-      "event_date": "26 Dec 2026",
       "region": "Haryana",
       "category": "Agriculture",
       "question": "What is the yield potential per acre of the new red rot-resistant sugarcane variety developed by CCS Haryana Agricultural University (HAU)?",
@@ -250,7 +430,6 @@
     },
     {
       "date": "26 Dec 2026",
-      "event_date": "26 Dec 2026",
       "region": "India",
       "category": "Economy & Infrastructure",
       "question": "What is the total capital cost approved by the Union Cabinet for the six-laning and expansion of the 226.30-km stretch of National Highway-65 connecting Hyderabad and Vijayawada?",
@@ -274,7 +453,6 @@
     },
     {
       "date": "26 Dec 2026",
-      "event_date": "26 Dec 2026",
       "region": "India",
       "category": "Environment & Ecology",
       "question": "Along which coastal stretch in Andhra Pradesh have local communities expanded conservation efforts to protect endangered Olive Ridley turtle nests?",
@@ -298,7 +476,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "India",
       "category": "Defence & Security",
       "question": "Which organization successfully conducted deep dive trials of the High Endurance Autonomous Underwater Vehicle (HEAUV) in December 2026?",
@@ -322,7 +499,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "India",
       "category": "Economy & Banking",
       "question": "The Union Cabinet recently approved a revamped model Bilateral Investment Treaty (BIT) to boost foreign direct investment, replacing which earlier year's text?",
@@ -346,7 +522,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "India",
       "category": "Economy & Banking",
       "question": "National Security Advisor Ajit Doval stated at a university convocation in December 2026 that India could become a USD 5 trillion economy by which year?",
@@ -371,7 +546,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "India",
       "category": "Schemes & Welfare",
       "question": "Which state government launched the 'Atal Krishak Samman Nidhi' scheme with an outlay of ₹1,610 crore to benefit 33 lakh farmers?",
@@ -395,7 +569,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "Haryana",
       "category": "Appointments & Reshuffles",
       "question": "Which senior IPS officer was appointed as the new Chief of the Haryana Anti-Terrorist Squad (ATS) following the December 2026 state police reshuffle?",
@@ -419,7 +592,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "India",
       "category": "Governance & Administration",
       "question": "The Centre notified the 2001 Census figures for Scheduled Tribes, placing the ST population at 1.33 lakh (9.9%), in preparation for the upcoming Legislative Assembly polls in which state?",
@@ -443,7 +615,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "India",
       "category": "Infrastructure & Rural Development",
       "question": "How much financial outlay was announced by Union Minister Shivraj Singh Chouhan on Atal Bihari Vajpayee’s birth anniversary for rural roads and bridges in Telangana?",
@@ -467,7 +638,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "India",
       "category": "Internal Security",
       "question": "According to Union Home Minister Amit Shah's announcement in December 2026, what historic milestone was achieved by the Central Reserve Police Force (CRPF) during the year?",
@@ -491,7 +661,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "India",
       "category": "Judiciary & Governance",
       "question": "Which constitutional article was invoked by the Supreme Court of India in December 2026 to appoint a Scheduled Caste woman as a Delhi district judge to ensure complete justice?",
@@ -515,7 +684,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "India",
       "category": "Awards & Honors",
       "question": "Who are the prominent artists chosen for the prestigious Alva’s Virasat Award for 2027 in recognition of their contribution to traditional Indian art?",
@@ -539,7 +707,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "India",
       "category": "Infrastructure & Connectivity",
       "question": "What is the new travel time between Delhi and Haridwar following the opening of the ₹1,500-crore Haridwar Spur from the Dehradun Expressway by NHAI in December 2026?",
@@ -563,7 +730,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "India",
       "category": "Governance & Administration",
       "question": "Which state's law commission recommended the adoption of 'Saman Nagarika Samhita Odisha Vidheyak', moving closer towards a Uniform Civil Code?",
@@ -588,7 +754,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "India",
       "category": "Internal Security",
       "question": "Which Central Armed Police Force (CAPF) celebrated its 63rd Raising Day in Bhopal, Madhya Pradesh, in December 2026?",
@@ -612,7 +777,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "Haryana",
       "category": "Governance & Administration",
       "question": "How many corruption cases were recorded by the Haryana Anti-Corruption Bureau (ACB) in 2026, marking a 15-20 year high?",
@@ -637,7 +801,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "Haryana",
       "category": "Economy & Agriculture",
       "question": "Why did farmer unions in Haryana announce the continuation of their ongoing agitation in December 2026?",
@@ -662,7 +825,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "Haryana",
       "category": "Education & Youth",
       "question": "Which flagship coaching programme is the Haryana government planning to expand by integrating advanced Artificial Intelligence (AI) hubs?",
@@ -684,7 +846,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "India",
       "category": "Environment & Climate",
       "question": "What is India's enhanced emissions intensity reduction target approved by the Union Cabinet for the 2031–35 commitment period?",
@@ -706,7 +867,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "India",
       "category": "Schemes & Welfare",
       "question": "Approximately how many first-time employees received job incentives under the PM Viksit Bharat Rojgar Yojana as of December 2026?",
@@ -730,7 +890,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "Haryana",
       "category": "Education & Innovation",
       "question": "Which university secured the top position in the Haryana Ideathon by presenting a novel probiotic solution?",
@@ -752,7 +911,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "Haryana",
       "category": "Administration & Governance",
       "question": "How many total public issues were taken up during the district grievance committee meeting chaired by Haryana Cabinet Minister Bedi in Ambala?",
@@ -776,7 +934,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "Haryana",
       "category": "Urban Development",
       "question": "Which district successfully maintained its second rank in the latest state-level cleanliness and sanitation survey in Haryana?",
@@ -800,7 +957,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "Haryana",
       "category": "Agriculture & Farmers",
       "question": "What is the primary objective of the private legislative proposal introduced by Haryana Congress MPs in Parliament?",
@@ -824,7 +980,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "India",
       "category": "Economy & Banking",
       "question": "What was the unprecedented record high reached by India's banking system liquidity deficit amid tight cash conditions?",
@@ -848,7 +1003,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "India",
       "category": "Banking & Finance",
       "question": "Which Japanese banking corporation initiated moves to acquire a controlling 51% stake in Yes Bank?",
@@ -870,7 +1024,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "India",
       "category": "Consumer Affairs",
       "question": "Which Indian state established the country's first dedicated Directorate of Consumer Affairs along with adopting the 'Nambike' resolution?",
@@ -894,7 +1047,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "India",
       "category": "Sports & Medals Roster",
       "question": "Who clinched the gold medal in the compound mixed team archery event at the Asian Para Games?",
@@ -916,7 +1068,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "Haryana",
       "category": "Security & Infrastructure",
       "question": "What is the total financial outlay approved by Haryana for its upcoming police infrastructure revamp and housing plan by 2030-31?",
@@ -940,7 +1091,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "Haryana",
       "category": "Culture & Heritage",
       "question": "How many students participated in the collective Bhagavad Gita verse recitation at Kurukshetra during the International Gita Jayanti Festival 2026?",
@@ -962,7 +1112,6 @@
     },
     {
       "date": "25 Dec 2026",
-      "event_date": "25 Dec 2026",
       "region": "India",
       "category": "Economy & Taxation",
       "question": "Which three Goods and Services Tax (GST) amendment bills were passed by the Lok Sabha to raise the prosecution threshold and remove arrest powers?",
@@ -988,7 +1137,6 @@
     },
     {
       "date": "24 Dec 2026",
-      "event_date": "24 Dec 2026",
       "region": "Haryana",
       "category": "Sports",
       "question": "Which district clinched both the Men’s and Women’s Kho-Kho titles at the Haryana Khel Mahakumbh 2026?",
@@ -1012,7 +1160,6 @@
     },
     {
       "date": "24 Dec 2026",
-      "event_date": "24 Dec 2026",
       "region": "India",
       "category": "Infrastructure & Energy",
       "question": "What is the total financial outlay approved by the Union Cabinet for the PM-DHARA scheme and Green Energy Corridor Phase-III?",
@@ -1036,7 +1183,6 @@
     },
     {
       "date": "24 Dec 2026",
-      "event_date": "24 Dec 2026",
       "region": "India",
       "category": "Infrastructure & Railways",
       "question": "What is the total financial outlay of the infrastructure package approved by the Union Cabinet featuring two new Odisha railway lines and NH-65 six-laning?",
@@ -1060,7 +1206,6 @@
     },
     {
       "date": "24 Dec 2026",
-      "event_date": "24 Dec 2026",
       "region": "India",
       "category": "Banking & Economy",
       "question": "What daily compensation has been mandated by the Reserve Bank of India (RBI) for delays in reversing failed digital payment transactions?",
@@ -1085,7 +1230,6 @@
     },
     {
       "date": "24 Dec 2026",
-      "event_date": "24 Dec 2026",
       "region": "India",
       "category": "Infrastructure & Transport",
       "question": "What is the approved financial outlay and implementation period for the newly cleared Sagarmala 2.0 Scheme?",
@@ -1109,7 +1253,6 @@
     },
     {
       "date": "24 Dec 2026",
-      "event_date": "24 Dec 2026",
       "region": "Haryana",
       "category": "Disaster & Emergency",
       "question": "In which residential society of Gurugram did a tragic fire incident occur, prompting Chief Minister Nayab Singh Saini to announce comprehensive government assistance and cost recovery from the builder on December 24, 2026?",
@@ -1133,7 +1276,6 @@
     },
     {
       "date": "24 Dec 2026",
-      "event_date": "24 Dec 2026",
       "region": "Haryana",
       "category": "Economy & Governance",
       "question": "Which state government officially invited valuable inputs, suggestions, and innovative ideas from students across educational institutions for the upcoming State Budget preparations on December 24, 2026?",
@@ -1158,7 +1300,6 @@
     },
     {
       "date": "24 Dec 2026",
-      "event_date": "24 Dec 2026",
       "region": "Haryana",
       "category": "Economy & Industry",
       "question": "Who strongly urged state-wide industrial units in Haryana to upgrade their manufacturing processes and quality parameters to align with strict global benchmarks on December 24, 2026?",
@@ -1182,7 +1323,6 @@
     },
     {
       "date": "24 Dec 2026",
-      "event_date": "24 Dec 2026",
       "region": "Haryana",
       "category": "Environment & Judiciary",
       "question": "Which judicial body ordered a comprehensive inquiry into rampant illegal waste dumping and hazardous pollutant discharge in Rewari's industrial zones on December 24, 2026?",
@@ -1206,7 +1346,6 @@
     },
     {
       "date": "24 Dec 2026",
-      "event_date": "24 Dec 2026",
       "region": "Haryana",
       "category": "Law & Order",
       "question": "Which two regions were identified by Haryana Police on December 24, 2026, as new hotbeds for illegal arms supply into the state, leading to the apprehension of 370 gunrunners this year?",
@@ -1231,7 +1370,6 @@
     },
     {
       "date": "24 Dec 2026",
-      "event_date": "24 Dec 2026",
       "region": "Haryana",
       "category": "Law & Order",
       "question": "How much financial value of assets was provisionally attached by the Enforcement Directorate (ED) on December 24, 2026, in connection with a financial fraud case operating through IDFC FIRST Bank in Haryana?",
@@ -1255,7 +1393,6 @@
     },
     {
       "date": "24 Dec 2026",
-      "event_date": "24 Dec 2026",
       "region": "Haryana",
       "category": "Agriculture & Environment",
       "question": "Which states have generated a lucrative commercial market for paddy stubble sourced directly from Haryana due to acute fodder shortages caused by inadequate rainfall in recent years?",
@@ -1279,7 +1416,6 @@
     },
     {
       "date": "24 Dec 2026",
-      "event_date": "24 Dec 2026",
       "region": "Haryana",
       "category": "Infrastructure & Transport",
       "question": "According to the operational timeline formulated by the Haryana Public Works Department (PWD) on December 24, 2026, by which month must project planning be completed before physical road construction begins in March?",
@@ -1303,7 +1439,6 @@
     },
     {
       "date": "24 Dec 2026",
-      "event_date": "24 Dec 2026",
       "region": "India",
       "category": "Economy & Policy",
       "question": "What is the total financial outlay approved by the Union Cabinet for the GOBARdhan Scheme aimed at scaling up compressed biogas (CBG) production?",
@@ -1327,7 +1462,6 @@
     },
     {
       "date": "24 Dec 2026",
-      "event_date": "24 Dec 2026",
       "region": "India",
       "category": "Civics & Governance",
       "question": "What provisional voter turnout percentage was recorded during the recently held Chandigarh Municipal Corporation elections?",
@@ -1351,7 +1485,6 @@
     },
     {
       "date": "24 Dec 2026",
-      "event_date": "24 Dec 2026",
       "region": "India",
       "category": "Infrastructure & Defence",
       "question": "Which strategic valley in Ladakh, flanked by Pakistan and China, has been allotted 1.5 acres of defence land for the construction of a civilian airport?",
@@ -1375,7 +1508,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "Haryana",
       "category": "Governance & Budget",
       "question": "Which state recently involved students for the first time in shaping its upcoming education budget during pre-budget consultations held in Gurugram?",
@@ -1399,7 +1531,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "Haryana",
       "category": "Welfare & Transportation",
       "question": "Which specific category of patients was recently granted free travel concessions on all Haryana Roadways buses by the state government?",
@@ -1423,7 +1554,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "India",
       "category": "Sports & Legislation",
       "question": "Which bill was passed by the Rajya Sabha to criminalize organized and commercial doping activities with provisions including imprisonment?",
@@ -1447,7 +1577,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "India",
       "category": "Energy & Infrastructure",
       "question": "How many beneficiary households have been covered under the PM Surya Ghar: Muft Bijli Yojana as of December 2026, adding 22 GW of rooftop solar capacity?",
@@ -1471,7 +1600,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "India",
       "category": "Education",
       "question": "The Union government has approved the third phase of a scheme to expand postgraduate medical seats by how many numbers?",
@@ -1495,7 +1623,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "India",
       "category": "Economy & Trade",
       "question": "Which city has been selected by the International Chess Federation (FIDE) to host the opening rounds of the FIDE World Chess Championship events, aligning with agreements announced following meetings with chess legend Viswanathan Anand (Padma Vibhushan) and the Government of Tamil Nadu?",
@@ -1520,7 +1647,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "India",
       "category": "Infrastructure",
       "question": "Japan has extended a loan of how much amount for the development of new Delhi Metro lines?",
@@ -1544,7 +1670,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "Haryana",
       "category": "Governance",
       "question": "Which city witnessed an emergency landing of Haryana Chief Minister Nayab Saini's helicopter on December 23, 2026, due to adverse weather conditions?",
@@ -1566,7 +1691,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "Haryana",
       "category": "Education",
       "question": "How many faculty positions have been advertised by Rohtak Health University for PGIMS and PGIDS to address the ongoing faculty crunch?",
@@ -1590,7 +1714,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "Haryana",
       "category": "Law & Order",
       "question": "From which district jail in Haryana did three undertrial prisoners escape on December 23, 2026, taking advantage of dense fog?",
@@ -1614,7 +1737,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "India",
       "category": "Infrastructure & Environment",
       "question": "Which major renewable energy project received joint clearance from the Centre and the Wildlife Board with a generation capacity of 2,000 MW?",
@@ -1638,7 +1760,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "India",
       "category": "Heritage",
       "question": "Which historical sites of Bihar have recently been included in India’s tentative list for UNESCO World Heritage sites, bringing the total tally of tentative sites to 82?",
@@ -1662,7 +1783,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "Haryana",
       "category": "Infrastructure",
       "question": "Which major railway infrastructure project in Haryana, implemented by the Haryana Rail Infrastructure Development Corporation (HRIDC) as a joint venture between the Ministry of Railways and the Government of Haryana, officially entered its construction phase with a sanctioned cost of Rs 5,617 crore?",
@@ -1687,7 +1807,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "India",
       "category": "Technology",
       "question": "Which ministry launched the official Gov.in AppStore which currently hosts over 2,180 government applications?",
@@ -1711,7 +1830,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "India",
       "category": "Infrastructure",
       "question": "Scaler has taken a 20-acre Wipro campus at Electronic City on a 30-year lease for how much amount to build AI research and education infrastructure?",
@@ -1736,7 +1854,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "India",
       "category": "Environment & Governance",
       "question": "According to Karnataka Chief Minister D.K. Shivakumar, human-animal conflict will now be officially treated under which category?",
@@ -1760,7 +1877,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "India",
       "category": "CBI & Investigations",
       "question": "Which fugitive wanted in a Rs 239-crore NAFED fraud case was extradited from the Philippines by the CBI after 16 years?",
@@ -1784,7 +1900,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "India",
       "category": "Agriculture & Relief",
       "question": "How many districts in Tamil Nadu were declared drought-affected due to Northeast monsoon deficit, prompting the government to order ₹1,000 crore relief?",
@@ -1808,7 +1923,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "India",
       "category": "Sports",
       "question": "Who was named as the captain of the Indian cricket team for the upcoming ODI series against Zimbabwe starting January 3 in Kolkata?",
@@ -1832,7 +1946,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "India",
       "category": "Economy",
       "question": "To what percentage has the Reserve Bank of India (RBI) hiked the repo rate, marking an increase after a three-year hiatus?",
@@ -1857,7 +1970,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "Haryana",
       "category": "Healthcare & Welfare",
       "question": "How much financial outlay has been earmarked by the Haryana Metro Corporation for bolstering healthcare services and medical welfare infrastructure within its operational jurisdiction?",
@@ -1881,7 +1993,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "Haryana",
       "category": "Agriculture & Procurement",
       "question": "Which district's rice millers expressed deep apprehensions regarding potential target shortfalls amidst the fast-approaching Custom Milled Rice (CMR) delivery deadline?",
@@ -1905,7 +2016,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "Haryana",
       "category": "Law & Order",
       "question": "How many illicit liquor bottles and raw 'lahan' were destroyed by law enforcement agencies in Kurukshetra district during recent rural anti-narcotics operations?",
@@ -1929,7 +2039,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "Haryana",
       "category": "Emergency & Health Services",
       "question": "Which district administration in Haryana recently rolled out a dedicated free ambulance service integrated directly with the state-wide 112 emergency response helpline?",
@@ -1951,7 +2060,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "India",
       "category": "Governance & Legislation",
       "question": "Which state legislative assembly formally rejected the Constitution (132nd Amendment) Bill during its legislative session?",
@@ -1975,7 +2083,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "India",
       "category": "Governance & Legislation",
       "question": "Which state legislature passed a formal resolution welcoming 33% reservation for women while categorically rejecting the 132nd Constitution Amendment Bill linked to delimitation?",
@@ -1999,7 +2106,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "India",
       "category": "Health & Medical Education",
       "question": "How many additional postgraduate (PG) medical seats were approved by the Union Government across seven states and UTs?",
@@ -2023,7 +2129,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "India",
       "category": "Science & Technology",
       "question": "Which official meteorological portal experienced a prolonged disruption lasting nearly a week due to a sophisticated cyberattack before being restored?",
@@ -2047,7 +2152,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "India",
       "category": "Sports",
       "question": "Which state hosted the first edition of the Khelo India Youth Games, whose closing ceremony was addressed by President Droupadi Murmu and Chief Minister Revanth Reddy?",
@@ -2071,7 +2175,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "India",
       "category": "Sports",
       "question": "How many matches did the Indian women's cricket team win against South Africa to complete a 3-0 clean sweep in the ODI series, powered by centuries from Smriti Mandhana and Shafali Verma?",
@@ -2095,7 +2198,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "India",
       "category": "Defence & Security",
       "question": "The Ministry of Defence signed a contract with which public sector undertaking for two Shakti electronic warfare systems for the Indian Navy?",
@@ -2119,7 +2221,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "event_date": "23 Dec 2026",
       "region": "India",
       "category": "Appointments",
       "question": "Who has been appointed as India's next High Commissioner to Sri Lanka?",
@@ -2143,7 +2244,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Economy & Banking",
       "question": "A recent Reserve Bank of India (RBI) study identified recurring service gaps regarding what phase of the customer credit lifecycle in financial institutions?",
@@ -2167,7 +2267,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "Haryana",
       "category": "Appointments & Reshuffles",
       "question": "Who has been appointed as the Acting Chief Justice of the Punjab and Haryana High Court?",
@@ -2191,7 +2290,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Economy & Banking",
       "question": "What is the total additional government spending approved by the Lok Sabha in the Supplementary Demands for Grants for FY27?",
@@ -2215,7 +2313,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Corporate & Business",
       "question": "Which corporate group completed the ₹17,200 crore acquisition of Sprng Energy to build a 9.3 GW renewable platform?",
@@ -2239,7 +2336,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Health & Welfare",
       "question": "How many total rare diseases are now covered under the National Policy for Rare Diseases (NPRD) following the inclusion of five new conditions?",
@@ -2261,7 +2357,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Sports",
       "question": "Which specific Union ministry reconstituted the Mission Olympic Cell (MOC) under the Target Olympic Podium Scheme (TOPS) to streamline India's elite sports preparations for the 2028 Los Angeles Olympics?",
@@ -2283,7 +2378,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Infrastructure & Industry",
       "question": "Which corporate entity announced an investment of ₹25,000 crore to set up an electric vehicle (EV) plant in Singur?",
@@ -2307,7 +2401,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Judiciary & Governance",
       "question": "The Madras High Court issued notices on a PIL accusing which former Tamil Nadu Minister of illegal quarrying across Pudukottai district?",
@@ -2331,7 +2424,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Sports",
       "question": "How many teams, including foreign experts, are deployed in the rescue operations at the Asansol mining site as informed during the Parliament Winter Session?",
@@ -2355,7 +2447,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Sports",
       "question": "Which milestone achievements were recorded by the Indian women's hockey team through their stellar performance in 2026?",
@@ -2377,7 +2468,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "Haryana",
       "category": "Appointments & Governance",
       "question": "Who has been appointed as the Deputy Director General (DDG) at the Unique Identification Authority of India (UIDAI) regional office in Chandigarh?",
@@ -2402,7 +2492,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "Haryana",
       "category": "Recruitment & Vacancies",
       "question": "How many Assistant Engineer (AE) posts have been notified by the Haryana Public Works Department (PWD) in its recruitment notification requiring a GATE score?",
@@ -2427,7 +2516,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "Haryana",
       "category": "Governance & Civic Administration",
       "question": "What is the threshold limit of accumulated property tax dues announced by the Panchkula Municipal Corporation for initiating strict sealing and attachment drives from December 23?",
@@ -2451,7 +2539,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "Haryana",
       "category": "Law & Judiciary",
       "question": "In a landmark ruling, which High Court recently reiterated that families cannot legally override an adult individual's autonomous choice of residence or gender identity?",
@@ -2473,7 +2560,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Economy & Banking",
       "question": "What was the total amount of bank loan write-offs recorded by public sector banks in India during the financial year 2025-26, marking a five-year low?",
@@ -2499,7 +2585,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Economy & Banking",
       "question": "According to data shared by MoS for Finance Pankaj Chaudhary in the Rajya Sabha, how many GST evasion cases were booked against corporate entities in FY26?",
@@ -2525,7 +2610,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Awards & Honors",
       "question": "Who has been conferred with the prestigious Indira Gandhi Prize for Peace, Disarmament and Development for the year 2026?",
@@ -2549,7 +2633,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Sports & Medals",
       "question": "Which prominent grapplers secured gold medals on the opening day of the Senior National Wrestling Championships?",
@@ -2573,7 +2656,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Defense & Security",
       "question": "What is the name of the trainer aircraft inducted by the Indian Air Force (IAF), which currently features over 61% indigenous components with a target of 80%?",
@@ -2597,7 +2679,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Economy & Banking",
       "question": "How much revenue did the Central Government collect as excise duty on petroleum and fuel during the financial year 2025-26?",
@@ -2623,7 +2704,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Legislative Enactments",
       "question": "Which state assembly unanimously cleared the State Symbols Bill, giving statutory recognition to its official State flag and emblem?",
@@ -2647,7 +2727,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Governance & Judiciary",
       "question": "Which two new judges took oath, bringing the Supreme Court of India to its full sanctioned strength of 38 judges?",
@@ -2671,7 +2750,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Sports",
       "question": "Who has been officially appointed as the captain of Kolkata Knight Riders (KKR) for the Indian Premier League (IPL) 2027 season?",
@@ -2695,7 +2773,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Sports",
       "question": "Which English player became the most expensive English cricketer in IPL history after being secured by Delhi Capitals for 24 crore at the auction in Goa?",
@@ -2719,7 +2796,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Sports",
       "question": "Who was appointed as the captain of Lucknow Super Giants (LSG) ahead of the upcoming IPL season?",
@@ -2743,7 +2819,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Schemes & Welfare",
       "question": "Under which Uttar Pradesh government scheme did Prime Minister Narendra Modi transfer the first installment of Rs 10,000 to women during his Varanasi visit?",
@@ -2768,7 +2843,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Security & Defense",
       "question": "How many militants belonging to various factions of the KCP surrendered with 122 firearms during a homecoming ceremony at the 1st Manipur Rifles Parade Ground in Imphal?",
@@ -2792,7 +2866,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "Haryana",
       "category": "Governance & Administration",
       "question": "Which state's Chief Minister is scheduled to honour the winners of Ideathon-2026 and Skill India competitions in a special felicitation ceremony?",
@@ -2814,7 +2887,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "Haryana",
       "category": "Tourism & Infrastructure",
       "question": "Boating and modern cafeterias are being introduced to enhance the tourist appeal of which riverfront in Kurukshetra?",
@@ -2838,7 +2910,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "Haryana",
       "category": "Environment & Weather",
       "question": "According to the India Meteorological Department (IMD) warning issued in December 2026, which weather conditions are likely to affect Haryana starting from December 26?",
@@ -2862,7 +2933,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Internal Security & Judiciary",
       "question": "Which Indian ministry issued strict regulatory guidelines barring foreign nationals and Overseas Citizens of India (OCI) from taking part in anti-government protests?",
@@ -2886,7 +2956,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Appointments & Personnel",
       "question": "The Cabinet of which state recently cleared the Chief Secretary grade promotion for five IAS officers, including notable bureaucrat Raju Narayana Swamy?",
@@ -2910,7 +2979,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Technology & Judiciary",
       "question": "Which High Court in India launched new citizen-centric e-services through a locally developed mobile application named 'Arattai'?",
@@ -2934,7 +3002,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Sports",
       "question": "Which state's youth archery contingent topped the medal tally at the Asian Youth Archery Championships 2026 held in Sharjah, UAE, with a total haul including nine gold medals?",
@@ -2956,7 +3023,6 @@
     },
     {
       "date": "22 Dec 2026",
-      "event_date": "22 Dec 2026",
       "region": "India",
       "category": "Governance & Welfare",
       "question": "Marking a digital governance milestone, India successfully created how many unique farmer IDs under the AgriStack initiative ahead of its stipulated operational target?",
@@ -2980,6 +3046,497 @@
     }
   ],
   "items": [
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
+      "category": "National Events",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Observance of Veer Baal Diwas",
+      "title_hi": "वीर बाल दिवस का आयोजन",
+      "details": "• Event Date & Context: 26 Dec 2026 — The nation observed Veer Baal Diwas to honor the supreme sacrifice and martyrdom of Sahibzada Zorawar Singh and Sahibzada Fateh Singh, the two youngest sons of Guru Gobind Singh.\n• Major Highlights & Figures: Prime Minister Narendra Modi paid solemn tributes to the Sahibzadas and Mata Gujri, remembering their unmatched courage, resilience, and unwavering commitment to righteousness in the face of extreme persecution.\n• Significance / Impact: The day serves to inspire younger generations with the ideals of bravery, selflessness, and sacrifice demonstrated by the Sikh gurus and their families.\n• Exam Point: Veer Baal Diwas is commemorated annually on December 26 across India.\n• Additional Facts:\n➤ Veer Baal Diwas is commemorated annually across India on December 26.\n➤ The day honors the martyrdom of Sahibzada Zorawar Singh and Sahibzada Fateh Singh, the two youngest sons of Guru Gobind Singh.\n➤ Mata Gujri and the Sahibzadas are remembered for their extreme resilience and supreme sacrifice against persecution.\n• Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — देश भर में गुरु गोबिंद सिंह के दो सबसे छोटे बेटों साहिबजादा जोरावर सिंह और साहिबजादा फतेह सिंह के सर्वोच्च बलिदान और शहादत को नमन करने के लिए 'वीर बाल दिवस' मनाया गया।\n• प्रमुख तथ्य व आँकड़े: प्रधानमंत्री नरेंद्र मोदी ने साहिबज़ादों और माता गुजरी को श्रद्धांजलि अर्पित करते हुए उनके अदम्य साहस, दृढ़ संकल्प और अन्याय के खिलाफ अडिग रहने के उनके आदर्शों को याद किया।\n• महत्व व प्रभाव: यह दिवस युवा पीढ़ी को सिख गुरुओं और उनके परिवारों द्वारा प्रदर्शित वीरता, निस्वार्थ भाव और बलिदान के आदर्शों से प्रेरित करने का कार्य करता है।\n• परीक्षा बिंदु: वीर बाल दिवस प्रतिवर्ष 26 दिसंबर को पूरे देश में मनाया जाता है।\n• अतिरिक्त तथ्य:\n➤ वीर बाल दिवस पूरे भारत में प्रतिवर्ष 26 दिसंबर को मनाया जाता है।\n➤ यह दिन गुरु गोबिंद सिंह के दो सबसे छोटे बेटों साहिबजादा जोरावर सिंह और साहिबजादा फतेह सिंह की शहादत को समर्पित है।\n➤ अत्याचार के खिलाफ माता गुजरी और साहिबज़ादों के सर्वोच्च बलिदान और अदम्य साहस को इस दिन याद किया जाता है।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "lang_hi": "वीर बाल दिवस का आयोजन",
+      "additional_facts": [
+        "Veer Baal Diwas is commemorated annually across India on December 26.",
+        "The day honors the martyrdom of Sahibzada Zorawar Singh and Sahibzada Fateh Singh, the two youngest sons of Guru Gobind Singh.",
+        "Mata Gujri and the Sahibzadas are remembered for their extreme resilience and supreme sacrifice against persecution."
+      ],
+      "additional_facts_hi": [
+        "वीर बाल दिवस पूरे भारत में प्रतिवर्ष 26 दिसंबर को मनाया जाता है।",
+        "यह दिन गुरु गोबिंद सिंह के दो सबसे छोटे बेटों साहिबजादा जोरावर सिंह और साहिबजादा फतेह सिंह की शहादत को समर्पित है।",
+        "अत्याचार के खिलाफ माता गुजरी और साहिबज़ादों के सर्वोच्च बलिदान और अदम्य साहस को इस दिन याद किया जाता है।"
+      ],
+      "official_source_url": "https://indiacode.gov.in",
+      "official_source_domain": "indiacode.gov.in",
+      "official_source_urls": [
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.india.gov.in/"
+      ],
+      "official_source_domains": [
+        "indiacode.gov.in",
+        "pib.gov.in",
+        "india.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "28-29 Dec 2026",
+      "region": "India",
+      "category": "State Events",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "State-Level Scientific Conference in Belagavi",
+      "title_hi": "बेलगावी में राज्य स्तरीय वैज्ञानिक सम्मेलन",
+      "details": "• Event Date & Context: 28-29 Dec 2026 — Belagavi is all set to host a State-level scientific conference, coinciding with the birth anniversary of Rashtrakavi Kuvempu and Rationalist Day.\n• Major Highlights & Figures: The conference aims to promote scientific temper, rational thinking, and critical analysis inspired by the literary and philosophical contributions of Rashtrakavi Kuvempu.\n• Significance / Impact: Provides a crucial platform for scientists, intellectuals, and educators to deliberate on fostering rationalism and scientific awareness in society.\n• Exam Point: Rationalist Day and Kuvempu's birth anniversary are marked to propagate progressive and scientific ideals.\n• Additional Facts:\n➤ Belagavi hosted the State-level scientific conference coinciding with Rationalist Day.\n➤ The conference aligns with the birth anniversary of Rashtrakavi Kuvempu.\n➤ The primary focus of the event is to promote scientific temper, rational thinking, and critical analysis.\n• Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 28-29 Dec 2026 — राष्ट्रकवि कुवेंपु की जयंती और विवेकवादी दिवस (रेशनलिस्ट डे) के अवसर पर बेलगावी में एक राज्य-स्तरीय वैज्ञानिक सम्मेलन का आयोजन किया जा रहा है।\n• प्रमुख तथ्य व आँकड़े: इस सम्मेलन का मुख्य उद्देश्य राष्ट्रकवि कुवेंपु के साहित्यिक और दार्शनिक योगदान से प्रेरणा लेते हुए समाज में वैज्ञानिक दृष्टिकोण, तार्किक सोच और आलोचनात्मक विश्लेषण को बढ़ावा देना है।\n• महत्व व प्रभाव: यह आयोजन वैज्ञानिकों, बुद्धिजीवियों और शिक्षकों को समाज में तर्कवाद और वैज्ञानिक जागरूकता को बढ़ावा देने पर विचार-विमर्श करने के लिए एक मंच प्रदान करता है।\n• परीक्षा बिंदु: विवेकवादी दिवस और कुवेंपु की जयंती प्रगतिशील और वैज्ञानिक आदर्शों के प्रसार के लिए मनाई जाती है।\n• अतिरिक्त तथ्य:\n➤ बेलगावी में विवेकवादी दिवस (रेशनलिस्ट डे) के अवसर पर राज्य स्तरीय वैज्ञानिक सम्मेलन आयोजित किया गया।\n➤ यह सम्मेलन राष्ट्रकवि कुवेंपु की जयंती के अवसर पर आयोजित किया गया।\n➤ इस आयोजन का मुख्य उद्देश्य समाज में वैज्ञानिक दृष्टिकोण और तार्किक सोच को बढ़ावा देना है।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "lang_hi": "बेलगावी में राज्य स्तरीय वैज्ञानिक सम्मेलन",
+      "additional_facts": [
+        "Belagavi hosted the State-level scientific conference coinciding with Rationalist Day.",
+        "The conference aligns with the birth anniversary of Rashtrakavi Kuvempu.",
+        "The primary focus of the event is to promote scientific temper, rational thinking, and critical analysis."
+      ],
+      "additional_facts_hi": [
+        "बेलगावी में विवेकवादी दिवस (रेशनलिस्ट डे) के अवसर पर राज्य स्तरीय वैज्ञानिक सम्मेलन आयोजित किया गया।",
+        "यह सम्मेलन राष्ट्रकवि कुवेंपु की जयंती के अवसर पर आयोजित किया गया।",
+        "इस आयोजन का मुख्य उद्देश्य समाज में वैज्ञानिक दृष्टिकोण और तार्किक सोच को बढ़ावा देना है।"
+      ],
+      "official_source_url": "https://indiacode.gov.in",
+      "official_source_domain": "indiacode.gov.in",
+      "official_source_urls": [
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.india.gov.in/"
+      ],
+      "official_source_domains": [
+        "indiacode.gov.in",
+        "pib.gov.in",
+        "india.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
+      "category": "Disaster Management",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Avalanche Hits Gurez Subdivision in Bandipora",
+      "title_hi": "बांदीपोरा के गुरेज उपखंड में हिमस्खलन",
+      "details": "• Event Date & Context: 26 Dec 2026 — At least three people were killed and a seven-year-old girl went missing following an avalanche that struck Angayikot village in the Tulail area of Gurez subdivision in north Kashmir.\n• Major Highlights & Figures: The severe avalanche completely damaged at least eight residential houses in the remote village, triggering immediate rescue operations by local authorities.\n• Significance / Impact: Highlights the extreme vulnerability of high-altitude Himalayan settlements during heavy winter snowfalls and adverse weather conditions.\n• Exam Point: Gurez subdivision is situated in the Bandipora district of Jammu and Kashmir, known for frequent winter avalanches.\n• Additional Facts:\n➤ An avalanche struck Angayikot village in the Tulail area of Gurez subdivision.\n➤ Gurez subdivision is situated in the Bandipora district of Jammu and Kashmir.\n➤ The high-altitude Himalayan region is highly vulnerable to severe winter avalanches.\n• Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — उत्तर कश्मीर के बांदीपोरा जिले के गुरेज उपखंड के तुैल क्षेत्र स्थित अंगायिकोट गांव में एक भारी हिमस्खलन की चपेट में आने से कम से कम तीन लोगों की मौत हो गई और एक सात साल की बच्ची लापता हो गई।\n• प्रमुख तथ्य व आँकड़े: इस भीषण हिमस्खलन के कारण दूरदराज के इस गांव में कम से कम आठ रिहायशी मकान पूरी तरह क्षतिग्रस्त हो गए, जिसके बाद स्थानीय प्रशासन द्वारा तुरंत राहत और बचाव कार्य शुरू किए गए।\n• महत्व व प्रभाव: यह घटना सर्दियों में भारी बर्फबारी और प्रतिकूल मौसम के दौरान उच्च हिमालयी बस्तियों की अत्यधिक संवेदनशीलता को उजागर करती है।\n• परीक्षा बिंदु: गुरेज उपखंड जम्मू-कश्मीर के बांदीपोरा जिले में स्थित है, जो सर्दियों में लगातार आने वाले हिमस्खलन के लिए जाना जाता है।\n• अतिरिक्त तथ्य:\n➤ गुरेज उपखंड के तुैल क्षेत्र स्थित अंगायिकोट गांव में भारी हिमस्खलन की घटना घटी।\n➤ गुरेज उपखंड जम्मू-कश्मीर के बांदीपोरा जिले में स्थित है।\n➤ यह उच्च हिमालयी क्षेत्र सर्दियों में भीषण हिमस्खलन के प्रति अत्यधिक संवेदनशील है।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "lang_hi": "बांदीपोरा के गुरेज उपखंड में हिमस्खलन",
+      "additional_facts": [
+        "An avalanche struck Angayikot village in the Tulail area of Gurez subdivision.",
+        "Gurez subdivision is situated in the Bandipora district of Jammu and Kashmir.",
+        "The high-altitude Himalayan region is highly vulnerable to severe winter avalanches."
+      ],
+      "additional_facts_hi": [
+        "गुरेज उपखंड के तुैल क्षेत्र स्थित अंगायिकोट गांव में भारी हिमस्खलन की घटना घटी।",
+        "गुरेज उपखंड जम्मू-कश्मीर के बांदीपोरा जिले में स्थित है।",
+        "यह उच्च हिमालयी क्षेत्र सर्दियों में भीषण हिमस्खलन के प्रति अत्यधिक संवेदनशील है।"
+      ],
+      "official_source_url": "https://indiacode.gov.in",
+      "official_source_domain": "indiacode.gov.in",
+      "official_source_urls": [
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.india.gov.in/"
+      ],
+      "official_source_domains": [
+        "indiacode.gov.in",
+        "pib.gov.in",
+        "india.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
+      "category": "Disaster Management",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Search Operations Following Rat-Hole Mine Blast",
+      "title_hi": "रैट-होल कोयला खदान विस्फोट के बाद खोज अभियान",
+      "details": "• Event Date & Context: 26 Dec 2026 — NDRF and SDRF teams have been extensively deployed in Meghalaya following a rat-hole coal mine blast as search operations continue for those feared trapped.\n• Major Highlights & Figures: Meanwhile, Meghalaya police teams initiated visits to Assam’s Darrang and Dhubri districts after reports surfaced that eight bodies of the mine blast victims reached their native villages.\n• Significance / Impact: Puts the spotlight back on the illegal and hazardous practice of rat-hole coal mining and regulatory enforcement lapses in the region.\n• Exam Point: Rat-hole mining in Meghalaya has been officially banned by the National Green Tribunal (NGT) due to severe environmental and safety hazards.\n• Additional Facts:\n➤ NDRF and SDRF teams were deployed following a rat-hole coal mine blast in Meghalaya.\n➤ Meghalaya police teams visited Assam's Darrang and Dhubri districts regarding victim bodies.\n➤ Rat-hole mining in Meghalaya is officially banned by the National Green Tribunal (NGT).\n• Official Website: https://www.mod.gov.in/, https://moef.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — मेघालय में रैट-होल कोयला खदान विस्फोट के बाद फंसे हुए लोगों की तलाश के लिए एनडीआरएफ (NDRF) और एसडीआरएफ (SDRF) की टीमों को बड़े पैमाने पर तैनात किया गया है।\n• प्रमुख तथ्य व आँकड़े: इस बीच, मेघालय पुलिस की टीमें असम के दर्रांग और धुबरी जिलों का दौरा कर रही हैं, क्योंकि ऐसी खबरें आई हैं कि खदान विस्फोट के पीड़ितों के आठ शव उनके पैतृक गांवों में पहुंच गए हैं।\n• महत्व व प्रभाव: यह घटना इस क्षेत्र में अवैध और खतरनाक रैट-होल कोयला खनन प्रथाओं तथा विनियामक प्रवर्तन की कमियों को उजागर करती है।\n• परीक्षा बिंदु: गंभीर पर्यावरणीय और सुरक्षा खतरों के कारण राष्ट्रीय हरित अधिकरण (NGT) द्वारा मेघालय में रैट-होल खनन पर आधिकारिक प्रतिबंध लगाया गया है।\n• अतिरिक्त तथ्य:\n➤ मेघालय में रैट-होल कोयला खदान विस्फोट के बाद एनडीआरएफ और एसडीआरएफ की टीमें तैनात की गईं।\n➤ मेघालय पुलिस ने पीड़ितों के शव मिलने के बाद असम के दर्रांग और धुबरी जिलों का दौरा किया।\n➤ राष्ट्रीय हरित अधिकरण (NGT) द्वारा मेघालय में रैट-होल खनन पर आधिकारिक प्रतिबंध लगाया गया है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://moef.gov.in/",
+      "lang_hi": "रैट-होल कोयला खदान विस्फोट के बाद खोज अभियान",
+      "additional_facts": [
+        "NDRF and SDRF teams were deployed following a rat-hole coal mine blast in Meghalaya.",
+        "Meghalaya police teams visited Assam's Darrang and Dhubri districts regarding victim bodies.",
+        "Rat-hole mining in Meghalaya is officially banned by the National Green Tribunal (NGT)."
+      ],
+      "additional_facts_hi": [
+        "मेघालय में रैट-होल कोयला खदान विस्फोट के बाद एनडीआरएफ और एसडीआरएफ की टीमें तैनात की गईं।",
+        "मेघालय पुलिस ने पीड़ितों के शव मिलने के बाद असम के दर्रांग और धुबरी जिलों का दौरा किया।",
+        "राष्ट्रीय हरित अधिकरण (NGT) द्वारा मेघालय में रैट-होल खनन पर आधिकारिक प्रतिबंध लगाया गया है।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://moef.gov.in/"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "moef.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://moef.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://moef.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
+      "category": "Judiciary",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Bombay High Court Permitted 23-Week Pregnancy Termination",
+      "title_hi": "बॉम्बे उच्च कोर्ट ने 23 सप्ताह के गर्भपात की अनुमति दी",
+      "details": "• Event Date & Context: 26 Dec 2026 — A three-judge Bench of the Bombay High Court permitted a woman to terminate her 23-week pregnancy after reviewing medical and legal parameters.\n• Major Highlights & Figures: The larger Bench held that the order of a previous two-judge Bench denying her relief lacked proper legal grounding and expressed serious concern over the hospital's handling of the petitioner's request.\n• Significance / Impact: Reinforces reproductive rights and clarifies judicial interpretation concerning the Medical Termination of Pregnancy (MTP) Act frameworks.\n• Exam Point: The Medical Termination of Pregnancy (MTP) Act governs legal abortion limits in India, subject to judicial interventions for exceptional cases.\n• Additional Facts:\n➤ A three-judge Bench of the Bombay High Court permitted a 23-week pregnancy termination.\n➤ The ruling addressed and rectified the order of a previous two-judge Bench.\n➤ Legal abortion limits in India are governed by the Medical Termination of Pregnancy (MTP) Act.\n• Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — बॉम्बे उच्च न्यायालय की तीन न्यायाधीशों की एक पीठ ने चिकित्सा और कानूनी मापदंडों की समीक्षा के बाद एक महिला को 23 सप्ताह के गर्भ को समाप्त करने की अनुमति दे दी।\n• प्रमुख तथ्य व आँकड़े: वृहद पीठ ने फैसला सुनाया कि राहत देने से इनकार करने वाली पिछली दो-न्यायाधीशों की पीठ के आदेश में उचित कानूनी आधार का अभाव था और उसने याचिकाकर्ता के अनुरोध को संभालने के तरीके पर अस्पताल की कार्यप्रणाली पर गंभीर चिंता व्यक्त की।\n• महत्व व प्रभाव: यह निर्णय reproductive rights (प्रजनन अधिकारों) को मजबूत करता है और मेडिकल टर्मिनेशन ऑफ प्रेगनेंसी (MTP) अधिनियम के दायरे से जुड़े न्यायिक दृष्टिकोण को स्पष्ट करता है।\n• परीक्षा बिंदु: भारत में गर्भपात की कानूनी सीमाएं मेडिकल टर्मिनेशन ऑफ प्रेगनेंसी (MTP) अधिनियम द्वारा नियंत्रित होती हैं, जिन पर असाधारण मामलों में अदालतें निर्णय देती हैं।\n• अतिरिक्त तथ्य:\n➤ बॉम्बे उच्च न्यायालय की तीन न्यायाधीशों की पीठ ने 23 सप्ताह के गर्भपात की अनुमति दी।\n➤ इस फैसले ने पिछली दो-न्यायाधीशों की पीठ के आदेश की कानूनी समीक्षा की।\n➤ भारत में गर्भपात की कानूनी सीमाएं मेडिकल टर्मिनेशन ऑफ प्रेगनेंसी (MTP) अधिनियम द्वारा नियंत्रित होती हैं।\n• आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "बॉम्बे उच्च कोर्ट ने 23 सप्ताह के गर्भपात की अनुमति दी",
+      "additional_facts": [
+        "A three-judge Bench of the Bombay High Court permitted a 23-week pregnancy termination.",
+        "The ruling addressed and rectified the order of a previous two-judge Bench.",
+        "Legal abortion limits in India are governed by the Medical Termination of Pregnancy (MTP) Act."
+      ],
+      "additional_facts_hi": [
+        "बॉम्बे उच्च न्यायालय की तीन न्यायाधीशों की पीठ ने 23 सप्ताह के गर्भपात की अनुमति दी।",
+        "इस फैसले ने पिछली दो-न्यायाधीशों की पीठ के आदेश की कानूनी समीक्षा की।",
+        "भारत में गर्भपात की कानूनी सीमाएं मेडिकल टर्मिनेशन ऑफ प्रेगनेंसी (MTP) अधिनियम द्वारा नियंत्रित होती हैं।"
+      ],
+      "official_source_url": "https://www.mohfw.gov.in/",
+      "official_source_domain": "mohfw.gov.in",
+      "official_source_urls": [
+        "https://www.mohfw.gov.in/",
+        "https://www.icmr.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "mohfw.gov.in",
+        "icmr.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        },
+        {
+          "domain": "icmr.gov.in",
+          "label": "www.icmr.gov.in",
+          "url": "https://www.icmr.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
+      "category": "Internal Security",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Detection of Pakistani Nationals with Forged Passports at Delhi Airport",
+      "title_hi": "दिल्ली हवाई अड्डे पर फर्जी पासपोर्ट वाले पाकिस्तानी नागरिकों का पकड़ा जाना",
+      "details": "• Event Date & Context: 26 Dec 2026 — Delhi Police detained four Pakistan nationals—a father and his three sons—who allegedly lived in India for nearly 12 years using forged documents.\n• Major Highlights & Figures: The accused were apprehended on December 11 at the Delhi airport while they were preparing to board an international flight bound for Johannesburg.\n• Significance / Impact: Highlights serious vulnerabilities in identity document verification processes and national security enforcement at entry and exit checkpoints.\n• Exam Passages: Passports Act and Foreigners Act govern penal actions for illegal stay and document forgery by foreign nationals in India.\n• Additional Facts:\n➤ Delhi Police detained four Pakistani nationals living in India for nearly 12 years using forged documents.\n➤ The accused were apprehended at the Delhi airport while preparing to board a flight to Johannesburg.\n➤ Penal actions for illegal stay and document forgery by foreign nationals are governed by the Passports Act and Foreigners Act.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — दिल्ली पुलिस ने चार पाकिस्तानी नागरिकों—एक पिता और उसके तीन बेटों—को हिरासत में लिया, जो कथित तौर पर फर्जी दस्तावेजों का उपयोग करके लगभग 12 वर्षों से भारत में रह रहे थे।\n• प्रमुख तथ्य व आँकड़े: इन आरोपियों को 11 दिसंबर को जोहान्सबर्ग जाने वाली अंतरराष्ट्रीय उड़ान में सवार होने की तैयारी के दौरान दिल्ली हवाई अड्डे पर पकड़ा गया था।\n• महत्व व प्रभाव: यह घटना पहचान दस्तावेज सत्यापन प्रक्रियाओं और प्रवेश व निकास बिंदुओं पर राष्ट्रीय सुरक्षा प्रवर्तन में गंभीर कमियों को उजागर करती है।\n• परीक्षा बिंदु: भारत में विदेशी नागरिकों द्वारा अवैध प्रवास और दस्तावेज धोखाधड़ी के मामलों में पासपोर्ट अधिनियम और विदेशी अधिनियम के तहत दंडात्मक कार्रवाई की जाती है।\n• अतिरिक्त तथ्य:\n➤ दिल्ली पुलिस ने फर्जी दस्तावेजों से भारत में रह रहे चार पाकिस्तानी नागरिकों को हिरासत में लिया।\n➤ इन आरोपियों को जोहान्सबर्ग जाने वाली उड़ान पकड़ने से पहले दिल्ली हवाई अड्डे पर पकड़ा गया था।\n➤ विदेशी नागरिकों द्वारा अवैध प्रवास और दस्तावेज धोखाधड़ी के मामलों में पासपोर्ट अधिनियम और विदेशी अधिनियम के तहत कार्रवाई की जाती है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "दिल्ली हवाई अड्डे पर फर्जी पासपोर्ट वाले पाकिस्तानी नागरिकों का पकड़ा जाना",
+      "additional_facts": [
+        "Delhi Police detained four Pakistani nationals living in India for nearly 12 years using forged documents.",
+        "The accused were apprehended at the Delhi airport while preparing to board a flight to Johannesburg.",
+        "Penal actions for illegal stay and document forgery by foreign nationals are governed by the Passports Act and Foreigners Act."
+      ],
+      "additional_facts_hi": [
+        "दिल्ली पुलिस ने फर्जी दस्तावेजों से भारत में रह रहे चार पाकिस्तानी नागरिकों को हिरासत में लिया।",
+        "इन आरोपियों को जोहान्सबर्ग जाने वाली उड़ान पकड़ने से पहले दिल्ली हवाई अड्डे पर पकड़ा गया था।",
+        "विदेशी नागरिकों द्वारा अवैध प्रवास और दस्तावेज धोखाधड़ी के मामलों में पासपोर्ट अधिनियम और विदेशी अधिनियम के तहत कार्रवाई की जाती है।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
+      "category": "Internal Security",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Escape of Juvenile Inmates from Observation Home",
+      "title_hi": "बाल सुधार गृह से किशोर कैदियों का फरार होना",
+      "details": "• Event Date & Context: 26 Dec 2026 — Twenty-three juvenile inmates successfully escaped from an observation home in Chhattisgarh after chipping away at a bathroom wall to create a breakout hole.\n• Major Highlights & Figures: Prompt police action and search operations led to the successful recapture and bringing back of nine of the escaped juveniles, while efforts continue for the rest.\n• Significance / Impact: Exposes significant security and supervisory lapses within correctional and observation facilities designated for juveniles.\n• Exam Point: Observation homes for juveniles in India operate under the framework of the Juvenile Justice (Care and Protection of Children) Act.\n• Additional Facts:\n➤ Twenty-three juvenile inmates escaped from an observation home in Chhattisgarh by chipping a bathroom wall.\n➤ Police successfully recaptured nine of the escaped juveniles during search operations.\n➤ Juvenile observation homes in India operate under the Juvenile Justice (Care and Protection of Children) Act.\n• Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — छत्तीसगढ़ में एक बाल सुधार गृह (ऑब्जर्वेशन होम) की बाथरूम की दीवार को तोड़कर उसमें छेद बनाकर तेईस किशोर कैदी वहां से फरार हो गए।\n• प्रमुख तथ्य व आँकड़े: त्वरित पुलिस कार्रवाई और तलाश अभियान के बाद फरार किशोरों में से नौ को वापस पकड़ लिया गया, जबकि शेष की तलाश जारी है।\n• महत्व व प्रभाव: यह घटना किशोरों के लिए निर्धारित सुधारात्मक और अवलोकन गृहों के भीतर गंभीर सुरक्षा और पर्यवेक्षण की कमियों को उजागर करती है।\n• परीक्षा बिंदु: भारत में किशोरों के लिए बाल सुधार गृह किशोर न्याय (बालकों की देखरेख और संरक्षण) अधिनियम के दायरे में संचालित होते हैं।\n• अतिरिक्त तथ्य:\n➤ छत्तीसगढ़ में बाल सुधार गृह की बाथरूम की दीवार तोड़कर तेईस किशोर कैदी फरार हो गए।\n➤ पुलिस त्वरित कार्रवाई करते हुए फरार किशोरों में से नौ को वापस पकड़ने में सफल रही।\n➤ भारत में किशोर सुधार गृह किशोर न्याय अधिनियम के दायरे में संचालित होते हैं।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "lang_hi": "बाल सुधार गृह से किशोर कैदियों का फरार होना",
+      "additional_facts": [
+        "Twenty-three juvenile inmates escaped from an observation home in Chhattisgarh by chipping a bathroom wall.",
+        "Police successfully recaptured nine of the escaped juveniles during search operations.",
+        "Juvenile observation homes in India operate under the Juvenile Justice (Care and Protection of Children) Act."
+      ],
+      "additional_facts_hi": [
+        "छत्तीसगढ़ में बाल सुधार गृह की बाथरूम की दीवार तोड़कर तेईस किशोर कैदी फरार हो गए।",
+        "पुलिस त्वरित कार्रवाई करते हुए फरार किशोरों में से नौ को वापस पकड़ने में सफल रही।",
+        "भारत में किशोर सुधार गृह किशोर न्याय अधिनियम के दायरे में संचालित होते हैं।"
+      ],
+      "official_source_url": "https://indiacode.gov.in",
+      "official_source_domain": "indiacode.gov.in",
+      "official_source_urls": [
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.india.gov.in/"
+      ],
+      "official_source_domains": [
+        "indiacode.gov.in",
+        "pib.gov.in",
+        "india.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "Haryana",
+      "category": "Law and Order",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Rohtak Bypass Encounter Neutralizes Milan Dhaba Shooting Accused",
+      "title_hi": "रोहतक बाईपास मुठभेड़ में मिलन ढाबा गोलीबारी के आरोपी का ढेर होना",
+      "details": "• Event Date & Context: 26 Dec 2026 — Haryana Police neutralized the fifth accused, identified as shooter Lovepreet, in a police encounter on the Rohtak Bypass in connection with the Milan Hotel/Dhaba shootout case.\n• Major Highlights & Figures: The shootout incident had earlier sparked widespread security concerns, leading to intensified police manhunts across the district to nab all involved culprits.\n• Significance / Impact: Marks a decisive law enforcement crackdown on organized criminal gangs operating within the Rohtak region.\n• Exam Point: Rohtak district is a prominent administrative and commercial hub in central Haryana, frequently monitored under special anti-gangster operations.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — हरियाणा पुलिस ने मिलन होटल/ढाबा गोलीबारी मामले में रोहतक बाईपास पर हुई पुलिस मुठभेड़ में पांचवें आरोपी शूटर लवप्रीत को ढेर कर दिया।\n• प्रमुख तथ्य व आँकड़े: इस गोलीबारी की घटना ने पहले व्यापक सुरक्षा चिंताएं पैदा कर दी थीं, जिसके बाद सभी शामिल अपराधियों को पकड़ने के लिए पूरे जिले में पुलिस तलाशी अभियान तेज कर दिया गया था।\n• महत्व व प्रभाव: यह कार्रवाई रोहतक क्षेत्र में सक्रिय संगठित आपराधिक गिरोहों के खिलाफ कानून प्रवर्तन की एक निर्णायक कार्रवाई को दर्शाती है।\n• परीक्षा बिंदु: रोहतक जिला मध्य हरियाणा का एक प्रमुख प्रशासनिक और व्यावसायिक केंद्र है, जिस पर विशेष गैंगस्टर विरोधी अभियानों के तहत कड़ी नजर रखी जाती है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "lang_hi": "रोहतक बाईपास मुठभेड़ में मिलन ढाबा गोलीबारी के आरोपी का ढेर होना",
+      "additional_facts": [
+        "Haryana Police neutralized the fifth accused shooter, Lovepreet, in an encounter on the Rohtak Bypass.",
+        "The encounter was linked to the Milan Hotel/Dhaba shootout case."
+      ],
+      "additional_facts_hi": [
+        "हरियाणा पुलिस ने रोहतक बाईपास पर हुई मुठभेड़ में शूटर लवप्रीत को ढेर कर दिया।",
+        "यह मुठभेड़ मिलन होटल/ढाबा गोलीबारी मामले से जुड़ी हुई थी।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.haryana.gov.in"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "question": "Which accused was neutralized by the Haryana Police in December 2026 on the Rohtak Bypass in connection with the Milan Hotel/Dhaba shootout case?",
+      "question_hi": "मिलन होटल/ढाबा गोलीबारी मामले के संबंध में दिसंबर 2026 में हरियाणा पुलिस द्वारा रोहतक बाईपास पर किस आरोपी को ढेर किया गया था?",
+      "answer": "The fifth accused shooter, Lovepreet, was neutralized by the Haryana Police in an encounter on the Rohtak Bypass in connection with the Milan Hotel/Dhaba shootout case.",
+      "answer_hi": "मिलन होटल/ढाबा गोलीबारी मामले के सिलसिले में हरियाणा पुलिस द्वारा रोहतक बाईपास पर हुई मुठभेड़ में पांचवें आरोपी शूटर लवप्रीत को ढेर कर दिया गया था।"
+    },
     {
       "date": "26 Dec 2026",
       "event_date": "26 Dec 2026",
@@ -3187,10 +3744,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3539,8 +4094,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "25 Dec 2026"
@@ -3556,7 +4113,7 @@
       "title": "RBI Mandates Compensation for Delayed Reversals and Addresses Loan Closure Gaps",
       "title_hi": "RBI ने विलंबित उलटफेर के लिए मुआवजा अनिवार्य किया और ऋण समापन अंतराल का समाधान किया",
       "details": "• Event Date & Context: Dec 2026 — The Reserve Bank of India (RBI) mandated Rs 100 daily financial compensation for delayed failed digital payment reversals, directed gold loan collections following a 16.8% bullion correction, and highlighted recurring service gaps in loan closures.\n• Major Highlights & Figures: Entities failing to credit funds face penalties. Bank loan write-offs dropped to a five-year low of ₹1.36 lakh crore in FY 2025-26. Additional gaps include delayed collateral return and outdated credit bureau records.\n• Significance / Impact: These measures enforce institutional accountability, protect retail borrowers from sudden wealth erosion, and underscore the necessity for automated reconciliation processes and stricter consumer protection adherence.\n• Exam Point: RBI (HQ: Mumbai; Est. April 1, 1935 under RBI Act, 1934) regulates NPA provisioning via Banking Regulation Act, 1949, enforces daily penalties, and monitors grievance redressal under the Reserve Bank - Integrated Ombudsman Scheme, 2021.\n• Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: Dec 2026 — भारतीय रिजर्व बैंक (RBI) ने विफल डिजिटल भुगतान उलटफेर में देरी के लिए 100 रुपये प्रतिदिन का मुआवजा अनिवार्य किया, 16.8% सर्राफा सुधार के बाद स्वर्ण ऋण वसूली का निर्देश दिया, और ऋण समापन में सेवा अंतराल उजागर किए।\n• प्रमुख तथ्य व आँकड़े: समय पर धन जमा न करने पर जुर्माना लगेगा। वित्त वर्ष 2025-26 में ऋण बट्टे खाते में डालने की राशि ₹1.36 lakh crore पर आई। अन्य कमियों में संपार्श्विक दस्तावेजों की विलंबित वापसी और क्रेडिट ब्यूरो रिकॉर्ड अपडेट न होना शामिल है।\n• महत्व व प्रभाव: ये उपाय वित्तीय संस्थानों की जवाबदेही तय करते हैं, उधारकर्ताओं को बचाते हैं, और परिचालन पारदर्शिता के लिए स्वचालित समाधान प्रणालियों तथा उपभोक्ता संरक्षण दिशानिर्देशों के कड़े पालन की आवश्यकता पर जोर देते हैं।\n• परीक्षा बिंदु: आरबीआई (मुख्यालय: मुंबई; स्थापना: 1 अप्रैल 1935, RBI अधिनियम 1934) बैंकिंग विनियमन अधिनियम, 1949 के तहत एनपीए विनियमित करता है, जुर्माना लगाता है, और रिजर्व बैंक - एकीकृत लोकपाल योजना, 2021 के तहत निगरानी करता है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: Dec 2026 — भारतीय रिजर्व बैंक (RBI) ने विफल डिजिटल भुगतान उलटफेर में देरी के लिए 100 रुपये प्रतिदिन का मुआवजा अनिवार्य किया, 16.8% सर्राफा सुधार के बाद स्वर्ण ऋण वसूली का निर्देश दिया, और ऋण समापन में सेवा अंतराल उजागर किए।\n• प्रमुख तथ्य व आँकड़े: समय पर धन जमा न करने पर जुर्माना लगेगा। वित्त वर्ष 2025-26 में ऋण बट्टे खाते में डालने की राशि ₹1.36 लाख करोड़ पर आई। अन्य कमियों में संपार्श्विक दस्तावेजों की विलंबित वापसी और क्रेडिट ब्यूरो रिकॉर्ड अपडेट न होना शामिल है।\n• महत्व व प्रभाव: ये उपाय वित्तीय संस्थानों की जवाबदेही तय करते हैं, उधारकर्ताओं को बचाते हैं, और परिचालन पारदर्शिता के लिए स्वचालित समाधान प्रणालियों तथा उपभोक्ता संरक्षण दिशानिर्देशों के कड़े पालन की आवश्यकता पर जोर देते हैं।\n• परीक्षा बिंदु: आरबीआई (मुख्यालय: मुंबई; स्थापना: 1 अप्रैल 1935, RBI अधिनियम 1934) बैंकिंग विनियमन अधिनियम, 1949 के तहत एनपीए विनियमित करता है, जुर्माना लगाता है, और रिजर्व बैंक - एकीकृत लोकपाल योजना, 2021 के तहत निगरानी करता है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "lang_hi": "RBI ने विलंबित उलटफेर के लिए मुआवजा अनिवार्य किया और ऋण समापन अंतराल का समाधान किया",
       "additional_facts": [
         "The Reserve Bank of India was established on April 1, 1935, following the recommendations of the Hilton Young Commission.",
@@ -3605,8 +4162,8 @@
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "25 Dec 2026",
-      "question": "What is the penalty mandated by the RBI in December 2026 for delayed failed digital payment reversals, and what was the five-year low figure for bank loan write-offs?",
-      "question_hi": "दिसंबर 2026 में विफल डिजिटल भुगतान उलटफेर में देरी के लिए आरबीआई द्वारा क्या जुर्माना अनिवार्य किया गया था, और बैंक ऋण बट्टे खाते में डालने का पांच साल का निचला आंकड़ा क्या था?",
+      "question": "What is the penalty mandated by the Reserve Bank of India (RBI) in December 2026 for delayed failed digital payment reversals, and what was the five-year low figure for bank loan write-offs?",
+      "question_hi": "दिसंबर 2026 में विफल डिजिटल भुगतान उलटफेर में देरी के लिए भारतीय रिजर्व बैंक (RBI) द्वारा क्या जुर्माना अनिवार्य किया गया था, और बैंक ऋण बट्टे खाते में डालने का पांच साल का निचला आंकड़ा क्या था?",
       "answer": "The Reserve Bank of India mandated Rs 100 daily financial compensation for delayed failed digital payment reversals, and bank loan write-offs dropped to a five-year low of ₹1.36 lakh crore in FY 2025-26.",
       "answer_hi": "भारतीय रिजर्व बैंक ने विफल डिजिटल भुगतान उलटफेर में देरी के लिए 100 रुपये प्रतिदिन का वित्तीय मुआवजा अनिवार्य किया, और वित्त वर्ष 2025-26 में बैंक ऋण बट्टे खाते में डालने की राशि घटकर पांच साल के निचले स्तर ₹1.36 लाख करोड़ पर आ गई।"
     },
@@ -3893,8 +4450,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -4186,8 +4745,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -4352,8 +4913,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -4476,8 +5039,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -4533,8 +5098,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.indiabudget.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.indiabudget.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "24 Dec 2026"
@@ -4593,8 +5160,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "24 Dec 2026"
@@ -4655,8 +5224,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://prms.prharyana.gov.in/, https://moef.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://prms.prharyana.gov.in/, https://moef.gov.in/, https://www.haryana.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "24 Dec 2026",
@@ -4949,8 +5520,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -5010,10 +5583,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -5188,8 +5759,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.commerce.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -5644,8 +6217,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026",
       "merged_updated": true
@@ -5832,8 +6407,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://prms.prharyana.gov.in/, https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://prms.prharyana.gov.in/, https://www.haryana.gov.in, https://www.mohfw.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -6075,8 +6652,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -6479,10 +7058,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -6535,8 +7112,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -6643,8 +7222,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026",
       "question": "What free emergency service was rolled out by the Kurukshetra district administration in December 2026, and which state system is it integrated with?",
@@ -6708,8 +7289,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -6959,8 +7542,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "22 Dec 2026"
@@ -7021,10 +7606,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "22 Dec 2026"
@@ -7465,8 +8048,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
@@ -7524,8 +8109,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "22 Dec 2026",
       "question": "Which ministry reconstituted the Mission Olympic Cell in December 2026 for the 2028 Los Angeles Olympics, and which prominent sportspersons were inducted?",
@@ -8009,8 +8596,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
@@ -8191,6 +8780,110 @@
     }
   ],
   "long_form_items": [
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
+      "category": "Governance & Commemoration",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Veer Baal Diwas: Commemorating the Martyrdom of Sahibzadas",
+      "title_hi": "वीर बाल दिवस: साहिबजादों के शहादत की स्मृति",
+      "details": "• Event Date & Context: 26 Dec 2026 — • Event Significance: Veer Baal Diwas is observed annually on December 26 to honor the supreme sacrifice of Sahibzada Zorawar Singh and Sahibzada Fateh Singh, the two youngest sons of the tenth Sikh Guru, Guru Gobind Singh.\n• Historical Context: The Sahibzadas were martyred in 1705 at Sirhind, Punjab, by the Mughal forces under Wazir Khan. They chose martyrdom over renouncing their faith, becoming symbols of courage and resilience in Indian history.\n• Government Initiative: The Union Government officially declared December 26 as 'Veer Baal Diwas' in 2022 to educate the younger generation about the bravery of the Sahibzadas and their contribution to the preservation of the Sikh faith.\n• Observance: The day is marked by nationwide tributes, educational programs, and digital exhibitions highlighting the history of the Sikh Gurus and the sacrifices made for the protection of Dharma.\n• Exam Perspective: Important for History (Medieval India, Sikhism) and Culture sections in UPSC/State PSC exams.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.pmindia.gov.in/en/, https://www.mod.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — • घटना का महत्व: वीर बाल दिवस प्रतिवर्ष 26 दिसंबर को सिखों के दसवें गुरु, गुरु गोबिंद सिंह के दो सबसे छोटे पुत्रों, साहिबजादा जोरावर सिंह और साहिबजादा फतेह सिंह के सर्वोच्च बलिदान को सम्मानित करने के लिए मनाया जाता है।\n• ऐतिहासिक संदर्भ: साहिबजादों को 1705 में सरहिंद, पंजाब में वजीर खान के अधीन मुगल सेना द्वारा शहीद कर दिया गया था। उन्होंने अपने धर्म को त्यागने के बजाय शहादत को चुना, जो भारतीय इतिहास में साहस और लचीलेपन के प्रतीक बन गए।\n• सरकारी पहल: केंद्र सरकार ने 2022 में साहिबजादों की वीरता और सिख धर्म के संरक्षण में उनके योगदान के बारे में युवा पीढ़ी को शिक्षित करने के लिए 26 दिसंबर को आधिकारिक रूप से 'वीर बाल दिवस' घोषित किया।\n• आयोजन: यह दिन राष्ट्रव्यापी श्रद्धांजलि, शैक्षिक कार्यक्रमों और सिख गुरुओं के इतिहास और धर्म की रक्षा के लिए दिए गए बलिदानों को उजागर करने वाली डिजिटल प्रदर्शनियों द्वारा मनाया जाता है।\n• परीक्षा दृष्टिकोण: यूपीएससी/राज्य पीएससी परीक्षाओं में इतिहास (मध्यकालीन भारत, सिख धर्म) और संस्कृति अनुभागों के लिए महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.pmindia.gov.in/en/, https://www.mod.gov.in/",
+      "lang_hi": "वीर बाल दिवस: साहिबजादों के शहादत की स्मृति",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.pmindia.gov.in/en/",
+        "https://www.mod.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "pmindia.gov.in",
+        "mod.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "pmindia.gov.in",
+          "label": "www.pmindia.gov.in",
+          "url": "https://www.pmindia.gov.in/en/"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.pmindia.gov.in/en/, https://www.mod.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.pmindia.gov.in/en/, https://www.mod.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true
+    },
+    {
+      "date": "26 Dec 2026",
+      "region": "India",
+      "category": "Infrastructure & Technology",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Multi-Lane Free Flow (MLFF) Toll System and Enforcement Challenges",
+      "title_hi": "मल्टी-लेन फ्री फ्लो (MLFF) टोल प्रणाली और प्रवर्तन चुनौतियाँ",
+      "details": "• Event Date & Context: 26 Dec 2026 — • Current Context: The Ministry of Road Transport and Highways is addressing significant challenges in the implementation of the Multi-Lane Free Flow (MLFF) system, specifically regarding toll evasion.\n• Nature of Evasion: Union Minister Nitin Gadkari highlighted that motorists are employing various tactics to bypass toll collection, including tampering with registration plates, hiding plates, or smearing them with substances like cow dung to evade automated camera detection.\n• Technological Framework: The MLFF system relies on Automatic Number Plate Recognition (ANPR) cameras and RFID technology to allow vehicles to pass through toll plazas without stopping. Evasion undermines the efficiency and revenue model of this infrastructure.\n• Policy Response: The government is exploring stricter penalties, enhanced AI-based surveillance, and legislative amendments to ensure compliance. The focus is on transitioning from manual toll booths to a seamless, technology-driven highway experience.\n• Exam Perspective: Relevant for Economy (Infrastructure), Governance, and Science & Technology (AI/Surveillance) sections.\n• Official Website: http://morth.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — • वर्तमान संदर्भ: सड़क परिवहन और राजमार्ग मंत्रालय मल्टी-लेन फ्री फ्लो (MLFF) प्रणाली के कार्यान्वयन में आने वाली महत्वपूर्ण चुनौतियों, विशेष रूप से टोल चोरी के संबंध में समाधान कर रहा है।\n• चोरी की प्रकृति: केंद्रीय मंत्री नितिन गडकरी ने बताया कि वाहन चालक टोल संग्रह से बचने के लिए विभिन्न हथकंडे अपना रहे हैं, जिसमें पंजीकरण प्लेटों के साथ छेड़छाड़ करना, प्लेटों को छिपाना या स्वचालित कैमरा पहचान से बचने के लिए उन पर गोबर जैसे पदार्थ लगाना शामिल है।\n• तकनीकी ढांचा: MLFF प्रणाली स्वचालित नंबर प्लेट पहचान (ANPR) कैमरों और RFID तकनीक पर निर्भर करती है ताकि वाहनों को बिना रुके टोल प्लाजा से गुजरने की अनुमति मिल सके। चोरी इस बुनियादी ढांचे की दक्षता और राजस्व मॉडल को कमजोर करती है।\n• नीतिगत प्रतिक्रिया: सरकार अनुपालन सुनिश्चित करने के लिए सख्त दंड, उन्नत AI-आधारित निगरानी और विधायी संशोधनों की खोज कर रही है। ध्यान मैनुअल टोल बूथों से एक सहज, प्रौद्योगिकी-संचालित राजमार्ग अनुभव की ओर बढ़ने पर है।\n• परीक्षा दृष्टिकोण: अर्थव्यवस्था (बुनियादी ढांचा), शासन, और विज्ञान एवं प्रौद्योगिकी (AI/निगरानी) अनुभागों के लिए प्रासंगिक।\n• आधिकारिक वेबसाइट: http://morth.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "lang_hi": "मल्टी-लेन फ्री फ्लो (MLFF) टोल प्रणाली और प्रवर्तन चुनौतियाँ",
+      "official_source_url": "http://morth.gov.in/",
+      "official_source_domain": "morth.gov.in",
+      "official_source_urls": [
+        "http://morth.gov.in/",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.mod.gov.in/"
+      ],
+      "official_source_domains": [
+        "morth.gov.in",
+        "pib.gov.in",
+        "mod.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "morth.gov.in",
+          "label": "www.morth.gov.in",
+          "url": "http://morth.gov.in/"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: http://morth.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://morth.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true
+    },
     {
       "date": "26 Dec 2026",
       "event_date": "26 Dec 2026",
@@ -8668,8 +9361,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -8772,8 +9467,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://www.indiabudget.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -8885,11 +9582,10 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -9106,10 +9802,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "additional_facts": [
         "The Khelo India scheme was revamped in 2017-18 by the Ministry of Youth Affairs and Sports by merging erstwhile sports schemes like Rajiv Gandhi Khel Abhiyan (RGKA), Urban Sports Infrastructure Scheme (USIS), and National Sports Talent Search Scheme (NSTSS).",
@@ -9492,8 +10186,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -9609,6 +10305,66 @@
   "pib_items": [
     {
       "date": "26 Dec 2026",
+      "region": "India",
+      "category": "Governance & Rural Development",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Commemoration of 30 Years of PESA Act",
+      "title_hi": "पेसा (PESA) अधिनियम के 30 वर्ष का उपलक्ष्य",
+      "details": "• Event Date & Context: 26 Dec 2026 — The Ministry of Panchayati Raj marked the 30th anniversary of the Provisions of the Panchayats (Extension to Scheduled Areas) Act, 1996, which empowers Gram Sabhas in tribal regions.\n• Major Highlights & Figures: The Act was enacted to extend Part IX of the Constitution to Fifth Schedule areas, ensuring self-governance and preservation of tribal traditions.\n• Significance / Impact: It serves as a cornerstone for tribal empowerment, granting rights over minor forest produce, land acquisition, and local dispute resolution to indigenous communities.\n• Exam Point: PESA Act, 1996, is based on the recommendations of the Bhuria Committee, focusing on decentralized democracy in Scheduled Areas.\n• Additional Facts:\n➤ The Provisions of the Panchayats Extension to Scheduled Areas (PESA) Act was enacted in 1996 by the Ministry of Panchayati Raj.\n➤ It extends Part IX of the Constitution to Fifth Schedule areas to ensure self-governance for tribal populations.\n➤ The legislation is based on the key recommendations of the Bhuria Committee.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — पंचायती राज मंत्रालय ने पेसा (PESA) अधिनियम, 1996 की 30वीं वर्षगांठ मनाई, जो जनजातीय क्षेत्रों में ग्राम सभाओं को सशक्त बनाता है।\n• प्रमुख तथ्य व आँकड़े: यह अधिनियम संविधान के भाग IX को पांचवीं अनुसूची के क्षेत्रों में विस्तारित करने के लिए लागू किया गया था।\n• महत्व व प्रभाव: यह जनजातीय सशक्तिकरण की आधारशिला है, जो लघु वन उपज, भूमि अधिग्रहण और स्थानीय विवाद समाधान पर अधिकार प्रदान करता है।\n• परीक्षा बिंदु: पेसा अधिनियम, 1996 भूरिया समिति की सिफारिशों पर आधारित है, जो अनुसूचित क्षेत्रों में विकेंद्रीकृत लोकतंत्र पर केंद्रित है।\n• अतिरिक्त तथ्य:\n➤ पंचायती राज मंत्रालय द्वारा पेसा (PESA) अधिनियम 1996 में लागू किया गया था।\n➤ यह जनजातीय आबादी के लिए स्वशासन सुनिश्चित करने हेतु संविधान के भाग IX को पांचवीं अनुसूची के क्षेत्रों में विस्तारित करता है।\n➤ यह कानून भूरिया समिति की प्रमुख सिफारिशों पर आधारित है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "पेसा (PESA) अधिनियम के 30 वर्ष का उपलक्ष्य",
+      "additional_facts": [
+        "The Provisions of the Panchayats Extension to Scheduled Areas (PESA) Act was enacted in 1996 by the Ministry of Panchayati Raj.",
+        "It extends Part IX of the Constitution to Fifth Schedule areas to ensure self-governance for tribal populations.",
+        "The legislation is based on the key recommendations of the Bhuria Committee."
+      ],
+      "additional_facts_hi": [
+        "पंचायती राज मंत्रालय द्वारा पेसा (PESA) अधिनियम 1996 में लागू किया गया था।",
+        "यह जनजातीय आबादी के लिए स्वशासन सुनिश्चित करने हेतु संविधान के भाग IX को पांचवीं अनुसूची के क्षेत्रों में विस्तारित करता है।",
+        "यह कानून भूरिया समिति की प्रमुख सिफारिशों पर आधारित है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://moef.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "moef.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "26 Dec 2026",
       "event_date": "26 Dec 2026",
       "region": "India",
       "category": "Economy & Industry",
@@ -9656,10 +10412,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.commerce.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -9772,8 +10526,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true,
       "event_date": "25 Dec 2026",
@@ -9831,10 +10587,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -9892,8 +10646,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -9949,8 +10705,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -10243,8 +11001,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -10422,8 +11182,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -10481,8 +11243,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -10656,8 +11420,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
@@ -10715,8 +11481,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
@@ -10774,8 +11542,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true,
       "merged_updated": true,
@@ -10896,10 +11666,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "21 Dec 2026"
     },
@@ -11016,8 +11784,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "21 Dec 2026"
     },
@@ -11075,8 +11845,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "20 Dec 2026"
@@ -11195,10 +11967,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://www.mospi.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "20 Dec 2026"
     },
@@ -11318,8 +12088,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "20 Dec 2026"
     },
@@ -11431,10 +12203,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "no_word_cap": true,
       "event_date": "20 Dec 2026"
@@ -11838,8 +12608,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true,
       "event_date": "20 Dec 2026"
@@ -11889,8 +12661,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true,
       "event_date": "20 Dec 2026"
@@ -12070,8 +12844,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "19 Dec 2026"
     },
