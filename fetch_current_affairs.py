@@ -269,6 +269,7 @@ def extract_numbers_set(text: str) -> set[str]:
 
 
 def extract_event_date_from_text(text: str):
+    """Extract an explicit event date mentioned inside details text (e.g., '24 Dec 2026')."""
     if not text:
         return None
     m = re.search(
@@ -280,19 +281,21 @@ def extract_event_date_from_text(text: str):
 
 
 def resolve_effective_event_date(record: dict, fallback_date: str) -> str:
+    """Prefer the actual event date over today's publish/run date."""
+    for field in ("event_date", "date"):
+        parsed = parse_dd_mmm_yyyy(record.get(field, ""))
+        if parsed:
+            return parsed.strftime("%d %b %Y")
     parsed_body = extract_event_date_from_text(
         f"{record.get('details', '')} {record.get('details_hi', '')}"
     )
     if parsed_body:
         return parsed_body.strftime("%d %b %Y")
-    for field in ("event_date", "date"):
-        parsed = parse_dd_mmm_yyyy(record.get(field, ""))
-        if parsed:
-            return parsed.strftime("%d %b %Y")
     return fallback_date
 
 
 def build_event_fingerprint(record: dict) -> str:
+    """Create a stable fingerprint combining event date, top title tokens, and numeric values."""
     ev_date = resolve_effective_event_date(record, "")
     title = str(record.get("title") or record.get("question") or "")
     toks = sorted(topic_tokens(title))[:5]
@@ -309,6 +312,7 @@ def is_ongoing_roster_topic(record: dict) -> bool:
 
 
 def has_meaningful_new_addition(existing_item: dict, new_item: dict) -> bool:
+    """Return True only when new_item contributes materially new facts/tokens/numbers."""
     ex_blob = " ".join([
         str(existing_item.get("title", "")),
         str(existing_item.get("question", "")),
@@ -339,14 +343,13 @@ def is_duplicate_question(existing_notes: list[dict], candidate: dict) -> bool:
             return True
         ex_tok = topic_tokens(f"{ex.get('question', '')} {ex.get('answer', '')}")
         if cand_tok and ex_tok:
-            inter = len(cand_tok & ex_tok)
-            union = len(cand_tok | ex_tok)
-            if (inter / max(1, union)) >= 0.55:
+            if (len(cand_tok & ex_tok) / max(1, len(cand_tok | ex_tok))) >= 0.55:
                 return True
     return False
 
 
 def build_previous_knowledge_digest(records: list[dict], limit: int = 75) -> str:
+    """Compact digest of already-covered titles/questions with event dates for prompt-level dedupe."""
     lines = []
     for r in records[:limit]:
         ev = resolve_effective_event_date(r, "")
@@ -388,6 +391,25 @@ def strip_official_and_additional(details_text: str) -> str:
         flags=re.IGNORECASE,
     )[0].strip()
     return text
+
+
+def is_incomplete_tile(tile: dict) -> bool:
+    """Reject headline-only shells that lack actual body text in both EN and HI."""
+    if is_placeholder_record(tile):
+        return True
+    body_en = re.sub(
+        r"•\s*Event Date & Context:[^\n]*",
+        "",
+        strip_official_and_additional(tile.get("details", "")),
+        flags=re.IGNORECASE,
+    ).strip()
+    body_hi = re.sub(
+        r"•\s*घटना तिथि व संदर्भ:[^\n]*",
+        "",
+        strip_official_and_additional(tile.get("details_hi", "")),
+        flags=re.IGNORECASE,
+    ).strip()
+    return len(body_en.split()) < 15 and len(body_hi.split()) < 15
 
 
 def count_additional_fact_headers(details_text: str) -> int:
@@ -1054,12 +1076,12 @@ def filter_non_repeating_facts(details_text: str, facts_list: list[str], overlap
     """Drop any additional fact that merely paraphrases/repeats text already in the main bullets."""
     base_body = strip_official_and_additional(details_text)
     base_tokens = topic_tokens(base_body)
-    base_nums = extract_numbers_set(base_body)
+    base_nums = set(re.findall(r"\d+(?:[.,]\d+)?", base_body))
 
     kept = []
     for fact in facts_list:
         f_tokens = topic_tokens(fact)
-        f_nums = extract_numbers_set(fact)
+        f_nums = set(re.findall(r"\d+(?:[.,]\d+)?", fact))
         if not f_tokens:
             continue
         overlap_ratio = len(f_tokens & base_tokens) / max(1, len(f_tokens))
@@ -1170,10 +1192,12 @@ def merge_same_topic_tiles(
     max_links: int = 3,
     is_long_form: bool = False,
 ) -> list[dict]:
-    working_existing = [dict(t) for t in existing_tiles]
+    working_existing = [dict(t) for t in existing_tiles if not is_incomplete_tile(t)]
     untouched_new: list[dict] = []
 
     for new_t in new_tiles:
+        if is_incomplete_tile(new_t):
+            continue
         match_idx = -1
         new_fp = build_event_fingerprint(new_t)
         for idx, ex_t in enumerate(working_existing):
@@ -1197,11 +1221,13 @@ def merge_same_topic_tiles(
             continue
 
         prev_t = working_existing[match_idx]
+        # Prevent re-posting or re-churning unchanged events/matches
         if not has_meaningful_new_addition(prev_t, new_t):
             continue
 
         preserved_event_date = resolve_effective_event_date(prev_t, resolve_effective_event_date(new_t, today_str))
 
+        # Ongoing tournaments/rosters: preserve all previous winners/officers and append only new additions
         if is_ongoing_roster_topic(prev_t) or is_ongoing_roster_topic(new_t):
             prev_en = strip_official_line(prev_t.get("details", ""))
             prev_hi = strip_official_line(prev_t.get("details_hi", ""))
@@ -1326,9 +1352,9 @@ def self_dedupe_existing_tiles(
 def merge_same_topic_short_notes(
     existing_notes: list[dict], new_notes: list[dict], today_str: str
 ) -> list[dict]:
-    working = [dict(n) for n in existing_notes]
+    working = [dict(n) for n in existing_notes if not is_placeholder_record(n)]
     for nn in new_notes:
-        if is_duplicate_question(working, nn):
+        if is_placeholder_record(nn) or is_duplicate_question(working, nn):
             continue
         match_idx = -1
         for idx, ex in enumerate(working):
@@ -1608,7 +1634,6 @@ def repair_missing_hindi_short_notes(short_notes: list[dict], call_gemini_fn) ->
     """Fix existing or newly generated Q&A items that have missing/empty Hindi questions or answers."""
     if not short_notes:
         return short_notes
-
     updated = [dict(sn) for sn in short_notes]
     batch_size = 20
     max_passes = 5
@@ -1621,7 +1646,6 @@ def repair_missing_hindi_short_notes(short_notes: list[dict], call_gemini_fn) ->
         ]
         if not targets:
             break
-
         progressed = False
         for start in range(0, len(targets), batch_size):
             chunk = targets[start:start + batch_size]
@@ -1674,6 +1698,8 @@ def sanitize_pib_records(records: list[dict]) -> list[dict]:
     """Keep pib.gov.in verification URLs while removing visible 'PIB' badge text and dead domains."""
     cleaned = []
     for r in records:
+        if is_incomplete_tile(r):
+            continue
         rc = dict(r)
         rc["source_badge"] = "CA"
         rc["is_pib"] = False
@@ -1794,11 +1820,14 @@ Return ONLY a JSON array:
 
 
 ROSTER_TRIGGER_KEYWORDS = (
+    # Postings / Reshuffles / Transfers
     "reshuffle", "transfer", "posting", "postings", "additional charge",
     "ias", "hcs", "ips", "ifos", "तबादल", "फेरबदल", "अतिरिक्त प्रभार",
+    # Sports / Medals
     "medal", "medallist", "medalist", "gold", "silver", "bronze", "championship",
     "tournament", "khel mahakumbh", "commonwealth", "asian games", "olympic", "paralympic",
     "पदक", "स्वर्ण", "रजत", "कांस्य", "खेल महाकुंभ", "चैंपियनशिप",
+    # Major Multi-Entry Lists (Awards & Budget)
     "padma", "award", "bharat ratna", "khel ratna", "arjuna", "budget", "outlay",
     "पुरस्कार", "पद्म", "बजट",
 )
@@ -1977,17 +2006,22 @@ Role: Competitive Exam Current Affairs Question-Answer Compiler (HSSC, HCS, SSC,
 Active Section Window: {win_start} to {win_end}.
 {incremental_note}
 
+ALREADY COVERED (DO NOT REPEAT unless a genuinely new fact/number/medal/posting was added):
+{blacklist_text or "- None"}
+
 RULES:
 - Convert every high-yield exam fact — both BIG national events and SMALL state/district-level events — from the raw headlines, newspapers, AND detailed tiles below into crisp, self-contained **Q&A pairs** (`question`, `question_hi`, `answer`, `answer_hi`).
 - Use each item's ACTUAL EVENT DATE in `date` (DD MMM YYYY), NOT today's publish date.
-- DO NOT repeat questions or events already covered in ALREADY COVERED below.
-- EVERY item MUST include natural, accurate Hindi (Devanagari) in BOTH `question_hi` and `answer_hi`.
+- QUESTION VARIETY (mirroring exam PDFs):
+  * Who / Appointments / Boards: exact name + cadre/batch + post/designation + department/vibhag + predecessor.
+  * Where / Infrastructure & Firsts: exact district/village + acreage/capacity/cost (e.g., first in India/Haryana).
+  * How Much / Policy & Rules: exact outlay, subsidy, quorum %, income limit, target deadline year, base year.
+  * What Rank / Reports: publishing agency + rank/score + previous-year rank comparison.
+  * Sports: athlete + district/state + tournament + edition/host + weight/event category + medal + score/distance.
+  * Awards, Culture, Books, Days & Portals: conferring body, edition, theme, partner country/state, author, app/chatbot department.
 - For EVERY Q&A item, include UP TO 2 major, specific **`additional_facts`** (EN) and **`additional_facts_hi`** (HI) with comparative/historical/static-current anchors—never repeat the answer itself or write generic filler.
 - Avoid duplicate questions on the same topic; no job/recruitment notices, no crime/accidents, no political speeches, no coaching/Telegram promos, and no URLs inside fields.
 - Aim for up to {target_count}+ distinct Q&A items across Haryana and National/International GS.
-
-ALREADY COVERED:
-{blacklist_text or "- None"}
 
 RAW HARYANA HEADLINES:
 {h_text or "- None"}
@@ -2031,15 +2065,23 @@ Role: Exam-Oriented General Studies & Current Affairs Compiler (RWA GS Sudha, Dr
 Active Section Window: {win_start} to {win_end}.
 {incremental_note}
 
+ALREADY COVERED (DO NOT REPEAT unchanged matches/events unless a new medal/winner/posting was added):
+{blacklist_text or "- None"}
+
 RULES:
-- Include every distinct, verified current event (both major national events and smaller Haryana district/institutional updates) from the supplied headlines (aim for {target_items}+ items on full runs; NO upper cap). Do NOT create duplicate tiles for topics already in ALREADY COVERED unless a new medal/winner/posting was added.
+- Include every distinct, verified current event (both major national events and smaller Haryana district/institutional updates) from the supplied headlines (aim for {target_items}+ items on full runs; NO upper cap). Do NOT create duplicate tiles for the same topic.
 - Use each item's ACTUAL EVENT DATE in `date` (DD MMM YYYY), NOT today's publish date.
 - For NORMAL topics, use 4 "• " bullet points (~110–145 words total).
-- **NO WORD LIMIT / NO BULLET CAP FOR HIGH-IMPORTANCE TOPICS** (sports medal winners, tournament tallies, IAS/HCS/IPS/IFoS postings & reshuffles, multi-category awards, budgets).
+- **NO WORD LIMIT / NO BULLET CAP FOR HIGH-IMPORTANCE TOPICS** (sports medal winners, tournament tallies, IAS/HCS/IPS/IFoS postings & reshuffles, multi-category awards, budgets):
+  * SPORTS & MEDAL ROSTERS: List EVERY confirmed medal winner in the source with: Player Name | Medal (Gold/Silver/Bronze) | Exact Sport / Weight or Event Category | Score/Distance (if given) | Village/District (if stated in source; otherwise write 'Not specified') | Tournament, Dates & Venue.
+  * POSTINGS / RESHUFFLES: List EVERY officer in the source with: Officer Name | Cadre/Batch (if stated) | Exact New Post / Department / Additional Charge | Predecessor / Order Date.
+  * HARYANA PLAYERS EXTRA TILE: Whenever Haryana athletes win medals in a tournament, emit an ADDITIONAL dedicated tile with `region: "Haryana"`, `is_haryana_roster: true`, and title like `"Haryana Medallists Roster: <Tournament Name>"` (`"हरियाणा पदक विजेता सूची: <टूर्नामेंट>"`) listing every Haryana player's name, medal, sports category, village/district, and venue/date details.
+  * Mark such exhaustive tiles with `"no_word_cap": true`.
+- Standard bullet labels in EN and HI:
+  EN: • Event Date & Context: <DD MMM YYYY or date range> — ... / • Major Highlights & Figures: ... / • Significance / Impact: ... / • Exam Point: ...
+  HI: • घटना तिथि व संदर्भ: <DD MMM YYYY या अवधि> — ... / • प्रमुख तथ्य व आँकड़े: ... / • महत्व व प्रभाव: ... / • परीक्षा बिंदु: ...
+- Include exact departments/vibhags, post/designation names, cadres/batches, village/district, acreage/cost/outlay, sports events/medals/distances, ranks, base years, and statutory/constitutional anchors.
 - Clean headings WITHOUT dates inside "title" or "title_hi". No job/recruitment notices, no MCQs/Q&A, no crime/accidents, and no coaching/Telegram promos.
-
-ALREADY COVERED:
-{blacklist_text or "- None"}
 
 HARYANA HEADLINES:
 {h_text or "- None"}
@@ -2072,12 +2114,24 @@ Role: Comprehensive Long-Form Current Affairs & GS Compiler inspired by Union/St
 Active Section Window (Rolling 1 Month): {win_start} to {win_end}.
 {incremental_note}
 
+ALREADY COVERED (DO NOT REPEAT unchanged topics unless a new medal/winner/posting/allocation was added):
+{blacklist_text or "- None"}
+
 STRICT SELECTIVITY & UNLIMITED LENGTH RULE:
-- Include ONLY major, data-heavy, multi-dimensional topics not already covered below.
+- Include ONLY major, data-heavy, multi-dimensional topics that contain far too much information to fit in a Standard Detailed tile (e.g., Budgets, major FTAs, flagship schemes, Grand Slams, multi-category awards, Ramsar/UNESCO compilations, major state/national summits).
+- **NO UPPER WORD LIMIT** for ANY medal table, tournament roster, Haryana players' breakdown (name, medal, category, village/district if in source, venue & dates), bureaucratic reshuffle/posting order (every officer, batch/cadre, exact post/department/additional charge), multi-category award list, or budget.
+- Never summarize 'several players won medals' or '6 officers transferred' when names/details appear in the headlines/context—ALWAYS list every single confirmed name and role.
 - Do NOT repeat the same topic in multiple tiles.
 
-ALREADY COVERED:
-{blacklist_text or "- None"}
+1. Each item MUST contain:
+   - "date": Exact event date in "DD MMM YYYY" format within {win_start} to {win_end}
+   - "region": "Haryana" OR "India"
+   - "category": Subject/Topic name
+   - "title": Clean Long Form heading WITHOUT dates
+   - "title_hi": हिंदी में स्पष्ट व विस्तृत शीर्षक बिना तिथि के
+   - "details": Exhaustive multi-section Long Form notes in English (NO upper word limit).
+   - "details_hi": हिंदी में अत्यंत विस्तृत बहु-बिंदु लॉन्ग-फॉर्म नोट्स (कोई अधिकतम शब्द सीमा नहीं)।
+   - "official_source_urls": Array of up to 3 relevant official government/ministry/institution URLs.
 
 HARYANA HEADLINES:
 {h_text or "- None"}
@@ -2096,25 +2150,27 @@ Output ONLY a valid JSON array:
     "category": "Economy & Trade",
     "title": "Clean Long Form Topic Heading Without Date",
     "title_hi": "बिना तिथि का स्पष्ट लॉन्ग-फॉर्म हिंदी शीर्षक",
-    "details": "...",
-    "details_hi": "...",
+    "details": "• Key Event Date(s) & Timeline: DD MMM YYYY (or range / launch / effective date) ...\\n• Background & Context: ...\\n• Key Provisions, Figures & Category Breakdown: ...\\n• Institutional, Policy & Legal Linkages: ...\\n• Regional & Sectoral Impact: ...\\n• Additional Points: ...\\n• Exam Perspective: ...",
+    "details_hi": "• प्रमुख घटना तिथि व समयरेखा: DD MMM YYYY (या अवधि / लागू तिथि) ...\\n• पृष्ठभूमि एवं संदर्भ: ...\\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: ...\\n• संस्थागत, नीतिगत एवं कानूनी आयाम: ...\\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: ...\\n• अतिरिक्त बिंदु: ...\\n• परीक्षा दृष्टिकोण: ...",
     "official_source_urls": ["https://pib.gov.in/", "https://www.india.gov.in/"]
   }}
 ]
 """
 
 
-def build_pib_prompt(win_start: str, win_end: str, p_text: str, incremental_note: str = "", blacklist_text: str = "") -> str:
+def build_pib_prompt(
+    win_start: str, win_end: str, p_text: str,
+    incremental_note: str = "", blacklist_text: str = "",
+) -> str:
     return f"""
 Role: Official PIB Exam Notes Compiler for UPSC, SSC, Railways, and State PCS/HSSC.
 Active Section Window: {win_start} to {win_end}.
 {incremental_note}
 
-Generate concise PIB tiles in the exact same 4-bullet structure as Standard Detailed Notes without repeating topics already in ALREADY COVERED below.
-
-ALREADY COVERED:
+ALREADY COVERED (DO NOT REPEAT unchanged releases):
 {blacklist_text or "- None"}
 
+Generate concise PIB tiles in the exact same 4-bullet structure as Standard Detailed Notes (~110–145 words total across all 4 bullets) without using "PIB" as a visible badge or category label. Include exact ministries, departments, designations, figures, and statutory details.
 PIB HEADLINES:
 {p_text or "- None"}
 
@@ -2128,8 +2184,8 @@ Output ONLY a valid JSON array:
     "category": "Governance & Rural Development",
     "title": "Clean Topic Heading Without Date",
     "title_hi": "बिना तिथि का स्पष्ट हिंदी शीर्षक",
-    "details": "...",
-    "details_hi": "...",
+    "details": "• Key Event / Context: ...\\n• Major Highlights & Figures: ...\\n• Significance / Impact: ...\\n• Exam Point: ...",
+    "details_hi": "• मुख्य बिंदु / संदर्भ: ...\\n• प्रमुख तथ्य व आँकड़े: ...\\n• महत्व व प्रभाव: ...\\n• परीक्षा बिंदु: ...",
     "official_source_url": "https://pib.gov.in/"
   }}
 ]
@@ -2196,18 +2252,18 @@ def main():
     ]
     retained_standard_items = [
         dict(it) for it in prev_ca_data.get("items", [])
-        if isinstance(it, dict) and not is_placeholder_record(it)
+        if isinstance(it, dict) and not is_incomplete_tile(it)
         and is_within_window(resolve_effective_event_date(it, today_str), start_1w_date, today_date)
     ]
     retained_long_form_items = [
         dict(lf) for lf in prev_ca_data.get("long_form_items", [])
-        if isinstance(lf, dict) and not is_placeholder_record(lf)
+        if isinstance(lf, dict) and not is_incomplete_tile(lf)
         and is_within_window(resolve_effective_event_date(lf, today_str), start_1m_date, today_date)
     ]
     prev_pib_list = prev_pib_data.get("items", []) or prev_ca_data.get("pib_items", [])
     retained_pib_items = [
         dict(pb) for pb in prev_pib_list
-        if isinstance(pb, dict) and not is_placeholder_record(pb)
+        if isinstance(pb, dict) and not is_incomplete_tile(pb)
         and is_within_window(resolve_effective_event_date(pb, today_str), start_1w_date, today_date)
     ]
 
@@ -2307,15 +2363,15 @@ def main():
         ) or []
         new_standard_raw = []
         for item in ca_items:
-            ev_dt = resolve_effective_event_date(item, today_str)
-            if not is_within_window(ev_dt, start_1w_date, today_date):
+            st_date = resolve_effective_event_date(item, today_str)
+            if not is_within_window(st_date, start_1w_date, today_date):
                 continue
             title_en = str(item.get("title", "")).strip()
             if not title_en:
                 continue
             new_standard_raw.append({
-                "date": ev_dt,
-                "event_date": ev_dt,
+                "date": st_date,
+                "event_date": st_date,
                 "region": "Haryana" if str(item.get("region", "")).strip().lower() == "haryana" else "India",
                 "category": str(item.get("category", "General Studies")).strip(),
                 "source_badge": "CA",
@@ -2337,7 +2393,7 @@ def main():
             cands = [raw_url] if raw_url else []
             cands.extend(match_candidate_official_urls(row["title"], discovered_official_urls))
             verified_row = attach_official_source_fields(row, candidate_urls=cands, search_if_missing=True, max_links=3)
-            if not is_placeholder_record(verified_row):
+            if not is_incomplete_tile(verified_row):
                 new_standard_final.append(cross_verify_item_across_sources(verified_row, verification_index))
 
     merged_ca_items = merge_same_topic_tiles(
@@ -2364,8 +2420,8 @@ def main():
             )
         ) or []
         for sn in raw_short_notes:
-            ev_dt = resolve_effective_event_date(sn, today_str)
-            if not is_within_window(ev_dt, start_1w_date, today_date):
+            sn_date = resolve_effective_event_date(sn, today_str)
+            if not is_within_window(sn_date, start_1w_date, today_date):
                 continue
             sn_q = re.sub(r"\s+", " ", str(sn.get("question", "")).strip())
             sn_a = re.sub(r"\s+", " ", str(sn.get("answer", "")).strip())
@@ -2382,8 +2438,8 @@ def main():
                 candidate_urls=cands, search_if_missing=False, max_links=2,
             )
             sn_record = cross_verify_item_across_sources({
-                "date": ev_dt,
-                "event_date": ev_dt,
+                "date": sn_date,
+                "event_date": sn_date,
                 "region": sn_region,
                 "category": str(sn.get("category", "Exam Q&A")).strip(),
                 "question": sn_q,
@@ -2453,8 +2509,8 @@ def main():
             )
         ) or []
         for lf in raw_long_form:
-            ev_dt = resolve_effective_event_date(lf, today_str)
-            if not is_within_window(ev_dt, start_1m_date, today_date):
+            lf_date = resolve_effective_event_date(lf, today_str)
+            if not is_within_window(lf_date, start_1m_date, today_date):
                 continue
             lf_title = str(lf.get("title", "")).strip()
             if not lf_title:
@@ -2463,8 +2519,8 @@ def main():
             cands = [str(u).strip() for u in raw_lf_urls if str(u).strip()]
             cands.extend(match_candidate_official_urls(lf_title, discovered_official_urls))
             lf_record = {
-                "date": ev_dt,
-                "event_date": ev_dt,
+                "date": lf_date,
+                "event_date": lf_date,
                 "region": "Haryana" if str(lf.get("region", "")).strip().lower() == "haryana" else "India",
                 "category": str(lf.get("category", "In-Depth GS")).strip(),
                 "source_badge": "LONG_FORM",
@@ -2477,7 +2533,7 @@ def main():
                 "_is_new_or_updated": True,
             }
             verified_lf = attach_official_source_fields(lf_record, candidate_urls=cands, search_if_missing=True, max_links=3)
-            if not is_placeholder_record(verified_lf):
+            if not is_incomplete_tile(verified_lf):
                 new_long_form_final.append(cross_verify_item_across_sources(verified_lf, verification_index))
 
     merged_lf_items = merge_same_topic_tiles(
@@ -2505,15 +2561,15 @@ def main():
         ) or []
         new_pib_raw = []
         for p_item in raw_pib_items:
-            ev_dt = resolve_effective_event_date(p_item, today_str)
-            if not is_within_window(ev_dt, start_1w_date, today_date):
+            p_date_str = resolve_effective_event_date(p_item, today_str)
+            if not is_within_window(p_date_str, start_1w_date, today_date):
                 continue
             p_title = str(p_item.get("title", "")).strip()
             if not p_title:
                 continue
             new_pib_raw.append({
-                "date": ev_dt,
-                "event_date": ev_dt,
+                "date": p_date_str,
+                "event_date": p_date_str,
                 "region": "Haryana" if str(p_item.get("region", "")).strip().lower() == "haryana" else "India",
                 "category": str(p_item.get("category", "General Studies")).strip(),
                 "source_badge": "CA",
@@ -2529,10 +2585,10 @@ def main():
         new_pib_raw = enrich_tiles_with_additional_facts(new_pib_raw, call_gemini_json)
         for p_row in new_pib_raw:
             raw_url = p_row.pop("_raw_official_url", "")
-            p_cands = [raw_url, "[https://pib.gov.in/](https://pib.gov.in/)"] if raw_url else ["[https://pib.gov.in/](https://pib.gov.in/)"]
+            p_cands = [raw_url, "https://pib.gov.in/"] if raw_url else ["https://pib.gov.in/"]
             p_cands.extend(match_candidate_official_urls(p_row["title"], discovered_official_urls))
             verified_pib = attach_official_source_fields(p_row, candidate_urls=p_cands, search_if_missing=True, max_links=3)
-            if not is_placeholder_record(verified_pib):
+            if not is_incomplete_tile(verified_pib):
                 new_pib_final.append(cross_verify_item_across_sources(verified_pib, verification_index))
 
     merged_pib_items = merge_same_topic_tiles(
@@ -2545,6 +2601,7 @@ def main():
         today_date,
     )
 
+    # Selective Google Search ONLY for important list topics (postings, sports medals, awards, budgets)
     final_ca_items = enrich_no_cap_rosters_with_search(
         final_ca_items, client, models_to_try, force_recheck=False, max_search_calls=5
     )
