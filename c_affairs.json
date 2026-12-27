@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-27T12:00:46.106122+05:30",
-  "last_updated_ist": "27 Dec 2026, 12:00 PM IST",
+  "last_successful_run_ist": "2026-12-27T18:00:45.264985+05:30",
+  "last_updated_ist": "27 Dec 2026, 06:00 PM IST",
   "incremental_lookback_hours": 6,
   "window": "20 Dec 2026 to 27 Dec 2026",
   "short_notes_window": "20 Dec 2026 to 27 Dec 2026",
@@ -11,26 +11,11 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (20 Dec 2026 to 27 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 148,
-  "total_count": 112,
-  "long_form_count": 31,
-  "pib_count": 43,
+  "short_notes_count": 155,
+  "total_count": 116,
+  "long_form_count": 33,
+  "pib_count": 44,
   "short_notes_official_links": [
-    {
-      "domain": "haryana.gov.in",
-      "label": "www.haryana.gov.in",
-      "url": "https://www.haryana.gov.in"
-    },
-    {
-      "domain": "pib.gov.in",
-      "label": "www.pib.gov.in",
-      "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-    },
-    {
-      "domain": "india.gov.in",
-      "label": "www.india.gov.in",
-      "url": "https://www.india.gov.in/"
-    },
     {
       "domain": "commerce.gov.in",
       "label": "www.commerce.gov.in",
@@ -42,9 +27,9 @@
       "url": "https://indiacode.gov.in"
     },
     {
-      "domain": "rbi.org.in",
-      "label": "www.rbi.org.in",
-      "url": "https://www.rbi.org.in/"
+      "domain": "haryana.gov.in",
+      "label": "www.haryana.gov.in",
+      "url": "https://www.haryana.gov.in"
     },
     {
       "domain": "yas.gov.in",
@@ -57,9 +42,19 @@
       "url": "https://www.kheloindia.gov.in/"
     },
     {
+      "domain": "moef.gov.in",
+      "label": "www.moef.gov.in",
+      "url": "https://moef.gov.in/"
+    },
+    {
       "domain": "mohfw.gov.in",
       "label": "www.mohfw.gov.in",
       "url": "https://www.mohfw.gov.in/"
+    },
+    {
+      "domain": "education.gov.in",
+      "label": "www.education.gov.in",
+      "url": "https://www.education.gov.in/"
     },
     {
       "domain": "icmr.gov.in",
@@ -67,29 +62,29 @@
       "url": "https://www.icmr.gov.in/"
     },
     {
-      "domain": "csharyana.gov.in",
-      "label": "www.csharyana.gov.in",
-      "url": "https://csharyana.gov.in/"
-    },
-    {
-      "domain": "haryanaassembly.gov.in",
-      "label": "www.haryanaassembly.gov.in",
-      "url": "https://haryanaassembly.gov.in/"
-    },
-    {
       "domain": "mod.gov.in",
       "label": "www.mod.gov.in",
       "url": "https://www.mod.gov.in/"
     },
     {
-      "domain": "moef.gov.in",
-      "label": "www.moef.gov.in",
-      "url": "https://moef.gov.in/"
+      "domain": "pib.gov.in",
+      "label": "www.pib.gov.in",
+      "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
     },
     {
-      "domain": "education.gov.in",
-      "label": "www.education.gov.in",
-      "url": "https://www.education.gov.in/"
+      "domain": "india.gov.in",
+      "label": "www.india.gov.in",
+      "url": "https://www.india.gov.in/"
+    },
+    {
+      "domain": "rbi.org.in",
+      "label": "www.rbi.org.in",
+      "url": "https://www.rbi.org.in/"
+    },
+    {
+      "domain": "haryanaassembly.gov.in",
+      "label": "www.haryanaassembly.gov.in",
+      "url": "https://haryanaassembly.gov.in/"
     },
     {
       "domain": "agriwelfare.gov.in",
@@ -128,21 +123,20 @@
     }
   ],
   "short_notes_official_urls": [
-    "https://www.haryana.gov.in",
-    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-    "https://www.india.gov.in/",
     "https://www.commerce.gov.in/",
     "https://indiacode.gov.in",
-    "https://www.rbi.org.in/",
+    "https://www.haryana.gov.in",
     "http://yas.gov.in/",
     "https://www.kheloindia.gov.in/",
-    "https://www.mohfw.gov.in/",
-    "https://www.icmr.gov.in/",
-    "https://csharyana.gov.in/",
-    "https://haryanaassembly.gov.in/",
-    "https://www.mod.gov.in/",
     "https://moef.gov.in/",
+    "https://www.mohfw.gov.in/",
     "https://www.education.gov.in/",
+    "https://www.icmr.gov.in/",
+    "https://www.mod.gov.in/",
+    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+    "https://www.india.gov.in/",
+    "https://www.rbi.org.in/",
+    "https://haryanaassembly.gov.in/",
     "https://agriwelfare.gov.in/",
     "https://icar.org.in/",
     "https://www.sci.gov.in/",
@@ -154,6 +148,186 @@
   "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body, ministry, or official authority. It is made only for educational purposes. Always verify government schemes, policies, dates, and information through official government websites. We provide some links so you can verify information, and you can also verify information from other official government websites on your own.",
   "short_notes_disclaimer_hi": "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था, मंत्रालय या आधिकारिक प्राधिकरण का प्रतिनिधित्व नहीं करता है। यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, नीतियों, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट के माध्यम से पुष्टि करें। सुविधा के लिए हम कुछ लिंक देते हैं, और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं जानकारी सत्यापित कर सकते हैं।",
   "short_notes": [
+    {
+      "date": "27 Dec 2026",
+      "region": "India",
+      "category": "Economy & Policy",
+      "question": "According to PM Narendra Modi's final 'Mann Ki Baat' broadcast of 2026, what was India's overall economic growth rate and total export value recorded during the year?",
+      "question_hi": "2026 के प्रधानमंत्री नरेंद्र मोदी के अंतिम 'Mann Ki Baat' प्रसारण के अनुसार, वर्ष के दौरान भारत की समग्र आर्थिक विकास दर और कुल निर्यात मूल्य कितना दर्ज किया गया?",
+      "answer": "8% overall economic growth and total exports of $860 billion (approximately ₹80 lakh crore)",
+      "answer_hi": "8% समग्र आर्थिक विकास और कुल निर्यात $860 बिलियन (लगभग ₹80 लाख करोड़)",
+      "text": "According to PM Narendra Modi's final 'Mann Ki Baat' broadcast of 2026, what was India's overall economic growth rate and total export value recorded during the year?",
+      "text_hi": "2026 के प्रधानमंत्री नरेंद्र मोदी के अंतिम 'Mann Ki Baat' प्रसारण के अनुसार, वर्ष के दौरान भारत की समग्र आर्थिक विकास दर और कुल निर्यात मूल्य कितना दर्ज किया गया?",
+      "additional_facts": [
+        "Prime Minister Narendra Modi also highlighted a robust 4.5% agriculture growth rate during the 2026 year-end address.",
+        "The milestone reflects India's post-pandemic economic resilience and expansion in global trade."
+      ],
+      "additional_facts_hi": [
+        "प्रधान मंत्री नरेंद्र मोदी ने 2026 के वर्ष के अंत के संबोधन के दौरान 4.5% की मजबूत कृषि विकास दर पर भी प्रकाश डाला।",
+        "यह मील का पत्थर महामारी के बाद भारत के आर्थिक लचीलेपन और वैश्विक व्यापार में विस्तार को दर्शाता है।"
+      ],
+      "verified_sources": [],
+      "cross_verified": false
+    },
+    {
+      "date": "27 Dec 2026",
+      "region": "Haryana",
+      "category": "Economy & Governance",
+      "question": "Which district administration in Haryana initiated action to seal and attach 68 properties over unpaid property tax amounting to ₹9.35 crore?",
+      "question_hi": "हरियाणा के किस जिला प्रशासन ने ₹9.35 करोड़ के बकाया संपत्ति कर को लेकर 68 संपत्तियों को सील और कुर्क करने की कार्रवाई शुरू की है?",
+      "answer": "Panchkula district administration",
+      "answer_hi": "पंचकूला जिला प्रशासन",
+      "text": "Which district administration in Haryana initiated action to seal and attach 68 properties over unpaid property tax amounting to ₹9.35 crore?",
+      "text_hi": "हरियाणा के किस जिला प्रशासन ने ₹9.35 करोड़ के बकाया संपत्ति कर को लेकर 68 संपत्तियों को सील और कुर्क करने की कार्रवाई शुरू की है?",
+      "additional_facts": [
+        "The total outstanding property tax recovery targeted in this drive is ₹9.35 crore across 68 default properties.",
+        "Strict attachment notices are being issued under municipal laws to boost urban local body revenues."
+      ],
+      "additional_facts_hi": [
+        "इस अभियान के तहत 68 डिफॉल्ट संपत्तियों पर कुल ₹9.35 करोड़ के बकाया संपत्ति कर की वसूली का लक्ष्य रखा गया है।",
+        "शहरी स्थानीय निकाय के राजस्व को बढ़ावा देने के लिए नगरपालिका कानूनों के तहत सख्त कुर्की नोटिस जारी किए जा रहे हैं।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "27 Dec 2026",
+      "region": "India",
+      "category": "Sports & Politics",
+      "question": "Which prominent Indian fast bowler officially joined the Rashtriya Lok Dal (RLD) in the presence of party chief Jayant Chaudhary at Amroha, Uttar Pradesh?",
+      "question_hi": "उत्तर प्रदेश के अमरोहा में पार्टी प्रमुख जयंत चौधरी की उपस्थिति में किस प्रमुख भारतीय तेज गेंदबाज ने आधिकारिक तौर पर राष्ट्रीय लोक दल (RLD) ज्वाइन किया?",
+      "answer": "Mohammed Shami",
+      "answer_hi": "मोहम्मद शमी",
+      "text": "Which prominent Indian fast bowler officially joined the Rashtriya Lok Dal (RLD) in the presence of party chief Jayant Chaudhary at Amroha, Uttar Pradesh?",
+      "text_hi": "उत्तर प्रदेश के अमरोहा में पार्टी प्रमुख जयंत चौधरी की उपस्थिति में किस प्रमुख भारतीय तेज गेंदबाज ने आधिकारिक तौर पर राष्ट्रीय लोक दल (RLD) ज्वाइन किया?",
+      "additional_facts": [
+        "Mohammed Shami joined RLD in his native village in Amroha, pledging to work for youth development and regional progress.",
+        "The joining comes ahead of the upcoming 2027 Uttar Pradesh Assembly elections."
+      ],
+      "additional_facts_hi": [
+        "मोहम्मद शमी ने अमरोहा में अपने पैतृक गांव में आरएलडी का दामन थामा और युवाओं के विकास तथा क्षेत्रीय प्रगति के लिए काम करने का संकल्प लिया।",
+        "यह राजनीतिक पदार्पण आगामी 2027 के उत्तर प्रदेश विधानसभा चुनावों से ठीक पहले हुआ है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "27 Dec 2026",
+      "region": "India",
+      "category": "Health & Disease",
+      "question": "Which viral infection caused the death of a 54-year-old woman in Sagara taluk of Shivamogga district, triggering a regional health alert in Karnataka?",
+      "question_hi": "कर्नाटक के शिवमोग्गा जिले के सागर तालुक में किस वायरल संक्रमण के कारण 54 वर्षीय महिला की मृत्यु हो गई, जिससे क्षेत्रीय स्वास्थ्य अलर्ट जारी करना पड़ा?",
+      "answer": "Kyasanur Forest Disease (KFD), commonly known as Monkey Fever",
+      "answer_hi": "क्यासानूर वन रोग (KFD), जिसे आमतौर पर मंकी फीवर कहा जाता है",
+      "text": "Which viral infection caused the death of a 54-year-old woman in Sagara taluk of Shivamogga district, triggering a regional health alert in Karnataka?",
+      "text_hi": "कर्नाटक के शिवमोग्गा जिले के सागर तालुक में किस वायरल संक्रमण के कारण 54 वर्षीय महिला की मृत्यु हो गई, जिससे क्षेत्रीय स्वास्थ्य अलर्ट जारी करना पड़ा?",
+      "additional_facts": [
+        "Shivamogga district has recorded 26 cases of Kyasanur Forest Disease (KFD) during the current outbreak cycle.",
+        "KFD is a tick-borne viral hemorrhagic fever endemic to the Western Ghats region of India."
+      ],
+      "additional_facts_hi": [
+        "वर्तमान प्रकोप चक्र के दौरान शिवमोग्गा जिले में क्यासानूर वन रोग (KFD) के 26 मामले दर्ज किए गए हैं।",
+        "KFD एक टिक-जनित वायरल हेमटोलॉजिकल बुखार है जो भारत के पश्चिमी घाट क्षेत्र में स्थानिक है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "27 Dec 2026",
+      "region": "India",
+      "category": "Parliamentary Affairs",
+      "question": "During the Parliament Winter Session, which party issued a three-line whip in the Rajya Sabha instructing all its MPs to be present for discussions on tribal (Adivasi) issues?",
+      "question_hi": "संसद के शीतकालीन सत्र के दौरान, किस पार्टी ने आदिवासी मुद्दों पर चर्चा के लिए सभी सांसदों को उपस्थित रहने का निर्देश देते हुए राज्यसभा में तीन-लाइन व्हिप जारी किया?",
+      "answer": "Bharatiya Janata Party (BJP)",
+      "answer_hi": "भारतीय जनता पार्टी (भाजपा)",
+      "text": "During the Parliament Winter Session, which party issued a three-line whip in the Rajya Sabha instructing all its MPs to be present for discussions on tribal (Adivasi) issues?",
+      "text_hi": "संसद के शीतकालीन सत्र के दौरान, किस पार्टी ने आदिवासी मुद्दों पर चर्चा के लिए सभी सांसदों को उपस्थित रहने का निर्देश देते हुए राज्यसभा में तीन-लाइन व्हिप जारी किया?",
+      "additional_facts": [
+        "The government agreed to dedicate a full day of parliamentary proceedings specifically to deliberate on Adivasi concerns and welfare indicators.",
+        "Union Minister Kiren Rijiju urged opposition members to ensure smooth cooperation during the scheduled debate."
+      ],
+      "additional_facts_hi": [
+        "सरकार आदिवासी चिंताओं और कल्याण संकेतकों पर विशेष रूप से विचार करने के लिए संसदीय कार्यवाही का एक पूरा दिन समर्पित करने पर सहमत हुई।",
+        "केंद्रीय मंत्री किरेन रिजिजू ने विपक्षी सदस्यों से निर्धारित बहस के दौरान सुचारू सहयोग सुनिश्चित करने का आग्रह किया।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "27 Dec 2026",
+      "region": "India",
+      "category": "Health & Welfare",
+      "question": "How many district-level cancer daycare centres have been made operational across India as part of decentralized oncology care initiatives?",
+      "question_hi": "विकेंद्रीकृत ऑन्कोलॉजी देखभाल पहलों के हिस्से के रूप में पूरे भारत में कितने जिला-स्तरीय कैंसर डेकेयर सेंटर चालू किए गए हैं?",
+      "answer": "524 district-level cancer daycare centres",
+      "answer_hi": "524 जिला-स्तरीय कैंसर डेकेयर सेंटर",
+      "text": "How many district-level cancer daycare centres have been made operational across India as part of decentralized oncology care initiatives?",
+      "text_hi": "विकेंद्रीकृत ऑन्कोलॉजी देखभाल पहलों के हिस्से के रूप में पूरे भारत में कितने जिला-स्तरीय कैंसर डेकेयर सेंटर चालू किए गए हैं?",
+      "additional_facts": [
+        "Out of the total centers operational nationwide, Madhya Pradesh accounts for 52 and Rajasthan accounts for 41 centres.",
+        "Over 69,000 childhood cancer treatment admissions have been recorded under the Ayushman Bharat scheme."
+      ],
+      "additional_facts_hi": [
+        "देश भर में चालू कुल केंद्रों में से मध्य प्रदेश में 52 और राजस्थान में 41 केंद्र हैं।",
+        "आयुष्मान भारत योजना के तहत बाल चिकित्सा कैंसर के इलाज के लिए 69,000 से अधिक प्रवेश दर्ज किए गए हैं।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "27 Dec 2026",
+      "region": "India",
+      "category": "Awards & Sports",
+      "question": "Who won the prestigious RR Lakshya Cup senior 10m air rifle shooting title, upsetting top-seeded favorites in the tournament?",
+      "question_hi": "टूर्नामेंट में शीर्ष वरीयता प्राप्त दिग्गजों को पछाड़कर प्रतिष्ठित आरआर लक्ष्य कप सीनियर 10 मीटर एयर राइफल शूटिंग का खिताब किसने जीता?",
+      "answer": "Manyata",
+      "answer_hi": "मान्यता",
+      "text": "Who won the prestigious RR Lakshya Cup senior 10m air rifle shooting title, upsetting top-seeded favorites in the tournament?",
+      "text_hi": "टूर्नामेंट में शीर्ष वरीयता प्राप्त दिग्गजों को पछाड़कर प्रतिष्ठित आरआर लक्ष्य कप सीनियर 10 मीटर एयर राइफल शूटिंग का खिताब किसने जीता?",
+      "additional_facts": [
+        "Manyata displayed exceptional composure in the finals to outclass seasoned shooters and claim the senior air rifle crown.",
+        "The RR Lakshya Cup serves as an important talent-spotting platform for Indian shooting aspirants."
+      ],
+      "additional_facts_hi": [
+        "मान्यता ने अनुभवी निशानेबाजों को पीछे छोड़कर सीनियर एयर राइफल का ताज अपने नाम करने के लिए फाइनल में असाधारण संयम दिखाया।",
+        "आरआर लक्ष्य कप भारतीय शूटिंग के उभरते सितारों के लिए एक महत्वपूर्ण प्रतिभा-खोज मंच के रूप में कार्य करता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "27 Dec 2026",
+      "region": "India",
+      "category": "Defense & Security",
+      "question": "Which shipyard handed over the second Pollution Control Vessel (PCV) named 'Samudra Prachet' (Yard 1268) to the Indian Coast Guard?",
+      "question_hi": "किस शिपयार्ड ने भारतीय तटरक्षक बल को 'समुद्र प्रचेत' (यार्ड 1268) नामक दूसरा प्रदूषण नियंत्रण पोत (PCV) सौंपा है?",
+      "answer": "Goa Shipyard Limited (GSL)",
+      "answer_hi": "गोवा शिपयार्ड लिमिटेड (GSL)",
+      "text": "Which shipyard handed over the second Pollution Control Vessel (PCV) named 'Samudra Prachet' (Yard 1268) to the Indian Coast Guard?",
+      "text_hi": "किस शिपयार्ड ने भारतीय तटरक्षक बल को 'समुद्र प्रचेत' (यार्ड 1268) नामक दूसरा प्रदूषण नियंत्रण पोत (PCV) सौंपा है?",
+      "additional_facts": [
+        "Samudra Prachet is equipped with advanced containment and recovery systems to tackle marine oil spills.",
+        "These specialized Pollution Control Vessels strengthen India's maritime environmental safety and coastal defense capabilities."
+      ],
+      "additional_facts_hi": [
+        "समुद्र प्रचेत समुद्री तेल रिसाव से निपटने के लिए उन्नत रोकथाम और पुनर्प्राप्ति प्रणालियों से लैस है।",
+        "ये विशेष प्रदूषण नियंत्रण पोत भारत की समुद्री पर्यावरण सुरक्षा और तटीय रक्षा क्षमताओं को मजबूत करते हैं।"
+      ],
+      "verified_sources": [],
+      "cross_verified": false
+    },
     {
       "date": "27 Dec 2026",
       "region": "Haryana",
@@ -245,27 +419,6 @@
       "verified_sources": [
         "The Hindu"
       ],
-      "cross_verified": false
-    },
-    {
-      "date": "27 Dec 2026",
-      "region": "India",
-      "category": "Economy & Policy",
-      "question": "According to Prime Minister Narendra Modi's address in the 141st episode of Mann Ki Baat, what was India's estimated economic growth rate achieved in 2026?",
-      "question_hi": "प्रधानमंत्री नरेंद्र मोदी के 'मन की बात' के 141वें एपिसोड के संबोधन के अनुसार, 2026 में भारत की अनुमानित आर्थिक विकास दर क्या रही?",
-      "answer": "8%",
-      "answer_hi": "8%",
-      "text": "According to Prime Minister Narendra Modi's address in the 141st episode of Mann Ki Baat, what was India's estimated economic growth rate achieved in 2026?",
-      "text_hi": "प्रधानमंत्री नरेंद्र मोदी के 'मन की बात' के 141वें एपिसोड के संबोधन के अनुसार, 2026 में भारत की अनुमानित आर्थिक विकास दर क्या रही?",
-      "additional_facts": [
-        "The Prime Minister also highlighted an agriculture growth rate of 4.5% and total exports reaching Rs 80 lakh crore during 2026.",
-        "Mann Ki Baat is a monthly radio broadcast hosted by the Prime Minister to address citizens on diverse national issues."
-      ],
-      "additional_facts_hi": [
-        "प्रधान मंत्री ने 2026 के दौरान 4.5% की कृषि वृद्धि दर और 80 लाख करोड़ रुपये तक पहुँचने वाले कुल निर्यात पर भी प्रकाश डाला।",
-        "मन की बात प्रधानमंत्री द्वारा विभिन्न राष्ट्रीय मुद्दों पर नागरिकों को संबोधित करने वाला एक मासिक रेडियो प्रसारण है।"
-      ],
-      "verified_sources": [],
       "cross_verified": false
     },
     {
@@ -477,8 +630,8 @@
       "category": "Appointments",
       "question": "Who has been officially named the Vice President of the Badminton Association of India (BAI), strengthening Haryana's representation in national sports administration?",
       "question_hi": "राष्ट्रीय खेल प्रशासन में हरियाणा के प्रतिनिधित्व को मजबूत करते हुए किसे आधिकारिक तौर पर भारतीय बैडमिंटन संघ (BAI) का उपाध्यक्ष नामित किया गया है?",
-      "answer": "Ajay Singhania",
-      "answer_hi": "अजय सिंघनिया",
+      "answer": "Ajay Singhania, Vice President of the Badminton Association of India (BAI) and General Secretary of the Haryana Badminton Association",
+      "answer_hi": "अजय सिंघनिया, उपाध्यक्ष, भारतीय बैडमिंटन संघ (BAI) और महासचिव, हरियाणा बैडमिंटन संघ",
       "text": "Who has been officially named the Vice President of the Badminton Association of India (BAI), strengthening Haryana's representation in national sports administration?",
       "text_hi": "राष्ट्रीय खेल प्रशासन में हरियाणा के प्रतिनिधित्व को मजबूत करते हुए किसे आधिकारिक तौर पर भारतीय बैडमिंटन संघ (BAI) का उपाध्यक्ष नामित किया गया है?",
       "additional_facts": [
@@ -593,8 +746,8 @@
       "category": "Sports",
       "question": "Which Indian cueist from West Bengal won the Gold Medal in the Asian Billiards title at the 2024 Asian 100-Up Billiards Championship held in Bangkok, Thailand, thereby completing a rare Grand Slam?",
       "question_hi": "बैंकॉक, थाईलैंड में आयोजित 2024 एशियाई 100-अप बिलियर्ड्स चैंपियनशिप में स्वर्ण पदक के साथ एशियाई बिलियर्ड्स खिताब जीतकर पश्चिम बंगाल के किस भारतीय क्यू खिलाड़ी ने दुर्लभ ग्रैंड स्लैम पूरा किया?",
-      "answer": "Sourav Kothari (Gold Medal, West Bengal)",
-      "answer_hi": "सौरव कोठारी (स्वर्ण पदक, पश्चिम बंगाल)",
+      "answer": "Sourav Kothari (Gold Medal, West Bengal, defeating Pankaj Advani 5-3)",
+      "answer_hi": "सौरव कोठारी (स्वर्ण पदक, पश्चिम बंगाल, पंकज आडवाणी को 5-3 से हराकर)",
       "text": "Which Indian cueist from West Bengal won the Gold Medal in the Asian Billiards title at the 2024 Asian 100-Up Billiards Championship held in Bangkok, Thailand, thereby completing a rare Grand Slam?",
       "text_hi": "बैंकॉक, थाईलैंड में आयोजित 2024 एशियाई 100-अप बिलियर्ड्स चैंपियनशिप में स्वर्ण पदक के साथ एशियाई बिलियर्ड्स खिताब जीतकर पश्चिम बंगाल के किस भारतीय क्यू खिलाड़ी ने दुर्लभ ग्रैंड स्लैम पूरा किया?",
       "additional_facts": [
@@ -3674,6 +3827,315 @@
     },
     {
       "date": "27 Dec 2026",
+      "region": "India",
+      "category": "Economy & Policy",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Mann Ki Baat Year-End Milestone Review",
+      "title_hi": "मन की बात वर्ष-अंत की उपलब्धियों की समीक्षा",
+      "details": "• Event Date & Context: 27 Dec 2026 — In the 141st and final episode of 'Mann Ki Baat', Prime Minister Narendra Modi highlighted India’s major milestones in 2026.\n• Major Highlights & Figures: PM Modi noted 8% economic growth, 4.5% agriculture growth, and exports reaching $860 billion (₹80 lakh crore). Over 50 crore people escaped poverty, 100 chess Grandmasters were produced, Naxalism ended, and Dholavira was highlighted.\n• Significance / Impact: The address summarized India's robust socioeconomic progress, acknowledging stellar contributions of youth, women, and farmers, while underscoring national resilience.\n• Exam Point: Started on 3 October 2014, 'Mann Ki Baat' is a monthly radio broadcast hosted by PM Narendra Modi.\n• Additional Facts:\n➤ 141st Episode on 27 Dec 2026: 8% economic growth, 4.5% agriculture growth, and $860 billion (₹80 lakh crore) exports\n➤ Socioeconomic Milestones: Over 50 crore people lifted out of poverty and 100 chess Grandmasters produced\n➤ Special Mentions: Successful end of Naxalism and the historical significance of Dholavira, Gujarat\n• Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 27 Dec 2026 — 'मन की बात' के 141वें और अंतिम एपिसोड में प्रधानमंत्री नरेंद्र मोदी ने 2026 की प्रमुख उपलब्धियों पर प्रकाश डाला।\n• प्रमुख तथ्य व आँकड़े: पीएम मोदी ने 8% आर्थिक विकास, 4.5% कृषि विकास और 860 अरब डॉलर (₹80 लाख करोड़) के निर्यात का उल्लेख किया। 50 करोड़ से अधिक लोग गरीबी से बाहर आए, 100 शतरंज ग्रैंडमास्टर बने, नक्सलवाद समाप्त हुआ और धोलावीरा का.\n• महत्व व प्रभाव: इस संबोधन ने युवाओं, महिलाओं और किसानों के योगदान को स्वीकार करते हुए भारत की मजबूत सामाजिक-आर्थिक प्रगति और राष्ट्रीय लचीलेपन को रेखांकित किया।\n• परीक्षा बिंदु: 3 अक्टूबर 2014 को शुरू हुआ 'मन की बात' पीएम नरेंद्र मोदी द्वारा होस्ट किया जाने वाला एक मासिक रेडियो प्रसारण है।\n• अतिरिक्त तथ्य:\n➤ 141वां एपिसोड (27 दिसंबर 2026): 8% आर्थिक विकास, 4.5% कृषि विकास और 860 अरब डॉलर (₹80 लाख करोड़) निर्यात\n➤ सामाजिक-आर्थिक मील के पत्थर: 50 करोड़ से अधिक लोग गरीबी से बाहर आए और 100 शतरंज ग्रैंडमास्टर बने\n➤ विशेष उल्लेख: नक्सलवाद का सफल अंत और गुजरात के ऐतिहासिक स्थल धोलावीरा का महत्व\n• आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
+      "lang_hi": "मन की बात वर्ष-अंत की उपलब्धियों की समीक्षा",
+      "additional_facts": [
+        "141st Episode on 27 Dec 2026: 8% economic growth, 4.5% agriculture growth, and $860 billion (₹80 lakh crore) exports",
+        "Socioeconomic Milestones: Over 50 crore people lifted out of poverty and 100 chess Grandmasters produced",
+        "Special Mentions: Successful end of Naxalism and the historical significance of Dholavira, Gujarat"
+      ],
+      "additional_facts_hi": [
+        "141वां एपिसोड (27 दिसंबर 2026): 8% आर्थिक विकास, 4.5% कृषि विकास और 860 अरब डॉलर (₹80 लाख करोड़) निर्यात",
+        "सामाजिक-आर्थिक मील के पत्थर: 50 करोड़ से अधिक लोग गरीबी से बाहर आए और 100 शतरंज ग्रैंडमास्टर बने",
+        "विशेष उल्लेख: नक्सलवाद का सफल अंत और गुजरात के ऐतिहासिक स्थल धोलावीरा का महत्व"
+      ],
+      "official_source_url": "https://agriwelfare.gov.in/",
+      "official_source_domain": "agriwelfare.gov.in",
+      "official_source_urls": [
+        "https://agriwelfare.gov.in/",
+        "https://icar.org.in/",
+        "https://www.commerce.gov.in/"
+      ],
+      "official_source_domains": [
+        "agriwelfare.gov.in",
+        "icar.org.in",
+        "commerce.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        },
+        {
+          "domain": "icar.org.in",
+          "label": "www.icar.org.in",
+          "url": "https://icar.org.in/"
+        },
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "27 Dec 2026",
+      "region": "India",
+      "category": "Politics",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "BJP Issues Three-Line Whip in Rajya Sabha",
+      "title_hi": "भाजपा ने राज्यसभा में तीन-लाइन व्हिप जारी किया",
+      "details": "• Event Date & Context: 27 Dec 2026 — The BJP has issued a three-line whip to all its Rajya Sabha members to ensure their presence for the upcoming discussion on tribal (Adivasi) issues.\n• Major Highlights & Figures: The government has agreed to dedicate a full day to discuss Adivasi concerns. Minister Kiren Rijiju has urged opposition members to allow the legislative list to proceed.\n• Significance / Impact: The whip ensures maximum attendance to facilitate a structured debate on tribal welfare and policy implementation.\n• Exam Point: A three-line whip is a strict instruction to party members to vote according to the party line and attend the session.\n• Additional Facts:\n➤ The BJP issued a three-line whip to all Rajya Sabha members to ensure attendance for discussions on tribal issues.\n➤ Union Minister Kiren Rijiju urged opposition members to allow the legislative list to proceed during the session.\n➤ A three-line whip is a strict party directive instructing members to attend and vote in accordance with the party line.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 27 Dec 2026 — भाजपा ने अपने सभी राज्यसभा सदस्यों को आदिवासी मुद्दों पर आगामी चर्चा के लिए अनिवार्य उपस्थिति सुनिश्चित करने हेतु तीन-लाइन व्हिप जारी किया है।\n• प्रमुख तथ्य व आँकड़े: सरकार आदिवासी चिंताओं पर चर्चा के लिए एक पूरा दिन समर्पित करने पर सहमत हुई है। मंत्री किरेन रिजिजू ने विपक्ष से विधायी कार्य चलने देने का आग्रह किया है।\n• महत्व व प्रभाव: यह व्हिप आदिवासी कल्याण और नीति कार्यान्वयन पर संरचित बहस के लिए अधिकतम उपस्थिति सुनिश्चित करता है।\n• परीक्षा बिंदु: तीन-लाइन व्हिप पार्टी सदस्यों के लिए पार्टी लाइन के अनुसार मतदान करने और सत्र में भाग लेने का एक सख्त निर्देश है।\n• अतिरिक्त तथ्य:\n➤ भाजपा ने आदिवासी मुद्दों पर चर्चा के लिए उपस्थिति सुनिश्चित करने हेतु सभी राज्यसभा सदस्यों को तीन-लाइन व्हिप जारी किया।\n➤ केंद्रीय मंत्री किरेन रिजिजू ने सत्र के दौरान विपक्ष के सदस्यों से विधायी कार्य चलने देने का आग्रह किया।\n➤ तीन-लाइन व्हिप एक सख्त पार्टी निर्देश है जो सदस्यों को पार्टी लाइन के अनुसार उपस्थित होने और मतदान करने का निर्देश देता है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "भाजपा ने राज्यसभा में तीन-लाइन व्हिप जारी किया",
+      "additional_facts": [
+        "The BJP issued a three-line whip to all Rajya Sabha members to ensure attendance for discussions on tribal issues.",
+        "Union Minister Kiren Rijiju urged opposition members to allow the legislative list to proceed during the session.",
+        "A three-line whip is a strict party directive instructing members to attend and vote in accordance with the party line."
+      ],
+      "additional_facts_hi": [
+        "भाजपा ने आदिवासी मुद्दों पर चर्चा के लिए उपस्थिति सुनिश्चित करने हेतु सभी राज्यसभा सदस्यों को तीन-लाइन व्हिप जारी किया।",
+        "केंद्रीय मंत्री किरेन रिजिजू ने सत्र के दौरान विपक्ष के सदस्यों से विधायी कार्य चलने देने का आग्रह किया।",
+        "तीन-लाइन व्हिप एक सख्त पार्टी निर्देश है जो सदस्यों को पार्टी लाइन के अनुसार उपस्थित होने और मतदान करने का निर्देश देता है।"
+      ],
+      "official_source_url": "https://www.education.gov.in/",
+      "official_source_domain": "education.gov.in",
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "education.gov.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "27 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Mohammed Shami Joins Rashtriya Lok Dal (RLD)",
+      "title_hi": "मोहम्मद शमी राष्ट्रीय लोक दल (RLD) में शामिल",
+      "details": "• Event Date & Context: 27 Dec 2026 — Indian cricketer Mohammed Shami officially joined the Rashtriya Lok Dal (RLD) in the presence of Jayant Chaudhary at his native village in Amroha, Uttar Pradesh.\n• Major Highlights & Figures: Shami pledged to work for youth development and address local issues in Amroha. He emphasized an agenda of equal treatment and rejection of caste-based politics.\n• Significance / Impact: Shami's entry into politics marks a significant shift for the RLD ahead of the 2027 Uttar Pradesh Assembly elections.\n• Exam Point: Mohammed Shami joined RLD in Amroha; the party will decide his candidacy for the 2027 UP Assembly polls.\n• Additional Facts:\n➤ Indian cricketer Mohammed Shami officially joined the Rashtriya Lok Dal (RLD) in Amroha, Uttar Pradesh.\n➤ Jayant Chaudhary was present during Shami's induction into the RLD.\n➤ Shami pledged to work for youth development and promote equal treatment while rejecting caste-based politics ahead of the 2027 UP Assembly polls.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 27 Dec 2026 — भारतीय क्रिकेटर मोहम्मद शमी आधिकारिक तौर पर उत्तर प्रदेश के अमरोहा में जयंत चौधरी की उपस्थिति में राष्ट्रीय लोक दल (RLD) में शामिल हो गए।\n• प्रमुख तथ्य व आँकड़े: शमी ने युवा विकास के लिए काम करने और अमरोहा के स्थानीय मुद्दों को हल करने का संकल्प लिया। उन्होंने समान व्यवहार और जाति-आधारित राजनीति को खारिज करने पर जोर दिया।\n• महत्व व प्रभाव: शमी का राजनीति में प्रवेश 2027 के उत्तर प्रदेश विधानसभा चुनावों से पहले RLD के लिए एक महत्वपूर्ण बदलाव है।\n• परीक्षा बिंदु: मोहम्मद शमी अमरोहा में RLD में शामिल हुए; पार्टी 2027 के यूपी विधानसभा चुनाव के लिए उनकी उम्मीदवारी पर निर्णय लेगी।\n• अतिरिक्त तथ्य:\n➤ भारतीय क्रिकेटर मोहम्मद शमी उत्तर प्रदेश के अमरोहा में आधिकारिक तौर पर राष्ट्रीय लोक दल (RLD) में शामिल हो गए।\n➤ RLD में शमी के शामिल होने के दौरान जयंत चौधरी उपस्थित थे।\n➤ शमी ने 2027 के यूपी विधानसभा चुनाव से पहले युवा विकास के लिए काम करने, समान व्यवहार को बढ़ावा देने और जाति-आधारित राजनीति को खारिज करने का संकल्प लिया।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "मोहम्मद शमी राष्ट्रीय लोक दल (RLD) में शामिल",
+      "additional_facts": [
+        "Indian cricketer Mohammed Shami officially joined the Rashtriya Lok Dal (RLD) in Amroha, Uttar Pradesh.",
+        "Jayant Chaudhary was present during Shami's induction into the RLD.",
+        "Shami pledged to work for youth development and promote equal treatment while rejecting caste-based politics ahead of the 2027 UP Assembly polls."
+      ],
+      "additional_facts_hi": [
+        "भारतीय क्रिकेटर मोहम्मद शमी उत्तर प्रदेश के अमरोहा में आधिकारिक तौर पर राष्ट्रीय लोक दल (RLD) में शामिल हो गए।",
+        "RLD में शमी के शामिल होने के दौरान जयंत चौधरी उपस्थित थे।",
+        "शमी ने 2027 के यूपी विधानसभा चुनाव से पहले युवा विकास के लिए काम करने, समान व्यवहार को बढ़ावा देने और जाति-आधारित राजनीति को खारिज करने का संकल्प लिया।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "27 Dec 2026",
+      "region": "India",
+      "category": "Health",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Nationwide Diabetes Screening and Drug Launch",
+      "title_hi": "राष्ट्रव्यापी मधुमेह स्क्रीनिंग और दवाओं का शुभारंभ",
+      "details": "• Event Date & Context: 27 Dec 2026 — The Governor launched a nationwide diabetes screening drive and introduced four new diabetes drugs to combat the rising prevalence of the disease.\n• Major Highlights & Figures: The initiative aims to provide accessible treatment and early detection across the country, addressing the growing burden of non-communicable diseases.\n• Significance / Impact: This move is part of a broader strategy to improve public health infrastructure and reduce the long-term complications associated with diabetes.\n• Exam Point: The initiative focuses on early detection and the introduction of affordable medication for diabetes management.\n• Additional Facts:\n➤ A nationwide diabetes screening drive was launched alongside the introduction of four new diabetes drugs.\n➤ The public health initiative aims to address the rising prevalence and burden of non-communicable diseases in India.\n➤ The program focuses heavily on early detection and providing accessible, affordable medication for diabetes management.\n• Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 27 Dec 2026 — राज्यपाल ने मधुमेह की बढ़ती व्यापकता से निपटने के लिए एक राष्ट्रव्यापी मधुमेह स्क्रीनिंग अभियान शुरू किया और चार नई मधुमेह दवाएं पेश कीं।\n• प्रमुख तथ्य व आँकड़े: इस पहल का उद्देश्य देश भर में सुलभ उपचार और प्रारंभिक पहचान प्रदान करना है, जो गैर-संचारी रोगों के बढ़ते बोझ को संबोधित करता है।\n• महत्व व प्रभाव: यह कदम सार्वजनिक स्वास्थ्य बुनियादी ढांचे में सुधार और मधुमेह से जुड़ी दीर्घकालिक जटिलताओं को कम करने की एक व्यापक रणनीति का हिस्सा है।\n• परीक्षा बिंदु: यह पहल मधुमेह प्रबंधन के लिए प्रारंभिक पहचान और सस्ती दवाओं की शुरूआत पर केंद्रित है।\n• अतिरिक्त तथ्य:\n➤ चार नई मधुमेह दवाओं की शुरुआत के साथ एक राष्ट्रव्यापी मधुमेह स्क्रीनिंग अभियान शुरू किया गया।\n➤ इस सार्वजनिक स्वास्थ्य पहल का उद्देश्य भारत में गैर-संचारी रोगों की बढ़ती व्यापकता और बोझ को संबोधित करना है।\n➤ यह कार्यक्रम शुरुआती पहचान और मधुमेह प्रबंधन के लिए सुलभ, सस्ती दवाएं प्रदान करने पर विशेष ध्यान केंद्रित करता है।\n• आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "राष्ट्रव्यापी मधुमेह स्क्रीनिंग और दवाओं का शुभारंभ",
+      "additional_facts": [
+        "A nationwide diabetes screening drive was launched alongside the introduction of four new diabetes drugs.",
+        "The public health initiative aims to address the rising prevalence and burden of non-communicable diseases in India.",
+        "The program focuses heavily on early detection and providing accessible, affordable medication for diabetes management."
+      ],
+      "additional_facts_hi": [
+        "चार नई मधुमेह दवाओं की शुरुआत के साथ एक राष्ट्रव्यापी मधुमेह स्क्रीनिंग अभियान शुरू किया गया।",
+        "इस सार्वजनिक स्वास्थ्य पहल का उद्देश्य भारत में गैर-संचारी रोगों की बढ़ती व्यापकता और बोझ को संबोधित करना है।",
+        "यह कार्यक्रम शुरुआती पहचान और मधुमेह प्रबंधन के लिए सुलभ, सस्ती दवाएं प्रदान करने पर विशेष ध्यान केंद्रित करता है।"
+      ],
+      "official_source_url": "https://www.mohfw.gov.in/",
+      "official_source_domain": "mohfw.gov.in",
+      "official_source_urls": [
+        "https://www.mohfw.gov.in/",
+        "https://www.icmr.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "mohfw.gov.in",
+        "icmr.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        },
+        {
+          "domain": "icmr.gov.in",
+          "label": "www.icmr.gov.in",
+          "url": "https://www.icmr.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "27 Dec 2026",
+      "region": "India",
+      "category": "Health",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Kyasanur Forest Disease (Monkey Fever) Alert in Karnataka",
+      "title_hi": "कर्नाटक में क्यासानूर वन रोग (मंकी फीवर) का अलर्ट",
+      "details": "• Event Date & Context: 27 Dec 2026 — A 54-year-old woman from Sagara, Karnataka, died due to a suspected Kyasanur Forest Disease (KFD) infection.\n• Major Highlights & Figures: Shivamogga district has recorded 26 KFD cases. The deceased had suffered from fever for seven days before being transferred to Manipal for treatment.\n• Significance / Impact: KFD, also known as Monkey Fever, is a viral hemorrhagic fever endemic to the Western Ghats; the current surge necessitates heightened surveillance.\n• Exam Point: Kyasanur Forest Disease (KFD) is a tick-borne viral disease; the primary vector is the Haemaphysalis tick.\n• Additional Facts:\n➤ A 54-year-old woman from Sagara died due to a suspected Kyasanur Forest Disease (KFD) infection.\n➤ Shivamogga district recorded 26 cases of Kyasanur Forest Disease, also known as Monkey Fever.\n➤ KFD is a tick-borne viral hemorrhagic fever endemic to the Western Ghats region, with the Haemaphysalis tick serving as the primary vector.\n• Official Website: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 27 Dec 2026 — कर्नाटक के सागर की एक 54 वर्षीय महिला की संदिग्ध क्यासानूर वन रोग (KFD) संक्रमण के कारण मृत्यु हो गई।\n• प्रमुख तथ्य व आँकड़े: शिवमोग्गा जिले में 26 KFD मामले दर्ज किए गए हैं। मृतका को इलाज के लिए मणिपाल ले जाने से पहले सात दिनों तक बुखार था।\n• महत्व व प्रभाव: KFD, जिसे मंकी फीवर भी कहा जाता है, पश्चिमी घाट के लिए स्थानिक वायरल रक्तस्रावी बुखार है; वर्तमान वृद्धि के लिए कड़ी निगरानी की आवश्यकता है।\n• परीक्षा बिंदु: क्यासानूर वन रोग (KFD) एक टिक-जनित वायरल बीमारी है; इसका प्राथमिक वाहक हेमैफिसैलिस टिक है।\n• अतिरिक्त तथ्य:\n➤ सागर की एक 54 वर्षीय महिला की संदिग्ध क्यासानूर वन रोग (KFD) संक्रमण के कारण मृत्यु हो गई।\n➤ शिवमोग्गा जिले में क्यासानूर वन रोग, जिसे मंकी फीवर भी कहा जाता है, के 26 मामले दर्ज किए गए।\n➤ KFD पश्चिमी घाट क्षेत्र के लिए स्थानिक एक टिक-जनित वायरल रक्तस्रावी बुखार है, जिसमें हेमैफिसैलिस टिक प्राथमिक वाहक के रूप में कार्य करता है।\n• आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "lang_hi": "कर्नाटक में क्यासानूर वन रोग (मंकी फीवर) का अलर्ट",
+      "additional_facts": [
+        "A 54-year-old woman from Sagara died due to a suspected Kyasanur Forest Disease (KFD) infection.",
+        "Shivamogga district recorded 26 cases of Kyasanur Forest Disease, also known as Monkey Fever.",
+        "KFD is a tick-borne viral hemorrhagic fever endemic to the Western Ghats region, with the Haemaphysalis tick serving as the primary vector."
+      ],
+      "additional_facts_hi": [
+        "सागर की एक 54 वर्षीय महिला की संदिग्ध क्यासानूर वन रोग (KFD) संक्रमण के कारण मृत्यु हो गई।",
+        "शिवमोग्गा जिले में क्यासानूर वन रोग, जिसे मंकी फीवर भी कहा जाता है, के 26 मामले दर्ज किए गए।",
+        "KFD पश्चिमी घाट क्षेत्र के लिए स्थानिक एक टिक-जनित वायरल रक्तस्रावी बुखार है, जिसमें हेमैफिसैलिस टिक प्राथमिक वाहक के रूप में कार्य करता है।"
+      ],
+      "official_source_url": "https://moef.gov.in/",
+      "official_source_domain": "moef.gov.in",
+      "official_source_urls": [
+        "https://moef.gov.in/",
+        "https://www.mohfw.gov.in/",
+        "https://www.icmr.gov.in/"
+      ],
+      "official_source_domains": [
+        "moef.gov.in",
+        "mohfw.gov.in",
+        "icmr.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        },
+        {
+          "domain": "icmr.gov.in",
+          "label": "www.icmr.gov.in",
+          "url": "https://www.icmr.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "27 Dec 2026",
       "region": "Haryana",
       "category": "Infrastructure & Transport",
       "source_badge": "CA",
@@ -3721,10 +4183,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3780,66 +4240,6 @@
         "The Hindu"
       ],
       "source_verification_count": 1,
-      "cross_verified": false
-    },
-    {
-      "date": "27 Dec 2026",
-      "region": "India",
-      "category": "Economy & Policy",
-      "source_badge": "CA",
-      "is_pib": false,
-      "no_word_cap": false,
-      "is_haryana_roster": false,
-      "title": "Mann Ki Baat Year-End Milestone Review",
-      "title_hi": "मन की बात वर्ष-अंत की उपलब्धियों की समीक्षा",
-      "details": "• Event Date & Context: 27 Dec 2026 — In the 141st episode of Mann Ki Baat, Prime Minister Narendra Modi highlighted India’s major milestones in 2026, citing 8% economic growth, Rs 80 lakh crore exports, and 4.5% agriculture growth.\n• Major Highlights & Figures: The Prime Minister noted that over 50 crore people have been lifted out of poverty, and hailed the nation's milestone of producing 100 chess Grandmasters.\n• Significance / Impact: The address summarized India's robust socioeconomic progress, acknowledging the stellar contributions of youth, women, and farmers.\n• Exam Point: 'Mann Ki Baat' is a monthly radio broadcast hosted by PM Modi, started on 3 October 2014.\n• Additional Facts:\n➤ Episode: 141st episode of Mann Ki Baat on 27 December 2026\n➤ Key Economic Indicators Highlighted: 8% economic growth, Rs 80 lakh crore exports, and 4.5% agriculture growth in 2026\n➤ Broadcast History: Monthly radio broadcast started on 3 October 2014\n• Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 27 Dec 2026 — 'मन की बात' के 141वें एपिसोड में प्रधानमंत्री नरेंद्र मोदी ने 2026 में भारत की प्रमुख उपलब्धियों पर प्रकाश डाला, जिसमें 8% आर्थिक विकास, 80 लाख करोड़ रुपये का निर्यात और 4.5% कृषि विकास शामिल है।\n• प्रमुख तथ्य व आँकड़े: प्रधानमंत्री ने उल्लेख किया कि 50 करोड़ से अधिक लोग गरीबी से बाहर आए हैं और देश में 100 शतरंज ग्रैंडमास्टर होने की उपलब्धि की सराहना की।\n• महत्व व प्रभाव: इस संबोधन में युवाओं, महिलाओं और किसानों के उत्कृष्ट योगदान को स्वीकार करते हुए भारत की मजबूत सामाजिक-आर्थिक प्रगति का सारांश प्रस्तुत किया गया।\n• परीक्षा बिंदु: 'मन की बात' पीएम मोदी द्वारा होस्ट किया जाने वाला एक मासिक रेडियो प्रसारण है, जिसकी शुरुआत 3 अक्टूबर 2014 को हुई थी।\n• अतिरिक्त तथ्य:\n➤ एपिसोड: 27 दिसंबर 2026 को मन की बात का 141वां एपिसोड\n➤ उजागर किए गए प्रमुख आर्थिक संकेतक: 2026 में 8% आर्थिक विकास, 80 लाख करोड़ रुपये का निर्यात और 4.5% कृषि विकास\n➤ प्रसारण इतिहास: 3 अक्टूबर 2014 को शुरू हुआ मासिक रेडियो प्रसारण\n• आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
-      "lang_hi": "मन की बात वर्ष-अंत की उपलब्धियों की समीक्षा",
-      "additional_facts": [
-        "Episode: 141st episode of Mann Ki Baat on 27 December 2026",
-        "Key Economic Indicators Highlighted: 8% economic growth, Rs 80 lakh crore exports, and 4.5% agriculture growth in 2026",
-        "Broadcast History: Monthly radio broadcast started on 3 October 2014"
-      ],
-      "additional_facts_hi": [
-        "एपिसोड: 27 दिसंबर 2026 को मन की बात का 141वां एपिसोड",
-        "उजागर किए गए प्रमुख आर्थिक संकेतक: 2026 में 8% आर्थिक विकास, 80 लाख करोड़ रुपये का निर्यात और 4.5% कृषि विकास",
-        "प्रसारण इतिहास: 3 अक्टूबर 2014 को शुरू हुआ मासिक रेडियो प्रसारण"
-      ],
-      "official_source_url": "https://agriwelfare.gov.in/",
-      "official_source_domain": "agriwelfare.gov.in",
-      "official_source_urls": [
-        "https://agriwelfare.gov.in/",
-        "https://icar.org.in/",
-        "https://www.commerce.gov.in/"
-      ],
-      "official_source_domains": [
-        "agriwelfare.gov.in",
-        "icar.org.in",
-        "commerce.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "agriwelfare.gov.in",
-          "label": "www.agriwelfare.gov.in",
-          "url": "https://agriwelfare.gov.in/"
-        },
-        {
-          "domain": "icar.org.in",
-          "label": "www.icar.org.in",
-          "url": "https://icar.org.in/"
-        },
-        {
-          "domain": "commerce.gov.in",
-          "label": "www.commerce.gov.in",
-          "url": "https://www.commerce.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4688,8 +5088,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "question": "Which Indian cueist scripted history by defeating Min Sithu Tun to win the Asian Billiards title in Bangkok in December 2026 to complete a rare Grand Slam?",
       "question_hi": "दिसंबर 2026 में बैंकॉक में मिन सिथु तुन को हराकर एशियाई बिलियर्ड्स का खिताब जीतकर दुर्लभ ग्रैंड स्लैम पूरा करने वाले भारतीय क्यू खिलाड़ी कौन हैं?",
@@ -4743,10 +5145,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4921,10 +5321,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5454,10 +5852,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5794,8 +6190,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "25 Dec 2026"
@@ -6156,10 +6554,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -6270,10 +6666,11 @@
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
       "verified_sources": [
+        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "25 Dec 2026"
     },
     {
@@ -6393,10 +6790,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -6622,8 +7017,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -6930,8 +7327,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.greentribunal.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.greentribunal.gov.in/, https://www.haryana.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "24 Dec 2026",
       "merged_updated": true
@@ -7454,10 +7853,11 @@
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://moef.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "24 Dec 2026"
     },
     {
@@ -7628,10 +8028,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -7687,8 +8085,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026",
       "merged_updated": true
@@ -7999,8 +8399,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -8576,8 +8978,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -8941,10 +9345,11 @@
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true,
       "event_date": "22 Dec 2026"
     },
@@ -9068,8 +9473,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "22 Dec 2026"
@@ -9322,10 +9729,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "22 Dec 2026",
       "merged_updated": true
@@ -9386,10 +9791,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
@@ -9449,10 +9852,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
@@ -9759,8 +10160,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.indiabudget.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
@@ -10168,8 +10571,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
@@ -10299,6 +10704,110 @@
       ],
       "merged_updated": true,
       "event_date": "25 Dec 2026"
+    },
+    {
+      "date": "27 Dec 2026",
+      "region": "India",
+      "category": "Economy & Mining",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "India’s Mining Sector Performance and Critical Minerals Strategy 2026",
+      "title_hi": "भारत का खनन क्षेत्र प्रदर्शन और महत्वपूर्ण खनिज रणनीति 2026",
+      "details": "• Event Date & Context: 27 Dec 2026 — • Sectoral Growth: The Indian mining sector witnessed a significant booster shot in 2026, driven by aggressive policy reforms and a strategic foray into critical minerals.\n• Mineral Security Initiatives: India intensified its push for mineral security, successfully auctioning 204 mineral blocks throughout the year to boost domestic production and reduce import dependency.\n• Critical Minerals Focus: The government prioritized the exploration and extraction of critical minerals essential for the energy transition, including lithium, cobalt, and rare earth elements.\n• Policy Framework: The year was marked by structural reforms aimed at streamlining the auction process, enhancing transparency, and attracting private investment into the mining value chain.\n• Strategic Objectives: The primary goal remains achieving self-reliance in mineral resources to support the 'Viksit Bharat' vision, ensuring that industrial growth is backed by a robust supply of raw materials.\n• Exam Perspective: Focus on the number of blocks auctioned (204), the shift toward critical minerals, and the impact of the Mines and Minerals (Development and Regulation) Act amendments on sector efficiency.\n• Official Website: https://mines.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 27 Dec 2026 — • क्षेत्रवार विकास: भारतीय खनन क्षेत्र ने 2026 में महत्वपूर्ण नीतिगत सुधारों और महत्वपूर्ण खनिजों (critical minerals) में रणनीतिक प्रवेश के कारण जबरदस्त उछाल देखा।\n• खनिज सुरक्षा पहल: भारत ने खनिज सुरक्षा के लिए अपने प्रयासों को तेज किया, जिसके तहत वर्ष के दौरान घरेलू उत्पादन को बढ़ावा देने और आयात निर्भरता को कम करने के लिए 204 खनिज ब्लॉकों की सफलतापूर्वक नीलामी की गई।\n• महत्वपूर्ण खनिजों पर ध्यान: सरकार ने ऊर्जा संक्रमण के लिए आवश्यक महत्वपूर्ण खनिजों, जैसे लिथियम, कोबाल्ट और दुर्लभ पृथ्वी तत्वों (rare earth elements) के अन्वेषण और निष्कर्षण को प्राथमिकता दी।\n• नीतिगत ढांचा: यह वर्ष नीलामी प्रक्रिया को सुव्यवस्थित करने, पारदर्शिता बढ़ाने और खनन मूल्य श्रृंखला में निजी निवेश को आकर्षित करने के उद्देश्य से किए गए संरचनात्मक सुधारों के लिए जाना गया।\n• रणनीतिक उद्देश्य: मुख्य लक्ष्य 'विकसित भारत' के दृष्टिकोण का समर्थन करने के लिए खनिज संसाधनों में आत्मनिर्भरता प्राप्त करना है, यह सुनिश्चित करते हुए कि औद्योगिक विकास को कच्चे माल की मजबूत आपूर्ति का समर्थन प्राप्त हो।\n• परीक्षा दृष्टिकोण: नीलाम किए गए ब्लॉकों की संख्या (204), महत्वपूर्ण खनिजों की ओर बदलाव, और खान और खनिज (विकास और विनियमन) अधिनियम संशोधनों के प्रभाव पर ध्यान दें।\n• आधिकारिक वेबसाइट: https://mines.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in",
+      "lang_hi": "भारत का खनन क्षेत्र प्रदर्शन और महत्वपूर्ण खनिज रणनीति 2026",
+      "official_source_url": "https://mines.gov.in/",
+      "official_source_domain": "mines.gov.in",
+      "official_source_urls": [
+        "https://mines.gov.in/",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "mines.gov.in",
+        "pib.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mines.gov.in",
+          "label": "www.mines.gov.in",
+          "url": "https://mines.gov.in/"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://mines.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://mines.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true
+    },
+    {
+      "date": "27 Dec 2026",
+      "region": "India",
+      "category": "Governance & Social Welfare",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Year-End Review of Social Indicators and Tribal Welfare 2026",
+      "title_hi": "सामाजिक संकेतक और जनजातीय कल्याण 2026 की वर्ष-अंत समीक्षा",
+      "details": "• Event Date & Context: 27 Dec 2026 — • Tribal Welfare Progress: Significant improvements in social indicators for tribal populations were recorded in 2026, focusing on education, health, and infrastructure development in remote areas.\n• Manual Scavenging Survey: A fresh nationwide survey conducted during 2024–25 confirmed that no manual scavengers were found, marking a milestone in the government's efforts to eradicate the practice.\n• Nasha Mukt Yuva Abhiyan: Prime Minister Narendra Modi launched the 'Nasha Mukt Yuva for Viksit Bharat Sankalp Abhiyan', a nationwide movement aimed at making youth drug-free to ensure a productive and healthy workforce for the nation's future.\n• Healthcare Initiatives: The DHR’s HTA Conclave ‘ARISE 2026’ charted a roadmap for affordable, equitable, and evidence-based healthcare, emphasizing the integration of technology and research.\n• Cancer Care Infrastructure: As of December 2026, 524 district-level cancer daycare centres are operational across India, with 52 in Madhya Pradesh and 41 in Rajasthan. Over 69,000 childhood cancer treatment admissions have been facilitated under the Ayushman Bharat scheme, accounting for 4% of India's total cancer burden.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://nha.gov.in/, https://www.mohfw.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 27 Dec 2026 — • जनजातीय कल्याण प्रगति: 2026 में जनजातीय आबादी के लिए सामाजिक संकेतकों में महत्वपूर्ण सुधार दर्ज किए गए, जिसमें दूरदराज के क्षेत्रों में शिक्षा, स्वास्थ्य और बुनियादी ढांचे के विकास पर ध्यान केंद्रित किया गया।\n• मैला ढोने वालों का सर्वेक्षण: 2024-25 के दौरान किए गए एक नए राष्ट्रव्यापी सर्वेक्षण ने पुष्टि की कि कोई भी मैला ढोने वाला (manual scavenger) नहीं पाया गया, जो इस प्रथा को खत्म करने के सरकारी प्रयासों में एक मील का पत्थर है।\n• नशा मुक्त युवा अभियान: प्रधानमंत्री नरेंद्र मोदी ने 'नशा मुक्त युवा फॉर विकसित भारत संकल्प अभियान' शुरू किया, जो युवाओं को नशा मुक्त बनाने के उद्देश्य से एक राष्ट्रव्यापी आंदोलन है ताकि देश के भविष्य के लिए एक उत्पादक और स्वस्थ कार्यबल सुनिश्चित किया जा सके।\n• स्वास्थ्य सेवा पहल: DHR के HTA सम्मेलन 'ARISE 2026' ने किफायती, न्यायसंगत और साक्ष्य-आधारित स्वास्थ्य सेवा के लिए एक रोडमैप तैयार किया, जिसमें प्रौद्योगिकी और अनुसंधान के एकीकरण पर जोर दिया गया।\n• कैंसर देखभाल बुनियादी ढांचा: दिसंबर 2026 तक, भारत भर में 524 जिला-स्तरीय कैंसर डे-केयर केंद्र चालू हैं, जिनमें से 52 मध्य प्रदेश में और 41 राजस्थान में हैं। आयुष्मान भारत योजना के तहत 69,000 से अधिक बचपन के कैंसर उपचार प्रवेश (admissions) की सुविधा दी गई है, जो भारत के कुल कैंसर बोझ का 4% है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://nha.gov.in/, https://www.mohfw.gov.in/",
+      "lang_hi": "सामाजिक संकेतक और जनजातीय कल्याण 2026 की वर्ष-अंत समीक्षा",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://nha.gov.in/",
+        "https://www.mohfw.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "nha.gov.in",
+        "mohfw.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "nha.gov.in",
+          "label": "www.nha.gov.in",
+          "url": "https://nha.gov.in/"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://nha.gov.in/, https://www.mohfw.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://nha.gov.in/, https://www.mohfw.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "27 Dec 2026",
@@ -10456,10 +10965,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, http://yas.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "additional_facts": [
         "Sourav Kothari defeated Myanmar's Min Sithu Tun in the final to claim the Asian Billiards title in Bangkok, Thailand on December 26, 2026.",
@@ -10628,8 +11135,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://morth.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://morth.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -10842,8 +11351,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -11050,8 +11561,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -11102,10 +11615,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "event_date": "25 Dec 2026"
@@ -11489,10 +12003,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "additional_facts": [
         "The Khelo India scheme was revamped in 2017-18 by the Ministry of Youth Affairs and Sports by merging erstwhile sports schemes like Rajiv Gandhi Khel Abhiyan (RGKA), Urban Sports Infrastructure Scheme (USIS), and National Sports Talent Search Scheme (NSTSS).",
@@ -11718,8 +12230,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.haryana.gov.in, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -11942,29 +12456,89 @@
     {
       "date": "27 Dec 2026",
       "region": "India",
-      "category": "Governance & National Broadcast",
+      "category": "Social Welfare & Governance",
       "source_badge": "CA",
       "is_pib": false,
-      "title": "Prime Minister Addresses 141st Episode of Mann Ki Baat",
-      "title_hi": "प्रधानमंत्री ने मन की बात के 141वें एपिसोड को संबोधित किया",
-      "details": "• Event Date & Context: 27 Dec 2026 — Prime Minister Narendra Modi addressed the nation in the 141st episode of his monthly radio broadcast 'Mann Ki Baat' on December 27, 2026, highlighting various societal achievements and national milestones.\n• Major Highlights & Figures: The address underscored indigenous innovations, grassroots changemakers, youth participation, and cultural heritage preservation efforts across different regions of the country.\n• Significance / Impact: The broadcast serves as a platform to amplify citizen-led governance initiatives, inspiring community participation in nation-building and fostering social harmony.\n• Exam Point: 'Mann Ki Baat' is a vital public outreach medium of the government; questions often focus on themes, recurring community movements, and societal initiatives highlighted in specific episodes.\n• Additional Facts:\n➤ Prime Minister Narendra Modi addressed the 141st episode of the monthly radio broadcast 'Mann Ki Baat' on December 27, 2026.\n➤ The broadcast highlighted indigenous innovations, grassroots changemakers, and youth participation in nation-building.\n➤ Mann Ki Baat serves as a key public outreach platform of the government to inspire community-led governance initiatives.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 27 Dec 2026 — प्रधानमंत्री नरेंद्र मोदी ने 27 दिसंबर 2026 को अपने मासिक रेडियो प्रसारण 'मन की बात' के 141वें एपिसोड के माध्यम से देश को संबोधित किया, जिसमें विभिन्न सामाजिक उपलब्धियों और राष्ट्रीय मील के पत्थरों पर प्रकाश डाला गया।\n• प्रमुख तथ्य व आँकड़े: इस संबोधन में देश के विभिन्न क्षेत्रों में स्वदेशी नवाचारों, जमीनी स्तर के परिवर्तनकर्ताओं, युवाओं की भागीदारी और सांस्कृतिक विरासत संरक्षण के प्रयासों को रेखांकित किया गया।\n• महत्व व प्रभाव: यह प्रसारण नागरिक-नेतृत्व वाली शासन पहलों को बढ़ावा देने, राष्ट्र निर्माण में सामुदायिक भागीदारी को प्रेरित करने और सामाजिक सद्भाव को मजबूत करने का कार्य करता है।\n• परीक्षा बिंदु: 'मन की बात' सरकार का एक महत्वपूर्ण जनसंपर्क माध्यम है; परीक्षाओं में अक्सर विशिष्ट एपिसोड में उजागर किए गए विषयों, सामुदायिक आंदोलनों और सामाजिक पहलों पर प्रश्न पूछे जाते हैं।\n• अतिरिक्त तथ्य:\n➤ प्रधानमंत्री नरेंद्र मोदी ने 27 दिसंबर 2026 को मासिक रेडियो प्रसारण 'मन की बात' के 141वें एपिसोड को संबोधित किया।\n➤ इस प्रसारण में स्वदेशी नवाचारों, जमीनी स्तर के परिवर्तनकर्ताओं और राष्ट्र निर्माण में युवाओं की भागीदारी पर प्रकाश डाला गया।\n➤ मन की बात सामुदायिक नेतृत्व वाली शासन पहलों को प्रेरित करने के लिए सरकार का एक प्रमुख जनसंपर्क मंच है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "lang_hi": "प्रधानमंत्री ने मन की बात के 141वें एपिसोड को संबोधित किया",
+      "title": "Launch of Nasha Mukt Yuva for Viksit Bharat Sankalp Abhiyan",
+      "title_hi": "नशा मुक्त युवा फॉर विकसित भारत संकल्प अभियान का शुभारंभ",
+      "details": "• Event Date & Context: 27 Dec 2026 — • Prime Minister Shri Narendra Modi launched the 'Nasha Mukt Yuva for Viksit Bharat Sankalp Abhiyan' to combat substance abuse among the youth.\n• The campaign aims to mobilize citizens across the nation to create a drug-free environment, essential for achieving the vision of a developed India by 2047.\n• It emphasizes community participation, awareness generation, and collective responsibility to protect the younger generation from the menace of drugs.\n• Exam Point: The initiative aligns with the government's broader 'Nasha Mukt Bharat Abhiyaan' (NMBA) to address addiction through preventive education and rehabilitation.\n• Additional Facts:\n➤ Prime Minister Shri Narendra Modi launched the 'Nasha Mukt Yuva for Viksit Bharat Sankalp Abhiyan' to combat substance abuse among youth.\n➤ The campaign supports the vision of achieving a developed India by the year 2047.\n➤ The initiative aligns directly with the government's broader 'Nasha Mukt Bharat Abhiyaan' (NMBA) focusing on preventive education and rehabilitation.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 27 Dec 2026 — • प्रधानमंत्री श्री नरेंद्र मोदी ने युवाओं के बीच मादक पदार्थों के सेवन से निपटने के लिए 'नशा मुक्त युवा फॉर विकसित भारत संकल्प अभियान' का शुभारंभ किया।\n• इस अभियान का उद्देश्य 2047 तक विकसित भारत के लक्ष्य को प्राप्त करने के लिए देश भर के नागरिकों को नशा मुक्त वातावरण बनाने के लिए प्रेरित करना है।\n• यह युवाओं को नशीली दवाओं के खतरे से बचाने के लिए सामुदायिक भागीदारी और सामूहिक जिम्मेदारी पर जोर देता है।\n• परीक्षा बिंदु: यह पहल निवारक शिक्षा और पुनर्वास के माध्यम से नशाखोरी से निपटने के लिए सरकार के 'नशा मुक्त भारत अभियान' (NMBA) के अनुरूप है।\n• अतिरिक्त तथ्य:\n➤ प्रधानमंत्री श्री नरेंद्र मोदी ने युवाओं में मादक पदार्थों के सेवन से निपटने के लिए 'नशा मुक्त युवा फॉर विकसित भारत संकल्प अभियान' का शुभारंभ किया।\n➤ यह अभियान वर्ष 2047 तक विकसित भारत के लक्ष्य को प्राप्त करने के दृष्टिकोण का समर्थन करता है।\n➤ यह पहल निवारक शिक्षा और पुनर्वास पर केंद्रित व्यापक 'नशा मुक्त भारत अभियान' (NMBA) के अनुरूप है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
+      "lang_hi": "नशा मुक्त युवा फॉर विकसित भारत संकल्प अभियान का शुभारंभ",
       "additional_facts": [
-        "Prime Minister Narendra Modi addressed the 141st episode of the monthly radio broadcast 'Mann Ki Baat' on December 27, 2026.",
-        "The broadcast highlighted indigenous innovations, grassroots changemakers, and youth participation in nation-building.",
-        "Mann Ki Baat serves as a key public outreach platform of the government to inspire community-led governance initiatives."
+        "Prime Minister Shri Narendra Modi launched the 'Nasha Mukt Yuva for Viksit Bharat Sankalp Abhiyan' to combat substance abuse among youth.",
+        "The campaign supports the vision of achieving a developed India by the year 2047.",
+        "The initiative aligns directly with the government's broader 'Nasha Mukt Bharat Abhiyaan' (NMBA) focusing on preventive education and rehabilitation."
       ],
       "additional_facts_hi": [
-        "प्रधानमंत्री नरेंद्र मोदी ने 27 दिसंबर 2026 को मासिक रेडियो प्रसारण 'मन की बात' के 141वें एपिसोड को संबोधित किया।",
-        "इस प्रसारण में स्वदेशी नवाचारों, जमीनी स्तर के परिवर्तनकर्ताओं और राष्ट्र निर्माण में युवाओं की भागीदारी पर प्रकाश डाला गया।",
-        "मन की बात सामुदायिक नेतृत्व वाली शासन पहलों को प्रेरित करने के लिए सरकार का एक प्रमुख जनसंपर्क मंच है।"
+        "प्रधानमंत्री श्री नरेंद्र मोदी ने युवाओं में मादक पदार्थों के सेवन से निपटने के लिए 'नशा मुक्त युवा फॉर विकसित भारत संकल्प अभियान' का शुभारंभ किया।",
+        "यह अभियान वर्ष 2047 तक विकसित भारत के लक्ष्य को प्राप्त करने के दृष्टिकोण का समर्थन करता है।",
+        "यह पहल निवारक शिक्षा और पुनर्वास पर केंद्रित व्यापक 'नशा मुक्त भारत अभियान' (NMBA) के अनुरूप है।"
       ],
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_domain": "pib.gov.in",
       "official_source_urls": [
         "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-        "https://indiacode.gov.in",
+        "https://moef.gov.in/",
+        "https://www.education.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "moef.gov.in",
+        "education.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "27 Dec 2026",
+      "region": "India",
+      "category": "Governance & National Broadcast",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Prime Minister Addresses 141st Episode of Mann Ki Baat",
+      "title_hi": "प्रधानमंत्री ने मन की बात के 141वें एपिसोड को संबोधित किया",
+      "details": "• Event Date & Context: 27 Dec 2026 — PM Narendra Modi addressed the 141st episode of his monthly radio broadcast, highlighting societal achievements and national milestones.\n• Major Highlights & Figures: The address underscored indigenous innovations, grassroots changemakers, youth participation, and cultural heritage preservation across various regions.\n• Significance / Impact: It serves as a vital platform to amplify citizen-led governance initiatives, inspiring community participation and fostering social harmony.\n• Exam Point: 'Mann Ki Baat' is a key public outreach medium; questions focus on themes, recurring community movements, and highlighted societal initiatives.\n• Additional Facts:\n➤ PM Narendra Modi addressed the 141st episode of 'Mann Ki Baat' on December 27, 2026.\n➤ The broadcast highlighted indigenous innovations and grassroots changemakers.\n➤ It serves as a key public outreach platform for citizen-led governance initiatives.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 27 Dec 2026 — पीएम नरेंद्र मोदी ने मासिक रेडियो प्रसारण के 141वें एपिसोड को संबोधित किया, जिसमें सामाजिक उपलब्धियों पर प्रकाश डाला गया।\n• प्रमुख तथ्य व आँकड़े: संबोधन में स्वदेशी नवाचारों, जमीनी स्तर के परिवर्तनकर्ताओं, युवाओं की भागीदारी और सांस्कृतिक विरासत संरक्षण को रेखांकित किया गया।\n• महत्व व प्रभाव: यह नागरिक-नेतृत्व वाली पहलों को बढ़ावा देने, सामुदायिक भागीदारी को प्रेरित करने और सामाजिक सद्भाव मजबूत करने का कार्य करता है।\n• परीक्षा बिंदु: 'मन की बात' एक महत्वपूर्ण जनसंपर्क माध्यम है; परीक्षाओं में विशिष्ट एपिसोड में उजागर किए गए विषयों और पहलों पर प्रश्न पूछे जाते हैं।\n• अतिरिक्त तथ्य:\n➤ पीएम नरेंद्र मोदी ने 27 दिसंबर 2026 को 'मन की बात' के 141वें एपिसोड को संबोधित किया।\n➤ प्रसारण में स्वदेशी नवाचारों और जमीनी स्तर के परिवर्तनकर्ताओं पर प्रकाश डाला गया।\n➤ यह नागरिक-नेतृत्व वाली शासन पहलों के लिए एक प्रमुख जनसंपर्क मंच है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
+      "lang_hi": "प्रधानमंत्री ने मन की बात के 141वें एपिसोड को संबोधित किया",
+      "additional_facts": [
+        "PM Narendra Modi addressed the 141st episode of 'Mann Ki Baat' on December 27, 2026.",
+        "The broadcast highlighted indigenous innovations and grassroots changemakers.",
+        "It serves as a key public outreach platform for citizen-led governance initiatives."
+      ],
+      "additional_facts_hi": [
+        "पीएम नरेंद्र मोदी ने 27 दिसंबर 2026 को 'मन की बात' के 141वें एपिसोड को संबोधित किया।",
+        "प्रसारण में स्वदेशी नवाचारों और जमीनी स्तर के परिवर्तनकर्ताओं पर प्रकाश डाला गया।",
+        "यह नागरिक-नेतृत्व वाली शासन पहलों के लिए एक प्रमुख जनसंपर्क मंच है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://indiacode.gov.in/",
         "https://www.india.gov.in/"
       ],
       "official_source_domains": [
@@ -11981,7 +12555,7 @@
         {
           "domain": "indiacode.gov.in",
           "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
+          "url": "https://indiacode.gov.in/"
         },
         {
           "domain": "india.gov.in",
@@ -11991,8 +12565,8 @@
       ],
       "official_source_verified": true,
       "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
       "verified_sources": [
         "The Hindu"
       ],
@@ -12052,10 +12626,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "26 Dec 2026",
@@ -12279,8 +12854,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.commerce.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -12508,10 +13085,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -12581,12 +13156,10 @@
       "lang_hi": "सड़क दुर्घटना पीड़ितों के लिए कैशलेस उपचार योजना",
       "additional_facts": [
         "Provides cashless medical care up to a financial limit of Rs 1.5 lakh per accident per person utilizing the Motor Vehicle Accident Fund.",
-        "Aimed at ensuring immediate medical intervention during the golden hour to reduce fatalities under Ministry of Road Transport and Highways (MoRTH) guidelines.",
         "Designed under the statutory provisions of Section 162 of the Motor Vehicles (Amendment) Act, 2019, integrated with the National Health Authority (NHA) IT platform."
       ],
       "additional_facts_hi": [
         "यह योजना मोटर वाहन दुर्घटना कोष का उपयोग करते हुए प्रति व्यक्ति प्रति दुर्घटना 1.5 लाख रुपये तक की वित्तीय सीमा तक कैशलेस चिकित्सा देखभाल प्रदान करती है।",
-        "इसका उद्देश्य सड़क परिवहन और राजमार्ग मंत्रालय (MoRTH) के दिशानिर्देशों के तहत मौतों को कम करने के लिए गोल्डन ऑवर के दौरान तत्काल चिकित्सा हस्तक्षेप सुनिश्चित करना है।",
         "इसे राष्ट्रीय स्वास्थ्य प्राधिकरण (NHA) आईटी प्लेटफॉर्म के साथ एकीकृत मोटर वाहन (संशोधन) अधिनियम, 2019 की धारा 162 के वैधानिक प्रावधानों के तहत तैयार किया गया है।"
       ],
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
@@ -12688,8 +13261,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -12747,10 +13322,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -12869,10 +13442,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -13347,8 +13918,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true,
       "merged_updated": true,
@@ -13469,10 +14042,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "21 Dec 2026"
     },
@@ -13589,8 +14160,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "21 Dec 2026"
     },
@@ -13648,10 +14221,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "20 Dec 2026"
@@ -13710,8 +14281,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "20 Dec 2026"
@@ -13893,10 +14466,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "20 Dec 2026"
     },
@@ -14243,10 +14814,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "20 Dec 2026"
     },
@@ -14297,8 +14866,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true,
       "event_date": "20 Dec 2026"
@@ -14357,10 +14928,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "20 Dec 2026"
     },
