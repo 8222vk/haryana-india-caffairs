@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-28T12:00:47.497944+05:30",
-  "last_updated_ist": "28 Dec 2026, 12:00 PM IST",
+  "last_successful_run_ist": "2026-12-28T18:00:53.372603+05:30",
+  "last_updated_ist": "28 Dec 2026, 06:00 PM IST",
   "incremental_lookback_hours": 6,
   "window": "21 Dec 2026 to 28 Dec 2026",
   "short_notes_window": "21 Dec 2026 to 28 Dec 2026",
@@ -11,15 +11,45 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (21 Dec 2026 to 28 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 172,
-  "total_count": 132,
-  "long_form_count": 36,
+  "short_notes_count": 178,
+  "total_count": 139,
+  "long_form_count": 38,
   "pib_count": 40,
   "short_notes_official_links": [
+    {
+      "domain": "mospi.gov.in",
+      "label": "www.mospi.gov.in",
+      "url": "https://www.mospi.gov.in/"
+    },
+    {
+      "domain": "esankhyiki.mospi.gov.in",
+      "label": "www.esankhyiki.mospi.gov.in",
+      "url": "https://esankhyiki.mospi.gov.in/"
+    },
+    {
+      "domain": "rbi.org.in",
+      "label": "www.rbi.org.in",
+      "url": "https://www.rbi.org.in/"
+    },
     {
       "domain": "pib.gov.in",
       "label": "www.pib.gov.in",
       "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+    },
+    {
+      "domain": "indiacode.gov.in",
+      "label": "www.indiacode.gov.in",
+      "url": "https://indiacode.gov.in"
+    },
+    {
+      "domain": "indiabudget.gov.in",
+      "label": "www.indiabudget.gov.in",
+      "url": "https://www.indiabudget.gov.in/"
+    },
+    {
+      "domain": "moef.gov.in",
+      "label": "www.moef.gov.in",
+      "url": "https://moef.gov.in/"
     },
     {
       "domain": "india.gov.in",
@@ -47,6 +77,11 @@
       "url": "https://agriwelfare.gov.in/"
     },
     {
+      "domain": "icar.org.in",
+      "label": "www.icar.org.in",
+      "url": "https://icar.org.in/"
+    },
+    {
       "domain": "meity.gov.in",
       "label": "www.meity.gov.in",
       "url": "https://www.meity.gov.in/"
@@ -60,26 +95,6 @@
       "domain": "education.gov.in",
       "label": "www.education.gov.in",
       "url": "https://www.education.gov.in/"
-    },
-    {
-      "domain": "rbi.org.in",
-      "label": "www.rbi.org.in",
-      "url": "https://www.rbi.org.in/"
-    },
-    {
-      "domain": "indiacode.gov.in",
-      "label": "www.indiacode.gov.in",
-      "url": "https://indiacode.gov.in"
-    },
-    {
-      "domain": "moef.gov.in",
-      "label": "www.moef.gov.in",
-      "url": "https://moef.gov.in/"
-    },
-    {
-      "domain": "commerce.gov.in",
-      "label": "www.commerce.gov.in",
-      "url": "https://www.commerce.gov.in/"
     },
     {
       "domain": "mohfw.gov.in",
@@ -97,6 +112,11 @@
       "url": "https://www.mod.gov.in/"
     },
     {
+      "domain": "commerce.gov.in",
+      "label": "www.commerce.gov.in",
+      "url": "https://www.commerce.gov.in/"
+    },
+    {
       "domain": "csharyana.gov.in",
       "label": "www.csharyana.gov.in",
       "url": "https://csharyana.gov.in/"
@@ -112,42 +132,203 @@
       "url": "https://www.sci.gov.in/"
     },
     {
-      "domain": "indiabudget.gov.in",
-      "label": "www.indiabudget.gov.in",
-      "url": "https://www.indiabudget.gov.in/"
-    },
-    {
       "domain": "greentribunal.gov.in",
       "label": "www.greentribunal.gov.in",
       "url": "https://www.greentribunal.gov.in/"
     }
   ],
   "short_notes_official_urls": [
+    "https://www.mospi.gov.in/",
+    "https://esankhyiki.mospi.gov.in/",
+    "https://www.rbi.org.in/",
     "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+    "https://indiacode.gov.in",
+    "https://www.indiabudget.gov.in/",
+    "https://moef.gov.in/",
     "https://www.india.gov.in/",
     "https://www.haryana.gov.in",
     "http://yas.gov.in/",
     "https://www.kheloindia.gov.in/",
     "https://agriwelfare.gov.in/",
+    "https://icar.org.in/",
     "https://www.meity.gov.in/",
     "https://www.dst.gov.in/",
     "https://www.education.gov.in/",
-    "https://www.rbi.org.in/",
-    "https://indiacode.gov.in",
-    "https://moef.gov.in/",
-    "https://www.commerce.gov.in/",
     "https://www.mohfw.gov.in/",
     "https://www.icmr.gov.in/",
     "https://www.mod.gov.in/",
+    "https://www.commerce.gov.in/",
     "https://csharyana.gov.in/",
     "https://haryanaassembly.gov.in/",
     "https://www.sci.gov.in/",
-    "https://www.indiabudget.gov.in/",
     "https://www.greentribunal.gov.in/"
   ],
   "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body, ministry, or official authority. It is made only for educational purposes. Always verify government schemes, policies, dates, and information through official government websites. We provide some links so you can verify information, and you can also verify information from other official government websites on your own.",
   "short_notes_disclaimer_hi": "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था, मंत्रालय या आधिकारिक प्राधिकरण का प्रतिनिधित्व नहीं करता है। यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, नीतियों, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट के माध्यम से पुष्टि करें। सुविधा के लिए हम कुछ लिंक देते हैं, और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं जानकारी सत्यापित कर सकते हैं।",
   "short_notes": [
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Economy & Policy",
+      "question": "What was India's Index of Industrial Production (IIP) growth rate in November 2026, according to the official government data released in December 2026?",
+      "question_hi": "दिसंबर 2026 में जारी आधिकारिक सरकारी आंकड़ों के अनुसार, नवंबर 2026 में भारत की औद्योगिक उत्पादन सूचकांक (IIP) की वृद्धि दर क्या थी?",
+      "answer": "2.8 percent",
+      "answer_hi": "2.8 प्रतिशत",
+      "text": "What was India's Index of Industrial Production (IIP) growth rate in November 2026, according to the official government data released in December 2026?",
+      "text_hi": "दिसंबर 2026 में जारी आधिकारिक सरकारी आंकड़ों के अनुसार, नवंबर 2026 में भारत की औद्योगिक उत्पादन सूचकांक (IIP) की वृद्धि दर क्या थी?",
+      "additional_facts": [
+        "The IIP growth rate slowed down significantly from a revised 14.2 percent recorded in October.",
+        "The deceleration was weighed down by contractions in core sectors such as fertilizers, cement, and energy output."
+      ],
+      "additional_facts_hi": [
+        "अक्टूबर में दर्ज संशोधित 14.2 प्रतिशत से IIP वृद्धि दर में काफी मंदी आई।",
+        "उर्वरक, सीमेंट और ऊर्जा उत्पादन जैसे कोर सेक्टरों में संकुचन के कारण इस मंदी का दबाव देखा गया।"
+      ],
+      "verified_sources": [],
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "question": "How many complaints were logged against digital lending apps on the RBI's SACHET portal between April and November 2026, as informed by the Union Finance Minister?",
+      "question_hi": "केंद्रीय वित्त मंत्री द्वारा दी गई जानकारी के अनुसार, अप्रैल से नवंबर 2026 के बीच आरबीआई के सचेत (SACHET) पोर्टल पर डिजिटल लोन ऐप्स के खिलाफ कुल कितनी शिकायतें दर्ज की गईं?",
+      "answer": "8,936 complaints",
+      "answer_hi": "8,936 शिकायतें",
+      "text": "How many complaints were logged against digital lending apps on the RBI's SACHET portal between April and November 2026, as informed by the Union Finance Minister?",
+      "text_hi": "केंद्रीय वित्त मंत्री द्वारा दी गई जानकारी के अनुसार, अप्रैल से नवंबर 2026 के बीच आरबीआई के सचेत (SACHET) पोर्टल पर डिजिटल लोन ऐप्स के खिलाफ कुल कितनी शिकायतें दर्ज की गईं?",
+      "additional_facts": [
+        "The portal had logged 3,965 complaints in 2024-25 and 2,298 in 2025-26 prior to the sharp increase.",
+        "The Reserve Bank of India previously revoked the licenses of eight NBFCs over guideline violations."
+      ],
+      "additional_facts_hi": [
+        "इस भारी वृद्धि से पहले पोर्टल पर 2024-25 में 3,965 और 2025-26 में 2,298 शिकायतें दर्ज की गई थीं।",
+        "भारतीय रिजर्व बैंक ने दिशा-निर्देशों के उल्लंघन के कारण पहले ही आठ एनबीएफसी के लाइसेंस रद्द कर दिए थे।"
+      ],
+      "verified_sources": [
+        "Economic Times",
+        "The Hindu",
+        "LiveMint"
+      ],
+      "cross_verified": true
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Governance & Policy",
+      "question": "Which legislative measure was introduced in the Lok Sabha in December 2026 to simplify compliance requirements and replace criminal prosecution for minor offences for tobacco cultivators?",
+      "question_hi": "दिसंबर 2026 में तंबाकू उत्पादकों के लिए अनुपालन आवश्यकताओं को सरल बनाने और मामूली अपराधों के लिए आपराधिक अभियोजन को बदलने के लिए लोकसभा में कौन सा विधायी उपाय पेश किया गया?",
+      "answer": "The Tobacco Board (Amendment) Bill",
+      "answer_hi": "तंबाकू बोर्ड (संशोधन) विधेयक",
+      "text": "Which legislative measure was introduced in the Lok Sabha in December 2026 to simplify compliance requirements and replace criminal prosecution for minor offences for tobacco cultivators?",
+      "text_hi": "दिसंबर 2026 में तंबाकू उत्पादकों के लिए अनुपालन आवश्यकताओं को सरल बनाने और मामूली अपराधों के लिए आपराधिक अभियोजन को बदलने के लिए लोकसभा में कौन सा विधायी उपाय पेश किया गया?",
+      "additional_facts": [
+        "The Bill aims to strengthen the Tobacco Board's governance framework.",
+        "It proposes replacing criminal penalties with civil penalties for technical and minor offences."
+      ],
+      "additional_facts_hi": [
+        "इस विधेयक का उद्देश्य तंबाकू बोर्ड के प्रशासनिक ढांचे को मजबूत करना है।",
+        "यह तकनीकी और मामूली अपराधों के लिए आपराधिक दंड के स्थान पर नागरिक दंड का प्रस्ताव करता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Governance & Policy",
+      "question": "Which key policy think tank recommended in December 2026 that states should collect all taxes on alcoholic beverages at the wholesale stage?",
+      "question_hi": "किस प्रमुख नीति थिंक टैंक ने दिसंबर 2026 में सिफारिश की कि राज्यों को मादक पेय पदार्थों पर सभी कर थोक स्तर पर एकत्रित करने चाहिए?",
+      "answer": "National Institute of Public Finance and Policy (NIPFP)",
+      "answer_hi": "नेशनल इंस्टीट्यूट ऑफ पब्लिक फाइनेंस एंड पॉलिसी (NIPFP)",
+      "text": "Which key policy think tank recommended in December 2026 that states should collect all taxes on alcoholic beverages at the wholesale stage?",
+      "text_hi": "किस प्रमुख नीति थिंक टैंक ने दिसंबर 2026 में सिफारिश की कि राज्यों को मादक पेय पदार्थों पर सभी कर थोक स्तर पर एकत्रित करने चाहिए?",
+      "additional_facts": [
+        "The proposal recommends collecting both state excise duty and sales tax at the wholesale level before retail distribution.",
+        "The measure is intended to streamline state-level taxation and prevent revenue leakages."
+      ],
+      "additional_facts_hi": [
+        "यह प्रस्ताव खुदरा वितरण से पहले थोक स्तर पर राज्य उत्पाद शुल्क और बिक्री कर दोनों को एकत्रित करने की सिफारिश करता है।",
+        "इस उपाय का उद्देश्य राज्य-स्तरीय कराधान को सुव्यवस्थित करना और राजस्व रिसाव को रोकना है।"
+      ],
+      "verified_sources": [
+        "LiveMint",
+        "The Hindu"
+      ],
+      "cross_verified": true
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Environment & Disasters",
+      "question": "An explosion at an illegal coal mine in December 2026 resulted in the deaths of eight workers primarily hailing from which neighboring state?",
+      "question_hi": "दिसंबर 2026 में एक अवैध कोयला खदान में हुए विस्फोट के कारण मुख्य रूप से किस पड़ोसी राज्य के आठ मजदूरों की मौत हो गई?",
+      "answer": "Assam",
+      "answer_hi": "असम",
+      "text": "An explosion at an illegal coal mine in December 2026 resulted in the deaths of eight workers primarily hailing from which neighboring state?",
+      "text_hi": "दिसंबर 2026 में एक अवैध कोयला खदान में हुए विस्फोट के कारण मुख्य रूप से किस पड़ोसी राज्य के आठ मजदूरों की मौत हो गई?",
+      "additional_facts": [
+        "The tragic incident occurred in Meghalaya, prompting multi-day rescue operations by authorities.",
+        "Local activist groups and pressure groups have demanded an independent judicial probe into the disaster."
+      ],
+      "additional_facts_hi": [
+        "यह दुखद घटना मेघालय में हुई, जिसके बाद अधिकारियों द्वारा कई दिनों तक बचाव अभियान चलाया गया।",
+        "स्थानीय दबाव समूहों और कार्यकर्ताओं ने इस आपदा की स्वतंत्र न्यायिक जांच की मांग की है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Labour & Employment",
+      "question": "Which railway employees' federation announced a nationwide protest week starting from January 4 to press for the restoration of the Old Pension Scheme (OPS)?",
+      "question_hi": "पुरानी पेंशन योजना (OPS) की बहाली की मांग को लेकर किस रेलवे कर्मचारी महासंघ ने 4 जनवरी से राष्ट्रव्यापी विरोध सप्ताह शुरू करने की घोषणा की है?",
+      "answer": "National Federation of Indian Railwaymen (NFIR)",
+      "answer_hi": "नेशनल फेडरेशन ऑफ इंडियन रेलवेमैन (NFIR)",
+      "text": "Which railway employees' federation announced a nationwide protest week starting from January 4 to press for the restoration of the Old Pension Scheme (OPS)?",
+      "text_hi": "पुरानी पेंशन योजना (OPS) की बहाली की मांग को लेकर किस रेलवे कर्मचारी महासंघ ने 4 जनवरी से राष्ट्रव्यापी विरोध सप्ताह शुरू करने की घोषणा की है?",
+      "additional_facts": [
+        "Other demands include creating additional posts to maintain newly developed railway assets and halting outsourcing.",
+        "The protest seeks to address growing concerns regarding workforce management in the railways."
+      ],
+      "additional_facts_hi": [
+        "अन्य मांगों में नव-विकसित रेलवे संपत्तियों के रखरखाव के लिए अतिरिक्त पदों का सृजन और आउटसोर्सिंग रोकना शामिल है।",
+        "इस विरोध प्रदर्शन का उद्देश्य रेलवे में कार्यबल प्रबंधन से संबंधित बढ़ती चिंताओं का समाधान करना है।"
+      ],
+      "verified_sources": [
+        "The Hindu",
+        "Indian Express"
+      ],
+      "cross_verified": true
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Awards & Honors",
+      "question": "Which district in Andhra Pradesh won the first prize in the South Zone at the 7th National Water Awards for its water body restoration efforts?",
+      "question_hi": "जल निकायों के पुनरुद्धार के प्रयासों के लिए 7वें राष्ट्रीय जल पुरस्कार में दक्षिण क्षेत्र में किस जिले ने प्रथम पुरस्कार जीता?",
+      "answer": "Annamayya district",
+      "answer_hi": "अन्नमय्या जिला",
+      "text": "Which district in Andhra Pradesh won the first prize in the South Zone at the 7th National Water Awards for its water body restoration efforts?",
+      "text_hi": "जल निकायों के पुनरुद्धार के प्रयासों के लिए 7वें राष्ट्रीय जल पुरस्कार में दक्षिण क्षेत्र में किस जिले ने प्रथम पुरस्कार जीता?",
+      "additional_facts": [
+        "The district restored 962 water bodies, raising groundwater levels by 8.59 metres within five months.",
+        "Nellore Corporation also won the National Water Award for the best urban local body in the South Zone."
+      ],
+      "additional_facts_hi": [
+        "जिले ने 962 जल निकायों को पुनर्जीवित किया, जिससे पांच महीनों के भीतर भूजल स्तर 8.59 मीटर बढ़ गया।",
+        "नेल्लोर निगम ने भी दक्षिण क्षेत्र में सर्वश्रेष्ठ शहरी स्थानीय निकाय का राष्ट्रीय जल पुरस्कार जीता।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
     {
       "date": "28 Dec 2026",
       "region": "India",
@@ -609,27 +790,6 @@
     },
     {
       "date": "27 Dec 2026",
-      "region": "India",
-      "category": "Economy & Policy",
-      "question": "According to PM Narendra Modi's final 'Mann Ki Baat' broadcast of 2026, what was India's overall economic growth rate and total export value recorded during the year?",
-      "question_hi": "2026 के प्रधानमंत्री नरेंद्र मोदी के अंतिम 'Mann Ki Baat' प्रसारण के अनुसार, वर्ष के दौरान भारत की समग्र आर्थिक विकास दर और कुल निर्यात मूल्य कितना दर्ज किया गया?",
-      "answer": "8% overall economic growth and total exports of $860 billion (approximately ₹80 lakh crore)",
-      "answer_hi": "8% समग्र आर्थिक विकास और कुल निर्यात $860 बिलियन (लगभग ₹80 लाख करोड़)",
-      "text": "According to PM Narendra Modi's final 'Mann Ki Baat' broadcast of 2026, what was India's overall economic growth rate and total export value recorded during the year?",
-      "text_hi": "2026 के प्रधानमंत्री नरेंद्र मोदी के अंतिम 'Mann Ki Baat' प्रसारण के अनुसार, वर्ष के दौरान भारत की समग्र आर्थिक विकास दर और कुल निर्यात मूल्य कितना दर्ज किया गया?",
-      "additional_facts": [
-        "Prime Minister Narendra Modi also highlighted a robust 4.5% agriculture growth rate during the 2026 year-end address.",
-        "The milestone reflects India's post-pandemic economic resilience and expansion in global trade."
-      ],
-      "additional_facts_hi": [
-        "प्रधान मंत्री नरेंद्र मोदी ने 2026 के वर्ष के अंत के संबोधन के दौरान 4.5% की मजबूत कृषि विकास दर पर भी प्रकाश डाला।",
-        "यह मील का पत्थर महामारी के बाद भारत के आर्थिक लचीलेपन और वैश्विक व्यापार में विस्तार को दर्शाता है।"
-      ],
-      "verified_sources": [],
-      "cross_verified": false
-    },
-    {
-      "date": "27 Dec 2026",
       "region": "Haryana",
       "category": "Economy & Governance",
       "question": "Which district administration in Haryana initiated action to seal and attach 68 properties over unpaid property tax amounting to ₹9.35 crore?",
@@ -1087,12 +1247,12 @@
       "date": "27 Dec 2026",
       "region": "Haryana",
       "category": "Appointments",
-      "question": "Who has been officially appointed to the post of Vice President of the Badminton Association of India (BAI) (headquartered in New Delhi, affiliated with BWF and Badminton Asia), strengthening Haryana's representation in national sports administration?",
-      "question_hi": "राष्ट्रीय खेल प्रशासन में हरियाणा के प्रतिनिधित्व को मजबूत करते हुए भारतीय बैडमिंटन संघ (BAI) (मुख्यालय नई दिल्ली, BWF और बैडमिंटन एशिया से संबद्ध) के उपाध्यक्ष पद पर किसे आधिकारिक तौर पर नियुक्त किया गया है?",
+      "question": "Who has been officially appointed to the post of Vice President of the Badminton Association of India (BAI) (headquartered in New Delhi, affiliated with BWF and Badminton Asia), strengthening administrative representation in national sports administration?",
+      "question_hi": "राष्ट्रीय खेल प्रशासन में प्रशासनिक प्रतिनिधित्व को मजबूत करते हुए भारतीय बैडमिंटन संघ (BAI) (मुख्यालय नई दिल्ली, BWF और बैडमिंटन एशिया से संबद्ध) के उपाध्यक्ष पद पर किसे आधिकारिक तौर पर नियुक्त किया गया है?",
       "answer": "Ajayanand (Ajay) Singhania, Vice President of the Badminton Association of India (BAI) and General Secretary of the Haryana Badminton Association",
       "answer_hi": "अजयानंद (अजय) सिंघनिया, उपाध्यक्ष, भारतीय बैडमिंटन संघ (BAI) और महासचिव, हरियाणा बैडमिंटन संघ",
-      "text": "Who has been officially appointed to the post of Vice President of the Badminton Association of India (BAI) (headquartered in New Delhi, affiliated with BWF and Badminton Asia), strengthening Haryana's representation in national sports administration?",
-      "text_hi": "राष्ट्रीय खेल प्रशासन में हरियाणा के प्रतिनिधित्व को मजबूत करते हुए भारतीय बैडमिंटन संघ (BAI) (मुख्यालय नई दिल्ली, BWF और बैडमिंटन एशिया से संबद्ध) के उपाध्यक्ष पद पर किसे आधिकारिक तौर पर नियुक्त किया गया है?",
+      "text": "Who has been officially appointed to the post of Vice President of the Badminton Association of India (BAI) (headquartered in New Delhi, affiliated with BWF and Badminton Asia), strengthening administrative representation in national sports administration?",
+      "text_hi": "राष्ट्रीय खेल प्रशासन में प्रशासनिक प्रतिनिधित्व को मजबूत करते हुए भारतीय बैडमिंटन संघ (BAI) (मुख्यालय नई दिल्ली, BWF और बैडमिंटन एशिया से संबद्ध) के उपाध्यक्ष पद पर किसे आधिकारिक तौर पर नियुक्त किया गया है?",
       "additional_facts": [
         "Ajay Singhania holds dual administrative responsibilities as the Vice President of the Badminton Association of India (BAI) and General Secretary of the Haryana Badminton Association.",
         "The Badminton Association of India (BAI) is the apex national governing body for badminton in India, headquartered in New Delhi and affiliated with the Badminton World Federation (BWF) and Badminton Asia."
@@ -4343,6 +4503,425 @@
     },
     {
       "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "FICCI Survey Projects India's FY27 GDP Growth at 7.5% with Inflation at 5.3%",
+      "title_hi": "फिक्की सर्वेक्षण ने वित्त वर्ष 27 के लिए भारत की जीडीपी वृद्धि 7.5% और मुद्रास्फीति 5.3% रहने का अनुमान लगाया",
+      "details": "• Event Date & Context: 28 Dec 2026 — Federation of Indian Chambers of Commerce and Industry (FICCI) released its latest economic outlook survey, pegging India's Gross Domestic Product (GDP) growth for the current fiscal year (FY27) at 7.5%.\n• Major Highlights & Figures: Industry and services sectors are forecast to drive the economic expansion, whereas agriculture is projected to grow at a modest 2.5%. Economists surveyed anticipate consumer price inflation to average 5.3% for the fiscal year, noting that price pressures may experience short-term upward movement before easing.\n• Significance / Impact: The projections reflect resilient domestic demand despite global headwinds, tariff pressures, and volatile commodity cycles, though monetary policy vigilance remains critical.\n• Exam Point: FICCI surveys serve as key macroeconomic indicators for UPSC and state civil services examinations to gauge industry sentiment.\n• Additional Facts:\n➤ FICCI projects India's GDP growth at 7.5% for FY27.\n➤ Consumer price inflation is anticipated to average 5.3% for FY27.\n➤ Agriculture is projected to grow at a modest 2.5% while industry and services drive expansion.\n• Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — भारतीय वाणिज्य एवं उद्योग महासंघ (फिक्की) ने अपना नवीनतम आर्थिक दृष्टिकोण सर्वेक्षण जारी किया, जिसमें चालू वित्त वर्ष (FY27) के लिए भारत के सकल घरेलू उत्पाद (GDP) की वृद्धि दर 7.5% रहने का अनुमान लगाया गया है।\n• प्रमुख तथ्य व आँकड़े: उद्योग और सेवा क्षेत्रों के आर्थिक विस्तार को गति देने का अनुमान है, जबकि कृषि क्षेत्र की वृद्धि 2.5% रहने का अनुमान लगाया गया है। सर्वेक्षण में शामिल अर्थशास्त्रियों ने चालू वित्त वर्ष के लिए उपभोक्ता मूल्य मुद्रास्फीति औसतन 5.3% रहने की उम्मीद जताई है।\n• महत्व व प्रभाव: ये अनुमान वैश्विक बाधाओं और अस्थिर कमोडिटी चक्रों के बावजूद मजबूत घरेलू मांग को दर्शाते हैं।\n• परीक्षा बिंदु: फिक्की सर्वेक्षण संघ और राज्य लोक सेवा आयोग की परीक्षाओं के लिए प्रमुख व्यापक आर्थिक संकेतक हैं।\n• अतिरिक्त तथ्य:\n➤ फिक्की ने वित्त वर्ष 27 के लिए भारत की जीडीपी वृद्धि 7.5% रहने का अनुमान लगाया है।\n➤ वित्त वर्ष 27 के लिए उपभोक्ता मूल्य मुद्रास्फीति औसतन 5.3% रहने की उम्मीद है।\n➤ कृषि क्षेत्र की वृद्धि 2.5% रहने का अनुमान लगाया गया है जबकि उद्योग और सेवा क्षेत्र विस्तार को गति देंगे।\n• आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
+      "lang_hi": "फिक्की सर्वेक्षण ने वित्त वर्ष 27 के लिए भारत की जीडीपी वृद्धि 7.5% और मुद्रास्फीति 5.3% रहने का अनुमान लगाया",
+      "additional_facts": [
+        "FICCI projects India's GDP growth at 7.5% for FY27.",
+        "Consumer price inflation is anticipated to average 5.3% for FY27.",
+        "Agriculture is projected to grow at a modest 2.5% while industry and services drive expansion."
+      ],
+      "additional_facts_hi": [
+        "फिक्की ने वित्त वर्ष 27 के लिए भारत की जीडीपी वृद्धि 7.5% रहने का अनुमान लगाया है।",
+        "वित्त वर्ष 27 के लिए उपभोक्ता मूल्य मुद्रास्फीति औसतन 5.3% रहने की उम्मीद है।",
+        "कृषि क्षेत्र की वृद्धि 2.5% रहने का अनुमान लगाया गया है जबकि उद्योग और सेवा क्षेत्र विस्तार को गति देंगे।"
+      ],
+      "official_source_url": "https://agriwelfare.gov.in/",
+      "official_source_domain": "agriwelfare.gov.in",
+      "official_source_urls": [
+        "https://agriwelfare.gov.in/",
+        "https://icar.org.in/",
+        "https://www.commerce.gov.in/"
+      ],
+      "official_source_domains": [
+        "agriwelfare.gov.in",
+        "icar.org.in",
+        "commerce.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        },
+        {
+          "domain": "icar.org.in",
+          "label": "www.icar.org.in",
+          "url": "https://icar.org.in/"
+        },
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
+      "verified_sources": [
+        "Economic Times",
+        "The Hindu"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "RBI SACHET Portal Receives 8,936 Complaints Against Digital Lending Apps",
+      "title_hi": "आरबीआई के सचेत पोर्टल पर डिजिटल लोन ऐप्स के खिलाफ 8,936 शिकायतें प्राप्त हुईं",
+      "details": "• Event Date & Context: 28 Dec 2026 — Union Finance Minister Nirmala Sitharaman informed Parliament that the Reserve Bank of India's (RBI) SACHET portal logged 8,936 complaints against digital lending applications between April and November 2026.\n• Major Highlights & Figures: Complaints regarding unauthorized and predatory lending apps have surged compared to previous years, with the portal recording 3,965 complaints in 2024-25 and 2,298 in 2025-26 prior to the sharp increase. Consequently, the RBI has revoked the licenses of eight Non-Banking Financial Companies (NBFCs) for violating regulatory guidelines.\n• Significance / Impact: The steep rise highlights growing consumer vulnerability in the digital finance ecosystem, prompting stricter regulatory enforcement and tighter compliance norms by financial authorities.\n• Exam Point: SACHET portal is a vital RBI initiative for lodging complaints against illegal deposit-taking and unauthorized lending entities.\n• Additional Facts:\n➤ RBI's SACHET portal received 8,936 complaints against digital lending apps between April and November 2026.\n➤ The RBI revoked the licenses of eight Non-Banking Financial Companies (NBFCs) for regulatory violations.\n➤ Union Finance Minister Nirmala Sitharaman presented the data regarding the digital lending complaints in Parliament.\n• Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — केंद्रीय वित्त मंत्री निर्मला सीतारमण ने संसद को सूचित किया कि भारतीय रिजर्व बैंक (RBI) के सचेत (SACHET) पोर्टल पर अप्रैल से नवंबर 2026 के बीच डिजिटल लोन ऐप के खिलाफ 8,936 शिकायतें दर्ज की गईं।\n• प्रमुख तथ्य व आँकड़े: अनधिकृत ऋण ऐप से संबंधित शिकायतों में पिछले वर्षों की तुलना में भारी वृद्धि हुई है। पोर्टल ने 2024-25 में 3,965 और 2025-26 में 2,298 शिकायतें दर्ज की थीं। इसके परिणामस्वरूप, आरबीआई ने नियामक दिशानिर्देशों का उल्लंघन करने के लिए आठ एनबीएफसी के लाइसेंस रद्द कर दिए हैं।\n• महत्व व प्रभाव: यह तेज वृद्धि डिजिटल वित्तीय पारिस्थितिकी तंत्र में बढ़ती उपभोक्ता संवेदनशीलता को उजागर करती है।\n• परीक्षा बिंदु: सचेत पोर्टल अवैध जमा स्वीकार करने वाली और अनधिकृत ऋण देने वाली संस्थाओं के खिलाफ शिकायत दर्ज करने के लिए आरबीआई की एक महत्वपूर्ण पहल है।\n• अतिरिक्त तथ्य:\n➤ अप्रैल से नवंबर 2026 के बीच आरबीआई के सचेत पोर्टल पर डिजिटल लोन ऐप के खिलाफ 8,936 शिकायतें प्राप्त हुईं।\n➤ आरबीआई ने नियामक उल्लंघनों के कारण आठ एनबीएफसी के लाइसेंस रद्द कर दिए हैं।\n➤ केंद्रीय वित्त मंत्री निर्मला सीतारमण ने संसद में डिजिटल ऋण शिकायतों से संबंधित आंकड़े प्रस्तुत किए।\n• आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "आरबीआई के सचेत पोर्टल पर डिजिटल लोन ऐप्स के खिलाफ 8,936 शिकायतें प्राप्त हुईं",
+      "additional_facts": [
+        "RBI's SACHET portal received 8,936 complaints against digital lending apps between April and November 2026.",
+        "The RBI revoked the licenses of eight Non-Banking Financial Companies (NBFCs) for regulatory violations.",
+        "Union Finance Minister Nirmala Sitharaman presented the data regarding the digital lending complaints in Parliament."
+      ],
+      "additional_facts_hi": [
+        "अप्रैल से नवंबर 2026 के बीच आरबीआई के सचेत पोर्टल पर डिजिटल लोन ऐप के खिलाफ 8,936 शिकायतें प्राप्त हुईं।",
+        "आरबीआई ने नियामक उल्लंघनों के कारण आठ एनबीएफसी के लाइसेंस रद्द कर दिए हैं।",
+        "केंद्रीय वित्त मंत्री निर्मला सीतारमण ने संसद में डिजिटल ऋण शिकायतों से संबंधित आंकड़े प्रस्तुत किए।"
+      ],
+      "official_source_url": "https://www.rbi.org.in/",
+      "official_source_domain": "rbi.org.in",
+      "official_source_urls": [
+        "https://www.rbi.org.in/",
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "rbi.org.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "verified_sources": [
+        "Economic Times",
+        "The Hindu",
+        "LiveMint"
+      ],
+      "source_verification_count": 3,
+      "cross_verified": true
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Governance & Policy",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Tobacco Board Amendment Bill Introduced in Lok Sabha to Ease Farmer Compliance",
+      "title_hi": "किसानों के अनुपालन को आसान बनाने के लिए लोकसभा में तंबाकू बोर्ड संशोधन विधेयक पेश",
+      "details": "• Event Date & Context: 28 Dec 2026 — The Tobacco Board (Amendment) Bill was officially introduced in the Lok Sabha to streamline regulatory frameworks and reduce compliance burdens on tobacco cultivators.\n• Major Highlights & Figures: The legislative measure aims to strengthen the overall governance structure of the Tobacco Board, simplify procedural compliance requirements, and decriminalize minor and technical offenses by replacing criminal prosecution with appropriate civil penalties.\n• Significance / Impact: The amendment shifts regulatory philosophy towards ease of doing business for agricultural producers, minimizing harassment from petty procedural infractions while upholding core quality standards.\n• Exam Point: Statutory bodies like the Tobacco Board operate under specific legislative acts; amendments altering penal provisions are frequent highlights in polity and governance sections.\n• Additional Facts:\n➤ The Tobacco Board (Amendment) Bill was introduced in the Lok Sabha on December 28, 2026.\n➤ The amendment aims to decriminalize minor and technical offenses by replacing criminal prosecution with civil penalties.\n➤ The legislative measure is designed to ease procedural compliance burdens and foster ease of doing business for tobacco cultivators.\n• Official Website: https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — तंबाकू उत्पादकों पर नियामक ढांचे को सुव्यवस्थित करने और अनुपालन के बोझ को कम करने के लिए लोकसभा में तंबाकू बोर्ड (संशोधन) विधेयक आधिकारिक तौर पर पेश किया गया।\n• प्रमुख तथ्य व आँकड़े: इस विधायी उपाय का उद्देश्य तंबाकू बोर्ड की समग्र शासन संरचना को मजबूत करना, प्रक्रियात्मक अनुपालन आवश्यकताओं को सरल बनाना और मामूली तथा तकनीकी अपराधों के लिए आपराधिक अभियोजन को उचित नागरिक दंड से बदलना है।\n• महत्व व प्रभाव: यह संशोधन कृषि उत्पादकों के लिए व्यवसाय करने में आसानी की ओर विनियामक दृष्टिकोण को स्थानांतरित करता है।\n• परीक्षा बिंदु: तंबाकू बोर्ड जैसे सांविधिक निकाय विशिष्ट विधायी अधिनियमों के तहत काम करते हैं; दंडात्मक प्रावधानों में बदलाव करने वाले संशोधन परीक्षाओं में पूछे जाते हैं।\n• अतिरिक्त तथ्य:\n➤ तंबाकू बोर्ड (संशोधन) विधेयक 28 दिसंबर 2026 को लोकसभा में पेश किया गया।\n➤ इस संशोधन का उद्देश्य आपराधिक अभियोजन को नागरिक दंड से बदलकर मामूली और तकनीकी अपराधों को अपराध की श्रेणी से बाहर करना है।\n➤ इस विधायी उपाय का उद्देश्य प्रक्रियात्मक अनुपालन के बोझ को कम करना और तंबाकू उत्पादकों के लिए व्यवसाय सुगमता को बढ़ावा देना है।\n• आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "lang_hi": "किसानों के अनुपालन को आसान बनाने के लिए लोकसभा में तंबाकू बोर्ड संशोधन विधेयक पेश",
+      "additional_facts": [
+        "The Tobacco Board (Amendment) Bill was introduced in the Lok Sabha on December 28, 2026.",
+        "The amendment aims to decriminalize minor and technical offenses by replacing criminal prosecution with civil penalties.",
+        "The legislative measure is designed to ease procedural compliance burdens and foster ease of doing business for tobacco cultivators."
+      ],
+      "additional_facts_hi": [
+        "तंबाकू बोर्ड (संशोधन) विधेयक 28 दिसंबर 2026 को लोकसभा में पेश किया गया।",
+        "इस संशोधन का उद्देश्य आपराधिक अभियोजन को नागरिक दंड से बदलकर मामूली और तकनीकी अपराधों को अपराध की श्रेणी से बाहर करना है।",
+        "इस विधायी उपाय का उद्देश्य प्रक्रियात्मक अनुपालन के बोझ को कम करना और तंबाकू उत्पादकों के लिए व्यवसाय सुगमता को बढ़ावा देना है।"
+      ],
+      "official_source_url": "https://www.greentribunal.gov.in/",
+      "official_source_domain": "greentribunal.gov.in",
+      "official_source_urls": [
+        "https://www.greentribunal.gov.in/",
+        "https://agriwelfare.gov.in/",
+        "https://icar.org.in/"
+      ],
+      "official_source_domains": [
+        "greentribunal.gov.in",
+        "agriwelfare.gov.in",
+        "icar.org.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "greentribunal.gov.in",
+          "label": "www.greentribunal.gov.in",
+          "url": "https://www.greentribunal.gov.in/"
+        },
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        },
+        {
+          "domain": "icar.org.in",
+          "label": "www.icar.org.in",
+          "url": "https://icar.org.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Economy & Infrastructure",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "India's Industrial Output Growth Slows Down to 2.8% in November",
+      "title_hi": "नवंबर में भारत की औद्योगिक उत्पादन वृद्धि धीमी होकर 2.8% पर आई",
+      "details": "• Event Date & Context: 28 Dec 2026 — Government data released indicated that India's Index of Industrial Production (IIP) growth slowed significantly to 2.8% in November, down from a revised 14.2% recorded in October.\n• Major Highlights & Figures: The deceleration was primarily driven by manufacturing and mining sectors losing momentum, alongside core sector growth slowing down to 4.5%. Key infrastructure segments, including fertilizers, cement, and energy output, registered noticeable contractions during the month.\n• Significance / Impact: The sharp month-on-month contraction signals uneven industrial recovery and necessitates targeted fiscal and monetary interventions to sustain core economic momentum.\n• Exam Point: IIP and core sector growth figures are critical high-frequency indicators tracked extensively for national economic evaluations.\n• Additional Facts:\n➤ India's Index of Industrial Production (IIP) growth slowed down to 2.8% in November.\n➤ October's IIP growth was revised at 14.2% before the sharp contraction in November.\n➤ Core sector growth slowed down to 4.5% with contractions in fertilizers, cement, and energy output.\n• Official Website: https://www.indiabudget.gov.in/, https://www.mospi.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — जारी सरकारी आंकड़ों के अनुसार, नवंबर में भारत की औद्योगिक उत्पादन सूचकांक (IIP) की वृद्धि दर धीमी होकर 2.8% रह गई, जो अक्टूबर में दर्ज संशोधित 14.2% से काफी कम है।\n• प्रमुख तथ्य व आँकड़े: इस मंदी का मुख्य कारण विनिर्माण और खनन क्षेत्रों का गति खोना था, साथ ही कोर सेक्टर की वृद्धि दर भी धीमी होकर 4.5% रह गई। इस महीने उर्वरक, सीमेंट और ऊर्जा उत्पादन सहित प्रमुख बुनियादी ढांचा खंडों में उल्लेखनीय संकुचन दर्ज किया गया।\n• महत्व व प्रभाव: महीने-दर-महीने हुआ यह तीव्र संकुचन असमान औद्योगिक सुधार का संकेत देता है और मुख्य आर्थिक गति को बनाए रखने के लिए लक्षित राजकोषीय हस्तक्षेप की मांग करता है।\n• परीक्षा बिंदु: IIP और कोर सेक्टर के आंकड़े राष्ट्रीय आर्थिक मूल्यांकन के लिए ट्रैक किए जाने वाले महत्वपूर्ण उच्च-आवृत्ति संकेतक हैं।\n• अतिरिक्त तथ्य:\n➤ नवंबर में भारत की औद्योगिक उत्पादन सूचकांक (IIP) की वृद्धि धीमी होकर 2.8% रह गई।\n➤ नवंबर में आई भारी गिरावट से पहले अक्टूबर की IIP वृद्धि को संशोधित कर 14.2% किया गया था।\n➤ उर्वरक, सीमेंट और ऊर्जा उत्पादन में संकुचन के साथ कोर सेक्टर की वृद्धि धीमी होकर 4.5% रह गई।\n• आधिकारिक वेबसाइट: https://www.indiabudget.gov.in/, https://www.mospi.gov.in/",
+      "lang_hi": "नवंबर में भारत की औद्योगिक उत्पादन वृद्धि धीमी होकर 2.8% पर आई",
+      "additional_facts": [
+        "India's Index of Industrial Production (IIP) growth slowed down to 2.8% in November.",
+        "October's IIP growth was revised at 14.2% before the sharp contraction in November.",
+        "Core sector growth slowed down to 4.5% with contractions in fertilizers, cement, and energy output."
+      ],
+      "additional_facts_hi": [
+        "नवंबर में भारत की औद्योगिक उत्पादन सूचकांक (IIP) की वृद्धि धीमी होकर 2.8% रह गई।",
+        "नवंबर में आई भारी गिरावट से पहले अक्टूबर की IIP वृद्धि को संशोधित कर 14.2% किया गया था।",
+        "उर्वरक, सीमेंट और ऊर्जा उत्पादन में संकुचन के साथ कोर सेक्टर की वृद्धि धीमी होकर 4.5% रह गई।"
+      ],
+      "official_source_url": "https://www.indiabudget.gov.in/",
+      "official_source_domain": "indiabudget.gov.in",
+      "official_source_urls": [
+        "https://www.indiabudget.gov.in/",
+        "https://www.mospi.gov.in/"
+      ],
+      "official_source_domains": [
+        "indiabudget.gov.in",
+        "mospi.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "indiabudget.gov.in",
+          "label": "www.indiabudget.gov.in",
+          "url": "https://www.indiabudget.gov.in/"
+        },
+        {
+          "domain": "mospi.gov.in",
+          "label": "www.mospi.gov.in",
+          "url": "https://www.mospi.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.indiabudget.gov.in/, https://www.mospi.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.indiabudget.gov.in/, https://www.mospi.gov.in/",
+      "verified_sources": [
+        "LiveMint",
+        "Economic Times"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Governance & Policy",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "NIPFP Think Tank Recommends Wholesale-Stage Tax Collection on Alcoholic Beverages",
+      "title_hi": "एनआईपीएफपी थिंक टैंक ने मादक पेय पदार्थों पर थोक स्तर पर कर संग्रह की सिफारिश की",
+      "details": "• Event Date & Context: 28 Dec 2026 — The National Institute of Public Finance and Policy (NIPFP), a key policy think tank, recommended reforming the taxation mechanism on alcoholic beverages across states.\n• Major Highlights & Figures: The proposal suggests that state governments should collect all applicable taxes on alcohol—including state excise duty and sales tax—at the wholesale stage before releasing stocks for retail distribution.\n• Significance / Impact: Implementing wholesale-stage collection aims to plug revenue leakages, streamline tax administration, curb tax evasion, and simplify enforcement for state excise departments.\n• Exam Point: Fiscal federalism, state excise duties (List II of Seventh Schedule), and tax administration reforms are core topics for public administration and economy papers.\n• Additional Facts:\n➤ NIPFP recommended collecting all applicable taxes on alcoholic beverages at the wholesale stage.\n➤ The proposed wholesale-stage collection covers both state excise duty and sales tax.\n➤ State excise duties fall under List II (State List) of the Seventh Schedule of the Indian Constitution.\n• Official Website: https://www.indiabudget.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — एक प्रमुख नीति थिंक टैंक, नेशनल इंस्टीट्यूट ऑफ पब्लिक फाइनेंस एंड पॉलिसी (NIPFP) ने राज्यों में मादक पेय पदार्थों पर कराधान तंत्र में सुधार की सिफारिश की है।\n• प्रमुख तथ्य व आँकड़े: इस प्रस्ताव में सुझाव दिया गया है कि राज्य सरकारों को खुदरा वितरण के लिए स्टॉक जारी करने से पहले थोक स्तर पर शराब पर लागू सभी करों—राज्य उत्पाद शुल्क और बिक्री कर सहित—को एकत्र करना चाहिए।\n• महत्व व प्रभाव: थोक-चरण संग्रह लागू करने का उद्देश्य राजस्व रिसाव को रोकना, कर प्रशासन को सुव्यवस्थित करना और कर चोरी पर अंकुश लगाना है।\n• परीक्षा बिंदु: राजकोषीय संघवाद, राज्य उत्पाद शुल्क (सातवीं अनुसूची की सूची II) और कर प्रशासन सुधार लोक प्रशासन और अर्थशास्त्र पत्रों के लिए मुख्य विषय हैं।\n• अतिरिक्त तथ्य:\n➤ एनआईपीएफपी ने थोक स्तर पर मादक पेय पदार्थों पर सभी लागू कर एकत्र करने की सिफारिश की है।\n➤ प्रस्तावित थोक-चरण संग्रह में राज्य उत्पाद शुल्क और बिक्री कर दोनों शामिल हैं।\n➤ राज्य उत्पाद शुल्क भारतीय संविधान की सातवीं अनुसूची की सूची II (राज्य सूची) के अंतर्गत आता है।\n• आधिकारिक वेबसाइट: https://www.indiabudget.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "एनआईपीएफपी थिंक टैंक ने मादक पेय पदार्थों पर थोक स्तर पर कर संग्रह की सिफारिश की",
+      "additional_facts": [
+        "NIPFP recommended collecting all applicable taxes on alcoholic beverages at the wholesale stage.",
+        "The proposed wholesale-stage collection covers both state excise duty and sales tax.",
+        "State excise duties fall under List II (State List) of the Seventh Schedule of the Indian Constitution."
+      ],
+      "additional_facts_hi": [
+        "एनआईपीएफपी ने थोक स्तर पर मादक पेय पदार्थों पर सभी लागू कर एकत्र करने की सिफारिश की है।",
+        "प्रस्तावित थोक-चरण संग्रह में राज्य उत्पाद शुल्क और बिक्री कर दोनों शामिल हैं।",
+        "राज्य उत्पाद शुल्क भारतीय संविधान की सातवीं अनुसूची की सूची II (राज्य सूची) के अंतर्गत आता है।"
+      ],
+      "official_source_url": "https://www.indiabudget.gov.in/",
+      "official_source_domain": "indiabudget.gov.in",
+      "official_source_urls": [
+        "https://www.indiabudget.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "indiabudget.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "indiabudget.gov.in",
+          "label": "www.indiabudget.gov.in",
+          "url": "https://www.indiabudget.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.indiabudget.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.indiabudget.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "LiveMint",
+        "Economic Times",
+        "The Hindu"
+      ],
+      "source_verification_count": 3,
+      "cross_verified": true
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Environment & Disasters",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Eight Assam Workers Killed in Explosion at Illegal Meghalaya Coal Mine",
+      "title_hi": "अवैध मेघालय कोयला खदान में हुए विस्फोट में असम के आठ मजदूरों की मौत",
+      "details": "• Event Date & Context: 28 Dec 2026 — A tragic explosion at an illegal coal mine in Meghalaya resulted in the deaths of eight workers hailing from Assam, triggering rescue operations and widespread condemnation.\n• Major Highlights & Figures: Rescue workers and local authorities reported that the death toll could potentially rise to 18 as search operations continued into the third successive day. Three individuals were arrested in connection with the blast, while local pressure groups demanded an independent judicial probe.\n• Significance / Impact: The incident brings back focus on the rampant persistence of illegal rat-hole mining in the region despite judicial bans, posing severe safety and humanitarian concerns.\n• Exam Point: National Green Tribunal (NGT) bans on rat-hole mining in Meghalaya and interstate labor safety regulations are crucial for environmental governance questions.\n• Additional Facts:\n➤ Eight workers from Assam died in an explosion at an illegal coal mine in Meghalaya.\n➤ Three individuals were arrested in connection with the fatal blast.\n➤ The incident highlights the continued presence of illegal rat-hole mining despite judicial bans by the National Green Tribunal (NGT).\n• Official Website: https://www.mod.gov.in/, https://moef.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — मेघालय में एक अवैध कोयला खदान में हुए एक भीषण विस्फोट में असम के आठ मजदूरों की मौत हो गई, जिससे बचाव अभियान शुरू हो गया है और व्यापक निंदा हुई है।\n• प्रमुख तथ्य व आँकड़े: बचाव कर्मियों और स्थानीय अधिकारियों ने बताया कि तीसरे दिन भी खोज अभियान जारी रहने के कारण मरने वालों की संख्या बढ़कर 18 तक पहुंच सकती है। इस विस्फोट के संबंध में तीन लोगों को गिरफ्तार किया गया है।\n• महत्व व प्रभाव: यह घटना न्यायिक प्रतिबंधों के बावजूद इस क्षेत्र में अवैध रैट-होल माइनिंग के बढ़ते चलन पर ध्यान आकर्षित करती है, जिससे गंभीर सुरक्षा चिंताएं पैदा होती हैं।\n• परीक्षा बिंदु: मेघालय में रैट-होल माइनिंग पर राष्ट्रीय हरित अधिकरण (NGT) के प्रतिबंध और अंतर-राज्यीय श्रम सुरक्षा नियम पर्यावरण शासन के प्रश्नों के लिए महत्वपूर्ण हैं।\n• अतिरिक्त तथ्य:\n➤ मेघालय में एक अवैध कोयला खदान में हुए विस्फोट में असम के आठ मजदूरों की मौत हो गई।\n➤ इस घातक विस्फोट के संबंध में तीन व्यक्तियों को गिरफ्तार किया गया है।\n➤ यह घटना राष्ट्रीय हरित अधिकरण (NGT) के न्यायिक प्रतिबंधों के बावजूद अवैध रैट-होल माइनिंग के जारी रहने को उजागर करती है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://moef.gov.in/",
+      "lang_hi": "अवैध मेघालय कोयला खदान में हुए विस्फोट में असम के आठ मजदूरों की मौत",
+      "additional_facts": [
+        "Eight workers from Assam died in an explosion at an illegal coal mine in Meghalaya.",
+        "Three individuals were arrested in connection with the fatal blast.",
+        "The incident highlights the continued presence of illegal rat-hole mining despite judicial bans by the National Green Tribunal (NGT)."
+      ],
+      "additional_facts_hi": [
+        "मेघालय में एक अवैध कोयला खदान में हुए विस्फोट में असम के आठ मजदूरों की मौत हो गई।",
+        "इस घातक विस्फोट के संबंध में तीन व्यक्तियों को गिरफ्तार किया गया है।",
+        "यह घटना राष्ट्रीय हरित अधिकरण (NGT) के न्यायिक प्रतिबंधों के बावजूद अवैध रैट-होल माइनिंग के जारी रहने को उजागर करती है।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/",
+        "https://moef.gov.in/"
+      ],
+      "official_source_domains": [
+        "mod.gov.in",
+        "moef.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.mod.gov.in/, https://moef.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://moef.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Governance & Policy",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "National Federation of Indian Railwaymen Announces Nationwide Protest Week from January 4",
+      "title_hi": "नेशनल फेडरेशन ऑफ इंडियन रेलवेमैन ने 4 जनवरी से राष्ट्रव्यापी विरोध सप्ताह की घोषणा की",
+      "details": "• Event Date & Context: 28 Dec 2026 — The National Federation of Indian Railwaymen (NFIR) declared a nationwide protest week starting January 4 to press for multiple labor and operational demands.\n• Major Highlights & Figures: The union's core demands include the immediate restoration of the Old Pension Scheme (OPS) for railway employees, the creation of additional sanctioned posts to maintain newly developed railway assets and operate new services, and a complete halt to outsourcing in critical maintenance sectors.\n• Significance / Impact: The upcoming protest highlights persistent labor friction regarding pension security and workforce augmentation amid rapid modernization and expansion of Indian Railways.\n• Exam Point: Civil service aspirants must note labor union structures, pension policy debates (OPS vs NPS), and infrastructural workforce management in public utilities.\n• Additional Facts:\n➤ The National Federation of Indian Railwaymen (NFIR) announced a nationwide protest week starting January 4.\n➤ Core demands include the immediate restoration of the Old Pension Scheme (OPS) for railway employees.\n➤ The union demanded a complete halt to outsourcing in critical railway maintenance sectors.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — नेशनल फेडरेशन ऑफ इंडियन रेलवेमैन (NFIR) ने कई श्रम और परिचालन मांगों को मनवाने के लिए 4 जनवरी से राष्ट्रव्यापी विरोध सप्ताह शुरू करने की घोषणा की है।\n• प्रमुख तथ्य व आँकड़े: संघ की मुख्य मांगों में रेलवे कर्मचारियों के लिए पुरानी पेंशन योजना (OPS) की तत्काल बहाली, नए विकसित रेलवे परिसंपत्तियों के रखरखाव और नई सेवाओं के संचालन के लिए अतिरिक्त पदों का सृजन, तथा महत्वपूर्ण रखरखाव क्षेत्रों में आउटसोर्सिंग पर पूर्ण रोक शामिल है।\n• महत्व व प्रभाव: आगामी विरोध प्रदर्शन भारतीय रेलवे के तेजी से आधुनिकीकरण और विस्तार के बीच पेंशन सुरक्षा और कार्यबल वृद्धि को लेकर निरंतर श्रम असंतोष को उजागर करता है।\n• परीक्षा बिंदु: सिविल सेवा अभ्यर्थियों को सार्वजनिक उपक्रमों में श्रम संघ संरचनाओं, पेंशन नीति बहसों (OPS बनाम NPS) और कार्यबल प्रबंधन पर ध्यान देना चाहिए।\n• अतिरिक्त तथ्य:\n➤ नेशनल फेडरेशन ऑफ इंडियन रेलवेमैन (NFIR) ने 4 जनवरी से राष्ट्रव्यापी विरोध सप्ताह शुरू करने की घोषणा की है।\n➤ प्रमुख मांगों में रेलवे कर्मचारियों के लिए पुरानी पेंशन योजना (OPS) की तत्काल बहाली शामिल है।\n➤ संघ ने महत्वपूर्ण रेलवे रखरखाव क्षेत्रों में आउटसोर्सिंग पर पूर्ण रोक लगाने की मांग की है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
+      "lang_hi": "नेशनल फेडरेशन ऑफ इंडियन रेलवेमैन ने 4 जनवरी से राष्ट्रव्यापी विरोध सप्ताह की घोषणा की",
+      "additional_facts": [
+        "The National Federation of Indian Railwaymen (NFIR) announced a nationwide protest week starting January 4.",
+        "Core demands include the immediate restoration of the Old Pension Scheme (OPS) for railway employees.",
+        "The union demanded a complete halt to outsourcing in critical railway maintenance sectors."
+      ],
+      "additional_facts_hi": [
+        "नेशनल फेडरेशन ऑफ इंडियन रेलवेमैन (NFIR) ने 4 जनवरी से राष्ट्रव्यापी विरोध सप्ताह शुरू करने की घोषणा की है।",
+        "प्रमुख मांगों में रेलवे कर्मचारियों के लिए पुरानी पेंशन योजना (OPS) की तत्काल बहाली शामिल है।",
+        "संघ ने महत्वपूर्ण रेलवे रखरखाव क्षेत्रों में आउटसोर्सिंग पर पूर्ण रोक लगाने की मांग की है।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.mod.gov.in/"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "mod.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
       "region": "Haryana",
       "category": "Employment & Governance",
       "source_badge": "CA",
@@ -4391,10 +4970,11 @@
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
       "verified_sources": [
+        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "28 Dec 2026",
@@ -4610,10 +5190,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4665,8 +5243,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -4726,10 +5306,11 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.meity.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "28 Dec 2026",
@@ -4850,10 +5431,11 @@
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "28 Dec 2026",
@@ -5138,9 +5720,12 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
-      "cross_verified": false,
+      "verified_sources": [
+        "The Hindu",
+        "Economic Times"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "24 Dec 2026",
       "merged_updated": true
     },
@@ -5265,7 +5850,7 @@
       "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "Economic Times"
       ],
       "source_verification_count": 1,
       "cross_verified": false,
@@ -5320,10 +5905,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5445,10 +6028,11 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "27 Dec 2026",
@@ -5568,8 +6152,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5683,10 +6269,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5925,10 +6509,11 @@
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
+        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "27 Dec 2026",
@@ -5987,10 +6572,11 @@
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "27 Dec 2026",
@@ -6049,10 +6635,11 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "27 Dec 2026",
@@ -6229,10 +6816,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://www.haryana.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://www.haryana.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "25 Dec 2026"
@@ -6293,10 +6878,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026",
       "merged_updated": true
@@ -6472,8 +7055,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "question": "Which Indian cueist scripted history by defeating Min Sithu Tun to win the Asian Billiards title in Bangkok in December 2026 to complete a rare Grand Slam?",
       "question_hi": "दिसंबर 2026 में बैंकॉक में मिन सिथु तुन को हराकर एशियाई बिलियर्ड्स का खिताब जीतकर दुर्लभ ग्रैंड स्लैम पूरा करने वाले भारतीय क्यू खिलाड़ी कौन हैं?",
@@ -6588,10 +7173,11 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "26 Dec 2026",
@@ -6647,8 +7233,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6705,10 +7293,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6767,10 +7353,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6830,10 +7414,11 @@
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "26 Dec 2026",
@@ -6947,10 +7532,11 @@
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "26 Dec 2026",
@@ -7009,10 +7595,11 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "26 Dec 2026",
@@ -7188,10 +7775,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.commerce.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "26 Dec 2026",
@@ -7238,8 +7826,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -7289,10 +7879,11 @@
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
+        "Indian Express",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "26 Dec 2026",
@@ -7346,10 +7937,11 @@
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "26 Dec 2026",
@@ -7457,10 +8049,11 @@
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.education.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/, https://www.meity.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true,
       "event_date": "25 Dec 2026"
     },
@@ -7514,9 +8107,12 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.indiabudget.gov.in/, https://www.niti.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.indiabudget.gov.in/, https://www.niti.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
-      "cross_verified": false,
+      "verified_sources": [
+        "Economic Times",
+        "The Hindu"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "25 Dec 2026",
       "merged_updated": true
     },
@@ -7577,10 +8173,11 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
       "verified_sources": [
+        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true,
       "event_date": "25 Dec 2026"
     },
@@ -7639,10 +8236,11 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true,
       "event_date": "25 Dec 2026",
       "question": "What is the penalty mandated by the Reserve Bank of India (RBI HQ: Mumbai; Governor: Shaktikanta Das) in December 2026 for delayed failed digital payment reversals, and what was the five-year low figure for bank loan write-offs in FY 2025-26?",
@@ -7942,8 +8540,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -8053,8 +8653,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -8230,10 +8832,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "25 Dec 2026"
     },
     {
@@ -8285,10 +8888,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -8404,8 +9005,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -8466,10 +9069,11 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "25 Dec 2026"
     },
     {
@@ -8525,10 +9129,11 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.indiabudget.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.indiabudget.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true,
       "event_date": "24 Dec 2026"
     },
@@ -8586,10 +9191,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "24 Dec 2026"
@@ -8651,10 +9254,12 @@
       "official_source_label": "Official Website: https://prms.prharyana.gov.in/, https://moef.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://prms.prharyana.gov.in/, https://moef.gov.in/, https://www.haryana.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 3,
+      "cross_verified": true,
       "merged_updated": true,
       "event_date": "24 Dec 2026",
       "question": "What are the key financial outlays announced by Haryana Chief Minister Nayab Singh Saini during the pre-budget consultations and infrastructure announcements in December 2026?",
@@ -8837,8 +9442,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -8896,8 +9503,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -8957,10 +9566,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -9014,7 +9621,7 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.commerce.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "LiveMint"
       ],
       "source_verification_count": 1,
       "cross_verified": false,
@@ -9181,8 +9788,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -9236,10 +9845,11 @@
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://moef.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "24 Dec 2026"
     },
     {
@@ -9292,10 +9902,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.indiabudget.gov.in/",
       "verified_sources": [
+        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "24 Dec 2026"
     },
     {
@@ -9355,10 +9966,11 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "verified_sources": [
+        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "24 Dec 2026"
     },
     {
@@ -9411,10 +10023,11 @@
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
+        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "24 Dec 2026"
     },
     {
@@ -9469,8 +10082,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026",
       "merged_updated": true
@@ -9594,10 +10209,11 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
+        "Indian Express",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true,
       "event_date": "23 Dec 2026"
     },
@@ -9657,10 +10273,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://prms.prharyana.gov.in/, https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://prms.prharyana.gov.in/, https://www.haryana.gov.in, https://www.mohfw.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -9720,8 +10334,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -9950,10 +10566,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "23 Dec 2026"
     },
     {
@@ -10068,10 +10685,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -10243,8 +10858,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -10297,8 +10914,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -10352,10 +10971,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "23 Dec 2026"
     },
     {
@@ -10473,10 +11093,11 @@
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
+        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "23 Dec 2026"
     },
     {
@@ -10662,10 +11283,11 @@
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true,
       "event_date": "22 Dec 2026"
     },
@@ -10789,8 +11411,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "22 Dec 2026"
@@ -10852,10 +11476,12 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 3,
+      "cross_verified": true,
       "merged_updated": true,
       "event_date": "22 Dec 2026"
     },
@@ -10980,10 +11606,11 @@
       "official_source_label": "Official Website: https://www.indiabudget.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.indiabudget.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true,
       "event_date": "22 Dec 2026"
     },
@@ -11108,10 +11735,11 @@
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "22 Dec 2026"
     },
     {
@@ -11170,8 +11798,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
@@ -11232,10 +11862,11 @@
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "22 Dec 2026"
     },
     {
@@ -11360,10 +11991,11 @@
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://moef.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "22 Dec 2026"
     },
     {
@@ -11535,10 +12167,11 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.indiabudget.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "22 Dec 2026"
     },
     {
@@ -11661,10 +12294,12 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 3,
+      "cross_verified": true,
       "event_date": "22 Dec 2026"
     },
     {
@@ -11779,8 +12414,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
@@ -12006,10 +12643,12 @@
       "official_source_label": "Official Website: https://www.mohua.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohua.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "LiveMint",
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 3,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -12024,6 +12663,111 @@
       ],
       "merged_updated": true,
       "event_date": "25 Dec 2026"
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Economy & Trade",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Motor Vehicles Amendment Bill 2026: Regulatory Overhaul for Drivers and Electric Mobility",
+      "title_hi": "मोटर वाहन संशोधन विधेयक 2026: चालकों और इलेक्ट्रिक मोबिलिटी के लिए विनियामक बदलाव",
+      "details": "• Event Date & Context: 28 Dec 2026 — • Overview: The Motor Vehicles Amendment Bill 2026 introduces a comprehensive framework to modernize road safety and integrate electric mobility into the national transport ecosystem.\n• Key Provisions: \n1. Electric Mobility: Individuals aged 16 and older are permitted to operate electric vehicles with a power output of up to 1,500 watts and a maximum speed of 40 kmph.\n2. Driver Licensing: The bill mandates stricter driver checks. Repeat traffic offenders face the risk of permanent license cancellation.\n3. Age-Based Testing: Drivers aged 75 and above, as well as those with a history of multiple traffic challans, may be subjected to mandatory re-testing of driving skills.\n• Policy Objective: The legislation aims to balance the rapid adoption of electric vehicles with enhanced road safety protocols, addressing the rise in traffic violations through stricter enforcement and technological integration.\n• Official Website: http://morth.gov.in/, https://sansad.in/ls, http://yas.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — • अवलोकन: मोटर वाहन संशोधन विधेयक 2026 सड़क सुरक्षा को आधुनिक बनाने और इलेक्ट्रिक मोबिलिटी को राष्ट्रीय परिवहन पारिस्थितिकी तंत्र में एकीकृत करने के लिए एक व्यापक ढांचा पेश करता है।\n• प्रमुख प्रावधान:\n1. इलेक्ट्रिक मोबिलिटी: 16 वर्ष और उससे अधिक आयु के व्यक्तियों को 1,500 वाट तक की शक्ति और 40 किमी प्रति घंटे की अधिकतम गति वाले इलेक्ट्रिक वाहन चलाने की अनुमति दी गई है।\n2. ड्राइविंग लाइसेंस: विधेयक में चालकों की सख्त जांच का प्रावधान है। बार-बार यातायात नियमों का उल्लंघन करने वालों को स्थायी रूप से लाइसेंस रद्द होने का सामना करना पड़ सकता है।\n3. आयु-आधारित परीक्षण: 75 वर्ष और उससे अधिक आयु के चालकों, साथ ही कई चालान के इतिहास वाले लोगों को अनिवार्य रूप से ड्राइविंग कौशल का पुन: परीक्षण देना पड़ सकता है।\n• नीतिगत उद्देश्य: इस कानून का उद्देश्य सड़क सुरक्षा प्रोटोकॉल को मजबूत करते हुए इलेक्ट्रिक वाहनों को तेजी से अपनाना है, ताकि सख्त प्रवर्तन और तकनीकी एकीकरण के माध्यम से यातायात उल्लंघनों में कमी लाई जा सके।\n• आधिकारिक वेबसाइट: http://morth.gov.in/, https://sansad.in/ls, http://yas.gov.in/",
+      "lang_hi": "मोटर वाहन संशोधन विधेयक 2026: चालकों और इलेक्ट्रिक मोबिलिटी के लिए विनियामक बदलाव",
+      "official_source_url": "http://morth.gov.in/",
+      "official_source_domain": "morth.gov.in",
+      "official_source_urls": [
+        "http://morth.gov.in/",
+        "https://sansad.in/ls",
+        "http://yas.gov.in/"
+      ],
+      "official_source_domains": [
+        "morth.gov.in",
+        "sansad.in",
+        "yas.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "morth.gov.in",
+          "label": "www.morth.gov.in",
+          "url": "http://morth.gov.in/"
+        },
+        {
+          "domain": "sansad.in",
+          "label": "www.sansad.in",
+          "url": "https://sansad.in/ls"
+        },
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: http://morth.gov.in/, https://sansad.in/ls, http://yas.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://morth.gov.in/, https://sansad.in/ls, http://yas.gov.in/",
+      "verified_sources": [
+        "The Hindu",
+        "Economic Times"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true,
+      "is_pib": false,
+      "no_word_cap": true
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Governance & Infrastructure",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Status of UDAN Scheme and Regional Connectivity: Parliamentary Disclosure",
+      "title_hi": "उड़ान (UDAN) योजना और क्षेत्रीय कनेक्टिविटी की स्थिति: संसदीय प्रकटीकरण",
+      "details": "• Event Date & Context: 28 Dec 2026 — • Parliamentary Disclosure: The Union Government informed the Rajya Sabha regarding the current status of the Regional Connectivity Scheme (RCS-UDAN).\n• Key Statistics:\n1. Discontinued Routes: A total of 191 UDAN routes have been discontinued due to various operational and commercial viability issues.\n2. Underutilized Infrastructure: 18 airports, constructed at a total cost of ₹708 crore, currently have no scheduled commercial flights operating from them.\n• Context: The disclosure highlights the challenges in maintaining regional air connectivity in smaller towns, emphasizing the gap between infrastructure creation and operational sustainability in the aviation sector.\n• Official Website: https://www.civilaviation.gov.in/, https://www.mod.gov.in/, https://www.education.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — • संसदीय प्रकटीकरण: केंद्र सरकार ने राज्यसभा को क्षेत्रीय कनेक्टिविटी योजना (RCS-UDAN) की वर्तमान स्थिति के बारे में सूचित किया।\n• प्रमुख आँकड़े:\n1. बंद किए गए मार्ग: विभिन्न परिचालन और व्यावसायिक व्यवहार्यता मुद्दों के कारण कुल 191 उड़ान मार्गों को बंद कर दिया गया है।\n2. कम उपयोग वाला बुनियादी ढांचा: 708 करोड़ रुपये की कुल लागत से निर्मित 18 हवाई अड्डों से वर्तमान में कोई भी निर्धारित वाणिज्यिक उड़ान संचालित नहीं हो रही है।\n• संदर्भ: यह प्रकटीकरण छोटे शहरों में क्षेत्रीय हवाई कनेक्टिविटी बनाए रखने में आने वाली चुनौतियों को उजागर करता है, जो विमानन क्षेत्र में बुनियादी ढांचे के निर्माण और परिचालन स्थिरता के बीच के अंतर पर जोर देता है।\n• आधिकारिक वेबसाइट: https://www.civilaviation.gov.in/, https://www.mod.gov.in/, https://www.education.gov.in/",
+      "lang_hi": "उड़ान (UDAN) योजना और क्षेत्रीय कनेक्टिविटी की स्थिति: संसदीय प्रकटीकरण",
+      "official_source_url": "https://www.civilaviation.gov.in/",
+      "official_source_domain": "civilaviation.gov.in",
+      "official_source_urls": [
+        "https://www.civilaviation.gov.in/",
+        "https://www.mod.gov.in/",
+        "https://www.education.gov.in/"
+      ],
+      "official_source_domains": [
+        "civilaviation.gov.in",
+        "mod.gov.in",
+        "education.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "civilaviation.gov.in",
+          "label": "www.civilaviation.gov.in",
+          "url": "https://www.civilaviation.gov.in/"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.civilaviation.gov.in/, https://www.mod.gov.in/, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.civilaviation.gov.in/, https://www.mod.gov.in/, https://www.education.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "28 Dec 2026",
@@ -12211,8 +12955,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -12262,10 +13008,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://nha.gov.in/, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://nha.gov.in/, https://www.mohfw.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -12314,10 +13061,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -12366,10 +13114,11 @@
       "official_source_label": "Official Website: https://presidentofindia.nic.in/, https://awards.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://presidentofindia.nic.in/, https://awards.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "additional_facts": [
         "The National Bravery Awards are presented annually to children who display remarkable acts of bravery and selfless sacrifice.",
         "The awards are managed by the Indian Council for Child Welfare (ICCW)."
@@ -12387,10 +13136,10 @@
       "category": "Sports & Achievements",
       "source_badge": "CA",
       "is_long_form": true,
-      "title": "Sourav Kothari Clinches Asian Billiards Title to Complete Rare Grand Slam",
-      "title_hi": "सौरव कोठारी ने एशियाई बिलियर्ड्स का खिताब जीतकर दुर्लभ ग्रैंड स्लैम पूरा किया",
-      "details": "• Key Event Date(s) & Timeline: On 26 December 2026, Indian cueist Sourav Kothari secured the prestigious Asian Billiards title in Bangkok, Thailand, defeating Myanmar's Min Sithu Tun in a high-stakes final match.\n• Background & Context: With this remarkable victory in Bangkok, Sourav Kothari scripted history by becoming only the second Indian cueist ever—and joining an elite global club—to achieve a rare and coveted Billiards Grand Slam, matching the legendary feat previously accomplished only by Pankaj Advani.\n• Key Provisions, Figures & Category Breakdown: Kothari's comprehensive campaign in the tournament culminated in a stellar victory over Myanmar's Min Sithu Tun. The Grand Slam sweep encapsulates victories across national, continental, and world championships in the sport.\n• Institutional, Policy & Legal Linkages: The achievement highlights India's sustained dominance in cue sports on international platforms, supported by the Billiards and Snooker Federation of India (BSFI), operating under the aegis of the Ministry of Youth Affairs and Sports, Government of India.\n• Regional & Sectoral Impact: Elevates the global standing of Indian cue sports, inspiring a new generation of players across the country to pursue non-cricket disciplines at the highest level.\n• Additional Points: Kothari joins Pankaj Advani as the only Indians to hold this complete set of titles, cementing his legacy among the immortals of world cue sports.\n• Exam Perspective: Important for questions related to major international sports championships, Indian sports personalities, and multi-discipline achievements in 2026.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, http://yas.gov.in/",
-      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: 26 दिसंबर 2026 को, भारतीय क्यू खिलाड़ी सौरव कोठारी ने बैंकॉक, थाईलैंड में म्यांमार के मिन सिथु टुन को हराकर प्रतिष्ठित एशियाई बिलियर्ड्स खिताब अपने नाम किया।\n• पृष्ठभूमि एवं संदर्भ: बैंकॉक में इस शानदार जीत के साथ, सौरव कोठारी ने इतिहास रच दिया और बिलियर्ड्स में दुर्लभ और प्रतिष्ठित ग्रैंड स्लैम पूरा करने वाले केवल दूसरे भारतीय क्यू खिलाड़ी बन गए, जिससे उन्होंने महान पंकज आडवाणी के पिछले रिकॉर्ड की बराबरी कर ली।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: कोठारी ने म्यांमार के मिन सिथु टुन को फाइनल मुकाबले में पराजित किया। यह ग्रैंड स्लैम राष्ट्रीय, महाद्वीपीय और विश्व स्तर की प्रतियोगिताओं में शीर्ष खिताबों की एक श्रृंखला का प्रतीक है।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: यह उपलब्धि भारत सरकार के युवा मामले और खेल मंत्रालय के तत्वावधान में कार्यरत बिलियर्ड्स एंड स्नूकर फेडरेशन ऑफ इंडिया (BSFI) जैसे निकायों के समर्थन के साथ अंतरराष्ट्रीय मंचों पर क्यू स्पोर्ट्स में भारत के निरंतर प्रभुत्व को उजागर करती है।\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: यह जीत देश भर में गैर-क्रिकेट खेलों को उच्च स्तर पर अपनाने के लिए युवा खिलाड़ियों को प्रेरित करती है।\n• अतिरिक्त बिंदु: कोठारी, पंकज आडवाणी के साथ इस विशिष्ट क्लब में शामिल होने वाले दूसरे भारतीय बन गए हैं।\n• परीक्षा दृष्टिकोण: वर्ष 2026 की प्रमुख अंतरराष्ट्रीय खेल प्रतियोगिताओं और भारतीय खेल हस्तियों से संबंधित प्रश्नों के लिए अत्यंत महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, http://yas.gov.in/",
+      "title": "Sourav Kothari Completes Billiards Grand Slam at 2026 Asian Billiards Championship",
+      "title_hi": "सौरव कोठारी ने 2026 एशियाई बिलियर्ड्स चैंपियनशिप में बिलियर्ड्स ग्रैंड स्लैम पूरा किया",
+      "details": "• Event Date & Context: 26 Dec 2026 — • Event: Asian Billiards Championship 2026 held in Bangkok, Thailand.\n• Result: Sourav Kothari (India) defeated Min Sithu Tun (Myanmar) to win the Gold medal.\n• Significance: Kothari became the second Indian to achieve the Billiards Grand Slam, joining Pankaj Advani.\n• Oversight: The tournament is governed by the Asian Confederation of Billiard Sports (ACBS) and supported by the Billiards and Snooker Federation of India (BSFI).\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, http://yas.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — • आयोजन: बैंकॉक, थाईलैंड में आयोजित एशियाई बिलियर्ड्स चैंपियनशिप 2026।\n• परिणाम: सौरव कोठारी (भारत) ने मिन सिथु टुन (म्यांमार) को हराकर स्वर्ण पदक जीता।\n• महत्व: कोठारी पंकज आडवाणी के बाद बिलियर्ड्स ग्रैंड स्लैम हासिल करने वाले दूसरे भारतीय बने।\n• निगरानी: टूर्नामेंट एशियाई परिसंघ बिलियर्ड स्पोर्ट्स (ACBS) द्वारा शासित है और बिलियर्ड्स एंड स्नूकर फेडरेशन ऑफ इंडिया (BSFI) द्वारा समर्थित है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, http://yas.gov.in/",
       "lang_hi": "सौरव कोठari ने एशियाई बिलियर्ड्स का खिताब जीतकर दुर्लभ ग्रैंड स्लैम पूरा किया",
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_domain": "pib.gov.in",
@@ -12429,15 +13178,19 @@
       "source_verification_count": 0,
       "cross_verified": false,
       "additional_facts": [
-        "Sourav Kothari defeated Myanmar's Min Sithu Tun in the final to claim the Asian Billiards title in Bangkok, Thailand on December 26, 2026.",
-        "The Billiards and Snooker Federation of India (BSFI) oversees cue sports in the country and is affiliated with the International Billiards and Snooker Federation (IBSF)."
+        "The Billiards Grand Slam includes victories in National, Continental, and World Championship titles.",
+        "The Billiards and Snooker Federation of India (BSFI) is the national governing body affiliated with the International Billiards and Snooker Federation (IBSF)."
       ],
       "additional_facts_hi": [
-        "सौरव कोठारी ने 26 दिसंबर 2026 को बैंकॉक, थाईलैंड में एशियाई बिलियर्ड्स खिताब जीतने के लिए फाइनल में म्यांमार के मिन सिथु टुन को हराया।",
-        "बिल्डियर्ड्स एंड स्नूकर फेडरेशन ऑफ इंडिया (BSFI) देश में क्यू स्पोर्ट्स की देखरेख करता है और इंटरनेशनल बिलियर्ड्स एंड स्नूकर फेडरेशन (IBSF) से संबद्ध है।"
+        "बिलियर्ड्स ग्रैंड स्लैम में राष्ट्रीय, महाद्वीपीय और विश्व चैंपियनशिप के खिताब जीतना शामिल है।",
+        "बिलियर्ड्स एंड स्नूकर फेडरेशन ऑफ इंडिया (BSFI) इंटरनेशनल बिलियर्ड्स एंड स्नूकर फेडरेशन (IBSF) से संबद्ध राष्ट्रीय शासी निकाय है।"
       ],
       "is_pib": false,
-      "no_word_cap": true
+      "no_word_cap": true,
+      "question": "Which Indian cueist completed a rare Billiards Grand Slam by winning the Asian Billiards title in 2026?",
+      "question_hi": "किस भारतीय क्यू खिलाड़ी ने 2026 में एशियाई बिलियर्ड्स खिताब जीतकर दुर्लभ बिलियर्ड्स ग्रैंड स्लैम पूरा किया?",
+      "answer": "Sourav Kothari (India) completed the Billiards Grand Slam by defeating Min Sithu Tun (Myanmar) in the final of the Asian Billiards Championship held in Bangkok, Thailand, on December 26, 2026.",
+      "answer_hi": "सौरव कोठारी (भारत) ने 26 दिसंबर 2026 को बैंकॉक, थाईलैंड में आयोजित एशियाई बिलियर्ड्स चैंपियनशिप के फाइनल में मिन सिथु टुन (म्यांमार) को हराकर बिलियर्ड्स ग्रैंड स्लैम पूरा किया।"
     },
     {
       "date": "26 Dec 2026",
@@ -12445,10 +13198,10 @@
       "category": "Awards & Honours",
       "source_badge": "CA",
       "is_long_form": true,
-      "title": "President of India Confers Pradhan Mantri Rashtriya Bal Puraskar 2026 on 22 Exceptional Children",
-      "title_hi": "भारत की राष्ट्रपति ने 22 असाधारण बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 प्रदान किया",
-      "details": "• Key Event Date & Timeline: The Pradhan Mantri Rashtriya Bal Puraskar 2026 was formally presented by the President of India on 26 Dec 2026 at New Delhi, honoring extraordinary achievements of young minds across the nation.\n• Background & Context: Instituted by the Ministry of Women and Child Development, the award recognizes children residing in India who exhibit exceptional abilities and outstanding accomplishments in fields such as bravery, art and culture, environment, innovation, science and technology, social service, and sports.\n• Key Provisions, Figures & Category Breakdown: A total of 22 children from diverse states and Union Territories were selected for the prestigious 2026 edition after rigorous screening by a national selection committee. The award comprises a cash prize of Rs 1,00,000, a medal, and a certificate.\n• Institutional, Policy & Legal Linkages: Administered under the aegis of the Ministry of Women and Child Development, Government of India, highlighting national commitment towards child rights, talent nurturing, and youthful leadership.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: नई दिल्ली में भारत की राष्ट्रपति द्वारा 26 दिसंबर 2026 को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 प्रदान किए गए, जिसमें देश भर के प्रतिभावान बच्चों को सम्मानित किया गया।\n• पृष्ठभूमि एवं संदर्भ: महिला एवं बाल विकास मंत्रालय द्वारा स्थापित यह पुरस्कार उन बच्चों को मान्यता देता है जो वीरता, कला और संस्कृति, पर्यावरण, नवाचार, विज्ञान और प्रौद्योगिकी, समाज सेवा और खेल जैसे क्षेत्रों में असाधारण क्षमता और उत्कृष्ट प्रदर्शन करते हैं।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: राष्ट्रीय चयन समिति द्वारा कठोर जांच के बाद 2026 संस्करण के लिए देश के विभिन्न राज्यों और केंद्र शासित प्रदेशों से कुल 22 बच्चों का चयन किया गया। इस पुरस्कार में 1,00,000 रुपये का नकद पुरस्कार, एक पदक और एक प्रमाण पत्र शामिल है।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: यह भारत सरकार के महिला एवं बाल विकास मंत्रालय के तत्वावधान में प्रशासित होता है, जो बाल अधिकारों और प्रतिभा को पोषित करने की राष्ट्रीय प्रतिबद्धता को दर्शाता है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "title": "Pradhan Mantri Rashtriya Bal Puraskar 2026",
+      "title_hi": "प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026",
+      "details": "• Event Date & Context: 26 Dec 2026 — • Awarding Body: Ministry of Women and Child Development, Government of India.\n• Award Components: Each recipient receives a cash prize of Rs 1,00,000, a medal, and a certificate.\n• Eligibility: Children aged 5-18 years exhibiting excellence in bravery, art, culture, environment, innovation, science, technology, social service, and sports.\n• Selection Process: Candidates are selected by a National Selection Committee based on rigorous screening of nominations.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — • पुरस्कार निकाय: महिला एवं बाल विकास मंत्रालय, भारत सरकार।\n• पुरस्कार घटक: प्रत्येक प्राप्तकर्ता को 1,00,000 रुपये का नकद पुरस्कार, एक पदक और एक प्रमाण पत्र मिलता है।\n• पात्रता: 5-18 वर्ष की आयु के बच्चे जो वीरता, कला, संस्कृति, पर्यावरण, नवाचार, विज्ञान, प्रौद्योगिकी, समाज सेवा और खेल में उत्कृष्टता प्रदर्शित करते हैं।\n• चयन प्रक्रिया: उम्मीदवारों का चयन नामांकन की कठोर जांच के आधार पर एक राष्ट्रीय चयन समिति द्वारा किया जाता है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "lang_hi": "भारत की राष्ट्रपति ने 22 असाधारण बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 प्रदान किया",
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_domain": "pib.gov.in",
@@ -12484,20 +13237,25 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "additional_facts": [
-        "The Pradhan Mantri Rashtriya Bal Puraskar carries a cash prize of Rs 1,00,000, a medal, and a certificate for each awardee, conferred by the President of India at New Delhi.",
-        "The award categories span bravery, art and culture, environment, innovation, science and technology, social service, and sports, administered by the Ministry of Women and Child Development, Government of India."
+        "The award recognizes exceptional achievements of children across seven distinct categories.",
+        "The Ministry of Women and Child Development administers the award to promote child rights and talent nurturing."
       ],
       "additional_facts_hi": [
-        "प्रधानमंत्री राष्ट्रीय बाल पुरस्कार के तहत प्रत्येक पुरस्कार विजेता को भारत की राष्ट्रपति द्वारा नई दिल्ली में 1,00,000 रुपये का नकद पुरस्कार, एक पदक और एक प्रमाण पत्र प्रदान किया जाता है।",
-        "यह पुरस्कार वीरता, कला और संस्कृति, पर्यावरण, नवाचार, विज्ञान और प्रौद्योगिकी, समाज सेवा और खेल श्रेणियों में भारत सरकार के महिला एवं बाल विकास मंत्रालय द्वारा प्रदान किया जाता है।"
+        "यह पुरस्कार सात अलग-अलग श्रेणियों में बच्चों की असाधारण उपलब्धियों को मान्यता देता है।",
+        "महिला एवं बाल विकास मंत्रालय बाल अधिकारों और प्रतिभा को बढ़ावा देने के लिए इस पुरस्कार का संचालन करता है।"
       ],
       "is_pib": false,
-      "no_word_cap": true
+      "no_word_cap": true,
+      "question": "How many children were conferred the Pradhan Mantri Rashtriya Bal Puraskar 2026 by the President of India?",
+      "question_hi": "भारत की राष्ट्रपति द्वारा कितने बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 से सम्मानित किया गया?",
+      "answer": "A total of 22 children were conferred the Pradhan Mantri Rashtriya Bal Puraskar 2026 by the President of India in New Delhi on December 26, 2026.",
+      "answer_hi": "26 दिसंबर 2026 को नई दिल्ली में भारत की राष्ट्रपति द्वारा कुल 22 बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 से सम्मानित किया गया।"
     },
     {
       "date": "26 Dec 2026",
@@ -12543,10 +13301,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.pmindia.gov.in/en/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.pmindia.gov.in/en/, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -12649,10 +13405,11 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -12702,10 +13459,11 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -12754,10 +13512,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://csharyana.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://csharyana.gov.in/, https://www.haryana.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -12917,8 +13676,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.isro.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.isro.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -13075,10 +13836,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "verified_sources": [
+        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "event_date": "25 Dec 2026"
@@ -13181,10 +13943,11 @@
       "official_source_label": "Official Website: https://prms.prharyana.gov.in/, https://www.haryana.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://prms.prharyana.gov.in/, https://www.haryana.gov.in/, https://moef.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -13242,10 +14005,11 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
+        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -13302,10 +14066,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "event_date": "23 Dec 2026"
@@ -13401,10 +14166,12 @@
       "official_source_label": "Official Website: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "Economic Times",
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 3,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -13424,10 +14191,10 @@
       "category": "Sports",
       "source_badge": "CA",
       "is_long_form": true,
-      "title": "Khelo India Youth Games 2026: Closing Ceremony, Performance Overview and Medal Tally",
-      "title_hi": "खेलो इंडिया यूथ गेम्स 2026: समापन समारोह, प्रदर्शन अवलोकन और पदक तालिका",
-      "details": "• Event Date & Context: 22 Dec 2026 — The 2026 edition of the Khelo India Youth Games (KIYG) hosted by Telangana concluded under the aegis of the Ministry of Youth Affairs and Sports, Government of India.\n• Presidential Address: President Droupadi Murmu presided over the closing ceremony, emphasizing that 'our daughters can accomplish anything' and urging parents to provide unwavering support for girls in sports.\n• Championship & State Performance: Maharashtra maintained its leading position by clinching the championship title, while host state Telangana crossed the 40-medal mark as confirmed by Chief Minister A. Revanth Reddy.\n• Future Roadmap & Infrastructure: Chief Minister A. Revanth Reddy announced the establishment of the 'Young India Sports University' in Telangana to groom future Olympic medallists and host international-standard sporting events.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — भारत सरकार के युवा मामले और खेल मंत्रालय के तत्वावधान में तेलंगाना द्वारा आयोजित खेलो इंडिया यूथ गेम्स (KIYG) का 2026 संस्करण संपन्न हुआ।\n• राष्ट्रपति का संबोधन: राष्ट्रपति द्रौपदी मुर्मू ने समापन समारोह की अध्यक्षता की, जिसमें उन्होंने इस बात पर जोर दिया कि 'हमारी बेटियां कुछ भी हासिल कर सकती हैं'।\n• चैंपियनशिप और राज्य प्रदर्शन: महाराष्ट्र ने चैंपियनशिप खिताब जीतकर अपना शीर्ष स्थान बरकरार रखा, जबकि मुख्यमंत्री ए. रेवंत रेड्डी ने पुष्टि की कि मेजबान राज्य तेलंगाना ने 40 से अधिक पदक जीते।\n• भविष्य की रूपरेखा और बुनियादी ढांचा: मुख्यमंत्री ए. रेवंत रेड्डी ने भविष्य के ओलंपिक पदक विजेताओं को तैयार करने के लिए तेलंगाना में 'यंग इंडिया स्पोर्ट्स यूनिवर्सिटी' की स्थापना की घोषणा की।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
+      "title": "Khelo India Youth Games 2026 Overview",
+      "title_hi": "खेलो इंडिया यूथ गेम्स 2026 अवलोकन",
+      "details": "• Event Date & Context: 22 Dec 2026 — • Host State: Telangana.\n• Overall Champion: Maharashtra.\n• Closing Ceremony: Presided over by President Droupadi Murmu on December 22, 2026.\n• Infrastructure Announcement: Chief Minister A. Revanth Reddy announced the establishment of the 'Young India Sports University' in Telangana.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — • मेजबान राज्य: तेलंगाना।\n• समग्र चैंपियन: महाराष्ट्र।\n• समापन समारोह: 22 दिसंबर 2026 को राष्ट्रपति द्रौपदी मुर्मू की अध्यक्षता में संपन्न हुआ।\n• बुनियादी ढांचा घोषणा: मुख्यमंत्री ए. रेवंत रेड्डी ने तेलंगाना में 'यंग इंडिया स्पोर्ट्स यूनिवर्सिटी' की स्थापना की घोषणा की।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
       "lang_hi": "खेलो इंडिया यूथ गेम्स 2026: समापन समारोह, प्रदर्शन अवलोकन और पदक तालिका",
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_domain": "pib.gov.in",
@@ -13468,17 +14235,21 @@
       "source_verification_count": 1,
       "cross_verified": false,
       "additional_facts": [
-        "The Khelo India scheme was revamped in 2017-18 by the Ministry of Youth Affairs and Sports by merging erstwhile sports schemes like Rajiv Gandhi Khel Abhiyan (RGKA), Urban Sports Infrastructure Scheme (USIS), and National Sports Talent Search Scheme (NSTSS).",
-        "The inaugural edition of the Khelo India Youth Games, initially named Khelo India School Games, was held in New Delhi in 2018 under the aegis of the Ministry of Youth Affairs and Sports."
+        "The Khelo India scheme was launched in 2017-18 by merging the Rajiv Gandhi Khel Abhiyan, Urban Sports Infrastructure Scheme, and National Sports Talent Search Scheme.",
+        "The inaugural edition of the Khelo India Youth Games (then Khelo India School Games) was held in 2018 in New Delhi."
       ],
       "additional_facts_hi": [
-        "खेलो इंडिया योजना को 2017-18 में युवा मामले और खेल मंत्रालय द्वारा राजीव गांधी खेल अभियान (RGKA), शहरी खेल बुनियादी ढांचा योजना (USIS), और राष्ट्रीय खेल प्रतिभा खोज योजना (NSTSS) जैसी पूर्ववर्ती खेल योजनाओं को मिलाकर नया रूप दिया गया था।",
-        "खेलो इंडिया यूथ गेम्स का उद्घाटन संस्करण, जिसे शुरुआत में खेलो इंडिया स्कूल गेम्स नाम दिया गया था, युवा मामले और खेल मंत्रालय के तत्वावधान में 2018 में नई दिल्ली में आयोजित किया गया था।"
+        "खेलो इंडिया योजना को 2017-18 में राजीव गांधी खेल अभियान, शहरी खेल बुनियादी ढांचा योजना और राष्ट्रीय खेल प्रतिभा खोज योजना को मिलाकर शुरू किया गया था।",
+        "खेलो इंडिया यूथ गेम्स (तब खेलो इंडिया स्कूल गेम्स) का उद्घाटन संस्करण 2018 में नई दिल्ली में आयोजित किया गया था।"
       ],
       "is_pib": false,
       "no_word_cap": true,
       "merged_updated": true,
-      "event_date": "22 Dec 2026"
+      "event_date": "22 Dec 2026",
+      "question": "Which state emerged as the overall champion in the Khelo India Youth Games (KIYG) 2026?",
+      "question_hi": "खेलो इंडिया यूथ गेम्स (KIYG) 2026 में कौन सा राज्य समग्र चैंपियन बनकर उभरा?",
+      "answer": "Maharashtra emerged as the overall champion in the Khelo India Youth Games 2026, which concluded in Telangana.",
+      "answer_hi": "महाराष्ट्र खेलो इंडिया यूथ गेम्स 2026 में समग्र चैंपियन बनकर उभरा, जो तेलंगाना में संपन्न हुआ।"
     },
     {
       "date": "22 Dec 2026",
@@ -13486,10 +14257,10 @@
       "category": "Governance & Legal",
       "source_badge": "CA",
       "is_long_form": true,
-      "title": "Reconstitution of Mission Olympic Cell (MOC) for Major International Sporting Events",
-      "title_hi": "प्रमुख अंतरराष्ट्रीय खेल आयोजनों के लिए मिशन ओलंपिक सेल (MOC) का पुनर्गठन",
-      "details": "• Event Date & Context: 22 Dec 2026 — The Ministry of Youth Affairs and Sports (MYAS), Government of India, periodically reconstitutes the Mission Olympic Cell (MOC) to streamline preparation and provide specialized assistance for elite athletes targeting global events such as the Olympic Games.\n• Key Appointments: Notable veteran athletes and sports administrators, including Olympians such as Dipa Karmakar and Achanta Sharath Kamal, are inducted into the revamped cell to lend technical expertise.\n• Structural Changes: The Ministry ensures direct administrative oversight by incorporating elite sports specialists, high-performance directors, and Sports Authority of India (SAI) officials into the MOC framework.\n• Strategic Focus: The cell evaluates and oversees financial proposals under the 'Target Olympic Podium Scheme' (TOPS), ensuring that elite athletes receive swift administrative and financial clearances under the aegis of the Ministry of Youth Affairs and Sports.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — भारत सरकार के युवा मामले और खेल मंत्रालय (MYAS) ओलंपिक खेलों जैसे वैश्विक आयोजनों को लक्षित करने वाले कुलीन एथलीटों के लिए तैयारी को सुव्यवस्थित करने और विशेष सहायता प्रदान करने के लिए समय-समय पर मिशन ओलंपिक सेल (MOC) का पुनर्गठन करता है।\n• प्रमुख नियुक्तियां: दीपा करमाकर और अचंता शरथ कमल जैसे ओलंपियन सहित उल्लेखनीय दिग्गज एथलीटों और खेल प्रशासकों को तकनीकी विशेषज्ञता प्रदान करने के लिए पुनर्गठित सेल में शामिल किया जाता है।\n• संरचनात्मक परिवर्तन: मंत्रालय MOC ढांचे में कुलीन खेल विशेषज्ञों, उच्च-प्रदर्शन निदेशकों और भारतीय खेल प्राधिकरण (SAI) के अधिकारियों को शामिल करके प्रत्यक्ष प्रशासनिक निगरानी सुनिश्चित करता है।\n• रणनीतिक फोकस: यह सेल युवा मामले और खेल मंत्रालय के तत्वावधान में 'टारगेट ओलंपिक पोडियम स्कीम' (TOPS) के तहत वित्तीय प्रस्तावों का मूल्यांकन और देखरेख करता है, यह सुनिश्चित करता है कि कुलीन एथलीटों को त्वरित प्रशासनिक और वित्तीय मंजूरी मिले।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "title": "Mission Olympic Cell (MOC) Reconstitution",
+      "title_hi": "मिशन ओलंपिक सेल (MOC) का पुनर्गठन",
+      "details": "• Event Date & Context: 22 Dec 2026 — • Administrative Body: Ministry of Youth Affairs and Sports (MYAS), Government of India.\n• Key Objective: To streamline preparation and provide administrative/financial clearances for elite athletes targeting the Olympic Games.\n• Composition: Includes elite sports specialists, high-performance directors, and Sports Authority of India (SAI) officials.\n• Recent Induction: Olympians such as Dipa Karmakar and Achanta Sharath Kamal have been inducted to provide technical expertise.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — • प्रशासनिक निकाय: युवा मामले और खेल मंत्रालय (MYAS), भारत सरकार।\n• मुख्य उद्देश्य: ओलंपिक खेलों को लक्षित करने वाले कुलीन एथलीटों के लिए तैयारी को सुव्यवस्थित करना और प्रशासनिक/वित्तीय मंजूरी प्रदान करना।\n• संरचना: इसमें कुलीन खेल विशेषज्ञ, उच्च-प्रदर्शन निदेशक और भारतीय खेल प्राधिकरण (SAI) के अधिकारी शामिल हैं।\n• हालिया समावेशन: तकनीकी विशेषज्ञता प्रदान करने के लिए दीपा करमाकर और अचंता शरथ कमल जैसे ओलंपियन को शामिल किया गया है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "lang_hi": "एलए 2028 के लिए मिशन ओलंपिक सेल (MOC) का पुनर्गठन",
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_domain": "pib.gov.in",
@@ -13530,16 +14301,20 @@
       "source_verification_count": 1,
       "cross_verified": false,
       "additional_facts": [
-        "The Target Olympic Podium Scheme (TOPS) was formulated under the National Sports Development Fund (NSDF) by the Ministry of Youth Affairs and Sports in September 2014.",
-        "The Mission Olympic Cell (MOC) functions as a dedicated wing under the Sports Authority of India (SAI), headquartered in New Delhi, to assist TOPS athletes with customized training regimens and funding approvals."
+        "The Target Olympic Podium Scheme (TOPS) was formulated in September 2014 under the National Sports Development Fund (NSDF).",
+        "The MOC operates as a dedicated wing under the Sports Authority of India (SAI) headquartered in New Delhi."
       ],
       "additional_facts_hi": [
-        "टारगेट ओलंपिक पोडियम स्कीम (TOPS) को सितंबर 2014 में युवा मामले और खेल मंत्रालय द्वारा राष्ट्रीय खेल विकास निधि (NSDF) के तहत तैयार किया गया था।",
-        "मिशन ओलंपिक सेल (MOC) अनुकूलित प्रशिक्षण दिनचर्या और वित्त पोषण अनुमोदन के साथ TOPS एथलीटों की सहायता के लिए नई दिल्ली में स्थित भारतीय खेल प्राधिकरण (SAI) के तहत एक समर्पित विंग के रूप में कार्य करता है।"
+        "टारगेट ओलंपिक पोडियम स्कीम (TOPS) को सितंबर 2014 में राष्ट्रीय खेल विकास निधि (NSDF) के तहत तैयार किया गया था।",
+        "MOC नई दिल्ली में स्थित भारतीय खेल प्राधिकरण (SAI) के तहत एक समर्पित विंग के रूप में कार्य करता है।"
       ],
       "is_pib": false,
       "no_word_cap": true,
-      "event_date": "22 Dec 2026"
+      "event_date": "22 Dec 2026",
+      "question": "What is the primary function of the Mission Olympic Cell (MOC) under the Ministry of Youth Affairs and Sports?",
+      "question_hi": "युवा मामले और खेल मंत्रालय के तहत मिशन ओलंपिक सेल (MOC) का प्राथमिक कार्य क्या है?",
+      "answer": "The Mission Olympic Cell (MOC) is responsible for evaluating and overseeing financial proposals under the 'Target Olympic Podium Scheme' (TOPS) to provide specialized assistance to elite athletes.",
+      "answer_hi": "मिशन ओलंपिक सेल (MOC) कुलीन एथलीटों को विशेष सहायता प्रदान करने के लिए 'टारगेट ओलंपिक पोडियम स्कीम' (TOPS) के तहत वित्तीय प्रस्तावों का मूल्यांकन और देखरेख करने के लिए जिम्मेदार है।"
     },
     {
       "date": "22 Dec 2026",
@@ -13586,10 +14361,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "event_date": "22 Dec 2026"
@@ -13745,10 +14521,12 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, http://yas.gov.in/",
       "verified_sources": [
+        "Economic Times",
+        "Indian Express",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 3,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "event_date": "22 Dec 2026"
@@ -13797,10 +14575,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -13851,10 +14627,11 @@
       "official_source_label": "Official Website: https://www.mha.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mha.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "event_date": "22 Dec 2026"
@@ -14321,10 +15098,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.education.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "27 Dec 2026",
@@ -14440,10 +15218,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -14454,16 +15230,16 @@
       "is_pib": false,
       "title": "Ahmedabad Leads Commonwealth Games Celebrations via 75th Fit India Sundays on Cycle",
       "title_hi": "अहमदाबाद ने 75वें 'फिट इंडिया संडेज ऑन साइकिल' के माध्यम से राष्ट्रमंडल खेल उत्सव का नेतृत्व किया",
-      "details": "• Event Date & Context: 27 Dec 2026 — Ahmedabad spearheaded India’s grand Commonwealth Games Day celebrations by hosting the landmark 75th edition of 'Fit India Sundays on Cycle', uniting citizens in fitness and sports promotion.\n• Major Highlights / Figures: Thousands of fitness enthusiasts, youth, and local citizens participated in the mass cycling event, promoting eco-friendly commutation, physical well-being, and community engagement under the Fit India Movement.\n• Significance / Impact: The initiative fosters a nationwide sports culture, encourages preventive healthcare through active living, and rallies public support for India's upcoming international sports milestones.\n• Exam Point: The Fit India Movement was launched by the Prime Minister in 2019 to make physical fitness a daily and integral part of every citizen's life.\n• Additional Facts:\n➤ Ahmedabad hosted the 75th edition of 'Fit India Sundays on Cycle'.\n➤ The Fit India Movement was launched by the Prime Minister in 2019.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 27 Dec 2026 — अहमदाबाद ने फिटनेस और खेल प्रोत्साहन में नागरिकों को एकजुट करते हुए 'फिट इंडिया संडेज ऑन साइकिल' के ऐतिहासिक 75वें संस्करण की मेजबानी करके भारत के भव्य राष्ट्रमंडल खेल दिवस समारोह का नेतृत्व किया।\n• प्रमुख तथ्य व आँकड़े: फिट इंडिया मूवमेंट के तहत पर्यावरण के अनुकूल आवागमन, शारीरिक भलाई और सामुदायिक जुड़ाव को बढ़ावा देने के लिए हजारों फिटनेस उत्साही, युवाओं और स्थानीय नागरिकों ने सामूहिक साइकिल चालन कार्यक्रम में भाग लिया।\n• महत्व व प्रभाव: यह पहल राष्ट्रव्यापी खेल संस्कृति को बढ़ावा देती है, सक्रिय जीवन शैली के माध्यम से निवारक स्वास्थ्य सेवा को प्रोत्साहित करती है और भारत के आगामी अंतरराष्ट्रीय खेल मील के पत्थर के लिए जनसमर्थन जुटाती है।\n• परीक्षा बिंदु: शारीरिक फिटनेस को प्रत्येक नागरिक के जीवन का एक दैनिक और अभिन्न हिस्सा बनाने के लिए 2019 में प्रधानमंत्री द्वारा फिट इंडिया मूवमेंट शुरू किया गया था।\n• अतिरिक्त तथ्य:\n➤ अहमदाबाद ने 'फिट इंडिया संडेज ऑन साइकिल' के 75वें संस्करण की मेजबानी की।\n➤ फिट इंडिया मूवमेंट की शुरुआत प्रधानमंत्री द्वारा 2019 में की गई थी।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details": "• Event Date & Context: 27 Dec 2026 — Ahmedabad spearheaded India’s grand Commonwealth Games Day celebrations by hosting the landmark 75th edition of 'Fit India Sundays on Cycle', uniting citizens in fitness and sports promotion under the Ministry of Youth Affairs and Sports (MYAS).\n• Major Highlights / Figures: Thousands of fitness enthusiasts, youth, and local citizens participated in the mass cycling event, promoting eco-friendly commutation, physical well-being, and community engagement under the Fit India Movement.\n• Significance / Impact: The initiative fosters a nationwide sports culture, encourages preventive healthcare through active living, and rallies public support for India's upcoming international sports milestones.\n• Exam Point: The Fit India Movement was launched by the Prime Minister of India in 2019 to make physical fitness a daily and integral part of every citizen's life.\n• Additional Facts:\n➤ Ahmedabad hosted the 75th edition of 'Fit India Sundays on Cycle'.\n➤ The Fit India Movement was launched by the Prime Minister of India in 2019.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 27 Dec 2026 — अहमदाबाद ने युवा और खेल मंत्रालय (MYAS) के तहत फिटनेस और खेल प्रोत्साहन में नागरिकों को एकजुट करते हुए 'फिट इंडिया संडेज ऑन साइकिल' के ऐतिहासिक 75वें संस्करण की मेजबानी करके भारत के भव्य राष्ट्रमंडल खेल दिवस समारोह का नेतृत्व किया।\n• प्रमुख तथ्य व आँकड़े: फिट इंडिया मूवमेंट के तहत पर्यावरण के अनुकूल आवागमन, शारीरिक भलाई और सामुदायिक जुड़ाव को बढ़ावा देने के लिए हजारों फिटनेस उत्साही, युवाओं और स्थानीय नागरिकों ने सामूहिक साइकिल चालन कार्यक्रम में भाग लिया।\n• महत्व व प्रभाव: यह पहल राष्ट्रव्यापी खेल संस्कृति को बढ़ावा देती है, सक्रिय जीवन शैली के माध्यम से निवारक स्वास्थ्य सेवा को प्रोत्साहित करती है और भारत के आगामी अंतरराष्ट्रीय खेल मील के पत्थर के लिए जनसमर्थन जुटाती है।\n• परीक्षा बिंदु: शारीरिक फिटनेस को प्रत्येक नागरिक के जीवन का एक दैनिक और अभिन्न हिस्सा बनाने के लिए 2019 में भारत के प्रधानमंत्री द्वारा फिट इंडिया मूवमेंट शुरू किया गया था।\n• अतिरिक्त तथ्य:\n➤ अहमदाबाद ने 'फिट इंडिया संडेज ऑन साइकिल' के 75वें संस्करण की मेजबानी की।\n➤ फिट इंडिया मूवमेंट की शुरुआत भारत के प्रधानमंत्री द्वारा 2019 में की गई थी।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "lang_hi": "अहमदाबाद ने 75वें 'फिट इंडिया संडेज ऑन साइकिल' के माध्यम से राष्ट्रमंडल खेल उत्सव का नेतृत्व किया",
       "additional_facts": [
         "Ahmedabad hosted the 75th edition of 'Fit India Sundays on Cycle'.",
-        "The Fit India Movement was launched by the Prime Minister in 2019."
+        "The Fit India Movement was launched by the Prime Minister of India in 2019."
       ],
       "additional_facts_hi": [
         "अहमदाबाद ने 'फिट इंडिया संडेज ऑन साइकिल' के 75वें संस्करण की मेजबानी की।",
-        "फिट इंडिया मूवमेंट की शुरुआत प्रधानमंत्री द्वारा 2019 में की गई थी।"
+        "फिट इंडिया मूवमेंट की शुरुआत भारत के प्रधानमंत्री द्वारा 2019 में की गई थी।"
       ],
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_domain": "pib.gov.in",
@@ -14503,10 +15279,10 @@
       ],
       "source_verification_count": 1,
       "cross_verified": false,
-      "question": "Which city hosted the 75th edition of 'Fit India Sundays on Cycle' marking India's grand Commonwealth Games celebrations, under the Fit India Movement launched by the Prime Minister in 2019?",
-      "question_hi": "प्रधानमंत्री द्वारा 2019 में शुरू किए गए फिट इंडिया मूवमेंट के तहत, भारत के भव्य राष्ट्रमंडल खेल समारोह के प्रतीक के रूप में 'फिट इंडिया संडेज ऑन साइकिल' के 75वें संस्करण की मेजबानी किस शहर ने की?",
-      "answer": "Ahmedabad hosted the 75th edition of 'Fit India Sundays on Cycle' on 27 Dec 2026 to mark India's grand Commonwealth Games celebrations, under the Fit India Movement launched by the Prime Minister in 2019.",
-      "answer_hi": "अहमदाबाद ने 27 Dec 2026 को प्रधानमंत्री द्वारा 2019 में शुरू किए गए फिट इंडिया मूवमेंट के तहत भारत के भव्य राष्ट्रमंडल खेल समारोह को चिह्नित करने के लिए 'फिट इंडिया संडेज ऑन साइकिल' के 75वें संस्करण की मेजबानी की।",
+      "question": "Which city hosted the 75th edition of 'Fit India Sundays on Cycle' marking India's grand Commonwealth Games celebrations, under the Fit India Movement launched by the Prime Minister of India in 2019?",
+      "question_hi": "भारत के प्रधानमंत्री द्वारा 2019 में शुरू किए गए फिट इंडिया मूवमेंट के तहत, भारत के भव्य राष्ट्रमंडल खेल समारोह के प्रतीक के रूप में 'फिट इंडिया संडेज ऑन साइकिल' के 75वें संस्करण की मेजबानी किस शहर ने की?",
+      "answer": "Ahmedabad hosted the 75th edition of 'Fit India Sundays on Cycle' on 27 Dec 2026 to mark India's grand Commonwealth Games celebrations, under the Fit India Movement launched by the Prime Minister of India in 2019.",
+      "answer_hi": "अहमदाबाद ने 27 Dec 2026 को भारत के प्रधानमंत्री द्वारा 2019 में शुरू किए गए फिट इंडिया मूवमेंट के तहत भारत के भव्य राष्ट्रमंडल खेल समारोह को चिह्नित करने के लिए 'फिट इंडिया संडेज ऑन साइकिल' के 75वें संस्करण की मेजबानी की।",
       "no_word_cap": true
     },
     {
@@ -14563,10 +15339,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -14687,10 +15461,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "27 Dec 2026",
@@ -14865,10 +15640,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "26 Dec 2026",
@@ -15041,9 +15817,12 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.commerce.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
-      "cross_verified": false
+      "verified_sources": [
+        "LiveMint",
+        "Economic Times"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "25 Dec 2026",
@@ -15097,8 +15876,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -15328,10 +16109,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "no_word_cap": true,
       "event_date": "24 Dec 2026",
       "question": "What is the financial limit, statutory backing, and implementing framework of the Cashless Treatment for Road Accident Victims Scheme launched by the Ministry of Road Transport and Highways (MoRTH)?",
@@ -15636,10 +16418,12 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 3,
+      "cross_verified": true,
       "event_date": "23 Dec 2026"
     },
     {
@@ -15758,10 +16542,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "verified_sources": [
+        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "23 Dec 2026"
     },
     {
@@ -15819,10 +16604,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "23 Dec 2026"
     },
     {
@@ -15935,10 +16721,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "22 Dec 2026"
     },
     {
@@ -15995,9 +16782,12 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
-      "cross_verified": false,
+      "verified_sources": [
+        "The Hindu",
+        "LiveMint"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "22 Dec 2026"
     },
     {
@@ -16237,10 +17027,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://agriwelfare.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "21 Dec 2026"
     },
@@ -16298,10 +17086,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "21 Dec 2026"
     }
