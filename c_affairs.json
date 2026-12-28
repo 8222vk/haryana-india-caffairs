@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-28T06:00:47.869139+05:30",
-  "last_updated_ist": "28 Dec 2026, 06:00 AM IST",
+  "last_successful_run_ist": "2026-12-28T12:00:47.497944+05:30",
+  "last_updated_ist": "28 Dec 2026, 12:00 PM IST",
   "incremental_lookback_hours": 6,
   "window": "21 Dec 2026 to 28 Dec 2026",
   "short_notes_window": "21 Dec 2026 to 28 Dec 2026",
@@ -11,21 +11,11 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (21 Dec 2026 to 28 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 163,
-  "total_count": 123,
+  "short_notes_count": 172,
+  "total_count": 132,
   "long_form_count": 36,
-  "pib_count": 37,
+  "pib_count": 40,
   "short_notes_official_links": [
-    {
-      "domain": "yas.gov.in",
-      "label": "www.yas.gov.in",
-      "url": "http://yas.gov.in/"
-    },
-    {
-      "domain": "kheloindia.gov.in",
-      "label": "www.kheloindia.gov.in",
-      "url": "https://www.kheloindia.gov.in/"
-    },
     {
       "domain": "pib.gov.in",
       "label": "www.pib.gov.in",
@@ -42,6 +32,46 @@
       "url": "https://www.haryana.gov.in"
     },
     {
+      "domain": "yas.gov.in",
+      "label": "www.yas.gov.in",
+      "url": "http://yas.gov.in/"
+    },
+    {
+      "domain": "kheloindia.gov.in",
+      "label": "www.kheloindia.gov.in",
+      "url": "https://www.kheloindia.gov.in/"
+    },
+    {
+      "domain": "agriwelfare.gov.in",
+      "label": "www.agriwelfare.gov.in",
+      "url": "https://agriwelfare.gov.in/"
+    },
+    {
+      "domain": "meity.gov.in",
+      "label": "www.meity.gov.in",
+      "url": "https://www.meity.gov.in/"
+    },
+    {
+      "domain": "dst.gov.in",
+      "label": "www.dst.gov.in",
+      "url": "https://www.dst.gov.in/"
+    },
+    {
+      "domain": "education.gov.in",
+      "label": "www.education.gov.in",
+      "url": "https://www.education.gov.in/"
+    },
+    {
+      "domain": "rbi.org.in",
+      "label": "www.rbi.org.in",
+      "url": "https://www.rbi.org.in/"
+    },
+    {
+      "domain": "indiacode.gov.in",
+      "label": "www.indiacode.gov.in",
+      "url": "https://indiacode.gov.in"
+    },
+    {
       "domain": "moef.gov.in",
       "label": "www.moef.gov.in",
       "url": "https://moef.gov.in/"
@@ -52,19 +82,9 @@
       "url": "https://www.commerce.gov.in/"
     },
     {
-      "domain": "indiacode.gov.in",
-      "label": "www.indiacode.gov.in",
-      "url": "https://indiacode.gov.in"
-    },
-    {
       "domain": "mohfw.gov.in",
       "label": "www.mohfw.gov.in",
       "url": "https://www.mohfw.gov.in/"
-    },
-    {
-      "domain": "education.gov.in",
-      "label": "www.education.gov.in",
-      "url": "https://www.education.gov.in/"
     },
     {
       "domain": "icmr.gov.in",
@@ -77,9 +97,9 @@
       "url": "https://www.mod.gov.in/"
     },
     {
-      "domain": "rbi.org.in",
-      "label": "www.rbi.org.in",
-      "url": "https://www.rbi.org.in/"
+      "domain": "csharyana.gov.in",
+      "label": "www.csharyana.gov.in",
+      "url": "https://csharyana.gov.in/"
     },
     {
       "domain": "haryanaassembly.gov.in",
@@ -87,29 +107,9 @@
       "url": "https://haryanaassembly.gov.in/"
     },
     {
-      "domain": "agriwelfare.gov.in",
-      "label": "www.agriwelfare.gov.in",
-      "url": "https://agriwelfare.gov.in/"
-    },
-    {
-      "domain": "icar.org.in",
-      "label": "www.icar.org.in",
-      "url": "https://icar.org.in/"
-    },
-    {
       "domain": "sci.gov.in",
       "label": "www.sci.gov.in",
       "url": "https://www.sci.gov.in/"
-    },
-    {
-      "domain": "meity.gov.in",
-      "label": "www.meity.gov.in",
-      "url": "https://www.meity.gov.in/"
-    },
-    {
-      "domain": "dst.gov.in",
-      "label": "www.dst.gov.in",
-      "url": "https://www.dst.gov.in/"
     },
     {
       "domain": "indiabudget.gov.in",
@@ -123,31 +123,261 @@
     }
   ],
   "short_notes_official_urls": [
-    "http://yas.gov.in/",
-    "https://www.kheloindia.gov.in/",
     "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
     "https://www.india.gov.in/",
     "https://www.haryana.gov.in",
-    "https://moef.gov.in/",
-    "https://www.commerce.gov.in/",
-    "https://indiacode.gov.in",
-    "https://www.mohfw.gov.in/",
-    "https://www.education.gov.in/",
-    "https://www.icmr.gov.in/",
-    "https://www.mod.gov.in/",
-    "https://www.rbi.org.in/",
-    "https://haryanaassembly.gov.in/",
+    "http://yas.gov.in/",
+    "https://www.kheloindia.gov.in/",
     "https://agriwelfare.gov.in/",
-    "https://icar.org.in/",
-    "https://www.sci.gov.in/",
     "https://www.meity.gov.in/",
     "https://www.dst.gov.in/",
+    "https://www.education.gov.in/",
+    "https://www.rbi.org.in/",
+    "https://indiacode.gov.in",
+    "https://moef.gov.in/",
+    "https://www.commerce.gov.in/",
+    "https://www.mohfw.gov.in/",
+    "https://www.icmr.gov.in/",
+    "https://www.mod.gov.in/",
+    "https://csharyana.gov.in/",
+    "https://haryanaassembly.gov.in/",
+    "https://www.sci.gov.in/",
     "https://www.indiabudget.gov.in/",
     "https://www.greentribunal.gov.in/"
   ],
   "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body, ministry, or official authority. It is made only for educational purposes. Always verify government schemes, policies, dates, and information through official government websites. We provide some links so you can verify information, and you can also verify information from other official government websites on your own.",
   "short_notes_disclaimer_hi": "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था, मंत्रालय या आधिकारिक प्राधिकरण का प्रतिनिधित्व नहीं करता है। यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, नीतियों, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट के माध्यम से पुष्टि करें। सुविधा के लिए हम कुछ लिंक देते हैं, और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं जानकारी सत्यापित कर सकते हैं।",
   "short_notes": [
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Energy & Infrastructure",
+      "question": "How many households have successfully installed rooftop solar power systems under the PM Surya Ghar Muft Bijli Yojana as of December 2026?",
+      "question_hi": "दिसंबर 2026 तक पीएम सूर्य घर मुफ्त बिजली योजना के तहत कितने परिवारों ने सफलतापूर्वक छत पर सोलर पावर सिस्टम स्थापित किए हैं?",
+      "answer": "7.5 million households.",
+      "answer_hi": "7.5 मिलियन परिवार।",
+      "text": "How many households have successfully installed rooftop solar power systems under the PM Surya Ghar Muft Bijli Yojana as of December 2026?",
+      "text_hi": "दिसंबर 2026 तक पीएम सूर्य घर मुफ्त बिजली योजना के तहत कितने परिवारों ने सफलतापूर्वक छत पर सोलर पावर सिस्टम स्थापित किए हैं?",
+      "additional_facts": [
+        "The scheme provides substantial capital subsidies to residential consumers for adopting clean energy.",
+        "It significantly reduces monthly electricity bills for households while boosting renewable capacity."
+      ],
+      "additional_facts_hi": [
+        "यह योजना स्वच्छ ऊर्जा अपनाने के लिए आवासीय उपभोक्ताओं को पर्याप्त पूंजीगत सब्सिडी प्रदान करती है।",
+        "यह नवीकरणीय क्षमता को बढ़ावा देते हुए परिवारों के मासिक बिजली बिलों को काफी कम करती है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "Haryana",
+      "category": "Employment & Governance",
+      "question": "Which state government announced the rollout of fresh job vacancies and recruitment drives in the New Year to boost employment?",
+      "question_hi": "किस राज्य सरकार ने रोजगार को बढ़ावा देने के लिए नए साल में नई नौकरी की रिक्तियों और भर्ती अभियानों की शुरुआत करने की घोषणा की है?",
+      "answer": "Haryana government, announced by Chief Minister Nayab Singh Saini.",
+      "answer_hi": "हरियाणा सरकार, जिसकी घोषणा मुख्यमंत्री नायब सिंह सैनी ने की।",
+      "text": "Which state government announced the rollout of fresh job vacancies and recruitment drives in the New Year to boost employment?",
+      "text_hi": "किस राज्य सरकार ने रोजगार को बढ़ावा देने के लिए नए साल में नई नौकरी की रिक्तियों और भर्ती अभियानों की शुरुआत करने की घोषणा की है?",
+      "additional_facts": [
+        "The state administration focuses on transparent recruitment policies for youth.",
+        "Chief Minister Nayab Singh Saini stated that fresh job notifications will be released in January."
+      ],
+      "additional_facts_hi": [
+        "राज्य प्रशासन युवाओं के लिए पारदर्शी भर्ती नीतियों पर ध्यान केंद्रित कर रहा है।",
+        "मुख्यमंत्री नायब सिंह सैनी ने बताया कि जनवरी में नई नौकरी की अधिसूचनाएं जारी की जाएंगी।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "Haryana",
+      "category": "Judiciary & Law",
+      "question": "Which high court quashed and set aside the trial court order allowing jailed MP Amritpal Singh to attend Parliament?",
+      "question_hi": "किस उच्च न्यायालय ने जेल में बंद सांसद अमृतपाल सिंह को संसद में शामिल होने की अनुमति देने वाले निचली अदालत के आदेश को खारिज कर दिया?",
+      "answer": "Punjab and Haryana High Court.",
+      "answer_hi": "पंजाब और हरियाणा उच्च न्यायालय।",
+      "text": "Which high court quashed and set aside the trial court order allowing jailed MP Amritpal Singh to attend Parliament?",
+      "text_hi": "किस उच्च न्यायालय ने जेल में बंद सांसद अमृतपाल सिंह को संसद में शामिल होने की अनुमति देने वाले निचली अदालत के आदेश को खारिज कर दिया?",
+      "additional_facts": [
+        "The bench ruled that attending Parliament is not an emergent ground for custody parole.",
+        "Amritpal Singh, the chief of Waris Punjab De, has been detained in Assam's Dibrugarh jail."
+      ],
+      "additional_facts_hi": [
+        "पीठ ने फैसला सुनाया कि संसद में भाग लेना हिरासत पैरोल के लिए एक आवश्यक आधार नहीं है।",
+        "'वारिस पंजाब दे' के प्रमुख अमृतपाल सिंह को असम की डिब्रूगढ़ जेल में बंद रखा गया है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "Haryana",
+      "category": "Agriculture & Livestock",
+      "question": "How much amount was spent by a Haryana village panchayat to purchase a high-yield Murrah breed bull for upgrading local dairy breeding?",
+      "question_hi": "स्थानीय डेयरी प्रजनन को उन्नत करने के लिए हरियाणा की एक ग्राम पंचायत ने उच्च उपज वाली मुर्रा नस्ल का सांड खरीदने के लिए कितनी राशि खर्च की?",
+      "answer": "₹1.75 lakh.",
+      "answer_hi": "₹1.75 लाख।",
+      "text": "How much amount was spent by a Haryana village panchayat to purchase a high-yield Murrah breed bull for upgrading local dairy breeding?",
+      "text_hi": "स्थानीय डेयरी प्रजनन को उन्नत करने के लिए हरियाणा की एक ग्राम पंचायत ने उच्च उपज वाली मुर्रा नस्ल का सांड खरीदने के लिए कितनी राशि खर्च की?",
+      "additional_facts": [
+        "The purchased Murrah bull belongs to a lineage known to produce 8-10 litres of milk a day.",
+        "The initiative aims to improve cattle breeding and milk productivity at the village level."
+      ],
+      "additional_facts_hi": [
+        "खरीदे गए मुर्रा सांड की वंशीय वंशावली 8-10 लीटर दूध प्रतिदिन देने के लिए जानी जाती है।",
+        "इस पहल का उद्देश्य ग्रामीण स्तर पर मवेशी प्रजनन और दूध उत्पादकता में सुधार करना है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "Haryana",
+      "category": "Crime & Law",
+      "question": "A resident from which district in Haryana was arrested by cyber police for duping buyers through a fake Instagram gift shop and fraudulent QR codes?",
+      "question_hi": "हरियाणा के किस जिले के एक निवासी को साइबर पुलिस ने फर्जी इंस्टाग्राम गिफ्ट शॉप और धोखाधड़ी वाले QR कोड के माध्यम से खरीदारों को ठगने के आरोप में गिरफ्तार किया?",
+      "answer": "Nuh district.",
+      "answer_hi": "नूंह जिला।",
+      "text": "A resident from which district in Haryana was arrested by cyber police for duping buyers through a fake Instagram gift shop and fraudulent QR codes?",
+      "text_hi": "हरियाणा के किस जिले के एक निवासी को साइबर पुलिस ने फर्जी इंस्टाग्राम गिफ्ट शॉप और धोखाधड़ी वाले QR कोड के माध्यम से खरीदारों को ठगने के आरोप में गिरफ्तार किया?",
+      "additional_facts": [
+        "The accused operated a deceptive social media store targeting online shoppers.",
+        "Haryana Cyber Police registered cases under relevant IT and fraud sections."
+      ],
+      "additional_facts_hi": [
+        "आरोपी ऑनलाइन खरीदारों को निशाना बनाने वाली एक भ्रामक सोशल मीडिया स्टोर चला रहा था।",
+        "हरियाणा साइबर पुलिस ने प्रासंगिक आईटी और धोखाधड़ी धाराओं के तहत मामले दर्ज किए हैं।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "Haryana",
+      "category": "Social Issues",
+      "question": "Sant Nagar, a renowned Haryana village celebrated for producing international hockey players, is facing an alarming crisis related to what menace?",
+      "question_hi": "अंतरराष्ट्रीय हॉकी खिलाड़ी पैदा करने के लिए प्रसिद्ध हरियाणा का संत नगर गांव किस गंभीर संकट का सामना कर रहा है?",
+      "answer": "Deepening drug crisis affecting youth.",
+      "answer_hi": "युवाओं को प्रभावित करने वाला गहराता नशीली दवाओं का संकट।",
+      "text": "Sant Nagar, a renowned Haryana village celebrated for producing international hockey players, is facing an alarming crisis related to what menace?",
+      "text_hi": "अंतरराष्ट्रीय हॉकी खिलाड़ी पैदा करने के लिए प्रसिद्ध हरियाणा का संत नगर गांव किस गंभीर संकट का सामना कर रहा है?",
+      "additional_facts": [
+        "The substance abuse menace is severely impacting families from Scheduled Caste and economically disadvantaged communities.",
+        "Sant Nagar historically holds a prestigious reputation for contributing to India's hockey talent."
+      ],
+      "additional_facts_hi": [
+        "नशीली दवाओं के दुरुपयोग की समस्या अनुसूचित जाति और आर्थिक रूप से कमजोर समुदायों के परिवारों को गंभीर रूप से प्रभावित कर रही है।",
+        "संत नगर का ऐतिहासिक रूप से भारत की हॉकी प्रतिभा में योगदान देने का प्रतिष्ठित इतिहास रहा है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Economy & Agriculture",
+      "question": "By how much has the Union Cabinet raised the Minimum Support Price (MSP) for copra for the 2027 marketing season?",
+      "question_hi": "केंद्रीय मंत्रिमंडल ने 2027 विपणन सीजन के लिए खोपरा के न्यूनतम समर्थन मूल्य (MSP) में कितनी बढ़ोतरी की है?",
+      "answer": "Up to ₹417 per quintal.",
+      "answer_hi": "₹417 प्रति क्विंटल तक।",
+      "text": "By how much has the Union Cabinet raised the Minimum Support Price (MSP) for copra for the 2027 marketing season?",
+      "text_hi": "केंद्रीय मंत्रिमंडल ने 2027 विपणन सीजन के लिए खोपरा के न्यूनतम समर्थन मूल्य (MSP) में कितनी बढ़ोतरी की है?",
+      "additional_facts": [
+        "The price hike ensures remunerative prices to coconut growers across major producing states.",
+        "The decision was finalized during the Union Cabinet meeting chaired in late December 2026."
+      ],
+      "additional_facts_hi": [
+        "मूल्य वृद्धि प्रमुख उत्पादक राज्यों में नारियल उत्पादकों को लाभकारी मूल्य सुनिश्चित करती है।",
+        "दिसंबर 2026 के अंत में आयोजित केंद्रीय मंत्रिमंडल की बैठक के दौरान इस निर्णय को अंतिम रूप दिया गया।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Science & Technology",
+      "question": "The Central Government has initiated plans to back at least two domestic firms to develop India's first AI model of what scale?",
+      "question_hi": "केंद्र सरकार ने भारत का पहला किस पैमाने का AI मॉडल विकसित करने के लिए कम से कम दो घरेलू फर्मों का समर्थन करने की योजना शुरू की है?",
+      "answer": "Trillion-parameter AI model.",
+      "answer_hi": "ट्रिलियन-पैरामीटर AI मॉडल।",
+      "text": "The Central Government has initiated plans to back at least two domestic firms to develop India's first AI model of what scale?",
+      "text_hi": "केंद्र सरकार ने भारत का पहला किस पैमाने का AI मॉडल विकसित करने के लिए कम से कम दो घरेलू फर्मों का समर्थन करने की योजना शुरू की है?",
+      "additional_facts": [
+        "This strategic sovereign AI push aims to bolster data and technological sovereignty.",
+        "India is rapidly expanding its computational infrastructure to support large language models."
+      ],
+      "additional_facts_hi": [
+        "इस रणनीतिक संप्रभु AI पहल का उद्देश्य डेटा और तकनीकी संप्रभुता को मजबूत करना है।",
+        "भारत बड़े भाषा मॉडल का समर्थन करने के लिए अपने कम्प्यूटेशनल बुनियादी ढांचे का तेजी से विस्तार कर रहा है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "question": "According to SEBI Chairman Tuhin Kanta Pandey speaking at IIM Bangalore, India's retail investor base has crossed which major milestone?",
+      "question_hi": "आईआईएम बैंगलोर में बोलते हुए सेबी अध्यक्ष तुहिन कांता पांडे के अनुसार, भारत का खुदरा निवेशक आधार किस प्रमुख मील के पत्थर को पार कर चुका है?",
+      "answer": "25 crore.",
+      "answer_hi": "25 करोड़।",
+      "text": "According to SEBI Chairman Tuhin Kanta Pandey speaking at IIM Bangalore, India's retail investor base has crossed which major milestone?",
+      "text_hi": "आईआईएम बैंगलोर में बोलते हुए सेबी अध्यक्ष तुहिन कांता पांडे के अनुसार, भारत का खुदरा निवेशक आधार किस प्रमुख मील के पत्थर को पार कर चुका है?",
+      "additional_facts": [
+        "SEBI Chairman emphasized the necessity of evidence-based regulation in modern financial markets.",
+        "The exponential growth reflects deepening financial inclusion and retail participation in Indian equities."
+      ],
+      "additional_facts_hi": [
+        "सेबी अध्यक्ष ने आधुनिक वित्तीय बाजारों में साक्ष्य-आधारित विनियमन की आवश्यकता पर जोर दिया।",
+        "यह तीव्र वृद्धि भारतीय इक्विटी में गहरी वित्तीय समावेशन और खुदरा भागीदारी को दर्शाती है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Railways & Infrastructure",
+      "question": "Under the Railways Amendment Bill introduced in Parliament, what is the proposed fine for taking away blankets and linen provided by the train?",
+      "question_hi": "संसद में पेश किए गए रेलवे संशोधन विधेयक के तहत, ट्रेन द्वारा प्रदान किए गए कंबल और लिनेन को ले जाने पर कितना जुर्माना प्रस्तावित है?",
+      "answer": "₹2,000.",
+      "answer_hi": "₹2,000।",
+      "text": "Under the Railways Amendment Bill introduced in Parliament, what is the proposed fine for taking away blankets and linen provided by the train?",
+      "text_hi": "संसद में पेश किए गए रेलवे संशोधन विधेयक के तहत, ट्रेन द्वारा प्रदान किए गए कंबल और लिनेन को ले जाने पर कितना जुर्माना प्रस्तावित है?",
+      "additional_facts": [
+        "The bill also proposes a ₹3,000 fine for damaging seats and railway property.",
+        "The legislation aims to curb vandalism and theft of onboard railway amenities."
+      ],
+      "additional_facts_hi": [
+        "विधेयक में सीटों और रेलवे संपत्ति को नुकसान पहुंचाने पर ₹3,000 जुर्माने का भी प्रस्ताव है।",
+        "इस कानून का उद्देश्य ऑनबोर्ड रेलवे सुविधाओं की तोड़फोड़ और चोरी पर अंकुश लगाना है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
     {
       "date": "28 Dec 2026",
       "region": "India",
@@ -834,18 +1064,18 @@
       "date": "27 Dec 2026",
       "region": "India",
       "category": "Awards & Honours",
-      "question": "How many children in total were conferred with the Pradhan Mantri Rashtriya Bal Puraskar (administered by the Ministry of Women and Child Development, Government of India) for extraordinary acts of bravery, innovation, and social service?",
-      "question_hi": "वीरता, नवाचार और समाज सेवा के असाधारण कृत्यों के लिए महिला एवं बाल विकास मंत्रालय, भारत सरकार द्वारा कुल कितने बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार से सम्मानित किया गया?",
-      "answer": "22 children (including 3 posthumously) conferred by the Ministry of Women and Child Development, Government of India",
-      "answer_hi": "महिला एवं बाल विकास मंत्रालय, भारत सरकार द्वारा 22 बच्चे (3 मरणोपरांत सहित)",
-      "text": "How many children in total were conferred with the Pradhan Mantri Rashtriya Bal Puraskar (administered by the Ministry of Women and Child Development, Government of India) for extraordinary acts of bravery, innovation, and social service?",
-      "text_hi": "वीरता, नवाचार और समाज सेवा के असाधारण कृत्यों के लिए महिला एवं बाल विकास मंत्रालय, भारत सरकार द्वारा कुल कितने बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार से सम्मानित किया गया?",
+      "question": "How many children in total were conferred with the Pradhan Mantri Rashtriya Bal Puraskar (administered by the Ministry of Women and Child Development, Government of India) for extraordinary acts of bravery, innovation, and social service in the 2024 edition?",
+      "question_hi": "वीरता, नवाचार और समाज सेवा के असाधारण कृत्यों के लिए 2024 के संस्करण में महिला एवं बाल विकास मंत्रालय, भारत सरकार द्वारा कुल कितने बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार से सम्मानित किया गया?",
+      "answer": "22 children (including 3 posthumously) conferred by the Ministry of Women and Child Development, Government of India in the 2024 edition",
+      "answer_hi": "2024 के संस्करण में महिला एवं बाल विकास मंत्रालय, भारत सरकार द्वारा 22 बच्चे (3 मरणोपरांत सहित)",
+      "text": "How many children in total were conferred with the Pradhan Mantri Rashtriya Bal Puraskar (administered by the Ministry of Women and Child Development, Government of India) for extraordinary acts of bravery, innovation, and social service in the 2024 edition?",
+      "text_hi": "वीरता, नवाचार और समाज सेवा के असाधारण कृत्यों के लिए 2024 के संस्करण में महिला एवं बाल विकास मंत्रालय, भारत सरकार द्वारा कुल कितने बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार से सम्मानित किया गया?",
       "additional_facts": [
-        "The National Bravery Awards were previously administered annually by the Indian Council for Child Welfare (ICCW) before being subsumed under the Pradhan Mantri Rashtriya Bal Puraskar scheme.",
+        "The Pradhan Mantri Rashtriya Bal Puraskar carries a cash prize of Rs. 1,00,000, a medal, and a certificate for each awardee.",
         "The awards recognize young achievers and bravehearts aged between 5 and 18 years across India who displayed exceptional courage in life-threatening situations."
       ],
       "additional_facts_hi": [
-        "राष्ट्रीय वीरता पुरस्कारों का प्रशासन पहले भारतीय बाल कल्याण परिषद (ICCW) द्वारा प्रतिवर्ष किया जाता था, जिसे बाद में प्रधानमंत्री राष्ट्रीय बाल पुरस्कार योजना के तहत समाहित कर लिया गया।",
+        "प्रधानमंत्री राष्ट्रीय बाल पुरस्कार के तहत प्रत्येक पुरस्कार विजेता को 1,00,000 रुपये नकद पुरस्कार, एक पदक और एक प्रमाण पत्र प्रदान किया जाता है।",
         "ये पुरस्कार पूरे भारत में 5 से 18 वर्ष की आयु के उन युवा प्राप्तकर्ताओं और बहादुरों को मान्यता देते हैं जिन्होंने जानलेवा स्थितियों में असाधारण साहस दिखाया।"
       ],
       "verified_sources": [
@@ -2459,29 +2689,6 @@
     {
       "date": "23 Dec 2026",
       "region": "India",
-      "category": "Energy & Infrastructure",
-      "question": "How many beneficiary households have been covered under the PM Surya Ghar: Muft Bijli Yojana as of December 2026, adding 22 GW of rooftop solar capacity?",
-      "question_hi": "दिसंबर 2026 तक पीएम सूर्य घर: मुफ्त बिजली योजना के तहत कितने लाभार्थी परिवारों को कवर किया गया है, जिससे 22 गीगावॉट की छत पर सौर क्षमता जुड़ गई है?",
-      "answer": "75 lakh households.",
-      "answer_hi": "75 लाख परिवार।",
-      "text": "How many beneficiary households have been covered under the PM Surya Ghar: Muft Bijli Yojana as of December 2026, adding 22 GW of rooftop solar capacity?",
-      "text_hi": "दिसंबर 2026 तक पीएम सूर्य घर: मुफ्त बिजली योजना के तहत कितने लाभार्थी परिवारों को कवर किया गया है, जिससे 22 गीगावॉट की छत पर सौर क्षमता जुड़ गई है?",
-      "additional_facts": [
-        "The scheme has seen rapid implementation with cumulative subsidy payouts crossing significant financial milestones.",
-        "It promotes rooftop solar installations across Indian households to reduce electricity bills and promote green energy."
-      ],
-      "additional_facts_hi": [
-        "संचयी सब्सिडी भुगतान महत्वपूर्ण वित्तीय मील के पत्थर को पार करने के साथ इस योजना का तेजी से कार्यान्वयन देखा गया है।",
-        "यह बिजली बिलों को कम करने और हरित ऊर्जा को बढ़ावा देने के लिए भारतीय घरों में रूफटॉप सोलर इंस्टॉलेशन को बढ़ावा देता है।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
-    },
-    {
-      "date": "23 Dec 2026",
-      "region": "India",
       "category": "Education",
       "question": "The Union government has approved the third phase of a scheme to expand postgraduate medical seats by how many numbers?",
       "question_hi": "केंद्र सरकार ने स्नातकोत्तर चिकित्सा सीटों का विस्तार करने के लिए किस योजना के तीसरे चरण को मंजूरी दी है, जिसमें कितनी सीटें बढ़ाई जाएंगी?",
@@ -4072,6 +4279,584 @@
     },
     {
       "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Energy & Infrastructure",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "PM Surya Ghar Yojana Crosses 75-Lakh Household Rooftop Solar Milestone",
+      "title_hi": "पीएम सूर्य घर योजना ने 75 लाख घरेलू रूफटॉप सोलर मील का पत्थर पार किया",
+      "details": "• Event Date & Context: 23–28 Dec 2026 — The flagship PM Surya Ghar: Muft Bijli Yojana crossed 75 lakh (7.5 million) household installations, adding 22 GW of rooftop solar capacity nationwide.\n• Major Highlights & Figures: Cumulative subsidy payouts surpassed Rs 39,522 crore, facilitating nearly 1 lakh solar installations every five days and significantly cutting household electricity bills and carbon footprints.\n• Significance / Impact: Accelerates India’s renewable energy transition, decentralizes power generation, and empowers citizens as independent green power producers.\n• Exam Point: Rooftop solar subsidies, capacity additions, and scheme guidelines are critical for India's renewable energy evaluations.\n• Additional Facts:\n➤ The PM Surya Ghar: Muft Bijli Yojana crossed 75 lakh (7.5 million) household rooftop solar installations.\n➤ The initiative successfully added 22 GW of rooftop solar capacity nationwide.\n➤ Cumulative subsidy payouts under the scheme have surpassed Rs 39,522 crore.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 23–28 दिसंबर 2026 — प्रमुख पीएम सूर्य घर: मुफ्त बिजली योजना ने 75 लाख (7.5 मिलियन) घरेलू स्थापनाओं को पार कर देश भर में 22 गीगावॉट सौर क्षमता जोड़ी।\n• प्रमुख तथ्य व आँकड़े: संचयी सब्सिडी भुगतान 39,522 करोड़ रुपये से अधिक हुआ, जिससे हर पांच दिन में 1 लाख सौर स्थापनाएं हो रही हैं और बिजली बिल व कार्बन फुटप्रिंट घट रहे हैं।\n• महत्व व प्रभाव: भारत के नवीकरणीय ऊर्जा संक्रमण को गति देता है, बिजली उत्पादन का विकेंद्रीकरण करता है और नागरिकों को हरित ऊर्जा उत्पादक बनाता है।\n• परीक्षा बिंदु: रूफटॉप सोलर सब्सिडी, क्षमता वृद्धि और योजना दिशानिर्देश भारत के नवीकरणीय ऊर्जा मूल्यांकन के लिए महत्वपूर्ण हैं।\n• अतिरिक्त तथ्य:\n➤ पीएम सूर्य घर: मुफ्त बिजली योजना ने 75 लाख (7.5 मिलियन) घरेलू रूफटॉप सोलर स्थापनाओं का मील का पत्थर पार किया।\n➤ इस पहल ने देश भर में सफलतापूर्वक 22 गीगावॉट की छत पर सौर क्षमता जोड़ी है।\n➤ इस योजना के तहत संचयी सब्सिडी भुगतान 39,522 करोड़ रुपये को पार कर गया है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
+      "lang_hi": "पीएम सूर्य घर योजना ने 75 लाख घरेलू रूफटॉप सोलर मील का पत्थर पार किया",
+      "additional_facts": [
+        "The PM Surya Ghar: Muft Bijli Yojana crossed 75 lakh (7.5 million) household rooftop solar installations.",
+        "The initiative successfully added 22 GW of rooftop solar capacity nationwide.",
+        "Cumulative subsidy payouts under the scheme have surpassed Rs 39,522 crore."
+      ],
+      "additional_facts_hi": [
+        "पीएम सूर्य घर: मुफ्त बिजली योजना ने 75 लाख (7.5 मिलियन) घरेलू रूफटॉप सोलर स्थापनाओं का मील का पत्थर पार किया।",
+        "इस पहल ने देश भर में सफलतापूर्वक 22 गीगावॉट की छत पर सौर क्षमता जोड़ी है।",
+        "इस योजना के तहत संचयी सब्सिडी भुगतान 39,522 करोड़ रुपये को पार कर गया है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://indiacode.gov.in/",
+        "https://www.india.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "indiacode.gov.in",
+        "india.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in/"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "event_date": "23 Dec 2026",
+      "merged_updated": true
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "Haryana",
+      "category": "Employment & Governance",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Haryana Government to Announce Fresh Job Vacancies in New Year",
+      "title_hi": "हरियाणा सरकार नए साल में नई नौकरी की रिक्तियां घोषित करेगी",
+      "details": "• Event Date & Context: 28 Dec 2026 — Chief Minister Nayab Singh Saini announced that the Haryana government will roll out fresh recruitment drives and job vacancies in the upcoming New Year to boost employment.\n• Major Highlights & Figures: The state administration is finalizing departmental requisitions across various vibhags to streamline transparent recruitments under the ongoing employment policies.\n• Significance / Impact: This initiative aims to address youth aspirations, fill vacant administrative posts, and strengthen the state's workforce pipeline.\n• Exam Point: State-level recruitment announcements, governance transparency, and employment generation policies in Haryana.\n• Additional Facts:\n➤ Announcement made by Chief Minister Nayab Singh Saini on 28 December 2026.\n➤ Focuses on streamlining transparent recruitments through departmental requisitions across various vibhags.\n➤ Aims to address youth aspirations and fill vacant administrative posts in Haryana.\n• Official Website: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — मुख्यमंत्री नायब सिंह सैनी ने घोषणा की कि हरियाणा सरकार रोजगार को बढ़ावा देने के लिए आगामी नए साल में नई भर्ती अभियान और नौकरी की रिक्तियां शुरू करेगी।\n• प्रमुख तथ्य व आँकड़े: राज्य प्रशासन चल रही रोजगार नीतियों के तहत पारदर्शी भर्तियों को सुव्यवस्थित करने के लिए विभिन्न विभागों से रिक्तियों का ब्योरा अंतिम रूप दे रहा है।\n• महत्व व प्रभाव: इस पहल का उद्देश्य युवाओं की आकांक्षाओं को पूरा करना, प्रशासनिक पदों को भरना और राज्य के कार्यबल को मजबूत करना है।\n• परीक्षा बिंदु: हरियाणा में राज्य स्तरीय भर्ती घोषणाएं, शासन पारदर्शिता और रोजगार सृजन नीतियां।\n• अतिरिक्त तथ्य:\n➤ मुख्यमंत्री नायब सिंह सैनी द्वारा 28 दिसंबर 2026 को घोषणा की गई।\n➤ विभिन्न विभागों से रिक्तियों के माध्यम से पारदर्शी भर्तियों को सुव्यवस्थित करने पर केंद्रित है।\n➤ हरियाणा में युवाओं की आकांक्षाओं को पूरा करने और प्रशासनिक पदों को भरने का उद्देश्य है।\n• आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
+      "lang_hi": "हरियाणा सरकार नए साल में नई नौकरी की रिक्तियां घोषित करेगी",
+      "additional_facts": [
+        "Announcement made by Chief Minister Nayab Singh Saini on 28 December 2026.",
+        "Focuses on streamlining transparent recruitments through departmental requisitions across various vibhags.",
+        "Aims to address youth aspirations and fill vacant administrative posts in Haryana."
+      ],
+      "additional_facts_hi": [
+        "मुख्यमंत्री नायब सिंह सैनी द्वारा 28 दिसंबर 2026 को घोषणा की गई।",
+        "विभिन्न विभागों से रिक्तियों के माध्यम से पारदर्शी भर्तियों को सुव्यवस्थित करने पर केंद्रित है।",
+        "हरियाणा में युवाओं की आकांक्षाओं को पूरा करने और प्रशासनिक पदों को भरने का उद्देश्य है।"
+      ],
+      "official_source_url": "https://www.greentribunal.gov.in/",
+      "official_source_domain": "greentribunal.gov.in",
+      "official_source_urls": [
+        "https://www.greentribunal.gov.in/",
+        "https://www.haryana.gov.in"
+      ],
+      "official_source_domains": [
+        "greentribunal.gov.in",
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "greentribunal.gov.in",
+          "label": "www.greentribunal.gov.in",
+          "url": "https://www.greentribunal.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "Haryana",
+      "category": "Judiciary & Law",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Punjab and Haryana High Court Quashes Custody Parole for MP Amritpal Singh",
+      "title_hi": "पंजाब और हरियाणा उच्च कोर्ट ने सांसद अमृतपाल सिंह की हिरासत पैरोल को रद्द किया",
+      "details": "• Event Date & Context: 28 Dec 2026 — The Punjab and Haryana High Court set aside and quashed the trial court's order allowing jailed pro-Khalistan MP Amritpal Singh to attend Parliament.\n• Major Highlights & Figures: The bench held that attending Parliament is not an emergent ground for custody parole and deemed the relief legally untenable, ensuring he remains lodged in Assam's Dibrugarh jail.\n• Significance / Impact: The ruling prevents the accused, held since April 2023 following the Ajnala police station attack, from participating in the Lok Sabha session.\n• Exam Point: Custody parole guidelines, parliamentary privileges vs. judicial custody, and Punjab & Haryana High Court jurisprudence.\n• Additional Facts:\n➤ Punjab and Haryana High Court set aside the trial court's order on 28 December 2026.\n➤ Ensures MP Amritpal Singh remains lodged in Assam's Dibrugarh jail.\n➤ The accused has been held since April 2023 following the Ajnala police station attack.\n• Official Website: https://www.mod.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — पंजाब और हरियाणा उच्च न्यायालय ने जेल में बंद खालिस्तान समर्थक सांसद अमृतपाल सिंह को संसद सत्र में शामिल होने की अनुमति देने वाले निचली अदालत के आदेश को खारिज कर दिया।\n• प्रमुख तथ्य व आँकड़े: पीठ ने माना कि संसद में भाग लेना हिरासत पैरोल का कोई आपात आधार नहीं है और इस राहत को कानूनी रूप से अनुचित करार दिया, जिससे वह असम की डिब्रूगढ़ जेल में ही बंद रहेंगे।\n• महत्व व प्रभाव: इस फैसले से अजनाला पुलिस स्टेशन हमले के बाद अप्रैल 2023 से हिरासत में बंद आरोपी के लोकसभा सत्र में भाग लेने पर रोक लग गई है।\n• परीक्षा बिंदु: हिरासत पैरोल दिशानिर्देश, संसदीय विशेषाधिकार बनाम न्यायिक हिरासत, और पंजाब एवं हरियाणा उच्च न्यायालय के फैसले।\n• अतिरिक्त तथ्य:\n➤ पंजाब और हरियाणा उच्च न्यायालय ने 28 दिसंबर 2026 को निचली अदालत के आदेश को खारिज कर दिया।\n➤ सांसद अमृतपाल सिंह का असम की डिब्रूगढ़ जेल में बंद रहना सुनिश्चित करता है।\n➤ अजनाला पुलिस स्टेशन हमले के बाद आरोपी अप्रैल 2023 से हिरासत में है।\n• आधिकारिक वेबसाइट: https://www.mod.gov.in/",
+      "lang_hi": "पंजाब और हरियाणा उच्च कोर्ट ने सांसद अमृतपाल सिंह की हिरासत पैरोल को रद्द किया",
+      "additional_facts": [
+        "Punjab and Haryana High Court set aside the trial court's order on 28 December 2026.",
+        "Ensures MP Amritpal Singh remains lodged in Assam's Dibrugarh jail.",
+        "The accused has been held since April 2023 following the Ajnala police station attack."
+      ],
+      "additional_facts_hi": [
+        "पंजाब और हरियाणा उच्च न्यायालय ने 28 दिसंबर 2026 को निचली अदालत के आदेश को खारिज कर दिया।",
+        "सांसद अमृतपाल सिंह का असम की डिब्रूगढ़ जेल में बंद रहना सुनिश्चित करता है।",
+        "अजनाला पुलिस स्टेशन हमले के बाद आरोपी अप्रैल 2023 से हिरासत में है।"
+      ],
+      "official_source_url": "https://www.mod.gov.in/",
+      "official_source_domain": "mod.gov.in",
+      "official_source_urls": [
+        "https://www.mod.gov.in/"
+      ],
+      "official_source_domains": [
+        "mod.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.mod.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "Haryana",
+      "category": "Agriculture & Livestock",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Haryana Panchayat Purchases Murrah Bull for Livestock Breeding",
+      "title_hi": "हरियाणा पंचायत ने पशुधन प्रजनन के लिए मुर्रा सांड खरीदा",
+      "details": "• Event Date & Context: 28 Dec 2026 — A village panchayat in Haryana purchased a high-yield Murrah breed bull for ₹1.75 lakh to upgrade local cattle breeding and dairy productivity.\n• Major Highlights & Figures: The purchased Murrah bull belongs to a superior genetic line whose progeny produces 8–10 litres of milk a day, supporting regional dairy farmers.\n• Significance / Impact: Enhances indigenous germplasm availability at the grassroots level, boosting rural economy and milk production across farming households.\n• Exam Point: Murrah buffalo breed characteristics, livestock improvement schemes, and rural panchayat initiatives in Haryana.\n• Additional Facts:\n➤ A village panchayat in Haryana purchased the Murrah bull for ₹1.75 lakh on 28 December 2026.\n➤ Belongs to a superior genetic line whose progeny produces 8–10 litres of milk a day.\n➤ Aims to upgrade local cattle breeding and dairy productivity at the grassroots level.\n• Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — हरियाणा की एक ग्राम पंचायत ने स्थानीय मवेशी प्रजनन और डेयरी उत्पादकता को उन्नत करने के लिए ₹1.75 लाख में उच्च उपज वाली मुर्रा नस्ल का सांड खरीदा है।\n• प्रमुख तथ्य व आँकड़े: खरीदे गए मुर्रा सांड की वंशीय वंशावली ऐसी है कि इसकी नस्ल प्रतिदिन 8-10 लीटर दूध देती है, जो क्षेत्रीय डेयरी किसानों का समर्थन करती है।\n• महत्व व प्रभाव: जमीनी स्तर पर स्वदेशी जर्मप्लाज्म की उपलब्धता को बढ़ाता है, जिससे ग्रामीण अर्थव्यवस्था और कृषि परिवारों में दूध उत्पादन को बढ़ावा मिलता है।\n• परीक्षा बिंदु: मुर्रा भैंस की नस्ल की विशेषताएं, पशुधन सुधार योजनाएं और हरियाणा में ग्रामीण पंचायत पहल।\n• अतिरिक्त तथ्य:\n➤ हरियाणा की एक ग्राम पंचायत ने 28 दिसंबर 2026 को ₹1.75 लाख में मुर्रा सांड खरीदा।\n➤ उत्कृष्ट आनुवंशिक वंशीय लाइन से संबंधित है जिसकी संतान प्रतिदिन 8-10 लीटर दूध देती है।\n➤ जमीनी स्तर पर स्थानीय मवेशी प्रजनन और डेयरी उत्पादकता को उन्नत करने का उद्देश्य है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
+      "lang_hi": "हरियाणा पंचायत ने पशुधन प्रजनन के लिए मुर्रा सांड खरीदा",
+      "additional_facts": [
+        "A village panchayat in Haryana purchased the Murrah bull for ₹1.75 lakh on 28 December 2026.",
+        "Belongs to a superior genetic line whose progeny produces 8–10 litres of milk a day.",
+        "Aims to upgrade local cattle breeding and dairy productivity at the grassroots level."
+      ],
+      "additional_facts_hi": [
+        "हरियाणा की एक ग्राम पंचायत ने 28 दिसंबर 2026 को ₹1.75 लाख में मुर्रा सांड खरीदा।",
+        "उत्कृष्ट आनुवंशिक वंशीय लाइन से संबंधित है जिसकी संतान प्रतिदिन 8-10 लीटर दूध देती है।",
+        "जमीनी स्तर पर स्थानीय मवेशी प्रजनन और डेयरी उत्पादकता को उन्नत करने का उद्देश्य है।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://agriwelfare.gov.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "agriwelfare.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "Haryana",
+      "category": "Crime & Law",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Nuh Resident Arrested for Cyber Fraud via Fake Instagram Gift Shop",
+      "title_hi": "नूंह निवासी फर्जी इंस्टाग्राम गिफ्ट शॉप के जरिए साइबर धोखाधड़ी में गिरफ्तार",
+      "details": "• Event Date & Context: 28 Dec 2026 — Cyber police in Haryana arrested a Nuh district resident for duping online buyers through a fake Instagram gift shop and fraudulent QR codes.\n• Major Highlights & Figures: The accused operated a deceptive social media storefront, luring customers with attractive gift offers before tricking them into scanning fraudulent payment codes.\n• Significance / Impact: Highlights the rising incidence of cyber scams operating via social commerce platforms and underscores law enforcement crackdowns in Nuh.\n• Exam Point: Cybercrime prevention, digital fraud investigations, and Information Technology Act provisions in Haryana.\n• Additional Facts:\n➤ Cyber police in Haryana arrested the Nuh district resident on 28 December 2026.\n➤ Operated a fake Instagram gift shop and used fraudulent QR codes to dupe online buyers.\n➤ Highlights law enforcement crackdowns on social commerce cyber scams in Nuh.\n• Official Website: https://www.haryana.gov.in, https://www.commerce.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — हरियाणा की साइबर पुलिस ने फर्जी इंस्टाग्राम गिफ्ट शॉप और धोखाधड़ी वाले QR कोड के माध्यम से ऑनलाइन खरीदारों को ठगने के आरोप में नूंह जिले के एक व्यक्ति को गिरफ्तार किया।\n• प्रमुख तथ्य व आँकड़े: आरोपी एक भ्रामक सोशल मीडिया स्टोर चला रहा था, जो ग्राहकों को आकर्षक उपहार प्रस्तावों का लालच देकर उन्हें फर्जी भुगतान कोड स्कैन करने के लिए बरगलाता था।\n• महत्व व प्रभाव: सोशल कॉमर्स प्लेटफॉर्म के माध्यम से होने वाले साइबर घोटालों की बढ़ती घटनाओं को उजागर करता है और नूंह में कानून प्रवर्तन की सख्ती को रेखांकित करता है।\n• परीक्षा बिंदु: साइबर अपराध रोकथाम, डिजिटल धोखाधड़ी जांच और हरियाणा में सूचना प्रौद्योगिकी अधिनियम के प्रावधान।\n• अतिरिक्त तथ्य:\n➤ हरियाणा की साइबर पुलिस ने 28 दिसंबर 2026 को नूंह जिले के निवासी को गिरफ्तार किया।\n➤ ऑनलाइन खरीदारों को ठगने के लिए फर्जी इंस्टाग्राम गिफ्ट शॉप चलाई और धोखाधड़ी वाले QR कोड का उपयोग किया।\n➤ नूंह में सोशल कॉमर्स साइबर घोटालों पर कानून प्रवर्तन की सख्ती को उजागर करता है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.commerce.gov.in/",
+      "lang_hi": "नूंह निवासी फर्जी इंस्टाग्राम गिफ्ट शॉप के जरिए साइबर धोखाधड़ी में गिरफ्तार",
+      "additional_facts": [
+        "Cyber police in Haryana arrested the Nuh district resident on 28 December 2026.",
+        "Operated a fake Instagram gift shop and used fraudulent QR codes to dupe online buyers.",
+        "Highlights law enforcement crackdowns on social commerce cyber scams in Nuh."
+      ],
+      "additional_facts_hi": [
+        "हरियाणा की साइबर पुलिस ने 28 दिसंबर 2026 को नूंह जिले के निवासी को गिरफ्तार किया।",
+        "ऑनलाइन खरीदारों को ठगने के लिए फर्जी इंस्टाग्राम गिफ्ट शॉप चलाई और धोखाधड़ी वाले QR कोड का उपयोग किया।",
+        "नूंह में सोशल कॉमर्स साइबर घोटालों पर कानून प्रवर्तन की सख्ती को उजागर करता है।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://www.commerce.gov.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "commerce.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.commerce.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.commerce.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "Haryana",
+      "category": "Social Issues",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Drug Crisis Grips Sant Nagar Hockey Heartland in Haryana",
+      "title_hi": "हरियाणा के हॉकी हर्टलैंड संत नगर में नशीली दवाओं का संकट गहराया",
+      "details": "• Event Date & Context: 28 Dec 2026 — Sant Nagar, a renowned Haryana village known for producing international hockey players, is facing an alarming drug crisis affecting vulnerable youth.\n• Major Highlights & Figures: The substance abuse menace is severely impacting families, particularly from Scheduled Caste and economically weaker sections, drawing community concern.\n• Significance / Impact: Threatens the sporting legacy and socio-economic fabric of a village historically celebrated for nurturing sports talent.\n• Exam Point: Substance abuse challenges in rural Haryana, sports development backgrounds, and socio-economic vulnerability analysis.\n• Additional Facts:\n➤ Sant Nagar is a renowned Haryana village known for producing international hockey players.\n➤ Substance abuse crisis severely impacts families from Scheduled Caste and economically weaker sections.\n➤ Threatens the sporting legacy and socio-economic fabric of the village.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — अंतरराष्ट्रीय हॉकी खिलाड़ी पैदा करने के लिए प्रसिद्ध हरियाणा के संत नगर गांव में एक खतरनाक नशीली दवाओं का संकट उभर रहा है जो कमजोर युवाओं को प्रभावित कर रहा है।\n• प्रमुख तथ्य व आँकड़े: नशीली दवाओं के दुरुपयोग की यह समस्या परिवारों, विशेषकर अनुसूचित जाति और आर्थिक रूप से कमजोर वर्गों के लोगों को गंभीर रूप से प्रभावित कर रही है, जिससे समुदाय में चिंता है।\n• महत्व व प्रभाव: यह संकट उस गांव की खेल विरासत और सामाजिक-आर्थिक ताने-बाने को खतरे में डालता है जो खेल प्रतिभाओं को पोषित करने के लिए ऐतिहासिक रूप से प्रसिद्ध है।\n• परीक्षा बिंदु: ग्रामीण हरियाणा में मादक द्रव्यों के सेवन की चुनौतियां, खेल विकास पृष्ठभूमि और सामाजिक-आर्थिक संवेदनशीलता विश्लेषण।\n• अतिरिक्त तथ्य:\n➤ संत नगर अंतरराष्ट्रीय हॉकी खिलाड़ी पैदा करने के लिए प्रसिद्ध हरियाणा का एक गांव है।\n➤ नशीली दवाओं के दुरुपयोग का संकट अनुसूचित जाति और आर्थिक रूप से कमजोर वर्गों के परिवारों को गंभीर रूप से प्रभावित कर रहा है।\n➤ गांव की खेल विरासत और सामाजिक-आर्थिक ताने-बाने को खतरे में डालता है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
+      "lang_hi": "हरियाणा के हॉकी हर्टलैंड संत नगर में नशीली दवाओं का संकट गहराया",
+      "additional_facts": [
+        "Sant Nagar is a renowned Haryana village known for producing international hockey players.",
+        "Substance abuse crisis severely impacts families from Scheduled Caste and economically weaker sections.",
+        "Threatens the sporting legacy and socio-economic fabric of the village."
+      ],
+      "additional_facts_hi": [
+        "संत नगर अंतरराष्ट्रीय हॉकी खिलाड़ी पैदा करने के लिए प्रसिद्ध हरियाणा का एक गांव है।",
+        "नशीली दवाओं के दुरुपयोग का संकट अनुसूचित जाति और आर्थिक रूप से कमजोर वर्गों के परिवारों को गंभीर रूप से प्रभावित कर रहा है।",
+        "गांव की खेल विरासत और सामाजिक-आर्थिक ताने-बाने को खतरे में डालता है।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.mod.gov.in/"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "mod.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Economy & Agriculture",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Cabinet Raises Copra Minimum Support Price for 2027 Marketing Season",
+      "title_hi": "मंत्रिमंडल ने 2027 विपणन सीजन के लिए खोपरा का न्यूनतम समर्थन मूल्य बढ़ाया",
+      "details": "• Event Date & Context: 28 Dec 2026 — The Union Cabinet approved an increase in the Minimum Support Price (MSP) for copra by up to ₹417 per quintal for the 2027 marketing season.\n• Major Highlights & Figures: The hike aims to ensure remunerative prices to coconut growers and incentivize quality copra production across major coastal producing states.\n• Significance / Impact: Strengthens farmer income security and aligns with national agricultural price policy frameworks for commercial oilseeds.\n• Exam Point: MSP fixation mechanisms, Commission for Agricultural Costs and Prices (CACP) recommendations, and agricultural pricing policy.\n• Additional Facts:\n➤ Union Cabinet approved the MSP increase for copra on 28 December 2026.\n➤ MSP raised by up to ₹417 per quintal for the 2027 marketing season.\n➤ Aims to ensure remunerative prices to coconut growers in major coastal producing states.\n• Official Website: https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — केंद्रीय मंत्रिमंडल ने 2027 विपणन सत्र के लिए खोपरा के न्यूनतम समर्थन मूल्य (MSP) में ₹417 प्रति क्विंटल तक की बढ़ोतरी को मंजूरी दी।\n• प्रमुख तथ्य व आँकड़े: इस बढ़ोतरी का उद्देश्य नारियल उत्पादकों को लाभकारी मूल्य सुनिश्चित करना और प्रमुख तटीय उत्पादक राज्यों में गुणवत्तापूर्ण खोपरा उत्पादन को प्रोत्साहित करना है।\n• महत्व व प्रभाव: किसान आय सुरक्षा को मजबूत करता है और वाणिज्यिक तिलहनों के लिए राष्ट्रीय कृषि मूल्य नीति ढांचे के अनुरूप है।\n• परीक्षा बिंदु: एमएसपी निर्धारण तंत्र, कृषि लागत और मूल्य आयोग (CACP) की सिफारिशें, और कृषि मूल्य निर्धारण नीति।\n• अतिरिक्त तथ्य:\n➤ केंद्रीय मंत्रिमंडल ने 28 दिसंबर 2026 को खोपरा के लिए एमएसपी में वृद्धि को मंजूरी दी।\n➤ 2027 विपणन सत्र के लिए ₹417 प्रति क्विंटल तक की बढ़ोतरी की गई।\n➤ प्रमुख तटीय उत्पादक राज्यों में नारियल उत्पादकों को लाभकारी मूल्य सुनिश्चित करने का उद्देश्य है।\n• आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/",
+      "lang_hi": "मंत्रिमंडल ने 2027 विपणन सीजन के लिए खोपरा का न्यूनतम समर्थन मूल्य बढ़ाया",
+      "additional_facts": [
+        "Union Cabinet approved the MSP increase for copra on 28 December 2026.",
+        "MSP raised by up to ₹417 per quintal for the 2027 marketing season.",
+        "Aims to ensure remunerative prices to coconut growers in major coastal producing states."
+      ],
+      "additional_facts_hi": [
+        "केंद्रीय मंत्रिमंडल ने 28 दिसंबर 2026 को खोपरा के लिए एमएसपी में वृद्धि को मंजूरी दी।",
+        "2027 विपणन सत्र के लिए ₹417 प्रति क्विंटल तक की बढ़ोतरी की गई।",
+        "प्रमुख तटीय उत्पादक राज्यों में नारियल उत्पादकों को लाभकारी मूल्य सुनिश्चित करने का उद्देश्य है।"
+      ],
+      "official_source_url": "https://www.greentribunal.gov.in/",
+      "official_source_domain": "greentribunal.gov.in",
+      "official_source_urls": [
+        "https://www.greentribunal.gov.in/",
+        "https://agriwelfare.gov.in/"
+      ],
+      "official_source_domains": [
+        "greentribunal.gov.in",
+        "agriwelfare.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "greentribunal.gov.in",
+          "label": "www.greentribunal.gov.in",
+          "url": "https://www.greentribunal.gov.in/"
+        },
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/",
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Science & Technology",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "India Targets First Trillion-Parameter AI Model with Central Backing",
+      "title_hi": "भारत ने केंद्रीय समर्थन से अपने पहले ट्रिलियन-पैरामीटर AI मॉडल का लक्ष्य रखा",
+      "details": "• Event Date & Context: 28 Dec 2026 — The Central Government has initiated plans to back at least two domestic firms to develop India's first trillion-parameter Artificial Intelligence model.\n• Major Highlights & Figures: This strategic sovereign AI push aims to secure domestic technological independence, reduce reliance on foreign LLMs, and foster indigenous deep-tech infrastructure.\n• Significance / Impact: Empowers India's digital sovereignty, data localization frameworks, and advanced linguistic capabilities across multiple vernacular domains.\n• Exam Point: National AI strategy, sovereign compute infrastructure, and large language model development in India.\n• Additional Facts:\n➤ Central Government initiated plans on 28 December 2026 to back at least two domestic firms.\n➤ Aims to develop India's first trillion-parameter Artificial Intelligence model.\n➤ Seeks to secure domestic technological independence and foster indigenous deep-tech infrastructure.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.meity.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — केंद्र सरकार ने भारत के पहले ट्रिलियन-पैरामीटर आर्टिफिशियल इंटेलिजेंस मॉडल को विकसित करने के लिए कम से कम दो घरेलू फर्मों का समर्थन करने की योजना शुरू की है।\n• प्रमुख तथ्य व आँकड़े: इस रणनीतिक संप्रभु AI पहल का उद्देश्य घरेलू तकनीकी स्वतंत्रता सुरक्षित करना, विदेशी एलएलएम पर निर्भरता कम करना और स्वदेशी डीप-टेक बुनियादी ढांचे को बढ़ावा देना है।\n• महत्व व प्रभाव: भारत की डिजिटल संप्रभुता, डेटा स्थानीयकरण ढांचे और कई क्षेत्रीय डोमेन में उन्नत भाषाई क्षमताओं को सशक्त बनाता है।\n• परीक्षा बिंदु: राष्ट्रीय AI रणनीति, संप्रभु कंप्यूट बुनियादी ढांचा, और भारत में बड़े भाषा मॉडल का विकास।\n• अतिरिक्त तथ्य:\n➤ केंद्र सरकार ने कम से कम दो घरेलू फर्मों का समर्थन करने के लिए 28 दिसंबर 2026 को योजना शुरू की।\n➤ भारत का पहला ट्रिलियन-पैरामीटर आर्टिफिशियल इंटेलिजेंस मॉडल विकसित करने का लक्ष्य है।\n➤ घरेलू तकनीकी स्वतंत्रता सुरक्षित करने और स्वदेशी डीप-टेक बुनियादी ढांचे को बढ़ावा देने का प्रयास करता है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.meity.gov.in/",
+      "lang_hi": "भारत ने केंद्रीय समर्थन से अपने पहले ट्रिलियन-पैरामीटर AI मॉडल का लक्ष्य रखा",
+      "additional_facts": [
+        "Central Government initiated plans on 28 December 2026 to back at least two domestic firms.",
+        "Aims to develop India's first trillion-parameter Artificial Intelligence model.",
+        "Seeks to secure domestic technological independence and foster indigenous deep-tech infrastructure."
+      ],
+      "additional_facts_hi": [
+        "केंद्र सरकार ने कम से कम दो घरेलू फर्मों का समर्थन करने के लिए 28 दिसंबर 2026 को योजना शुरू की।",
+        "भारत का पहला ट्रिलियन-पैरामीटर आर्टिफिशियल इंटेलिजेंस मॉडल विकसित करने का लक्ष्य है।",
+        "घरेलू तकनीकी स्वतंत्रता सुरक्षित करने और स्वदेशी डीप-टेक बुनियादी ढांचे को बढ़ावा देने का प्रयास करता है।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.meity.gov.in/"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "meity.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "meity.gov.in",
+          "label": "www.meity.gov.in",
+          "url": "https://www.meity.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.meity.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.meity.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "SEBI Chairman Emphasizes Evidence-Based Regulation as Investor Base Crosses 25 Crore",
+      "title_hi": "निवेशक आधार 25 करोड़ पार होने पर सेबी अध्यक्ष ने साक्ष्य-आधारित विनियमन पर जोर दिया",
+      "details": "• Event Date & Context: 28 Dec 2026 — Speaking at IIM Bangalore, SEBI Chairman Tuhin Kanta Pandey highlighted the expansion of India's retail investor base beyond 25 crore.\n• Major Highlights & Figures: He called for robust, evidence-based regulatory frameworks to safeguard market integrity, manage systemic risks, and protect diverse retail participants.\n• Significance / Impact: Reflects the massive financialization of household savings in India and underscores proactive regulatory oversight in capital markets.\n• Exam Point: SEBI regulations, retail investor participation trends, and securities market governance.\n• Additional Facts:\n➤ SEBI Chairman Tuhin Kanta Pandey spoke at IIM Bangalore on 28 December 2026.\n➤ Highlighted the expansion of India's retail investor base beyond 25 crore.\n➤ Emphasized robust, evidence-based regulatory frameworks to safeguard market integrity.\n• Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — आईआईएम बैंगलोर में बोलते हुए, सेबी अध्यक्ष तुहिन कांता पांडे ने भारत के खुदरा निवेशक आधार के 25 करोड़ से अधिक होने पर प्रकाश डाला।\n• प्रमुख तथ्य व आँकड़े: उन्होंने बाजार की अखंडता की रक्षा करने, प्रणालीगत जोखिमों का प्रबंधन करने और विविध खुदरा प्रतिभागियों की रक्षा के लिए मजबूत, साक्ष्य-आधारित नियामक ढांचे का आह्वान किया।\n• महत्व व प्रभाव: भारत में घरेलू बचतों के बड़े पैमाने पर वित्तीयकरण को दर्शाता है और पूंजी बाजारों में सक्रिय नियामक निगरानी को रेखांकित करता है।\n• परीक्षा बिंदु: सेबी विनियम, खुदरा निवेशक भागीदारी के रुझान और प्रतिभूति बाजार शासन।\n• अतिरिक्त तथ्य:\n➤ सेबी अध्यक्ष तुहिन कांता पांडे ने 28 दिसंबर 2026 को आईआईएम बैंगलोर में भाषण दिया।\n➤ भारत के खुदरा निवेशक आधार के 25 करोड़ से अधिक होने पर प्रकाश डाला।\n➤ बाजार की अखंडता की रक्षा के लिए मजबूत, साक्ष्य-आधारित नियामक ढांचे पर जोर दिया।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
+      "lang_hi": "निवेशक आधार 25 करोड़ पार होने पर सेबी अध्यक्ष ने साक्ष्य-आधारित विनियमन पर जोर दिया",
+      "additional_facts": [
+        "SEBI Chairman Tuhin Kanta Pandey spoke at IIM Bangalore on 28 December 2026.",
+        "Highlighted the expansion of India's retail investor base beyond 25 crore.",
+        "Emphasized robust, evidence-based regulatory frameworks to safeguard market integrity."
+      ],
+      "additional_facts_hi": [
+        "सेबी अध्यक्ष तुहिन कांता पांडे ने 28 दिसंबर 2026 को आईआईएम बैंगलोर में भाषण दिया।",
+        "भारत के खुदरा निवेशक आधार के 25 करोड़ से अधिक होने पर प्रकाश डाला।",
+        "बाजार की अखंडता की रक्षा के लिए मजबूत, साक्ष्य-आधारित नियामक ढांचे पर जोर दिया।"
+      ],
+      "official_source_url": "https://www.education.gov.in/",
+      "official_source_domain": "education.gov.in",
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://www.rbi.org.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "education.gov.in",
+        "rbi.org.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Railways & Infrastructure",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Railways Amendment Bill Proposes Heavy Fines for Damaging Seats and Theft of Linen",
+      "title_hi": "रेलवे संशोधन विधेयक में सीटों को नुकसान पहुंचाने और लिनेन की चोरी पर भारी जुर्माने का प्रस्ताव",
+      "details": "• Event Date & Context: 28 Dec 2026 — The Railways Amendment Bill introduced in Parliament proposes strict monetary penalties to curb vandalism and theft on trains.\n• Major Highlights & Figures: The draft legislation mandates a ₹2,000 fine for taking away blankets and linen provided by railways, and ₹3,000 for damaging train seats.\n• Significance / Impact: Aims to protect public railway property, enhance passenger etiquette, and reduce maintenance losses incurred by Indian Railways.\n• Exam Point: Railways Act provisions, public property protection, and legislative amendments in transport infrastructure.\n• Additional Facts:\n➤ Railways Amendment Bill introduced in Parliament on 28 December 2026.\n➤ Proposes a ₹2,000 fine for taking away blankets and linen provided by railways.\n➤ Mandates a ₹3,000 fine for damaging train seats to curb vandalism.\n• Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — संसद में पेश किए गए रेलवे संशोधन विधेयक में ट्रेनों में तोड़फोड़ और चोरी पर अंकुश लगाने के लिए कड़े मौद्रिक दंड का प्रस्ताव किया गया है।\n• प्रमुख तथ्य व आँकड़े: मसौदा कानून में रेलवे द्वारा प्रदान किए गए कंबल और लिनेन को ले जाने पर ₹2,000 और ट्रेन की सीटों को नुकसान पहुंचाने पर ₹3,000 का जुर्माना अनिवार्य किया गया है।\n• महत्व व प्रभाव: सार्वजनिक रेलवे संपत्ति की रक्षा करने, यात्री शिष्टाचार को बढ़ाने और भारतीय रेलवे द्वारा उठाए जाने वाले रखरखाव के नुकसान को कम करने का उद्देश्य है।\n• परीक्षा बिंदु: रेलवे अधिनियम प्रावधान, सार्वजनिक संपत्ति की सुरक्षा और परिवहन बुनियादी ढांचे में विधाई संशोधन।\n• अतिरिक्त तथ्य:\n➤ संसद में 28 दिसंबर 2026 को रेलवे संशोधन विधेयक पेश किया गया।\n➤ रेलवे द्वारा प्रदान किए गए कंबल और लिनेन को ले जाने पर ₹2,000 जुर्माने का प्रस्ताव है।\n➤ तोड़फोड़ पर अंकुश लगाने के लिए ट्रेन की सीटों को नुकसान पहुंचाने पर ₹3,000 का जुर्माना अनिवार्य किया गया है।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "lang_hi": "रेलवे संशोधन विधेयक में सीटों को नुकसान पहुंचाने और लिनेन की चोरी पर भारी जुर्माने का प्रस्ताव",
+      "additional_facts": [
+        "Railways Amendment Bill introduced in Parliament on 28 December 2026.",
+        "Proposes a ₹2,000 fine for taking away blankets and linen provided by railways.",
+        "Mandates a ₹3,000 fine for damaging train seats to curb vandalism."
+      ],
+      "additional_facts_hi": [
+        "संसद में 28 दिसंबर 2026 को रेलवे संशोधन विधेयक पेश किया गया।",
+        "रेलवे द्वारा प्रदान किए गए कंबल और लिनेन को ले जाने पर ₹2,000 जुर्माने का प्रस्ताव है।",
+        "तोड़फोड़ पर अंकुश लगाने के लिए ट्रेन की सीटों को नुकसान पहुंचाने पर ₹3,000 का जुर्माना अनिवार्य किया गया है।"
+      ],
+      "official_source_url": "https://indiacode.gov.in",
+      "official_source_domain": "indiacode.gov.in",
+      "official_source_urls": [
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.india.gov.in/"
+      ],
+      "official_source_domains": [
+        "indiacode.gov.in",
+        "pib.gov.in",
+        "india.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
       "region": "Haryana",
       "category": "Schemes & Welfare",
       "source_badge": "CA",
@@ -4119,8 +4904,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -4179,8 +4966,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -4193,23 +4982,23 @@
       "is_haryana_roster": false,
       "title": "Punjab and Haryana High Court Sets Aside Order Allowing Jailed MP Amritpal Singh to Attend Parliament",
       "title_hi": "पंजाब एवं हरियाणा उच्च कोर्ट ने जेल में बंद सांसद अमृतपाल सिंह के संसद सत्र में शामिल होने के आदेश को रद्द किया",
-      "details": "• Event Date & Context: 27-28 Dec 2026 — The Punjab and Haryana High Court formally set aside an earlier Amritsar court order that had permitted jailed MP Amritpal Singh to attend the Winter Session of Parliament.\n• Major Highlights & Figures: Amritpal Singh, chief of 'Waris Punjab De', has been detained under the National Security Act (NSA) at Dibrugarh jail in Assam since April 2023 following security incidents in Ajnala. The High Court termed the lower court's relief legally untenable.\n• Significance / Impact: The ruling reinforces the supremacy of prison detention protocols for individuals booked under stringent national security laws, preventing unsanctioned legislative participation from custody.\n• Exam Point: Amritpal Singh has been detained under the NSA in Assam's Dibrugarh jail following the February 2023 Ajnala police station incident.\n• Additional Facts:\n➤ The Punjab and Haryana High Court set aside an Amritsar court order permitting MP Amritpal Singh to attend Parliament.\n➤ Amritpal Singh, chief of 'Waris Punjab De', has been detained under the National Security Act (NSA) at Dibrugarh jail in Assam since April 2023.\n➤ He has been held following the February 2023 Ajnala police station incident.\n• Official Website: https://www.haryana.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 27-28 Dec 2026 — पंजाब एवं हरियाणा उच्च न्यायालय ने अमृतसर की एक निचली अदालत के उस आदेश को औपचारिक रूप से खारिज कर दिया जिसमें जेल में बंद सांसद अमृतपाल सिंह को संसद के शीतकालीन सत्र में भाग लेने की अनुमति दी गई थी।\n• प्रमुख तथ्य व आँकड़े: 'वारिस पंजाब दे' के प्रमुख अमृतपाल सिंह अप्रैल 2023 से असम की डिब्रूगढ़ जेल में राष्ट्रीय सुरक्षा कानून (NSA) के तहत बंद हैं। उच्च न्यायालय ने निचली अदालत के आदेश को कानूनन असंगत बताया।\n• महत्व व प्रभाव: यह फैसला राष्ट्रीय सुरक्षा कानूनों के तहत बंद कैदियों के लिए जेल के नियमों की सर्वोच्चता को मजबूत करता है।\n• परीक्षा बिंदु: अजनाला घटना के बाद अमृतपाल सिंह को असम की डिब्रूगढ़ जेल में एनएसए के तहत रखा गया है।\n• अतिरिक्त तथ्य:\n➤ पंजाब एवं हरियाणा उच्च न्यायालय ने सांसद अमृतपाल सिंह को संसद सत्र में भाग लेने की अनुमति देने वाले निचले अदालत के आदेश को रद्द किया।\n➤ 'वारिस पंजाब दे' के प्रमुख अमृतपाल सिंह अप्रैल 2023 से असम की डिब्रूगढ़ जेल में राष्ट्रीय सुरक्षा कानून (NSA) के तहत बंद हैं।\n➤ अजनाला पुलिस स्टेशन की घटना के बाद उन्हें असम की डिब्रूगढ़ जेल में रखा गया है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in",
+      "details": "• Event Date & Context: 27-28 Dec 2026 — The Punjab and Haryana High Court set aside a lower court order permitting jailed MP Amritpal Singh to attend Parliament.\n• Major Highlights & Figures: Amritpal Singh, 'Waris Punjab De' chief, has been detained under the NSA at Dibrugarh jail since April 2023.\n• Significance / Impact: The ruling reinforces stringent prison protocols, preventing unsanctioned legislative participation from custody for national security detainees.\n• Exam Point: Amritpal Singh has been held under the NSA in Assam's Dibrugarh jail following the Ajnala incident.\n• Additional Facts:\n➤ Punjab and Haryana High Court set aside the Amritsar court order allowing MP Amritpal Singh to attend Parliament.\n➤ Amritpal Singh, 'Waris Punjab De' chief, is detained under the NSA at Dibrugarh jail in Assam since April 2023.\n➤ He was detained following the February 2023 Ajnala police station incident.\n• Official Website: https://www.haryana.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 27-28 Dec 2026 — पंजाब एवं हरियाणा उच्च न्यायालय ने जेल में बंद सांसद अमृतपाल सिंह को संसद सत्र में शामिल होने की अनुमति देने वाला निचली अदालत का आदेश रद्द किया।\n• प्रमुख तथ्य व आँकड़े: 'वारिस पंजाब दे' के प्रमुख अमृतपाल सिंह अप्रैल 2023 से डिब्रूगढ़ जेल में एनएसए के तहत बंद हैं।\n• महत्व व प्रभाव: यह फैसला राष्ट्रीय सुरक्षा कैदियों के लिए कड़े जेल नियमों और हिरासत प्रोटोकॉल की सर्वोच्चता को मजबूत करता है।\n• परीक्षा बिंदु: अजनाला घटना के बाद अमृतपाल सिंह को असम की डिब्रूगढ़ जेल में एनएसए के तहत रखा गया है।\n• अतिरिक्त तथ्य:\n➤ पंजाब एवं हरियाणा उच्च न्यायालय ने सांसद अमृतपाल सिंह को संसद में शामिल होने की अनुमति देने वाला अमृतसर अदालत का आदेश रद्द किया।\n➤ 'वारिस पंजाब दे' के प्रमुख अमृतपाल सिंह अप्रैल 2023 से असम की डिब्रूगढ़ जेल में राष्ट्रीय सुरक्षा कानून (NSA) के तहत बंद हैं।\n➤ उन्हें फरवरी 2023 की अजनाला पुलिस स्टेशन की घटना के बाद हिरासत में लिया गया था।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in/",
       "lang_hi": "पंजाब एवं हरियाणा उच्च कोर्ट ने जेल में बंद सांसद अमृतपाल सिंह के संसद सत्र में शामिल होने के आदेश को रद्द किया",
       "additional_facts": [
-        "The Punjab and Haryana High Court set aside an Amritsar court order permitting MP Amritpal Singh to attend Parliament.",
-        "Amritpal Singh, chief of 'Waris Punjab De', has been detained under the National Security Act (NSA) at Dibrugarh jail in Assam since April 2023.",
-        "He has been held following the February 2023 Ajnala police station incident."
+        "Punjab and Haryana High Court set aside the Amritsar court order allowing MP Amritpal Singh to attend Parliament.",
+        "Amritpal Singh, 'Waris Punjab De' chief, is detained under the NSA at Dibrugarh jail in Assam since April 2023.",
+        "He was detained following the February 2023 Ajnala police station incident."
       ],
       "additional_facts_hi": [
-        "पंजाब एवं हरियाणा उच्च न्यायालय ने सांसद अमृतपाल सिंह को संसद सत्र में भाग लेने की अनुमति देने वाले निचले अदालत के आदेश को रद्द किया।",
+        "पंजाब एवं हरियाणा उच्च न्यायालय ने सांसद अमृतपाल सिंह को संसद में शामिल होने की अनुमति देने वाला अमृतसर अदालत का आदेश रद्द किया।",
         "'वारिस पंजाब दे' के प्रमुख अमृतपाल सिंह अप्रैल 2023 से असम की डिब्रूगढ़ जेल में राष्ट्रीय सुरक्षा कानून (NSA) के तहत बंद हैं।",
-        "अजनाला पुलिस स्टेशन की घटना के बाद उन्हें असम की डिब्रूगढ़ जेल में रखा गया है।"
+        "उन्हें फरवरी 2023 की अजनाला पुलिस स्टेशन की घटना के बाद हिरासत में लिया गया था।"
       ],
-      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_url": "https://www.haryana.gov.in/",
       "official_source_domain": "haryana.gov.in",
       "official_source_urls": [
-        "https://www.haryana.gov.in"
+        "https://www.haryana.gov.in/"
       ],
       "official_source_domains": [
         "haryana.gov.in"
@@ -4218,13 +5007,13 @@
         {
           "domain": "haryana.gov.in",
           "label": "www.haryana.gov.in",
-          "url": "https://www.haryana.gov.in"
+          "url": "https://www.haryana.gov.in/"
         }
       ],
       "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.haryana.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in",
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.haryana.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/",
       "verified_sources": [
         "The Hindu"
       ],
@@ -4287,8 +5076,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -4473,8 +5264,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -4527,8 +5320,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -4773,10 +5568,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4890,8 +5683,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -4943,8 +5738,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5065,8 +5862,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5249,8 +6048,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5268,11 +6069,11 @@
       "lang_hi": "अजय सिंघनिया राष्ट्रीय बैडमिंटन संघ के उपाध्यक्ष नियुक्त",
       "additional_facts": [
         "Ajay Singhania was appointed Vice President of the Badminton Association of India on December 26, 2026.",
-        "The Badminton Association of India (BAI) is the governing body for badminton in India, affiliated with the Badminton World Federation (BWF)."
+        "The Badminton Association of India (BAI) is the apex governing body for badminton in India, affiliated with the Badminton World Federation (BWF)."
       ],
       "additional_facts_hi": [
         "अजय सिंघनिया को 26 दिसंबर 2026 को बैडमिंटन एसोसिएशन ऑफ इंडिया का उपाध्यक्ष नियुक्त किया गया।",
-        "बैडमिंटन एसोसिएशन ऑफ इंडिया (BAI) भारत में बैडमिंटन का सर्वोच्च निकाय है, जो बैडमिंटन वर्ल्ड फेडरेशन (BWF) से संबद्ध है।"
+        "बैडमिंटन एसोसिएशन ऑफ इंडिया (BAI) भारत में बैडमिंटन का सर्वोच्च शासी निकाय है, जो बैडमिंटन वर्ल्ड फेडरेशन (BWF) से संबद्ध है।"
       ],
       "official_source_url": "http://yas.gov.in/",
       "official_source_domain": "yas.gov.in",
@@ -5492,8 +6293,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026",
       "merged_updated": true
@@ -5844,10 +6647,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5904,8 +6705,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5964,8 +6767,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6281,15 +7086,15 @@
       "is_haryana_roster": false,
       "title": "Rohtak Bypass Encounter Neutralizes Milan Dhaba Shooting Accused",
       "title_hi": "रोहतक बाईपास मुठभेड़ में मिलन ढाबा गोलीबारी के आरोपी का ढेर होना",
-      "details": "• Event Date & Context: 26 Dec 2026 — Haryana Police neutralized the fifth accused, identified as shooter Lovepreet, in a police encounter on the Rohtak Bypass in connection with the Milan Hotel/Dhaba shootout case.\n• Major Highlights & Figures: The shootout incident had earlier sparked widespread security concerns, leading to intensified police manhunts across the district to nab all involved culprits.\n• Significance / Impact: Marks a decisive law enforcement crackdown on organized criminal gangs operating within the Rohtak region.\n• Exam Point: Rohtak district is a prominent administrative and commercial hub in central Haryana, frequently monitored under special anti-gangster operations.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — हरियाणा पुलिस ने मिलन होटल/ढाबा गोलीबारी मामले में रोहतक बाईपास पर हुई पुलिस मुठभेड़ में पांचवें आरोपी शूटर लवप्रीत को ढेर कर दिया।\n• प्रमुख तथ्य व आँकड़े: इस गोलीबारी की घटना ने पहले व्यापक सुरक्षा चिंताएं पैदा कर दी थीं, जिसके बाद सभी शामिल अपराधियों को पकड़ने के लिए पूरे जिले में पुलिस तलाशी अभियान तेज कर दिया गया था।\n• महत्व व प्रभाव: यह कार्रवाई रोहतक क्षेत्र में सक्रिय संगठित आपराधिक गिरोहों के खिलाफ कानून प्रवर्तन की एक निर्णायक कार्रवाई को दर्शाती है।\n• परीक्षा बिंदु: रोहतक जिला मध्य हरियाणा का एक प्रमुख प्रशासनिक और व्यावसायिक केंद्र है, जिस पर विशेष गैंगस्टर विरोधी अभियानों के तहत कड़ी नजर रखी जाती है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "details": "• Event Date & Context: 26 Dec 2026 — Haryana Police neutralized the fifth accused, identified as shooter Lovepreet belonging to Rohtak district, in a police encounter on the Rohtak Bypass in connection with the Milan Hotel/Dhaba shootout case.\n• Major Highlights & Figures: The shootout incident had earlier sparked widespread security concerns, leading to intensified police manhunts across the district to nab all involved culprits.\n• Significance / Impact: Marks a decisive law enforcement crackdown on organized criminal gangs operating within the Rohtak region.\n• Exam Point: Rohtak district is a prominent administrative and commercial hub in central Haryana, frequently monitored under special anti-gangster operations.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — हरियाणा पुलिस ने मिलन होटल/ढाबा गोलीबारी मामले में रोहतक बाईपास पर हुई पुलिस मुठभेड़ में रोहतक जिले के पांचवें आरोपी शूटर लवप्रीत को ढेर कर दिया।\n• प्रमुख तथ्य व आँकड़े: इस गोलीबारी की घटना ने पहले व्यापक सुरक्षा चिंताएं पैदा कर दी थीं, जिसके बाद सभी शामिल अपराधियों को पकड़ने के लिए पूरे जिले में पुलिस तलाशी अभियान तेज कर दिया गया था।\n• महत्व व प्रभाव: यह कार्रवाई रोहतक क्षेत्र में सक्रिय संगठित आपराधिक गिरोहों के खिलाफ कानून प्रवर्तन की एक निर्णायक कार्रवाई को दर्शाती है।\n• परीक्षा बिंदु: रोहतक जिला मध्य हरियाणा का एक प्रमुख प्रशासनिक और व्यावसायिक केंद्र है, जिस पर विशेष गैंगस्टर विरोधी अभियानों के तहत कड़ी नजर रखी जाती है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "lang_hi": "रोहतक बाईपास मुठभेड़ में मिलन ढाबा गोलीबारी के आरोपी का ढेर होना",
       "additional_facts": [
-        "Haryana Police neutralized the fifth accused shooter, Lovepreet, in an encounter on the Rohtak Bypass on 26 December 2026.",
+        "Haryana Police neutralized the fifth accused shooter, Lovepreet, belonging to Rohtak district in an encounter on the Rohtak Bypass on 26 December 2026.",
         "The encounter was linked to the Milan Hotel/Dhaba shootout case monitored under special Haryana anti-gangster operations."
       ],
       "additional_facts_hi": [
-        "हरियाणा पुलिस ने 26 दिसंबर 2026 को रोहतक बाईपास पर हुई मुठभेड़ में शूटर लवप्रीत को ढेर कर दिया।",
+        "हरियाणा पुलिस ने 26 दिसंबर 2026 को रोहतक बाईपास पर हुई मुठभेड़ में रोहतक जिले के शूटर लवप्रीत को ढेर कर दिया।",
         "यह मुठभेड़ विशेष हरियाणा एंटी-गैंगस्टर अभियानों के तहत निगरानी में रखे गए मिलन होटल/ढाबा गोलीबारी मामले से जुड़ी हुई थी।"
       ],
       "official_source_url": "http://yas.gov.in/",
@@ -6540,8 +7345,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6591,8 +7398,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://moef.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6767,8 +7576,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "25 Dec 2026"
@@ -6783,16 +7594,16 @@
       "is_haryana_roster": false,
       "title": "RBI Mandates Compensation for Delayed Reversals and Addresses Loan Closure Gaps",
       "title_hi": "RBI ने विलंबित उलटफेर के लिए मुआवजा अनिवार्य किया और ऋण समापन अंतराल का समाधान किया",
-      "details": "• Event Date & Context: Dec 2026 — The Reserve Bank of India (RBI) mandated Rs 100 daily financial compensation for delayed failed digital payment reversals, directed gold loan collections following a 16.8% bullion correction, and highlighted recurring service gaps in loan closures.\n• Major Highlights & Figures: Entities failing to credit funds face penalties. Bank loan write-offs dropped to a five-year low of ₹1.36 lakh crore in FY 2025-26. Additional gaps include delayed collateral return and outdated credit bureau records.\n• Significance / Impact: These measures enforce institutional accountability, protect retail borrowers from sudden wealth erosion, and underscore the necessity for automated reconciliation processes and stricter consumer protection adherence.\n• Exam Point: RBI (HQ: Mumbai; Est. April 1, 1935 under RBI Act, 1934) regulates NPA provisioning via Banking Regulation Act, 1949, enforces daily penalties, and monitors grievance redressal under the Reserve Bank - Integrated Ombudsman Scheme, 2021.\n• Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: Dec 2026 — भारतीय रिजर्व बैंक (RBI) ने विफल डिजिटल भुगतान उलटफेर में देरी के लिए 100 रुपये प्रतिदिन का मुआवजा अनिवार्य किया, 16.8% सर्राफा सुधार के बाद स्वर्ण ऋण वसूली का निर्देश दिया, और ऋण समापन में सेवा अंतराल उजागर किए।\n• प्रमुख तथ्य व आँकड़े: समय पर धन जमा न करने पर जुर्माना लगेगा। वित्त वर्ष 2025-26 में ऋण बट्टे खाते में डालने की राशि ₹1.36 लाख करोड़ पर आई। अन्य कमियों में संपार्श्विक दस्तावेजों की विलंबित वापसी और क्रेडिट ब्यूरो रिकॉर्ड अपडेट न होना शामिल है।\n• महत्व व प्रभाव: ये उपाय वित्तीय संस्थानों की जवाबदेही तय करते हैं, उधारकर्ताओं को बचाते हैं, और परिचालन पारदर्शिता के लिए स्वचालित समाधान प्रणालियों तथा उपभोक्ता संरक्षण दिशानिर्देशों के कड़े पालन की आवश्यकता पर जोर देते हैं।\n• परीक्षा बिंदु: आरबीआई (मुख्यालय: मुंबई; स्थापना: 1 अप्रैल 1935, RBI अधिनियम 1934) बैंकिंग विनियमन अधिनियम, 1949 के तहत एनपीए विनियमित करता है, जुर्माना लगाता है, और रिजर्व बैंक - एकीकृत लोकपाल योजना, 2021 के तहत निगरानी करता है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "details": "• Event Date & Context: Dec 2026 — The Reserve Bank of India (HQ: Mumbai; Governor: Shaktikanta Das) mandated Rs 100 daily financial compensation for delayed failed digital payment reversals, directed gold loan collections following a 16.8% bullion correction, and highlighted recurring service gaps in loan closures.\n• Major Highlights & Figures: Entities failing to credit funds face penalties. Bank loan write-offs dropped to a five-year low of ₹1.36 lakh crore in FY 2025-26. Additional gaps include delayed collateral return and outdated credit bureau records.\n• Significance / Impact: These measures enforce institutional accountability, protect retail borrowers from sudden wealth erosion, and underscore the necessity for automated reconciliation processes and stricter consumer protection adherence.\n• Exam Point: RBI (HQ: Mumbai; Est. April 1, 1935 under RBI Act, 1934) regulates NPA provisioning via Banking Regulation Act, 1949, enforces daily penalties, and monitors grievance redressal under the Reserve Bank - Integrated Ombudsman Scheme, 2021.\n• Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: Dec 2026 — भारतीय रिजर्व बैंक (मुख्यालय: मुंबई; गवर्नर: शक्तिकांत दास) ने विफल डिजिटल भुगतान उलटफेर में देरी के लिए 100 रुपये प्रतिदिन का मुआवजा अनिवार्य किया, 16.8% सर्राफा सुधार के बाद स्वर्ण ऋण वसूली का निर्देश दिया, और ऋण समापन में सेवा अंतराल उजागर किए।\n• प्रमुख तथ्य व आँकड़े: समय पर धन जमा न करने पर जुर्माना लगेगा। वित्त वर्ष 2025-26 में ऋण बट्टे खाते में डालने की राशि ₹1.36 लाख करोड़ पर आई। अन्य कमियों में संपार्श्विक दस्तावेजों की विलंबित वापसी और क्रेडिट ब्यूरो रिकॉर्ड अपडेट न होना शामिल है।\n• महत्व व प्रभाव: ये उपाय वित्तीय संस्थानों की जवाबदेही तय करते हैं, उधारकर्ताओं को बचाते हैं, और परिचालन पारदर्शिता के लिए स्वचालित समाधान प्रणालियों तथा उपभोक्ता संरक्षण दिशानिर्देशों के कड़े पालन की आवश्यकता पर जोर देते हैं।\n• परीक्षा बिंदु: आरबीआई (मुख्यालय: मुंबई; स्थापना: 1 अप्रैल 1935, RBI अधिनियम 1934) बैंकिंग विनियमन अधिनियम, 1949 के तहत एनपीए विनियमित करता है, जुर्माना लगाता है, और रिजर्व बैंक - एकीकृत लोकपाल योजना, 2021 के तहत निगरानी करता है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "lang_hi": "RBI ने विलंबित उलटफेर के लिए मुआवजा अनिवार्य किया और ऋण समापन अंतराल का समाधान किया",
       "additional_facts": [
-        "The Reserve Bank of India was established on April 1, 1935, following the recommendations of the Hilton Young Commission.",
-        "The central office of the RBI was initially established in Kolkata but was permanently moved to Mumbai in 1937 under the RBI Act, 1934."
+        "The Reserve Bank of India was established on April 1, 1935, following the recommendations of the Hilton Young Commission under the RBI Act, 1934.",
+        "The central office of the RBI was initially established in Kolkata but was permanently moved to Mumbai in 1937."
       ],
       "additional_facts_hi": [
-        "भारतीय रिजर्व बैंक की स्थापना 1 अप्रैल 1935 को हिल्टन यंग आयोग की सिफारिशों के आधार पर की गई थी।",
-        "RBI का केंद्रीय कार्यालय शुरू में कोलकाता में स्थापित किया गया था लेकिन RBI अधिनियम, 1934 के तहत 1937 में इसे स्थायी रूप से मुंबई स्थानांतरित कर दिया गया था।"
+        "भारतीय रिजर्व बैंक की स्थापना RBI अधिनियम, 1934 के तहत हिल्टन यंग आयोग की सिफारिशों के आधार पर 1 अप्रैल 1935 को की गई थी।",
+        "RBI का केंद्रीय कार्यालय शुरू में कोलकाता में स्थापित किया गया था लेकिन 1937 में इसे स्थायी रूप से मुंबई स्थानांतरित कर दिया गया था।"
       ],
       "official_source_url": "https://www.education.gov.in/",
       "official_source_domain": "education.gov.in",
@@ -6895,8 +7706,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "25 Dec 2026"
@@ -7011,8 +7824,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -7069,8 +7884,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -7236,10 +8053,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -7470,8 +8285,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -7587,10 +8404,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -7771,8 +8586,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "24 Dec 2026"
@@ -7957,8 +8774,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -8138,8 +8957,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -8248,8 +9069,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -8531,8 +9354,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -8585,8 +9410,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -8830,8 +9657,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://prms.prharyana.gov.in/, https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://prms.prharyana.gov.in/, https://www.haryana.gov.in, https://www.mohfw.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -8898,67 +9727,6 @@
     },
     {
       "date": "23 Dec 2026",
-      "region": "India",
-      "category": "Energy & Infrastructure",
-      "source_badge": "CA",
-      "is_pib": false,
-      "no_word_cap": false,
-      "is_haryana_roster": false,
-      "title": "PM Surya Ghar Scheme Crosses 75-Lakh Household Milestone with Massive Subsidies",
-      "title_hi": "पीएम सूर्य घर योजना ने भारी सब्सिडी के साथ 75 लाख परिवारों का मील का पत्थर पार किया",
-      "details": "• Event Date & Context: 23 Dec 2026 — The flagship PM Surya Ghar: Muft Bijli Yojana crossed 75 lakh household installations, successfully adding 22 GW of rooftop solar capacity nationwide.\n• Major Highlights & Figures: Cumulative subsidy payouts surpassed Rs 39,522 crore, with current trends facilitating nearly 1 lakh solar installations every five days.\n• Significance / Impact: Accelerates India’s renewable energy transition, cuts household electricity expenditures, and empowers citizens as independent power producers.\n• Exam Point: Capacity additions and subsidy disbursement figures are critical for economic evaluations.\n• Additional Facts:\n➤ The PM Surya Ghar: Muft Bijli Yojana crossed 75 lakh household installations.\n➤ The initiative successfully added 22 GW of rooftop solar capacity nationwide.\n➤ Cumulative subsidy payouts under the scheme have surpassed Rs 39,522 crore.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 23 दिसंबर 2026 — प्रमुख पीएम सूर्य घर: मुफ्त बिजली योजना ने 75 लाख घरेलू स्थापनाओं को पार कर देश भर में 22 गीगावॉट सौर क्षमता जोड़ी।\n• प्रमुख तथ्य व आँकड़े: संचयी सब्सिडी भुगतान 39,522 करोड़ रुपये से अधिक हुआ, जिससे हर पांच दिन में लगभग 1 लाख सौर स्थापनाएं हो रही हैं।\n• महत्व व प्रभाव: भारत के नवीकरणीय ऊर्जा संक्रमण को गति देता है, बिजली खर्च घटाता है और नागरिकों को सशक्त बनाता है।\n• परीक्षा बिंदु: क्षमता वृद्धि और सब्सिडी वितरण के आंकड़े आर्थिक मूल्यांकन के लिए महत्वपूर्ण हैं।\n• अतिरिक्त तथ्य:\n➤ पीएम सूर्य घर: मुफ्त बिजली योजना ने 75 लाख घरेलू स्थापनाओं का मील का पत्थर पार किया।\n➤ इस पहल ने देश भर में सफलतापूर्वक 22 गीगावॉट की छत पर सौर क्षमता जोड़ी है।\n➤ इस योजना के तहत संचयी सब्सिडी भुगतान 39,522 करोड़ रुपये को पार कर गया है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
-      "lang_hi": "पीएम सूर्य घर योजना ने भारी सब्सिडी के साथ 75 लाख परिवारों का मील का पत्थर पार किया",
-      "additional_facts": [
-        "The PM Surya Ghar: Muft Bijli Yojana crossed 75 lakh household installations.",
-        "The initiative successfully added 22 GW of rooftop solar capacity nationwide.",
-        "Cumulative subsidy payouts under the scheme have surpassed Rs 39,522 crore."
-      ],
-      "additional_facts_hi": [
-        "पीएम सूर्य घर: मुफ्त बिजली योजना ने 75 लाख घरेलू स्थापनाओं का मील का पत्थर पार किया।",
-        "इस पहल ने देश भर में सफलतापूर्वक 22 गीगावॉट की छत पर सौर क्षमता जोड़ी है।",
-        "इस योजना के तहत संचयी सब्सिडी भुगतान 39,522 करोड़ रुपये को पार कर गया है।"
-      ],
-      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "official_source_domain": "pib.gov.in",
-      "official_source_urls": [
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-        "https://indiacode.gov.in/",
-        "https://www.india.gov.in/"
-      ],
-      "official_source_domains": [
-        "pib.gov.in",
-        "indiacode.gov.in",
-        "india.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "pib.gov.in",
-          "label": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in/"
-        },
-        {
-          "domain": "india.gov.in",
-          "label": "www.india.gov.in",
-          "url": "https://www.india.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
-      "cross_verified": false,
-      "event_date": "23 Dec 2026"
-    },
-    {
-      "date": "23 Dec 2026",
       "region": "Haryana",
       "category": "Governance & Infrastructure",
       "source_badge": "CA",
@@ -9006,8 +9774,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -9123,8 +9893,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -9700,8 +10472,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -9828,7 +10602,7 @@
       "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026",
-      "question": "Who addressed the closing ceremony of the first Khelo India YouthGames hosted in Telangana in December 2026, and what milestone did Telangana's medal tally cross?",
+      "question": "Who addressed the closing ceremony of the first Khelo India Youth Games hosted in Telangana in December 2026, and what milestone did Telangana's medal tally cross?",
       "question_hi": "दिसंबर 2026 में तेलंगाना में आयोजित पहले खेलो इंडिया यूथ गेम्स के समापन समारोह को किसने संबोधित किया, और तेलंगाना का पदक टैली किस आंकड़े को पार कर गया?",
       "answer": "President Droupadi Murmu and Telangana Chief Minister Revanth Reddy addressed the closing ceremony of the first Khelo India Youth Games in December 2026, where Telangana's medal tally exceeded 40 medals.",
       "answer_hi": "राष्ट्रपति द्रौपदी मुर्मू और तेलंगाना के मुख्यमंत्री रेवंत रेड्डी ने दिसंबर 2026 में पहले खेलो इंडिया यूथ गेम्स के समापन समारोह को संबोधित किया, जहां तेलंगाना का पदक टैली 40 पदक के आंकड़े को पार कर गया।"
@@ -10269,8 +11043,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "22 Dec 2026",
       "merged_updated": true
@@ -10331,8 +11107,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
@@ -10392,10 +11170,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
@@ -10455,8 +11231,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
@@ -10514,8 +11292,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "22 Dec 2026",
       "question": "Which ministry reconstituted the Mission Olympic Cell in December 2026 for the 2028 Los Angeles Olympics, and which prominent sportspersons were inducted?",
@@ -10698,8 +11478,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.indiabudget.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
@@ -10752,8 +11534,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.indiabudget.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
@@ -11049,8 +11833,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
@@ -11166,8 +11952,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     }
@@ -11179,11 +11967,11 @@
       "category": "Governance & Infrastructure",
       "source_badge": "CA",
       "is_long_form": true,
-      "title": "National Administrative, Industrial Development, and Mining Sector Review 2026: Urban Infrastructure, Critical Minerals, and Digital Governance",
-      "title_hi": "राष्ट्रीय प्रशासनिक, औद्योगिक विकास और खनन क्षेत्र समीक्षा 2026: शहरी बुनियादी ढांचा, महत्वपूर्ण खनिज और डिजिटल शासन",
-      "details": "• Event Date & Context: 27 Dec 2026 — Comprehensive Year-End Review 2026 covering administrative, urban, industrial, technological, and mining milestones announced between 22 and 27 December 2026.\n• Urban Development & MoHUA Milestones: Over 1 crore houses completed under national schemes; 125 Km of new metro network added to the Mass Rapid Transit System (MRTS) to reduce congestion and carbon footprints; Rs 57,000 crore approved for new urban projects. Focus remains on 'Viksit Bharat 2047', sustainable planning, and smart city integration.\n• Mining Sector Performance & Mineral Security Initiatives: The Indian mining sector witnessed a significant booster shot in 2026, driven by aggressive policy reforms. India successfully auctioned 204 mineral blocks throughout the year to boost domestic production and reduce import dependency.\n• Critical Mineral & Industrial Policy: Union Cabinet approved a Rs 2,814 Crore Capex Support Scheme for critical mineral processing (specifically Lithium, Nickel, Cobalt, and rare earth elements) to reduce import dependence and support EV/battery ecosystems and the energy transition. DCPC initiatives include setting up three chemical parks under the 'BHAVYA Rasayan Scheme' and integrating advanced chemicals into the RDI scheme. The year was marked by structural reforms aimed at streamlining the auction process, enhancing transparency, attracting private investment into the mining value chain, and leveraging the Mines and Minerals (Development and Regulation) Act amendments.\n• Digital Infrastructure & Employment: Media and entertainment sector projected to generate 29.5 lakh direct jobs in FY 2027. Digital media grew from ₹439 billion (2021) to ₹1,110 billion (2025). IndiaAI Mission established 244 Data and AI Labs across 23 States/UTs, with 27 operational at NIELIT Centres.\n• Energy & Infrastructure: Coal stocks at thermal plants reached 25.87 million tonnes (MT) with a supply rate of 512 rakes per day.\n• Institutional & Statutory Updates: Coordinated efforts by MoHUA, DPIIT, MeitY, Ministry of Mines, and DCPC. Government extended the Amnesty Scheme, 2026 for Provident Fund Trusts by six months.\n• Strategic Alignment: Initiatives complement the National Critical Mineral Mission, National Green Hydrogen Mission, and PLI schemes for advanced chemistry cells, ensuring industrial growth is backed by a robust supply of raw materials toward the 'Viksit Bharat' vision.\n• Exam Perspective: Essential for UPSC GS Paper II (Governance, E-Governance) and GS Paper III (Economy, Infrastructure, Industrial Growth, Energy Security, Science & Technology, Mineral Resources, and MMDR Act reforms).\n• Official Website: https://www.mohua.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 27 Dec 2026 — 22 से 27 दिसंबर 2026 के बीच घोषित प्रशासनिक, शहरी, औद्योगिक, तकनीकी और खनन मील के पत्थरों को कवर करने वाली व्यापक वर्ष-अंत समीक्षा 2026।\n• शहरी विकास और MoHUA मील के पत्थर: राष्ट्रीय योजनाओं के तहत 1 करोड़ से अधिक घर पूरे किए गए; शहरी भीड़भाड़ और कार्बन फुटप्रिंट को कम करने के लिए मास रैपिड ट्रांजिट सिस्टम (MRTS) में 125 किमी का नया मेट्रो नेटवर्क जोड़ा गया; नई शहरी परियोजनाओं के लिए 57,000 करोड़ रुपये मंजूर किए गए। ध्यान 'विकसित भारत 2047', सतत नियोजन और स्मार्ट सिटी एकीकरण पर है।\n• खनन क्षेत्र प्रदर्शन और खनिज सुरक्षा पहल: भारतीय खनन क्षेत्र ने आक्रामक नीतिगत सुधारों से प्रेरित होकर 2026 में महत्वपूर्ण उछाल देखा। घरेलू उत्पादन को बढ़ावा देने और आयात निर्भरता को कम करने के लिए वर्ष के दौरान 204 खनिज ब्लॉकों की सफलतापूर्वक नीलामी की गई।\n• महत्वपूर्ण खनिज और औद्योगिक नीति: केंद्रीय मंत्रिमंडल ने ईवी/बैटरी पारिस्थितिकी तंत्र और ऊर्जा संक्रमण का समर्थन करने के लिए लिथियम, निकल, कोबाल्ट और दुर्लभ पृथ्वी तत्वों के प्रसंस्करण हेतु 2,814 करोड़ रुपये की पूंजीगत सहायता योजना को मंजूरी दी। DCPC की पहलों में 'भव्य रसायन योजना' के तहत तीन केमिकल पार्क स्थापित करना और उन्नत रसायनों को RDI योजना में शामिल करना शामिल है। नीलामी प्रक्रिया को सुव्यवस्थित करने, पारदर्शिता बढ़ाने, खनन मूल्य श्रृंखला में निजी निवेश आकर्षित करने और MMDR अधिनियम संशोधनों के लाभ हेतु संरचनात्मक सुधार किए गए।\n• डिजिटल बुनियादी ढांचा और रोजगार: मीडिया और मनोरंजन क्षेत्र में वित्त वर्ष 2027 में 29.5 लाख प्रत्यक्ष रोजगार सृजन का अनुमान है। डिजिटल मीडिया 2021 के ₹439 अरब से बढ़कर 2025 में ₹1,110 अरब हो गया। इंडिया एआई मिशन ने 23 राज्यों/केंद्र शासित प्रदेशों में 244 डेटा और एआई लैब स्थापित किए हैं, जिनमें से 27 NIELIT केंद्रों पर संचालित हैं।\n• ऊर्जा और बुनियादी ढांचा: थर्मल पावर प्लांटों में कोयला भंडार 25.87 मिलियन टन (MT) तक पहुंच गया है, जिसकी आपूर्ति 512 रैक प्रतिदिन है।\n• संस्थागत और वैधानिक अपडेट: MoHUA, DPIIT, MeitY, खान मंत्रालय और DCPC द्वारा समन्वित प्रयास। सरकार ने भविष्य निधि न्यासों के लिए एम्नेस्टी योजना, 2026 को छह महीने के लिए बढ़ा दिया है।\n• रणनीतिक संरेखण: ये पहल राष्ट्रीय महत्वपूर्ण खनिज मिशन, राष्ट्रीय हरित हाइड्रोजन मिशन और उन्नत रसायन सेल के लिए पीएलआई योजनाओं की पूरक हैं, जो 'विकसित भारत' दृष्टिकोण के तहत कच्चे माल की मजबूत आपूर्ति सुनिश्चित करती हैं।\n• परीक्षा दृष्टिकोण: यूपीएससी सामान्य अध्ययन प्रश्नपत्र II (शासन, ई-शासन) और प्रश्नपत्र थर्ड (अर्थव्यवस्था, बुनियादी ढांचा, औद्योगिक विकास, ऊर्जा सुरक्षा, विज्ञान और प्रौद्योगिकी, खनिज संसाधन, और MMDR अधिनियम सुधार) के लिए अत्यंत महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://www.mohua.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/",
-      "lang_hi": "राष्ट्रीय प्रशासनिक, औद्योगिक विकास और खनन क्षेत्र समीक्षा 2026: शहरी बुनियादी ढांचा, महत्वपूर्ण खनिज और डिजिटल शासन",
+      "title": "National Administrative, Industrial Development, Mining Sector Review, and Infrastructure Directives 2026",
+      "title_hi": "राष्ट्रीय प्रशासनिक, औद्योगिक विकास, खनन क्षेत्र समीक्षा और बुनियादी ढांचा निर्देश 2026",
+      "details": "• Event Date & Context: 27–28 Dec 2026 — Comprehensive Year-End Review 2026 covering administrative, urban, industrial, technological, agricultural, and mining milestones announced between 22 and 28 December 2026, including Prime Minister Modi's formal directive on infrastructure.\n• Prime Minister's Infrastructure Directive: Prime Minister Modi issued a formal directive to identify and complete five high-impact infrastructure projects within strict timelines to maintain the momentum of national development and align with 'Viksit Bharat 2047'.\n• Urban Development & MoHUA Milestones: Over 1 crore houses completed under national schemes; 125 Km of new metro network added to the Mass Rapid Transit System (MRTS) to reduce congestion and carbon footprints; Rs 57,000 crore approved for new urban projects, with a continued focus on sustainable planning and smart city integration.\n• Mining Sector Performance & Mineral Security Initiatives: The Indian mining sector witnessed a significant booster shot in 2026, driven by aggressive policy reforms. The Ministry of Mines reported the successful auction of 204 mineral blocks throughout the year to boost domestic production, reduce import dependency, enhance transparency in resource allocation, and leverage the Mines and Minerals (Development and Regulation) Act amendments.\n• Critical Mineral & Industrial Policy: Union Cabinet approved a Rs 2,814 Crore Capex Support Scheme for critical mineral processing (specifically Lithium, Nickel, Cobalt, and rare earth elements) to support EV/battery ecosystems and the energy transition. DCPC initiatives include setting up three chemical parks under the 'BHAVYA Rasayan Scheme' and integrating advanced chemicals into the RDI scheme. The push for 2026 also involves a multi-dimensional strategy for advanced manufacturing and lowering import dependence to bolster 'Atmanirbhar Bharat'.\n• Digital Infrastructure, Employment & Skill Development: Media and entertainment sector projected to generate 29.5 lakh direct jobs in FY 2027. Digital media grew from ₹439 billion (2021) to ₹1,110 billion (2025). IndiaAI Mission established 244 Data and AI Labs across 23 States/UTs, with 27 operational at NIELIT Centres. CIPET (Central Institute of Petrochemicals Engineering and Technology) trained 71,973 individuals in 2026 with a 91% placement rate, contributing to the industrial workforce.\n• Energy, Agriculture & Financial Inclusion: Coal stocks at thermal plants reached 25.87 million tonnes (MT) with a supply rate of 512 rakes per day. The government highlighted a decadal high in the agricultural growth rate as a key 2026 success. Financial inclusion efforts continue through the 'Banking Every Citizen' mission to empower every household via formal financial channels.\n• Institutional & Statutory Updates: Coordinated efforts by MoHUA, DPIIT, MeitY, Ministry of Mines, and DCPC. Government extended the Amnesty Scheme, 2026 for Provident Fund Trusts by six months.\n• Strategic Alignment: Initiatives complement the National Critical Mineral Mission, National Green Hydrogen Mission, and PLI schemes for advanced chemistry cells, ensuring industrial growth is backed by a robust supply of raw materials toward the 'Viksit Bharat' vision.\n• Exam Perspective: Essential for UPSC GS Paper II (Governance, E-Governance) and GS Paper III (Economy, Infrastructure, Industrial Growth, Energy Security, Science & Technology, Mineral Resources, Agriculture, and MMDR Act reforms).\n• Official Website: https://www.mohua.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 27–28 Dec 2026 — 22 से 28 दिसंबर 2026 के बीच घोषित प्रशासनिक, शहरी, औद्योगिक, तकनीकी, कृषि और खनन मील के पत्थरों को कवर करने वाली व्यापक वर्ष-अंत समीक्षा 2026, जिसमें प्रधानमंत्री मोदी के बुनियादी ढांचा निर्देश शामिल हैं।\n• प्रधानमंत्री का बुनियादी ढांचा निर्देश: प्रधानमंत्री मोदी ने राष्ट्रीय विकास की गति को बनाए रखने और 'विकसित भारत 2047' के साथ तालमेल बिठाने के लिए सख्त समयसीमा के भीतर पांच उच्च-प्रभाव वाली बुनियादी ढांचा परियोजनाओं की पहचान करने और उन्हें पूरा करने का औपचारिक निर्देश जारी किया है।\n• शहरी विकास और MoHUA मील के पत्थर: राष्ट्रीय योजनाओं के तहत 1 करोड़ से अधिक घर पूरे किए गए; शहरी भीड़भाड़ और कार्बन फुटप्रिंट को कम करने के लिए मास रैपिड ट्रांजिट सिस्टम (MRTS) में 125 किमी का नया मेट्रो नेटवर्क जोड़ा गया; नई शहरी परियोजनाओं के लिए 57,000 करोड़ रुपये मंजूर किए गए, जिसमें सतत नियोजन और स्मार्ट सिटी एकीकरण पर ध्यान केंद्रित रखा गया है।\n• खनन क्षेत्र प्रदर्शन और खनिज सुरक्षा पहल: आक्रामक नीतिगत सुधारों से प्रेरित होकर भारतीय खनन क्षेत्र ने 2026 में महत्वपूर्ण उछाल देखा। खान मंत्रालय ने घरेलू उत्पादन को बढ़ावा देने, आयात निर्भरता को कम करने, संसाधन आवंटन में पारदर्शिता बढ़ाने और MMDR अधिनियम संशोधनों का लाभ उठाने के लिए वर्ष के दौरान 204 खनिज ब्लॉकों की सफलतापूर्वक नीलामी की सूचना दी।\n• महत्वपूर्ण खनिज और औद्योगिक नीति: केंद्रीय मंत्रिमंडल ने ईवी/बैटरी पारिस्थितिकी तंत्र और ऊर्जा संक्रमण का समर्थन करने के लिए लिथियम, निकल, कोबाल्ट और दुर्लभ पृथ्वी तत्वों के प्रसंस्करण हेतु 2,814 करोड़ रुपये की पूंजीगत सहायता योजना को मंजूरी दी। DCPC की पहलों में 'भव्य रसायन योजना' के तहत तीन केमिकल पार्क स्थापित करना और उन्नत रसायनों को RDI योजना में शामिल करना शामिल है। 2026 के लिए सरकार की रणनीति में नए केमिकल पार्कों का विकास, उन्नत विनिर्माण और 'आत्मनिर्भर भारत' को मजबूत करने के लिए आयात निर्भरता को कम करना शामिल है।\n• डिजिटल बुनियादी ढांचा, रोजगार और कौशल विकास: मीडिया और मनोरंजन क्षेत्र में वित्त वर्ष 2027 में 29.5 लाख प्रत्यक्ष रोजगार सृजन का अनुमान है। डिजिटल मीडिया 2021 के ₹439 अरब से बढ़कर 2025 में ₹1,110 अरब हो गया। इंडिया एआई मिशन ने 23 राज्यों/केंद्र शासित प्रदेशों में 244 डेटा और एआई लैब स्थापित किए हैं, जिनमें से 27 NIELIT केंद्रों पर संचालित हैं। CIPET (सेंट्रल इंस्टीट्यूट ऑफ पेट्रोकेमिकल्स इंजीनियरिंग एंड टेक्नोलॉजी) ने 2026 में 71,973 लोगों को प्रशिक्षित किया, जिसमें 91% प्लेसमेंट दर रही।\n• ऊर्जा, कृषि और वित्तीय समावेशन: थर्मल पावर प्लांटों में कोयला भंडार 25.87 मिलियन टन (MT) तक पहुंच गया है, जिसकी आपूर्ति 512 रैक प्रतिदिन है। सरकार ने 2026 की प्रमुख सफलता के रूप में कृषि विकास दर में दशक के उच्चतम स्तर को रेखांकित किया है। सरकार 'बैंकिंग एवरी सिटीजन' मिशन के माध्यम से वित्तीय समावेशन पर जोर दे रही है।\n• संस्थागत और वैधानिक अपडेट: MoHUA, DPIIT, MeitY, खान मंत्रालय और DCPC द्वारा समन्वित प्रयास। सरकार ने भविष्य निधि न्यासों के लिए एम्नेस्टी योजना, 2026 को छह महीने के लिए बढ़ा दिया है।\n• रणनीतिक संरेखण: ये पहल राष्ट्रीय महत्वपूर्ण खनिज मिशन, राष्ट्रीय हरित हाइड्रोजन मिशन और उन्नत रसायन सेल के लिए पीएलआई योजनाओं की पूरक हैं, जो 'विकसित भारत' दृष्टिकोण के तहत कच्चे माल की मजबूत आपूर्ति सुनिश्चित करती हैं।\n• परीक्षा दृष्टिकोण: यूपीएससी सामान्य अध्ययन प्रश्नपत्र II (शासन, ई-शासन) और प्रश्नपत्र थर्ड (अर्थव्यवस्था, बुनियादी ढांचा, औद्योगिक विकास, ऊर्जा सुरक्षा, विज्ञान और प्रौद्योगिकी, खनिज संसाधन, कृषि, और MMDR अधिनियम सुधार) के लिए अत्यंत महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://www.mohua.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/",
+      "lang_hi": "राष्ट्रीय प्रशासनिक, औद्योगिक विकास, खनन क्षेत्र समीक्षा और बुनियादी ढांचा निर्देश 2026",
       "official_source_url": "https://www.mohua.gov.in/",
       "official_source_domain": "mohua.gov.in",
       "official_source_urls": [
@@ -11240,25 +12028,25 @@
     {
       "date": "28 Dec 2026",
       "region": "India",
-      "category": "Governance & Infrastructure",
+      "category": "Environment & Agriculture",
       "source_badge": "CA",
       "is_long_form": true,
-      "title": "Prime Minister’s Directive on High-Impact Infrastructure Projects and 2026 Economic Review",
-      "title_hi": "प्रधानमंत्री का उच्च-प्रभाव वाली बुनियादी ढांचा परियोजनाओं और 2026 की आर्थिक समीक्षा पर निर्देश",
-      "details": "• Event Date & Context: 28 Dec 2026 — • Directive: Prime Minister Modi has issued a formal directive to identify and complete five high-impact infrastructure projects within strict timelines to maintain the momentum of national development.\n• Economic Performance: The government highlighted a decadal high in the agricultural growth rate as a key success for the year 2026.\n• Strategic Focus: The push for 2026 includes a multi-dimensional strategy involving the development of new chemical parks, a focus on advanced manufacturing, and a concerted effort to lower import dependence to bolster the 'Atmanirbhar Bharat' initiative.\n• Sectoral Review: The Ministry of Mines reported a successful 2026, with 204 mineral blocks auctioned, marking a significant reform in resource allocation and transparency.\n• Skill Development: CIPET (Central Institute of Petrochemicals Engineering and Technology) reported a major skill push in 2026, having trained 71,973 individuals with a 91% placement rate, contributing to the industrial workforce.\n• Financial Inclusion: The government continues to emphasize the 'Banking Every Citizen' mission, focusing on empowering every household through formal financial channels.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — • निर्देश: प्रधानमंत्री मोदी ने राष्ट्रीय विकास की गति को बनाए रखने के लिए सख्त समयसीमा के भीतर पांच उच्च-प्रभाव वाली बुनियादी ढांचा परियोजनाओं की पहचान करने और उन्हें पूरा करने का औपचारिक निर्देश जारी किया है।\n• आर्थिक प्रदर्शन: सरकार ने वर्ष 2026 की प्रमुख सफलता के रूप में कृषि विकास दर में दशक के उच्चतम स्तर को रेखांकित किया है।\n• रणनीतिक फोकस: 2026 के लिए सरकार की रणनीति में नए केमिकल पार्कों का विकास, उन्नत विनिर्माण पर ध्यान और 'आत्मनिर्भर भारत' पहल को मजबूत करने के लिए आयात निर्भरता को कम करने का प्रयास शामिल है।\n• क्षेत्रीय समीक्षा: खान मंत्रालय ने 2026 में 204 खनिज ब्लॉकों की नीलामी की सूचना दी है, जो संसाधन आवंटन और पारदर्शिता में एक बड़ा सुधार है।\n• कौशल विकास: CIPET (सेंट्रल इंस्टीट्यूट ऑफ पेट्रोकेमिकल्स इंजीनियरिंग एंड टेक्नोलॉजी) ने 2026 में कौशल विकास पर जोर देते हुए 71,973 लोगों को प्रशिक्षित किया है, जिसमें 91% प्लेसमेंट दर रही है।\n• वित्तीय समावेशन: सरकार 'बैंकिंग एवरी सिटीजन' मिशन पर जोर दे रही है, जिसका उद्देश्य औपचारिक वित्तीय चैनलों के माध्यम से प्रत्येक परिवार को सशक्त बनाना है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
-      "lang_hi": "प्रधानमंत्री का उच्च-प्रभाव वाली बुनियादी ढांचा परियोजनाओं और 2026 की आर्थिक समीक्षा पर निर्देश",
+      "title": "Cabinet Increases Minimum Support Price for Copra for the 2027 Marketing Season",
+      "title_hi": "मंत्रिमंडल ने वर्ष 2027 विपणन सीजन के लिए खोपरा (Copra) के न्यूनतम समर्थन मूल्य में की वृद्धि",
+      "details": "• Key Event Date(s) & Timeline: The Union Cabinet approved the increase in the Minimum Support Price (MSP) for copra for the 2027 marketing season on 28 December 2026.\n• Background & Context: The upward revision in the MSP of copra aims to ensure remunerative prices for coconut growers, incentivize higher production, and protect farmers against price volatility in domestic and international markets.\n• Key Provisions, Figures & Category Breakdown: The Cabinet raised the copra MSP by up to Rs 417 per quintal for the 2027 marketing season. Milling copra and ball copra rates have been adjusted to ensure adequate margins over the cost of production as per the recommendations of the Commission for Agricultural Costs and Prices (CACP).\n• Institutional, Policy & Legal Linkages: Implemented under the mandated price policy framework of the Government of India, aligning with the broader agricultural pricing policy to support oilseed and commercial crop cultivators.\n• Regional & Sectoral Impact: Directly benefits coconut-producing southern states such as Kerala, Tamil Nadu, Karnataka, Andhra Pradesh, and coastal regions, bolstering rural incomes in the agricultural sector.\n• Additional Points: Complements other agricultural welfare measures and aims to stabilize the domestic edible oil and copra processing ecosystem.\n• Exam Perspective: Important for UPSC/State PCS questions concerning agricultural economics, MSP mechanisms, CACP guidelines, and farmer welfare policies.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://ddnews.gov.in/, https://moef.gov.in/",
+      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: केंद्रीय मंत्रिमंडल ने 28 दिसंबर 2026 को वर्ष 2027 के विपणन सीजन के लिए खोपरा (Copra) के न्यूनतम समर्थन मूल्य (MSP) में वृद्धि को मंजूरी दी।\n• पृष्ठभूमि एवं संदर्भ: खोपरा के एमएसपी में यह संशोधन नारियल उत्पादकों को लाभकारी मूल्य सुनिश्चित करने, उत्पादन को प्रोत्साहित करने और घरेलू व अंतरराष्ट्रीय बाजारों में मूल्य उतार-चढ़ाव से किसानों की रक्षा के उद्देश्य से किया गया है।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: मंत्रिमंडल ने वर्ष 2027 विपणन सीजन के लिए खोपरा के एमएसपी में 417 रुपये प्रति क्विंटल तक की वृद्धि की है। कृषि लागत एवं मूल्य आयोग (CACP) की सिफारिशों के आधार पर मिलिंग कोपरा और बॉल कोपरा की दरों को उत्पादन लागत पर पर्याप्त मार्जिन सुनिश्चित करने के लिए समायोजित किया गया है।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: यह भारत सरकार के अनिवार्य मूल्य नीति फ्रेमवर्क के तहत कार्यान्वित किया जाता है, जो तिलहन और वाणिज्यिक फसल उत्पादकों का समर्थन करने की व्यापक कृषि मूल्य निर्धारण नीति के अनुरूप है।\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: इससे केरल, तमिलनाडु, कर्नाटक, आंध्र प्रदेश और तटीय क्षेत्रों जैसे नारियल उत्पादक दक्षिणी राज्यों को सीधे लाभ मिलता है, जिससे कृषि क्षेत्र में ग्रामीण आय को बढ़ावा मिलता है।\n• अतिरिक्त बिंदु: यह अन्य कृषि कल्याणकारी उपायों का पूरक है और घरेलू खाद्य तेल व खोपरा प्रसंस्करण पारिस्थितिकी तंत्र को स्थिर करने का प्रयास करता है।\n• परीक्षा दृष्टिकोण: कृषि अर्थशास्त्र, एमएसपी तंत्र, सीएसीपी दिशानिर्देशों और किसान कल्याण नीतियों से संबंधित यूपीएससी/राज्य पीसीएस परीक्षाओं के लिए महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://ddnews.gov.in/, https://moef.gov.in/",
+      "lang_hi": "मंत्रिमंडल ने वर्ष 2027 विपणन सीजन के लिए खोपरा (Copra) के न्यूनतम समर्थन मूल्य में की वृद्धि",
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_domain": "pib.gov.in",
       "official_source_urls": [
         "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-        "https://www.india.gov.in/",
-        "https://www.education.gov.in/"
+        "https://ddnews.gov.in/",
+        "https://moef.gov.in/"
       ],
       "official_source_domains": [
         "pib.gov.in",
-        "india.gov.in",
-        "education.gov.in"
+        "ddnews.gov.in",
+        "moef.gov.in"
       ],
       "official_source_links": [
         {
@@ -11267,20 +12055,20 @@
           "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
         },
         {
-          "domain": "india.gov.in",
-          "label": "www.india.gov.in",
-          "url": "https://www.india.gov.in/"
+          "domain": "ddnews.gov.in",
+          "label": "www.ddnews.gov.in",
+          "url": "https://ddnews.gov.in/"
         },
         {
-          "domain": "education.gov.in",
-          "label": "www.education.gov.in",
-          "url": "https://www.education.gov.in/"
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
         }
       ],
       "official_source_verified": true,
       "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://ddnews.gov.in/, https://moef.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://ddnews.gov.in/, https://moef.gov.in/",
       "verified_sources": [
         "The Hindu"
       ],
@@ -11371,8 +12159,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -11753,8 +12543,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.pmindia.gov.in/en/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.pmindia.gov.in/en/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -12019,8 +12811,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -12070,8 +12864,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -12278,8 +13074,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -12329,8 +13127,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://www.indiabudget.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -12501,8 +13301,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -12722,8 +13524,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "additional_facts": [
         "The Target Olympic Podium Scheme (TOPS) was formulated under the National Sports Development Fund (NSDF) by the Ministry of Youth Affairs and Sports in September 2014.",
@@ -12781,8 +13585,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -12938,8 +13744,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, http://yas.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -12989,8 +13797,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -13163,6 +13973,238 @@
       "cross_verified": false,
       "event_date": "25 Dec 2026",
       "merged_updated": true
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Employment & Welfare",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Disbursement under Pradhan Mantri Viksit Bharat Rozgar Yojana",
+      "title_hi": "प्रधानमंत्री विकसित भारत रोजगार योजना के तहत वितरण",
+      "details": "• Event Date & Context: 26 Dec 2026 — Prime Minister Narendra Modi disbursed ₹2,400 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana to boost formal employment.\n• Major Highlights & Figures: The scheme provides financial incentives to employers and employees in the organized sector, incentivizing job creation and service sector expansion.\n• Significance / Impact: It catalyzes economic growth by enabling enterprises to hire more workers, supporting the journey toward a Viksit Bharat.\n• Exam Point: Spearheaded by the Ministry of Labour and Employment, the scheme formalizes the workforce and extends social security benefits to new recruits.\n• Additional Facts:\n➤ Prime Minister Narendra Modi disbursed ₹2,400 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana.\n➤ The scheme provides financial incentives to both employers and employees to boost formal employment in the organized sector.\n➤ The Pradhan Mantri Viksit Bharat Rozgar Yojana is a flagship employment initiative spearheaded by the Ministry of Labour and Employment.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — प्रधानमंत्री नरेंद्र मोदी ने औपचारिक रोजगार को बढ़ावा देने के लिए प्रधानमंत्री विकसित भारत रोजगार योजना के तहत ₹2,400 करोड़ वितरित किए।\n• प्रमुख तथ्य व आँकड़े: यह योजना संगठित क्षेत्र में नियोक्ताओं और कर्मचारियों को वित्तीय प्रोत्साहन देती है, जिससे रोजगार सृजन और सेवा क्षेत्र का विस्तार होता है।\n• महत्व व प्रभाव: यह उद्यमों को अधिक श्रमिकों को नियुक्त करने में सक्षम बनाकर आर्थिक विकास को गति देती है और विकसित भारत का समर्थन करती है।\n• परीक्षा बिंदु: श्रम और रोजगार मंत्रालय के नेतृत्व में यह योजना कार्यबल को औपचारिक बनाती है और नए कर्मचारियों को सामाजिक सुरक्षा लाभ प्रदान करती है।\n• अतिरिक्त तथ्य:\n➤ प्रधानमंत्री नरेंद्र मोदी ने प्रधानमंत्री विकसित भारत रोजगार योजना के तहत ₹2,400 करोड़ वितरित किए।\n➤ यह योजना संगठित क्षेत्र में नियोक्ताओं और कर्मचारियों दोनों को वित्तीय प्रोत्साहन देकर औपचारिक रोजगार को बढ़ावा देती है।\n➤ प्रधानमंत्री विकसित भारत रोजगार योजना श्रम और रोजगार मंत्रालय के नेतृत्व में एक प्रमुख रोजगार पहल है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
+      "lang_hi": "प्रधानमंत्री विकसित भारत रोजगार योजना के तहत वितरण",
+      "additional_facts": [
+        "Prime Minister Narendra Modi disbursed ₹2,400 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana.",
+        "The scheme provides financial incentives to both employers and employees to boost formal employment in the organized sector.",
+        "The Pradhan Mantri Viksit Bharat Rozgar Yojana is a flagship employment initiative spearheaded by the Ministry of Labour and Employment."
+      ],
+      "additional_facts_hi": [
+        "प्रधानमंत्री नरेंद्र मोदी ने प्रधानमंत्री विकसित भारत रोजगार योजना के तहत ₹2,400 करोड़ वितरित किए।",
+        "यह योजना संगठित क्षेत्र में नियोक्ताओं और कर्मचारियों दोनों को वित्तीय प्रोत्साहन देकर औपचारिक रोजगार को बढ़ावा देती है।",
+        "प्रधानमंत्री विकसित भारत रोजगार योजना श्रम और रोजगार मंत्रालय के नेतृत्व में एक प्रमुख रोजगार पहल है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://indiacode.gov.in/",
+        "https://www.india.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "indiacode.gov.in",
+        "india.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in/"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Internal Security & National Events",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Union Home Minister Attends 63rd Raising Day of Sashastra Seema Bal",
+      "title_hi": "केंद्रीय गृह मंत्री ने सशस्त्र सीमा बल के 63वें स्थापना दिवस समारोह में भाग लिया",
+      "details": "• Event Date & Context: 28 Dec 2026 — Union Home Minister and Minister of Cooperation Shri Amit Shah attended the 63rd Raising Day celebrations of the Sashastra Seema Bal (SSB) as the Chief Guest in Bhopal, Madhya Pradesh.\n• Major Highlights & Figures: The event marked the commendable service and dedication of the border-guarding force in maintaining internal security and safeguarding the borders of the nation.\n• Significance / Impact: Such national events boost the morale of security personnel, reaffirming the government's commitment to strengthening border infrastructure and personnel welfare.\n• Exam Point: Sashastra Seema Bal (SSB) functions under the administrative control of the Ministry of Home Affairs (MHA) and guards India's borders with Nepal and Bhutan.\n• Additional Facts:\n➤ Union Home Minister Amit Shah attended the 63rd Raising Day celebrations of the Sashastra Seema Bal as the Chief Guest in Bhopal, Madhya Pradesh.\n➤ Sashastra Seema Bal functions under the administrative control of the Ministry of Home Affairs.\n➤ Sashastra Seema Bal is tasked with guarding India's borders with Nepal and Bhutan.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.education.gov.in/",
+      "details_hi": "• मुख्य बिंदु / संदर्भ: केंद्रीय गृह एवं सहकारिता मंत्री श्री अमित शाह ने मध्य प्रदेश के भोपाल में सशस्त्र सीमा बल (SSB) के 63वें स्थापना दिवस समारोह में मुख्य अतिथि के रूप में शिरकत की।\n• प्रमुख तथ्य व आँकड़े: इस कार्यक्रम में आंतरिक सुरक्षा बनाए रखने और देश की सीमाओं की रक्षा करने में सीमा रक्षक बल की सराहनीय सेवा और समर्पण को रेखांकित किया गया।\n• महत्व व प्रभाव: ऐसे राष्ट्रीय आयोजन सुरक्षा कर्मियों का मनोबल बढ़ाते हैं, जो सीमा बुनियादी ढांचा और कर्मियों के कल्याण को मजबूत करने के सरकार के संकल्प को पुष्ट करते हैं।\n• परीक्षा बिंदु: सशस्त्र सीमा बल (SSB) गृह मंत्रालय (MHA) के प्रशासनिक नियंत्रण के तहत कार्य करता है और नेपाल तथा भूटान के साथ भारत की सीमाओं की रक्षा करता है।\n• अतिरिक्त तथ्य:\n➤ केंद्रीय गृह मंत्री अमित शाह ने मध्य प्रदेश के भोपाल में सशस्त्र सीमा बल के 63वें स्थापना दिवस समारोह में मुख्य अतिथि के रूप में शिरकत की।\n➤ सशस्त्र सीमा बल गृह मंत्रालय के प्रशासनिक नियंत्रण के तहत कार्य करता है।\n➤ सशस्त्र सीमा बल नेपाल और भूटान के साथ भारत की सीमाओं की रक्षा करने का कार्य करता है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.education.gov.in/",
+      "lang_hi": "केंद्रीय गृह मंत्री ने सशस्त्र सीमा बल के 63वें स्थापना दिवस समारोह में भाग लिया",
+      "additional_facts": [
+        "Union Home Minister Amit Shah attended the 63rd Raising Day celebrations of the Sashastra Seema Bal as the Chief Guest in Bhopal, Madhya Pradesh.",
+        "Sashastra Seema Bal functions under the administrative control of the Ministry of Home Affairs.",
+        "Sashastra Seema Bal is tasked with guarding India's borders with Nepal and Bhutan."
+      ],
+      "additional_facts_hi": [
+        "केंद्रीय गृह मंत्री अमित शाह ने मध्य प्रदेश के भोपाल में सशस्त्र सीमा बल के 63वें स्थापना दिवस समारोह में मुख्य अतिथि के रूप में शिरकत की।",
+        "सशस्त्र सीमा बल गृह मंत्रालय के प्रशासनिक नियंत्रण के तहत कार्य करता है।",
+        "सशस्त्र सीमा बल नेपाल और भूटान के साथ भारत की सीमाओं की रक्षा करने का कार्य करता है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.greentribunal.gov.in/",
+        "https://www.education.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "greentribunal.gov.in",
+        "education.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "greentribunal.gov.in",
+          "label": "www.greentribunal.gov.in",
+          "url": "https://www.greentribunal.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.education.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Consumer Affairs & E-Commerce",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Centre Launches Framework for Safeguarding Consumer Interest from Fake Reviews",
+      "title_hi": "केंद्र ने ई-कॉमर्स में फर्जी और भ्रामक समीक्षाओं से उपभोक्ता हितों की रक्षा के लिए ढांचा लॉन्च किया",
+      "details": "• Event Date & Context: 28 Dec 2026 — The Centre launched a comprehensive framework aimed at safeguarding and protecting consumer interest from fake and deceptive reviews in the e-commerce ecosystem.\n• Major Highlights & Figures: The new regulatory approach targets unauthentic feedback mechanisms to enhance transparency, accountability, and consumer trust in digital marketplaces.\n• Significance / Impact: This initiative curtails unfair trade practices, protecting buyers from manipulated ratings and ensuring an ethical digital commerce environment.\n• Exam Point: The Department of Consumer Affairs under the Ministry of Consumer Affairs, Food and Public Distribution oversees consumer protection regulations in India.\n• Additional Facts:\n➤ The Centre launched a comprehensive framework to safeguard consumer interest from fake and deceptive reviews in the e-commerce ecosystem.\n➤ The regulatory approach targets unauthentic feedback mechanisms to enhance transparency and consumer trust in digital marketplaces.\n➤ The Department of Consumer Affairs under the Ministry of Consumer Affairs, Food and Public Distribution oversees consumer protection regulations in India.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — केंद्र सरकार ने ई-कॉमर्स पारिस्थितिकी तंत्र में फर्जी और भ्रामक समीक्षाओं से उपभोक्ताओं के हितों की रक्षा के लिए एक व्यापक ढांचा लॉन्च किया है।\n• प्रमुख तथ्य व आँकड़े: इस नए नियामक दृष्टिकोण का उद्देश्य डिजिटल बाजारों में पारदर्शिता, जवाबदेही और उपभोक्ता विश्वास को बढ़ाने के लिए अप्रामाणिक प्रतिक्रिया तंत्र पर लगाम लगाना है।\n• महत्व व प्रभाव: यह पहल अनुचित व्यापार प्रथाओं पर अंकुश लगाती है, खरीदारों को हेरफेर की गई रेटिंग से बचाती है और एक नैतिक डिजिटल वाणिज्य वातावरण सुनिश्चित करती है।\n• परीक्षा बिंदु: उपभोक्ता मामले, खाद्य और सार्वजनिक वितरण मंत्रालय के तहत उपभोक्ता मामले विभाग भारत में उपभोक्ता संरक्षण नियमों की देखरेख करता है।\n• अतिरिक्त तथ्य:\n➤ केंद्र सरकार ने ई-कॉमर्स पारिस्थितिकी तंत्र में फर्जी और भ्रामक समीक्षाओं से उपभोक्ताओं के हितों की रक्षा के लिए एक व्यापक ढांचा लॉन्च किया है।\n➤ इस नियामक दृष्टिकोण का उद्देश्य डिजिटल बाजारों में पारदर्शिता और उपभोक्ता विश्वास को बढ़ाने के लिए अप्रामाणिक प्रतिक्रिया तंत्र पर लगाम लगाना है।\n➤ उपभोक्ता मामले, खाद्य और सार्वजनिक वितरण मंत्रालय के तहत उपभोक्ता मामले विभाग भारत में उपभोक्ता संरक्षण नियमों की देखरेख करता है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
+      "lang_hi": "केंद्र ने ई-कॉमर्स में फर्जी और भ्रामक समीक्षाओं से उपभोक्ता हितों की रक्षा के लिए ढांचा लॉन्च किया",
+      "additional_facts": [
+        "The Centre launched a comprehensive framework to safeguard consumer interest from fake and deceptive reviews in the e-commerce ecosystem.",
+        "The regulatory approach targets unauthentic feedback mechanisms to enhance transparency and consumer trust in digital marketplaces.",
+        "The Department of Consumer Affairs under the Ministry of Consumer Affairs, Food and Public Distribution oversees consumer protection regulations in India."
+      ],
+      "additional_facts_hi": [
+        "केंद्र सरकार ने ई-कॉमर्स पारिस्थितिकी तंत्र में फर्जी और भ्रामक समीक्षाओं से उपभोक्ताओं के हितों की रक्षा के लिए एक व्यापक ढांचा लॉन्च किया है।",
+        "इस नियामक दृष्टिकोण का उद्देश्य डिजिटल बाजारों में पारदर्शिता और उपभोक्ता विश्वास को बढ़ाने के लिए अप्रामाणिक प्रतिक्रिया तंत्र पर लगाम लगाना है।",
+        "उपभोक्ता मामले, खाद्य और सार्वजनिक वितरण मंत्रालय के तहत उपभोक्ता मामले विभाग भारत में उपभोक्ता संरक्षण नियमों की देखरेख करता है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://moef.gov.in/",
+        "https://www.education.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "moef.gov.in",
+        "education.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Agriculture & Science",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Four New Climate-Resilient Wheat Varieties Developed for India",
+      "title_hi": "भारत के लिए चार नई जलवायु-अनुकूल गेहूं की किस्में विकसित",
+      "details": "• Event Date & Context: 28 Dec 2026 — Four new climate-resilient wheat varieties have been introduced to address mounting agricultural challenges faced by farmers in Peninsular and Central India.\n• Major Highlights & Figures: These scientifically bred variants are designed to withstand erratic climatic variations, terminal heat stress, and regional pests while sustaining high grain yields.\n• Significance / Impact: The rollout significantly bolsters food security, climate adaptation strategies, and farm incomes across peninsular and central agricultural zones.\n• Exam Point: Agricultural research and crop variety releases in India are coordinated by the Indian Council of Agricultural Research (ICAR) under the Ministry of Agriculture and Farmers Welfare.\n• Additional Facts:\n➤ Four new climate-resilient wheat varieties have been introduced for Peninsular and Central India.\n➤ The variants are designed to withstand erratic climatic variations, terminal heat stress, and regional pests while sustaining high grain yields.\n➤ Agricultural research and crop variety releases in India are coordinated by the Indian Council of Agricultural Research under the Ministry of Agriculture and Farmers Welfare.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — प्रायद्वीपीय और मध्य भारत के किसानों के सामने आने वाली बढ़ती कृषि चुनौतियों से निपटने के लिए चार नई जलवायु-अनुकूल गेहूं की किस्में पेश की गई हैं।\n• प्रमुख तथ्य व आँकड़े: इन वैज्ञानिक रूप से विकसित किस्मों को उच्च अनाज की पैदावार बनाए रखते हुए अनिश्चित जलवायु विविधताओं, अंतिम चरण के ताप तनाव और क्षेत्रीय कीटों का सामना करने के लिए डिज़ाइन किया गया है।\n• महत्व व प्रभाव: यह रोलआउट प्रायद्वीपीय और केंद्रीय कृषि क्षेत्रों में खाद्य सुरक्षा, जलवायु अनुकूलन रणनीतियों और कृषि आय को काफी मजबूत करता है।\n• परीक्षा बिंदु: भारत में कृषि अनुसंधान और फसल किस्मों के विमोचन का समन्वय कृषि और किसान कल्याण मंत्रालय के तहत भारतीय कृषि अनुसंधान परिषद (ICAR) द्वारा किया जाता है।\n• अतिरिक्त तथ्य:\n➤ प्रायद्वीपीय और मध्य भारत के लिए चार नई जलवायु-अनुकूल गेहूं की किस्में पेश की गई हैं।\n➤ इन किस्मों को उच्च अनाज की पैदावार बनाए रखते हुए अनिश्चित जलवायु विविधताओं, अंतिम चरण के ताप तनाव और क्षेत्रीय कीटों का सामना करने के लिए डिज़ाइन किया गया है।\n➤ भारत में कृषि अनुसंधान और फसल किस्मों के विमोचन का समन्वय कृषि और किसान कल्याण मंत्रालय के तहत भारतीय कृषि अनुसंधान परिषद द्वारा किया जाता है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "lang_hi": "भारत के लिए चार नई जलवायु-अनुकूल गेहूं की किस्में विकसित",
+      "additional_facts": [
+        "Four new climate-resilient wheat varieties have been introduced for Peninsular and Central India.",
+        "The variants are designed to withstand erratic climatic variations, terminal heat stress, and regional pests while sustaining high grain yields.",
+        "Agricultural research and crop variety releases in India are coordinated by the Indian Council of Agricultural Research under the Ministry of Agriculture and Farmers Welfare."
+      ],
+      "additional_facts_hi": [
+        "प्रायद्वीपीय और मध्य भारत के लिए चार नई जलवायु-अनुकूल गेहूं की किस्में पेश की गई हैं।",
+        "इन किस्मों को उच्च अनाज की पैदावार बनाए रखते हुए अनिश्चित जलवायु विविधताओं, अंतिम चरण के ताप तनाव और क्षेत्रीय कीटों का सामना करने के लिए डिज़ाइन किया गया है।",
+        "भारत में कृषि अनुसंधान और फसल किस्मों के विमोचन का समन्वय कृषि और किसान कल्याण मंत्रालय के तहत भारतीय कृषि अनुसंधान परिषद द्वारा किया जाता है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.mod.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "mod.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "28 Dec 2026",
@@ -13456,8 +14498,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "question": "Which city hosted the 75th edition of 'Fit India Sundays on Cycle' marking India's grand Commonwealth Games celebrations, under the Fit India Movement launched by the Prime Minister in 2019?",
       "question_hi": "प्रधानमंत्री द्वारा 2019 में शुरू किए गए फिट इंडिया मूवमेंट के तहत, भारत के भव्य राष्ट्रमंडल खेल समारोह के प्रतीक के रूप में 'फिट इंडिया संडेज ऑन साइकिल' के 75वें संस्करण की मेजबानी किस शहर ने की?",
@@ -13577,8 +14621,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "question": "Who felicitated the Indian Men's Volleyball contingent in Gandhinagar for winning the bronze medal at the AVC Men's Volleyball Cup governed by the Asian Volleyball Confederation?",
       "question_hi": "एशियाई वॉलीबॉल परिसंघ द्वारा शासित एवीसी पुरुष वॉलीबॉल कप में कांस्य पदक जीतने के लिए गांधीनगर में भारतीय पुरुष वॉलीबॉल दल को किसने सम्मानित किया?",
@@ -13640,8 +14686,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -13698,8 +14746,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -13756,8 +14806,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -13812,8 +14864,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -13881,57 +14935,6 @@
     {
       "date": "26 Dec 2026",
       "region": "India",
-      "category": "Employment & Welfare",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Disbursement under Pradhan Mantri Viksit Bharat Rozgar Yojana",
-      "title_hi": "प्रधानमंत्री विकसित भारत रोजगार योजना के तहत वितरण",
-      "details": "• Event Date & Context: 26 Dec 2026 — • Key Event: Prime Minister Narendra Modi disbursed ₹2,400 crore to beneficiaries under the Pradhan Mantri Viksit Bharat Rozgar Yojana.\n• Major Highlights: The scheme aims to boost formal employment by providing financial incentives to both employers and employees in the organized sector.\n• Significance: This initiative is a critical component of the government's strategy to enhance job creation and support economic growth across diverse industrial sectors.\n• Exam Point: The Pradhan Mantri Viksit Bharat Rozgar Yojana is designed to formalize the workforce and provide social security benefits to new recruits in the formal economy.\n• Additional Facts:\n➤ Prime Minister Narendra Modi disbursed ₹2,400 crore to beneficiaries under the Pradhan Mantri Viksit Bharat Rozgar Yojana.\n➤ The scheme provides financial incentives to both employers and employees to boost formal employment in the organized sector.\n➤ It is designed to formalize the workforce and extend social security benefits to new recruits in the formal economy.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — • मुख्य बिंदु: प्रधानमंत्री नरेंद्र मोदी ने प्रधानमंत्री विकसित भारत रोजगार योजना के तहत लाभार्थियों को 2,400 करोड़ रुपये वितरित किए।\n• प्रमुख तथ्य: यह योजना संगठित क्षेत्र में नियोक्ताओं और कर्मचारियों दोनों को वित्तीय प्रोत्साहन देकर औपचारिक रोजगार को बढ़ावा देने का लक्ष्य रखती है।\n• महत्व: यह पहल विभिन्न औद्योगिक क्षेत्रों में रोजगार सृजन और आर्थिक विकास को गति देने की सरकार की रणनीति का एक महत्वपूर्ण हिस्सा है।\n• परीक्षा बिंदु: प्रधानमंत्री विकसित भारत रोजगार योजना का उद्देश्य कार्यबल को औपचारिक बनाना और औपचारिक अर्थव्यवस्था में नए रंगरूटों को सामाजिक सुरक्षा लाभ प्रदान करना है।\n• अतिरिक्त तथ्य:\n➤ प्रधानमंत्री नरेंद्र मोदी ने प्रधानमंत्री विकसित भारत रोजगार योजना के तहत लाभार्थियों को 2,400 करोड़ रुपये वितरित किए।\n➤ यह योजना संगठित क्षेत्र में नियोक्ताओं और कर्मचारियों दोनों को वित्तीय प्रोत्साहन देकर औपचारिक रोजगार को बढ़ावा देती है।\n➤ इसका उद्देश्य कार्यबल को औपचारिक बनाना और औपचारिक अर्थव्यवस्था में नए कर्मचारियों को सामाजिक सुरक्षा लाभ प्रदान करना है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in",
-      "lang_hi": "प्रधानमंत्री विकसित भारत रोजगार योजना के तहत वितरण",
-      "additional_facts": [
-        "Prime Minister Narendra Modi disbursed ₹2,400 crore to beneficiaries under the Pradhan Mantri Viksit Bharat Rozgar Yojana.",
-        "The scheme provides financial incentives to both employers and employees to boost formal employment in the organized sector.",
-        "It is designed to formalize the workforce and extend social security benefits to new recruits in the formal economy."
-      ],
-      "additional_facts_hi": [
-        "प्रधानमंत्री नरेंद्र मोदी ने प्रधानमंत्री विकसित भारत रोजगार योजना के तहत लाभार्थियों को 2,400 करोड़ रुपये वितरित किए।",
-        "यह योजना संगठित क्षेत्र में नियोक्ताओं और कर्मचारियों दोनों को वित्तीय प्रोत्साहन देकर औपचारिक रोजगार को बढ़ावा देती है।",
-        "इसका उद्देश्य कार्यबल को औपचारिक बनाना और औपचारिक अर्थव्यवस्था में नए कर्मचारियों को सामाजिक सुरक्षा लाभ प्रदान करना है।"
-      ],
-      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "official_source_domain": "pib.gov.in",
-      "official_source_urls": [
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-        "https://indiacode.gov.in"
-      ],
-      "official_source_domains": [
-        "pib.gov.in",
-        "indiacode.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "pib.gov.in",
-          "label": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
-      "cross_verified": false
-    },
-    {
-      "date": "26 Dec 2026",
-      "region": "India",
       "category": "Governance & Rural Development",
       "source_badge": "CA",
       "is_pib": false,
@@ -13983,8 +14986,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -14036,10 +15041,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.commerce.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -14212,8 +15215,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -14447,8 +15452,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -14506,8 +15513,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -14687,8 +15696,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -14746,8 +15757,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -14861,10 +15874,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "22 Dec 2026",
       "merged_updated": true
@@ -15226,8 +16237,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://agriwelfare.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "21 Dec 2026"
     },
