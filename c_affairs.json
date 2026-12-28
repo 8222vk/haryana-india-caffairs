@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-28T00:00:43.247339+05:30",
-  "last_updated_ist": "28 Dec 2026, 12:00 AM IST",
+  "last_successful_run_ist": "2026-12-28T06:00:47.869139+05:30",
+  "last_updated_ist": "28 Dec 2026, 06:00 AM IST",
   "incremental_lookback_hours": 6,
   "window": "21 Dec 2026 to 28 Dec 2026",
   "short_notes_window": "21 Dec 2026 to 28 Dec 2026",
@@ -11,10 +11,10 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (21 Dec 2026 to 28 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 159,
-  "total_count": 120,
-  "long_form_count": 34,
-  "pib_count": 36,
+  "short_notes_count": 163,
+  "total_count": 123,
+  "long_form_count": 36,
+  "pib_count": 37,
   "short_notes_official_links": [
     {
       "domain": "yas.gov.in",
@@ -42,6 +42,11 @@
       "url": "https://www.haryana.gov.in"
     },
     {
+      "domain": "moef.gov.in",
+      "label": "www.moef.gov.in",
+      "url": "https://moef.gov.in/"
+    },
+    {
       "domain": "commerce.gov.in",
       "label": "www.commerce.gov.in",
       "url": "https://www.commerce.gov.in/"
@@ -50,11 +55,6 @@
       "domain": "indiacode.gov.in",
       "label": "www.indiacode.gov.in",
       "url": "https://indiacode.gov.in"
-    },
-    {
-      "domain": "moef.gov.in",
-      "label": "www.moef.gov.in",
-      "url": "https://moef.gov.in/"
     },
     {
       "domain": "mohfw.gov.in",
@@ -128,9 +128,9 @@
     "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
     "https://www.india.gov.in/",
     "https://www.haryana.gov.in",
+    "https://moef.gov.in/",
     "https://www.commerce.gov.in/",
     "https://indiacode.gov.in",
-    "https://moef.gov.in/",
     "https://www.mohfw.gov.in/",
     "https://www.education.gov.in/",
     "https://www.icmr.gov.in/",
@@ -148,6 +148,143 @@
   "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body, ministry, or official authority. It is made only for educational purposes. Always verify government schemes, policies, dates, and information through official government websites. We provide some links so you can verify information, and you can also verify information from other official government websites on your own.",
   "short_notes_disclaimer_hi": "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था, मंत्रालय या आधिकारिक प्राधिकरण का प्रतिनिधित्व नहीं करता है। यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, नीतियों, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट के माध्यम से पुष्टि करें। सुविधा के लिए हम कुछ लिंक देते हैं, और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं जानकारी सत्यापित कर सकते हैं।",
   "short_notes": [
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "question": "Against which country did the Indian men's cricket team complete a comprehensive T20I series clean sweep to conclude their 2026 international calendar?",
+      "question_hi": "भारतीय पुरुष क्रिकेट टीम ने अपने 2026 के अंतरराष्ट्रीय कैलेंडर का समापन किस देश के खिलाफ टी20I श्रृंखला में क्लीन स्वीप के साथ किया?",
+      "answer": "Sri Lanka",
+      "answer_hi": "श्रीलंका",
+      "text": "Against which country did the Indian men's cricket team complete a comprehensive T20I series clean sweep to conclude their 2026 international calendar?",
+      "text_hi": "भारतीय पुरुष क्रिकेट टीम ने अपने 2026 के अंतरराष्ट्रीय कैलेंडर का समापन किस देश के खिलाफ टी20I श्रृंखला में क्लीन स्वीप के साथ किया?",
+      "additional_facts": [
+        "India posted a mammoth total of 259 for six in the third T20I powered by swashbuckling half-centuries from young and senior batters.",
+        "Bowlers like Siraj, Dube, Varun, and Axar claimed two wickets each in the final fixture."
+      ],
+      "additional_facts_hi": [
+        "युवा और वरिष्ठ बल्लेबाजों के शानदार अर्धशतकों के दम पर भारत ने तीसरे टी20 मैच में 6 विकेट पर 259 रनों का विशाल स्कोर बनाया।",
+        "अंतिम मुकाबले में सिराज, दुबे, वरुण और अक्षर ने दो-दो विकेट चटकाए।"
+      ],
+      "verified_sources": [],
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Economy & Minerals",
+      "question": "How many mineral blocks were successfully auctioned across various states according to the Ministry of Mines annual review for 2026?",
+      "question_hi": "खान मंत्रालय की 2026 की वार्षिक समीक्षा के अनुसार विभिन्न राज्यों में कुल कितने खनिज ब्लॉकों की सफलतापूर्वक नीलामी की गई?",
+      "answer": "204 mineral blocks",
+      "answer_hi": "204 खनिज ब्लॉक",
+      "text": "How many mineral blocks were successfully auctioned across various states according to the Ministry of Mines annual review for 2026?",
+      "text_hi": "खान मंत्रालय की 2026 की वार्षिक समीक्षा के अनुसार विभिन्न राज्यों में कुल कितने खनिज ब्लॉकों की सफलतापूर्वक नीलामी की गई?",
+      "additional_facts": [
+        "The Ministry of Mines 2026 review highlighted major structural policy reforms and accelerated commercial mining operations.",
+        "These auctions aim to boost domestic mineral production and reduce import dependency."
+      ],
+      "additional_facts_hi": [
+        "खान मंत्रालय की 2026 की समीक्षा में प्रमुख संरचनात्मक नीतिगत सुधारों और त्वरित वाणिज्यिक खनन कार्यों पर प्रकाश डाला गया।",
+        "इन नीलामियों का उद्देश्य घरेलू खनिज उत्पादन को बढ़ावा देना और आयात पर निर्भरता कम करना है।"
+      ],
+      "verified_sources": [
+        "The Hindu",
+        "LiveMint"
+      ],
+      "cross_verified": true
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "Haryana",
+      "category": "Schemes & Welfare",
+      "question": "Which new scheme has been officially launched by the Haryana Government to facilitate pilgrimage travel for eligible citizens across the state?",
+      "question_hi": "राज्य के पात्र नागरिकों के लिए धार्मिक यात्राओं को सुगम बनाने के उद्देश्य से हरियाणा सरकार द्वारा कौन सी नई योजना शुरू की गई है?",
+      "answer": "Mukhyamantri Teerth Yatra Yojana",
+      "answer_hi": "मुख्यमंत्री तीर्थ यात्रा योजना",
+      "text": "Which new scheme has been officially launched by the Haryana Government to facilitate pilgrimage travel for eligible citizens across the state?",
+      "text_hi": "राज्य के पात्र नागरिकों के लिए धार्मिक यात्राओं को सुगम बनाने के उद्देश्य से हरियाणा सरकार द्वारा कौन सी नई योजना शुरू की गई है?",
+      "additional_facts": [
+        "The scheme is designed to provide subsidized or free pilgrimage travel support to economically weaker sections and senior citizens.",
+        "It aims to boost cultural tourism and religious welfare initiatives across Haryana."
+      ],
+      "additional_facts_hi": [
+        "यह योजना आर्थिक रूप से कमजोर वर्ग और वरिष्ठ नागरिकों को रियायी या मुफ्त तीर्थ यात्रा सहायता प्रदान करने के लिए बनाई गई है।",
+        "इसका उद्देश्य हरियाणा भर में सांस्कृतिक पर्यटन और धार्मिक कल्याण पहलों को बढ़ावा देना है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "Haryana",
+      "category": "Infrastructure & Tourism",
+      "question": "Which board has announced plans to construct a mini museum and heritage corridor around Brahma Sarovar to boost tourism?",
+      "question_hi": "पर्यटन को बढ़ावा देने के लिए ब्रह्म सरोवर के आसपास मिनी संग्रहालय और हेरिटेज कॉरिडोर बनाने की योजना किस बोर्ड ने घोषित की है?",
+      "answer": "Kurukshetra Development Board (KDB)",
+      "answer_hi": "कुरुक्षेत्र विकास बोर्ड (KDB)",
+      "text": "Which board has announced plans to construct a mini museum and heritage corridor around Brahma Sarovar to boost tourism?",
+      "text_hi": "पर्यटन को बढ़ावा देने के लिए ब्रह्म सरोवर के आसपास मिनी संग्रहालय और हेरिटेज कॉरिडोर बनाने की योजना किस बोर्ड ने घोषित की है?",
+      "additional_facts": [
+        "The project aims to showcase the rich historical, spiritual, and cultural heritage of Kurukshetra to domestic and international visitors.",
+        "Brahma Sarovar is a sacred water tank central to various religious tourism circuits in Haryana."
+      ],
+      "additional_facts_hi": [
+        "इस परियोजना का उद्देश्य घरेलू और अंतरराष्ट्रीय आगंतुकों को कुरुक्षेत्र की समृद्ध ऐतिहासिक, आध्यात्मिक और सांस्कृतिक विरासत को दिखाना है।",
+        "ब्रह्म सरोवर हरियाणा के विभिन्न धार्मिक पर्यटन सर्किटों का एक केंद्रीय पवित्र जल कुंड है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "Haryana",
+      "category": "Environment & Transport",
+      "question": "How many errant motorists in Haryana were recently denied fuel for lacking valid Pollution Under Control (PUC) certificates during enforcement drives?",
+      "question_hi": "प्रवर्तन अभियानों के दौरान वैध प्रदूषण नियंत्रण (PUC) प्रमाण पत्र न होने के कारण हरियाणा में कितने वाहन चालकों को ईंधन देने से प्रतिबंधित किया गया?",
+      "answer": "2,682 motorists",
+      "answer_hi": "2,682 वाहन चालक",
+      "text": "How many errant motorists in Haryana were recently denied fuel for lacking valid Pollution Under Control (PUC) certificates during enforcement drives?",
+      "text_hi": "प्रवर्तन अभियानों के दौरान वैध प्रदूषण नियंत्रण (PUC) प्रमाण पत्र न होने के कारण हरियाणा में कितने वाहन चालकों को ईंधन देने से प्रतिबंधित किया गया?",
+      "additional_facts": [
+        "The stringent enforcement action is part of the state's broader initiative to curb vehicular air pollution in urban and rural districts.",
+        "Possession of a valid PUC certificate is mandatory under the Central Motor Vehicles Rules."
+      ],
+      "additional_facts_hi": [
+        "यह सख्त प्रवर्तन कार्रवाई शहरी और ग्रामीण जिलों में वाहनों से होने वाले वायु प्रदूषण पर रोक लगाने की राज्य की व्यापक पहल का हिस्सा है।",
+        "केंद्रीय मोटर वाहन नियमों के तहत वैध PUC प्रमाण पत्र होना अनिवार्य है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Judiciary & Legal",
+      "question": "Which high court recently set aside an Amritsar court order that had permitted jailed MP Amritpal Singh to attend the Winter Session of Parliament?",
+      "question_hi": "किस उच्च न्यायालय ने हाल ही में अमृतसर की अदालत के उस आदेश को खारिज कर दिया जिसमें जेल में बंद सांसद अमृतपाल सिंह को संसद के शीतकालीन सत्र में भाग लेने की अनुमति दी गई थी?",
+      "answer": "Punjab and Haryana High Court",
+      "answer_hi": "पंजाब एवं हरियाणा उच्च न्यायालय",
+      "text": "Which high court recently set aside an Amritsar court order that had permitted jailed MP Amritpal Singh to attend the Winter Session of Parliament?",
+      "text_hi": "किस उच्च न्यायालय ने हाल ही में अमृतसर की अदालत के उस आदेश को खारिज कर दिया जिसमें जेल में बंद सांसद अमृतपाल सिंह को संसद के शीतकालीन सत्र में भाग लेने की अनुमति दी गई थी?",
+      "additional_facts": [
+        "Amritpal Singh, chief of Waris Punjab De, has been detained under the National Security Act (NSA) at Assam's Dibrugarh jail.",
+        "The high court termed the lower court's relief order legally untenable."
+      ],
+      "additional_facts_hi": [
+        "वारिस पंजाब दे के प्रमुख अमृतपाल सिंह को असम की डिब्रूगढ़ जेल में राष्ट्रीय सुरक्षा अधिनियम (NSA) के तहत हिरासत में रखा गया है।",
+        "उच्च न्यायालय ने निचली अदालत के राहत आदेश को कानूनन टिकने योग्य नहीं बताया।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
     {
       "date": "28 Dec 2026",
       "region": "India",
@@ -216,51 +353,6 @@
         "The Hindu"
       ],
       "cross_verified": false
-    },
-    {
-      "date": "27 Dec 2026",
-      "region": "India",
-      "category": "Sports",
-      "question": "India defeated which country 3-0 to sweep the T20I series following a 17-run win in the final match on December 27, 2026?",
-      "question_hi": "27 दिसंबर 2026 को अंतिम मैच में 17 रनों की जीत के बाद भारत ने किस देश को 3-0 से हराकर टी20आई सीरीज में क्लीन स्वीप किया?",
-      "answer": "Sri Lanka.",
-      "answer_hi": "श्रीलंका।",
-      "text": "India defeated which country 3-0 to sweep the T20I series following a 17-run win in the final match on December 27, 2026?",
-      "text_hi": "27 दिसंबर 2026 को अंतिम मैच में 17 रनों की जीत के बाद भारत ने किस देश को 3-0 से हराकर टी20आई सीरीज में क्लीन स्वीप किया?",
-      "additional_facts": [
-        "Teenage opener Vaibhav Sooryavanshi scored a brisk 66 off 25 balls in the final match.",
-        "Captain Shreyas Iyer (51) and Tilak Varma (54) also scored fluent half-centuries as India posted 259 for 6."
-      ],
-      "additional_facts_hi": [
-        "किशोर सलामी बल्लेबाज वैभव सूर्यवंशी ने अंतिम मैच में 25 गेंदों में 66 रनों की तेज पारी खेली।",
-        "कप्तान श्रेयस अय्यर (51) और तिलक वर्मा (54) ने भी शानदार अर्धशतक जड़े जिससे भारत ने 259/6 का स्कोर बनाया।"
-      ],
-      "verified_sources": [],
-      "cross_verified": false
-    },
-    {
-      "date": "27 Dec 2026",
-      "region": "India",
-      "category": "Economy & Minerals",
-      "question": "How many mineral blocks were successfully auctioned by India in 2026 to push for critical mineral security and reduce import dependency?",
-      "question_hi": "महत्वपूर्ण खनिज सुरक्षा को बढ़ावा देने और आयात निर्भरता को कम करने के लिए भारत द्वारा 2026 में कुल कितने खनिज ब्लॉकों की सफलतापूर्वक नीलामी की गई?",
-      "answer": "204 mineral blocks.",
-      "answer_hi": "204 खनिज ब्लॉक।",
-      "text": "How many mineral blocks were successfully auctioned by India in 2026 to push for critical mineral security and reduce import dependency?",
-      "text_hi": "महत्वपूर्ण खनिज सुरक्षा को बढ़ावा देने और आयात निर्भरता को कम करने के लिए भारत द्वारा 2026 में कुल कितने खनिज ब्लॉकों की सफलतापूर्वक नीलामी की गई?",
-      "additional_facts": [
-        "The auction drive aims to strengthen domestic manufacturing and supply chains for critical minerals.",
-        "The push comes amid global supply chain vulnerabilities and increasing industrial demand."
-      ],
-      "additional_facts_hi": [
-        "नीलामी अभियान का उद्देश्य महत्वपूर्ण खनिजों के लिए घरेलू विनिर्माण और आपूर्ति श्रृंखलाओं को मजबूत करना है।",
-        "यह कदम वैश्विक आपूर्ति श्रृंखला की कमियों और बढ़ती औद्योगिक मांग के बीच उठाया गया है।"
-      ],
-      "verified_sources": [
-        "The Hindu",
-        "LiveMint"
-      ],
-      "cross_verified": true
     },
     {
       "date": "27 Dec 2026",
@@ -742,18 +834,18 @@
       "date": "27 Dec 2026",
       "region": "India",
       "category": "Awards & Honours",
-      "question": "How many children in total were conferred with the National Bravery Awards (Pradhan Mantri Rashtriya Bal Puraskar) by the President of India for extraordinary acts of bravery and supreme sacrifice?",
-      "question_hi": "भारत के राष्ट्रपति द्वारा असाधारण वीरता और सर्वोच्च बलिदान के कृत्यों के लिए कुल कितने बच्चों को राष्ट्रीय वीरता पुरस्कार (प्रधानमंत्री राष्ट्रीय बाल पुरस्कार) से सम्मानित किया गया?",
+      "question": "How many children in total were conferred with the Pradhan Mantri Rashtriya Bal Puraskar (administered by the Ministry of Women and Child Development, Government of India) for extraordinary acts of bravery, innovation, and social service?",
+      "question_hi": "वीरता, नवाचार और समाज सेवा के असाधारण कृत्यों के लिए महिला एवं बाल विकास मंत्रालय, भारत सरकार द्वारा कुल कितने बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार से सम्मानित किया गया?",
       "answer": "22 children (including 3 posthumously) conferred by the Ministry of Women and Child Development, Government of India",
       "answer_hi": "महिला एवं बाल विकास मंत्रालय, भारत सरकार द्वारा 22 बच्चे (3 मरणोपरांत सहित)",
-      "text": "How many children in total were conferred with the National Bravery Awards (Pradhan Mantri Rashtriya Bal Puraskar) by the President of India for extraordinary acts of bravery and supreme sacrifice?",
-      "text_hi": "भारत के राष्ट्रपति द्वारा असाधारण वीरता और सर्वोच्च बलिदान के कृत्यों के लिए कुल कितने बच्चों को राष्ट्रीय वीरता पुरस्कार (प्रधानमंत्री राष्ट्रीय बाल पुरस्कार) से सम्मानित किया गया?",
+      "text": "How many children in total were conferred with the Pradhan Mantri Rashtriya Bal Puraskar (administered by the Ministry of Women and Child Development, Government of India) for extraordinary acts of bravery, innovation, and social service?",
+      "text_hi": "वीरता, नवाचार और समाज सेवा के असाधारण कृत्यों के लिए महिला एवं बाल विकास मंत्रालय, भारत सरकार द्वारा कुल कितने बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार से सम्मानित किया गया?",
       "additional_facts": [
-        "The National Bravery Awards were administered annually by the Indian Council for Child Welfare (ICCW) before being integrated into the Pradhan Mantri Rashtriya Bal Puraskar scheme.",
+        "The National Bravery Awards were previously administered annually by the Indian Council for Child Welfare (ICCW) before being subsumed under the Pradhan Mantri Rashtriya Bal Puraskar scheme.",
         "The awards recognize young achievers and bravehearts aged between 5 and 18 years across India who displayed exceptional courage in life-threatening situations."
       ],
       "additional_facts_hi": [
-        "राष्ट्रीय वीरता पुरस्कारों का प्रशासन प्रधानमंत्री राष्ट्रीय बाल पुरस्कार योजना में एकीकृत होने से पहले भारतीय बाल कल्याण परिषद (ICCW) द्वारा प्रतिवर्ष किया जाता था।",
+        "राष्ट्रीय वीरता पुरस्कारों का प्रशासन पहले भारतीय बाल कल्याण परिषद (ICCW) द्वारा प्रतिवर्ष किया जाता था, जिसे बाद में प्रधानमंत्री राष्ट्रीय बाल पुरस्कार योजना के तहत समाहित कर लिया गया।",
         "ये पुरस्कार पूरे भारत में 5 से 18 वर्ष की आयु के उन युवा प्राप्तकर्ताओं और बहादुरों को मान्यता देते हैं जिन्होंने जानलेवा स्थितियों में असाधारण साहस दिखाया।"
       ],
       "verified_sources": [
@@ -765,12 +857,12 @@
       "date": "27 Dec 2026",
       "region": "Haryana",
       "category": "Appointments",
-      "question": "Who has been officially appointed as the Vice President of the Badminton Association of India (BAI), strengthening Haryana's representation in national sports administration?",
-      "question_hi": "राष्ट्रीय खेल प्रशासन में हरियाणा के प्रतिनिधित्व को मजबूत करते हुए किसे आधिकारिक तौर पर भारतीय बैडमिंटन संघ (BAI) के उपाध्यक्ष के रूप में नियुक्त किया गया है?",
+      "question": "Who has been officially appointed to the post of Vice President of the Badminton Association of India (BAI) (headquartered in New Delhi, affiliated with BWF and Badminton Asia), strengthening Haryana's representation in national sports administration?",
+      "question_hi": "राष्ट्रीय खेल प्रशासन में हरियाणा के प्रतिनिधित्व को मजबूत करते हुए भारतीय बैडमिंटन संघ (BAI) (मुख्यालय नई दिल्ली, BWF और बैडमिंटन एशिया से संबद्ध) के उपाध्यक्ष पद पर किसे आधिकारिक तौर पर नियुक्त किया गया है?",
       "answer": "Ajayanand (Ajay) Singhania, Vice President of the Badminton Association of India (BAI) and General Secretary of the Haryana Badminton Association",
       "answer_hi": "अजयानंद (अजय) सिंघनिया, उपाध्यक्ष, भारतीय बैडमिंटन संघ (BAI) और महासचिव, हरियाणा बैडमिंटन संघ",
-      "text": "Who has been officially appointed as the Vice President of the Badminton Association of India (BAI), strengthening Haryana's representation in national sports administration?",
-      "text_hi": "राष्ट्रीय खेल प्रशासन में हरियाणा के प्रतिनिधित्व को मजबूत करते हुए किसे आधिकारिक तौर पर भारतीय बैडमिंटन संघ (BAI) के उपाध्यक्ष के रूप में नियुक्त किया गया है?",
+      "text": "Who has been officially appointed to the post of Vice President of the Badminton Association of India (BAI) (headquartered in New Delhi, affiliated with BWF and Badminton Asia), strengthening Haryana's representation in national sports administration?",
+      "text_hi": "राष्ट्रीय खेल प्रशासन में हरियाणा के प्रतिनिधित्व को मजबूत करते हुए भारतीय बैडमिंटन संघ (BAI) (मुख्यालय नई दिल्ली, BWF और बैडमिंटन एशिया से संबद्ध) के उपाध्यक्ष पद पर किसे आधिकारिक तौर पर नियुक्त किया गया है?",
       "additional_facts": [
         "Ajay Singhania holds dual administrative responsibilities as the Vice President of the Badminton Association of India (BAI) and General Secretary of the Haryana Badminton Association.",
         "The Badminton Association of India (BAI) is the apex national governing body for badminton in India, headquartered in New Delhi and affiliated with the Badminton World Federation (BWF) and Badminton Asia."
@@ -2414,12 +2506,12 @@
       "date": "23 Dec 2026",
       "region": "India",
       "category": "Economy & Trade",
-      "question": "Which city in Tamil Nadu has been officially designated as a global chess hub and selected by the International Chess Federation (FIDE) to host major international chess events and initiatives, following agreements announced in collaboration with chess legend Viswanathan Anand (Padma Vibhushan) and the Government of Tamil Nadu?",
-      "question_hi": "शतरंज के दिग्गज विश्वनाथन आनंद (पद्म विभूषण) और तमिलनाडु सरकार के सहयोग से घोषित समझौतों के बाद, तमिलनाडु के किस शहर को आधिकारिक तौर पर वैश्विक शतरंज केंद्र के रूप में नामित किया गया है और अंतर्राष्ट्रीय शतरंज महासंघ (FIDE) द्वारा प्रमुख अंतरराष्ट्रीय शतरंज आयोजनों और पहलों की मेजबानी के लिए चुना गया है?",
+      "question": "Which city in Tamil Nadu has been officially designated as a global chess hub and selected by the International Chess Federation (FIDE) under President Arkady Dvorkovich to host major international chess events and initiatives, following agreements announced in collaboration with chess legend Viswanathan Anand (Padma Vibhushan) and the Government of Tamil Nadu?",
+      "question_hi": "शतरंज के दिग्गज विश्वनाथन आनंद (पद्म विभूषण) और तमिलनाडु सरकार के सहयोग से घोषित समझौतों के बाद, अध्यक्ष अर्काडी ड्वोरकोविच के नेतृत्व में अंतर्राष्ट्रीय शतरंज महासंघ (FIDE) द्वारा तमिलनाडु के किस शहर को आधिकारिक तौर पर वैश्विक शतरंज केंद्र के रूप में नामित किया गया है और प्रमुख अंतरराष्ट्रीय शतरंज आयोजनों की मेजबानी के लिए चुना गया है?",
       "answer": "Chennai, Tamil Nadu, designated by the International Chess Federation (FIDE) in collaboration with the Government of Tamil Nadu and Viswanathan Anand",
       "answer_hi": "चेन्नई, तमिलनाडु, जिसे अंतर्राष्ट्रीय शतरंज महासंघ (FIDE) द्वारा तमिलनाडु सरकार और विश्वनाथन आनंद के सहयोग से नामित किया गया है",
-      "text": "Which city in Tamil Nadu has been officially designated as a global chess hub and selected by the International Chess Federation (FIDE) to host major international chess events and initiatives, following agreements announced in collaboration with chess legend Viswanathan Anand (Padma Vibhushan) and the Government of Tamil Nadu?",
-      "text_hi": "शतरंज के दिग्गज विश्वनाथन आनंद (पद्म विभूषण) और तमिलनाडु सरकार के सहयोग से घोषित समझौतों के बाद, तमिलनाडु के किस शहर को आधिकारिक तौर पर वैश्विक शतरंज केंद्र के रूप में नामित किया गया है और अंतर्राष्ट्रीय शतरंज महासंघ (FIDE) द्वारा प्रमुख अंतरराष्ट्रीय शतरंज आयोजनों और पहलों की मेजबानी के लिए चुना गया है?",
+      "text": "Which city in Tamil Nadu has been officially designated as a global chess hub and selected by the International Chess Federation (FIDE) under President Arkady Dvorkovich to host major international chess events and initiatives, following agreements announced in collaboration with chess legend Viswanathan Anand (Padma Vibhushan) and the Government of Tamil Nadu?",
+      "text_hi": "शतरंज के दिग्गज विश्वनाथन आनंद (पद्म विभूषण) और तमिलनाडु सरकार के सहयोग से घोषित समझौतों के बाद, अध्यक्ष अर्काडी ड्वोरकोविच के नेतृत्व में अंतर्राष्ट्रीय शतरंज महासंघ (FIDE) द्वारा तमिलनाडु के किस शहर को आधिकारिक तौर पर वैश्विक शतरंज केंद्र के रूप में नामित किया गया है और प्रमुख अंतरराष्ट्रीय शतरंज आयोजनों की मेजबानी के लिए चुना गया है?",
       "additional_facts": [
         "The official designation followed strategic agreements between the International Chess Federation (FIDE) led by President Arkady Dvorkovich, five-time World Chess Champion Viswanathan Anand (Padma Vibhushan), and the Government of Tamil Nadu.",
         "Chennai successfully hosted the historic 44th FIDE Chess Olympiad from July 28 to August 10, 2022, at Mamallapuram, cementing its status as India's premier chess capital."
@@ -3125,12 +3217,12 @@
       "date": "22 Dec 2026",
       "region": "India",
       "category": "Sports",
-      "question": "Which specific Union ministry reconstituted the Mission Olympic Cell (MOC) under the Target Olympic Podium Scheme (TOPS) to streamline India's elite sports preparations for international multi-sport events including the 2028 Los Angeles Olympics?",
-      "question_hi": "2028 लॉस एंजिल्स ओलंपिक सहित अंतरराष्ट्रीय बहु-खेल आयोजनों के लिए भारत की कुलीन खेल तैयारियों को सुव्यवस्थित करने हेतु किस विशिष्ट केंद्रीय मंत्रालय ने टारगेट ओलंपिक पोडियम स्कीम (TOPS) के तहत मिशन ओलंपिक सेल (MOC) का पुनर्गठन किया?",
+      "question": "Which specific Union ministry reconstituted the Mission Olympic Cell (MOC) chaired by the Director General of the Sports Authority of India (DG-SAI) under the Target Olympic Podium Scheme (TOPS) to streamline India's elite sports preparations for international multi-sport events including the 2028 Los Angeles Olympics?",
+      "question_hi": "2028 लॉस एंजिल्स ओलंपिक सहित अंतरराष्ट्रीय बहु-खेल आयोजनों के लिए भारत की कुलीन खेल तैयारियों को सुव्यवस्थित करने हेतु भारतीय खेल प्राधिकरण (DG-SAI) के महानिदेशक की अध्यक्षता वाली मिशन ओलंपिक सेल (MOC) का टारगेट ओलंपिक पोडियम स्कीम (TOPS) के तहत किस विशिष्ट केंद्रीय मंत्रालय ने पुनर्गठन किया?",
       "answer": "Ministry of Youth Affairs and Sports (MYAS), Government of India",
       "answer_hi": "युवा मामले और खेल मंत्रालय (MYAS), भारत सरकार",
-      "text": "Which specific Union ministry reconstituted the Mission Olympic Cell (MOC) under the Target Olympic Podium Scheme (TOPS) to streamline India's elite sports preparations for international multi-sport events including the 2028 Los Angeles Olympics?",
-      "text_hi": "2028 लॉस एंजिल्स ओलंपिक सहित अंतरराष्ट्रीय बहु-खेल आयोजनों के लिए भारत की कुलीन खेल तैयारियों को सुव्यवस्थित करने हेतु किस विशिष्ट केंद्रीय मंत्रालय ने टारगेट ओलंपिक पोडियम स्कीम (TOPS) के तहत मिशन ओलंपिक सेल (MOC) का पुनर्गठन किया?",
+      "text": "Which specific Union ministry reconstituted the Mission Olympic Cell (MOC) chaired by the Director General of the Sports Authority of India (DG-SAI) under the Target Olympic Podium Scheme (TOPS) to streamline India's elite sports preparations for international multi-sport events including the 2028 Los Angeles Olympics?",
+      "text_hi": "2028 लॉस एंजिल्स ओलंपिक सहित अंतरराष्ट्रीय बहु-खेल आयोजनों के लिए भारत की कुलीन खेल तैयारियों को सुव्यवस्थित करने हेतु भारतीय खेल प्राधिकरण (DG-SAI) के महानिदेशक की अध्यक्षता वाली मिशन ओलंपिक सेल (MOC) का टारगेट ओलंपिक पोडियम स्कीम (TOPS) के तहत किस विशिष्ट केंद्रीय मंत्रालय ने पुनर्गठन किया?",
       "additional_facts": [
         "The Mission Olympic Cell (MOC) is chaired by the Director General of the Sports Authority of India (DG-SAI), operating under the aegis of the Ministry of Youth Affairs and Sports, Government of India.",
         "The MOC is exclusively responsible for the direct identification of elite athletes, approval of customized training budgets, equipment procurement, and financial sanctioning under the Target Olympic Podium Scheme (TOPS)."
@@ -3789,6 +3881,357 @@
   ],
   "items": [
     {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "India vs Sri Lanka T20I Series Sweep Result",
+      "title_hi": "भारत बनाम श्रीलंका टी20आई सीरीज क्लीन स्वीप परिणाम",
+      "details": "• Event Date & Context: 27-28 Dec 2026 — India concluded their 2026 international calendar with a 3-0 T20I series clean sweep against Sri Lanka after winning the final match by 17 runs.\n• Major Highlights & Figures: India posted 259/6, powered by Vaibhav Sooryavanshi (66 off 25), Shreyas Iyer (51 off 26), and Tilak Varma (54 off 31). Bowlers Mohammed Siraj, Shivam Dube, Varun Chakravarthy, and Axar Patel claimed two wickets each.\n• Significance / Impact: The victory highlights India's batting depth and bench strength, capping off a dominant year of limited-overs cricket.\n• Exam Point: Teenage opener Vaibhav Sooryavanshi's rapid half-century highlights the emergence of young talent during India's December 2026 series sweep.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 27-28 Dec 2026 — भारत ने अंतिम मैच में 17 रनों से जीत दर्ज कर श्रीलंका के खिलाफ टी20आई सीरीज 3-0 से क्लीन स्वीप की और अपने 2026 सत्र का समापन किया।\n• प्रमुख तथ्य व आँकड़े: भारत ने 259/6 का स्कोर बनाया, जिसमें वैभव सूर्यवंशी (66), श्रेयस अय्यर (51) और तिलक वर्मा (54) के अर्धशतक शामिल थे। गेंदबाजों सिराज, दुबे, वरुण और अक्षर ने दो-दो विकेट लिए।\n• महत्व व प्रभाव: यह शानदार जीत भारतीय टीम की बल्लेबाजी की गहराई और सीमित ओवरों के क्रिकेट में दबदबे को दर्शाती है।\n• परीक्षा बिंदु: किशोर ओपनर वैभव सूर्यवंशी का तेज अर्धशतक दिसंबर 2026 सीरीज के दौरान युवा प्रतिभा के उभरने का प्रतीक है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
+      "lang_hi": "भारत बनाम श्रीलंका टी20आई सीरीज क्लीन स्वीप परिणाम",
+      "additional_facts": [
+        "India completed a 3-0 clean sweep in the T20I series against Sri Lanka on 27-28 Dec 2026 by winning the final match by 17 runs.",
+        "India posted a total of 259/6 featuring standout innings from Vaibhav Sooryavanshi (66), Shreyas Iyer (51), and Tilak Varma (54).",
+        "Bowlers Mohammed Siraj, Shivam Dube, Varun Chakravarthy, and Axar Patel claimed two wickets each in the final match."
+      ],
+      "additional_facts_hi": [
+        "भारत ने 27-28 दिसंबर 2026 को श्रीलंका के खिलाफ अंतिम मैच 17 रनों से जीतकर टी20आई सीरीज में 3-0 से क्लीन स्वीप किया।",
+        "भारत ने 259/6 का स्कोर बनाया, जिसमें वैभव सूर्यवंशी (66), श्रेयस अय्यर (51) और तिलक वर्मा (54) की पारियां शामिल थीं।",
+        "गेंदबाजों सिराज, दुबे, वरुण और अक्षर ने मैच में दो-दो विकेट झटके।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.mod.gov.in/"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "mod.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Economy",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Ministry of Mines 2026 Review Highlights Record 204 Mineral Block Auctions and Reforms",
+      "title_hi": "खान मंत्रालय की 2026 समीक्षा में रिकॉर्ड 204 खनिज ब्लॉक नीलामियों और सुधारों पर प्रकाश",
+      "details": "• Event Date & Context: 27-28 Dec 2026 — The Ministry of Mines released its annual performance review for 2026, showcasing milestone structural policy reforms alongside a major push for mineral security.\n• Major Highlights & Figures: A total of 204 mineral blocks were successfully auctioned across various states during the year, boosting commercial mining exploration and domestic processing capabilities.\n• Significance / Impact: This strategic drive reduces import dependency on critical minerals, directly advancing the 'Aatmanirbhar Bharat' mission for defense, electronics, and renewable energy sectors.\n• Exam Point: The Ministry of Mines oversees these transparent mineral auctions and regulatory reforms under the Mines and Minerals (Development and Regulation) Act - MMDR Act.\n• Additional Facts:\n➤ The Ministry of Mines released its annual performance review highlighting structural policy reforms for 2026.\n➤ A total of 204 mineral blocks were successfully auctioned across various states during the year to enhance mineral security.\n➤ The Ministry of Mines oversees mineral auctions and regulatory reforms under the Mines and Minerals (Development and Regulation) Act - MMDR Act.\n• Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 27-28 Dec 2026 — खान मंत्रालय ने 2026 के लिए अपनी वार्षिक समीक्षा जारी की, जिसमें खनिज सुरक्षा के प्रयासों के साथ संरचनात्मक नीति सुधारों को दर्शाया गया।\n• प्रमुख तथ्य व आँकड़े: वर्ष के दौरान विभिन्न राज्यों में कुल 204 खनिज ब्लॉकों की सफलतापूर्वक नीलामी की गई, जिससे वाणिज्यिक खनन और घरेलू प्रसंस्करण को बढ़ावा मिला।\n• महत्व व प्रभाव: यह रणनीतिक अभियान रक्षा, इलेक्ट्रॉनिक्स और नवीकरणीय ऊर्जा क्षेत्रों के लिए 'आत्मनिर्भर भारत' मिशन को आगे बढ़ाते हुए महत्वपूर्ण खनिजों पर आयात निर्भरता कम करता है।\n• परीक्षा बिंदु: खान मंत्रालय MMDR अधिनियम के तहत इन पारदर्शी खनिज नीलामियों और विनियामक सुधारों की देखरेख करता है।\n• अतिरिक्त तथ्य:\n➤ खान मंत्रालय ने वर्ष 2026 के लिए अपनी वार्षिक प्रदर्शन समीक्षा जारी की, जिसमें नीतिगत सुधारों को दर्शाया गया।\n➤ खनिज सुरक्षा बढ़ाने के लिए वर्ष के दौरान विभिन्न राज्यों में कुल 204 खनिज ब्लॉकों की सफलतापूर्वक नीलामी की गई।\n➤ खान मंत्रालय MMDR अधिनियम के तहत खनिज नीलामियों और विनियामक सुधारों की देखरेख करता है।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "lang_hi": "खान मंत्रालय की 2026 समीक्षा में रिकॉर्ड 204 खनिज ब्लॉक नीलामियों और सुधारों पर प्रकाश",
+      "additional_facts": [
+        "The Ministry of Mines released its annual performance review highlighting structural policy reforms for 2026.",
+        "A total of 204 mineral blocks were successfully auctioned across various states during the year to enhance mineral security.",
+        "The Ministry of Mines oversees mineral auctions and regulatory reforms under the Mines and Minerals (Development and Regulation) Act - MMDR Act."
+      ],
+      "additional_facts_hi": [
+        "खान मंत्रालय ने वर्ष 2026 के लिए अपनी वार्षिक प्रदर्शन समीक्षा जारी की, जिसमें नीतिगत सुधारों को दर्शाया गया।",
+        "खनिज सुरक्षा बढ़ाने के लिए वर्ष के दौरान विभिन्न राज्यों में कुल 204 खनिज ब्लॉकों की सफलतापूर्वक नीलामी की गई।",
+        "खान मंत्रालय MMDR अधिनियम के तहत खनिज नीलामियों और विनियामक सुधारों की देखरेख करता है।"
+      ],
+      "official_source_url": "https://indiacode.gov.in/",
+      "official_source_domain": "indiacode.gov.in",
+      "official_source_urls": [
+        "https://indiacode.gov.in/",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.india.gov.in/"
+      ],
+      "official_source_domains": [
+        "indiacode.gov.in",
+        "pib.gov.in",
+        "india.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in/"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "Haryana",
+      "category": "Tourism & Infrastructure",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Kurukshetra Saraswati Riverfront Development and Brahma Sarovar Heritage Upgrades",
+      "title_hi": "कुरुक्षेत्र सरस्वती रिवरफ्रंट विकास और ब्रह्म सरोवर हेरिटेज अपग्रेड",
+      "details": "• Event Date & Context: Dec 2026 — The Haryana CM inaugurated the Rs 2.40 crore Saraswati riverfront in Pipli, while the Kurukshetra Development Board (KDB) announced infrastructure upgrades at Brahma Sarovar.\n• Major Highlights & Figures: The projects feature boating facilities, aesthetic ghats, water conservation structures, a dedicated regional history mini museum, a cultural heritage corridor, and modern tourist facilitation centres.\n• Significance / Impact: These initiatives boost religious and eco-tourism in Kurukshetra, elevate it to a world-class global destination, drive regional economic growth, and preserve ancient heritage.\n• Exam Point: HSHDB oversees sacred Saraswati river basin revival, while KDB manages tourism infrastructure around Brahma Sarovar in Haryana.\n• Official Website: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.isro.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: Dec 2026 — हरियाणा के सीएम ने पिपली में 2.40 करोड़ रुपये के सरस्वती रिवरफ्रंट का उद्घाटन किया, जबकि कुरुक्षेत्र विकास बोर्ड (KDB) ने ब्रह्म सरोवर पर बुनियादी ढांचे के उन्नयन की घोषणा की।\n• प्रमुख तथ्य व आँकड़े: परियोजनाओं में बोटिंग, घाट, जल संरक्षण संरचनाएं, क्षेत्रीय इतिहास का मिनी संग्रहालय, हेरिटेज कॉरिडोर और पर्यटक सुविधा केंद्र शामिल हैं।\n• महत्व व प्रभाव: ये पहलें कुरुक्षेत्र में धार्मिक व इको-पर्यटन को बढ़ावा देती हैं, इसे वैश्विक गंतव्य बनाती हैं और क्षेत्रीय आर्थिक विकास को गति देती हैं।\n• परीक्षा बिंदु: HSHDB सरस्वती बेसिन पुनरुद्धार की देखरेख करता है, जबकि KDB हरियाणा में ब्रह्म सरोवर के पास पर्यटन बुनियादी ढांचे का प्रबंधन करता है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.isro.gov.in/",
+      "lang_hi": "कुरुक्षेत्र सरस्वती रिवरफ्रंट विकास और ब्रह्म सरोवर हेरिटेज अपग्रेड",
+      "additional_facts": [
+        "The Saraswati Riverfront in Pipli, Kurukshetra, was built at a cost of Rs 2.40 crore to boost religious and eco-tourism.",
+        "The Kurukshetra Development Board (KDB) announced infrastructure upgrades including a mini museum and cultural heritage corridor at Brahma Sarovar.",
+        "HSHDB oversees revival initiatives tied to the sacred Saraswati river basin in Haryana."
+      ],
+      "additional_facts_hi": [
+        "कुरुक्षेत्र के पिपली में सरस्वती रिवरफ्रंट का निर्माण धार्मिक और इको-पर्यटन को बढ़ावा देने के लिए 2.40 करोड़ रुपये की लागत से किया गया था।",
+        "कुरुक्षेत्र विकास बोर्ड (KDB) ने ब्रह्म सरोवर पर मिनी संग्रहालय और सांस्कृतिक हेरिटेज कॉरिडोर सहित बुनियादी ढांचे के उन्नयन की घोषणा की है।",
+        "HSHDB हरियाणा में पवित्र सरस्वती नदी बेसिन से जुड़ी पुनरुद्धार पहलों की देखरेख करता है।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in/",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in/",
+        "https://www.education.gov.in/",
+        "https://www.isro.gov.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "education.gov.in",
+        "isro.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "isro.gov.in",
+          "label": "www.isro.gov.in",
+          "url": "https://www.isro.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.isro.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.isro.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true,
+      "event_date": "25 Dec 2026"
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "Haryana",
+      "category": "Schemes & Welfare",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Haryana Government Launches Mukhyamantri Teerth Yatra Yojana Scheme",
+      "title_hi": "हरियाणा सरकार ने मुख्यमंत्री तीर्थ यात्रा योजना की शुरुआत की",
+      "details": "• Event Date & Context: 27-28 Dec 2026 — The Haryana Government has officially launched the 'Mukhyamantri Teerth Yatra Yojana', aimed at facilitating pilgrimage travel for eligible citizens across the state.\n• Major Highlights & Figures: The scheme provides subsidized or free travel arrangements to prominent religious sites and shrines across India for residents belonging to eligible economic brackets. Special administrative monitoring cells have been set up at district headquarters to manage registrations.\n• Significance / Impact: This welfare initiative promotes cultural and spiritual engagement among senior citizens and economically weaker sections, fulfilling a key governance promise on religious tourism and social welfare.\n• Exam Point: Mukhyamantri Teerth Yatra Yojana is implemented by the Government of Haryana to support domestic pilgrimage and senior citizen welfare.\n• Additional Facts:\n➤ The scheme provides subsidized or free travel arrangements to prominent religious sites and shrines across India for eligible citizens.\n➤ Special administrative monitoring cells have been set up at district headquarters to manage registrations.\n➤ It is implemented by the Government of Haryana to support domestic pilgrimage and senior citizen welfare.\n• Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 27-28 Dec 2026 — हरियाणा सरकार ने राज्य के पात्र नागरिकों के लिए धार्मिक यात्राओं को सुगम बनाने के उद्देश्य से 'मुख्यमंत्री तीर्थ यात्रा योजना' की औपचारिक शुरुआत की है।\n• प्रमुख तथ्य व आँकड़े: इस योजना के तहत आर्थिक रूप से कमजोर वर्ग और वरिष्ठ नागरिकों को देश के प्रमुख तीर्थ स्थलों और धार्मिक केंद्रों की यात्रा के लिए वित्तीय सहायता या निःशुल्क यात्रा सुविधा प्रदान की जाती है।\n• महत्व व प्रभाव: यह कल्याणकारी पहल वरिष्ठ नागरिकों और जरूरतमंदों के बीच आध्यात्मिक और सांस्कृतिक जुड़ाव को बढ़ावा देती है।\n• परीक्षा बिंदु: मुख्यमंत्री तीर्थ यात्रा योजना हरियाणा सरकार द्वारा वरिष्ठ नागरिकों और धार्मिक पर्यटन को बढ़ावा देने हेतु शुरू की गई है।\n• अतिरिक्त तथ्य:\n➤ यह योजना आर्थिक रूप से कमजोर वर्ग और वरिष्ठ नागरिकों को देश के प्रमुख तीर्थ स्थलों की यात्रा के लिए वित्तीय सहायता या निःशुल्क यात्रा प्रदान करती है।\n➤ पंजीकरण प्रबंधित करने के लिए जिला मुख्यालयों पर विशेष प्रशासनिक निगरानी सेल स्थापित किए गए हैं।\n➤ इसे हरियाणा सरकार द्वारा वरिष्ठ नागरिकों और धार्मिक पर्यटन को बढ़ावा देने हेतु शुरू किया गया है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "lang_hi": "हरियाणा सरकार ने मुख्यमंत्री तीर्थ यात्रा योजना की शुरुआत की",
+      "additional_facts": [
+        "The scheme provides subsidized or free travel arrangements to prominent religious sites and shrines across India for eligible citizens.",
+        "Special administrative monitoring cells have been set up at district headquarters to manage registrations.",
+        "It is implemented by the Government of Haryana to support domestic pilgrimage and senior citizen welfare."
+      ],
+      "additional_facts_hi": [
+        "यह योजना आर्थिक रूप से कमजोर वर्ग और वरिष्ठ नागरिकों को देश के प्रमुख तीर्थ स्थलों की यात्रा के लिए वित्तीय सहायता या निःशुल्क यात्रा प्रदान करती है।",
+        "पंजीकरण प्रबंधित करने के लिए जिला मुख्यालयों पर विशेष प्रशासनिक निगरानी सेल स्थापित किए गए हैं।",
+        "इसे हरियाणा सरकार द्वारा वरिष्ठ नागरिकों और धार्मिक पर्यटन को बढ़ावा देने हेतु शुरू किया गया है।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "Haryana",
+      "category": "Environment & Transport",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Haryana Enforcement Action Denies Fuel to Errant Vehicles Without Pollution Certificates",
+      "title_hi": "हरियाणा में बिना प्रदूषण प्रमाण पत्र वाले वाहनों को ईंधन देने पर प्रतिबंध और प्रवर्तन कार्रवाई",
+      "details": "• Event Date & Context: 27-28 Dec 2026 — In a major push to curb vehicular air pollution, transport and enforcement authorities in Haryana penalized 2,682 errant motorists for lacking valid Pollution Under Control (PUC) certificates.\n• Major Highlights & Figures: Under the strict fuel-station monitoring directives, fuel outlets denied supplies to identified defaulting vehicles across multiple districts, integrating automated ANPR camera networks with fuel station databases.\n• Significance / Impact: This strict enforcement acts as a strong deterrent against vehicular emissions, aligning with National Clean Air Programme (NCAP) targets across northern India.\n• Exam Point: The 'No PUC, No Fuel' policy in Haryana is enforced collaboratively by the Transport Department and district administrations to combat severe air pollution.\n• Additional Facts:\n➤ Transport and enforcement authorities penalized 2,682 motorists for lacking valid Pollution Under Control (PUC) certificates.\n➤ Fuel outlets denied supplies to defaulting vehicles by integrating automated ANPR camera networks with fuel station databases.\n➤ The 'No PUC, No Fuel' policy is enforced collaboratively by the Transport Department and district administrations.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 27-28 Dec 2026 — वाहनों से होने वाले वायु प्रदूषण पर नकेल कसने के लिए हरियाणा में परिवहन और प्रवर्तन अधिकारियों ने वैध प्रदूषण नियंत्रण (PUC) प्रमाण पत्र न होने पर 2,682 वाहन चालकों पर कार्रवाई की है।\n• प्रमुख तथ्य व आँकड़े: सख्त ईंधन-स्टेशन निगरानी दिशानिर्देशों के तहत, कई जिलों में ईंधन पंपों ने डिफाल्टर वाहनों को ईंधन देने से इनकार किया है, जिसमें ANPR कैमरों का उपयोग किया गया।\n• महत्व व प्रभाव: यह कड़ाई से प्रवर्तन वाहन प्रदूषण के खिलाफ एक मजबूत निवारक के रूप में कार्य करता है, जो राष्ट्रीय स्वच्छ वायु कार्यक्रम (NCAP) के लक्ष्यों के अनुरूप है।\n• परीक्षा बिंदु: हरियाणा में 'नो पीयूसी, नो फ्यूल' नीति परिवहन विभाग और जिला प्रशासन द्वारा वायु प्रदूषण से निपटने के लिए लागू की जा रही है।\n• अतिरिक्त तथ्य:\n➤ परिवहन और प्रवर्तन अधिकारियों ने वैध प्रदूषण नियंत्रण (PUC) प्रमाण पत्र न होने पर 2,682 वाहन चालकों पर कार्रवाई की।\n➤ ANPR कैमरों और डेटाबेस के उपयोग से कई ईंधन पंपों ने डिफाल्टर वाहनों को ईंधन देने से इनकार किया।\n➤ हरियाणा में 'नो पीयूसी, नो फ्यूल' नीति परिवहन विभाग और जिला प्रशासन द्वारा वायु प्रदूषण से निपटने के लिए लागू की जा रही है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
+      "lang_hi": "हरियाणा में बिना प्रदूषण प्रमाण पत्र वाले वाहनों को ईंधन देने पर प्रतिबंध और प्रवर्तन कार्रवाई",
+      "additional_facts": [
+        "Transport and enforcement authorities penalized 2,682 motorists for lacking valid Pollution Under Control (PUC) certificates.",
+        "Fuel outlets denied supplies to defaulting vehicles by integrating automated ANPR camera networks with fuel station databases.",
+        "The 'No PUC, No Fuel' policy is enforced collaboratively by the Transport Department and district administrations."
+      ],
+      "additional_facts_hi": [
+        "परिवहन और प्रवर्तन अधिकारियों ने वैध प्रदूषण नियंत्रण (PUC) प्रमाण पत्र न होने पर 2,682 वाहन चालकों पर कार्रवाई की।",
+        "ANPR कैमरों और डेटाबेस के उपयोग से कई ईंधन पंपों ने डिफाल्टर वाहनों को ईंधन देने से इनकार किया।",
+        "हरियाणा में 'नो पीयूसी, नो फ्यूल' नीति परिवहन विभाग और जिला प्रशासन द्वारा वायु प्रदूषण से निपटने के लिए लागू की जा रही है।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://moef.gov.in/"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "moef.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Judiciary & Legal",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Punjab and Haryana High Court Sets Aside Order Allowing Jailed MP Amritpal Singh to Attend Parliament",
+      "title_hi": "पंजाब एवं हरियाणा उच्च कोर्ट ने जेल में बंद सांसद अमृतपाल सिंह के संसद सत्र में शामिल होने के आदेश को रद्द किया",
+      "details": "• Event Date & Context: 27-28 Dec 2026 — The Punjab and Haryana High Court formally set aside an earlier Amritsar court order that had permitted jailed MP Amritpal Singh to attend the Winter Session of Parliament.\n• Major Highlights & Figures: Amritpal Singh, chief of 'Waris Punjab De', has been detained under the National Security Act (NSA) at Dibrugarh jail in Assam since April 2023 following security incidents in Ajnala. The High Court termed the lower court's relief legally untenable.\n• Significance / Impact: The ruling reinforces the supremacy of prison detention protocols for individuals booked under stringent national security laws, preventing unsanctioned legislative participation from custody.\n• Exam Point: Amritpal Singh has been detained under the NSA in Assam's Dibrugarh jail following the February 2023 Ajnala police station incident.\n• Additional Facts:\n➤ The Punjab and Haryana High Court set aside an Amritsar court order permitting MP Amritpal Singh to attend Parliament.\n➤ Amritpal Singh, chief of 'Waris Punjab De', has been detained under the National Security Act (NSA) at Dibrugarh jail in Assam since April 2023.\n➤ He has been held following the February 2023 Ajnala police station incident.\n• Official Website: https://www.haryana.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 27-28 Dec 2026 — पंजाब एवं हरियाणा उच्च न्यायालय ने अमृतसर की एक निचली अदालत के उस आदेश को औपचारिक रूप से खारिज कर दिया जिसमें जेल में बंद सांसद अमृतपाल सिंह को संसद के शीतकालीन सत्र में भाग लेने की अनुमति दी गई थी।\n• प्रमुख तथ्य व आँकड़े: 'वारिस पंजाब दे' के प्रमुख अमृतपाल सिंह अप्रैल 2023 से असम की डिब्रूगढ़ जेल में राष्ट्रीय सुरक्षा कानून (NSA) के तहत बंद हैं। उच्च न्यायालय ने निचली अदालत के आदेश को कानूनन असंगत बताया।\n• महत्व व प्रभाव: यह फैसला राष्ट्रीय सुरक्षा कानूनों के तहत बंद कैदियों के लिए जेल के नियमों की सर्वोच्चता को मजबूत करता है।\n• परीक्षा बिंदु: अजनाला घटना के बाद अमृतपाल सिंह को असम की डिब्रूगढ़ जेल में एनएसए के तहत रखा गया है।\n• अतिरिक्त तथ्य:\n➤ पंजाब एवं हरियाणा उच्च न्यायालय ने सांसद अमृतपाल सिंह को संसद सत्र में भाग लेने की अनुमति देने वाले निचले अदालत के आदेश को रद्द किया।\n➤ 'वारिस पंजाब दे' के प्रमुख अमृतपाल सिंह अप्रैल 2023 से असम की डिब्रूगढ़ जेल में राष्ट्रीय सुरक्षा कानून (NSA) के तहत बंद हैं।\n➤ अजनाला पुलिस स्टेशन की घटना के बाद उन्हें असम की डिब्रूगढ़ जेल में रखा गया है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in",
+      "lang_hi": "पंजाब एवं हरियाणा उच्च कोर्ट ने जेल में बंद सांसद अमृतपाल सिंह के संसद सत्र में शामिल होने के आदेश को रद्द किया",
+      "additional_facts": [
+        "The Punjab and Haryana High Court set aside an Amritsar court order permitting MP Amritpal Singh to attend Parliament.",
+        "Amritpal Singh, chief of 'Waris Punjab De', has been detained under the National Security Act (NSA) at Dibrugarh jail in Assam since April 2023.",
+        "He has been held following the February 2023 Ajnala police station incident."
+      ],
+      "additional_facts_hi": [
+        "पंजाब एवं हरियाणा उच्च न्यायालय ने सांसद अमृतपाल सिंह को संसद सत्र में भाग लेने की अनुमति देने वाले निचले अदालत के आदेश को रद्द किया।",
+        "'वारिस पंजाब दे' के प्रमुख अमृतपाल सिंह अप्रैल 2023 से असम की डिब्रूगढ़ जेल में राष्ट्रीय सुरक्षा कानून (NSA) के तहत बंद हैं।",
+        "अजनाला पुलिस स्टेशन की घटना के बाद उन्हें असम की डिब्रूगढ़ जेल में रखा गया है।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
       "date": "28-29 Dec 2026",
       "region": "India",
       "category": "State Events",
@@ -3844,10 +4287,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -3906,10 +4347,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "24 Dec 2026",
       "merged_updated": true
@@ -4034,10 +4473,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -4090,128 +4527,6 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
-    },
-    {
-      "date": "27 Dec 2026",
-      "region": "India",
-      "category": "Sports",
-      "source_badge": "CA",
-      "is_pib": false,
-      "no_word_cap": false,
-      "is_haryana_roster": false,
-      "title": "India vs Sri Lanka T20I Series Result",
-      "title_hi": "भारत बनाम श्रीलंका टी20आई सीरीज परिणाम",
-      "details": "• Event Date & Context: 27 Dec 2026 — India completed a 3-0 clean sweep of the T20I series against Sri Lanka after winning the final match by 17 runs.\n• Major Highlights & Figures: India posted a massive total of 259/6. Key performances included Vaibhav Sooryavanshi (66 off 25 balls), Shreyas Iyer (51 off 26 balls), and Tilak Varma (54 off 31 balls).\n• Significance / Impact: The series victory highlights the depth of India's batting lineup and the emergence of young talent in the T20 format.\n• Exam Point: Vaibhav Sooryavanshi's rapid half-century marks a significant milestone for the teenage opener in international cricket.\n• Additional Facts:\n➤ India completed a 3-0 clean sweep in the T20I series against Sri Lanka on 27 Dec 2026 by winning the final match by 17 runs.\n➤ India posted a total of 259/6 in the final match, featuring standout innings from Vaibhav Sooryavanshi (66 off 25), Shreyas Iyer (51 off 26), and Tilak Varma (54 off 31).\n➤ Teenage opener Vaibhav Sooryavanshi scored a rapid half-century during the series.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 27 Dec 2026 — भारत ने अंतिम मैच में 17 रनों से जीत दर्ज कर श्रीलंका के खिलाफ टी20आई सीरीज 3-0 से क्लीन स्वीप की।\n• प्रमुख तथ्य व आँकड़े: भारत ने 259/6 का विशाल स्कोर बनाया। प्रमुख प्रदर्शनों में वैभव सूर्यवंशी (25 गेंदों में 66), श्रेयस अय्यर (26 गेंदों में 51) और तिलक वर्मा (31 गेंदों में 54) शामिल रहे।\n• महत्व व प्रभाव: यह सीरीज जीत भारत की बल्लेबाजी की गहराई और टी20 प्रारूप में युवा प्रतिभाओं के उभरने को दर्शाती है।\n• परीक्षा बिंदु: वैभव सूर्यवंशी का तेज अर्धशतक अंतरराष्ट्रीय क्रिकेट में किशोर ओपनर के लिए एक महत्वपूर्ण उपलब्धि है।\n• अतिरिक्त तथ्य:\n➤ भारत ने 27 दिसंबर 2026 को श्रीलंका के खिलाफ अंतिम मैच 17 रनों से जीतकर टी20आई सीरीज में 3-0 से क्लीन स्वीप किया।\n➤ भारत ने अंतिम मैच में 259/6 का स्कोर बनाया, जिसमें वैभव सूर्यवंशी (25 गेंदों में 66), श्रेयस अय्यर (26 गेंदों में 51) और तिलक वर्मा (31 गेंदों में 54) की शानदार पारियां शामिल थीं।\n➤ किशोर ओपनर वैभव सूर्यवंशी ने सीरीज के दौरान एक तेज अर्धशतक बनाया।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "lang_hi": "भारत बनाम श्रीलंका टी20आई सीरीज परिणाम",
-      "additional_facts": [
-        "India completed a 3-0 clean sweep in the T20I series against Sri Lanka on 27 Dec 2026 by winning the final match by 17 runs.",
-        "India posted a total of 259/6 in the final match, featuring standout innings from Vaibhav Sooryavanshi (66 off 25), Shreyas Iyer (51 off 26), and Tilak Varma (54 off 31).",
-        "Teenage opener Vaibhav Sooryavanshi scored a rapid half-century during the series."
-      ],
-      "additional_facts_hi": [
-        "भारत ने 27 दिसंबर 2026 को श्रीलंका के खिलाफ अंतिम मैच 17 रनों से जीतकर टी20आई सीरीज में 3-0 से क्लीन स्वीप किया।",
-        "भारत ने अंतिम मैच में 259/6 का स्कोर बनाया, जिसमें वैभव सूर्यवंशी (25 गेंदों में 66), श्रेयस अय्यर (26 गेंदों में 51) और तिलक वर्मा (31 गेंदों में 54) की शानदार पारियां शामिल थीं।",
-        "किशोर ओपनर वैभव सूर्यवंशी ने सीरीज के दौरान एक तेज अर्धशतक बनाया।"
-      ],
-      "official_source_url": "http://yas.gov.in/",
-      "official_source_domain": "yas.gov.in",
-      "official_source_urls": [
-        "http://yas.gov.in/",
-        "https://www.kheloindia.gov.in/",
-        "https://www.mod.gov.in/"
-      ],
-      "official_source_domains": [
-        "yas.gov.in",
-        "kheloindia.gov.in",
-        "mod.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "yas.gov.in",
-          "label": "www.yas.gov.in",
-          "url": "http://yas.gov.in/"
-        },
-        {
-          "domain": "kheloindia.gov.in",
-          "label": "www.kheloindia.gov.in",
-          "url": "https://www.kheloindia.gov.in/"
-        },
-        {
-          "domain": "mod.gov.in",
-          "label": "www.mod.gov.in",
-          "url": "https://www.mod.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
-      "cross_verified": false
-    },
-    {
-      "date": "27 Dec 2026",
-      "region": "India",
-      "category": "Economy",
-      "source_badge": "CA",
-      "is_pib": false,
-      "no_word_cap": false,
-      "is_haryana_roster": false,
-      "title": "India Auctions 204 Mineral Blocks in 2026",
-      "title_hi": "भारत ने 2026 में 204 खनिज ब्लॉकों की नीलामी की",
-      "details": "• Event Date & Context: 27 Dec 2026 — India accelerated its push for mineral security in 2026 by successfully auctioning 204 mineral blocks.\n• Major Highlights & Figures: The auction drive is part of a strategic push to reduce import dependency on critical minerals and boost domestic production.\n• Significance / Impact: This move is crucial for the 'Aatmanirbhar Bharat' mission, ensuring a steady supply of raw materials for industries like electronics, defense, and renewable energy.\n• Exam Point: The auction process is overseen by the Ministry of Mines to ensure transparency and efficiency in the allocation of natural resources.\n• Additional Facts:\n➤ India successfully auctioned 204 mineral blocks in 2026 to enhance mineral security and boost domestic production.\n➤ The strategic auction drive aims to reduce import dependency on critical minerals for industries like defense and electronics.\n➤ The auction process is overseen directly by the Ministry of Mines to ensure transparency.\n• Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 27 Dec 2026 — भारत ने 204 खनिज ब्लॉकों की सफलतापूर्वक नीलामी करके 2026 में खनिज सुरक्षा के लिए अपने प्रयासों को तेज किया।\n• प्रमुख तथ्य व आँकड़े: यह नीलामी अभियान महत्वपूर्ण खनिजों पर आयात निर्भरता को कम करने और घरेलू उत्पादन को बढ़ावा देने के लिए एक रणनीतिक कदम का हिस्सा है।\n• महत्व व प्रभाव: यह कदम 'आत्मनिर्भर भारत' मिशन के लिए महत्वपूर्ण है, जो इलेक्ट्रॉनिक्स, रक्षा और नवीकरणीय ऊर्जा जैसे उद्योगों के लिए कच्चे माल की निरंतर आपूर्ति सुनिश्चित करता है।\n• परीक्षा बिंदु: नीलामी प्रक्रिया की देखरेख खान मंत्रालय द्वारा की जाती है ताकि प्राकृतिक संसाधनों के आवंटन में पारदर्शिता और दक्षता सुनिश्चित हो सके।\n• अतिरिक्त तथ्य:\n➤ भारत ने खनिज सुरक्षा बढ़ाने और घरेलू उत्पादन को बढ़ावा देने के लिए 2026 में 204 खनिज ब्लॉकों की सफलतापूर्वक नीलामी की।\n➤ इस रणनीतिक नीलामी अभियान का उद्देश्य रक्षा और इलेक्ट्रॉनिक्स जैसे उद्योगों के लिए महत्वपूर्ण खनिजों पर आयात निर्भरता को कम करना है।\n➤ पारदर्शिता सुनिश्चित करने के लिए नीलामी प्रक्रिया की देखरेख सीधे खान मंत्रालय द्वारा की जाती है।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "lang_hi": "भारत ने 2026 में 204 खनिज ब्लॉकों की नीलामी की",
-      "additional_facts": [
-        "India successfully auctioned 204 mineral blocks in 2026 to enhance mineral security and boost domestic production.",
-        "The strategic auction drive aims to reduce import dependency on critical minerals for industries like defense and electronics.",
-        "The auction process is overseen directly by the Ministry of Mines to ensure transparency."
-      ],
-      "additional_facts_hi": [
-        "भारत ने खनिज सुरक्षा बढ़ाने और घरेलू उत्पादन को बढ़ावा देने के लिए 2026 में 204 खनिज ब्लॉकों की सफलतापूर्वक नीलामी की।",
-        "इस रणनीतिक नीलामी अभियान का उद्देश्य रक्षा और इलेक्ट्रॉनिक्स जैसे उद्योगों के लिए महत्वपूर्ण खनिजों पर आयात निर्भरता को कम करना है।",
-        "पारदर्शिता सुनिश्चित करने के लिए नीलामी प्रक्रिया की देखरेख सीधे खान मंत्रालय द्वारा की जाती है।"
-      ],
-      "official_source_url": "https://indiacode.gov.in",
-      "official_source_domain": "indiacode.gov.in",
-      "official_source_urls": [
-        "https://indiacode.gov.in",
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-        "https://www.india.gov.in/"
-      ],
-      "official_source_domains": [
-        "indiacode.gov.in",
-        "pib.gov.in",
-        "india.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
-        },
-        {
-          "domain": "pib.gov.in",
-          "label": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        },
-        {
-          "domain": "india.gov.in",
-          "label": "www.india.gov.in",
-          "url": "https://www.india.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [],
       "source_verification_count": 0,
       "cross_verified": false
@@ -4575,10 +4890,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4630,10 +4943,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4754,10 +5065,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4878,8 +5187,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5117,68 +5428,6 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://www.haryana.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://www.haryana.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false,
-      "merged_updated": true,
-      "event_date": "25 Dec 2026"
-    },
-    {
-      "date": "26 Dec 2026",
-      "region": "Haryana",
-      "category": "Tourism & Infrastructure",
-      "source_badge": "CA",
-      "is_pib": false,
-      "no_word_cap": true,
-      "is_haryana_roster": false,
-      "title": "Kurukshetra Saraswati Riverfront Development and Inauguration",
-      "title_hi": "कुरुक्षेत्र सरस्वती रिवरफ्रंट विकास और उद्घाटन",
-      "details": "• Event Date & Context: 26 Dec 2026 — The Haryana CM inaugurated the Saraswati riverfront project in Pipli, Kurukshetra, built at Rs 2.40 crore to boost religious and eco-tourism.\n• Major Highlights & Figures: Rejuvenates the mythical Saraswati basin with boating facilities, modern cafeterias, landscaped walkways, lighting, aesthetic ghats, and water conservation structures.\n• Significance / Impact: Boosts religious heritage tourism in Kurukshetra, generating local employment, fostering regional economic growth, and driving environmental consciousness.\n• Exam Point: HSHDB oversees revival initiatives tied to the sacred Saraswati river basin, Mahabharata history, and Brahma Sarovar in Haryana.\n• Official Website: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.isro.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — हरियाणा के सीएम ने धार्मिक और इको-पर्यटन को बढ़ावा देने के लिए 2.40 करोड़ रुपये की लागत से कुरुक्षेत्र के पिपली में सरस्वती रिवरफ्रंट का उद्घाटन किया।\n• प्रमुख तथ्य व आँकड़े: इसमें बोटिंग, कैफेटेरिया, लैंडस्केप वॉकवे, प्रकाश व्यवस्था, घाट और जल संरक्षण के लिए सौंदर्य ढांचे शामिल हैं।\n• महत्व व प्रभाव: कुरुक्षेत्र में धार्मिक पर्यटन को बढ़ावा मिलता है, जिससे स्थानीय रोजगार, क्षेत्रीय आर्थिक विकास और पर्यावरण जागरूकता को प्रोत्साहन मिलता है।\n• परीक्षा बिंदु: हरियाणा सरस्वती हेरिटेज डेवलपमेंट बोर्ड (HSHDB) पवित्र सरस्वती नदी बेसिन पुनरुद्धार पहलों की देखरेख करता है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.isro.gov.in/",
-      "lang_hi": "कुरुक्षेत्र सरस्वती रिवरफ्रंट विकास और उद्घाटन",
-      "additional_facts": [
-        "The Saraswati Riverfront in Kurukshetra was built at a cost of Rs 2.40 crore.",
-        "HSHDB oversees revival initiatives tied to the sacred Saraswati river basin in Haryana."
-      ],
-      "additional_facts_hi": [
-        "कुरुक्षेत्र में सरस्वती रिवरफ्रंट का निर्माण 2.40 करोड़ रुपये की लागत से किया गया था।",
-        "HSHDB हरियाणा में पवित्र सरस्वती नदी बेसिन से जुड़ी पुनरुद्धार पहलों की देखरेख करता है।"
-      ],
-      "official_source_url": "https://www.haryana.gov.in/",
-      "official_source_domain": "haryana.gov.in",
-      "official_source_urls": [
-        "https://www.haryana.gov.in/",
-        "https://www.education.gov.in/",
-        "https://www.isro.gov.in/"
-      ],
-      "official_source_domains": [
-        "haryana.gov.in",
-        "education.gov.in",
-        "isro.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "haryana.gov.in",
-          "label": "www.haryana.gov.in",
-          "url": "https://www.haryana.gov.in/"
-        },
-        {
-          "domain": "education.gov.in",
-          "label": "www.education.gov.in",
-          "url": "https://www.education.gov.in/"
-        },
-        {
-          "domain": "isro.gov.in",
-          "label": "www.isro.gov.in",
-          "url": "https://www.isro.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.isro.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.isro.gov.in/",
       "verified_sources": [
         "The Hindu"
       ],
@@ -5595,8 +5844,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5653,10 +5904,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6081,8 +6330,8 @@
       ],
       "source_verification_count": 1,
       "cross_verified": false,
-      "question": "Which accused was neutralized by the Haryana Police in December 2026 on the Rohtak Bypass in connection with the Milan Hotel/Dhaba shootout case?",
-      "question_hi": "मिलन होटल/ढाबा गोलीबारी मामले के संबंध में दिसंबर 2026 में हरियाणा पुलिस द्वारा रोहतक बाईपास पर किस आरोपी को ढेर किया गया था?",
+      "question": "Which accused belonging to Rohtak district was neutralized by the Haryana Police on December 26, 2026, on the Rohtak Bypass in connection with the Milan Hotel/Dhaba shootout case?",
+      "question_hi": "मिलन होटल/ढाबा गोलीबारी मामले के संबंध में 26 दिसंबर 2026 को हरियाणा पुलिस द्वारा रोहतक बाईपास पर किस आरोपी को ढेर किया गया था?",
       "answer": "The fifth accused shooter, Lovepreet, belonging to Rohtak district, was neutralized by the Haryana Police in an encounter on the Rohtak Bypass on 26 December 2026 in connection with the Milan Hotel/Dhaba shootout case.",
       "answer_hi": "मिलन होटल/ढाबा गोलीबारी मामले के सिलसिले में 26 दिसंबर 2026 को हरियाणा पुलिस द्वारा रोहतक बाईपास पर हुई मुठभेड़ में रोहतक जिले के पांचवें आरोपी शूटर लवप्रीत को ढेर कर दिया गया था।"
     },
@@ -6184,10 +6433,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6236,8 +6483,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6342,10 +6591,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://moef.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6458,10 +6705,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.indiabudget.gov.in/, https://www.niti.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.indiabudget.gov.in/, https://www.niti.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026",
       "merged_updated": true
@@ -6522,10 +6767,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "25 Dec 2026"
@@ -6591,8 +6834,8 @@
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "25 Dec 2026",
-      "question": "What is the penalty mandated by the Reserve Bank of India (RBI) in December 2026 for delayed failed digital payment reversals, and what was the five-year low figure for bank loan write-offs?",
-      "question_hi": "दिसंबर 2026 में विफल डिजिटल भुगतान उलटफेर में देरी के लिए भारतीय रिजर्व बैंक (RBI) द्वारा क्या जुर्माना अनिवार्य किया गया था, और बैंक ऋण बट्टे खाते में डालने का पांच साल का निचला आंकड़ा क्या था?",
+      "question": "What is the penalty mandated by the Reserve Bank of India (RBI HQ: Mumbai; Governor: Shaktikanta Das) in December 2026 for delayed failed digital payment reversals, and what was the five-year low figure for bank loan write-offs in FY 2025-26?",
+      "question_hi": "दिसंबर 2026 में विफल डिजिटल भुगतान उलटफेर में देरी के लिए भारतीय रिजर्व बैंक (RBI मुख्यालय: मुंबई; गवर्नर: शक्तिकांत दास) द्वारा क्या जुर्माना अनिवार्य किया गया था, और वित्त वर्ष 2025-26 में बैंक ऋण बट्टे खाते में डालने का पांच साल का निचला आंकड़ा क्या था?",
       "answer": "The Reserve Bank of India (HQ: Mumbai; Governor: Shaktikanta Das) mandated Rs 100 daily financial compensation for delayed failed digital payment reversals in December 2026, and bank loan write-offs dropped to a five-year low of ₹1.36 lakh crore in FY 2025-26.",
       "answer_hi": "भारतीय रिजर्व बैंक (मुख्यालय: मुंबई; गवर्नर: शक्तिकांत दास) ने दिसंबर 2026 में विफल डिजिटल भुगतान उलटफेर में देरी के लिए 100 रुपये प्रतिदिन का वित्तीय मुआवजा अनिवार्य किया, और वित्त वर्ष 2025-26 में बैंक ऋण बट्टे खाते में डालने की राशि घटकर पांच साल के निचले स्तर ₹1.36 लाख करोड़ पर आ गई।"
     },
@@ -6768,10 +7011,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -6828,10 +7069,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -6998,11 +7237,10 @@
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
       "verified_sources": [
-        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
     {
@@ -7122,10 +7360,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -7352,11 +7588,10 @@
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
     {
@@ -7783,10 +8018,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -7844,10 +8077,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -7907,12 +8138,9 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu",
-        "LiveMint"
-      ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
     {
@@ -7965,11 +8193,10 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.commerce.gov.in/",
       "verified_sources": [
-        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
     {
@@ -8021,10 +8248,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -8133,10 +8358,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -8308,10 +8531,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -8364,10 +8585,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -8485,10 +8704,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "23 Dec 2026"
@@ -8613,10 +8830,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://prms.prharyana.gov.in/, https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://prms.prharyana.gov.in/, https://www.haryana.gov.in, https://www.mohfw.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -8676,10 +8891,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -8793,10 +9006,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -8912,10 +9123,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -9206,8 +9415,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -9260,10 +9471,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -9491,10 +9700,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -9621,7 +9828,7 @@
       "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026",
-      "question": "Who addressed the closing ceremony of the first Khelo India Youth Games hosted in Telangana in December 2026, and what milestone did Telangana's medal tally cross?",
+      "question": "Who addressed the closing ceremony of the first Khelo India YouthGames hosted in Telangana in December 2026, and what milestone did Telangana's medal tally cross?",
       "question_hi": "दिसंबर 2026 में तेलंगाना में आयोजित पहले खेलो इंडिया यूथ गेम्स के समापन समारोह को किसने संबोधित किया, और तेलंगाना का पदक टैली किस आंकड़े को पार कर गया?",
       "answer": "President Droupadi Murmu and Telangana Chief Minister Revanth Reddy addressed the closing ceremony of the first Khelo India Youth Games in December 2026, where Telangana's medal tally exceeded 40 medals.",
       "answer_hi": "राष्ट्रपति द्रौपदी मुर्मू और तेलंगाना के मुख्यमंत्री रेवंत रेड्डी ने दिसंबर 2026 में पहले खेलो इंडिया यूथ गेम्स के समापन समारोह को संबोधित किया, जहां तेलंगाना का पदक टैली 40 पदक के आंकड़े को पार कर गया।"
@@ -10062,10 +10269,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://csharyana.gov.in/, https://haryanaassembly.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "22 Dec 2026",
       "merged_updated": true
@@ -10126,10 +10331,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
@@ -10189,8 +10392,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
@@ -10250,10 +10455,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
@@ -10311,10 +10514,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "22 Dec 2026",
       "question": "Which ministry reconstituted the Mission Olympic Cell in December 2026 for the 2028 Los Angeles Olympics, and which prominent sportspersons were inducted?",
@@ -10379,11 +10580,10 @@
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://moef.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
     {
@@ -10498,10 +10698,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.indiabudget.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
@@ -10554,10 +10752,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.indiabudget.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
@@ -10853,12 +11049,9 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu",
-        "LiveMint"
-      ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
     {
@@ -10973,10 +11166,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     }
@@ -11047,6 +11238,96 @@
       "event_date": "25 Dec 2026"
     },
     {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "Governance & Infrastructure",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Prime Minister’s Directive on High-Impact Infrastructure Projects and 2026 Economic Review",
+      "title_hi": "प्रधानमंत्री का उच्च-प्रभाव वाली बुनियादी ढांचा परियोजनाओं और 2026 की आर्थिक समीक्षा पर निर्देश",
+      "details": "• Event Date & Context: 28 Dec 2026 — • Directive: Prime Minister Modi has issued a formal directive to identify and complete five high-impact infrastructure projects within strict timelines to maintain the momentum of national development.\n• Economic Performance: The government highlighted a decadal high in the agricultural growth rate as a key success for the year 2026.\n• Strategic Focus: The push for 2026 includes a multi-dimensional strategy involving the development of new chemical parks, a focus on advanced manufacturing, and a concerted effort to lower import dependence to bolster the 'Atmanirbhar Bharat' initiative.\n• Sectoral Review: The Ministry of Mines reported a successful 2026, with 204 mineral blocks auctioned, marking a significant reform in resource allocation and transparency.\n• Skill Development: CIPET (Central Institute of Petrochemicals Engineering and Technology) reported a major skill push in 2026, having trained 71,973 individuals with a 91% placement rate, contributing to the industrial workforce.\n• Financial Inclusion: The government continues to emphasize the 'Banking Every Citizen' mission, focusing on empowering every household through formal financial channels.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — • निर्देश: प्रधानमंत्री मोदी ने राष्ट्रीय विकास की गति को बनाए रखने के लिए सख्त समयसीमा के भीतर पांच उच्च-प्रभाव वाली बुनियादी ढांचा परियोजनाओं की पहचान करने और उन्हें पूरा करने का औपचारिक निर्देश जारी किया है।\n• आर्थिक प्रदर्शन: सरकार ने वर्ष 2026 की प्रमुख सफलता के रूप में कृषि विकास दर में दशक के उच्चतम स्तर को रेखांकित किया है।\n• रणनीतिक फोकस: 2026 के लिए सरकार की रणनीति में नए केमिकल पार्कों का विकास, उन्नत विनिर्माण पर ध्यान और 'आत्मनिर्भर भारत' पहल को मजबूत करने के लिए आयात निर्भरता को कम करने का प्रयास शामिल है।\n• क्षेत्रीय समीक्षा: खान मंत्रालय ने 2026 में 204 खनिज ब्लॉकों की नीलामी की सूचना दी है, जो संसाधन आवंटन और पारदर्शिता में एक बड़ा सुधार है।\n• कौशल विकास: CIPET (सेंट्रल इंस्टीट्यूट ऑफ पेट्रोकेमिकल्स इंजीनियरिंग एंड टेक्नोलॉजी) ने 2026 में कौशल विकास पर जोर देते हुए 71,973 लोगों को प्रशिक्षित किया है, जिसमें 91% प्लेसमेंट दर रही है।\n• वित्तीय समावेशन: सरकार 'बैंकिंग एवरी सिटीजन' मिशन पर जोर दे रही है, जिसका उद्देश्य औपचारिक वित्तीय चैनलों के माध्यम से प्रत्येक परिवार को सशक्त बनाना है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
+      "lang_hi": "प्रधानमंत्री का उच्च-प्रभाव वाली बुनियादी ढांचा परियोजनाओं और 2026 की आर्थिक समीक्षा पर निर्देश",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.india.gov.in/",
+        "https://www.education.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "india.gov.in",
+        "education.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true
+    },
+    {
+      "date": "28 Dec 2026",
+      "region": "Haryana",
+      "category": "Legal & Judicial",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Punjab and Haryana High Court Ruling on Amritpal Singh’s Parole and Judicial Recruitment",
+      "title_hi": "अमृतपाल सिंह की पैरोल और न्यायिक भर्ती पर पंजाब और हरियाणा उच्च न्यायालय का निर्णय",
+      "details": "• Event Date & Context: 28 Dec 2026 — • Judicial Order: The Punjab and Haryana High Court has set aside an earlier Amritsar court order that had allowed Amritpal Singh (chief of Waris Punjab De) to attend the Winter Session of Parliament. The court deemed the previous order 'legally untenable'.\n• Background: Amritpal Singh has been held in Assam's Dibrugarh jail since his arrest in April 2023, following the February 2023 attack on the Ajnala police station.\n• Recruitment Drive: The Punjab and Haryana High Court has initiated the recruitment process for 32 posts of Additional District & Sessions Judges for the year 2026, with the application process currently open for eligible candidates.\n• Legal Context: The court continues to handle high-profile cases, including the probe into alleged irregularities ordered by the bench, reflecting the active judicial oversight in the region.\n• Official Website: https://www.haryana.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — • न्यायिक आदेश: पंजाब और हरियाणा उच्च न्यायालय ने अमृतसर अदालत के उस आदेश को रद्द कर दिया है, जिसने अमृतपाल सिंह (वारिस पंजाब दे के प्रमुख) को संसद के शीतकालीन सत्र में भाग लेने की अनुमति दी थी। अदालत ने पिछले आदेश को 'कानूनी रूप से अस्थिर' माना है।\n• पृष्ठभूमि: अमृतपाल सिंह फरवरी 2023 में अजनाला पुलिस स्टेशन पर हमले के बाद अप्रैल 2023 में अपनी गिरफ्तारी के बाद से असम की डिब्रूगढ़ जेल में बंद है।\n• भर्ती अभियान: पंजाब और हरियाणा उच्च न्यायालय ने वर्ष 2026 के लिए अतिरिक्त जिला एवं सत्र न्यायाधीश के 32 पदों के लिए भर्ती प्रक्रिया शुरू की है, जिसके लिए पात्र उम्मीदवारों के लिए आवेदन प्रक्रिया खुली है।\n• कानूनी संदर्भ: अदालत उच्च-प्रोफ़ाइल मामलों की सुनवाई कर रही है, जिसमें पीठ द्वारा अनियमितताओं की जांच का आदेश भी शामिल है, जो क्षेत्र में सक्रिय न्यायिक निगरानी को दर्शाता है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in",
+      "lang_hi": "अमृतपाल सिंह की पैरोल और न्यायिक भर्ती पर पंजाब और हरियाणा उच्च न्यायालय का निर्णय",
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true
+    },
+    {
       "date": "27 Dec 2026",
       "region": "India",
       "category": "Governance & Policy",
@@ -11090,10 +11371,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -11474,10 +11753,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.pmindia.gov.in/en/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.pmindia.gov.in/en/, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -11526,8 +11803,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://morth.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://morth.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -11740,10 +12019,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -11793,10 +12070,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -11846,10 +12121,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.isro.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.isro.gov.in/",
-      "verified_sources": [
-        "LiveMint"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -12056,10 +12329,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://www.indiabudget.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -12171,11 +12442,10 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -12231,12 +12501,9 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [
-        "The Hindu",
-        "LiveMint"
-      ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
       "event_date": "23 Dec 2026"
@@ -12332,11 +12599,10 @@
       "official_source_label": "Official Website: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -12456,10 +12722,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "additional_facts": [
         "The Target Olympic Podium Scheme (TOPS) was formulated under the National Sports Development Fund (NSDF) by the Ministry of Youth Affairs and Sports in September 2014.",
@@ -12517,10 +12781,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -12727,10 +12989,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -12905,6 +13165,66 @@
       "merged_updated": true
     },
     {
+      "date": "28 Dec 2026",
+      "region": "India",
+      "category": "International Relations",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "India-Vietnam Bilateral Meeting at BRICS Summit",
+      "title_hi": "ब्रिक्स शिखर सम्मेलन में भारत-वियतनाम द्विपक्षीय बैठक",
+      "details": "• Event Date & Context: 28 Dec 2026 — Prime Minister of India held a bilateral meeting with the Prime Minister of the Socialist Republic of Vietnam on the sidelines of the BRICS Summit in New Delhi.\n• Major Highlights & Figures: The leaders reviewed the Comprehensive Strategic Partnership, focusing on enhancing defense cooperation, maritime security, and economic connectivity between the two nations.\n• Significance / Impact: The dialogue aimed to strengthen the Act East Policy and deepen regional stability amidst evolving geopolitical dynamics in the Indo-Pacific region.\n• Exam Point: Vietnam is a key pillar of India’s Act East Policy; both nations share a Comprehensive Strategic Partnership established in 2016.\n• Additional Facts:\n➤ India and Vietnam share a Comprehensive Strategic Partnership established in 2016.\n➤ The bilateral meeting focused on enhancing defense cooperation, maritime security, and economic connectivity.\n➤ Vietnam serves as a key pillar of India's Act East Policy in the Indo-Pacific region.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — भारत के प्रधानमंत्री ने नई दिल्ली में ब्रिक्स शिखर सम्मेलन के दौरान वियतनाम के प्रधानमंत्री के साथ द्विपक्षीय बैठक की।\n• प्रमुख तथ्य व आँकड़े: नेताओं ने व्यापक रणनीतिक साझेदारी की समीक्षा की, जिसमें रक्षा सहयोग, समुद्री सुरक्षा और आर्थिक कनेक्टिविटी को बढ़ाने पर जोर दिया गया।\n• महत्व व प्रभाव: इस संवाद का उद्देश्य भारत की 'एक्ट ईस्ट पॉलिसी' को मजबूत करना और हिंद-प्रशांत क्षेत्र में क्षेत्रीय स्थिरता को गहरा करना है।\n• परीक्षा बिंदु: वियतनाम भारत की 'एक्ट ईस्ट पॉलिसी' का एक प्रमुख स्तंभ है; दोनों देशों के बीच 2016 में स्थापित व्यापक रणनीतिक साझेदारी है।\n• अतिरिक्त तथ्य:\n➤ भारत और वियतनाम के बीच 2016 में स्थापित व्यापक रणनीतिक साझेदारी है।\n➤ द्विपक्षीय बैठक का मुख्य उद्देश्य रक्षा सहयोग, समुद्री सुरक्षा और आर्थिक कनेक्टिविटी को बढ़ाना था।\n➤ वियतनाम हिंद-प्रशांत क्षेत्र में भारत की 'एक्ट ईस्ट पॉलिसी' का एक प्रमुख स्तंभ है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "ब्रिक्स शिखर सम्मेलन में भारत-वियतनाम द्विपक्षीय बैठक",
+      "additional_facts": [
+        "India and Vietnam share a Comprehensive Strategic Partnership established in 2016.",
+        "The bilateral meeting focused on enhancing defense cooperation, maritime security, and economic connectivity.",
+        "Vietnam serves as a key pillar of India's Act East Policy in the Indo-Pacific region."
+      ],
+      "additional_facts_hi": [
+        "भारत और वियतनाम के बीच 2016 में स्थापित व्यापक रणनीतिक साझेदारी है।",
+        "द्विपक्षीय बैठक का मुख्य उद्देश्य रक्षा सहयोग, समुद्री सुरक्षा और आर्थिक कनेक्टिविटी को बढ़ाना था।",
+        "वियतनाम हिंद-प्रशांत क्षेत्र में भारत की 'एक्ट ईस्ट पॉलिसी' का एक प्रमुख स्तंभ है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.greentribunal.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "greentribunal.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "greentribunal.gov.in",
+          "label": "www.greentribunal.gov.in",
+          "url": "https://www.greentribunal.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
       "date": "27 Dec 2026",
       "region": "India",
       "category": "Infrastructure & Transport",
@@ -12912,28 +13232,30 @@
       "is_pib": false,
       "title": "Railways Keeps Kashmir Valley Connected Amid Heavy Snowfall",
       "title_hi": "भारी बर्फबारी के बीच रेलवे ने कश्मीर घाटी को जोड़े रखा",
-      "details": "• Event Date & Context: 27 Dec 2026 — Indian Railways successfully maintained uninterrupted train operations across the Kashmir Valley despite challenging weather conditions and heavy snowfall, ensuring essential mobility for residents.\n• Major Highlights & Figures: Specialized snow-clearance machinery, continuous track monitoring, and dedicated maintenance teams were deployed along critical rail corridors to prevent disruptions and clear accumulated snow from tracks.\n• Significance / Impact: This feat highlights the resilience of critical transport infrastructure in the region, providing a reliable, safe, and all-weather lifeline for commuters and freight movement during extreme winter weather.\n• Exam Point: The Baramulla-Banihal rail section is a critical component of the Udhampur-Srinagar-Baramulla Rail Link (USBRL) project designed to withstand extreme Kashmir winters.\n• Additional Facts:\n➤ Indian Railways maintained uninterrupted train operations across the Kashmir Valley during heavy snowfall.\n➤ Specialized snow-clearance machinery and dedicated maintenance teams were deployed.\n➤ The Baramulla-Banihal rail section is part of the Udhampur-Srinagar-Baramulla Rail Link (USBRL) project.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 27 Dec 2026 — चुनौतीपूर्ण मौसम और भारी बर्फबारी के बावजूद भारतीय रेलवे ने कश्मीर घाटी में निर्बाध ट्रेन संचालन को सफलतापूर्वक बनाए रखा, जिससे निवासियों की आवश्यक आवाजाही सुनिश्चित हुई।\n• प्रमुख तथ्य व आँकड़े: बाधाओं को रोकने और पटरियों से जमी हुई बर्फ को हटाने के लिए महत्वपूर्ण रेल गलियारों में विशेष बर्फ-केंत्रण मशीनरी, निरंतर ट्रैक निगरानी और समर्पित रखरखाव टीमों को तैनात किया गया था।\n• महत्व व प्रभाव: यह उपलब्धि क्षेत्र में महत्वपूर्ण परिवहन बुनियादी ढांचे की लचीलापन को उजागर करती है, जो चरम सर्दियों के मौसम में यात्रियों और माल की आवाजाही के लिए एक विश्वसनीय, सुरक्षित और हर मौसम में काम करने वाली जीवन रेखा प्रदान करती है।\n• परीक्षा बिंदु: बारामूला-बनिहाल रेल खंड उधमपुर-श्रीनगर-बारामूला रेल लिंक (USBRL) परियोजना का एक महत्वपूर्ण घटक है जिसे अत्यधिक कश्मीर सर्दियों का सामना करने के लिए डिजाइन किया गया है।\n• अतिरिक्त तथ्य:\n➤ भारतीय रेलवे ने भारी बर्फबारी के दौरान कश्मीर घाटी में निर्बाध ट्रेन संचालन बनाए रखा।\n➤ विशेष बर्फ हटाने वाली मशीनरी और समर्पित रखरखाव टीमों को तैनात किया गया था।\n➤ बारामूला-बनिहाल रेल खंड उधमपुर-श्रीनगर-बारामूला रेल लिंक (USBRL) परियोजना का हिस्सा है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "details": "• Event Date & Context: 27 Dec 2026 — Indian Railways maintained uninterrupted train operations across the Kashmir Valley during heavy snowfall, ensuring essential passenger and freight mobility.\n• Major Highlights & Figures: Specialized snow-clearance machinery, continuous track monitoring, and dedicated maintenance teams were deployed along critical rail corridors to clear accumulated snow.\n• Significance / Impact: This feat highlights transport resilience, providing a reliable, safe, and all-weather lifeline for commuters during extreme winter weather conditions.\n• Exam Point: The Baramulla-Banihal rail section is part of the Udhampur-Srinagar-Baramulla Rail Link (USBRL) project designed for extreme winters.\n• Additional Facts:\n➤ Indian Railways maintained uninterrupted train operations across the Kashmir Valley during heavy snowfall.\n➤ Specialized snow-clearance machinery and dedicated maintenance teams were deployed along rail corridors.\n➤ The Baramulla-Banihal rail section is part of the Udhampur-Srinagar-Baramulla Rail Link (USBRL) project.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.education.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 27 Dec 2026 — भारी बर्फबारी के दौरान भारतीय रेलवे ने कश्मीर घाटी में निर्बाध ट्रेन संचालन बनाए रखा, जिससे आवश्यक आवाजाही सुनिश्चित हुई।\n• प्रमुख तथ्य व आँकड़े: महत्वपूर्ण रेल गलियारों में बाधाओं को रोकने के लिए विशेष बर्फ-सफाई मशीनरी, निरंतर ट्रैक निगरानी और समर्पित रखरखाव टीमों को तैनात किया गया था।\n• महत्व व प्रभाव: यह उपलब्धि परिवहन लचीलेपन को उजागर करती है, जो चरम सर्दियों के मौसम में यात्रियों के लिए एक विश्वसनीय जीवन रेखा प्रदान करती है।\n• परीक्षा बिंदु: बारामूला-बनिहाल रेल खंड उधमपुर-श्रीनगर-बारामूला रेल लिंक (USBRL) परियोजना का हिस्सा है जिसे अत्यधिक सर्दियों के लिए डिजाइन किया गया है।\n• अतिरिक्त तथ्य:\n➤ भारतीय रेलवे ने भारी बर्फबारी के दौरान कश्मीर घाटी में निर्बाध ट्रेन संचालन बनाए रखा।\n➤ रेल गलियारों में विशेष बर्फ-सफाई मशीनरी और समर्पित रखरखाव टीमों को तैनात किया गया था।\n➤ बारामूला-बनिहाल रेल खंड उधमपुर-श्रीनगर-बारामूला रेल लिंक (USBRL) परियोजना का हिस्सा है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.education.gov.in/",
       "lang_hi": "भारी बर्फबारी के बीच रेलवे ने कश्मीर घाटी को जोड़े रखा",
       "additional_facts": [
         "Indian Railways maintained uninterrupted train operations across the Kashmir Valley during heavy snowfall.",
-        "Specialized snow-clearance machinery and dedicated maintenance teams were deployed.",
+        "Specialized snow-clearance machinery and dedicated maintenance teams were deployed along rail corridors.",
         "The Baramulla-Banihal rail section is part of the Udhampur-Srinagar-Baramulla Rail Link (USBRL) project."
       ],
       "additional_facts_hi": [
         "भारतीय रेलवे ने भारी बर्फबारी के दौरान कश्मीर घाटी में निर्बाध ट्रेन संचालन बनाए रखा।",
-        "विशेष बर्फ हटाने वाली मशीनरी और समर्पित रखरखाव टीमों को तैनात किया गया था।",
+        "रेल गलियारों में विशेष बर्फ-सफाई मशीनरी और समर्पित रखरखाव टीमों को तैनात किया गया था।",
         "बारामूला-बनिहाल रेल खंड उधमपुर-श्रीनगर-बारामूला रेल लिंक (USBRL) परियोजना का हिस्सा है।"
       ],
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_domain": "pib.gov.in",
       "official_source_urls": [
         "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-        "https://www.mod.gov.in/"
+        "https://www.mod.gov.in/",
+        "https://www.education.gov.in/"
       ],
       "official_source_domains": [
         "pib.gov.in",
-        "mod.gov.in"
+        "mod.gov.in",
+        "education.gov.in"
       ],
       "official_source_links": [
         {
@@ -12945,12 +13267,17 @@
           "domain": "mod.gov.in",
           "label": "www.mod.gov.in",
           "url": "https://www.mod.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
         }
       ],
       "official_source_verified": true,
       "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.education.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.education.gov.in/",
       "verified_sources": [
         "The Hindu"
       ],
@@ -13085,17 +13412,15 @@
       "is_pib": false,
       "title": "Ahmedabad Leads Commonwealth Games Celebrations via 75th Fit India Sundays on Cycle",
       "title_hi": "अहमदाबाद ने 75वें 'फिट इंडिया संडेज ऑन साइकिल' के माध्यम से राष्ट्रमंडल खेल उत्सव का नेतृत्व किया",
-      "details": "• Event Date & Context: 27 Dec 2026 — Ahmedabad spearheaded India’s grand Commonwealth Games Day celebrations by hosting the landmark 75th edition of 'Fit India Sundays on Cycle', uniting citizens in fitness and sports promotion.\n• Major Highlights / Figures: Thousands of fitness enthusiasts, youth, and local citizens participated in the mass cycling event, promoting eco-friendly commutation, physical well-being, and community engagement under the Fit India Movement.\n• Significance / Impact: The initiative fosters a nationwide sports culture, encourages preventive healthcare through active living, and rallies public support for India's upcoming international sports milestones.\n• Exam Point: The Fit India Movement was launched by the Prime Minister in 2019 to make physical fitness a daily and integral part of every citizen's life.\n• Additional Facts:\n➤ Ahmedabad hosted the 75th edition of 'Fit India Sundays on Cycle'.\n➤ The event marked India's grand Commonwealth Games Day celebrations.\n➤ The Fit India Movement was launched by the Prime Minister in 2019.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 27 Dec 2026 — अहमदाबाद ने फिटनेस और खेल प्रोत्साहन में नागरिकों को एकजुट करते हुए 'फिट इंडिया संडेज ऑन साइकिल' के ऐतिहासिक 75वें संस्करण की मेजबानी करके भारत के भव्य राष्ट्रमंडल खेल दिवस समारोह का नेतृत्व किया।\n• प्रमुख तथ्य व आँकड़े: फिट इंडिया मूवमेंट के तहत पर्यावरण के अनुकूल आवागमन, शारीरिक भलाई और सामुदायिक जुड़ाव को बढ़ावा देने के लिए हजारों फिटनेस उत्साही, युवाओं और स्थानीय नागरिकों ने सामूहिक साइकिल चालन कार्यक्रम में भाग लिया।\n• महत्व व प्रभाव: यह पहल राष्ट्रव्यापी खेल संस्कृति को बढ़ावा देती है, सक्रिय जीवन शैली के माध्यम से निवारक स्वास्थ्य सेवा को प्रोत्साहित करती है और भारत के आगामी अंतरराष्ट्रीय खेल मील के पत्थर के लिए जनसमर्थन जुटाती है।\n• परीक्षा बिंदु: शारीरिक फिटनेस को प्रत्येक नागरिक के जीवन का एक दैनिक और अभिन्न हिस्सा बनाने के लिए 2019 में प्रधानमंत्री द्वारा फिट इंडिया मूवमेंट शुरू किया गया था।\n• अतिरिक्त तथ्य:\n➤ अहमदाबाद ने 'फिट इंडिया संडेज ऑन साइकिल' के 75वें संस्करण की मेजबानी की।\n➤ यह आयोजन भारत के भव्य राष्ट्रमंडल खेल दिवस समारोह का प्रतीक था।\n➤ फिट इंडिया मूवमेंट की शुरुआत प्रधानमंत्री द्वारा 2019 में की गई थी।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details": "• Event Date & Context: 27 Dec 2026 — Ahmedabad spearheaded India’s grand Commonwealth Games Day celebrations by hosting the landmark 75th edition of 'Fit India Sundays on Cycle', uniting citizens in fitness and sports promotion.\n• Major Highlights / Figures: Thousands of fitness enthusiasts, youth, and local citizens participated in the mass cycling event, promoting eco-friendly commutation, physical well-being, and community engagement under the Fit India Movement.\n• Significance / Impact: The initiative fosters a nationwide sports culture, encourages preventive healthcare through active living, and rallies public support for India's upcoming international sports milestones.\n• Exam Point: The Fit India Movement was launched by the Prime Minister in 2019 to make physical fitness a daily and integral part of every citizen's life.\n• Additional Facts:\n➤ Ahmedabad hosted the 75th edition of 'Fit India Sundays on Cycle'.\n➤ The Fit India Movement was launched by the Prime Minister in 2019.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 27 Dec 2026 — अहमदाबाद ने फिटनेस और खेल प्रोत्साहन में नागरिकों को एकजुट करते हुए 'फिट इंडिया संडेज ऑन साइकिल' के ऐतिहासिक 75वें संस्करण की मेजबानी करके भारत के भव्य राष्ट्रमंडल खेल दिवस समारोह का नेतृत्व किया।\n• प्रमुख तथ्य व आँकड़े: फिट इंडिया मूवमेंट के तहत पर्यावरण के अनुकूल आवागमन, शारीरिक भलाई और सामुदायिक जुड़ाव को बढ़ावा देने के लिए हजारों फिटनेस उत्साही, युवाओं और स्थानीय नागरिकों ने सामूहिक साइकिल चालन कार्यक्रम में भाग लिया।\n• महत्व व प्रभाव: यह पहल राष्ट्रव्यापी खेल संस्कृति को बढ़ावा देती है, सक्रिय जीवन शैली के माध्यम से निवारक स्वास्थ्य सेवा को प्रोत्साहित करती है और भारत के आगामी अंतरराष्ट्रीय खेल मील के पत्थर के लिए जनसमर्थन जुटाती है।\n• परीक्षा बिंदु: शारीरिक फिटनेस को प्रत्येक नागरिक के जीवन का एक दैनिक और अभिन्न हिस्सा बनाने के लिए 2019 में प्रधानमंत्री द्वारा फिट इंडिया मूवमेंट शुरू किया गया था।\n• अतिरिक्त तथ्य:\n➤ अहमदाबाद ने 'फिट इंडिया संडेज ऑन साइकिल' के 75वें संस्करण की मेजबानी की।\n➤ फिट इंडिया मूवमेंट की शुरुआत प्रधानमंत्री द्वारा 2019 में की गई थी।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "lang_hi": "अहमदाबाद ने 75वें 'फिट इंडिया संडेज ऑन साइकिल' के माध्यम से राष्ट्रमंडल खेल उत्सव का नेतृत्व किया",
       "additional_facts": [
         "Ahmedabad hosted the 75th edition of 'Fit India Sundays on Cycle'.",
-        "The event marked India's grand Commonwealth Games Day celebrations.",
         "The Fit India Movement was launched by the Prime Minister in 2019."
       ],
       "additional_facts_hi": [
         "अहमदाबाद ने 'फिट इंडिया संडेज ऑन साइकिल' के 75वें संस्करण की मेजबानी की।",
-        "यह आयोजन भारत के भव्य राष्ट्रमंडल खेल दिवस समारोह का प्रतीक था।",
         "फिट इंडिया मूवमेंट की शुरुआत प्रधानमंत्री द्वारा 2019 में की गई थी।"
       ],
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
@@ -13134,10 +13459,10 @@
       "verified_sources": [],
       "source_verification_count": 0,
       "cross_verified": false,
-      "question": "Which city hosted the 75th edition of 'Fit India Sundays on Cycle' marking India's grand Commonwealth Games celebrations?",
-      "question_hi": "भारत के भव्य राष्ट्रमंडल खेल समारोह के प्रतीक के रूप में 'फिट इंडिया संडेज ऑन साइकिल' के 75वें संस्करण की मेजबानी किस शहर ने की?",
-      "answer": "Ahmedabad hosted the 75th edition of 'Fit India Sundays on Cycle' to mark India's grand Commonwealth Games celebrations, under the Fit India Movement launched by the Prime Minister in 2019.",
-      "answer_hi": "अहमदाबाद ने प्रधानमंत्री द्वारा 2019 में शुरू किए गए फिट इंडिया मूवमेंट के तहत भारत के भव्य राष्ट्रमंडल खेल समारोह को चिह्नित करने के लिए 'फिट इंडिया संडेज ऑन साइकिल' के 75वें संस्करण की मेजबानी की।",
+      "question": "Which city hosted the 75th edition of 'Fit India Sundays on Cycle' marking India's grand Commonwealth Games celebrations, under the Fit India Movement launched by the Prime Minister in 2019?",
+      "question_hi": "प्रधानमंत्री द्वारा 2019 में शुरू किए गए फिट इंडिया मूवमेंट के तहत, भारत के भव्य राष्ट्रमंडल खेल समारोह के प्रतीक के रूप में 'फिट इंडिया संडेज ऑन साइकिल' के 75वें संस्करण की मेजबानी किस शहर ने की?",
+      "answer": "Ahmedabad hosted the 75th edition of 'Fit India Sundays on Cycle' on 27 Dec 2026 to mark India's grand Commonwealth Games celebrations, under the Fit India Movement launched by the Prime Minister in 2019.",
+      "answer_hi": "अहमदाबाद ने 27 Dec 2026 को प्रधानमंत्री द्वारा 2019 में शुरू किए गए फिट इंडिया मूवमेंट के तहत भारत के भव्य राष्ट्रमंडल खेल समारोह को चिह्नित करने के लिए 'फिट इंडिया संडेज ऑन साइकिल' के 75वें संस्करण की मेजबानी की।",
       "no_word_cap": true
     },
     {
@@ -13208,17 +13533,15 @@
       "is_pib": false,
       "title": "Union Sports Minister Felicitates Indian Contingent on AVC Men's Volleyball Cup Bronze",
       "title_hi": "केंद्रीय खेल मंत्री ने एवीसी पुरुष वॉलीबॉल कप कांस्य पदक जीतने वाली भारतीय टीम को सम्मानित किया",
-      "details": "• Event Date & Context: 27 Dec 2026 — Union Minister of Youth Affairs & Sports Dr. Mansukh Mandaviya felicitated the Indian Men's Volleyball contingent in Gandhinagar for clinching a historic bronze medal at the AVC Men's Volleyball Cup.\n• Major Highlights & Figures: The Indian team displayed exceptional tactical acumen and competitive spirit throughout the tournament, securing a podium finish against top-tier Asian volleyball powerhouses.\n• Significance / Impact: This historic triumph marks a major milestone for Indian volleyball, validating the effectiveness of targeted sports training programs, talent scouting, and institutional backing.\n• Exam Point: The AVC Men's Volleyball Cup is governed by the Asian Volleyball Confederation, serving as a premier continental championship for national teams.\n• Additional Facts:\n➤ Union Minister of Youth Affairs & Sports Dr. Mansukh Mandaviya felicitated the Indian Men's Volleyball contingent.\n➤ The felicitation event took place in Gandhinagar.\n➤ The Indian team clinched a historic bronze medal at the AVC Men's Volleyball Cup.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 27 Dec 2026 — युवा मामले और खेल मंत्री डॉ. मनसुख मंडाविया ने गांधीनगर में एवीसी पुरुष वॉलीबॉल कप में ऐतिहासिक कांस्य पदक जीतने वाले भारतीय पुरुष वॉलीबॉल दल को सम्मानित किया।\n• प्रमुख तथ्य व आँकड़े: भारतीय टीम ने शीर्ष स्तर की एशियाई वॉलीबॉल महाशक्तियों के खिलाफ पोडियम फिनिश हासिल करते हुए पूरे टूर्नामेंट में असाधारण सामरिक कौशल और प्रतिस्पर्धी भावना का प्रदर्शन किया।\n• महत्व व प्रभाव: यह ऐतिहासिक जीत भारतीय वॉलीबॉल के लिए एक बड़ा मील का पत्थर है, जो लक्षित खेल प्रशिक्षण कार्यक्रमों, प्रतिभा खोज और संस्थागत समर्थन की प्रभावशीलता को मान्य करती है।\n• परीक्षा बिंदु: एवीसी पुरुष वॉलीबॉल कप एशियाई वॉलीबॉल परिसंघ द्वारा शासित है, जो राष्ट्रीय टीमों के लिए एक प्रमुख महाद्वीपीय चैंपियनशिप के रूप में कार्य करता है।\n• अतिरिक्त तथ्य:\n➤ युवा मामले और खेल मंत्री डॉ. मनसुख मंडाविया ने भारतीय पुरुष वॉलीबॉल दल को सम्मानित किया।\n➤ सम्मान समारोह गांधीनगर में आयोजित किया गया था।\n➤ भारतीय टीम ने एवीसी पुरुष वॉलीबॉल कप में ऐतिहासिक कांस्य पदक जीता।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details": "• Event Date & Context: 27 Dec 2026 — Union Minister of Youth Affairs & Sports Dr. Mansukh Mandaviya felicitated the Indian Men's Volleyball contingent in Gandhinagar for clinching a historic bronze medal at the AVC Men's Volleyball Cup.\n• Major Highlights & Figures: The Indian team displayed exceptional tactical acumen and competitive spirit throughout the tournament, securing a podium finish against top-tier Asian volleyball powerhouses.\n• Significance / Impact: This historic triumph marks a major milestone for Indian volleyball, validating the effectiveness of targeted sports training programs, talent scouting, and institutional backing.\n• Exam Point: The AVC Men's Volleyball Cup is governed by the Asian Volleyball Confederation, serving as a premier continental championship for national teams.\n• Additional Facts:\n➤ Union Minister of Youth Affairs & Sports Dr. Mansukh Mandaviya felicitated the Indian Men's Volleyball contingent.\n➤ The Indian team clinched a historic bronze medal at the AVC Men's Volleyball Cup.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 27 Dec 2026 — युवा मामले और खेल मंत्री डॉ. मनसुख मंडाविया ने गांधीनगर में एवीसी पुरुष वॉलीबॉल कप में ऐतिहासिक कांस्य पदक जीतने वाले भारतीय पुरुष वॉलीबॉल दल को सम्मानित किया।\n• प्रमुख तथ्य व आँकड़े: भारतीय टीम ने शीर्ष स्तर की एशियाई वॉलीबॉल महाशक्तियों के खिलाफ पोडियम फिनिश हासिल करते हुए पूरे टूर्नामेंट में असाधारण सामरिक कौशल और प्रतिस्पर्धी भावना का प्रदर्शन किया।\n• महत्व व प्रभाव: यह ऐतिहासिक जीत भारतीय वॉलीबॉल के लिए एक बड़ा मील का पत्थर है, जो लक्षित खेल प्रशिक्षण कार्यक्रमों, प्रतिभा खोज और संस्थागत समर्थन की प्रभावशीलता को मान्य करती है।\n• परीक्षा बिंदु: एवीसी पुरुष वॉलीबॉल कप एशियाई वॉलीबॉल परिसंघ द्वारा शासित है, जो राष्ट्रीय टीमों के लिए एक प्रमुख महाद्वीपीय चैंपियनशिप के रूप में कार्य करता है।\n• अतिरिक्त तथ्य:\n➤ युवा मामले और खेल मंत्री डॉ. मनसुख मंडाविया ने भारतीय पुरुष वॉलीबॉल दल को सम्मानित किया।\n➤ भारतीय टीम ने एवीसी पुरुष वॉलीबॉल कप में ऐतिहासिक कांस्य पदक जीता।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "lang_hi": "केंद्रीय खेल मंत्री ने एवीसी पुरुष वॉलीबॉल कप कांस्य पदक जीतने वाली भारतीय टीम को सम्मानित किया",
       "additional_facts": [
         "Union Minister of Youth Affairs & Sports Dr. Mansukh Mandaviya felicitated the Indian Men's Volleyball contingent.",
-        "The felicitation event took place in Gandhinagar.",
         "The Indian team clinched a historic bronze medal at the AVC Men's Volleyball Cup."
       ],
       "additional_facts_hi": [
         "युवा मामले और खेल मंत्री डॉ. मनसुख मंडाविया ने भारतीय पुरुष वॉलीबॉल दल को सम्मानित किया।",
-        "सम्मान समारोह गांधीनगर में आयोजित किया गया था।",
         "भारतीय टीम ने एवीसी पुरुष वॉलीबॉल कप में ऐतिहासिक कांस्य पदक जीता।"
       ],
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
@@ -13257,10 +13580,10 @@
       "verified_sources": [],
       "source_verification_count": 0,
       "cross_verified": false,
-      "question": "Who felicitated the Indian Men's Volleyball contingent in Gandhinagar for winning the bronze medal at the AVC Men's Volleyball Cup?",
-      "question_hi": "एवीसी पुरुष वॉलीबॉल कप में कांस्य पदक जीतने के लिए गांधीनगर में भारतीय पुरुष वॉलीबॉल दल को किसने सम्मानित किया?",
-      "answer": "Union Minister of Youth Affairs & Sports Dr. Mansukh Mandaviya felicitated the Indian Men's Volleyball contingent in Gandhinagar for clinching a bronze medal at the AVC Men's Volleyball Cup, which is governed by the Asian Volleyball Confederation.",
-      "answer_hi": "युवा मामले और खेल मंत्री डॉ. मनसुख मंडाविया ने एशियाई वॉलीबॉल परिसंघ द्वारा शासित एवीसी पुरुष वॉलीबॉल कप में कांस्य पदक जीतने पर गांधीनगर में भारतीय पुरुष वॉलीबॉल दल को सम्मानित किया।",
+      "question": "Who felicitated the Indian Men's Volleyball contingent in Gandhinagar for winning the bronze medal at the AVC Men's Volleyball Cup governed by the Asian Volleyball Confederation?",
+      "question_hi": "एशियाई वॉलीबॉल परिसंघ द्वारा शासित एवीसी पुरुष वॉलीबॉल कप में कांस्य पदक जीतने के लिए गांधीनगर में भारतीय पुरुष वॉलीबॉल दल को किसने सम्मानित किया?",
+      "answer": "Union Minister of Youth Affairs & Sports Dr. Mansukh Mandaviya felicitated the Indian Men's Volleyball contingent in Gandhinagar on 27 Dec 2026 for clinching a bronze medal at the AVC Men's Volleyball Cup, which is governed by the Asian Volleyball Confederation.",
+      "answer_hi": "युवा मामले और खेल मंत्री डॉ. मनसुख मंडाविया ने 27 Dec 2026 को एशियाई वॉलीबॉल परिसंघ द्वारा शासित एवीसी पुरुष वॉलीबॉल कप में कांस्य पदक जीतने पर गांधीनगर में भारतीय पुरुष वॉलीबॉल दल को सम्मानित किया।",
       "no_word_cap": true
     },
     {
@@ -13271,25 +13594,25 @@
       "is_pib": false,
       "title": "No Manual Scavengers Found in Fresh Nationwide Survey Conducted During 2024–25",
       "title_hi": "वर्ष 2024-25 के दौरान आयोजित ताजा देशव्यापी सर्वेक्षण में कोई मैला ढोने वाला व्यक्ति नहीं पाया गया",
-      "details": "• Event Date & Context: 27 Dec 2026 — A comprehensive nationwide survey conducted during 2024–25 revealed that no manual scavengers were found, marking a significant milestone in India's eradication of hazardous manual cleaning practices.\n• Major Highlights & Figures: The survey utilized advanced digital verification, rigorous field assessments, and local governance reports to verify rehabilitation claims and sanitation working conditions across all states and union territories.\n• Significance / Impact: This achievement reflects the profound impact of strict legislative frameworks, mechanization of sewer cleaning operations, and welfare schemes aimed at rehabilitating erstwhile manual scavengers.\n• Exam Point: The Prohibition of Employment as Manual Scavengers and their Rehabilitation Act, 2013 completely bans manual scavenging and mandates safe mechanical sanitation.\n• Additional Facts:\n➤ A comprehensive nationwide survey was conducted during 2024–25.\n➤ The survey found no manual scavengers across states and union territories.\n➤ The Prohibition of Employment as Manual Scavengers and their Rehabilitation Act was passed in 2013.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 27 Dec 2026 — वर्ष 2024-25 के दौरान आयोजित एक व्यापक देशव्यापी सर्वेक्षण से पता चला कि कोई भी मैला ढोने वाला व्यक्ति नहीं पाया गया, जो खतरनाक मैला ढोने की प्रथा को खत्म करने की दिशा में भारत में एक महत्वपूर्ण मील का पत्थर है।\n• प्रमुख तथ्य व आँकड़े: सर्वेक्षण ने सभी राज्यों और केंद्र शासित प्रदेशों में पुनर्वास के दावों और स्वच्छता काम करने की स्थिति को सत्यापित करने के लिए उन्नत डिजिटल सत्यापन, कठोर क्षेत्र मूल्यांकन और स्थानीय शासन रिपोर्ट का उपयोग किया।\n• महत्व व प्रभाव: यह उपलब्धि कड़े विधायी ढांचे, सीवर सफाई कार्यों के मशीनीकरण और पूर्व मैला ढोने वालों के पुनर्वास के उद्देश्य से कल्याणकारी योजनाओं के गहरे प्रभाव को दर्शाती है।\n• परीक्षा बिंदु: मैला ढोने के रूप में रोजगार निषेध और उनका पुनर्वास अधिनियम, 2013 मैला ढोने पर पूरी तरह प्रतिबंध लगाता है और सुरक्षित यांत्रिक स्वच्छता को अनिवार्य बनाता है।\n• अतिरिक्त तथ्य:\n➤ वर्ष 2024-25 के दौरान एक व्यापक देशव्यापी सर्वेक्षण आयोजित किया गया था।\n➤ सर्वेक्षण में राज्यों और केंद्र शासित प्रदेशों में कोई भी मैला ढोने वाला व्यक्ति नहीं पाया गया।\n➤ मैला ढोने के रूप में रोजगार निषेध और उनका पुनर्वास अधिनियम 2013 में पारित किया गया था।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
+      "details": "• Event Date & Context: 27 Dec 2026 — A nationwide survey during 2024–25 found no manual scavengers, marking a milestone in eradicating hazardous cleaning practices.\n• Major Highlights & Figures: The survey covered all states and union territories using advanced digital verification, field assessments, and local governance reports.\n• Significance / Impact: Reflects the success of strict legislative frameworks, sewer mechanization, and welfare schemes for rehabilitating sanitation workers.\n• Exam Point: The Prohibition of Employment as Manual Scavengers and their Rehabilitation Act, 2013 bans manual scavenging and mandates safe mechanical sanitation.\n• Additional Facts:\n➤ Nationwide survey conducted during 2024–25 across all states and union territories.\n➤ Zero manual scavengers found using advanced digital verification and field assessments.\n➤ Governed by The Prohibition of Employment as Manual Scavengers and their Rehabilitation Act, 2013.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 27 Dec 2026 — वर्ष 2024-25 के सर्वेक्षण में कोई मैला ढोने वाला नहीं मिला, जो खतरनाक प्रथाओं को खत्म करने की दिशा में मील का पत्थर है।\n• प्रमुख तथ्य व आँकड़े: उन्नत डिजिटल सत्यापन और क्षेत्र मूल्यांकनों का उपयोग करके सभी राज्यों और केंद्र शासित प्रदेशों में सर्वेक्षण किया गया।\n• महत्व व प्रभाव: कड़े विधायी ढांचे, सीवर मशीनीकरण और स्वच्छता श्रमिकों के पुनर्वास के लिए कल्याणकारी योजनाओं की सफलता को दर्शाता है।\n• परीक्षा बिंदु: मैला ढोने के रूप में रोजगार निषेध और उनका पुनर्वास अधिनियम, 2013 मैला ढोने पर प्रतिबंध लगाता है और सुरक्षित यांत्रिक स्वच्छता अनिवार्य करता है।\n• अतिरिक्त तथ्य:\n➤ सभी राज्यों और केंद्र शासित प्रदेशों में वर्ष 2024-25 के दौरान देशव्यापी सर्वेक्षण किया गया।\n➤ उन्नत डिजिटल सत्यापन और क्षेत्र मूल्यांकन का उपयोग करके शून्य मैला ढोने वाले पाए गए।\n➤ मैला ढोने के रूप में रोजगार निषेध और उनका पुनर्वास अधिनियम, 2013 द्वारा शासित।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "lang_hi": "वर्ष 2024-25 के दौरान आयोजित ताजा देशव्यापी सर्वेक्षण में कोई मैला ढोने वाला व्यक्ति नहीं पाया गया",
       "additional_facts": [
-        "A comprehensive nationwide survey was conducted during 2024–25.",
-        "The survey found no manual scavengers across states and union territories.",
-        "The Prohibition of Employment as Manual Scavengers and their Rehabilitation Act was passed in 2013."
+        "Nationwide survey conducted during 2024–25 across all states and union territories.",
+        "Zero manual scavengers found using advanced digital verification and field assessments.",
+        "Governed by The Prohibition of Employment as Manual Scavengers and their Rehabilitation Act, 2013."
       ],
       "additional_facts_hi": [
-        "वर्ष 2024-25 के दौरान एक व्यापक देशव्यापी सर्वेक्षण आयोजित किया गया था।",
-        "सर्वेक्षण में राज्यों और केंद्र शासित प्रदेशों में कोई भी मैला ढोने वाला व्यक्ति नहीं पाया गया।",
-        "मैला ढोने के रूप में रोजगार निषेध और उनका पुनर्वास अधिनियम 2013 में पारित किया गया था।"
+        "सभी राज्यों और केंद्र शासित प्रदेशों में वर्ष 2024-25 के दौरान देशव्यापी सर्वेक्षण किया गया।",
+        "उन्नत डिजिटल सत्यापन और क्षेत्र मूल्यांकन का उपयोग करके शून्य मैला ढोने वाले पाए गए।",
+        "मैला ढोने के रूप में रोजगार निषेध और उनका पुनर्वास अधिनियम, 2013 द्वारा शासित।"
       ],
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_domain": "pib.gov.in",
       "official_source_urls": [
         "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
         "https://www.rbi.org.in/",
-        "https://indiacode.gov.in"
+        "https://indiacode.gov.in/"
       ],
       "official_source_domains": [
         "pib.gov.in",
@@ -13310,17 +13633,15 @@
         {
           "domain": "indiacode.gov.in",
           "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
+          "url": "https://indiacode.gov.in/"
         }
       ],
       "official_source_verified": true,
       "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -13377,10 +13698,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -13437,10 +13756,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -13608,10 +13925,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -13721,8 +14036,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.commerce.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -13895,10 +14212,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -14073,10 +14388,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -14134,10 +14447,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -14376,10 +14687,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -14496,8 +14805,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -14550,8 +14861,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "22 Dec 2026",
       "merged_updated": true
@@ -14610,8 +14923,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
@@ -14669,10 +14984,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
