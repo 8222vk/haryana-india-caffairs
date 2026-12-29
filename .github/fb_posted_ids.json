@@ -360,6 +360,8 @@
     "c_affairs.json:qa:22cc80c05d75e722:hi",
     "c_affairs.json:qa:22f4732b5888ebc4:en",
     "c_affairs.json:qa:22f4732b5888ebc4:hi",
+    "c_affairs.json:qa:24276fc34da3f667:en",
+    "c_affairs.json:qa:24276fc34da3f667:hi",
     "c_affairs.json:qa:2549eac3097b79ab:en",
     "c_affairs.json:qa:2549eac3097b79ab:hi",
     "c_affairs.json:qa:263a2b590b0a0be2",
@@ -392,6 +394,8 @@
     "c_affairs.json:qa:38e0954e6888d440:hi",
     "c_affairs.json:qa:39187fe1a998fe62:en",
     "c_affairs.json:qa:39187fe1a998fe62:hi",
+    "c_affairs.json:qa:394c9f785b829f0d:en",
+    "c_affairs.json:qa:394c9f785b829f0d:hi",
     "c_affairs.json:qa:39c9654eea82532e:en",
     "c_affairs.json:qa:39c9654eea82532e:hi",
     "c_affairs.json:qa:3a9bdef6491ed2d7",
@@ -854,6 +858,7 @@
     "1c12403ec26861b1",
     "1c1de6e4fede0bd9",
     "1c4d3a6207dc7a96",
+    "1c5aebcd8954d01c",
     "1c6ac53c6a413582",
     "1d1368e8db80ab48",
     "1d386c71ca9404e5",
@@ -957,6 +962,7 @@
     "3f1bef620ea6f200",
     "3fdc6aa29947411f",
     "3fe26da2980e33aa",
+    "4061fb3951381fa8",
     "40bd348432abe403",
     "40f0580c01c5196d",
     "41370aa6702667c6",
@@ -1039,6 +1045,7 @@
     "5ae99a509f4a51fc",
     "5aea6604215f43e3",
     "5b38785587229eda",
+    "5b4b5b4c11894af9",
     "5b644650cf054bde",
     "5bae43875c50ef42",
     "5c66f59d5f742ea9",
@@ -1406,6 +1413,7 @@
     "d5b06d116a46529b",
     "d5cd96edcf351868",
     "d61853e8919b9e34",
+    "d6285e457733d39c",
     "d6429207e66c187f",
     "d6648c23e078a98b",
     "d6754f91919c92f7",
@@ -36481,6 +36489,88 @@
         "\u0939\u0941\u090f",
         "\u0939\u0948\u0964",
         "\u0939\u094b\u0924\u093e"
+      ]
+    },
+    {
+      "date": "29 Dec 2026",
+      "group": "c_affairs.json:qa:en",
+      "tokens": [
+        "authorities",
+        "cities",
+        "first",
+        "haryana",
+        "jind",
+        "line",
+        "newly",
+        "planned",
+        "sectors",
+        "sirsa",
+        "two",
+        "urban",
+        "where",
+        "which"
+      ]
+    },
+    {
+      "date": "29 Dec 2026",
+      "group": "c_affairs.json:qa:hi",
+      "tokens": [
+        "\u0905\u0927\u093f\u0915\u093e\u0930\u093f\u092f\u094b\u0902",
+        "\u0915\u094c\u0928",
+        "\u0915\u094d\u0937\u0947\u0924\u094d\u0930\u094b\u0902",
+        "\u091c\u0939\u093e\u0901",
+        "\u091c\u0940\u0902\u0926",
+        "\u0926\u094d\u0935\u093e\u0930\u093e",
+        "\u0928\u093f\u092f\u094b\u091c\u093f\u0924",
+        "\u092a\u0939\u0932\u0947",
+        "\u092c\u0928\u093e\u0908",
+        "\u092e\u0947\u0902",
+        "\u092f\u094b\u091c\u0928\u093e",
+        "\u0932\u093e\u0907\u0928",
+        "\u0932\u093f\u090f",
+        "\u0936\u0939\u0930",
+        "\u0936\u0939\u0930\u0940",
+        "\u0938\u092c\u0938\u0947",
+        "\u0938\u093f\u0930\u0938\u093e",
+        "\u0938\u0947\u0915\u094d\u091f\u0930\u094b\u0902",
+        "\u0939\u0930\u093f\u092f\u093e\u0923\u093e",
+        "\u0939\u0948\u0902",
+        "\u0939\u0948\u0964"
+      ]
+    },
+    {
+      "date": "29 Dec 2026",
+      "group": "c_affairs.json:qa:en",
+      "tokens": [
+        "added",
+        "heritage",
+        "how",
+        "list",
+        "many",
+        "recently",
+        "sites",
+        "tentative",
+        "unesco",
+        "world"
+      ]
+    },
+    {
+      "date": "29 Dec 2026",
+      "group": "c_affairs.json:qa:hi",
+      "tokens": [
+        "\u0905\u0938\u094d\u0925\u093e\u092f\u0940",
+        "\u0915\u093f\u0924\u0928\u0947",
+        "\u0917\u092f\u093e",
+        "\u091c\u094b\u0921\u093c\u093e",
+        "\u0927\u0930\u094b\u0939\u0930",
+        "\u092d\u093e\u0930\u0924",
+        "\u092e\u0947\u0902",
+        "\u092f\u0942\u0928\u0947\u0938\u094d\u0915\u094b",
+        "\u0935\u093f\u0936\u094d\u0935",
+        "\u0938\u0942\u091a\u0940",
+        "\u0938\u094d\u0925\u0932\u094b\u0902",
+        "\u0939\u093e\u0932",
+        "\u0939\u0948\u0964"
       ]
     }
   ]
