@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-29T06:00:50.046439+05:30",
-  "last_updated_ist": "29 Dec 2026, 06:00 AM IST",
+  "last_successful_run_ist": "2026-12-29T12:00:59.610028+05:30",
+  "last_updated_ist": "29 Dec 2026, 12:00 PM IST",
   "incremental_lookback_hours": 6,
   "window": "22 Dec 2026 to 29 Dec 2026",
   "short_notes_window": "22 Dec 2026 to 29 Dec 2026",
@@ -11,16 +11,11 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (22 Dec 2026 to 29 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 196,
-  "total_count": 145,
-  "long_form_count": 41,
+  "short_notes_count": 199,
+  "total_count": 150,
+  "long_form_count": 43,
   "pib_count": 38,
   "short_notes_official_links": [
-    {
-      "domain": "haryana.gov.in",
-      "label": "www.haryana.gov.in",
-      "url": "https://www.haryana.gov.in"
-    },
     {
       "domain": "education.gov.in",
       "label": "www.education.gov.in",
@@ -30,6 +25,51 @@
       "domain": "pib.gov.in",
       "label": "www.pib.gov.in",
       "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+    },
+    {
+      "domain": "indiacode.gov.in",
+      "label": "www.indiacode.gov.in",
+      "url": "https://indiacode.gov.in"
+    },
+    {
+      "domain": "yas.gov.in",
+      "label": "www.yas.gov.in",
+      "url": "http://yas.gov.in/"
+    },
+    {
+      "domain": "kheloindia.gov.in",
+      "label": "www.kheloindia.gov.in",
+      "url": "https://www.kheloindia.gov.in/"
+    },
+    {
+      "domain": "indiabudget.gov.in",
+      "label": "www.indiabudget.gov.in",
+      "url": "https://www.indiabudget.gov.in/"
+    },
+    {
+      "domain": "agriwelfare.gov.in",
+      "label": "www.agriwelfare.gov.in",
+      "url": "https://agriwelfare.gov.in/"
+    },
+    {
+      "domain": "icar.org.in",
+      "label": "www.icar.org.in",
+      "url": "https://icar.org.in/"
+    },
+    {
+      "domain": "haryana.gov.in",
+      "label": "www.haryana.gov.in",
+      "url": "https://www.haryana.gov.in"
+    },
+    {
+      "domain": "csharyana.gov.in",
+      "label": "www.csharyana.gov.in",
+      "url": "https://csharyana.gov.in/"
+    },
+    {
+      "domain": "commerce.gov.in",
+      "label": "www.commerce.gov.in",
+      "url": "https://www.commerce.gov.in/"
     },
     {
       "domain": "moef.gov.in",
@@ -57,34 +97,9 @@
       "url": "https://www.mod.gov.in/"
     },
     {
-      "domain": "yas.gov.in",
-      "label": "www.yas.gov.in",
-      "url": "http://yas.gov.in/"
-    },
-    {
-      "domain": "kheloindia.gov.in",
-      "label": "www.kheloindia.gov.in",
-      "url": "https://www.kheloindia.gov.in/"
-    },
-    {
-      "domain": "indiacode.gov.in",
-      "label": "www.indiacode.gov.in",
-      "url": "https://indiacode.gov.in"
-    },
-    {
-      "domain": "indiabudget.gov.in",
-      "label": "www.indiabudget.gov.in",
-      "url": "https://www.indiabudget.gov.in/"
-    },
-    {
-      "domain": "agriwelfare.gov.in",
-      "label": "www.agriwelfare.gov.in",
-      "url": "https://agriwelfare.gov.in/"
-    },
-    {
-      "domain": "icar.org.in",
-      "label": "www.icar.org.in",
-      "url": "https://icar.org.in/"
+      "domain": "mospi.gov.in",
+      "label": "www.mospi.gov.in",
+      "url": "https://www.mospi.gov.in/"
     },
     {
       "domain": "meity.gov.in",
@@ -107,53 +122,223 @@
       "url": "https://www.icmr.gov.in/"
     },
     {
-      "domain": "commerce.gov.in",
-      "label": "www.commerce.gov.in",
-      "url": "https://www.commerce.gov.in/"
-    },
-    {
-      "domain": "csharyana.gov.in",
-      "label": "www.csharyana.gov.in",
-      "url": "https://csharyana.gov.in/"
-    },
-    {
-      "domain": "haryanaassembly.gov.in",
-      "label": "www.haryanaassembly.gov.in",
-      "url": "https://haryanaassembly.gov.in/"
-    },
-    {
       "domain": "greentribunal.gov.in",
       "label": "www.greentribunal.gov.in",
       "url": "https://www.greentribunal.gov.in/"
     }
   ],
   "short_notes_official_urls": [
-    "https://www.haryana.gov.in",
     "https://www.education.gov.in/",
     "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+    "https://indiacode.gov.in",
+    "http://yas.gov.in/",
+    "https://www.kheloindia.gov.in/",
+    "https://www.indiabudget.gov.in/",
+    "https://agriwelfare.gov.in/",
+    "https://icar.org.in/",
+    "https://www.haryana.gov.in",
+    "https://csharyana.gov.in/",
+    "https://www.commerce.gov.in/",
     "https://moef.gov.in/",
     "https://www.rbi.org.in/",
     "https://www.sci.gov.in/",
     "https://www.india.gov.in/",
     "https://www.mod.gov.in/",
-    "http://yas.gov.in/",
-    "https://www.kheloindia.gov.in/",
-    "https://indiacode.gov.in",
-    "https://www.indiabudget.gov.in/",
-    "https://agriwelfare.gov.in/",
-    "https://icar.org.in/",
+    "https://www.mospi.gov.in/",
     "https://www.meity.gov.in/",
     "https://www.dst.gov.in/",
     "https://www.mohfw.gov.in/",
     "https://www.icmr.gov.in/",
-    "https://www.commerce.gov.in/",
-    "https://csharyana.gov.in/",
-    "https://haryanaassembly.gov.in/",
     "https://www.greentribunal.gov.in/"
   ],
   "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body, ministry, or official authority. It is made only for educational purposes. Always verify government schemes, policies, dates, and information through official government websites. We provide some links so you can verify information, and you can also verify information from other official government websites on your own.",
   "short_notes_disclaimer_hi": "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था, मंत्रालय या आधिकारिक प्राधिकरण का प्रतिनिधित्व नहीं करता है। यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, नीतियों, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट के माध्यम से पुष्टि करें। सुविधा के लिए हम कुछ लिंक देते हैं, और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं जानकारी सत्यापित कर सकते हैं।",
   "short_notes": [
+    {
+      "date": "29 Dec 2026",
+      "region": "India",
+      "category": "Economy & Policy",
+      "question": "India's Gross Non-Performing Assets (GNPA) or bad loan ratio fell to what multi-decade low percentage according to financial sector data released in late December 2026?",
+      "question_hi": "दिसंबर 2026 के अंत में जारी वित्तीय क्षेत्र के आंकड़ों के अनुसार, भारत का सकल गैर-निष्पादित परिसंपत्ति (GNPA) या खराब ऋण अनुपात गिरकर कितने प्रतिशत के बहु-दशक के निचले स्तर पर आ गया?",
+      "answer": "1.5 percent",
+      "answer_hi": "1.5 प्रतिशत",
+      "text": "India's Gross Non-Performing Assets (GNPA) or bad loan ratio fell to what multi-decade low percentage according to financial sector data released in late December 2026?",
+      "text_hi": "दिसंबर 2026 के अंत में जारी वित्तीय क्षेत्र के आंकड़ों के अनुसार, भारत का सकल गैर-निष्पादित परिसंपत्ति (GNPA) या खराब ऋण अनुपात गिरकर कितने प्रतिशत के बहु-दशक के निचले स्तर पर आ गया?",
+      "additional_facts": [
+        "This marks the lowest bad loan ratio recorded across commercial banking systems in decades.",
+        "Rising real estate lending has simultaneously emerged as a new monitorable challenge for financial regulators."
+      ],
+      "additional_facts_hi": [
+        "यह वाणिज्यिक बैंकिंग प्रणालियों में दशकों में दर्ज किया गया सबसे निचला खराब ऋण अनुपात है।",
+        "बढ़ता रियल एस्टेट ऋण वित्तीय नियामकों के लिए एक नई निगरानी योग्य चुनौती के रूप में उभरा है।"
+      ],
+      "verified_sources": [],
+      "cross_verified": false
+    },
+    {
+      "date": "29 Dec 2026",
+      "region": "India",
+      "category": "Governance & Policy",
+      "question": "Which contentious legislation was pushed through the Rajya Sabha amid an opposition walkout on December 29, 2026?",
+      "question_hi": "29 दिसंबर 2026 को विपक्ष के वॉकआउट के बीच किस विवादित कानून को राज्यसभा में पारित किया गया?",
+      "answer": "Railways (Amendment) Bill, 2026",
+      "answer_hi": "रेलवे (संशोधन) विधेयक, 2026",
+      "text": "Which contentious legislation was pushed through the Rajya Sabha amid an opposition walkout on December 29, 2026?",
+      "text_hi": "29 दिसंबर 2026 को विपक्ष के वॉकआउट के बीच किस विवादित कानून को राज्यसभा में पारित किया गया?",
+      "additional_facts": [
+        "The Bill had earlier been cleared by the Lok Sabha before reaching the upper house.",
+        "It seeks to restructure administrative protocols and network expansion frameworks within the Indian Railways."
+      ],
+      "additional_facts_hi": [
+        "उच्च सदन में पहुंचने से पहले इस विधेयक को लोकसभा द्वारा पहले ही मंजूरी दे दी गई थी।",
+        "यह भारतीय रेलवे के प्रशासनिक प्रोटोकॉल और नेटवर्क विस्तार ढांचे को पुनर्गठित करना चाहता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "29 Dec 2026",
+      "region": "India",
+      "category": "Awards & Sports",
+      "question": "Which 20-year-old Indian Grandmaster made history by dethroning Magnus Carlsen to win the World Rapid Chess Championship crown?",
+      "question_hi": "किस 20 वर्षीय भारतीय ग्रैंडमास्टर ने मैग्नस कार्लसन को हराकर विश्व रैपिड शतरंज चैंपियनशिप का ताज अपने नाम करके इतिहास रच दिया?",
+      "answer": "Pranav Venkatesh",
+      "answer_hi": "प्रणव वेंकटेश",
+      "text": "Which 20-year-old Indian Grandmaster made history by dethroning Magnus Carlsen to win the World Rapid Chess Championship crown?",
+      "text_hi": "किस 20 वर्षीय भारतीय ग्रैंडमास्टर ने मैग्नस कार्लसन को हराकर विश्व रैपिड शतरंज चैंपियनशिप का ताज अपने नाम करके इतिहास रच दिया?",
+      "additional_facts": [
+        "He became the first Indian Open World Rapid champion since Viswanathan Anand.",
+        "The championship victory is considered a landmark achievement in Indian chess history."
+      ],
+      "additional_facts_hi": [
+        "वह विश्वनाथन आनंद के बाद पहले भारतीय ओपन विश्व रैपिड चैंपियन बने।",
+        "इस चैंपियनशिप की जीत को भारतीय शतरंज इतिहास में एक मील का पत्थर माना जाता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "29 Dec 2026",
+      "region": "India",
+      "category": "Economy & Taxation",
+      "question": "What major legislative relief was implemented following Parliament's successful passage of amendments to the Goods and Services Tax (GST) framework?",
+      "question_hi": "वस्तु एवं सेवा कर (GST) ढांचे में संशोधनों को संसद द्वारा सफलतापूर्वक पारित करने के बाद कौन सी प्रमुख विधायी राहत लागू की गई?",
+      "answer": "Decriminalising specific procedural offences and scraping officials' arrest powers",
+      "answer_hi": "विशिष्ट प्रक्रियात्मक अपराधों को गैर-अपराधी बनाना और अधिकारियों की गिरफ्तारी की शक्तियों को हटाना",
+      "text": "What major legislative relief was implemented following Parliament's successful passage of amendments to the Goods and Services Tax (GST) framework?",
+      "text_hi": "वस्तु एवं सेवा कर (GST) ढांचे में संशोधनों को संसद द्वारा सफलतापूर्वक पारित करने के बाद कौन सी प्रमुख विधायी राहत लागू की गई?",
+      "additional_facts": [
+        "The amendments aim to ease compliance burdens for taxpayers across the country.",
+        "GST reforms are part of ongoing structural changes to streamline indirect taxation in India."
+      ],
+      "additional_facts_hi": [
+        "इन संशोधनों का उद्देश्य देश भर के करदाताओं के लिए अनुपालन के बोझ को कम करना है।",
+        "जीएसटी सुधार भारत में अप्रत्यक्ष कराधान को सुव्यवस्थित करने के लिए चल रहे संरचनात्मक परिवर्तनों का हिस्सा हैं।"
+      ],
+      "verified_sources": [
+        "The Hindu",
+        "Economic Times",
+        "LiveMint"
+      ],
+      "cross_verified": true
+    },
+    {
+      "date": "29 Dec 2026",
+      "region": "India",
+      "category": "Agriculture & Relief",
+      "question": "Which state government declared the entire state drought-affected due to severe rainfall deficits during the Northeast monsoon and announced a Rs 3,000 crore relief package?",
+      "question_hi": "पूर्वोत्तर मानसून के दौरान गंभीर वर्षा की कमी के कारण किस राज्य सरकार ने पूरे राज्य को सूखा प्रभावित घोषित किया और 3,000 करोड़ रुपये के राहत पैकेज की घोषणा की?",
+      "answer": "Tamil Nadu",
+      "answer_hi": "तमिलनाडु",
+      "text": "Which state government declared the entire state drought-affected due to severe rainfall deficits during the Northeast monsoon and announced a Rs 3,000 crore relief package?",
+      "text_hi": "पूर्वोत्तर मानसून के दौरान गंभीर वर्षा की कमी के कारण किस राज्य सरकार ने पूरे राज्य को सूखा प्रभावित घोषित किया और 3,000 करोड़ रुपये के राहत पैकेज की घोषणा की?",
+      "additional_facts": [
+        "Chief Minister Vijay ordered a direct relief allocation of ₹3,000 crore for affected farmers and citizens.",
+        "An additional ₹3,000 crore was allocated for rural employment generation under VB-G RAM G."
+      ],
+      "additional_facts_hi": [
+        "मुख्यमंत्री विजय ने प्रभावित किसानों और नागरिकों के लिए ₹3,000 करोड़ के प्रत्यक्ष राहत आवंटन का आदेश दिया।",
+        "वीबी-जी राम जी के तहत ग्रामीण रोजगार सृजन के लिए अतिरिक्त ₹3,000 करोड़ आवंटित किए गए।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "29 Dec 2026",
+      "region": "Haryana",
+      "category": "Infrastructure & Urban Development",
+      "question": "Which urban development authority in Haryana has announced plans to establish new sectors in the Jind and Sirsa districts?",
+      "question_hi": "हरियाणा के किस शहरी विकास प्राधिकरण ने जींद और सिरसा जिलों में नए सेक्टर स्थापित करने की योजना की घोषणा की है?",
+      "answer": "Haryana Shahari Vikas Pradhikaran (HSVP)",
+      "answer_hi": "हरियाणा शहरी विकास प्राधिकरण (HSVP)",
+      "text": "Which urban development authority in Haryana has announced plans to establish new sectors in the Jind and Sirsa districts?",
+      "text_hi": "हरियाणा के किस शहरी विकास प्राधिकरण ने जींद और सिरसा जिलों में नए सेक्टर स्थापित करने की योजना की घोषणा की है?",
+      "additional_facts": [
+        "The expansion aims to boost planned residential and commercial infrastructure in the region.",
+        "HSVP is responsible for urban planning and real estate development across various districts of Haryana."
+      ],
+      "additional_facts_hi": [
+        "इस विस्तार का उद्देश्य क्षेत्र में नियोजित आवासीय और वाणिज्यिक बुनियादी ढांचे को बढ़ावा देना है।",
+        "एचएसवीपी हरियाणा के विभिन्न जिलों में शहरी नियोजन और रियल एस्टेट विकास के लिए जिम्मेदार है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "29 Dec 2026",
+      "region": "Haryana",
+      "category": "Governance & Administration",
+      "question": "The Central Government approved a three-month service extension for which senior bureaucrat serving as the Chief Secretary of Haryana in December 2026?",
+      "question_hi": "दिसंबर 2026 में केंद्र सरकार ने हरियाणा के मुख्य सचिव के रूप में कार्यरत किस वरिष्ठ नौकरशाह को तीन महीने के सेवा विस्तार की मंजूरी दी?",
+      "answer": "Anurag Rastogi",
+      "answer_hi": "अनुराग रस्तोगी",
+      "text": "The Central Government approved a three-month service extension for which senior bureaucrat serving as the Chief Secretary of Haryana in December 2026?",
+      "text_hi": "दिसंबर 2026 में केंद्र सरकार ने हरियाणा के मुख्य सचिव के रूप में कार्यरत किस वरिष्ठ नौकरशाह को तीन महीने के सेवा विस्तार की मंजूरी दी?",
+      "additional_facts": [
+        "This marks the third extension in service granted to the Chief Secretary by the Central Government.",
+        "The extension proposal was officially moved by the state government of Haryana."
+      ],
+      "additional_facts_hi": [
+        "यह केंद्र सरकार द्वारा मुख्य सचिव को दिया गया तीसरा सेवा विस्तार है।",
+        "विस्तार प्रस्ताव आधिकारिक रूप से हरियाणा राज्य सरकार द्वारा भेजा गया था।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "29 Dec 2026",
+      "region": "India",
+      "category": "International Relations & Trade",
+      "question": "Prime Minister Narendra Modi convened a high-level ministerial meeting on December 30, 2026, to evaluate ongoing comprehensive economic partnership agreements with which countries/regions?",
+      "question_hi": "प्रधान मंत्री नरेंद्र मोदी ने किन देशों/क्षेत्रों के साथ चल रहे व्यापक आर्थिक साझेदारी समझौतों का मूल्यांकन करने के लिए 30 दिसंबर 2026 को एक उच्च स्तरीय मंत्रिस्तरीय बैठक बुलाई?",
+      "answer": "US, EU and Canada",
+      "answer_hi": "अमेरिका, यूरोपीय संघ और कनाडा",
+      "text": "Prime Minister Narendra Modi convened a high-level ministerial meeting on December 30, 2026, to evaluate ongoing comprehensive economic partnership agreements with which countries/regions?",
+      "text_hi": "प्रधान मंत्री नरेंद्र मोदी ने किन देशों/क्षेत्रों के साथ चल रहे व्यापक आर्थिक साझेदारी समझौतों का मूल्यांकन करने के लिए 30 दिसंबर 2026 को एक उच्च स्तरीय मंत्रिस्तरीय बैठक बुलाई?",
+      "additional_facts": [
+        "The meeting focuses on assessing trade deals and strategic economic engagements.",
+        "Ministerial reviews are vital for finalising bilateral trade terms and reducing tariff barriers."
+      ],
+      "additional_facts_hi": [
+        "बैठक व्यापार समझौतों और रणनीतिक आर्थिक व्यस्तताओं के आकलन पर केंद्रित है।",
+        "द्विपक्षीय व्यापार शर्तों को अंतिम रूप देने और टैरिफ बाधाओं को कम करने के लिए मंत्रिस्तरीय समीक्षा महत्वपूर्ण हैं।"
+      ],
+      "verified_sources": [
+        "Indian Express",
+        "The Hindu"
+      ],
+      "cross_verified": true
+    },
     {
       "date": "29 Dec 2026",
       "region": "Haryana",
@@ -498,27 +683,6 @@
     {
       "date": "29 Dec 2026",
       "region": "India",
-      "category": "Economy & Policy",
-      "question": "As per Reserve Bank of India (RBI) data on retail loan segments, commercial banks have outpaced Non-Banking Financial Companies (NBFCs) in gold loan growth, capturing a market share of exactly what percentage in the regulated financial sector?",
-      "question_hi": "खुदरा ऋण खंडों पर भारतीय रिजर्व बैंक (RBI) के डेटा के अनुसार, वाणिज्यिक बैंकों ने स्वर्ण ऋण वृद्धि में गैर-बंकिंग वित्तीय कंपनियों (NBFC) को पीछे छोड़ दिया है, और विनियमित वित्तीय क्षेत्र में बाजार हिस्सेदारी का कितना प्रतिशत हिस्सा हासिल किया है?",
-      "answer": "55.6 percent (as per Reserve Bank of India retail credit trend data).",
-      "answer_hi": "55.6 प्रतिशत (भारतीय रिजर्व बैंक खुदरा क्रेडिट प्रवृत्ति डेटा के अनुसार)।",
-      "text": "As per Reserve Bank of India (RBI) data on retail loan segments, commercial banks have outpaced Non-Banking Financial Companies (NBFCs) in gold loan growth, capturing a market share of exactly what percentage in the regulated financial sector?",
-      "text_hi": "खुदरा ऋण खंडों पर भारतीय रिजर्व बैंक (RBI) के डेटा के अनुसार, वाणिज्यिक बैंकों ने स्वर्ण ऋण वृद्धि में गैर-बंकिंग वित्तीय कंपनियों (NBFC) को पीछे छोड़ दिया है, और विनियमित वित्तीय क्षेत्र में बाजार हिस्सेदारी का कितना प्रतिशत हिस्सा हासिल किया है?",
-      "additional_facts": [
-        "The Reserve Bank of India's (RBI) banking trend reports highlight structural shifts in retail credit portfolios towards scheduled commercial lenders.",
-        "Gold loans have emerged as a high-growth secure asset class across scheduled commercial banks regulated by the Reserve Bank of India (RBI)."
-      ],
-      "additional_facts_hi": [
-        "भारतीय रिजर्व बैंक (RBI) की बैंकिंग प्रवृत्ति रिपोर्ट अनुसूचित वाणिज्यिक ऋणदाताओं की ओर खुदरा क्रेडिट पोर्टफोलियो में संरचनात्मक बदलावों को उजागर करती है।",
-        "भारतीय रिजर्व बैंक (RBI) द्वारा विनियमित अनुसूचित वाणिज्यिक बैंकों में स्वर्ण ऋण एक उच्च-विकास सुरक्षित परिसंपत्ति वर्ग के रूप में उभरे हैं।"
-      ],
-      "verified_sources": [],
-      "cross_verified": false
-    },
-    {
-      "date": "29 Dec 2026",
-      "region": "India",
       "category": "Economy & Banking",
       "question": "Union Finance Minister Nirmala Sitharaman informed Parliament that complaints against illegal digital lending apps have surged, with how many fraudulent apps blocked by the government up to December 2026?",
       "question_hi": "केंद्रीय वित्त मंत्री निर्मला सीतारमण ने संसद को सूचित किया कि अवैध डिजिटल ऋण ऐप के खिलाफ शिकायतें बढ़ गई हैं, और दिसंबर 2026 तक सरकार द्वारा कितने धोखाधड़ी वाले ऐप ब्लॉक किए गए हैं?",
@@ -540,29 +704,6 @@
         "LiveMint"
       ],
       "cross_verified": true
-    },
-    {
-      "date": "29 Dec 2026",
-      "region": "India",
-      "category": "Governance & Policy",
-      "question": "Which major transportation-related legislation was successfully cleared by the Parliament following its passage in the Rajya Sabha on December 28, 2026?",
-      "question_hi": "28 दिसंबर 2026 को राज्यसभा में पारित होने के बाद संसद द्वारा किस प्रमुख परिवहन-संबंधित विधेयक को सफलतापूर्वक मंजूरी दी गई?",
-      "answer": "The Railways (Amendment) Bill, 2026.",
-      "answer_hi": "रेलवे (संशोधन) विधेयक, 2026।",
-      "text": "Which major transportation-related legislation was successfully cleared by the Parliament following its passage in the Rajya Sabha on December 28, 2026?",
-      "text_hi": "28 दिसंबर 2026 को राज्यसभा में पारित होने के बाद संसद द्वारा किस प्रमुख परिवहन-संबंधित विधेयक को सफलतापूर्वक मंजूरी दी गई?",
-      "additional_facts": [
-        "The Bill provides a modern legal framework for financing new high-speed railway systems and ensuring enhanced passenger safety.",
-        "It introduces stringent penal provisions, including a Rs 3,000 fine for throwing stones at trains."
-      ],
-      "additional_facts_hi": [
-        "यह विधेयक नई हाई-स्पीड रेलवे प्रणालियों के वित्तपोषण और बेहतर यात्री सुरक्षा सुनिश्चित करने के लिए एक आधुनिक कानूनी ढांचा प्रदान करता है।",
-        "यह ट्रेनों पर पत्थर फेंकने पर 3,000 रुपये के जुर्माने सहित कड़े दंडात्मक प्रावधान पेश करता है।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
     },
     {
       "date": "29 Dec 2026",
@@ -673,29 +814,6 @@
       "additional_facts_hi": [
         "यह अभियान स्थानीय मादक पदार्थों की आपूर्ति नेटवर्क और तस्करों पर राज्य के तेज किए गए नकेल कसने का हिस्सा था।",
         "हरियाणा एनसीबी युवा-केंद्रित मादक पदार्थों के सेवन पर अंकुश लगाने के लिए जिला पुलिस इकाइयों के साथ निकट समन्वय करती है।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
-    },
-    {
-      "date": "28 Dec 2026",
-      "region": "India",
-      "category": "Awards & Sports",
-      "question": "Which Indian chess Grandmaster from Tamil Nadu remained undefeated to be crowned the champion at the FIDE World Rapid Chess Championship held in late December 2026?",
-      "question_hi": "दिसंबर 2026 के अंत में आयोजित FIDE विश्व रैपिड शतरंज चैंपियनशिप में किस भारतीय शतरंज ग्रैंडमास्टर ने अपराजित रहते हुए चैंपियन का ताज पहना?",
-      "answer": "Pranav V (Grandmaster from Tamil Nadu) = Gold Medal / Champion, FIDE World Rapid Chess Championship, December 2026.",
-      "answer_hi": "प्रणव वी (तमिलनाडु के ग्रैंडमास्टर) = स्वर्ण पदक / चैंपियन, FIDE विश्व रैपिड शतरंज चैंपियनशिप, दिसंबर 2026।",
-      "text": "Which Indian chess Grandmaster from Tamil Nadu remained undefeated to be crowned the champion at the FIDE World Rapid Chess Championship held in late December 2026?",
-      "text_hi": "दिसंबर 2026 के अंत में आयोजित FIDE विश्व रैपिड शतरंज चैंपियनशिप में किस भारतीय शतरंज ग्रैंडमास्टर ने अपराजित रहते हुए चैंपियन का ताज पहना?",
-      "additional_facts": [
-        "Pranav V displayed phenomenal strategic mastery against top international Grandmasters throughout the December 2026 FIDE World Rapid Chess Championship.",
-        "India continues to assert its dominance in global chess through exceptional performances by young talents on the international International Chess Federation (FIDE) circuit."
-      ],
-      "additional_facts_hi": [
-        "प्रणव वी ने दिसंबर 2026 की FIDE विश्व रैपिड शतरंज चैंपियनशिप के दौरान शीर्ष अंतरराष्ट्रीय ग्रैंडमास्टर्स के खिलाफ असाधारण रणनीतिक कौशल का प्रदर्शन किया।",
-        "भारत अंतरराष्ट्रीय अंतर्राष्ट्रीय शतरंज महासंघ (FIDE) सर्किट पर युवा प्रतिभाओं के असाधारण प्रदर्शन के माध्यम से वैश्विक शतरंज में अपना दबदबा बनाए हुए है।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -2826,31 +2944,6 @@
       "cross_verified": false
     },
     {
-      "date": "25 Dec 2026",
-      "region": "India",
-      "category": "Economy & Taxation",
-      "question": "Which three Goods and Services Tax (GST) amendment bills were passed by the Lok Sabha to raise the prosecution threshold and remove arrest powers?",
-      "question_hi": "लोकसभा द्वारा अभियोजन सीमा बढ़ाने और गिरफ्तारी की शक्तियों को हटाने के लिए कौन से तीन वस्तु एवं सेवा कर (GST) संशोधन विधेयक पारित किए गए?",
-      "answer": "CGST, UTGST, and IGST amendment bills",
-      "answer_hi": "सीजीएसटी, यूटीजीएसटी और आईजीएसटी संशोधन विधेयक",
-      "text": "Which three Goods and Services Tax (GST) amendment bills were passed by the Lok Sabha to raise the prosecution threshold and remove arrest powers?",
-      "text_hi": "लोकसभा द्वारा अभियोजन सीमा बढ़ाने और गिरफ्तारी की शक्तियों को हटाने के लिए कौन से तीन वस्तु एवं सेवा कर (GST) संशोधन विधेयक पारित किए गए?",
-      "additional_facts": [
-        "The legislative changes raise the prosecution threshold to Rs 5 crore and remove tax officers' powers to arrest for offenses below this limit.",
-        "The CGST and UTGST amendments take effect from April 1, 2027, while the IGST amendment takes effect from January 1, 2027."
-      ],
-      "additional_facts_hi": [
-        "विधायी संशोधनों से अभियोजन सीमा बढ़कर 5 करोड़ रुपये हो गई है और इस सीमा से कम के अपराधों के लिए कर अधिकारियों की गिरफ्तारी की शक्तियां समाप्त कर दी गई हैं।",
-        "सीजीएसटी और यूटीजीएसटी संशोधन 1 अप्रैल 2027 से प्रभावी होंगे, जबकि आईजीएसटी संशोधन 1 जनवरी 2027 से प्रभावी होगा।"
-      ],
-      "verified_sources": [
-        "The Hindu",
-        "Economic Times",
-        "LiveMint"
-      ],
-      "cross_verified": true
-    },
-    {
       "date": "24 Dec 2026",
       "region": "Haryana",
       "category": "Sports",
@@ -3538,29 +3631,6 @@
       "additional_facts_hi": [
         "यह मामला मूल रूप से 2006 में CBI द्वारा अर्थटेक एंटरप्राइजेज लिमिटेड और उसके निदेशकों के खिलाफ दर्ज किया गया था।",
         "आरोपी पर फर्जी मर्चेंटिंग ट्रेड डील और लेटर ऑफ क्रेडिट व्यवस्था के जरिए नेफेड (NAFED) के साथ धोखाधड़ी करने का आरोप है।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
-    },
-    {
-      "date": "23 Dec 2026",
-      "region": "India",
-      "category": "Agriculture & Relief",
-      "question": "How many districts in Tamil Nadu were declared drought-affected due to Northeast monsoon deficit, prompting the government to order ₹1,000 crore relief?",
-      "question_hi": "उत्तर-पूर्वी मानसून की कमी के कारण तमिलनाडु के कितने जिलों को सूखा प्रभावित घोषित किया गया है, जिसके बाद सरकार ने 1,000 करोड़ रुपये के राहत पैकेज का आदेश दिया?",
-      "answer": "24 districts.",
-      "answer_hi": "24 जिले।",
-      "text": "How many districts in Tamil Nadu were declared drought-affected due to Northeast monsoon deficit, prompting the government to order ₹1,000 crore relief?",
-      "text_hi": "उत्तर-पूर्वी मानसून की कमी के कारण तमिलनाडु के कितने जिलों को सूखा प्रभावित घोषित किया गया है, जिसके बाद सरकार ने 1,000 करोड़ रुपये के राहत पैकेज का आदेश दिया?",
-      "additional_facts": [
-        "The relief package was ordered by Chief Minister Vijay following ministerial field inspections.",
-        "The funds are aimed at supporting farmers facing severe crop damage due to rain deficits."
-      ],
-      "additional_facts_hi": [
-        "मंत्री स्तरीय क्षेत्रीय निरीक्षण के बाद मुख्यमंत्री विजय द्वारा राहत पैकेज का आदेश दिया गया था।",
-        "इन फंडों का उद्देश्य बारिश की कमी के कारण भारी फसल नुकसान का सामना कर रहे किसानों का समर्थन करना है।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -4655,18 +4725,18 @@
       "is_haryana_roster": false,
       "title": "Parliament Passes Railways Amendment Bill for High-Speed Transport and Strict Penalties",
       "title_hi": "संसद ने हाई-स्पीड परिवहन और सख्त दंड के लिए रेलवे संशोधन विधेयक पारित किया",
-      "details": "• Event Date & Context: 28 Dec 2026 — The Parliament passed the Railways (Amendment) Bill following Rajya Sabha clearance to modernize transit and curb vandalism.\n• Major Highlights & Figures: The bill provides a legal framework for high-speed transport financing, mandating a ₹3,000 fine for throwing stones or damaging train seats, and a ₹2,000 fine for stealing railway linen.\n• Significance / Impact: It safeguards public railway property, enhances passenger safety and etiquette, and reduces maintenance losses for Indian Railways.\n• Exam Point: Railways Amendment Bill, public transport safety laws, and parliamentary legislative updates.\n• Additional Facts:\n➤ The Parliament successfully passed the Railways (Amendment) Bill after clearance by the Rajya Sabha.\n➤ Mandates a ₹3,000 fine for throwing stones at trains and damaging train seats.\n➤ Proposes a ₹2,000 fine for taking away blankets and linen provided by railways.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — पारगमन को आधुनिक बनाने और तोड़फोड़ पर अंकुश लगाने के लिए राज्यसभा की मंजूरी के बाद संसद ने रेलवे (संशोधन) विधेयक पारित किया।\n• प्रमुख तथ्य व आँकड़े: यह विधेयक हाई-स्पीड परिवहन वित्तपोषण के लिए ढांचा प्रदान करता है, जिसमें पत्थर फेंकने या सीटें तोड़ने पर ₹3,000 और लिनेन चोरी करने पर ₹2,000 का जुर्माना है।\n• महत्व व प्रभाव: यह सार्वजनिक रेलवे संपत्ति की रक्षा करता है, यात्री सुरक्षा और शिष्टाचार बढ़ाता है, तथा रखरखाव के नुकसान को कम करता है।\n• परीक्षा बिंदु: रेलवे संशोधन विधेयक, सार्वजनिक परिवहन सुरक्षा कानून और संसदीय विधायी अपडेट।\n• अतिरिक्त तथ्य:\n➤ राज्यसभा द्वारा मंजूरी मिलने के बाद संसद ने रेलवे (संशोधन) विधेयक को सफलतापूर्वक पारित किया।\n➤ ट्रेनों पर पत्थर फेंकने और ट्रेन की सीटों को नुकसान पहुंचाने पर ₹3,000 का जुर्माना अनिवार्य किया गया है।\n➤ रेलवे द्वारा प्रदान किए गए कंबल और लिनेन को ले जाने पर ₹2,000 जुर्माने का प्रस्ताव है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details": "• Event Date & Context: Dec 2026 — The Parliament passed the Railways (Amendment) Bill following Rajya Sabha clearance amid an opposition walkout to modernize transit and curb vandalism.\n• Major Highlights & Figures: The bill provides a framework for high-speed transport and PPP corridors, mandating a ₹3,000 fine for stone-throwing or seat damage and ₹2,000 for linen theft.\n• Significance / Impact: It safeguards public railway property, enhances passenger safety, fast-tracks high-density corridors, and reduces maintenance losses for Indian Railways.\n• Exam Point: Governed by the Railways Act, 1989 under Entry 22 of Union List (List I) of the Seventh Schedule of the Constitution.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: Dec 2026 — पारगमन को आधुनिक बनाने और तोड़फोड़ रोकने के लिए विपक्ष के वॉकआउट के बीच राज्यसभा की मंजूरी के बाद संसद ने रेलवे संशोधन विधेयक पारित किया।\n• प्रमुख तथ्य व आँकड़े: यह विधेयक हाई-स्पीड परिवहन और पीपीपी गलियारों के लिए ढांचा प्रदान करता है, जिसमें पत्थर फेंकने या सीट तोड़ने पर ₹3,000 और लिनेन चोरी पर ₹2,000 जुर्माना है।\n• महत्व व प्रभाव: यह सार्वजनिक रेलवे संपत्ति की रक्षा करता है, यात्री सुरक्षा बढ़ाता है, उच्च-घनत्व गलियारों को गति देता है तथा रखरखाव के नुकसान को कम करता है।\n• परीक्षा बिंदु: संविधान की सातवीं अनुसूची की संघ सूची (सूची I) की प्रविष्टि 22 के तहत रेलवे अधिनियम, 1989 द्वारा शासित।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "lang_hi": "संसद ने हाई-स्पीड परिवहन और सख्त दंड के लिए रेलवे संशोधन विधेयक पारित किया",
       "additional_facts": [
-        "The Parliament successfully passed the Railways (Amendment) Bill after clearance by the Rajya Sabha.",
-        "Mandates a ₹3,000 fine for throwing stones at trains and damaging train seats.",
-        "Proposes a ₹2,000 fine for taking away blankets and linen provided by railways."
+        "Passed by Parliament following Rajya Sabha clearance amidst an opposition walkout.",
+        "Mandates ₹3,000 fine for stone-throwing/seat damage and ₹2,000 for linen theft.",
+        "Parent legislation is Railways Act, 1989 under Entry 22 of Union List (List I)."
       ],
       "additional_facts_hi": [
-        "राज्यसभा द्वारा मंजूरी मिलने के बाद संसद ने रेलवे (संशोधन) विधेयक को सफलतापूर्वक पारित किया।",
-        "ट्रेनों पर पत्थर फेंकने और ट्रेन की सीटों को नुकसान पहुंचाने पर ₹3,000 का जुर्माना अनिवार्य किया गया है।",
-        "रेलवे द्वारा प्रदान किए गए कंबल और लिनेन को ले जाने पर ₹2,000 जुर्माने का प्रस्ताव है।"
+        "विपक्ष के वॉकआउट के बीच राज्यसभा की मंजूरी के बाद संसद द्वारा पारित।",
+        "पत्थर फेंकने/सीट नुकसान पर ₹3,000 और लिनेन चोरी पर ₹2,000 जुर्माना अनिवार्य।",
+        "मूल कानून संविधान की संघ सूची की प्रविष्टि 22 के तहत रेलवे अधिनियम, 1989 है।"
       ],
       "official_source_url": "https://www.education.gov.in/",
       "official_source_domain": "education.gov.in",
@@ -4702,10 +4772,11 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true
     },
     {
@@ -4770,6 +4841,432 @@
       "merged_updated": true,
       "no_word_cap": true,
       "event_date": "25 Dec 2026"
+    },
+    {
+      "date": "29 Dec 2026",
+      "region": "Haryana",
+      "category": "Urban Development",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Haryana Government Plans New HSVP Residential Sectors in Jind and Sirsa",
+      "title_hi": "हरियाणा सरकार ने जींद और सिरसा में नए एचएसवीपी आवासीय सेक्टरों की योजना बनाई",
+      "details": "• Event Date & Context: 28-29 Dec 2026 — Chief Minister Nayab Singh Saini and the Haryana Shahari Vikas Pradhikaran (HSVP) announced upcoming urban expansion plans featuring new residential sectors, commercial infrastructure, and affordable plots in Jind and Sirsa.\n• Major Highlights & Figures: The initiative falls under state urban planning via the Department of Town and Country Planning, providing affordable housing options and slum flats to needy families while streamlining land allocation.\n• Significance / Impact: This expansion boosts local infrastructure, curbs unplanned urban sprawl, accommodates rapid migration, generates construction jobs, and ensures systematic real estate growth in semi-urban belts.\n• Exam Point: Haryana Shahari Vikas Pradhikaran (HSVP) functions under the Department of Town and Country Planning, Government of Haryana.\n• Additional Facts:\n➤ Chief Minister Nayab Singh Saini announced upcoming urban expansion plans featuring affordable housing plots specifically in Jind and Sirsa.\n➤ Haryana Shahari Vikas Pradhikaran (HSVP) functions under the administrative control of the Department of Town and Country Planning, Government of Haryana.\n➤ The expansion projects aim to accommodate rapid urban migration and provide modern civic amenities in semi-urban growth centres.\n• Official Website: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 28-29 Dec 2026 — मुख्यमंत्री नायब सिंह सैनी और हरियाणा शहरी विकास प्राधिकरण (HSVP) ने जींद और सिरसा में नए आवासीय सेक्टरों, वाणिज्यिक बुनियादी ढांचे और किफायती भूखंडों वाली शहरी विस्तार योजनाओं की घोषणा की।\n• प्रमुख तथ्य व आँकड़े: यह पहल नगर एवं ग्राम नियोजन विभाग के तहत शहरी योजना का हिस्सा है, जो जरूरतमंद परिवारों को किफायती आवास और झुग्गी फ्लैट उपलब्ध कराने के साथ भूमि आवंटन को सुव्यवस्थित करती है।\n• महत्व व प्रभाव: इस विस्तार से स्थानीय बुनियादी ढांचे को बढ़ावा मिलता है, अनियोजित शहरी प्रसार पर अंकुश लगता है, निर्माण रोजगार सृजित होते हैं और अर्ध-शहरी क्षेत्रों में व्यवस्थित रियल एस्टेट विकास सुनिश्चित होता है।\n• परीक्षा बिंदु: हरियाणा शहरी विकास प्राधिकरण (HSVP) हरियाणा सरकार के नगर एवं ग्राम नियोजन विभाग के तहत कार्य करता है।\n• अतिरिक्त तथ्य:\n➤ मुख्यमंत्री नायब सिंह सैनी ने विशेष रूप से जिंद और सरसा में किफायती आवास भूखंडों वाली आगामी शहरी विस्तार योजनाओं की घोषणा की।\n➤ हरियाणा शहरी विकास प्राधिकरण (HSVP) हरियाणा सरकार के नगर एवं ग्राम नियोजन विभाग के प्रशासनिक नियंत्रण के तहत कार्य करता है।\n➤ इन विस्तार परियोजनाओं का उद्देश्य तीव्र शहरी प्रवास को समायोजित करना और अर्ध-शहरी विकास केंद्रों में आधुनिक नागरिक सुविधाएं प्रदान करना है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "हरियाणा सरकार ने जींद और सिरसा में नए एचएसवीपी आवासीय सेक्टरों की योजना बनाई",
+      "additional_facts": [
+        "Chief Minister Nayab Singh Saini announced upcoming urban expansion plans featuring affordable housing plots specifically in Jind and Sirsa.",
+        "Haryana Shahari Vikas Pradhikaran (HSVP) functions under the administrative control of the Department of Town and Country Planning, Government of Haryana.",
+        "The expansion projects aim to accommodate rapid urban migration and provide modern civic amenities in semi-urban growth centres."
+      ],
+      "additional_facts_hi": [
+        "मुख्यमंत्री नायब सिंह सैनी ने विशेष रूप से जिंद और सरसा में किफायती आवास भूखंडों वाली आगामी शहरी विस्तार योजनाओं की घोषणा की।",
+        "हरियाणा शहरी विकास प्राधिकरण (HSVP) हरियाणा सरकार के नगर एवं ग्राम नियोजन विभाग के प्रशासनिक नियंत्रण के तहत कार्य करता है।",
+        "इन विस्तार परियोजनाओं का उद्देश्य तीव्र शहरी प्रवास को समायोजित करना और अर्ध-शहरी विकास केंद्रों में आधुनिक नागरिक सुविधाएं प्रदान करना है।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in/",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in/",
+        "https://indiacode.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "indiacode.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "29 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "RBI Reports Indian Banks Gross NPAs Decline to Multi-Decadal Low of 1.5 Percent",
+      "title_hi": "आरबीआई की रिपोर्ट: भारतीय बैंकों के सकल एनपीए बहु-दशक के निचले स्तर 1.5 प्रतिशत पर पहुंचे",
+      "details": "• Event Date & Context: 28-29 Dec 2026 — The Reserve Bank of India (RBI) and financial sector data reveal that India's gross non-performing assets (GNPA) ratio dropped to a multi-decadal low of 1.5% as of September 2026.\n• Major Highlights & Figures: Driven by aggressive balance sheet clean-ups and IBC frameworks, bank credit expanded strongly; however, banks' gold loan market share rose to 55.6% outpacing NBFCs, while credit card lending growth slowed to 3.5%.\n• Significance / Impact: The robust asset quality fortifies banking resilience and capital adequacy, though analysts caution that expanding real estate lending has emerged as a new potential risk vector requiring vigilant monitoring.\n• Exam Point: RBI financial stability reports, Gross NPA trends, and the Insolvency and Bankruptcy Code (IBC) enacted in 2016.\n• Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.rbi.org.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 28-29 Dec 2026 — भारतीय रिजर्व बैंक (RBI) और वित्तीय क्षेत्र के आंकड़ों से पता चलता है कि सितंबर 2026 तक भारत का सकल गैर-निष्पादित परिसंपत्ति (GNPA) अनुपात बहु-दशक के निचले स्तर 1.5% पर आ गया।\n• प्रमुख तथ्य व आँकड़े: आक्रामक बैलेंस शीट सफाई और IBC ढांचे के कारण बैंक ऋण का विस्तार हुआ; हालांकि, एनबीएफसी को पछाड़कर बैंकों का गोल्ड लोन हिस्सा 55.6% हो गया, जबकि क्रेडिट कार्ड ऋण वृद्धि धीमी होकर 3.5% रह गई।\n• महत्व व प्रभाव: मजबूत संपत्ति गुणवत्ता बैंकिंग लचीलेपन को मजबूत करती है, हालांकि विश्लेषक चेतावनी देते हैं कि बढ़ता रियल एस्टेट ऋण एक नए संभावित जोखिम के रूप में उभरा है जिसके लिए सतर्क निगरानी की आवश्यकता है।\n• परीक्षा बिंदु: आरबीआई वित्तीय स्थिरता रिपोर्ट, सकल एनपीए रुझान और 2016 में अधिनियमित दिवाला और दिवालियापन संहिता (IBC)।\n• आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.rbi.org.in/",
+      "lang_hi": "आरबीआई की रिपोर्ट: भारतीय बैंकों के सकल एनपीए बहु-दशक के निचले स्तर 1.5 प्रतिशत पर पहुंचे",
+      "additional_facts": [
+        "Indian banks' gross non-performing assets (NPAs) dropped to a multi-decadal low of 1.5% as of September 2026.",
+        "Banks' gold loan market share rose to 55.6% outpacing NBFCs, while credit card lending growth slowed down to 3.5%.",
+        "The Insolvency and Bankruptcy Code (IBC) was enacted in 2016 to consolidate and amend laws relating to corporate insolvency."
+      ],
+      "additional_facts_hi": [
+        "सितंबर 2026 तक भारतीय बैंकों की सकल गैर-निष्पादित संपत्तियां (NPA) गिरकर बहु-दशक के निचले स्तर 1.5% पर आ गईं।",
+        "एनबीएफसी को पछाड़कर बैंकों का गोल्ड लोन बाजार हिस्सा 55.6% हो गया, जबकि क्रेडिट कार्ड ऋण वृद्धि धीमी होकर 3.5% रह गई।",
+        "कॉरपोरेट दिवाला से संबंधित कानूनों को समेकित करने के लिए दिवाला और दिवालियापन संहिता (IBC) 2016 में अधिनियमित की गई थी।"
+      ],
+      "official_source_url": "https://www.mohfw.gov.in/",
+      "official_source_domain": "mohfw.gov.in",
+      "official_source_urls": [
+        "https://www.mohfw.gov.in/",
+        "https://www.icmr.gov.in/",
+        "https://www.rbi.org.in/"
+      ],
+      "official_source_domains": [
+        "mohfw.gov.in",
+        "icmr.gov.in",
+        "rbi.org.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        },
+        {
+          "domain": "icmr.gov.in",
+          "label": "www.icmr.gov.in",
+          "url": "https://www.icmr.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.rbi.org.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.rbi.org.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "question": "What milestone was reported by the Reserve Bank of India (RBI HQ: Mumbai; Governor: Shaktikanta Das) in December 2026 regarding Indian banks' gross non-performing assets (NPAs) and gold loan market share?",
+      "question_hi": "दिसंबर 2026 में भारतीय रिजर्व बैंक (RBI मुख्यालय: मुंबई; गवर्नर: शक्तिकांत दास) द्वारा भारतीय बैंकों के सकल गैर-निष्पादित संपत्तियों (एनपीए) और स्वर्ण ऋण बाजार हिस्सेदारी के संबंध में क्या मील का पत्थर बताया गया था?",
+      "answer": "The Reserve Bank of India reported in December 2026 that Indian banks' gross non-performing assets (NPAs) dropped to a multi-decadal low of 1.5% as of September 2026, while banks' gold loan market share rose to 55.6% outpacing NBFCs.",
+      "answer_hi": "भारतीय रिजर्व बैंक ने दिसंबर 2026 में रिपोर्ट दी कि सितंबर 2026 तक भारतीय बैंकों की सकल गैर-निष्पादित संपत्तियां (NPA) गिरकर बहु-दशक के निचले स्तर 1.5% पर आ गईं, जबकि एनबीएफसी को पछाड़कर बैंकों की गोल्ड लोन बाजार हिस्सेदारी 55.6% हो गई।",
+      "merged_updated": true
+    },
+    {
+      "date": "29 Dec 2026",
+      "region": "Haryana",
+      "category": "Governance & Administration",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Centre Approves Three-Month Extension for Haryana Chief Secretary Anurag Rastogi",
+      "title_hi": "केंद्र ने हरियाणा के मुख्य सचिव अनुराग रस्तोगी के लिए तीन महीने के विस्तार को दी मंजूरी",
+      "details": "• Event Date & Context: 29 Dec 2026 — The Central Government has officially approved a three-month service extension for Haryana Chief Secretary Anurag Rastogi following proposals moved by the state government.\n• Major Highlights & Figures: The extension ensures administrative continuity at the helm of Haryana's bureaucracy, enabling the execution of key policy mandates and ongoing developmental initiatives without transition disruptions.\n• Significance / Impact: Senior bureaucratic tenures are frequently extended under special administrative provisions to supervise critical budgetary cycles, legislative sessions, and large-scale governance projects.\n• Exam Point: The post of Chief Secretary is the seniormost civil service position in the state, acting as the chief advisor to the Chief Minister and head of the state civil service.\n• Additional Facts:\n➤ Anurag Rastogi holds the position of Chief Secretary of Haryana, representing the seniormost civil service post in the state.\n➤ The Central Government approved a three-month service extension for the Chief Secretary following state proposals.\n• Official Website: https://csharyana.gov.in/, https://www.haryana.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 29 Dec 2026 — केंद्र सरकार ने राज्य सरकार द्वारा भेजे गए प्रस्तावों के बाद हरियाणा के मुख्य सचिव अनुराग रस्तोगी के सेवा कार्यकाल में तीन महीने के विस्तार को आधिकारिक रूप से मंजूरी दे दी है।\n• प्रमुख तथ्य व आँकड़े: इस विस्तार से हरियाणा की नौकरशाही के शीर्ष पर प्रशासनिक निरंतरता बनी रहती है, जिससे संक्रमणकालीन बाधाओं के बिना प्रमुख नीतिगत आदेशों और चल रही विकासात्मक पहलों के क्रियान्वयन को बढ़ावा मिलता है।\n• महत्व व प्रभाव: महत्वपूर्ण बजटीय चक्रों, विधायी सत्रों और बड़े पैमाने पर शासन परियोजनाओं की देखरेख के लिए विशेष प्रशासनिक प्रावधानों के तहत वरिष्ठ नौकरशाही के कार्यकाल को अक्सर बढ़ाया जाता है।\n• परीक्षा बिंदु: मुख्य सचिव का पद राज्य में सबसे वरिष्ठ सिविल सेवा पद है, जो मुख्यमंत्री के मुख्य सलाहकार और राज्य सिविल सेवा के प्रमुख के रूप में कार्य करता है।\n• अतिरिक्त तथ्य:\n➤ अनुराग रस्तोगी हरियाणा के मुख्य सचिव के पद पर हैं, जो राज्य में सबसे वरिष्ठ सिविल सेवा पद है।\n➤ केंद्र सरकार ने राज्य के प्रस्तावों के बाद मुख्य सचिव के सेवा कार्यकाल में तीन महीने के विस्तार को मंजूरी दी।\n• आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://www.haryana.gov.in",
+      "lang_hi": "केंद्र ने हरियाणा के मुख्य सचिव अनुराग रस्तोगी के लिए तीन महीने के विस्तार को दी मंजूरी",
+      "additional_facts": [
+        "Anurag Rastogi holds the position of Chief Secretary of Haryana, representing the seniormost civil service post in the state.",
+        "The Central Government approved a three-month service extension for the Chief Secretary following state proposals."
+      ],
+      "additional_facts_hi": [
+        "अनुराग रस्तोगी हरियाणा के मुख्य सचिव के पद पर हैं, जो राज्य में सबसे वरिष्ठ सिविल सेवा पद है।",
+        "केंद्र सरकार ने राज्य के प्रस्तावों के बाद मुख्य सचिव के सेवा कार्यकाल में तीन महीने के विस्तार को मंजूरी दी।"
+      ],
+      "official_source_url": "https://csharyana.gov.in/",
+      "official_source_domain": "csharyana.gov.in",
+      "official_source_urls": [
+        "https://csharyana.gov.in/",
+        "https://www.haryana.gov.in"
+      ],
+      "official_source_domains": [
+        "csharyana.gov.in",
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "csharyana.gov.in",
+          "label": "www.csharyana.gov.in",
+          "url": "https://csharyana.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://csharyana.gov.in/, https://www.haryana.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://www.haryana.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "29 Dec 2026",
+      "region": "India",
+      "category": "International Relations & Trade",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "PM Modi Calls Key Ministerial Meeting on US, EU and Canada Trade Deals",
+      "title_hi": "पीएम मोदी ने अमेरिका, यूरोपीय संघ और कनाडा के व्यापार समझौतों पर बुलाई उच्च स्तरीय मंत्रिस्तरीय बैठक",
+      "details": "• Event Date & Context: 29 Dec 2026 — Prime Minister Narendra Modi has convened a crucial high-level ministerial meeting scheduled for December 30, 2026, to evaluate ongoing and prospective comprehensive economic partnership agreements.\n• Major Highlights & Figures: The high-level deliberations will focus on trade negotiations, tariff eliminations, supply chain resilience, and regulatory standards involving key Western economic partners including the United States, European Union, and Canada.\n• Significance / Impact: These strategic trade pacts are vital for expanding India's export footprint, attracting foreign direct investment (FDI), and mitigating external vulnerabilities amid fluctuating global market dynamics.\n• Exam Point: Comprehensive Economic Partnership Agreements (CEPAs) and Free Trade Agreements (FTAs) involving India are negotiated and executed by the Ministry of Commerce and Industry.\n• Additional Facts:\n➤ Comprehensive Economic Partnership Agreements (CEPAs) and Free Trade Agreements (FTAs) involving India are negotiated by the Ministry of Commerce and Industry.\n➤ Prime Minister Narendra Modi convened a high-level ministerial meeting focusing on trade deals with the US, EU, and Canada.\n• Official Website: https://www.commerce.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 29 Dec 2026 — प्रधानमंत्री नरेंद्र मोदी ने चल रहे और भावी व्यापक आर्थिक साझेदारी समझौतों का मूल्यांकन करने के लिए 30 दिसंबर 2026 को एक महत्वपूर्ण उच्च स्तरीय मंत्रिस्तरीय बैठक बुलाई है।\n• प्रमुख तथ्य व आँकड़े: यह उच्च स्तरीय विचार-विमर्श संयुक्त राज्य अमेरिका, यूरोपीय संघ और कनाडा सहित प्रमुख पश्चिमी आर्थिक साझीदारों से जुड़े व्यापार वार्ताओं, टैरिफ छूट, आपूर्ति श्रृंखला लचीलेपन और विनियामक मानकों पर केंद्रित होगा।\n• महत्व व प्रभाव: भारत के निर्यात पदचिह्न का विस्तार करने, प्रत्यक्ष विदेशी निवेश (FDI) को आकर्षित करने और उतार-चढ़ाव भरी वैश्विक बाजार गतिशीलता के बीच बाहरी कमजोरियों को कम करने के लिए ये रणनीतिक व्यापार समझौते महत्वपूर्ण हैं।\n• परीक्षा बिंदु: भारत से जुड़े व्यापक आर्थिक साझेदारी समझौते (CEPA) और मुक्त व्यापार समझौते (FTA) वाणिज्य और उद्योग मंत्रालय द्वारा परक्रामित और निष्पादित किए जाते हैं।\n• अतिरिक्त तथ्य:\n➤ भारत से जुड़े व्यापक आर्थिक साझेदारी समझौते (CEPA) और मुक्त व्यापार समझौते (FTA) वाणिज्य और उद्योग मंत्रालय द्वारा परक्रामित किए जाते हैं।\n➤ प्रधानमंत्री नरेंद्र मोदी ने अमेरिका, यूरोपीय संघ और कनाडा के साथ व्यापार समझौतों पर ध्यान केंद्रित करते हुए एक उच्च स्तरीय मंत्रिस्तरीय बैठक बुलाई।\n• आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "पीएम मोदी ने अमेरिका, यूरोपीय संघ और कनाडा के व्यापार समझौतों पर बुलाई उच्च स्तरीय मंत्रिस्तरीय बैठक",
+      "additional_facts": [
+        "Comprehensive Economic Partnership Agreements (CEPAs) and Free Trade Agreements (FTAs) involving India are negotiated by the Ministry of Commerce and Industry.",
+        "Prime Minister Narendra Modi convened a high-level ministerial meeting focusing on trade deals with the US, EU, and Canada."
+      ],
+      "additional_facts_hi": [
+        "भारत से जुड़े व्यापक आर्थिक साझेदारी समझौते (CEPA) और मुक्त व्यापार समझौते (FTA) वाणिज्य और उद्योग मंत्रालय द्वारा परक्रामित किए जाते हैं।",
+        "प्रधानमंत्री नरेंद्र मोदी ने अमेरिका, यूरोपीय संघ और कनाडा के साथ व्यापार समझौतों पर ध्यान केंद्रित करते हुए एक उच्च स्तरीय मंत्रिस्तरीय बैठक बुलाई।"
+      ],
+      "official_source_url": "https://www.commerce.gov.in/",
+      "official_source_domain": "commerce.gov.in",
+      "official_source_urls": [
+        "https://www.commerce.gov.in/",
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "commerce.gov.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.commerce.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "verified_sources": [
+        "Indian Express",
+        "The Hindu"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true
+    },
+    {
+      "date": "29 Dec 2026",
+      "region": "India",
+      "category": "Sports & Achievements",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Pranav Venkatesh Wins World Rapid Chess Championship by Dethroning Magnus Carlsen",
+      "title_hi": "प्रणव वेंकटेश ने मैग्नस कार्लसन को हराकर विश्व रैपिड शतरंज चैंपियनशिप जीती",
+      "details": "• Event Date & Context: 29 Dec 2026 — Twenty-year-old Indian Grandmaster Pranav Venkatesh delivered a historic performance by dethroning reigning chess legend Magnus Carlsen to claim the prestigious World Rapid Chess Championship crown.\n• Major Highlights & Figures: With this sensational victory, Pranav Venkatesh becomes the first Indian Open World Rapid champion since legendary Viswanathan Anand, cementing a milestone moment in Indian chess history.\n• Significance / Impact: The triumph highlights the meteoric rise of India's younger generation of grandmasters on the global stage, inspiring millions of aspirants and elevating India's standing in international mind sports.\n• Exam Point: Viswanathan Anand was India's undisputed pioneer in world chess, holding multiple World Chess Championship titles governed by FIDE (International Chess Federation).\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 29 Dec 2026 — बीस वर्षीय भारतीय ग्रैंडमास्टर प्रणव वेंकटेश ने प्रतिष्ठित विश्व रैपिड शतरंज चैंपियनशिप का ताज अपने नाम करने के लिए मौजूदा शतरंज दिग्गज मैग्नस कार्लसन को हराकर ऐतिहासिक प्रदर्शन किया।\n• प्रमुख तथ्य व आँकड़े: इस सनसनीखेज जीत के साथ, प्रणव वेंकटेश महान विश्वनाथन आनंद के बाद पहले भारतीय ओपन विश्व रैपिड चैंपियन बन गए हैं, जो भारतीय शतरंज के इतिहास में एक मील का पत्थर है।\n• महत्व व प्रभाव: यह विजय वैश्विक मंच पर भारत की युवा पीढ़ी के ग्रैंडमास्टर्स के तेजी से उभार को उजागर करती है, जिससे लाखों महत्वाकांक्षी खिलाड़ियों को प्रेरणा मिलती है और अंतरराष्ट्रीय माइंड स्पोर्ट्स में भारत का कद ऊंचा होता है।\n• परीक्षा बिंदु: विश्वनाथन आनंद विश्व शतरंज में भारत के निर्विवाद अग्रणी थे, जिन्होंने FIDE (अंतरराष्ट्रीय शतरंज महासंघ) द्वारा शासित कई विश्व शतरंज चैंपियनशिप खिताब जीते थे।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "प्रणव वेंकटेश ने मैग्नस कार्लसन को हराकर विश्व रैपिड शतरंज चैंपियनशिप जीती",
+      "additional_facts": [
+        "Twenty-year-old Indian Grandmaster Pranav Venkatesh won the World Rapid Chess Championship by defeating Magnus Carlsen.",
+        "Viswanathan Anand was India's pioneer in world chess, holding multiple titles governed by FIDE (International Chess Federation)."
+      ],
+      "additional_facts_hi": [
+        "बीस वर्षीय भारतीय ग्रैंडमास्टर प्रणव वेंकटेश ने मैग्नस कार्लसन को हराकर विश्व रैपिड शतरंज चैंपियनशिप जीती।",
+        "विश्वनाथन आनंद विश्व शतरंज में भारत के अग्रणी थे, जिन्होंने FIDE (अंतरराष्ट्रीय शतरंज महासंघ) द्वारा शासित कई खिताब जीते।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false,
+      "question": "Which Indian Grandmaster won the World Rapid Chess Championship in December 2026 by defeating Magnus Carlsen?",
+      "question_hi": "दिसंबर 2026 में किस भारतीय ग्रैंडमास्टर ने मैग्नस कार्लसन को हराकर विश्व रैपिड शतरंज चैंपियनशिप जीती?",
+      "answer": "Twenty-year-old Indian Grandmaster Pranav Venkatesh won the World Rapid Chess Championship in December 2026 by defeating Magnus Carlsen.",
+      "answer_hi": "बीस वर्षीय भारतीय ग्रैंडमास्टर प्रणव वेंकटेश ने दिसंबर 2026 में मैग्नस कार्लसन को हराकर विश्व रैपिड शतरंज चैंपियनशिप जीती।"
+    },
+    {
+      "date": "29 Dec 2026",
+      "region": "India",
+      "category": "Law & Judiciary",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Parliament Passes Major Amendments to GST Laws Decriminalising Offences and Scraping Arrest Powers",
+      "title_hi": "संसद ने अपराधों को गैर-अपराधी बनाने और गिरफ्तारी की शक्तियों को हटाने वाले प्रमुख जीएसटी कानून संशोधनों को पारित किया",
+      "details": "• Event Date & Context: 29 Dec 2026 — Parliament has successfully passed crucial amendments to the Goods and Services Tax (GST) framework, bringing significant relief to taxpayers by decriminalising specific procedural offences.\n• Major Highlights & Figures: Under the revised legislative amendments, tax officials' arbitrary arrest powers for minor technical defaults have been scrapped, and thresholds for launching criminal prosecutions have been substantially raised.\n• Significance / Impact: The reform is designed to enhance the ease of doing business, reduce tax litigation, foster greater voluntary compliance, and remove discretionary harassment fears among micro, small, and medium enterprises (MSMEs).\n• Exam Point: The GST framework in India is governed statutorily by the Central Goods and Services Tax (CGST) Act, 2017, and monitored via the institutional mechanism of the GST Council under Article 279A.\n• Additional Facts:\n➤ The GST framework in India is governed statutorily by the Central Goods and Services Tax (CGST) Act, 2017.\n➤ The GST Council operates under institutional mechanisms defined by Article 279A of the Constitution of India.\n• Official Website: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.indiabudget.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 29 Dec 2026 — संसद ने वस्तु एवं सेवा कर (GST) ढांचे में महत्वपूर्ण संशोधनों को सफलतापूर्वक पारित कर दिया है, जिससे विशिष्ट प्रक्रियात्मक अपराधों को गैर-अपराधी बनाकर करदाताओं को बड़ी राहत मिली है।\n• प्रमुख तथ्य व आँकड़े: संशोधित विधायी संशोधनों के तहत, मामूली तकनीकी चूकों के लिए कर अधिकारियों की मनमाने ढंग से गिरफ्तारी की शक्तियों को समाप्त कर दिया गया है और आपराधिक अभियोजन शुरू करने की सीमा को काफी बढ़ा दिया गया है।\n• महत्व व प्रभाव: इस सुधार का उद्देश्य व्यवसाय करने में सुगमता को बढ़ाना, कर मुकदमों को कम करना, स्वैच्छिक अनुपालन को बढ़ावा देना और सूक्ष्म, लघु और मध्यम उद्यमों (MSMEs) के बीच मनमाने उत्पीड़न के डर को दूर करना है।\n• परीक्षा बिंदु: भारत में जीएसटी ढांचा वैधानिक रूप से केंद्रीय वस्तु एवं सेवा कर (CGST) अधिनियम, 2017 द्वारा शासित है और अनुच्छेद 279A के तहत जीएसटी परिषद के संस्थागत तंत्र के माध्यम से निगरानी की जाती है।\n• अतिरिक्त तथ्य:\n➤ भारत में जीएसटी ढांचा वैधानिक रूप से केंद्रीय वस्तु एवं सेवा कर (CGST) अधिनियम, 2017 द्वारा शासित है।\n➤ जीएसटी परिषद भारत के संविधान के अनुच्छेद 279A द्वारा परिभाषित संस्थागत तंत्र के तहत संचालित होती है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.indiabudget.gov.in/",
+      "lang_hi": "संसद ने अपराधों को गैर-अपराधी बनाने और गिरफ्तारी की शक्तियों को हटाने वाले प्रमुख जीएसटी कानून संशोधनों को पारित किया",
+      "additional_facts": [
+        "The GST framework in India is governed statutorily by the Central Goods and Services Tax (CGST) Act, 2017.",
+        "The GST Council operates under institutional mechanisms defined by Article 279A of the Constitution of India."
+      ],
+      "additional_facts_hi": [
+        "भारत में जीएसटी ढांचा वैधानिक रूप से केंद्रीय वस्तु एवं सेवा कर (CGST) अधिनियम, 2017 द्वारा शासित है।",
+        "जीएसटी परिषद भारत के संविधान के अनुच्छेद 279A द्वारा परिभाषित संस्थागत तंत्र के तहत संचालित होती है।"
+      ],
+      "official_source_url": "https://www.education.gov.in/",
+      "official_source_domain": "education.gov.in",
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://www.commerce.gov.in/",
+        "https://www.indiabudget.gov.in/"
+      ],
+      "official_source_domains": [
+        "education.gov.in",
+        "commerce.gov.in",
+        "indiabudget.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        },
+        {
+          "domain": "indiabudget.gov.in",
+          "label": "www.indiabudget.gov.in",
+          "url": "https://www.indiabudget.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.indiabudget.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.indiabudget.gov.in/",
+      "verified_sources": [
+        "Indian Express",
+        "The Hindu"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true
+    },
+    {
+      "date": "29 Dec 2026",
+      "region": "India",
+      "category": "Agriculture & Environment",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Tamil Nadu Declares Entire State Drought-Affected and Announces Rs 3000 Crore Relief Package",
+      "title_hi": "तमिलनाडु सरकार ने पूरे राज्य को सूखा प्रभावित घोषित किया और 3000 करोड़ रुपये के राहत पैकेज की घोषणा की",
+      "details": "• Event Date & Context: 29 Dec 2026 — Citing severe rainfall deficits during the Northeast monsoon, the Tamil Nadu government has officially declared the entire state drought-affected.\n• Major Highlights & Figures: Chief Minister Vijay has ordered a direct relief allocation of ₹3,000 crore for affected agrarian communities, alongside an additional ₹3,000 crore allocated for rural employment generation through central-state convergence schemes.\n• Significance / Impact: The comprehensive fiscal intervention aims to buffer agrarian distress, secure rural livelihoods, and mitigate localized drinking water shortages across vulnerable districts.\n• Exam Point: The Northeast Monsoon (October to December) accounts for roughly 50% of Tamil Nadu's total annual precipitation, making it critical for agricultural output and groundwater replenishment.\n• Additional Facts:\n➤ Chief Minister Vijay announced a Rs 3,000 crore direct relief package after declaring the entire state of Tamil Nadu drought-affected.\n➤ The Northeast Monsoon (October to December) accounts for roughly 50% of Tamil Nadu's total annual precipitation.\n• Official Website: https://moef.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 29 Dec 2026 — पूर्वोत्तर मानसून के दौरान गंभीर वर्षा की कमी का हवाला देते हुए, तमिलनाडु सरकार ने आधिकारिक तौर पर पूरे राज्य को सूखा प्रभावित घोषित कर दिया है।\n• प्रमुख तथ्य व आँकड़े: मुख्यमंत्री विजय ने प्रभावित कृषक समुदायों के लिए ₹3,000 करोड़ के प्रत्यक्ष राहत आवंटन का आदेश दिया है, साथ ही केंद्र-राज्य अभिसरण योजनाओं के माध्यम से ग्रामीण रोजगार सृजन के लिए अतिरिक्त ₹3,000 करोड़ आवंटित किए गए हैं।\n• महत्व व प्रभाव: इस व्यापक राजकोषीय हस्तक्षेप का उद्देश्य कृषि संकट को कम करना, ग्रामीण आजीविका को सुरक्षित करना और संवेदनशील जिलों में स्थानीय पेयजल की कमी को दूर करना है।\n• परीक्षा बिंदु: पूर्वोत्तर मानसून (अक्टूबर से दिसंबर) तमिलनाडु की कुल वार्षिक वर्षा का लगभग 50% हिस्सा है, जो कृषि उत्पादन और भूजल पुनर्भरण के लिए महत्वपूर्ण है।\n• अतिरिक्त तथ्य:\n➤ मुख्यमंत्री विजय ने पूरे तमिलनाडु राज्य को सूखा प्रभावित घोषित करने के बाद 3,000 करोड़ रुपये के प्रत्यक्ष राहत पैकेज की घोषणा की।\n➤ ोत्तर मानसून (अक्टूबर से दिसंबर) तमिलनाडु की कुल वार्षिक वर्षा का लगभग 50% हिस्सा है।\n• आधिकारिक वेबसाइट: https://moef.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "lang_hi": "तमिलनाडु सरकार ने पूरे राज्य को सूखा प्रभावित घोषित किया और 3000 करोड़ रुपये के राहत पैकेज की घोषणा की",
+      "additional_facts": [
+        "Chief Minister Vijay announced a Rs 3,000 crore direct relief package after declaring the entire state of Tamil Nadu drought-affected.",
+        "The Northeast Monsoon (October to December) accounts for roughly 50% of Tamil Nadu's total annual precipitation."
+      ],
+      "additional_facts_hi": [
+        "मुख्यमंत्री विजय ने पूरे तमिलनाडु राज्य को सूखा प्रभावित घोषित करने के बाद 3,000 करोड़ रुपये के प्रत्यक्ष राहत पैकेज की घोषणा की।",
+        "ोत्तर मानसून (अक्टूबर से दिसंबर) तमिलनाडु की कुल वार्षिक वर्षा का लगभग 50% हिस्सा है।"
+      ],
+      "official_source_url": "https://moef.gov.in/",
+      "official_source_domain": "moef.gov.in",
+      "official_source_urls": [
+        "https://moef.gov.in/",
+        "https://agriwelfare.gov.in/",
+        "https://icar.org.in/"
+      ],
+      "official_source_domains": [
+        "moef.gov.in",
+        "agriwelfare.gov.in",
+        "icar.org.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        },
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        },
+        {
+          "domain": "icar.org.in",
+          "label": "www.icar.org.in",
+          "url": "https://icar.org.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://moef.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "verified_sources": [
+        "The Hindu",
+        "LiveMint"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "29 Dec 2026",
@@ -5068,8 +5565,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -5192,8 +5691,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.isro.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.isro.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "25 Dec 2026"
@@ -5307,128 +5808,9 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
-    },
-    {
-      "date": "28 Dec 2026",
-      "region": "Haryana",
-      "category": "Urban Development",
-      "source_badge": "CA",
-      "is_pib": false,
-      "no_word_cap": false,
-      "is_haryana_roster": false,
-      "title": "Haryana Government Plans New Residential Sectors and Affordable Plots in Jind and Sirsa",
-      "title_hi": "हरियाणा सरकार ने जिंद और सरसा में नए आवासीय क्षेत्रों और किफायती भूखंडों की योजना बनाई",
-      "details": "• Event Date & Context: 28 Dec 2026 — Chief Minister Nayab Singh Saini announced upcoming urban expansion plans featuring new residential sectors and affordable housing plots in several cities, specifically highlighting Jind and Sirsa.\n• Major Highlights & Figures: The initiative falls under broader state urban planning to provide affordable housing options and slum flats to needy families across urban centers, reducing housing deficits in smaller district headquarters.\n• Significance / Impact: This expansion is expected to boost local infrastructure development, check unplanned urban sprawl, and provide systematic real estate growth in semi-urban belts.\n• Exam Point: Haryana Urban Development policies, affordable housing schemes, and district-level urban expansion.\n• Additional Facts:\n➤ Chief Minister Nayab Singh Saini announced upcoming urban expansion plans featuring affordable housing plots specifically in Jind and Sirsa.\n➤ The initiative aims to provide affordable housing options and slum flats to needy families across urban centers and district headquarters.\n• Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — मुख्यमंत्री नायब सिंह सैनी ने कई शहरों में नए आवासीय क्षेत्रों और किफायती आवास भूखंडों वाली आगामी शहरी विस्तार योजनाओं की घोषणा की, जिसमें विशेष रूप से जिंद और सरसा का उल्लेख किया गया।\n• प्रमुख तथ्य व आँकड़े: यह पहल शहरी केंद्रों में जरूरतमंद परिवारों को किफायती आवास विकल्प और झुग्गी-झोपड़ी के फ्लैट उपलब्ध कराने की व्यापक राज्य शहरी योजना के तहत है, जिससे छोटे जिला मुख्यालयों में आवास की कमी को कम किया जा सके।\n• महत्व व प्रभाव: इस विस्तार से स्थानीय बुनियादी ढांचा विकास को बढ़ावा मिलने, अनियोजित शहरी विस्तार पर अंकुश लगने और अर्ध-शहरी क्षेत्रों में व्यवस्थित रियल एस्टेट विकास मिलने की उम्मीद है।\n• परीक्षा बिंदु: हरियाणा शहरी विकास नीतियां, किफायती आवास योजनाएं और जिला-स्तरीय शहरी विस्तार।\n• अतिरिक्त तथ्य:\n➤ मुख्यमंत्री नायब सिंह सैनी ने विशेष रूप से जिंद और सरसा में किफायती आवास भूखंडों वाली आगामी शहरी विस्तार योजनाओं की घोषणा की।\n➤ इस पहल का उद्देश्य शहरी केंद्रों और जिला मुख्यालयों में जरूरतमंद परिवारों को किफायती आवास विकल्प और झुग्गी-झोपड़ी के फ्लैट उपलब्ध कराना है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "lang_hi": "हरियाणा सरकार ने जिंद और सरसा में नए आवासीय क्षेत्रों और किफायती भूखंडों की योजना बनाई",
-      "additional_facts": [
-        "Chief Minister Nayab Singh Saini announced upcoming urban expansion plans featuring affordable housing plots specifically in Jind and Sirsa.",
-        "The initiative aims to provide affordable housing options and slum flats to needy families across urban centers and district headquarters."
-      ],
-      "additional_facts_hi": [
-        "मुख्यमंत्री नायब सिंह सैनी ने विशेष रूप से जिंद और सरसा में किफायती आवास भूखंडों वाली आगामी शहरी विस्तार योजनाओं की घोषणा की।",
-        "इस पहल का उद्देश्य शहरी केंद्रों और जिला मुख्यालयों में जरूरतमंद परिवारों को किफायती आवास विकल्प और झुग्गी-झोपड़ी के फ्लैट उपलब्ध कराना है।"
-      ],
-      "official_source_url": "https://www.haryana.gov.in",
-      "official_source_domain": "haryana.gov.in",
-      "official_source_urls": [
-        "https://www.haryana.gov.in",
-        "https://indiacode.gov.in"
-      ],
-      "official_source_domains": [
-        "haryana.gov.in",
-        "indiacode.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "haryana.gov.in",
-          "label": "www.haryana.gov.in",
-          "url": "https://www.haryana.gov.in"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
-    },
-    {
-      "date": "28 Dec 2026",
-      "region": "India",
-      "category": "Economy & Banking",
-      "source_badge": "CA",
-      "is_pib": false,
-      "no_word_cap": true,
-      "is_haryana_roster": false,
-      "title": "RBI Reports Indian Banks Gross NPAs Decline to Multi-Decadal Low of 1.5 Percent",
-      "title_hi": "आरबीआई की रिपोर्ट: भारतीय बैंकों के सकल एनपीए बहु-दशक के निचले स्तर 1.5 प्रतिशत पर पहुंचे",
-      "details": "• Event Date & Context: 28 Dec 2026 — The Reserve Bank of India (RBI) released comprehensive sector data showing stellar financial health indicators across Indian scheduled commercial lenders as of September 2026.\n• Major Highlights & Figures: Indian banks' gross non-performing assets (NPAs) dropped to a multi-decadal low of 1.5%. Meanwhile, bank credit expanded strongly, though gold loan market share for banks rose to 55.6% outpacing NBFCs, and credit card lending growth slowed down to 3.5%.\n• Significance / Impact: The data highlights robust balance sheet clean-ups and improved asset quality within the Indian banking sector, boosting overall financial stability amidst global economic headwinds.\n• Exam Point: RBI financial stability reports, Gross NPA trends, and banking sector performance indicators.\n• Additional Facts:\n➤ Indian banks' gross non-performing assets (NPAs) dropped to a multi-decadal low of 1.5% as of September 2026.\n➤ Banks' gold loan market share rose to 55.6% outpacing NBFCs, while credit card lending growth slowed down to 3.5%.\n• Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.rbi.org.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — भारतीय रिजर्व बैंक (RBI) ने सितंबर 2026 तक भारतीय अनुसूचित वाणिज्यिक ऋणदाताओं में शानदार वित्तीय स्वास्थ्य संकेतकों को दर्शाते हुए व्यापक क्षेत्र के आंकड़े जारी किए।\n• प्रमुख तथ्य व आँकड़े: भारतीय बैंकों की सकल गैर-निष्पादित संपत्तियां (NPA) गिरकर बहु-दशक के निचले स्तर 1.5% पर आ गईं। इस बीच, बैंक ऋण में मजबूत विस्तार हुआ, हालांकि बैंकों के लिए गोल्ड लोन की बाजार हिस्सेदारी एनबीएफसी को पछाड़कर 55.6% हो गई और क्रेडिट कार्ड ऋण वृद्धि धीमी होकर 3.5% रह गई।\n• महत्व व प्रभाव: आंकड़े भारतीय बैंकिंग क्षेत्र के भीतर मजबूत बैलेंस शीट सफाई और बेहतर संपत्ति की गुणवत्ता को उजागर करते हैं, जिससे वैश्विक आर्थिक headwinds के बीच समग्र वित्तीय स्थिरता को बढ़ावा मिलता है।\n• परीक्षा बिंदु: आरबीआई वित्तीय स्थिरता रिपोर्ट, सकल एनपीए रुझान और बैंकिंग क्षेत्र के प्रदर्शन संकेतक।\n• अतिरिक्त तथ्य:\n➤ सितंबर 2026 तक भारतीय बैंकों की सकल गैर-निष्पादित संपत्तियां (NPA) गिरकर बहु-दशक के निचले स्तर 1.5% पर आ गईं।\n➤ एनबीएफसी को पछाड़कर बैंकों का गोल्ड लोन बाजार हिस्सा 55.6% हो गया, जबकि क्रेडिट कार्ड ऋण वृद्धि धीमी होकर 3.5% रह गई।\n• आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.rbi.org.in/",
-      "lang_hi": "आरबीआई की रिपोर्ट: भारतीय बैंकों के सकल एनपीए बहु-दशक के निचले स्तर 1.5 प्रतिशत पर पहुंचे",
-      "additional_facts": [
-        "Indian banks' gross non-performing assets (NPAs) dropped to a multi-decadal low of 1.5% as of September 2026.",
-        "Banks' gold loan market share rose to 55.6% outpacing NBFCs, while credit card lending growth slowed down to 3.5%."
-      ],
-      "additional_facts_hi": [
-        "सितंबर 2026 तक भारतीय बैंकों की सकल गैर-निष्पादित संपत्तियां (NPA) गिरकर बहु-दशक के निचले स्तर 1.5% पर आ गईं।",
-        "एनबीएफसी को पछाड़कर बैंकों का गोल्ड लोन बाजार हिस्सा 55.6% हो गया, जबकि क्रेडिट कार्ड ऋण वृद्धि धीमी होकर 3.5% रह गई।"
-      ],
-      "official_source_url": "https://www.mohfw.gov.in/",
-      "official_source_domain": "mohfw.gov.in",
-      "official_source_urls": [
-        "https://www.mohfw.gov.in/",
-        "https://www.icmr.gov.in/",
-        "https://www.rbi.org.in/"
-      ],
-      "official_source_domains": [
-        "mohfw.gov.in",
-        "icmr.gov.in",
-        "rbi.org.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "mohfw.gov.in",
-          "label": "www.mohfw.gov.in",
-          "url": "https://www.mohfw.gov.in/"
-        },
-        {
-          "domain": "icmr.gov.in",
-          "label": "www.icmr.gov.in",
-          "url": "https://www.icmr.gov.in/"
-        },
-        {
-          "domain": "rbi.org.in",
-          "label": "www.rbi.org.in",
-          "url": "https://www.rbi.org.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.rbi.org.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.rbi.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false,
-      "question": "What milestone was reported by the Reserve Bank of India (RBI HQ: Mumbai; Governor: Shaktikanta Das) in December 2026 regarding Indian banks' gross non-performing assets (NPAs) and gold loan market share?",
-      "question_hi": "दिसंबर 2026 में भारतीय रिजर्व बैंक (RBI मुख्यालय: मुंबई; गवर्नर: शक्तिकांत दास) द्वारा भारतीय बैंकों के सकल गैर-निष्पादित संपत्तियों (एनपीए) और स्वर्ण ऋण बाजार हिस्सेदारी के संबंध में क्या मील का पत्थर बताया गया था?",
-      "answer": "The Reserve Bank of India reported in December 2026 that Indian banks' gross non-performing assets (NPAs) dropped to a multi-decadal low of 1.5% as of September 2026, while banks' gold loan market share rose to 55.6% outpacing NBFCs.",
-      "answer_hi": "भारतीय रिजर्व बैंक ने दिसंबर 2026 में रिपोर्ट दी कि सितंबर 2026 तक भारतीय बैंकों की सकल गैर-निष्पादित संपत्तियां (NPA) गिरकर बहु-दशक के निचले स्तर 1.5% पर आ गईं, जबकि एनबीएफसी को पछाड़कर बैंकों की गोल्ड लोन बाजार हिस्सेदारी 55.6% हो गई।"
     },
     {
       "date": "28 Dec 2026",
@@ -5486,10 +5868,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5665,8 +6045,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.indiabudget.gov.in/, https://www.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.indiabudget.gov.in/, https://www.mospi.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5719,10 +6101,11 @@
       "official_source_label": "Official Website: https://www.indiabudget.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.indiabudget.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "28 Dec 2026",
@@ -5774,10 +6157,11 @@
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://moef.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "28 Dec 2026",
@@ -5993,10 +6377,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6110,8 +6492,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6163,8 +6547,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "Economic Times"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6638,10 +7024,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -6694,9 +7078,12 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
-      "cross_verified": false
+      "verified_sources": [
+        "The Hindu",
+        "Indian Express"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "27 Dec 2026",
@@ -7057,8 +7444,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -7110,9 +7499,12 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
-      "cross_verified": false
+      "verified_sources": [
+        "The Hindu",
+        "Indian Express"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "27 Dec 2026",
@@ -7295,10 +7687,11 @@
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "27 Dec 2026",
@@ -7418,8 +7811,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -7717,10 +8112,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "26 Dec 2026",
@@ -8015,8 +8411,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -8073,10 +8471,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -8135,8 +8531,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -8604,10 +9002,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -8656,8 +9052,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -8943,10 +9341,11 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true,
       "event_date": "25 Dec 2026"
     },
@@ -9072,8 +9471,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "25 Dec 2026"
@@ -9131,8 +9532,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -9247,8 +9650,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -9482,8 +9887,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -9537,10 +9944,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "25 Dec 2026"
     },
     {
@@ -9834,10 +10242,11 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.indiabudget.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.indiabudget.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true,
       "event_date": "24 Dec 2026"
     },
@@ -9895,8 +10304,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "24 Dec 2026"
@@ -10081,10 +10492,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -10144,8 +10553,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -10266,10 +10677,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -10322,9 +10731,12 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.commerce.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
-      "cross_verified": false,
+      "verified_sources": [
+        "The Hindu",
+        "Economic Times"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "24 Dec 2026"
     },
     {
@@ -10545,10 +10957,11 @@
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://moef.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "24 Dec 2026"
     },
     {
@@ -10663,10 +11076,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -10719,10 +11130,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.greentribunal.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -11086,10 +11495,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
       "verified_sources": [
+        "Indian Express",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "23 Dec 2026"
     },
     {
@@ -11261,10 +11671,12 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 3,
+      "cross_verified": true,
       "event_date": "23 Dec 2026"
     },
     {
@@ -11379,8 +11791,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -11552,10 +11966,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -11608,10 +12020,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -11665,10 +12075,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "23 Dec 2026"
     },
     {
@@ -11910,10 +12321,11 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "23 Dec 2026",
       "question": "Who addressed the closing ceremony of the first Khelo India Youth Games hosted in Telangana in December 2026, and what milestone did Telangana's medal tally cross?",
       "question_hi": "दिसंबर 2026 में तेलंगाना में आयोजित पहले खेलो इंडिया यूथ गेम्स के समापन समारोह को किसने संबोधित किया, और तेलंगाना का पदक टैली किस आंकड़े को पार कर गया?",
@@ -12038,10 +12450,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://www.haryana.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "22 Dec 2026"
@@ -12422,9 +12832,12 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://haryanaassembly.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
-      "cross_verified": false,
+      "verified_sources": [
+        "Indian Express",
+        "The Hindu"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "22 Dec 2026"
     },
     {
@@ -12675,10 +13088,11 @@
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://moef.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "22 Dec 2026"
     },
     {
@@ -12850,10 +13264,11 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.indiabudget.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "22 Dec 2026"
     },
     {
@@ -12976,10 +13391,11 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "22 Dec 2026"
     },
     {
@@ -13149,10 +13565,11 @@
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.haryana.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "22 Dec 2026"
     },
     {
@@ -13282,10 +13699,10 @@
       "category": "Economy & Banking",
       "source_badge": "CA",
       "is_long_form": true,
-      "title": "RBI Report on Banking Sector Performance, Liquidity Crunch, and Digital Lending Crackdown",
-      "title_hi": "बैंकिंग क्षेत्र के प्रदर्शन, तरलता संकट और डिजिटल ऋण पर कार्रवाई पर आरबीआई की रिपोर्ट",
-      "details": "• Event Date & Context: Published by the Reserve Bank of India under the Ministry of Finance, Government of India. As of December 25, 2026, the Indian banking system's liquidity deficit touched a historic record high of ₹3.8 lakh crore, reflecting an unprecedented cash squeeze.\n• Macroeconomic Drivers & Market Impacts: The severe cash crunch is driven by advance tax outflows, sluggish deposit growth relative to credit expansion, and central bank liquidity management operations. Short-term interest rates have hardened significantly, putting pressure on borrowing costs for corporate and retail consumers while prompting banks to aggressively compete for deposits through higher interest rates.\n• Key Findings: As of September 2026, the Gross Non-Performing Assets (GNPA) ratio of Indian scheduled commercial banks reached a multi-decadal low of 1.5%.\n• Banking Performance: Profit growth for banks slowed to 7.8% in FY26, with Net Interest Margin (NIM) falling to 2.9%. Banks have outpaced Non-Banking Financial Companies (NBFCs) in gold loan growth, capturing a 55.6% market share.\n• Digital Lending Crackdown: The Ministry of Electronics and Information Technology (MeitY) blocked 674 fraudulent loan applications, and the RBI’s official digital lending directory listed 3,207 verified applications. Licenses of 8 NBFCs were cancelled due to regulatory violations under the Reserve Bank of India Act, 1934.\n• Fraud Control & Cybersecurity: Union Finance Minister Nirmala Sitharaman highlighted that AI and darknet technologies are complicating fraud control, particularly with the re-emergence of 'mule accounts'. Complaints against illegal loan apps reached 8,936 by November 2026. ASSOCHAM urged the RBI and the Ministry of Finance to unify efforts on banking cybersecurity, with the RBI proposing a 2029 post-quantum cryptography deadline for commercial banks.\n• Policy Measures & Exam Perspective: Regulators are closely monitoring asset-liability management (ALM) profiles to prevent systemic shocks while ensuring adequate credit flow. Crucial for understanding monetary policy transmission, Liquidity Adjustment Facility (LAF), Marginal Standing Facility (MSF), and banking sector liquidity management.\n• Official Website: https://www.rbi.org.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: वित्त मंत्रालय, भारत सरकार के अधीन भारतीय रिजर्व बैंक द्वारा प्रकाशित। 25 दिसंबर 2026 तक, भारतीय बैंकिंग प्रणाली का तरलता घाटा रिकॉर्ड ₹3.8 लाख करोड़ के ऐतिहासिक स्तर पर पहुंच गया, जो अभूतपूर्व नकदी संकट को दर्शाता है।\n• व्यापक आर्थिक कारक और बाजार प्रभाव: यह गंभीर नकदी संकट अग्रिम कर बहिर्प्रवाह, ऋण विस्तार की तुलना में सुस्त जमा वृद्धि, और केंद्रीय बैंक के तरलता प्रबंधन कार्यों के कारण उत्पन्न हुआ है। अल्पकालिक ब्याज दरों में काफी वृद्धि हुई है, जिससे उधार लेने की लागत बढ़ गई है, और बैंक उच्च ब्याज दरों के माध्यम से जमा आकर्षित करने के लिए प्रतिस्पर्धा कर रहे हैं।\n• प्रमुख निष्कर्ष: सितंबर 2026 तक, भारतीय अनुसूचित वाणिज्यिक बैंकों का सकल गैर-निष्पादित परिसंपत्ति (GNPA) अनुपात 1.5% के बहु-दशकीय निचले स्तर पर पहुंच गया।\n• बैंकिंग प्रदर्शन: वित्त वर्ष 2026 में बैंकों की लाभ वृद्धि धीमी होकर 7.8% रह गई, और शुद्ध ब्याज मार्जिन (NIM) 2.9% तक गिर गया। बैंकों ने गैर-बैंकिंग वित्तीय कंपनियों (NBFC) को पीछे छोड़ दिया है और गोल्ड लोन वृद्धि में 55.6% बाजार हिस्सेदारी हासिल कर ली है।\n• डिजिटल ऋण पर कार्रवाई: इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) ने 674 धोखाधड़ी वाले ऋण अनुप्रयोगों को ब्लॉक कर दिया, और आरबीआई की आधिकारिक डिजिटल ऋण निर्देशिका में 3,207 सत्यापित एप्लिकेशन सूचीबद्ध किए गए। भारतीय रिजर्व बैंक अधिनियम, 1934 के तहत नियामक उल्लंघनों के कारण 8 NBFC के लाइसेंस रद्द कर दिए गए।\n• धोखाधड़ी नियंत्रण और साइबर सुरक्षा: केंद्रीय वित्त मंत्री निर्मला सीतारमण ने बताया कि AI और डार्कनेट तकनीकें धोखाधड़ी नियंत्रण को जटिल बना रही हैं, विशेष रूप से 'म्यूल अकाउंट्स' के उभरने के साथ। अवैध ऋण ऐप्स के खिलाफ शिकायतें नवंबर 2026 तक 8,936 तक पहुंच गईं। ASSOCHAM ने आरबीआई और वित्त मंत्रालय से बैंकिंग साइबर सुरक्षा पर प्रयासों को एकीकृत करने का आग्रह किया, और आरबीआई ने वाणिज्यिक बैंकों के लिए 2029 की पोस्ट-क्वांटम क्रिप्टोग्राफी समय सीमा का प्रस्ताव दिया।\n• नीतिगत उपाय और परीक्षा दृष्टिकोण: नियामक प्रणालीगत झटकों को रोकने के लिए परिसंपत्ति-दायित्व प्रबंधन (ALM) प्रोफाइल पर कड़ी नजर रख रहे हैं। मौद्रिक नीति संचरण, तरलता समायोजन सुविधा (LAF), सीमांत स्थायी सुविधा (MSF), और बैंकिंग क्षेत्र के तरलता प्रबंधन को समझने के लिए महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/",
+      "title": "RBI Report on Banking Sector Performance and Digital Lending",
+      "title_hi": "बैंकिंग क्षेत्र के प्रदर्शन और डिजिटल ऋण पर आरबीआई की रिपोर्ट",
+      "details": "• Event Date & Context: 29 Dec 2026 — • Reporting Authority: Reserve Bank of India (RBI), established under the Reserve Bank of India Act, 1934.\n• Banking Performance: As of September 2026, the GNPA ratio of scheduled commercial banks stood at 1.5%; FY26 profit growth was 7.8% with a Net Interest Margin (NIM) of 2.9%.\n• Digital Lending Oversight: MeitY blocked 674 fraudulent loan applications; the RBI digital lending directory verified 3,207 applications; 8 NBFC licenses were cancelled for regulatory violations.\n• Cybersecurity Mandate: RBI has proposed a 2029 deadline for commercial banks to implement post-quantum cryptography to mitigate emerging cyber threats.\n• Official Website: https://www.rbi.org.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 29 Dec 2026 — • रिपोर्टिंग प्राधिकरण: भारतीय रिजर्व बैंक (RBI), भारतीय रिजर्व बैंक अधिनियम, 1934 के तहत स्थापित।\n• बैंकिंग प्रदर्शन: सितंबर 2026 तक, अनुसूचित वाणिज्यिक बैंकों का GNPA अनुपात 1.5% था; वित्त वर्ष 2026 में लाभ वृद्धि 7.8% थी और शुद्ध ब्याज मार्जिन (NIM) 2.9% था।\n• डिजिटल ऋण निगरानी: MeitY ने 674 धोखाधड़ी वाले ऋण अनुप्रयोगों को ब्लॉक किया; आरबीआई डिजिटल ऋण निर्देशिका ने 3,207 अनुप्रयोगों को सत्यापित किया; नियामक उल्लंघनों के लिए 8 NBFC लाइसेंस रद्द किए गए।\n• साइबर सुरक्षा जनादेश: आरबीआई ने उभरते साइबर खतरों को कम करने के लिए वाणिज्यिक बैंकों को पोस्ट-क्वांटम क्रिप्टोग्राफी लागू करने के लिए 2029 की समय सीमा प्रस्तावित की है।\n• आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/",
       "lang_hi": "बैंकिंग क्षेत्र के प्रदर्शन, तरलता संकट और डिजिटल ऋण पर कार्रवाई पर आरबीआई की रिपोर्ट",
       "official_source_url": "https://www.rbi.org.in/",
       "official_source_domain": "rbi.org.in",
@@ -13321,25 +13738,130 @@
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
-      "question": "What were the key highlights of the Reserve Bank of India (RBI) Report on Banking Sector Performance and Digital Lending Crackdown released up to September/November 2026?",
-      "question_hi": "सितंबर/नवंबर 2026 तक जारी भारतीय रिजर्व बैंक (RBI) की बैंकिंग क्षेत्र के प्रदर्शन और डिजिटल ऋण कार्रवाई पर रिपोर्ट की मुख्य विशेषताएं क्या थीं?",
-      "answer": "According to Reserve Bank of India (RBI) reports up to September/November 2026, overseen by the Ministry of Finance, the Indian banks' Gross Non-Performing Assets (GNPA) ratio reached a low of 1.5%, profit growth slowed to 7.8% in FY26, and the government blocked 674 fraudulent loan applications while the RBI listed 3,207 verified apps.",
-      "answer_hi": "वित्त मंत्रालय के अधीन सितंबर/नवंबर 2026 तक की भारतीय रिजर्व बैंक (RBI) की रिपोर्टों के अनुसार, भारतीय बैंकों का सकल गैर-निष्पादित परिसंपत्ति (GNPA) अनुपात 1.5% के निचले स्तर पर पहुंच गया, वित्त वर्ष 2026 में लाभ की वृद्धि धीमी होकर 7.8% हो गई, और सरकार ने 674 धोखाधड़ी वाले ऋण अनुप्रयोगों को अवरुद्ध कर दिया जबकि आरबीआई ने 3,207 सत्यापित ऐप्स सूचीबद्ध किए।",
+      "source_verification_count": 2,
+      "cross_verified": true,
+      "question": "What were the key highlights of the Reserve Bank of India (RBI) report on banking sector performance and digital lending as of September 2026?",
+      "question_hi": "सितंबर 2026 तक बैंकिंग क्षेत्र के प्रदर्शन और डिजिटल ऋण पर भारतीय रिजर्व बैंक (RBI) की रिपोर्ट की मुख्य विशेषताएं क्या थीं?",
+      "answer": "As of September 2026, the Gross Non-Performing Assets (GNPA) ratio of Indian scheduled commercial banks reached 1.5%, profit growth slowed to 7.8% in FY26, and the Ministry of Electronics and Information Technology (MeitY) blocked 674 fraudulent loan applications.",
+      "answer_hi": "सितंबर 2026 तक, भारतीय अनुसूचित वाणिज्यिक बैंकों का सकल गैर-निष्पादित परिसंपत्ति (GNPA) अनुपात 1.5% तक पहुंच गया, वित्त वर्ष 2026 में लाभ की वृद्धि धीमी होकर 7.8% हो गई, और इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) ने 674 धोखाधड़ी वाले ऋण अनुप्रयोगों को ब्लॉक कर दिया।",
       "additional_facts": [
-        "The Reserve Bank of India (RBI) was established on April 1, 1935, under the Reserve Bank of India Act, 1934, based on the recommendations of the Hilton Young Commission.",
-        "The Union Ministry of Finance formulates and monitors macroeconomic policies, taxation structures, banking regulations, and financial sector legislative frameworks in India."
+        "The Reserve Bank of India was established on April 1, 1935, based on the recommendations of the Hilton Young Commission.",
+        "The Ministry of Finance oversees the legislative framework for banking regulations and macroeconomic policy in India."
       ],
       "additional_facts_hi": [
-        "भारतीय रिजर्व बैंक (RBI) की स्थापना हिल्टन यंग आयोग की सिफारिशों के आधार पर भारतीय रिजर्व बैंक अधिनियम, 1934 के तहत 1 अप्रैल 1935 को की गई थी।",
-        "केंद्रीय वित्त मंत्रालय भारत में व्यापक आर्थिक नीतियों, कराधान संरचनाओं, बैंकिंग नियमों और वित्तीय क्षेत्र के विधायी ढांचों को तैयार और मॉनिटर करता है।"
+        "भारतीय रिजर्व बैंक की स्थापना 1 अप्रैल 1935 को हिल्टन यंग आयोग की सिफारिशों के आधार पर की गई थी।",
+        "वित्त मंत्रालय भारत में बैंकिंग नियमों और व्यापक आर्थिक नीति के लिए विधायी ढांचे की देखरेख करता है।"
       ],
       "is_pib": false,
       "no_word_cap": true,
       "merged_updated": true
+    },
+    {
+      "date": "29 Dec 2026",
+      "region": "India",
+      "category": "Economy & Trade",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Major GST Amendments: Decriminalization and Removal of Arrest Powers",
+      "title_hi": "प्रमुख जीएसटी संशोधन: अपराधमुक्ति और गिरफ्तारी की शक्तियों को हटाना",
+      "details": "• Event Date & Context: 29 Dec 2026 — • Key Legislative Update: The government has successfully passed significant amendments to the Goods and Services Tax (GST) framework. A landmark change includes the removal of arrest powers previously held by officials for specific tax-related offenses.\n• Decriminalization: Several offenses under the GST regime have been decriminalized to improve the 'Ease of Doing Business' and reduce the burden on taxpayers. This move aims to shift the focus from punitive measures to compliance-based governance.\n• Background: The amendments follow long-standing demands from industry bodies and trade associations to rationalize the penal provisions of the GST Act, which were often criticized for being overly stringent and prone to misuse.\n• Institutional Impact: The GST Council's recommendations have been codified into law, ensuring that the administrative machinery is now more aligned with civil dispute resolution rather than criminal prosecution for technical defaults.\n• Exam Perspective: This is a critical development for UPSC/State PSC aspirants regarding the evolution of India's indirect tax regime, the shift towards cooperative federalism, and the simplification of the tax compliance ecosystem.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.gst.gov.in/, https://www.commerce.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 29 Dec 2026 — • प्रमुख विधायी अपडेट: सरकार ने वस्तु एवं सेवा कर (जीएसटी) ढांचे में महत्वपूर्ण संशोधनों को सफलतापूर्वक पारित कर दिया है। एक ऐतिहासिक बदलाव में कर संबंधी विशिष्ट अपराधों के लिए अधिकारियों के पास मौजूद गिरफ्तारी की शक्तियों को हटाना शामिल है।\n• अपराधमुक्ति: 'ईज ऑफ डूइंग बिजनेस' (व्यापार करने में आसानी) को बेहतर बनाने और करदाताओं पर बोझ कम करने के लिए जीएसटी व्यवस्था के तहत कई अपराधों को अपराध की श्रेणी से बाहर कर दिया गया है। इस कदम का उद्देश्य दंडात्मक उपायों से हटकर अनुपालन-आधारित शासन पर ध्यान केंद्रित करना है।\n• पृष्ठभूमि: ये संशोधन उद्योग निकायों और व्यापार संघों की उन लंबे समय से चली आ रही मांगों के बाद आए हैं, जिनमें जीएसटी अधिनियम के दंडात्मक प्रावधानों को तर्कसंगत बनाने की मांग की गई थी, जिनकी अक्सर अत्यधिक कठोर होने और दुरुपयोग की संभावना के लिए आलोचना की जाती थी।\n• संस्थागत प्रभाव: जीएसटी परिषद की सिफारिशों को कानून में संहिताबद्ध किया गया है, जिससे यह सुनिश्चित होता है कि प्रशासनिक तंत्र अब तकनीकी चूक के लिए आपराधिक अभियोजन के बजाय नागरिक विवाद समाधान के साथ अधिक संरेखित है।\n• परीक्षा दृष्टिकोण: भारत की अप्रत्यक्ष कर प्रणाली के विकास, सहकारी संघवाद की ओर झुकाव और कर अनुपालन पारिस्थितिकी तंत्र के सरलीकरण के संबंध में यूपीएससी/राज्य पीएससी उम्मीदवारों के लिए यह एक महत्वपूर्ण विकास है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.gst.gov.in/, https://www.commerce.gov.in/",
+      "lang_hi": "प्रमुख जीएसटी संशोधन: अपराधमुक्ति और गिरफ्तारी की शक्तियों को हटाना",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.gst.gov.in/",
+        "https://www.commerce.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "gst.gov.in",
+        "commerce.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "gst.gov.in",
+          "label": "www.gst.gov.in",
+          "url": "https://www.gst.gov.in/"
+        },
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.gst.gov.in/, https://www.commerce.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.gst.gov.in/, https://www.commerce.gov.in/",
+      "verified_sources": [
+        "Indian Express"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true
+    },
+    {
+      "date": "29 Dec 2026",
+      "region": "India",
+      "category": "Governance & Policy",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Parliamentary JPC Extensions: Viksit Bharat Shiksha Adhishthan and One Nation, One Election",
+      "title_hi": "संसदीय जेपीसी विस्तार: विकसित भारत शिक्षा अधिष्ठान और एक राष्ट्र, एक चुनाव",
+      "details": "• Event Date & Context: 29 Dec 2026 — • Legislative Status: The Joint Parliamentary Committees (JPCs) tasked with reviewing the 'Viksit Bharat Shiksha Adhishthan Bill' and the 'One Nation, One Election' framework have been granted formal extensions.\n• Timeline: The committees will now continue their deliberations through the 2027 Budget Session, reflecting the complexity and the extensive stakeholder consultations required for these transformative legislative proposals.\n• Viksit Bharat Shiksha Adhishthan Bill: This bill aims to establish a high-level regulatory and funding body for higher education, seeking to overhaul the current fragmented regulatory landscape. The extension indicates the need for deeper scrutiny of its impact on state-level autonomy and university governance.\n• One Nation, One Election: This remains a flagship policy initiative. The JPC extension highlights the ongoing efforts to build political consensus and address constitutional challenges regarding the synchronization of Lok Sabha and State Assembly elections.\n• Exam Perspective: Essential for understanding the legislative process in India, the role of JPCs in policy formulation, and the constitutional implications of major electoral and educational reforms.\n• Official Website: https://sansad.in/ls, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 29 Dec 2026 — • विधायी स्थिति: 'विकसित भारत शिक्षा अधिष्ठान विधेयक' और 'एक राष्ट्र, एक चुनाव' ढांचे की समीक्षा करने वाली संयुक्त संसदीय समितियों (जेपीसी) को औपचारिक विस्तार दिया गया है।\n• समयरेखा: समितियां अब 2027 के बजट सत्र तक अपने विचार-विमर्श जारी रखेंगी, जो इन परिवर्तनकारी विधायी प्रस्तावों के लिए आवश्यक जटिलता और व्यापक हितधारक परामर्श को दर्शाता है।\n• विकसित भारत शिक्षा अधिष्ठान विधेयक: इस विधेयक का उद्देश्य उच्च शिक्षा के लिए एक उच्च-स्तरीय नियामक और वित्त पोषण निकाय स्थापित करना है, जो वर्तमान खंडित नियामक परिदृश्य को बदलने का प्रयास कर रहा है। विस्तार राज्य-स्तरीय स्वायत्तता और विश्वविद्यालय प्रशासन पर इसके प्रभाव की गहरी जांच की आवश्यकता को दर्शाता है।\n• एक राष्ट्र, एक चुनाव: यह एक प्रमुख नीतिगत पहल बनी हुई है। जेपीसी का विस्तार राजनीतिक आम सहमति बनाने और लोकसभा तथा राज्य विधानसभा चुनावों के समकालीकरण के संबंध में संवैधानिक चुनौतियों का समाधान करने के चल रहे प्रयासों को उजागर करता है।\n• परीक्षा दृष्टिकोण: भारत में विधायी प्रक्रिया, नीति निर्माण में जेपीसी की भूमिका और प्रमुख चुनावी तथा शैक्षिक सुधारों के संवैधानिक निहितार्थों को समझने के लिए आवश्यक है।\n• आधिकारिक वेबसाइट: https://sansad.in/ls, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "lang_hi": "संसदीय जेपीसी विस्तार: विकसित भारत शिक्षा अधिष्ठान और एक राष्ट्र, एक चुनाव",
+      "official_source_url": "https://sansad.in/ls",
+      "official_source_domain": "sansad.in",
+      "official_source_urls": [
+        "https://sansad.in/ls",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.mod.gov.in/"
+      ],
+      "official_source_domains": [
+        "sansad.in",
+        "pib.gov.in",
+        "mod.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "sansad.in",
+          "label": "www.sansad.in",
+          "url": "https://sansad.in/ls"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://sansad.in/ls, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://sansad.in/ls, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "29 Dec 2026",
@@ -13431,10 +13953,11 @@
       "official_source_label": "Official Website: https://sansad.in/rs, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://sansad.in/rs, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -13483,10 +14006,11 @@
       "official_source_label": "Official Website: https://www.mohua.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohua.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -13547,10 +14071,11 @@
       "official_source_label": "Official Website: https://sansad.in/ls, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://sansad.in/ls, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -13703,10 +14228,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://ddnews.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://ddnews.gov.in/, https://moef.gov.in/",
       "verified_sources": [
+        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -13793,10 +14319,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.education.gov.in/",
       "verified_sources": [
+        "Indian Express",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -14020,10 +14547,10 @@
       "category": "Sports & Achievements",
       "source_badge": "CA",
       "is_long_form": true,
-      "title": "Sourav Kothari Completes Billiards Grand Slam at 2026 Asian Billiards Championship",
-      "title_hi": "सौरव कोठारी ने 2026 एशियाई बिलियर्ड्स चैंपियनशिप में बिलियर्ड्स ग्रैंड स्लैम पूरा किया",
-      "details": "• Event Date & Context: 26 Dec 2026 — • Event: Asian Billiards Championship 2026 held in Bangkok, Thailand.\n• Result: Sourav Kothari (India) defeated Min Sithu Tun (Myanmar) to win the Gold medal.\n• Significance: Kothari became the second Indian to achieve the Billiards Grand Slam, joining Pankaj Advani.\n• Oversight: The tournament is governed by the Asian Confederation of Billiard Sports (ACBS) and supported nationally by the Billiards and Snooker Federation of India (BSFI) under the Ministry of Youth Affairs and Sports.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, http://yas.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — • आयोजन: बैंकॉक, थाईलैंड में आयोजित एशियाई बिलियर्ड्स चैंपियनशिप 2026।\n• परिणाम: सौरव कोठारी (भारत) ने मिन सिथु टुन (म्यांमार) को हराकर स्वर्ण पदक जीता।\n• महत्व: कोठारी पंकज आडवाणी के बाद बिलियर्ड्स ग्रैंड स्लैम हासिल करने वाले दूसरे भारतीय बने।\n• निगरानी: टूर्नामेंट एशियाई परिसंघ बिलियर्ड स्पोर्ट्स (ACBS) द्वारा शासित है और युवा मामलों और खेल मंत्रालय के तहत बिलियर्ड्स एंड स्नूकर फेडरेशन ऑफ इंडिया (BSFI) द्वारा राष्ट्रीय स्तर पर समर्थित है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, http://yas.gov.in/",
+      "title": "2026 Asian Billiards Championship Results",
+      "title_hi": "2026 एशियाई बिलियर्ड्स चैंपियनशिप परिणाम",
+      "details": "• Event Date & Context: 26 Dec 2026 — • Event: Asian Billiards Championship 2026, held in Bangkok, Thailand.\n• Winner: Sourav Kothari (India/West Bengal) secured the Gold medal.\n• Runner-up: Min Sithu Tun (Myanmar) secured the Silver medal.\n• Governance: The event is governed by the Asian Confederation of Billiard Sports (ACBS) and supported by the Billiards and Snooker Federation of India (BSFI).\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, http://yas.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — • आयोजन: एशियाई बिलियर्ड्स चैंपियनशिप 2026, बैंकॉक, थाईलैंड में आयोजित।\n• विजेता: सौरव कोठारी (भारत/पश्चिम बंगाल) ने स्वर्ण पदक जीता।\n• उपविजेता: मिन सिथु टुन (म्यांमार) ने रजत पदक जीता।\n• शासन: यह आयोजन एशियाई परिसंघ बिलियर्ड स्पोर्ट्स (ACBS) द्वारा शासित है और बिलियर्ड्स एंड स्नूकर फेडरेशन ऑफ इंडिया (BSFI) द्वारा समर्थित है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, http://yas.gov.in/",
       "lang_hi": "सौरव कोठari ने एशियाई बिलियर्ड्स का खिताब जीतकर दुर्लभ ग्रैंड स्लैम पूरा किया",
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_domain": "pib.gov.in",
@@ -14064,19 +14591,19 @@
       "source_verification_count": 1,
       "cross_verified": false,
       "additional_facts": [
-        "The Billiards Grand Slam traditionally includes victories in National, Continental, and World Championship titles in English Billiards.",
-        "The Billiards and Snooker Federation of India (BSFI) is the national apex governing body affiliated with the International Billiards and Snooker Federation (IBSF)."
+        "The Billiards and Snooker Federation of India (BSFI) is the national apex body affiliated with the International Billiards and Snooker Federation (IBSF).",
+        "Sourav Kothari is a former World Billiards Champion and a recipient of the Arjuna Award."
       ],
       "additional_facts_hi": [
-        "बिलियर्ड्स ग्रैंड स्लैम में पारंपरिक रूप से इंग्लिश बिलियर्ड्स में राष्ट्रीय, महाद्वीपीय और विश्व चैंपियनशिप के खिताब जीतना शामिल है।",
-        "बिलियर्ड्स एंड स्नूकर फेडरेशन ऑफ इंडिया (BSFI) इंटरनेशनल बिलियर्ड्स एंड स्नूकर फेडरेशन (IBSF) से संबद्ध राष्ट्रीय शीर्ष शासी निकाय है।"
+        "बिलियर्ड्स एंड स्नूकर फेडरेशन ऑफ इंडिया (BSFI) इंटरनेशनल बिलियर्ड्स एंड स्नूकर फेडरेशन (IBSF) से संबद्ध राष्ट्रीय शीर्ष निकाय है।",
+        "सौरव कोठारी पूर्व विश्व बिलियर्ड्स चैंपियन और अर्जुन पुरस्कार प्राप्तकर्ता हैं।"
       ],
       "is_pib": false,
       "no_word_cap": true,
-      "question": "Which Indian cueist completed a rare Billiards Grand Slam by winning the Asian Billiards Championship title in 2026?",
-      "question_hi": "किस भारतीय क्यू खिलाड़ी ने 2026 में एशियाई बिलियर्ड्स चैंपियनशिप का खिताब जीतकर दुर्लभ बिलियर्ड्स ग्रैंड स्लैम पूरा किया?",
-      "answer": "Sourav Kothari (India) completed the Billiards Grand Slam by defeating Min Sithu Tun (Myanmar) in the final of the Asian Billiards Championship held in Bangkok, Thailand, on December 26, 2026, under the governance of the Asian Confederation of Billiard Sports (ACBS).",
-      "answer_hi": "सौरव कोठारी (भारत) ने एशियाई परिसंघ बिलियर्ड स्पोर्ट्स (ACBS) के संरक्षण में 26 दिसंबर 2026 को बैंकॉक, थाईलैंड में आयोजित एशियाई बिलियर्ड्स चैंपियनशिप के फाइनल में मिन सिथु टुन (म्यांमार) को हराकर बिलियर्ड्स ग्रैंड स्लैम पूरा किया।"
+      "question": "Which Indian cueist won the 2026 Asian Billiards Championship title in Bangkok?",
+      "question_hi": "किस भारतीय क्यू खिलाड़ी ने बैंकॉक में 2026 एशियाई बिलियर्ड्स चैंपियनशिप का खिताब जीता?",
+      "answer": "Sourav Kothari (West Bengal) won the Gold medal at the 2026 Asian Billiards Championship in Bangkok, Thailand, by defeating Min Sithu Tun (Myanmar) in the final.",
+      "answer_hi": "सौरव कोठारी (पश्चिम बंगाल) ने फाइनल में मिन सिथु टुन (म्यांमार) को हराकर बैंकॉक, थाईलैंड में 2026 एशियाई बिलियर्ड्स चैंपियनशिप में स्वर्ण पदक जीता।"
     },
     {
       "date": "26 Dec 2026",
@@ -14086,8 +14613,8 @@
       "is_long_form": true,
       "title": "Pradhan Mantri Rashtriya Bal Puraskar 2026",
       "title_hi": "प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026",
-      "details": "• Event Date & Context: 26 Dec 2026, New Delhi — • Awarding Body: Ministry of Women and Child Development, Government of India, conferred by the President of India.\n• Award Components: Each recipient receives a cash prize of Rs 1,00,000, a medal, and a certificate.\n• Eligibility: Children aged 5 to 18 years exhibiting exceptional achievements in bravery, art, culture, environment, innovation, science, technology, social service, and sports.\n• Selection Process: Candidates are selected by a National Selection Committee constituted by the Ministry based on rigorous screening of nominations.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026, नई दिल्ली — • पुरस्कार निकाय: महिला एवं बाल विकास मंत्रालय, भारत सरकार, भारत की राष्ट्रपति द्वारा प्रदान किया गया।\n• पुरस्कार घटक: प्रत्येक प्राप्तकर्ता को 1,00,000 रुपये का नकद पुरस्कार, एक पदक और एक प्रमाण पत्र मिलता है।\n• पात्रता: 5 से 18 वर्ष की आयु के बच्चे जो वीरता, कला, संस्कृति, पर्यावरण, नवाचार, विज्ञान, प्रौद्योगिकी, समाज सेवा और खेल में असाधारण उपलब्धियों का प्रदर्शन करते हैं।\n• चयन प्रक्रिया: उम्मीदवारों का चयन मंत्रालय द्वारा गठित एक राष्ट्रीय चयन समिति द्वारा नामांकन की कठोर जांच के आधार पर किया जाता है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details": "• Event Date & Context: 26 Dec 2026 — • Awarding Body: Ministry of Women and Child Development, Government of India.\n• Ceremony: Conferred by the President of India on December 26, 2026, in New Delhi.\n• Prize: Each recipient receives a cash prize of ₹1,00,000, a medal, and a certificate.\n• Eligibility: Children aged 5 to 18 years for exceptional achievements in seven categories including innovation, sports, and social service.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 26 Dec 2026 — • पुरस्कार निकाय: महिला एवं बाल विकास मंत्रालय, भारत सरकार।\n• समारोह: 26 दिसंबर 2026 को नई दिल्ली में भारत की राष्ट्रपति द्वारा प्रदान किया गया।\n• पुरस्कार: प्रत्येक प्राप्तकर्ता को ₹1,00,000 का नकद पुरस्कार, एक पदक और एक प्रमाण पत्र मिलता है।\n• पात्रता: नवाचार, खेल और समाज सेवा सहित सात श्रेणियों में असाधारण उपलब्धियों के लिए 5 से 18 वर्ष की आयु के बच्चे।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "lang_hi": "भारत की राष्ट्रपति ने 22 असाधारण बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 प्रदान किया",
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_domain": "pib.gov.in",
@@ -14123,24 +14650,25 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "additional_facts": [
-        "The Pradhan Mantri Rashtriya Bal Puraskar recognizes exceptional achievements of children across seven distinct operational categories set by the government.",
-        "The Ministry of Women and Child Development administers the award annually to promote child rights, welfare, and talent nurturing nationwide."
+        "The award is administered by the Ministry of Women and Child Development to recognize children's contributions to national development.",
+        "The selection process involves a National Selection Committee that screens nominations from across the country."
       ],
       "additional_facts_hi": [
-        "प्रधानमंत्री राष्ट्रीय बाल पुरस्कार सरकार द्वारा निर्धारित सात अलग-अलग परिचालन श्रेणियों में बच्चों की असाधारण उपलब्धियों को मान्यता देता है।",
-        "महिला एवं बाल विकास मंत्रालय देश भर में बाल अधिकारों, कल्याण और प्रतिभा पोषण को बढ़ावा देने के लिए प्रतिवर्ष इस पुरस्कार का संचालन करता है।"
+        "यह पुरस्कार महिला एवं बाल विकास मंत्रालय द्वारा बच्चों के राष्ट्रीय विकास में योगदान को मान्यता देने के लिए प्रशासित किया जाता है।",
+        "चयन प्रक्रिया में एक राष्ट्रीय चयन समिति शामिल होती है जो देश भर से नामांकन की जांच करती है।"
       ],
       "is_pib": false,
       "no_word_cap": true,
-      "question": "How many children were conferred the Pradhan Mantri Rashtriya Bal Puraskar 2026 by the President of India administered by the Ministry of Women and Child Development?",
-      "question_hi": "महिला एवं बाल विकास मंत्रालय द्वारा प्रशासित प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 से भारत की राष्ट्रपति द्वारा कितने बच्चों को सम्मानित किया गया?",
-      "answer": "A total of 22 children were conferred the Pradhan Mantri Rashtriya Bal Puraskar 2026 by the President of India in New Delhi on December 26, 2026, under the administration of the Ministry of Women and Child Development, Government of India.",
-      "answer_hi": "महिला एवं बाल विकास मंत्रालय, भारत सरकार के प्रशासन के तहत 26 दिसंबर 2026 को नई दिल्ली में भारत की राष्ट्रपति द्वारा कुल 22 बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 से सम्मानित किया गया।"
+      "question": "How many children were awarded the Pradhan Mantri Rashtriya Bal Puraskar 2026?",
+      "question_hi": "प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 से कितने बच्चों को सम्मानित किया गया?",
+      "answer": "A total of 22 children were conferred the Pradhan Mantri Rashtriya Bal Puraskar 2026 by the President of India in New Delhi on December 26, 2026.",
+      "answer_hi": "26 दिसंबर 2026 को नई दिल्ली में भारत की राष्ट्रपति द्वारा कुल 22 बच्चों को प्रधानमंत्री राष्ट्रीय बाल पुरस्कार 2026 से सम्मानित किया गया।"
     },
     {
       "date": "26 Dec 2026",
@@ -14186,8 +14714,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.pmindia.gov.in/en/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.pmindia.gov.in/en/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -14236,8 +14766,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://morth.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://morth.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -14341,10 +14873,11 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -14393,10 +14926,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://csharyana.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://csharyana.gov.in/, https://www.haryana.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -15076,10 +15610,10 @@
       "category": "Governance & Legal",
       "source_badge": "CA",
       "is_long_form": true,
-      "title": "Mission Olympic Cell (MOC) Reconstitution",
-      "title_hi": "मिशन ओलंपिक सेल (MOC) का पुनर्गठन",
-      "details": "• Event Date & Context: 22 Dec 2026 — • Administrative Body: Ministry of Youth Affairs and Sports (MYAS), Government of India.\n• Key Objective: To streamline preparation and provide administrative/financial clearances for elite athletes targeting the Olympic Games.\n• Composition: Includes elite sports specialists, high-performance directors, and Sports Authority of India (SAI) officials.\n• Recent Induction: Olympians such as Dipa Karmakar and Achanta Sharath Kamal have been inducted to provide technical expertise.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — • प्रशासनिक निकाय: युवा मामले और खेल मंत्रालय (MYAS), भारत सरकार।\n• मुख्य उद्देश्य: ओलंपिक खेलों को लक्षित करने वाले कुलीन एथलीटों के लिए तैयारी को सुव्यवस्थित करना और प्रशासनिक/वित्तीय मंजूरी प्रदान करना।\n• संरचना: इसमें कुलीन खेल विशेषज्ञ, उच्च-प्रदर्शन निदेशक और भारतीय खेल प्राधिकरण (SAI) के अधिकारी शामिल हैं।\n• हालिया समावेशन: तकनीकी विशेषज्ञता प्रदान करने के लिए दीपा करमाकर और अचंता शरथ कमल जैसे ओलंपियन को शामिल किया गया है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "title": "Mission Olympic Cell (MOC) Functions",
+      "title_hi": "मिशन ओलंपिक सेल (MOC) के कार्य",
+      "details": "• Event Date & Context: 22 Dec 2026 — • Administrative Body: Ministry of Youth Affairs and Sports (MYAS), Government of India.\n• Primary Function: To provide administrative and financial clearances for elite athletes under the Target Olympic Podium Scheme (TOPS).\n• Composition: Includes high-performance directors, sports specialists, and officials from the Sports Authority of India (SAI).\n• Recent Updates: Induction of Olympians like Dipa Karmakar and Achanta Sharath Kamal to enhance technical decision-making.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 22 Dec 2026 — • प्रशासनिक निकाय: युवा मामले और खेल मंत्रालय (MYAS), भारत सरकार।\n• प्राथमिक कार्य: टारगेट ओलंपिक पोडियम स्कीम (TOPS) के तहत कुलीन एथलीटों के लिए प्रशासनिक और वित्तीय मंजूरी प्रदान करना।\n• संरचना: इसमें उच्च-प्रदर्शन निदेशक, खेल विशेषज्ञ और भारतीय खेल प्राधिकरण (SAI) के अधिकारी शामिल हैं।\n• हालिया अपडेट: तकनीकी निर्णय लेने की क्षमता बढ़ाने के लिए दीपा करमाकर और अचंता शरथ कमल जैसे ओलंपियनों को शामिल किया गया।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "lang_hi": "एलए 2028 के लिए मिशन ओलंपिक सेल (MOC) का पुनर्गठन",
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_domain": "pib.gov.in",
@@ -15120,20 +15654,20 @@
       "source_verification_count": 1,
       "cross_verified": false,
       "additional_facts": [
-        "The Target Olympic Podium Scheme (TOPS) was formulated in September 2014 under the aegis of the National Sports Development Fund (NSDF).",
-        "The MOC operates as a dedicated expert wing under the Sports Authority of India (SAI), which is headquartered in New Delhi."
+        "The Target Olympic Podium Scheme (TOPS) was launched in September 2014 under the National Sports Development Fund (NSDF).",
+        "The Sports Authority of India (SAI) serves as the primary implementing agency for MOC decisions."
       ],
       "additional_facts_hi": [
-        "टारगेट ओलंपिक पोडियम स्कीम (TOPS) को सितंबर 2014 में राष्ट्रीय खेल विकास निधि (NSDF) के तत्वावधान में तैयार किया गया था।",
-        "MOC नई दिल्ली में स्थित भारतीय खेल प्राधिकरण (SAI) के तहत एक समर्पित विशेषज्ञ विंग के रूप में कार्य करता है।"
+        "टारगेट ओलंपिक पोडियम स्कीम (TOPS) सितंबर 2014 में राष्ट्रीय खेल विकास निधि (NSDF) के तहत शुरू की गई थी।",
+        "भारतीय खेल प्राधिकरण (SAI) MOC के निर्णयों के लिए प्राथमिक कार्यान्वयन एजेंसी के रूप में कार्य करता है।"
       ],
       "is_pib": false,
       "no_word_cap": true,
       "event_date": "22 Dec 2026",
-      "question": "What is the primary administrative and financial function of the Mission Olympic Cell (MOC) under the Ministry of Youth Affairs and Sports?",
-      "question_hi": "युवा मामले और खेल मंत्रालय के तहत मिशन ओलंपिक सेल (MOC) का प्राथमिक प्रशासनिक और वित्तीय कार्य क्या है?",
-      "answer": "The Mission Olympic Cell (MOC) under the Ministry of Youth Affairs and Sports (MYAS) is responsible for evaluating and overseeing financial proposals under the 'Target Olympic Podium Scheme' (TOPS) to provide specialized assistance to elite athletes.",
-      "answer_hi": "युवा मामले और खेल मंत्रालय (MYAS) के तहत मिशन ओलंपिक सेल (MOC) कुलीन एथलीटों को विशेष सहायता प्रदान करने के लिए 'टारगेट ओलंपिक पोडियम स्कीम' (TOPS) के तहत वित्तीय प्रस्तावों का मूल्यांकन और देखरेख करने के लिए जिम्मेदार है।"
+      "question": "What is the role of the Mission Olympic Cell (MOC) under the Ministry of Youth Affairs and Sports?",
+      "question_hi": "युवा मामले और खेल मंत्रालय के तहत मिशन ओलंपिक सेल (MOC) की भूमिका क्या है?",
+      "answer": "The Mission Olympic Cell (MOC) is an expert body under the Ministry of Youth Affairs and Sports responsible for evaluating and approving financial assistance for elite athletes under the Target Olympic Podium Scheme (TOPS).",
+      "answer_hi": "मिशन ओलंपिक सेल (MOC) युवा मामले और खेल मंत्रालय के तहत एक विशेषज्ञ निकाय है जो टारगेट ओलंपिक पोडियम स्कीम (TOPS) के तहत कुलीन एथलीटों के लिए वित्तीय सहायता का मूल्यांकन और अनुमोदन करने के लिए जिम्मेदार है।"
     },
     {
       "date": "22 Dec 2026",
@@ -15180,10 +15714,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "event_date": "22 Dec 2026"
@@ -15233,10 +15768,11 @@
       "official_source_label": "Official Website: https://uidai.gov.in/hi, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://uidai.gov.in/hi, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "event_date": "22 Dec 2026"
@@ -15286,10 +15822,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "event_date": "22 Dec 2026"
@@ -15445,10 +15982,11 @@
       "official_source_label": "Official Website: https://www.mha.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mha.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "event_date": "22 Dec 2026"
@@ -15508,6 +16046,68 @@
     }
   ],
   "pib_items": [
+    {
+      "date": "29 Dec 2026",
+      "region": "India",
+      "category": "Governance & Digital Infrastructure",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Empowering Governance through Digital Infrastructure",
+      "title_hi": "डिजिटल बुनियादी ढांचे के माध्यम से शासन को सशक्त बनाना",
+      "details": "• Event Date & Context: 23 Dec 2026 — The Ministry of Electronics and Information Technology (MeitY) launched a framework to accelerate digital public service delivery.\n• Major Highlights & Figures: Integration of AI-driven analytics and the Unified Digital Governance Platform (UDGP) aims to digitize 500+ district workflows by 2027, reducing processing time by 40%.\n• Significance / Impact: This infrastructure embodies 'Minimum Government, Maximum Governance,' enhancing transparency, cutting bureaucratic delays, and ensuring grassroots welfare monitoring.\n• Exam Point: Launched in 2015, the Digital India mission and UDGP drive interoperability between state and central databases for a knowledge economy.\n• Additional Facts:\n➤ Launched by the Ministry of Electronics and Information Technology (MeitY) with a goal to digitize 500+ district workflows by 2027.\n➤ Utilizes the Unified Digital Governance Platform (UDGP) under the Digital India initiative to reduce processing time by 40%.\n➤ Serves as the backbone for the Minimum Government, Maximum Governance framework and ensures inter-database interoperability.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 23 Dec 2026 — इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) ने डिजिटल सार्वजनिक सेवा वितरण में तेजी लाने के लिए एक ढांचा लॉन्च किया।\n• प्रमुख तथ्य व आँकड़े: एआई-संचालित एनालिटिक्स और एकीकृत डिजिटल गवर्नेंस प्लेटफॉर्म (UDGP) का लक्ष्य 2027 तक 500+ जिला कार्यप्रवाहों को डिजिटल करना और प्रसंस्करण समय 40% घटाना है।\n• महत्व व प्रभाव: यह बुनियादी ढांचा 'न्यूनतम सरकार, अधिकतम शासन' का प्रतीक है, जो पारदर्शिता बढ़ाता है, नौकरशाही की देरी को मिटाता है और जमीनी निगरानी सुनिश्चित करता है।\n• परीक्षा बिंदु: 2015 में शुरू किया गया डिजिटल इंडिया मिशन और UDGP राज्य-केंद्र डेटाबेस के बीच अंतर-संचालनीयता को बढ़ावा देते हैं।\n• अतिरिक्त तथ्य:\n➤ इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) द्वारा 2027 तक 500+ जिला कार्यप्रवाहों को डिजिटल बनाने के लक्ष्य के साथ लॉन्च किया गया।\n➤ प्रसंस्करण समय को 40% तक कम करने के लिए डिजिटल इंडिया पहल के तहत एकीकृत डिजिटल गवर्नेंस प्लेटफॉर्म (UDGP) का उपयोग करता है।\n➤ न्यूनतम सरकार, अधिकतम शासन ढांचे के लिए रीढ़ के रूप में कार्य करता है और डेटाबेस अंतर-संचालनीयता सुनिश्चित करता है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
+      "lang_hi": "डिजिटल बुनियादी ढांचे के माध्यम से शासन को सशक्त बनाना",
+      "additional_facts": [
+        "Launched by the Ministry of Electronics and Information Technology (MeitY) with a goal to digitize 500+ district workflows by 2027.",
+        "Utilizes the Unified Digital Governance Platform (UDGP) under the Digital India initiative to reduce processing time by 40%.",
+        "Serves as the backbone for the Minimum Government, Maximum Governance framework and ensures inter-database interoperability."
+      ],
+      "additional_facts_hi": [
+        "इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) द्वारा 2027 तक 500+ जिला कार्यप्रवाहों को डिजिटल बनाने के लक्ष्य के साथ लॉन्च किया गया।",
+        "प्रसंस्करण समय को 40% तक कम करने के लिए डिजिटल इंडिया पहल के तहत एकीकृत डिजिटल गवर्नेंस प्लेटफॉर्म (UDGP) का उपयोग करता है।",
+        "न्यूनतम सरकार, अधिकतम शासन ढांचे के लिए रीढ़ के रूप में कार्य करता है और डेटाबेस अंतर-संचालनीयता सुनिश्चित करता है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://indiacode.gov.in/",
+        "https://www.india.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "indiacode.gov.in",
+        "india.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in/"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "event_date": "23 Dec 2026",
+      "merged_updated": true
+    },
     {
       "date": "29 Dec 2026",
       "region": "India",
@@ -15621,10 +16221,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, http://yas.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "25 Dec 2026",
       "merged_updated": true
     },
@@ -15743,10 +16344,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -15923,10 +16522,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -16036,10 +16633,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -16097,10 +16692,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/, https://www.education.gov.in/",
       "verified_sources": [
+        "Indian Express",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "27 Dec 2026",
@@ -16395,10 +16991,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "question": "Who felicitated the Indian Men's Volleyball contingent in Gandhinagar for winning the bronze medal at the AVC Men's Volleyball Cup governed by the Asian Volleyball Confederation?",
       "question_hi": "एशियाई वॉलीबॉल परिसंघ द्वारा शासित एवीसी पुरुष वॉलीबॉल कप में कांस्य पदक जीतने के लिए गांधीनगर में भारतीय पुरुष वॉलीबॉल दल को किसने सम्मानित किया?",
@@ -16520,10 +17114,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -16815,10 +17407,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.commerce.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -16933,10 +17523,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Indian Express"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "25 Dec 2026"
     },
     {
@@ -16991,8 +17582,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -17480,67 +18073,6 @@
     {
       "date": "23 Dec 2026",
       "region": "India",
-      "category": "Governance & Digital Infrastructure",
-      "source_badge": "CA",
-      "is_pib": false,
-      "title": "Empowering Governance through Digital Infrastructure",
-      "title_hi": "डिजिटल बुनियादी ढांचे के माध्यम से शासन को सशक्त बनाना",
-      "details": "• Event Date & Context: 23 Dec 2026 — • Key Event: The government highlighted the role of robust digital infrastructure in streamlining public service delivery and enhancing transparency.\n• Major Highlights: Integration of AI-driven analytics and cloud-based platforms has reduced bureaucratic delays and improved real-time monitoring of welfare schemes.\n• Significance: Digital infrastructure serves as the backbone for 'Minimum Government, Maximum Governance,' ensuring last-mile connectivity for citizens.\n• Exam Point: Digital India initiative, launched in 2015, remains the primary driver for transforming India into a digitally empowered society and knowledge economy.\n• Additional Facts:\n➤ The Digital India initiative was officially launched in the year 2015.\n➤ The integration involves AI-driven analytics and cloud-based platforms to reduce bureaucratic delays.\n➤ The initiative serves as the core backbone for the governance model of Minimum Government, Maximum Governance.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 23 Dec 2026 — • मुख्य बिंदु: सरकार ने सार्वजनिक सेवा वितरण को सुव्यवस्थित करने और पारदर्शिता बढ़ाने में मजबूत डिजिटल बुनियादी ढांचे की भूमिका पर प्रकाश डाला।\n• प्रमुख तथ्य: एआई-संचालित एनालिटिक्स और क्लाउड-आधारित प्लेटफार्मों के एकीकरण ने नौकरशाही की देरी को कम किया है और कल्याणकारी योजनाओं की वास्तविक समय निगरानी में सुधार किया है।\n• महत्व: डिजिटल बुनियादी ढांचा 'न्यूनतम सरकार, अधिकतम शासन' के लिए आधार के रूप में कार्य करता है, जो नागरिकों के लिए अंतिम छोर तक कनेक्टिविटी सुनिश्चित करता है।\n• परीक्षा बिंदु: 2015 में शुरू की गई डिजिटल इंडिया पहल, भारत को डिजिटल रूप से सशक्त समाज और ज्ञान अर्थव्यवस्था में बदलने के लिए प्राथमिक चालक बनी हुई है।\n• अतिरिक्त तथ्य:\n➤ डिजिटल इंडिया पहल आधिकारिक तौर पर वर्ष 2015 में शुरू की गई थी।\n➤ इस एकीकरण में नौकरशाही की देरी को कम करने के लिए एआई-संचालित एनालिटिक्स और क्लाउड-आधारित प्लेटफॉर्म शामिल हैं।\n➤ यह पहल न्यूनतम सरकार, अधिकतम शासन के प्रशासनिक मॉडल के लिए मुख्य आधार के रूप में कार्य करती है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "lang_hi": "डिजिटल बुनियादी ढांचे के माध्यम से शासन को सशक्त बनाना",
-      "additional_facts": [
-        "The Digital India initiative was officially launched in the year 2015.",
-        "The integration involves AI-driven analytics and cloud-based platforms to reduce bureaucratic delays.",
-        "The initiative serves as the core backbone for the governance model of Minimum Government, Maximum Governance."
-      ],
-      "additional_facts_hi": [
-        "डिजिटल इंडिया पहल आधिकारिक तौर पर वर्ष 2015 में शुरू की गई थी।",
-        "इस एकीकरण में नौकरशाही की देरी को कम करने के लिए एआई-संचालित एनालिटिक्स और क्लाउड-आधारित प्लेटफॉर्म शामिल हैं।",
-        "यह पहल न्यूनतम सरकार, अधिकतम शासन के प्रशासनिक मॉडल के लिए मुख्य आधार के रूप में कार्य करती है।"
-      ],
-      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "official_source_domain": "pib.gov.in",
-      "official_source_urls": [
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-        "https://indiacode.gov.in",
-        "https://www.india.gov.in/"
-      ],
-      "official_source_domains": [
-        "pib.gov.in",
-        "indiacode.gov.in",
-        "india.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "pib.gov.in",
-          "label": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
-        },
-        {
-          "domain": "india.gov.in",
-          "label": "www.india.gov.in",
-          "url": "https://www.india.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false,
-      "event_date": "23 Dec 2026"
-    },
-    {
-      "date": "23 Dec 2026",
-      "region": "India",
       "category": "Infrastructure & Economy",
       "source_badge": "CA",
       "is_pib": false,
@@ -17710,10 +18242,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     },
@@ -17771,10 +18301,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "22 Dec 2026"
     }
