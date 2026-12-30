@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-30T12:00:47.943227+05:30",
-  "last_updated_ist": "30 Dec 2026, 12:00 PM IST",
+  "last_successful_run_ist": "2026-12-30T18:00:50.692960+05:30",
+  "last_updated_ist": "30 Dec 2026, 06:00 PM IST",
   "incremental_lookback_hours": 6,
   "window": "23 Dec 2026 to 30 Dec 2026",
   "short_notes_window": "23 Dec 2026 to 30 Dec 2026",
@@ -11,10 +11,10 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (23 Dec 2026 to 30 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 193,
+  "short_notes_count": 196,
   "total_count": 150,
-  "long_form_count": 44,
-  "pib_count": 38,
+  "long_form_count": 43,
+  "pib_count": 40,
   "short_notes_official_links": [
     {
       "domain": "csharyana.gov.in",
@@ -27,14 +27,44 @@
       "url": "https://haryanaassembly.gov.in/"
     },
     {
-      "domain": "mod.gov.in",
-      "label": "www.mod.gov.in",
-      "url": "https://www.mod.gov.in/"
+      "domain": "meity.gov.in",
+      "label": "www.meity.gov.in",
+      "url": "https://www.meity.gov.in/"
+    },
+    {
+      "domain": "dst.gov.in",
+      "label": "www.dst.gov.in",
+      "url": "https://www.dst.gov.in/"
+    },
+    {
+      "domain": "pib.gov.in",
+      "label": "www.pib.gov.in",
+      "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+    },
+    {
+      "domain": "india.gov.in",
+      "label": "www.india.gov.in",
+      "url": "https://www.india.gov.in/"
     },
     {
       "domain": "education.gov.in",
       "label": "www.education.gov.in",
       "url": "https://www.education.gov.in/"
+    },
+    {
+      "domain": "indiacode.gov.in",
+      "label": "www.indiacode.gov.in",
+      "url": "https://indiacode.gov.in"
+    },
+    {
+      "domain": "moef.gov.in",
+      "label": "www.moef.gov.in",
+      "url": "https://moef.gov.in/"
+    },
+    {
+      "domain": "mod.gov.in",
+      "label": "www.mod.gov.in",
+      "url": "https://www.mod.gov.in/"
     },
     {
       "domain": "indiabudget.gov.in",
@@ -57,21 +87,6 @@
       "url": "https://www.haryana.gov.in"
     },
     {
-      "domain": "moef.gov.in",
-      "label": "www.moef.gov.in",
-      "url": "https://moef.gov.in/"
-    },
-    {
-      "domain": "pib.gov.in",
-      "label": "www.pib.gov.in",
-      "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-    },
-    {
-      "domain": "india.gov.in",
-      "label": "www.india.gov.in",
-      "url": "https://www.india.gov.in/"
-    },
-    {
       "domain": "rbi.org.in",
       "label": "www.rbi.org.in",
       "url": "https://www.rbi.org.in/"
@@ -80,21 +95,6 @@
       "domain": "commerce.gov.in",
       "label": "www.commerce.gov.in",
       "url": "https://www.commerce.gov.in/"
-    },
-    {
-      "domain": "indiacode.gov.in",
-      "label": "www.indiacode.gov.in",
-      "url": "https://indiacode.gov.in"
-    },
-    {
-      "domain": "meity.gov.in",
-      "label": "www.meity.gov.in",
-      "url": "https://www.meity.gov.in/"
-    },
-    {
-      "domain": "dst.gov.in",
-      "label": "www.dst.gov.in",
-      "url": "https://www.dst.gov.in/"
     },
     {
       "domain": "mohfw.gov.in",
@@ -135,20 +135,20 @@
   "short_notes_official_urls": [
     "https://csharyana.gov.in/",
     "https://haryanaassembly.gov.in/",
-    "https://www.mod.gov.in/",
+    "https://www.meity.gov.in/",
+    "https://www.dst.gov.in/",
+    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+    "https://www.india.gov.in/",
     "https://www.education.gov.in/",
+    "https://indiacode.gov.in",
+    "https://moef.gov.in/",
+    "https://www.mod.gov.in/",
     "https://www.indiabudget.gov.in/",
     "http://yas.gov.in/",
     "https://www.kheloindia.gov.in/",
     "https://www.haryana.gov.in",
-    "https://moef.gov.in/",
-    "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-    "https://www.india.gov.in/",
     "https://www.rbi.org.in/",
     "https://www.commerce.gov.in/",
-    "https://indiacode.gov.in",
-    "https://www.meity.gov.in/",
-    "https://www.dst.gov.in/",
     "https://www.mohfw.gov.in/",
     "https://www.icmr.gov.in/",
     "https://agriwelfare.gov.in/",
@@ -164,19 +164,110 @@
       "date": "30 Dec 2026",
       "region": "Haryana",
       "category": "Governance & Administration",
-      "question": "Which IAS officer has been granted a third extension as the Chief Secretary of Haryana, with service extended till March 2027?",
-      "question_hi": "किस आईएएस अधिकारी को हरियाणा के मुख्य सचिव के रूप में तीसरा सेवा विस्तार दिया गया है, जिसके तहत उनका कार्यकाल मार्च 2027 तक बढ़ा दिया गया है?",
+      "question": "Which senior IAS officer has been granted a third extension in his tenure as the Chief Secretary of Haryana?",
+      "question_hi": "किस वरिष्ठ आईएएस अधिकारी को हरियाणा के मुख्य सचिव के रूप में उनके कार्यकाल में तीसरा विस्तार प्रदान किया गया है?",
       "answer": "Anurag Rastogi",
       "answer_hi": "अनुराग रस्तोगी",
-      "text": "Which IAS officer has been granted a third extension as the Chief Secretary of Haryana, with service extended till March 2027?",
-      "text_hi": "किस आईएएस अधिकारी को हरियाणा के मुख्य सचिव के रूप में तीसरा सेवा विस्तार दिया गया है, जिसके तहत उनका कार्यकाल मार्च 2027 तक बढ़ा दिया गया है?",
+      "text": "Which senior IAS officer has been granted a third extension in his tenure as the Chief Secretary of Haryana?",
+      "text_hi": "किस वरिष्ठ आईएएस अधिकारी को हरियाणा के मुख्य सचिव के रूप में उनके कार्यकाल में तीसरा विस्तार प्रदान किया गया है?",
       "additional_facts": [
-        "The extension ensures his continuation in the top bureaucratic post until March 2027.",
+        "The extension ensures continuity in Haryana's top bureaucratic administration.",
         "Anurag Rastogi is a senior IAS officer handling key administrative responsibilities in the state."
       ],
       "additional_facts_hi": [
-        "यह विस्तार उन्हें मार्च 2027 तक राज्य के शीर्ष नौकरशाही पद पर बनाए रखेगा।",
-        "अनुराग रस्तोगी एक वरिष्ठ आईएएस अधिकारी हैं जो राज्य में प्रमुख प्रशासनिक जिम्मेदारियों को संभाल रहे हैं।"
+        "इस विस्तार से राज्य के शीर्ष प्रशासनिक ढांचे में निरंतरता बनी रहती है।",
+        "अनुराग रस्तोगी एक वरिष्ठ आईएएस अधिकारी हैं जो राज्य में प्रमुख प्रशासनिक जिम्मेदारियाँ संभाल रहे हैं।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "India",
+      "category": "Economy & Finance",
+      "question": "Which institution released the December Financial Stability Report highlighting AI and cyber risks in the financial sector?",
+      "question_hi": "किस संस्थान ने वित्तीय क्षेत्र में AI और साइबर जोखिमों को उजागर करते हुए दिसंबर की वित्तीय स्थिरता रिपोर्ट जारी की?",
+      "answer": "Reserve Bank of India (RBI)",
+      "answer_hi": "भारतीय रिजर्व बैंक (RBI)",
+      "text": "Which institution released the December Financial Stability Report highlighting AI and cyber risks in the financial sector?",
+      "text_hi": "किस संस्थान ने वित्तीय क्षेत्र में AI और साइबर जोखिमों को उजागर करते हुए दिसंबर की वित्तीय स्थिरता रिपोर्ट जारी की?",
+      "additional_facts": [
+        "The RBI report assessed the resilience of the Indian financial system amid global economic headwinds.",
+        "Around 70% of surveyed banks and NBFCs detected AI-enabled cyberattack attempts according to the findings."
+      ],
+      "additional_facts_hi": [
+        "RBI रिपोर्ट ने वैश्विक आर्थिक बाधाओं के बीच भारतीय वित्तीय प्रणाली के लचीलेपन का आकलन किया।",
+        "निष्कर्षों के अनुसार, सर्वेक्षण किए गए लगभग 70% बैंकों और एनबीएफसी ने AI-सक्षम साइबर हमलों के प्रयासों का पता लगाया।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "India",
+      "category": "Appointments & Governance",
+      "question": "Who assumed charge as India's new Foreign Secretary, succeeding Vikram Misri?",
+      "question_hi": "विक्रम मिस्री के स्थान पर भारत के नए विदेश सचिव के रूप में किसने कार्यभार संभाला है?",
+      "answer": "Pavan Kapoor",
+      "answer_hi": "पवन कपूर",
+      "text": "Who assumed charge as India's new Foreign Secretary, succeeding Vikram Misri?",
+      "text_hi": "विक्रम मिस्री के स्थान पर भारत के नए विदेश सचिव के रूप में किसने कार्यभार संभाला है?",
+      "additional_facts": [
+        "Pavan Kapoor is a 1990-batch Indian Foreign Service (IFS) officer.",
+        "He previously served as the Deputy National Security Adviser (NSA) and has his tenure extended until December 2028."
+      ],
+      "additional_facts_hi": [
+        "पवन कपूर 1990 बैच के भारतीय विदेश सेवा (IFS) अधिकारी हैं।",
+        "उन्होंने पहले उप राष्ट्रीय सुरक्षा सलाहकार (NSA) के रूप में कार्य किया है और दिसंबर 2028 तक उनका कार्यकाल बढ़ाया गया है।"
+      ],
+      "verified_sources": [],
+      "cross_verified": false
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "India",
+      "category": "Parliament & Legislation",
+      "question": "What was the productivity percentage recorded by the Lok Sabha during the Winter Session of Parliament 2026?",
+      "question_hi": "संसद के शीतकालीन सत्र 2026 के दौरान लोकसभा द्वारा दर्ज की गई उत्पादकता प्रतिशतता क्या थी?",
+      "answer": "Over 141%",
+      "answer_hi": "141% से अधिक",
+      "text": "What was the productivity percentage recorded by the Lok Sabha during the Winter Session of Parliament 2026?",
+      "text_hi": "संसद के शीतकालीन सत्र 2026 के दौरान लोकसभा द्वारा दर्ज की गई उत्पादकता प्रतिशतता क्या थी?",
+      "additional_facts": [
+        "Both Houses of Parliament were adjourned sine die on December 30, 2026.",
+        "The Rajya Sabha achieved a productivity of 119% during the short session."
+      ],
+      "additional_facts_hi": [
+        "संसद के दोनों सदनों को 30 दिसंबर 2026 को अनिश्चित काल के लिए स्थगित (sine die) कर दिया गया।",
+        "राज्यसभा ने छोटे सत्र के दौरान 119% की उत्पादकता हासिल की।"
+      ],
+      "verified_sources": [
+        "The Hindu",
+        "Economic Times"
+      ],
+      "cross_verified": true
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "India",
+      "category": "Environment & Infrastructure",
+      "question": "The Central Government has constituted a high-level committee to review which existing national policy to enhance regulatory efficiency?",
+      "question_hi": "केंद्र सरकार ने विनियामक दक्षता बढ़ाने के लिए किस मौजूदा राष्ट्रीय नीति की समीक्षा हेतु एक उच्च स्तरीय समिति का गठन किया है?",
+      "answer": "National Mineral Policy",
+      "answer_hi": "राष्ट्रीय खनिज नीति",
+      "text": "The Central Government has constituted a high-level committee to review which existing national policy to enhance regulatory efficiency?",
+      "text_hi": "केंद्र सरकार ने विनियामक दक्षता बढ़ाने के लिए किस मौजूदा राष्ट्रीय नीति की समीक्षा हेतु एक उच्च स्तरीय समिति का गठन किया है?",
+      "additional_facts": [
+        "The revised framework focuses on enhancing transparency, strengthening regulation, and encouraging sustainable mining practices.",
+        "India auctioned 204 mineral blocks in 2026 as part of its push for mineral security."
+      ],
+      "additional_facts_hi": [
+        "संशोधित ढांचा पारदर्शिता बढ़ाने, विनियमन को मजबूत करने और टिकाऊ खनन प्रथाओं को प्रोत्साहित करने पर केंद्रित है।",
+        "भारत ने खनिज सुरक्षा के अपने अभियान के तहत 2026 में 204 खनिज ब्लॉकों की नीलामी की।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -1261,29 +1352,6 @@
         "कुशल सूक्ष्म सिंचाई और भूजल पुनर्भरण परियोजनाओं ने उच्च जल संसाधन प्रबंधन रैंक में योगदान दिया।"
       ],
       "verified_sources": [],
-      "cross_verified": false
-    },
-    {
-      "date": "29 Dec 2026",
-      "region": "India",
-      "category": "Economy & Finance",
-      "question": "What key risks to financial stability did the Reserve Bank of India (RBI) flag in its latest assessment released on December 29, 2026?",
-      "question_hi": "29 दिसंबर 2026 को जारी अपने नवीनतम मूल्यांकन में भारतीय रिजर्व बैंक (RBI) ने वित्तीय स्थिरता के लिए किन प्रमुख जोखिमों को चिह्नित किया?",
-      "answer": "The RBI flagged bank-NBFC linkages and cyber threats as key risks to financial stability.",
-      "answer_hi": "RBI ने वित्तीय स्थिरता के लिए बैंक-एनबीएफसी जुड़ाव और साइबर खतरों को प्रमुख जोखिमों के रूप में चिह्नित किया।",
-      "text": "What key risks to financial stability did the Reserve Bank of India (RBI) flag in its latest assessment released on December 29, 2026?",
-      "text_hi": "29 दिसंबर 2026 को जारी अपने नवीनतम मूल्यांकन में भारतीय रिजर्व बैंक (RBI) ने वित्तीय स्थिरता के लिए किन प्रमुख जोखिमों को चिह्नित किया?",
-      "additional_facts": [
-        "The central bank highlighted the growing interdependence between commercial banks and non-banking financial companies (NBFCs).",
-        "Rising digitalization has made financial institutions increasingly vulnerable to sophisticated cyber attacks."
-      ],
-      "additional_facts_hi": [
-        "केंद्रीय बैंक ने वाणिज्यिक बैंकों और गैर-बैंकिंग वित्तीय कंपनियों (NBFCs) के बीच बढ़ती परस्पर निर्भरता पर प्रकाश डाला।",
-        "बढ़ते डिजिटलीकरण ने वित्तीय संस्थानों को परिष्कृत साइबर हमलों के प्रति अधिक संवेदनशील बना दिया है।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
       "cross_verified": false
     },
     {
@@ -4599,20 +4667,20 @@
       "is_pib": false,
       "no_word_cap": false,
       "is_haryana_roster": false,
-      "title": "Parliament Passes Railways Amendment Bill for High-Speed Transport and Strict Penalties",
-      "title_hi": "संसद ने हाई-स्पीड परिवहन और सख्त दंड के लिए रेलवे संशोधन विधेयक पारित किया",
-      "details": "• Event Date & Context: 29 Dec 2026 — Parliament passed the Railways (Amendment) Bill following Rajya Sabha clearance amid an opposition walkout to modernize transit and curb sabotage.\n• Major Highlights & Figures: Piloted by Railway Minister Ashwini Vaishnaw, ruling out privatization, it mandates a ₹3,000 fine for stone-throwing or seat damage and ₹2,000 for linen theft, establishing a high-speed rail framework.\n• Significance / Impact: It safeguards public railway property, enhances passenger safety, fast-tracks high-density and bullet train corridors, and reduces maintenance losses for Indian Railways.\n• Exam Point: Governed by the Railways Act, 1989 under Entry 22 of Union List (List I) of the Seventh Schedule; piloted by the Ministry of Railways.\n• Additional Facts:\n➤ Passed by Parliament following Rajya Sabha clearance amidst an opposition walkout.\n➤ Mandates ₹3,000 fine for stone-throwing/seat damage and ₹2,000 for linen theft.\n➤ Piloted by Railway Minister Ashwini Vaishnaw, who explicitly ruled out privatization.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "details_hi": "• घटना तिथि व संदर्भ: 29 Dec 2026 — पारगमन को आधुनिक बनाने और तोड़फोड़ रोकने के लिए विपक्ष के वॉकआउट के बीच राज्यसभा की मंजूरी के बाद संसद ने रेलवे संशोधन विधेयक पारित किया।\n• प्रमुख तथ्य व आँकड़े: रेल मंत्री अश्विनी वैष्णव द्वारा संचालित (निजीकरण से इनकार), इसमें पत्थर फेंकने या सीट तोड़ने पर ₹3,000 और लिनेन चोरी पर ₹2,000 जुर्माना तथा हाई-स्पीड रेल ढांचा शामिल है।\n• महत्व व प्रभाव: यह सार्वजनिक रेलवे संपत्ति की रक्षा करता है, यात्री सुरक्षा बढ़ाता है, बुलेट ट्रेन गलियारों को गति देता है तथा रखरखाव के नुकसान को कम करता है।\n• परीक्षा बिंदु: संविधान की सातवीं अनुसूची की संघ सूची की प्रविष्टि 22 के तहत रेलवे अधिनियम, 1989 द्वारा शासित; रेल मंत्रालय द्वारा प्रस्तावक।\n• अतिरिक्त तथ्य:\n➤ विपक्ष के वॉकआउट के बीच राज्यसभा की मंजूरी के बाद संसद द्वारा पारित।\n➤ पत्थर फेंकने/सीट नुकसान पर ₹3,000 और लिनेन चोरी पर ₹2,000 जुर्माना अनिवार्य।\n➤ रेल मंत्री अश्विनी वैष्णव द्वारा संचालित, जिन्होंने निजीकरण से स्पष्ट इनकार किया।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "lang_hi": "संसद ने हाई-स्पीड परिवहन और सख्त दंड के लिए रेलवे संशोधन विधेयक पारित किया",
+      "title": "Parliament Winter Session Concludes; Railways Amendment Bill Passed for High-Speed Transit",
+      "title_hi": "संसद का शीतकालीन सत्र संपन्न; हाई-स्पीड पारगमन के लिए रेलवे संशोधन विधेयक पारित",
+      "details": "• Event Date & Context: Dec 2026 — The Winter Session concluded on Dec 30, 2026, with the passage of the Railways (Amendment) Bill following Rajya Sabha clearance amid an opposition walkout.\n• Major Highlights & Figures: Lok Sabha and Rajya Sabha recorded 141% and 119% productivity, passing 7 and 8 bills respectively. Piloted by Railway Minister Ashwini Vaishnaw (rejecting privatization), it imposes ₹3,000 for stone-throwing/seat damage and ₹2,000 for linen theft.\n• Significance / Impact: It enhances passenger safety, modernizes national infrastructure and bullet train corridors, and curbs sabotage while enacting crucial regulatory and civil penalty reforms.\n• Exam Point: Governed by Railways Act 1989 under Entry 22 of Union List; 'adjournment sine die' terminates a Parliamentary sitting for an unspecified period by the presiding officer.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: Dec 2026 — विपक्ष के वॉकआउट के बीच राज्यसभा की मंजूरी के बाद रेलवे संशोधन विधेयक पारित होने के साथ 30 दिसंबर 2026 को शीतकालीन सत्र संपन्न हुआ।\n• प्रमुख तथ्य व आँकड़े: लोकसभा और राज्यसभा ने क्रमशः 141% और 119% उत्पादकता दर्ज की, और 7 व 8 विधेयक पारित किए। रेल मंत्री अश्विनी वैष्णव द्वारा संचालित (निजीकरण अस्वीकृत), पत्थर फेंकने/सीट नुकसान पर ₹3,000 और लिनेन चोरी पर ₹2,000 जुर्माना।\n• महत्व व प्रभाव: यह यात्री सुरक्षा बढ़ाता है, राष्ट्रीय बुनियादी ढांचे और बुलेट ट्रेन गलियारों को आधुनिक बनाता है, तथा तोड़फोड़ रोकता है और नागरिक दंड सुधार लागू करता है।\n• परीक्षा बिंदु: संघ सूची की प्रविष्टि 22 के तहत रेलवे अधिनियम 1989 द्वारा शासित; 'अनिश्चितकाल के लिए स्थगन' पीठासीन अधिकारी द्वारा संसद की बैठक समाप्त करने की प्रक्रिया है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "संसद का शीतकालीन सत्र संपन्न; हाई-स्पीड पारगमन के लिए रेलवे संशोधन विधेयक पारित",
       "additional_facts": [
-        "Passed by Parliament following Rajya Sabha clearance amidst an opposition walkout.",
+        "Lok Sabha and Rajya Sabha recorded 141% and 119% productivity, passing 7 and 8 bills.",
         "Mandates ₹3,000 fine for stone-throwing/seat damage and ₹2,000 for linen theft.",
-        "Piloted by Railway Minister Ashwini Vaishnaw, who explicitly ruled out privatization."
+        "Adjournment sine die terminates a Parliamentary sitting for an unspecified period by the presiding officer."
       ],
       "additional_facts_hi": [
-        "विपक्ष के वॉकआउट के बीच राज्यसभा की मंजूरी के बाद संसद द्वारा पारित।",
+        "लोकसभा और राज्यसभा ने क्रमशः 141% और 119% उत्पादकता दर्ज की, और 7 व 8 विधेयक पारित किए।",
         "पत्थर फेंकने/सीट नुकसान पर ₹3,000 और लिनेन चोरी पर ₹2,000 जुर्माना अनिवार्य।",
-        "रेल मंत्री अश्विनी वैष्णव द्वारा संचालित, जिन्होंने निजीकरण से स्पष्ट इनकार किया।"
+        "अनिश्चितकाल के लिए स्थगन पीठासीन अधिकारी द्वारा संसद की बैठक को बिना निश्चित अवधि के समाप्त करना है।"
       ],
       "official_source_url": "https://www.education.gov.in/",
       "official_source_domain": "education.gov.in",
@@ -4648,10 +4716,11 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true
     },
     {
@@ -4664,8 +4733,8 @@
       "is_haryana_roster": false,
       "title": "Centre and Haryana Government Approve Third Service Extension for Chief Secretary Anurag Rastogi",
       "title_hi": "केंद्र और हरियाणा सरकार ने मुख्य सचिव अनुराग रस्तोगी के तीसरे सेवा विस्तार को दी मंजूरी",
-      "details": "• Event Date & Context: 29-30 Dec 2026 — The Central and State Governments officially approved a third three-month service extension for senior IAS officer Anurag Rastogi as Haryana Chief Secretary, following proposals moved by CM Nayab Singh Saini's administration.\n• Major Highlights & Figures: The extension ensures administrative continuity at the helm of Haryana's bureaucracy until March 2027, delaying immediate departmental reshuffles to supervise critical budgetary cycles, legislative sessions, and large-scale infrastructure projects without transition disruptions.\n• Significance / Impact: Retaining the seniormost bureaucrat under special administrative provisions enables seamless execution of key policy mandates, ongoing governance initiatives, and policy implementation across state departments during a critical period.\n• Exam Point: The post of Chief Secretary is the seniormost civil service position, administrative head of the state, and principal advisor to the Chief Minister and head of the state civil service.\n• Official Website: https://csharyana.gov.in/, https://www.haryana.gov.in/, http://yas.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 29-30 Dec 2026 — केंद्र और राज्य सरकार ने मुख्यमंत्री नायब सिंह सैनी के प्रशासन द्वारा भेजे गए प्रस्तावों के बाद वरिष्ठ आईएएस अधिकारी अनुराग रस्तोगी के हरियाणा के मुख्य सचिव के रूप में तीसरे तीन महीने के सेवा विस्तार को आधिकारिक रूप से मंजूरी दे दी है।\n• प्रमुख तथ्य व आँकड़े: इस विस्तार से मार्च 2027 तक हरियाणा की नौकरशाही के शीर्ष पर प्रशासनिक निरंतरता बनी रहती है, जिससे महत्वपूर्ण बजटीय चक्रों, विधायी सत्रों और बड़े पैमाने पर बुनियादी ढांचा परियोजनाओं की देखरेख के लिए तत्काल विभागीय फेरबदल टल जाता है।\n• महत्व व प्रभाव: विशेष प्रशासनिक प्रावधानों के तहत शीर्ष नौकरशाह को बनाए रखने से नीति कार्यान्वयन के महत्वपूर्ण दौर में राज्य के विभागों में प्रमुख नीतिगत आदेशों और चल रही शासन पहलों का निर्बाध निष्पादन सुनिश्चित होता है।\n• परीक्षा बिंदु: मुख्य सचिव का पद राज्य में सबसे वरिष्ठ सिविल सेवा पद, प्रशासनिक प्रमुख और मुख्यमंत्री का प्रधान सलाहकार तथा राज्य सिविल सेवा का प्रमुख होता है।\n• आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://www.haryana.gov.in/, http://yas.gov.in/",
+      "details": "• Event Date & Context: 29-30 Dec 2026 — The Central and State Governments approved a third three-month service extension for senior IAS officer Anurag Rastogi as Haryana Chief Secretary, following proposals by CM Nayab Singh Saini's administration.\n• Major Highlights & Figures: The extension ensures administrative continuity until March 2027, delaying departmental reshuffles to supervise critical budgetary cycles, legislative sessions, and infrastructure projects without transition disruptions.\n• Significance / Impact: Retaining the seniormost bureaucrat under special administrative provisions enables seamless execution of key policy mandates, ongoing governance initiatives, and policy implementation across state departments during a critical period.\n• Exam Point: The post of Chief Secretary is the seniormost civil service position, administrative head of the state, and principal advisor to the Chief Minister and head of the state civil service.\n• Official Website: https://csharyana.gov.in/, https://www.haryana.gov.in/, http://yas.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 29-30 Dec 2026 — केंद्र और राज्य सरकार ने मुख्यमंत्री नायब सिंह सैनी के प्रशासन के प्रस्तावों के बाद वरिष्ठ आईएएस अधिकारी अनुराग रस्तोगी के हरियाणा के मुख्य सचिव के रूप में तीसरे तीन महीने के सेवा विस्तार को मंजूरी दी।\n• प्रमुख तथ्य व आँकड़े: इस विस्तार से मार्च 2027 तक प्रशासनिक निरंतरता बनी रहती है, जिससे बजटीय चक्रों, विधायी सत्रों और बुनियादी ढांचा परियोजनाओं की देखरेख के लिए विभागीय फेरबदल टल जाता है।\n• महत्व व प्रभाव: विशेष प्रशासनिक प्रावधानों के तहत शीर्ष नौकरशाह को बनाए रखने से नीति कार्यान्वयन के महत्वपूर्ण दौर में राज्य के विभागों में प्रमुख नीतिगत आदेशों और शासन पहलों का निर्बाध निष्पादन सुनिश्चित होता है।\n• परीक्षा बिंदु: मुख्य सचिव का पद राज्य में सबसे वरिष्ठ सिविल सेवा पद, प्रशासनिक प्रमुख, मुख्यमंत्री का प्रधान सलाहकार तथा राज्य सिविल सेवा का प्रमुख होता है।\n• आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://www.haryana.gov.in/, http://yas.gov.in/",
       "lang_hi": "केंद्र और हरियाणा सरकार ने मुख्य सचिव अनुराग रस्तोगी के तीसरे सेवा विस्तार को दी मंजूरी",
       "additional_facts": [
         "Senior IAS officer Anurag Rastogi was granted his third service extension as Haryana Chief Secretary until March 2027.",
@@ -4716,6 +4785,194 @@
       "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "India",
+      "category": "Economy & Industry",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "RBI Financial Stability Report Highlights Household Deposits at 58.3% and Bank-NBFC Cyber Risks",
+      "title_hi": "RBI वित्तीय स्थिरता रिपोर्ट: घरेलू जमा 58.3% पर और बैंक-NBFC साइबर जोखिम उजागर",
+      "details": "• Event Date & Context: 29–30 Dec 2026 — The Reserve Bank of India (RBI) released its Financial Stability Report, showing households account for 58.3% of total bank deposits amidst global uncertainties.\n• Major Highlights & Figures: Household debt hit 45.9% of GDP. Credit growth outstrips deposit expansion, pushing banks toward certificates of deposit (CDs). Additionally, 70% of surveyed financial institutions detected AI-enabled cyberattacks.\n• Significance / Impact: Highlights structural liquidity gaps, interlinkages, and escalating cybersecurity challenges, urging tighter regulatory oversight and robust risk management for financial stability.\n• Exam Point: RBI biannual Financial Stability Report (FSR), household savings, credit-deposit ratios, and bank-NBFC exposure systemic risks.\n• Additional Facts:\n➤ Households account for 58.3% of total bank deposits as per RBI data\n➤ Household debt in India reached 45.9% of GDP\n➤ Around 70% of surveyed banks and NBFCs reported detecting AI-enabled cyberattack attempts\n• Official Website: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 29–30 Dec 2026 — भारतीय रिजर्व बैंक (RBI) ने वित्तीय स्थिरता रिपोर्ट जारी की, जिसके अनुसार वैश्विक अनिश्चितताओं के बीच परिवार कुल बैंक जमा का 58.3% हिस्सा रखते हैं।\n• प्रमुख तथ्य व आँकड़े: घरेलू कर्ज जीडीपी का 45.9% हुआ। ऋण वृद्धि जमा विस्तार से आगे है, जिससे बैंक जमा प्रमाण पत्र (CDs) अपना रहे हैं। 70% संस्थाओं ने AI-सक्षम साइबर हमलों का पता लगाया।\n• महत्व व प्रभाव: तरलता अंतराल और साइबर चुनौतियों को उजागर करता है, वित्तीय स्थिरता हेतु कड़े विनियामक निरीक्षण और जोखिम प्रबंधन पर जोर देता है।\n• परीक्षा बिंदु: RBI अर्ध-वार्षिक वित्तीय स्थिरता रिपोर्ट (FSR), घरेलू बचत, ऋण-जमा अनुपात और बैंक-NBFC एक्सपोजर जोखिम।\n• अतिरिक्त तथ्य:\n➤ RBI डेटा के अनुसार परिवार कुल बैंक जमा का 58.3% हिस्सा रखते हैं\n➤ भारत में घरेलू कर्ज सकल घरेलू उत्पाद का 45.9% तक पहुंच गया\n➤ लगभग 70% सर्वेक्षणित बैंकों और एनबीएफसी ने एआई-सक्षम साइबर हमलों का पता लगाने की सूचना दी\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
+      "lang_hi": "RBI वित्तीय स्थिरता रिपोर्ट: घरेलू जमा 58.3% पर और बैंक-NBFC साइबर जोखिम उजागर",
+      "additional_facts": [
+        "Households account for 58.3% of total bank deposits as per RBI data",
+        "Household debt in India reached 45.9% of GDP",
+        "Around 70% of surveyed banks and NBFCs reported detecting AI-enabled cyberattack attempts"
+      ],
+      "additional_facts_hi": [
+        "RBI डेटा के अनुसार परिवार कुल बैंक जमा का 58.3% हिस्सा रखते हैं",
+        "भारत में घरेलू कर्ज सकल घरेलू उत्पाद का 45.9% तक पहुंच गया",
+        "लगभग 70% सर्वेक्षणित बैंकों और एनबीएफसी ने एआई-सक्षम साइबर हमलों का पता लगाने की सूचना दी"
+      ],
+      "official_source_url": "https://www.education.gov.in/",
+      "official_source_domain": "education.gov.in",
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://www.commerce.gov.in/",
+        "https://www.rbi.org.in/"
+      ],
+      "official_source_domains": [
+        "education.gov.in",
+        "commerce.gov.in",
+        "rbi.org.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "commerce.gov.in",
+          "label": "www.commerce.gov.in",
+          "url": "https://www.commerce.gov.in/"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "India",
+      "category": "Economy",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Ministry of Mines 2026 Review: 204 Mineral Block Auctions and National Mineral Policy Panel",
+      "title_hi": "खान मंत्रालय 2026 समीक्षा: 204 खनिज ब्लॉक नीलामी और राष्ट्रीय खनिज नीति पैनल का गठन",
+      "details": "• Event Date & Context: 27-30 Dec 2026 — The Ministry of Mines released its annual performance review alongside the constitution of a dedicated high-level panel by the Central Government to review the National Mineral Policy.\n• Major Highlights & Figures: A total of 204 mineral blocks were successfully auctioned across various states during the year, while the revised policy framework emphasizes transparency, sustainable mining, and enforcement.\n• Significance / Impact: This combined strategic drive directly advances the 'Aatmanirbhar Bharat' mission for defense, electronics, and renewable energy sectors by reducing import dependency on critical minerals.\n• Exam Point: The Ministry of Mines oversees mineral auctions and policy implementation under the Mines and Minerals (Development and Regulation) Act - MMDR Act.\n• Additional Facts:\n➤ The Ministry of Mines released its annual review highlighting 204 successful mineral block auctions across various states in 2026.\n➤ The Central Government constituted a dedicated high-level panel to review the National Mineral Policy to enhance regulatory efficiency.\n➤ The Ministry of Mines oversees mineral auctions and policy implementation under the Mines and Minerals (Development and Regulation) Act - MMDR Act.\n• Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 27-30 Dec 2026 — खान मंत्रालय ने अपनी वार्षिक प्रदर्शन समीक्षा जारी की, साथ ही केंद्र सरकार ने राष्ट्रीय खनिज नीति की समीक्षा के लिए एक समर्पित उच्च स्तरीय पैनल का गठन किया।\n• प्रमुख तथ्य व आँकड़े: वर्ष के दौरान विभिन्न राज्यों में कुल 204 खनिज ब्लॉकों की सफलतापूर्वक नीलामी की गई, जबकि संशोधित नीति ढांचा पारदर्शिता, टिकाऊ खनन और प्रवर्तन पर जोर देता है।\n• महत्व व प्रभाव: यह संयुक्त रणनीतिक अभियान महत्वपूर्ण खनिजों पर आयात निर्भरता को कम करके रक्षा, इलेक्ट्रॉनिक्स और नवीकरणीय ऊर्जा क्षेत्रों के लिए 'आत्मनिर्भर भारत' मिशन को आगे बढ़ाता है।\n• परीक्षा बिंदु: खान मंत्रालय खान और खनिज (विकास और विनियमन) अधिनियम - MMDR अधिनियम के तहत खनिज नीलामियों और नीति कार्यान्वयन की देखरेख करता है।\n• अतिरिक्त तथ्य:\n➤ खान मंत्रालय ने 2026 में विभिन्न राज्यों में 204 सफल खनिज ब्लॉक नीलामियों को उजागर करते हुए अपनी वार्षिक समीक्षा जारी की।\n➤ केंद्र सरकार ने विनियामक दक्षता बढ़ाने के लिए राष्ट्रीय खनिज नीति की समीक्षा हेतु एक समर्पित उच्च स्तरीय पैनल का गठन किया।\n➤ खान मंत्रालय MMDR अधिनियम के तहत खनिज नीलामियों और नीति कार्यान्वयन की देखरेख करता है।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "lang_hi": "खान मंत्रालय 2026 समीक्षा: 204 खनिज ब्लॉक नीलामी और राष्ट्रीय खनिज नीति पैनल का गठन",
+      "additional_facts": [
+        "The Ministry of Mines released its annual review highlighting 204 successful mineral block auctions across various states in 2026.",
+        "The Central Government constituted a dedicated high-level panel to review the National Mineral Policy to enhance regulatory efficiency.",
+        "The Ministry of Mines oversees mineral auctions and policy implementation under the Mines and Minerals (Development and Regulation) Act - MMDR Act."
+      ],
+      "additional_facts_hi": [
+        "खान मंत्रालय ने 2026 में विभिन्न राज्यों में 204 सफल खनिज ब्लॉक नीलामियों को उजागर करते हुए अपनी वार्षिक समीक्षा जारी की।",
+        "केंद्र सरकार ने विनियामक दक्षता बढ़ाने के लिए राष्ट्रीय खनिज नीति की समीक्षा हेतु एक समर्पित उच्च स्तरीय पैनल का गठन किया।",
+        "खान मंत्रालय MMDR अधिनियम के तहत खनिज नीलामियों और नीति कार्यान्वयन की देखरेख करता है।"
+      ],
+      "official_source_url": "https://indiacode.gov.in/",
+      "official_source_domain": "indiacode.gov.in",
+      "official_source_urls": [
+        "https://indiacode.gov.in/",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.india.gov.in/"
+      ],
+      "official_source_domains": [
+        "indiacode.gov.in",
+        "pib.gov.in",
+        "india.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in/"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "india.gov.in",
+          "label": "www.india.gov.in",
+          "url": "https://www.india.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "India",
+      "category": "Appointments & Governance",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Pavan Kapoor Takes Charge as India's New Foreign Secretary Succeeding Vikram Misri",
+      "title_hi": "पवन कपूर ने विक्रम मिस्री के स्थान पर भारत के नए विदेश सचिव के रूप में कार्यभार संभाला",
+      "details": "• Event Date & Context: 30 Dec 2026 — Senior diplomat Pavan Kapoor assumed office as India's new Foreign Secretary, succeeding Vikram Misri whose term successfully concluded.\n• Major Highlights & Figures: Pavan Kapoor is a 1990-batch Indian Foreign Service (IFS) officer who previously served as the Deputy National Security Adviser (NSA) and was granted an extension until December 2028.\n• Significance / Impact: His extensive diplomatic career and strategic background are expected to steer India's foreign policy objectives, global partnerships, and security frameworks effectively.\n• Exam Point: Foreign Secretary is the administrative head of the Ministry of External Affairs (MEA), Government of India.\n• Additional Facts:\n➤ Pavan Kapoor is a 1990-batch Indian Foreign Service (IFS) officer who succeeded Vikram Misri as Foreign Secretary.\n➤ He previously served as the Deputy National Security Adviser (NSA) and has a tenure extension until December 2028.\n➤ The Foreign Secretary is the administrative head of the Ministry of External Affairs (MEA), Government of India.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 30 Dec 2026 — • अतिरिक्त तथ्य:\n➤ पवन कपूर 1990 बैच के भारतीय विदेश सेवा (IFS) अधिकारी हैं जिन्होंने विक्रम मिस्री के स्थान पर विदेश सचिव का पद संभाला।\n➤ उन्होंने पहले उप राष्ट्रीय सुरक्षा सलाहकार (NSA) के रूप में कार्य किया है और दिसंबर 2028 तक उनका कार्यकाल बढ़ाया गया है।\n➤ विदेश सचिव भारत सरकार के विदेश मंत्रालय (MEA) के प्रशासनिक प्रमुख होते हैं।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "पवन कपूर ने विक्रम मिस्री के स्थान पर भारत के नए विदेश सचिव के रूप में कार्यभार संभाला",
+      "additional_facts": [
+        "Pavan Kapoor is a 1990-batch Indian Foreign Service (IFS) officer who succeeded Vikram Misri as Foreign Secretary.",
+        "He previously served as the Deputy National Security Adviser (NSA) and has a tenure extension until December 2028.",
+        "The Foreign Secretary is the administrative head of the Ministry of External Affairs (MEA), Government of India."
+      ],
+      "additional_facts_hi": [
+        "पवन कपूर 1990 बैच के भारतीय विदेश सेवा (IFS) अधिकारी हैं जिन्होंने विक्रम मिस्री के स्थान पर विदेश सचिव का पद संभाला।",
+        "उन्होंने पहले उप राष्ट्रीय सुरक्षा सलाहकार (NSA) के रूप में कार्य किया है और दिसंबर 2028 तक उनका कार्यकाल बढ़ाया गया है।",
+        "विदेश सचिव भारत सरकार के विदेश मंत्रालय (MEA) के प्रशासनिक प्रमुख होते हैं।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "30 Dec 2026",
@@ -4953,11 +5210,10 @@
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "28-29 Dec 2026",
@@ -5205,7 +5461,7 @@
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.rbi.org.in/",
       "verified_sources": [
         "The Hindu",
-        "LiveMint"
+        "Economic Times"
       ],
       "source_verification_count": 2,
       "cross_verified": true,
@@ -5398,10 +5654,12 @@
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 3,
+      "cross_verified": true
     },
     {
       "date": "29 Dec 2026",
@@ -5513,10 +5771,11 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "29 Dec 2026",
@@ -5567,8 +5826,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5738,8 +5999,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6040,69 +6303,7 @@
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "LiveMint"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
-    },
-    {
-      "date": "29 Dec 2026",
-      "region": "India",
-      "category": "Economy & Industry",
-      "source_badge": "CA",
-      "is_pib": false,
-      "no_word_cap": false,
-      "is_haryana_roster": false,
-      "title": "RBI Reports Households Account for 58.3% of Total Bank Deposits",
-      "title_hi": "RBI की रिपोर्ट: कुल बैंक जमा में परिवारों की हिस्सेदारी 58.3%",
-      "details": "• Event Date & Context: 29 Dec 2026 — Reserve Bank of India (RBI) data indicates that households remain the mainstay of domestic banking, accounting for 58.3% of total bank deposits amidst global uncertainties.\n• Major Highlights & Figures: While deposit mobilization has gained momentum, credit growth continues to outstrip deposit expansion, prompting banks to increasingly rely on certificates of deposit (CDs).\n• Significance / Impact: Underscores household savings behavior and highlights emerging structural liquidity gaps that commercial banks must bridge to maintain financial stability.\n• Exam Point: RBI financial stability indicators, household savings trends, and credit-deposit ratios in the Indian banking sector.\n• Additional Facts:\n➤ Reserve Bank of India (RBI) reported households account for 58.3% of total bank deposits\n➤ Credit growth continues to outstrip deposit expansion\n➤ Banks increasingly relying on certificates of deposit (CDs)\n• Official Website: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 29 Dec 2026 — भारतीय रिजर्व बैंक (RBI) के आंकड़े दर्शाते हैं कि वैश्विक अनिश्चितताओं के बीच परिवार घरेलू बैंकिंग का मुख्य आधार बने हुए हैं, जो कुल बैंक जमा का 58.3% हिस्सा रखते हैं।\n• प्रमुख तथ्य व आँकड़े: हालांकि जमा जुटाने में तेजी आई है, लेकिन ऋण वृद्धि जमा विस्तार से आगे निकल रही है, जिससे बैंक जमा प्रमाण पत्र (CDs) पर तेजी से निर्भर होने लगे हैं।\n• महत्व व प्रभाव: घरेलू बचत व्यवहार को रेखांकित करता है और उभरती हुई संरचनात्मक तरलता अंतराल को उजागर करता है जिसे वित्तीय स्थिरता बनाए रखने के लिए वाणिज्यिक बैंकों को पाटना होगा।\n• परीक्षा बिंदु: भारतीय बैंकिंग क्षेत्र में RBI वित्तीय स्थिरता संकेतक, घरेलू बचत प्रवृत्तियां और ऋण-जमा अनुपात।\n• अतिरिक्त तथ्य:\n➤ भारतीय रिजर्व बैंक (RBI) रिपोर्ट के अनुसार परिवार कुल बैंक जमा का 58.3% हिस्सा रखते हैं\n➤ ऋण वृद्धि जमा विस्तार से आगे निकल रही है\n➤ बैंकों द्वारा जमा प्रमाण पत्र (CDs) पर बढ़ती निर्भरता\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
-      "lang_hi": "RBI की रिपोर्ट: कुल बैंक जमा में परिवारों की हिस्सेदारी 58.3%",
-      "additional_facts": [
-        "Reserve Bank of India (RBI) reported households account for 58.3% of total bank deposits",
-        "Credit growth continues to outstrip deposit expansion",
-        "Banks increasingly relying on certificates of deposit (CDs)"
-      ],
-      "additional_facts_hi": [
-        "भारतीय रिजर्व बैंक (RBI) रिपोर्ट के अनुसार परिवार कुल बैंक जमा का 58.3% हिस्सा रखते हैं",
-        "ऋण वृद्धि जमा विस्तार से आगे निकल रही है",
-        "बैंकों द्वारा जमा प्रमाण पत्र (CDs) पर बढ़ती निर्भरता"
-      ],
-      "official_source_url": "https://www.education.gov.in/",
-      "official_source_domain": "education.gov.in",
-      "official_source_urls": [
-        "https://www.education.gov.in/",
-        "https://www.commerce.gov.in/",
-        "https://www.rbi.org.in/"
-      ],
-      "official_source_domains": [
-        "education.gov.in",
-        "commerce.gov.in",
-        "rbi.org.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "education.gov.in",
-          "label": "www.education.gov.in",
-          "url": "https://www.education.gov.in/"
-        },
-        {
-          "domain": "commerce.gov.in",
-          "label": "www.commerce.gov.in",
-          "url": "https://www.commerce.gov.in/"
-        },
-        {
-          "domain": "rbi.org.in",
-          "label": "www.rbi.org.in",
-          "url": "https://www.rbi.org.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
-      "verified_sources": [
-        "LiveMint"
+        "The Hindu"
       ],
       "source_verification_count": 1,
       "cross_verified": false
@@ -6226,10 +6427,11 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "29 Dec 2026",
@@ -6472,10 +6674,11 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "29 Dec 2026",
@@ -6664,69 +6867,6 @@
     {
       "date": "29 Dec 2026",
       "region": "India",
-      "category": "Economy & Finance",
-      "source_badge": "CA",
-      "is_pib": false,
-      "no_word_cap": false,
-      "is_haryana_roster": false,
-      "title": "RBI Financial Stability Risks Assessment",
-      "title_hi": "आरबीआई वित्तीय स्थिरता जोखिम मूल्यांकन",
-      "details": "• Event Date & Context: 29 Dec 2026 — The Reserve Bank of India (RBI) has released its latest assessment flagging critical risks to the nation's financial stability.\n• Major Highlights & Figures: The central bank has specifically highlighted the increasing interlinkages between banks and Non-Banking Financial Companies (NBFCs) as a primary concern. Additionally, rising cyber threats have been identified as a significant systemic risk.\n• Significance / Impact: These warnings underscore the need for tighter regulatory oversight and robust risk management frameworks within the financial sector to prevent contagion effects.\n• Exam Point: RBI's role as the regulator of financial stability and the systemic importance of monitoring bank-NBFC exposure.\n• Additional Facts:\n➤ The Reserve Bank of India flagged increasing interlinkages between banks and Non-Banking Financial Companies as a primary financial stability concern on 29 Dec 2026.\n➤ Rising cyber threats were officially identified as a significant systemic risk to the nation's financial stability in the RBI assessment.\n➤ The RBI acts as the primary regulator of financial stability, monitoring the systemic importance of bank-NBFC exposure.\n• Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 29 Dec 2026 — भारतीय रिजर्व बैंक (RBI) ने देश की वित्तीय स्थिरता के लिए महत्वपूर्ण जोखिमों को चिह्नित करते हुए अपना नवीनतम मूल्यांकन जारी किया है।\n• प्रमुख तथ्य व आँकड़े: केंद्रीय बैंक ने बैंकों और गैर-बैंकिंग वित्तीय कंपनियों (NBFCs) के बीच बढ़ती अंतर्संबंधता को प्राथमिक चिंता के रूप में रेखांकित किया है। इसके अतिरिक्त, बढ़ते साइबर खतरों को एक महत्वपूर्ण प्रणालीगत जोखिम के रूप में पहचाना गया है।\n• महत्व व प्रभाव: ये चेतावनियाँ वित्तीय क्षेत्र के भीतर कड़े विनियामक निरीक्षण और मजबूत जोखिम प्रबंधन ढांचे की आवश्यकता को रेखांकित करती हैं।\n• परीक्षा बिंदु: वित्तीय स्थिरता के नियामक के रूप में RBI की भूमिका और बैंक-NBFC एक्सपोजर की निगरानी का प्रणालीगत महत्व।\n• अतिरिक्त तथ्य:\n➤ भारतीय रिजर्व बैंक ने 29 Dec 2026 को बैंकों और गैर-बैंकिंग वित्तीय कंपनियों के बीच बढ़ती अंतर्संबंधता को प्राथमिक वित्तीय स्थिरता चिंता के रूप में चिह्नित किया।\n➤ RBI के मूल्यांकन में बढ़ते साइबर खतरों को देश की वित्तीय स्थिरता के लिए एक महत्वपूर्ण प्रणालीगत जोखिम के रूप में आधिकारिक तौर पर पहचाना गया।\n➤ RBI वित्तीय स्थिरता के प्राथमिक नियामक के रूप में कार्य करता है, जो बैंक-NBFC एक्सपोजर के प्रणालीगत महत्व की निगरानी करता है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "lang_hi": "आरबीआई वित्तीय स्थिरता जोखिम मूल्यांकन",
-      "additional_facts": [
-        "The Reserve Bank of India flagged increasing interlinkages between banks and Non-Banking Financial Companies as a primary financial stability concern on 29 Dec 2026.",
-        "Rising cyber threats were officially identified as a significant systemic risk to the nation's financial stability in the RBI assessment.",
-        "The RBI acts as the primary regulator of financial stability, monitoring the systemic importance of bank-NBFC exposure."
-      ],
-      "additional_facts_hi": [
-        "भारतीय रिजर्व बैंक ने 29 Dec 2026 को बैंकों और गैर-बैंकिंग वित्तीय कंपनियों के बीच बढ़ती अंतर्संबंधता को प्राथमिक वित्तीय स्थिरता चिंता के रूप में चिह्नित किया।",
-        "RBI के मूल्यांकन में बढ़ते साइबर खतरों को देश की वित्तीय स्थिरता के लिए एक महत्वपूर्ण प्रणालीगत जोखिम के रूप में आधिकारिक तौर पर पहचाना गया।",
-        "RBI वित्तीय स्थिरता के प्राथमिक नियामक के रूप में कार्य करता है, जो बैंक-NBFC एक्सपोजर के प्रणालीगत महत्व की निगरानी करता है।"
-      ],
-      "official_source_url": "https://www.education.gov.in/",
-      "official_source_domain": "education.gov.in",
-      "official_source_urls": [
-        "https://www.education.gov.in/",
-        "https://www.rbi.org.in/",
-        "https://indiacode.gov.in"
-      ],
-      "official_source_domains": [
-        "education.gov.in",
-        "rbi.org.in",
-        "indiacode.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "education.gov.in",
-          "label": "www.education.gov.in",
-          "url": "https://www.education.gov.in/"
-        },
-        {
-          "domain": "rbi.org.in",
-          "label": "www.rbi.org.in",
-          "url": "https://www.rbi.org.in/"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "LiveMint",
-        "The Hindu"
-      ],
-      "source_verification_count": 2,
-      "cross_verified": true
-    },
-    {
-      "date": "29 Dec 2026",
-      "region": "India",
       "category": "Aviation & Transport",
       "source_badge": "CA",
       "is_pib": false,
@@ -6781,8 +6921,8 @@
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "LiveMint",
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
       "source_verification_count": 2,
       "cross_verified": true
@@ -6907,70 +7047,6 @@
     },
     {
       "date": "28 Dec 2026",
-      "region": "India",
-      "category": "Economy",
-      "source_badge": "CA",
-      "is_pib": false,
-      "no_word_cap": false,
-      "is_haryana_roster": false,
-      "title": "Ministry of Mines 2026 Review Highlights Record 204 Mineral Block Auctions and Reforms",
-      "title_hi": "खान मंत्रालय की 2026 समीक्षा में रिकॉर्ड 204 खनिज ब्लॉक नीलामियों और सुधारों पर प्रकाश",
-      "details": "• Event Date & Context: 27-28 Dec 2026 — The Ministry of Mines released its annual performance review for 2026, showcasing milestone structural policy reforms alongside a major push for mineral security.\n• Major Highlights & Figures: A total of 204 mineral blocks were successfully auctioned across various states during the year, boosting commercial mining exploration and domestic processing capabilities.\n• Significance / Impact: This strategic drive reduces import dependency on critical minerals, directly advancing the 'Aatmanirbhar Bharat' mission for defense, electronics, and renewable energy sectors.\n• Exam Point: The Ministry of Mines oversees these transparent mineral auctions and regulatory reforms under the Mines and Minerals (Development and Regulation) Act - MMDR Act.\n• Additional Facts:\n➤ The Ministry of Mines released its annual performance review highlighting structural policy reforms for 2026.\n➤ A total of 204 mineral blocks were successfully auctioned across various states during the year to enhance mineral security.\n➤ The Ministry of Mines oversees mineral auctions and regulatory reforms under the Mines and Minerals (Development and Regulation) Act - MMDR Act.\n• Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 27-28 Dec 2026 — खान मंत्रालय ने 2026 के लिए अपनी वार्षिक समीक्षा जारी की, जिसमें खनिज सुरक्षा के प्रयासों के साथ संरचनात्मक नीति सुधारों को दर्शाया गया।\n• प्रमुख तथ्य व आँकड़े: वर्ष के दौरान विभिन्न राज्यों में कुल 204 खनिज ब्लॉकों की सफलतापूर्वक नीलामी की गई, जिससे वाणिज्यिक खनन और घरेलू प्रसंस्करण को बढ़ावा मिला।\n• महत्व व प्रभाव: यह रणनीतिक अभियान रक्षा, इलेक्ट्रॉनिक्स और नवीकरणीय ऊर्जा क्षेत्रों के लिए 'आत्मनिर्भर भारत' मिशन को आगे बढ़ाते हुए महत्वपूर्ण खनिजों पर आयात निर्भरता कम करता है।\n• परीक्षा बिंदु: खान मंत्रालय MMDR अधिनियम के तहत इन पारदर्शी खनिज नीलामियों और विनियामक सुधारों की देखरेख करता है।\n• अतिरिक्त तथ्य:\n➤ खान मंत्रालय ने वर्ष 2026 के लिए अपनी वार्षिक प्रदर्शन समीक्षा जारी की, जिसमें नीतिगत सुधारों को दर्शाया गया।\n➤ खनिज सुरक्षा बढ़ाने के लिए वर्ष के दौरान विभिन्न राज्यों में कुल 204 खनिज ब्लॉकों की सफलतापूर्वक नीलामी की गई।\n➤ खान मंत्रालय MMDR अधिनियम के तहत खनिज नीलामियों और विनियामक सुधारों की देखरेख करता है।\n• आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "lang_hi": "खान मंत्रालय की 2026 समीक्षा में रिकॉर्ड 204 खनिज ब्लॉक नीलामियों और सुधारों पर प्रकाश",
-      "additional_facts": [
-        "The Ministry of Mines released its annual performance review highlighting structural policy reforms for 2026.",
-        "A total of 204 mineral blocks were successfully auctioned across various states during the year to enhance mineral security.",
-        "The Ministry of Mines oversees mineral auctions and regulatory reforms under the Mines and Minerals (Development and Regulation) Act - MMDR Act."
-      ],
-      "additional_facts_hi": [
-        "खान मंत्रालय ने वर्ष 2026 के लिए अपनी वार्षिक प्रदर्शन समीक्षा जारी की, जिसमें नीतिगत सुधारों को दर्शाया गया।",
-        "खनिज सुरक्षा बढ़ाने के लिए वर्ष के दौरान विभिन्न राज्यों में कुल 204 खनिज ब्लॉकों की सफलतापूर्वक नीलामी की गई।",
-        "खान मंत्रालय MMDR अधिनियम के तहत खनिज नीलामियों और विनियामक सुधारों की देखरेख करता है।"
-      ],
-      "official_source_url": "https://indiacode.gov.in/",
-      "official_source_domain": "indiacode.gov.in",
-      "official_source_urls": [
-        "https://indiacode.gov.in/",
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-        "https://www.india.gov.in/"
-      ],
-      "official_source_domains": [
-        "indiacode.gov.in",
-        "pib.gov.in",
-        "india.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in/"
-        },
-        {
-          "domain": "pib.gov.in",
-          "label": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        },
-        {
-          "domain": "india.gov.in",
-          "label": "www.india.gov.in",
-          "url": "https://www.india.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [
-        "LiveMint",
-        "The Hindu"
-      ],
-      "source_verification_count": 2,
-      "cross_verified": true,
-      "merged_updated": true
-    },
-    {
-      "date": "28 Dec 2026",
       "region": "Haryana",
       "category": "Tourism & Infrastructure",
       "source_badge": "CA",
@@ -7025,8 +7101,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.isro.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.isro.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "25 Dec 2026"
@@ -7087,8 +7165,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026",
       "merged_updated": true
@@ -7140,8 +7220,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -7201,11 +7283,10 @@
       "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
       "verified_sources": [
-        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "28 Dec 2026",
@@ -7381,11 +7462,10 @@
       "official_source_label": "Official Website: https://www.indiabudget.gov.in/, https://www.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.indiabudget.gov.in/, https://www.mospi.gov.in/",
       "verified_sources": [
-        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "28 Dec 2026",
@@ -7437,10 +7517,11 @@
       "official_source_label": "Official Website: https://www.indiabudget.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.indiabudget.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "28 Dec 2026",
@@ -7553,8 +7634,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -7944,10 +8027,11 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.meity.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "28 Dec 2026",
@@ -8005,8 +8089,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -8169,10 +8255,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "27 Dec 2026",
@@ -8350,8 +8437,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -8596,8 +8685,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -8767,11 +8858,10 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "27 Dec 2026",
@@ -9322,8 +9412,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026",
       "merged_updated": true
@@ -9378,11 +9470,10 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "26 Dec 2026",
@@ -9441,11 +9532,10 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "verified_sources": [
-        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "26 Dec 2026",
@@ -9739,7 +9829,7 @@
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "LiveMint"
+        "The Hindu"
       ],
       "source_verification_count": 1,
       "cross_verified": false
@@ -10042,10 +10132,11 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "26 Dec 2026",
@@ -10103,8 +10194,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -10219,10 +10312,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.commerce.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "26 Dec 2026",
@@ -10270,10 +10364,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "26 Dec 2026",
@@ -10322,10 +10417,11 @@
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "26 Dec 2026",
@@ -10802,8 +10898,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -10918,8 +11016,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -11030,10 +11130,11 @@
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "25 Dec 2026"
     },
     {
@@ -11153,8 +11254,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -11263,8 +11366,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -11318,11 +11423,10 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
     {
@@ -11382,11 +11486,10 @@
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
     {
@@ -11631,10 +11734,11 @@
       "official_source_label": "Official Website: https://prms.prharyana.gov.in/, https://moef.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://prms.prharyana.gov.in/, https://moef.gov.in/, https://www.haryana.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true,
       "event_date": "24 Dec 2026",
       "question": "What are the key financial outlays announced by Haryana Chief Minister Nayab Singh Saini during the pre-budget consultations and infrastructure announcements in December 2026?",
@@ -11817,8 +11921,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -11940,10 +12046,11 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "24 Dec 2026"
     },
     {
@@ -12164,10 +12271,11 @@
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://moef.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "24 Dec 2026"
     },
     {
@@ -12589,8 +12697,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://prms.prharyana.gov.in/, https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://prms.prharyana.gov.in/, https://www.haryana.gov.in, https://www.mohfw.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -12938,10 +13048,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.rbi.org.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "23 Dec 2026"
     },
     {
@@ -13231,8 +13342,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -13549,11 +13662,11 @@
       "category": "Governance & Social Welfare",
       "source_badge": "CA",
       "is_long_form": true,
-      "title": "Pradhan Mantri Viksit Bharat Rozgar Yojana, MHA 2026 Year-End Review, Social & Tribal Welfare, and Nasha Mukt Yuva Abhiyan",
-      "title_hi": "प्रधानमंत्री विकसित भारत रोजगार योजना, गृह मंत्रालय 2026 वर्ष-अंत समीक्षा, सामाजिक व जनजातीय कल्याण, और नशा मुक्त युवा अभियान",
-      "details": "• Event Dates & Context: 25 December 2026 to 29 Dec 2026 — \n• Disbursement Details: Prime Minister Narendra Modi disbursed ₹2,400 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana to support employment generation and workforce development.\n• MHA Year-End Review: The Ministry of Home Affairs (MHA) released its 2026 performance summary, highlighting key security and administrative milestones.\n• Security Focus: Union Home Minister Amit Shah chaired a high-level security review meeting in Raipur, Chhattisgarh, specifically addressing Left Wing Extremism (LWE) and strategies for regional stability.\n• Paramilitary Milestone: The Minister attended the 63rd Raising Day celebrations of the Sashastra Seema Bal (SSB) in Bhopal, Madhya Pradesh, emphasizing the force's role in border security and national integrity.\n• Civil Defence: The government has focused on training Civil Defence Master Trainers to enhance community-level disaster response and internal security preparedness.\n• Tribal Welfare Progress: Significant improvements in social indicators for tribal populations were recorded in 2026, focusing on education, health, and infrastructure development in remote areas.\n• Manual Scavenging Survey: A fresh nationwide survey conducted during 2024–25 confirmed that no manual scavengers were found, marking a milestone in the government's efforts to eradicate the practice.\n• Nasha Mukt Yuva Abhiyan: Prime Minister Shri Narendra Modi launched the 'Nasha Mukt Yuva for Viksit Bharat Sankalp Abhiyan' nationwide on 25 December 2026. This movement aims to eradicate substance abuse among youth, channeling their energy positively toward nation-building, safeguarding the demographic dividend, and ensuring a productive and healthy workforce for the nation's future through awareness drives, community mobilization, institutional rehabilitation support, preventive education, and wellness counselling.\n• Healthcare Initiatives: The Department of Health Research’s (DHR) HTA Conclave ‘ARISE 2026’ charted a roadmap for affordable, equitable, and evidence-based healthcare, emphasizing the integration of technology and research.\n• Cancer Care Infrastructure: As of December 2026, 524 district-level cancer daycare centres are operational across India, with 52 in Madhya Pradesh and 41 in Rajasthan. Over 69,000 childhood cancer treatment admissions have been facilitated under the Ayushman Bharat scheme, accounting for 4% of India's total cancer burden.\n• Exam Perspective: Focus on the budgetary allocation for the Rozgar Yojana, the mandate of the SSB, the government's multi-pronged approach to LWE in Chhattisgarh, nationwide manual scavenging survey findings, the launch date, campaign name, and strategic objectives of the Nasha Mukt Yuva Abhiyan, and cancer care infrastructure metrics.\n• Official Website: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2089543&reg=48&lang=2, https://www.mod.gov.in/, https://www.indiabudget.gov.in/",
-      "details_hi": "• घटना तिथियां व संदर्भ: 25 December 2026 से 29 Dec 2026 — \n• वितरण विवरण: प्रधानमंत्री नरेंद्र मोदी ने रोजगार सृजन और कार्यबल विकास का समर्थन करने के लिए 'प्रधानमंत्री विकसित भारत रोजगार योजना' के तहत 2,400 करोड़ रुपये वितरित किए।\n• गृह मंत्रालय वर्ष-अंत समीक्षा: गृह मंत्रालय (MHA) ने 2026 की अपनी प्रदर्शन सारांश जारी की, जिसमें प्रमुख सुरक्षा और प्रशासनिक उपलब्धियों पर प्रकाश डाला गया।\n• सुरक्षा फोकस: केंद्रीय गृह मंत्री अमित शाह ने रायपुर, छत्तीसगढ़ में एक उच्च-स्तरीय सुरक्षा समीक्षा बैठक की अध्यक्षता की, जिसमें विशेष रूप से वामपंथी उग्रवाद (LWE) और क्षेत्रीय स्थिरता के लिए रणनीतियों पर चर्चा की गई।\n• अर्धसैनिक मील का पत्थर: गृह मंत्री ने भोपाल, मध्य प्रदेश में सशस्त्र सीमा बल (SSB) के 63वें स्थापना दिवस समारोह में भाग लिया, जिसमें सीमा सुरक्षा और राष्ट्रीय अखंडता में बल की भूमिका पर जोर दिया गया।\n• नागरिक सुरक्षा: सरकार ने सामुदायिक स्तर पर आपदा प्रतिक्रिया और आंतरिक सुरक्षा तैयारियों को बढ़ाने के लिए नागरिक सुरक्षा मास्टर प्रशिक्षकों को प्रशिक्षित करने पर ध्यान केंद्रित किया है।\n• जनजातीय कल्याण प्रगति: 2026 में जनजातीय आबादी के लिए सामाजिक संकेतकों में महत्वपूर्ण सुधार दर्ज किए गए, जिसमें दूरदराज के क्षेत्रों में शिक्षा, स्वास्थ्य और बुनियादी ढांचे के विकास पर ध्यान केंद्रित किया गया।\n• मैला ढोने वालों का सर्वेक्षण: 2024-25 के दौरान किए गए एक नए राष्ट्रव्यापी सर्वेक्षण ने पुष्टि की कि कोई भी मैला ढोने वाला (manual scavenger) नहीं पाया गया, जो इस प्रथा को खत्म करने के सरकारी प्रयासों में एक मील का पत्थर है।\n• नशा मुक्त युवा अभियान: प्रधानमंत्री श्री नरेन्द्र मोदी द्वारा 25 दिसंबर 2026 को राष्ट्रव्यापी रूप से 'नशा मुक्त युवा फॉर विकसित भारत संकल्प अभियान' शुरू किया गया। यह अभियान युवाओं में मादक पदार्थों के सेवन को समाप्त करने, 'विकसित भारत' के दृष्टिकोण के अनुरूप राष्ट्र निर्माण में उनकी ऊर्जा को सकारात्मक रूप से लगाने, राष्ट्रव्यापी जागरूकता अभियानों, सामुदायिक एकजुटता, संस्थागत पुनर्वास सहायता, निवारक शिक्षा और कल्याण परामर्श के माध्यम से देश के जनसांख्यिकी लाभांश को सुरक्षित करने के लिए है।\n• स्वास्थ्य सेवा पहल: DHR के HTA सम्मेलन 'ARISE 2026' ने किफायती, न्यायसंगत और साक्ष्य-आधारित स्वास्थ्य सेवा के लिए एक रोडमैप तैयार किया, जिसमें प्रौद्योगिकी और अनुसंधान के एकीकरण पर जोर दिया गया।\n• कैंसर देखभाल बुनियादी ढांचा: दिसंबर 2026 तक, भारत भर में 524 जिला-स्तरीय कैंसर डे-केयर केंद्र चालू हैं, जिनमें से 52 मध्य प्रदेश में और 41 राजस्थान में हैं। आयुष्मान भारत योजना के तहत 69,000 से अधिक बचपन के कैंसर उपचार प्रवेश (admissions) की सुविधा दी गई है, जो भारत के कुल कैंसर बोझ का 4% है।\n• परीक्षा दृष्टिकोण: रोजगार योजना के लिए बजटीय आवंटन, SSB का अधिदेश, छत्तीसगढ़ में LWE के प्रति सरकार के बहुआयामी दृष्टिकोण, राष्ट्रव्यापी मैला ढोने वाले सर्वेक्षण के निष्कर्षों, 'नशा मुक्त युवा फॉर विकसित भारत संकल्प अभियान' के नाम, लॉन्च तिथि व उद्देश्यों, और कैंसर देखभाल बुनियादी ढांचे के मेट्रिक्स पर ध्यान दें।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2089543&reg=48&lang=2, https://www.mod.gov.in/, https://www.indiabudget.gov.in/",
-      "lang_hi": "प्रधानमंत्री विकसित भारत रोजगार योजना, गृह मंत्रालय 2026 वर्ष-अंत समीक्षा, सामाजिक व जनजातीय कल्याण, और नशा मुक्त युवा अभियान",
+      "title": "Comprehensive 2026 Year-End Review: National Administration, Security, Infrastructure, Industrial Development, and Economic Milestones",
+      "title_hi": "व्यापक 2026 वर्ष-अंत समीक्षा: राष्ट्रीय प्रशासन, सुरक्षा, बुनियादी ढांचा, औद्योगिक विकास और आर्थिक मील के पत्थर",
+      "details": "• Event Dates & Context: 25 December to 30 December 2026 — Comprehensive Year-End Review covering administrative, security, social and tribal welfare, urban, industrial, technological, agricultural, and mining milestones announced between 22 and 30 December 2026, including Prime Minister Narendra Modi's formal directives on infrastructure.\n• Disbursement & Employment Details: Prime Minister Narendra Modi disbursed ₹2,400 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana to support employment generation and workforce development. Additionally, the media and entertainment sector is projected to generate 29.5 lakh direct jobs in FY 2027, with digital media growing from ₹439 billion in 2021 to ₹1,110 billion by 2025. CIPET (Central Institute of Petrochemicals Engineering and Technology) trained 71,973 individuals in 2026 with a 91% placement rate.\n• Prime Minister's Infrastructure Directive: Prime Minister Modi issued a formal directive to identify and complete five high-impact infrastructure projects within strict timelines to maintain the momentum of national development and align with 'Viksit Bharat 2047'.\n• Ministry of Home Affairs Year-End Review & Security Focus: The Ministry of Home Affairs (MHA) released its 2026 performance summary, highlighting key security and administrative milestones. Union Home Minister Amit Shah chaired a high-level security review meeting in Raipur, Chhattisgarh, specifically addressing Left Wing Extremism (LWE) and strategies for regional stability. The Minister also attended the 63rd Raising Day celebrations of the Sashastra Seema Bal (SSB) in Bhopal, Madhya Pradesh, emphasizing the force's role in border security and national integrity. Furthermore, the government focused on training Civil Defence Master Trainers to enhance community-level disaster response and internal security preparedness.\n• Social & Tribal Welfare Progress: Significant improvements in social indicators for tribal populations were recorded in 2026, focusing on education, health, and infrastructure development in remote areas. A fresh nationwide survey conducted during 2024–25 confirmed that no manual scavengers were found, marking a milestone in the government's efforts to eradicate the practice. Prime Minister Shri Narendra Modi launched the 'Nasha Mukt Yuva for Viksit Bharat Sankalp Abhiyan' nationwide on 25 December 2026 to eradicate substance abuse among youth through awareness drives, community mobilization, institutional rehabilitation support, preventive education, and wellness counselling, actively involving civil society, educational institutions, and youth volunteers.\n• Urban Development & MoHUA Milestones: Over 1 crore houses completed under national housing schemes; 125 Km of new metro network added to the Mass Rapid Transit System (MRTS) to reduce congestion and carbon footprints; Rs 57,000 crore approved for new urban projects with a continued focus on sustainable planning and smart city integration.\n• Healthcare Initiatives & Cancer Care Infrastructure: The Department of Health Research’s (DHR) HTA Conclave ‘ARISE 2026’ charted a roadmap for affordable, equitable, and evidence-based healthcare. As of December 2026, 524 district-level cancer daycare centres are operational across India, with 52 in Madhya Pradesh and 41 in Rajasthan. Over 69,000 childhood cancer treatment admissions have been facilitated under the Ayushman Bharat scheme, accounting for 4% of India's total cancer burden.\n• Renewable Energy & Power Sector Milestone: Bharat has crossed the 300 GW non-fossil energy capacity milestone in 2026, with total renewable power capacity reaching 309.70 GW. Thermal power plant coal stocks reached 25.87 million tonnes (MT) with a supply rate of 512 rakes per day.\n• Mining Sector Performance & Mineral Security Initiatives: The Indian mining sector witnessed a major boost in 2026 through aggressive policy reforms. The Ministry of Mines reported the successful auction of 204 mineral blocks throughout the year to boost domestic production, reduce import dependency, enhance transparency in resource allocation, and leverage the Mines and Minerals (Development and Regulation) Act amendments.\n• Critical Mineral & Industrial Policy: Union Cabinet approved a Rs 2,814 Crore Capex Support Scheme for critical mineral processing (specifically Lithium, Nickel, Cobalt, and rare earth elements) to support EV/battery ecosystems and the energy transition. DCPC initiatives include setting up three chemical parks under the 'BHAVYA Rasayan Scheme' and integrating advanced chemicals into the RDI scheme. The Rs 18,100 crore Battery PLI scheme faces implementation challenges, with Ola remaining the sole beneficiary to commence commercial production.\n• Digital Infrastructure & Skill Development: IndiaAI Mission established 244 Data and AI Labs across 23 States/UTs, with 27 operational at NIELIT Centres.\n• Pension, Financial Inclusion & Institutional Updates: The Atal Pension Yojana has surpassed 10 crore enrolments. Financial inclusion efforts continue through the 'Banking Every Citizen' mission. Coordinated efforts span MoHUA, DPIIT, MeitY, Ministry of Mines, and DCPC. The government extended the Amnesty Scheme, 2026 for Provident Fund Trusts by six months.\n• Banking, Inflation & Disinvestment: RBI data indicates a 30% jump in payment frauds to ₹5,022 crore in 2026. Economists warn that 2027 will test India's growth resilience due to persistent food inflation, climate risks affecting rabi crops, and funding pressures on banks as credit demand outpaces deposit mobilization. The government is preparing for strategic disinvestment in 2027, with the IDBI Bank sale and potential stake sales in PSUs like RVNL, Mazagon Dock, GRSE, and RailTel being key focus areas.\n• Strategic Alignment: Initiatives complement the National Critical Mineral Mission, National Green Hydrogen Mission, and PLI schemes for advanced chemistry cells toward the 'Viksit Bharat' vision.\n• Exam Perspective: Essential for UPSC GS Paper II (Governance, E-Governance) and GS Paper III (Economy, Infrastructure, Industrial Growth, Energy Security, Science & Technology, Mineral Resources, Agriculture, MMDR Act reforms), budgetary allocations for the Rozgar Yojana, SSB mandate, LWE strategies in Chhattisgarh, manual scavenging survey findings, Nasha Mukt Yuva Abhiyan parameters, cancer care metrics, renewable energy capacity, Atal Pension Yojana milestones, mineral block auctions, Battery PLI scheme status, payment fraud trends, and 2027 disinvestment targets.\n• Official Website: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2089543&reg=48&lang=2, https://www.mod.gov.in/, https://www.indiabudget.gov.in/",
+      "details_hi": "• घटना तिथियां व संदर्भ: 25 दिसंबर से 30 दिसंबर 2026 — 22 से 30 दिसंबर 2026 के बीच घोषित प्रशासनिक, सुरक्षा, सामाजिक व जनजातीय कल्याण, शहरी, औद्योगिक, तकनीकी, कृषि और खनन मील के पत्थरों को कवर करने वाली व्यापक वर्ष-अंत समीक्षा 2026, जिसमें प्रधानमंत्री मोदी के बुनियादी ढांचा निर्देश शामिल हैं।\n• वितरण व रोजगार विवरण: प्रधानमंत्री नरेंद्र मोदी ने रोजगार सृजन और कार्यबल विकास का समर्थन करने के लिए 'प्रधानमंत्री विकसित भारत रोजगार योजना' के तहत 2,400 करोड़ रुपये वितरित किए। इसके अलावा, मीडिया और मनोरंजन क्षेत्र में वित्त वर्ष 2027 में 29.5 लाख प्रत्यक्ष रोजगार सृजन का अनुमान है, डिजिटल मीडिया 2021 के ₹439 अरब से बढ़कर 2025 में ₹1,110 अरब हो गया, और CIPET ने 2026 में 91% प्लेसमेंट दर के साथ 71,973 लोगों को प्रशिक्षित किया।\n• प्रधानमंत्री का बुनियादी ढांचा निर्देश: प्रधानमंत्री मोदी ने राष्ट्रीय विकास की गति को बनाए रखने और 'विकसित भारत 2047' के साथ तालमेल बिठाने के लिए सख्त समयसीमा के भीतर पांच उच्च-प्रभाव वाली बुनियादी ढांचा परियोजनाओं की पहचान करने और उन्हें पूरा करने का औपचारिक निर्देश जारी किया है।\n• गृह मंत्रालय वर्ष-अंत समीक्षा और सुरक्षा फोकस: गृह मंत्रालय (MHA) ने 2026 की अपनी प्रदर्शन सारांश जारी की। केंद्रीय गृह मंत्री अमित शाह ने रायपुर, छत्तीसगढ़ में एक उच्च-स्तरीय सुरक्षा समीक्षा बैठक की अध्यक्षता की, जिसमें विशेष रूप से वामपंथी उग्रवाद (LWE) पर चर्चा की गई। मंत्री ने भोपाल, मध्य प्रदेश में सशस्त्र सीमा बल (SSB) के 63वें स्थापना दिवस समारोह में भी भाग लिया। सरकार ने सामुदायिक स्तर पर आपदा प्रतिक्रिया तैयारियों को बढ़ाने के लिए नागरिक सुरक्षा मास्टर प्रशिक्षकों को प्रशिक्षित करने पर भी ध्यान केंद्रित किया है।\n• सामाजिक व जनजातीय कल्याण प्रगति: 2026 में जनजातीय आबादी के लिए सामाजिक संकेतकों में महत्वपूर्ण सुधार दर्ज किए गए। 2024-25 के दौरान किए गए एक नए राष्ट्रव्यापी सर्वेक्षण ने पुष्टि की कि कोई भी मैला ढोने वाला (manual scavenger) नहीं पाया गया। प्रधानमंत्री श्री नरेन्द्र मोदी द्वारा 25 दिसंबर 2026 को राष्ट्रव्यापी रूप से 'नशा मुक्त युवा फॉर विकसित भारत संकल्प अभियान' शुरू किया गया, जिसमें नागरिक समाज, शैक्षणिक संस्थानों और युवा स्वयंसेवकों को शामिल करते हुए सक्रिय जनभागीदारी सुनिश्चित की गई।\n• शहरी विकास और MoHUA मील के पत्थर: राष्ट्रीय योजनाओं के तहत 1 करोड़ से अधिक घर पूरे किए गए; शहरी भीड़भाड़ और कार्बन फुटप्रिंट को कम करने के लिए मास रैपिड ट्रांजिट सिस्टम (MRTS) में 125 किमी का नया मेट्रो नेटवर्क जोड़ा गया; सतत नियोजन और स्मार्ट सिटी एकीकरण पर ध्यान केंद्रित रखते हुए नई शहरी परियोजनाओं के लिए 57,000 करोड़ रुपये मंजूर किए गए।\n• स्वास्थ्य सेवा पहल व कैंसर देखभाल बुनियादी ढांचा: DHR के HTA सम्मेलन ‘ARISE 2026’ ने किफायती और साक्ष्य-आधारित स्वास्थ्य सेवा के लिए रोडमैप तैयार किया। दिसंबर 2026 तक, भारत भर में 524 जिला-स्तरीय कैंसर डे-केयर केंद्र चालू हैं, जिनमें से 52 मध्य प्रदेश में और 41 राजस्थान में हैं। आयुष्मान भारत योजना के तहत 69,000 से अधिक बचपन के कैंसर उपचार प्रवेश की सुविधा दी गई है, जो भारत के कुल कैंसर बोझ का 4% है।\n• नवीकरणीय ऊर्जा व ऊर्जा क्षेत्र मील का पत्थर: भारत ने 2026 में 300 गीगावाट गैर-जीवाश्म ऊर्जा क्षमता का मील का पत्थर पार कर लिया है, जिसमें कुल नवीकरणीय ऊर्जा क्षमता 309.70 गीगावाट तक पहुंच गई है। थर्मल पावर प्लांटों में कोयला भंडार 25.87 मिलियन टन (MT) तक पहुंच गया है, जिसकी आपूर्ति 512 रैक प्रतिदिन है।\n• खनन क्षेत्र प्रदर्शन और खनिज सुरक्षा पहल: आक्रामक नीतिगत सुधारों से प्रेरित होकर भारतीय खनन क्षेत्र ने 2026 में महत्वपूर्ण उछाल देखा। खान मंत्रालय ने घरेलू उत्पादन को बढ़ावा देने, आयात निर्भरता को कम करने और MMDR अधिनियम संशोधनों का लाभ उठाने के लिए 204 खनिज ब्लॉकों की सफलतापूर्वक नीलामी की सूचना दी।\n• महत्वपूर्ण खनिज और औद्योगिक नीति: केंद्रीय मंत्रिमंडल ने ईवी/बैटरी पारिस्थितिकी तंत्र का समर्थन करने के लिए लिथियम, निकल, कोबाल्ट और दुर्लभ पृथ्वी तत्वों के प्रसंस्करण हेतु 2,814 करोड़ रुपये की पूंजीगत सहायता योजना को मंजूरी दी। DCPC की पहलों में 'भव्य रसायन योजना' के तहत तीन केमिकल पार्क स्थापित करना और RDI योजना में उन्नत रसायनों को शामिल करना शामिल है। 18,100 करोड़ रुपये की बैटरी पीएलआई योजना कार्यान्वयन चुनौतियों का सामना कर रही है, जिसमें ओला एकमात्र लाभार्थी है जिसने वाणिज्यिक उत्पादन शुरू किया है।\n• डिजिटल बुनियादी ढांचा और कौशल विकास: इंडिया एआई मिशन ने 23 राज्यों/केंद्र शासित प्रदेशों में 244 डेटा और एआई लैब स्थापित किए हैं, जिनमें से 27 NIELIT केंद्रों पर संचालित हैं।\n• पेंशन, वित्तीय समावेशन और संस्थागत अपडेट: अटल पेंशन योजना ने 10 करोड़ नामांकन का आंकड़ा पार कर लिया है। 'बैंकिंग एवरी सिटीजन' मिशन के माध्यम से वित्तीय समावेशन जारी है। MoHUA, DPIIT, MeitY, खान मंत्रालय और DCPC द्वारा समन्वित प्रयास किए गए। सरकार ने भविष्य निधि न्यासों के लिए एम्नेस्टी योजना, 2026 को छह महीने के लिए बढ़ा दिया है।\n• बैंकिंग, मुद्रास्फीति और विनिवेश: आरबीआई के आंकड़ों से पता चलता है कि 2026 में भुगतान धोखाधड़ी 30% बढ़कर 5,022 करोड़ रुपये हो गई है। अर्थशास्त्रियों ने चेतावनी दी है कि 2027 भारत की विकास लचीलेपन का परीक्षण करेगा जिसका कारण निरंतर खाद्य मुद्रास्फीति और बैंकों पर फंडिंग का दबाव है। सरकार 2027 में रणनीतिक विनिवेश के एक नए दौर की तैयारी कर रही है, जिसमें आईडीबीआई बैंक की बिक्री और आरवीएनएल, मझगांव डॉक, जीआरएसई और रेलटेल में हिस्सेदारी बिक्री शामिल है।\n• रणनीतिक संरेखण: ये पहल राष्ट्रीय महत्वपूर्ण खनिज मिशन और उन्नत रसायन सेल के लिए पीएलआई योजनाओं की पूरक हैं।\n• परीक्षा दृष्टिकोण: यूपीएससी सामान्य अध्ययन प्रश्नपत्र II और III के लिए अत्यंत महत्वपूर्ण, जिसमें रोजगार योजना के बजटीय आवंटन, SSB अधिदेश, छत्तीसगढ़ में LWE रणनीति, मैला ढोने वाले सर्वेक्षण, नशा मुक्त युवा अभियान, कैंसर देखभाल मेट्रिक्स, नवीकरणीय ऊर्जा, अटल पेंशन योजना, खनिज ब्लॉक नीलामी, बैटरी पीएलआई योजना, भुगतान धोखाधड़ी और 2027 विनिवेश लक्ष्य शामिल हैं।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2089543&reg=48&lang=2, https://www.mod.gov.in/, https://www.indiabudget.gov.in/",
+      "lang_hi": "व्यापक 2026 वर्ष-अंत समीक्षा: राष्ट्रीय प्रशासन, सुरक्षा, बुनियादी ढांचा, औद्योगिक विकास और आर्थिक मील के पत्थर",
       "official_source_url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2089543&reg=48&lang=2",
       "official_source_domain": "pib.gov.in",
       "official_source_urls": [
@@ -13595,10 +13708,14 @@
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
-        "The Nasha Mukt Yuva Abhiyan actively involves civil society, educational institutions, and youth volunteers to ensure active public participation."
+        "The Nasha Mukt Yuva Abhiyan actively involves civil society, educational institutions, and youth volunteers to ensure active public participation.",
+        "The integration of smart city technologies and MRTS expansion serves as a benchmark for futuristic urban planning.",
+        "Scaling of the IndiaAI Mission across 23 States/UTs signifies decentralized technological advancement."
       ],
       "additional_facts_hi": [
-        "नशा मुक्त युवा अभियान में नागरिक समाज, शैक्षणिक संस्थानों और युवा स्वयंसेवकों को शामिल करते हुए सक्रिय जनभागीदारी सुनिश्चित की गई है।"
+        "नशा मुक्त युवा अभियान में नागरिक समाज, शैक्षणिक संस्थानों और युवा स्वयंसेवकों को शामिल करते हुए सक्रिय जनभागीदारी सुनिश्चित की गई है।",
+        "स्मार्ट सिटी प्रौद्योगिकियों और MRTS विस्तार का एकीकरण भविष्य के शहरी नियोजन के लिए एक बेंचमार्क के रूप में कार्य करता है।",
+        "23 राज्यों/केंद्र शासित प्रदेशों में इंडिया एआई मिशन का विस्तार विकेंद्रीकृत तकनीकी प्रगति का प्रतीक है।"
       ],
       "merged_updated": true
     },
@@ -13665,6 +13782,116 @@
     },
     {
       "date": "30 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "RBI December 2026 Bulletins and Financial Stability Report Highlight Economic Resilience, Inflation Risks, and Cyber Threats",
+      "title_hi": "आरबीआई दिसंबर 2026 बुलेटिन और वित्तीय स्थिरता रिपोर्ट ने आर्थिक लचीलेपन, मुद्रास्फीति के जोखिमों और साइबर खतरों को उजागर किया",
+      "details": "• Key Event Date & Timeline: Published across December 2026, specifically featuring the RBI Bulletin on 25 December 2026 and the Financial Stability Report (FSR) on 30 December 2026 by the Reserve Bank of India (RBI).\n• Background & Context: The FSR reflects the collective assessment of the Sub-Committee of the Financial Stability and Development Council (FSDC) regarding risks to financial stability and the resilience of the Indian financial system.\n• Bulletin & Economic Insights: The RBI's December 2026 Bulletin indicated that India's economic growth momentum remains resilient despite growing macroeconomic headwinds and rising inflation risks. Overall economic growth remains robust and capital flows are stable.\n• Foreign Exchange Dynamics: RBI net sold $23.8 billion in October 2026, while the Indian Rupee was assessed as less undervalued in November 2026.\n• Liquidity and Financial Inclusion: The publications reflect on India's liquidity conditions, the narrow gender gap in financial inclusion driven by the digital push, and resilient retail sector growth targets.\n• Key Provisions, Figures & Category Breakdown:\n  - Household Debt: Indian household debt reached 45.9% of GDP, with a significant portion directed towards consumption rather than housing.\n  - AI & Cyber Threats: Approximately 70% of surveyed banks and NBFCs reported detecting AI-enabled cyberattack attempts, highlighting a major emerging risk alongside global debt and tighter financial conditions.\n  - Banking Sector Health: Indian banks' bad loans (Gross Non-Performing Assets) are projected to remain stable and well-managed through March 2028.\n• Institutional, Policy & Legal Linkages: Serves as a vital barometer for monetary policy formulation, systemic liquidity management, banking sector stability, and external sector assessments. The FSR underscores the urgency for enhanced banking cybersecurity frameworks, rigorous stress testing, and proactive simulation of cyberattacks as recommended by the central bank.\n• Regional & Sectoral Impact: While overall growth is robust, external shocks, oil price volatility, and technology-driven vulnerabilities require continuous macroprudential oversight.\n• Exam Perspective: Essential for banking examinations, RBI Grade B, and UPSC Civil Services Mains GS Paper III (Indian Economy, Planning, Resources, Growth, Development, Banking, and Cybersecurity Issues).\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: दिसंबर 2026 के दौरान प्रकाशित, जिसमें विशेष रूप से 25 दिसंबर 2026 को भारतीय रिजर्व बैंक (RBI) द्वारा आरबीआई बुलेटिन और 30 दिसंबर 2026 को वित्तीय स्थिरता रिपोर्ट (FSR) प्रकाशित की गई।\n• पृष्ठभूमि एवं संदर्भ: वित्तीय स्थिरता रिपोर्ट (FSR) वित्तीय स्थिरता और विकास परिषद (FSDC) की उप-समिति के वित्तीय स्थिरता के जोखिमों और भारतीय वित्तीय प्रणाली के लचीलेपन पर सामूहिक मूल्यांकन को दर्शाती है।\n• बुलेटिन और आर्थिक निष्कर्ष: आरबीआई के दिसंबर 2026 बुलेटिन ने संकेत दिया कि बढ़ती व्यापक आर्थिक चुनौतियों और मुद्रास्फीति के बढ़ते जोखिमों के बावजूद भारत की आर्थिक विकास गति लचीली बनी हुई है। कुल आर्थिक विकास मजबूत और पूंजी प्रवाह स्थिर है।\n• विदेशी मुद्रा गतिशीलता: आरबीआई ने अक्टूबर 2026 में शुद्ध रूप से 23.8 अरब डॉलर की बिक्री की, जबकि नवंबर 2026 में भारतीय रुपया कम मूल्यांकित आंका गया।\n• तरलता और वित्तीय समावेशन: ये प्रकाशन भारत की तरलता स्थितियों, डिजिटल प्रोत्साहन से संचालित वित्तीय समावेशन में कम होते लिंग अंतराल और लचीले खुदरा क्षेत्र के विकास लक्ष्यों को दर्शाते हैं।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण:\n  - घरेलू ऋण: भारतीय परिवारों का ऋण जीडीपी का 45.9% तक पहुंच गया है, जिसमें एक बड़ा हिस्सा आवास के बजाय उपभोग की ओर निर्देशित है।\n  - एआई और साइबर खतरे: सर्वेक्षण किए गए लगभग 70% बैंकों और एनबीएफसी ने एआई-सक्षम साइबर हमलों के प्रयासों का पता लगाया, जो वैश्विक ऋण और सख्त वित्तीय स्थितियों के साथ एक प्रमुख उभरते जोखिम को उजागर करता है।\n  - बैंकिंग क्षेत्र का स्वास्थ्य: भारतीय बैंकों के खराब ऋण (सकल एनपीए) मार्च 2028 तक स्थिर और अच्छी तरह से प्रबंधित रहने का अनुमान है।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: केंद्रीय बैंक द्वारा मौद्रिक नीति निर्माण, प्रणालीगत तरलता प्रबंधन, बैंकिंग क्षेत्र की स्थिरता और बाहरी sector के आकलन के लिए एक महत्वपूर्ण बैरोमीटर के रूप में कार्य करता है। FSR बेहतर बैंकिंग साइबर सुरक्षा ढाँचों, कठोर तनाव परीक्षण (stress testing), और केंद्रीय बैंक द्वारा अनुशंसित साइबर हमलों के सक्रिय अनुकरण (simulation) की आवश्यकता पर जोर देती है।\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: हालांकि कुल विकास मजबूत है, बाहरी झटके, तेल मूल्य में उतार-चढ़ाव और प्रौद्योगिकी-संचालित कमजोरियों के लिए निरंतर मैक्रोप्रूडेंशियल निगरानी की आवश्यकता है।\n• परीक्षा दृष्टिकोण: बैंकिंग परीक्षाओं, आरबीआई ग्रेड बी और यूपीएससी सिविल सेवा मुख्य परीक्षा सामान्य अध्ययन प्रश्नपत्र-III (भारतीय अर्थव्यवस्था, योजना, संसाधनों, वृद्धि, विकास, बैंकिंग और साइबर सुरक्षा मुद्दे) के लिए अत्यंत महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "lang_hi": "आरबीआई दिसंबर 2026 बुलेटिन और वित्तीय स्थिरता रिपोर्ट ने आर्थिक लचीलेपन, मुद्रास्फीति के जोखिमों और साइबर खतरों को उजागर किया",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.rbi.org.in/",
+        "https://indiacode.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "rbi.org.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "verified_sources": [
+        "The Hindu",
+        "Economic Times"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true,
+      "is_pib": false,
+      "no_word_cap": true,
+      "event_date": "25 Dec 2026",
+      "additional_facts": [],
+      "additional_facts_hi": [],
+      "merged_updated": true
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "India",
+      "category": "Polity & Governance",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Winter Session of Parliament 2026 Concludes With High Productivity and Passage of Key Bills",
+      "title_hi": "संसद का शीतकालीन सत्र 2026 उच्च उत्पादकता और प्रमुख विधेयकों के पारित होने के साथ अनिश्चितकाल के लिए स्थगित",
+      "details": "• Key Event Date(s) & Timeline: Concluded and adjourned sine-die on 30 December 2026 after seven sittings.\n• Background & Context: The ninth session of the 18th Lok Sabha and the 272nd session of the Rajya Sabha witnessed intense legislative debates, passage of critical infrastructure and penal reforms, and significant administrative proceedings.\n• Key Provisions, Figures & Category Breakdown:\n  - Productivity Metrics: Lok Sabha recorded a stellar productivity exceeding 141 percent, while Rajya Sabha achieved a productivity of 119 percent.\n  - Key Legislation Passed: Major bills including the Railways (Amendment) Act, 2026 (introducing stringent penalties for stone-pelting, sabotage, and train amenity theft), the National Anti-Doping (Amendment) Bill, 2026, and taxation-related amendments were successfully passed during the session.\n• Institutional, Policy & Legal Linkages: The session highlighted structured legislative engagement, discussions on tribal empowerment, and modernizing legal frameworks to meet high-speed rail and civil penalty standards.\n• Regional & Sectoral Impact: Enhanced legal safeguards for national infrastructure, transport networks, and anti-doping regulations across the country.\n• Exam Perspective: Important for UPSC Prelims and Mains (Polity and Governance - Functioning of Parliament and Legislative Processes).\n• Official Website: https://sansad.in/ls, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.indiabudget.gov.in/",
+      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: 30 दिसंबर 2026 को सात बैठकों के बाद सत्र अनिश्चितकाल के लिए स्थगित।\n• पृष्ठभूमि एवं संदर्भ: 18वीं लोकसभा का नौवां सत्र और राज्य सभा का 272वां सत्र गहन विधाई बहसों, महत्वपूर्ण बुनियादी ढाँचे और दंडात्मक सुधारों के पारित होने और महत्वपूर्ण प्रशासनिक कार्यवाहियों का गवाह बना।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण:\n  - उत्पादकता मेट्रिक्स: लोकसभा ने 141 प्रतिशत से अधिक की शानदार उत्पादकता दर्ज की, जबकि राज्य सभा ने 119 प्रतिशत की उत्पादकता हासिल की।\n  - पारित प्रमुख कानून: रेलवे (संशोधन) अधिनियम, 2026 (पथराव, तोड़फोड़ और ट्रेन सुविधाओं की चोरी के लिए कड़े दंड का प्रावधान), राष्ट्रीय डोपिंग रोधी (संशोधन) विधेयक, 2026, और कराधान संबंधी संशोधन इस सत्र के दौरान सफलतापूर्वक पारित किए गए।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: इस सत्र में संरचित विधाई जुड़ाव, जनजातीय अधिकारिता पर चर्चा, और हाई-स्पीड रेल तथा नागरिक दंड मानकों को पूरा करने के लिए कानूनी ढांचे के आधुनिकीकरण पर प्रकाश डाला गया।\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: देश भर में राष्ट्रीय बुनियादी ढांचे, परिवहन नेटवर्क और डोपिंग रोधी नियमों के लिए उन्नत कानूनी सुरक्षा उपाय।\n• परीक्षा दृष्टिकोण: यूपीएससी प्रारंभिक और मुख्य परीक्षा (राजव्यवस्था और शासन - संसद की कार्यप्रणाली और विधाई प्रक्रियाएं) के लिए महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://sansad.in/ls, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.indiabudget.gov.in/",
+      "lang_hi": "संसद का शीतकालीन सत्र 2026 उच्च उत्पादकता और प्रमुख विधेयकों के पारित होने के साथ अनिश्चितकाल के लिए स्थगित",
+      "official_source_url": "https://sansad.in/ls",
+      "official_source_domain": "sansad.in",
+      "official_source_urls": [
+        "https://sansad.in/ls",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.indiabudget.gov.in/"
+      ],
+      "official_source_domains": [
+        "sansad.in",
+        "pib.gov.in",
+        "indiabudget.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "sansad.in",
+          "label": "www.sansad.in",
+          "url": "https://sansad.in/ls"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "indiabudget.gov.in",
+          "label": "www.indiabudget.gov.in",
+          "url": "https://www.indiabudget.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://sansad.in/ls, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.indiabudget.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://sansad.in/ls, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.indiabudget.gov.in/",
+      "verified_sources": [
+        "The Hindu",
+        "LiveMint"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true,
+      "is_pib": false,
+      "no_word_cap": true
+    },
+    {
+      "date": "30 Dec 2026",
       "region": "Haryana",
       "category": "Governance & Administration",
       "source_badge": "CA",
@@ -13708,10 +13935,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://csharyana.gov.in/, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://csharyana.gov.in/, http://yas.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "question": "What administrative extensions and accountability measures were enacted concerning Haryana Chief Secretary Anurag Rastogi IAS and forest department officials?",
       "question_hi": "हरियाणा के मुख्य सचिव अनुराग रस्तोगी आईएएस और वन विभाग के अधिकारियों के संबंध में क्या प्रशासनिक विस्तार और जवाबदेही उपाय लागू किए गए थे?",
       "answer": "Anurag Rastogi IAS was granted a third extension as Chief Secretary of Haryana until March 2027, and formal penalty proceedings were initiated against an IFoS officer for illegal tree felling.",
@@ -13724,58 +13952,6 @@
         "मुख्य सचिव हरियाणा में राज्य सरकार के शीर्ष सिविल सेवक और प्रशासनिक प्रमुख होते हैं।",
         "पंजाब और हरियाणा उच्च न्यायालय पंजाब और हरियाणा राज्यों और केंद्र शासित प्रदेश चंडीगढ़ पर अधिकार क्षेत्र का प्रयोग करता है।"
       ],
-      "is_pib": false,
-      "no_word_cap": true
-    },
-    {
-      "date": "30 Dec 2026",
-      "region": "India",
-      "category": "Economy & Policy",
-      "source_badge": "CA",
-      "is_long_form": true,
-      "title": "2026 Year-End Economic Review: Infrastructure, Energy, and Financial Inclusion Milestones",
-      "title_hi": "2026 वर्ष-अंत आर्थिक समीक्षा: बुनियादी ढांचा, ऊर्जा और वित्तीय समावेशन के मील के पत्थर",
-      "details": "• Event Date & Context: 30 Dec 2026 — • Renewable Energy Milestone: Bharat has crossed the 300 GW non-fossil energy capacity milestone in 2026, with total renewable power capacity reaching 309.70 GW.\n• Pension & Financial Inclusion: The Atal Pension Yojana has surpassed 10 crore enrolments, marking a significant achievement in India's pension push. Financial inclusion efforts continue to focus on banking every citizen.\n• Mineral Security: India successfully auctioned 204 mineral blocks in 2026, a strategic move to bolster domestic mineral security.\n• PLI Scheme Status: The Rs 18,100 crore Battery PLI scheme faces implementation challenges, with Ola remaining the sole beneficiary to commence commercial production, leading to a delay in incentive disbursements.\n• Banking & Inflation: RBI data indicates a 30% jump in payment frauds to ₹5,022 crore in 2026. Economists warn that 2027 will test India's growth resilience due to persistent food inflation, climate risks affecting rabi crops, and funding pressures on banks as credit demand outpaces deposit mobilization.\n• Disinvestment: The government is preparing for a new round of strategic disinvestment in 2027, with the IDBI Bank sale and potential stake sales in PSUs like RVNL, Mazagon Dock, GRSE, and RailTel being key focus areas.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://mnre.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 30 Dec 2026 — • नवीकरणीय ऊर्जा मील का पत्थर: भारत ने 2026 में 300 गीगावाट गैर-जीवाश्म ऊर्जा क्षमता का मील का पत्थर पार कर लिया है, जिसमें कुल नवीकरणीय ऊर्जा क्षमता 309.70 गीगावाट तक पहुंच गई है।\n• पेंशन और वित्तीय समावेशन: अटल पेंशन योजना ने 10 करोड़ नामांकन का आंकड़ा पार कर लिया है, जो भारत के पेंशन अभियान में एक महत्वपूर्ण उपलब्धि है। वित्तीय समावेशन के प्रयास प्रत्येक नागरिक को बैंकिंग से जोड़ने पर केंद्रित हैं।\n• खनिज सुरक्षा: भारत ने 2026 में 204 खनिज ब्लॉकों की सफलतापूर्वक नीलामी की, जो घरेलू खनिज सुरक्षा को मजबूत करने के लिए एक रणनीतिक कदम है।\n• पीएलआई योजना की स्थिति: 18,100 करोड़ रुपये की बैटरी पीएलआई योजना कार्यान्वयन चुनौतियों का सामना कर रही है, जिसमें ओला एकमात्र लाभार्थी है जिसने वाणिज्यिक उत्पादन शुरू किया है, जिससे प्रोत्साहन वितरण में देरी हुई है।\n• बैंकिंग और मुद्रास्फीति: आरबीआई के आंकड़ों से पता चलता है कि 2026 में भुगतान धोखाधड़ी 30% बढ़कर 5,022 करोड़ रुपये हो गई है। अर्थशास्त्रियों ने चेतावनी दी है कि 2027 भारत की विकास लचीलेपन का परीक्षण करेगा, जिसका कारण निरंतर खाद्य मुद्रास्फीति, रबी फसलों को प्रभावित करने वाले जलवायु जोखिम और बैंकों पर फंडिंग का दबाव है क्योंकि क्रेडिट मांग जमा जुटाने से अधिक है।\n• विनिवेश: सरकार 2027 में रणनीतिक विनिवेश के एक नए दौर की तैयारी कर रही है, जिसमें आईडीबीआई बैंक की बिक्री और आरवीएनएल, मझगांव डॉक, जीआरएसई और रेलटेल जैसे सार्वजनिक उपक्रमों में संभावित हिस्सेदारी बिक्री प्रमुख फोकस क्षेत्र हैं।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://mnre.gov.in/",
-      "lang_hi": "2026 वर्ष-अंत आर्थिक समीक्षा: बुनियादी ढांचा, ऊर्जा और वित्तीय समावेशन के मील के पत्थर",
-      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "official_source_domain": "pib.gov.in",
-      "official_source_urls": [
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-        "https://www.rbi.org.in/",
-        "https://mnre.gov.in/"
-      ],
-      "official_source_domains": [
-        "pib.gov.in",
-        "rbi.org.in",
-        "mnre.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "pib.gov.in",
-          "label": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        },
-        {
-          "domain": "rbi.org.in",
-          "label": "www.rbi.org.in",
-          "url": "https://www.rbi.org.in/"
-        },
-        {
-          "domain": "mnre.gov.in",
-          "label": "www.mnre.gov.in",
-          "url": "https://mnre.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://mnre.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://mnre.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -13824,11 +14000,10 @@
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "question": "What were the key highlights of the Reserve Bank of India (RBI) report on banking sector performance and digital lending as of September 2026?",
       "question_hi": "सितंबर 2026 तक बैंकिंग क्षेत्र के प्रदर्शन और डिजिटल ऋण पर भारतीय रिजर्व बैंक (RBI) की रिपोर्ट की मुख्य विशेषताएं क्या थीं?",
       "answer": "As of September 2026, the Gross Non-Performing Assets (GNPA) ratio of Indian scheduled commercial banks reached 1.5%, profit growth slowed to 7.8% in FY26, and the Ministry of Electronics and Information Technology (MeitY) blocked 674 fraudulent loan applications.",
@@ -13890,10 +14065,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.gst.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.gst.gov.in/, https://www.commerce.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -14106,70 +14282,6 @@
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
-    },
-    {
-      "date": "28 Dec 2026",
-      "region": "India",
-      "category": "Governance & Infrastructure",
-      "source_badge": "CA",
-      "is_long_form": true,
-      "title": "National Administrative, Industrial Development, Mining Sector Review, and Infrastructure Directives 2026",
-      "title_hi": "राष्ट्रीय प्रशासनिक, औद्योगिक विकास, खनन क्षेत्र समीक्षा और बुनियादी ढांचा निर्देश 2026",
-      "details": "• Event Date & Context: 27–28 Dec 2026 — Comprehensive Year-End Review 2026 covering administrative, urban, industrial, technological, agricultural, and mining milestones announced between 22 and 28 December 2026, including Prime Minister Modi's formal directive on infrastructure.\n• Prime Minister's Infrastructure Directive: Prime Minister Modi issued a formal directive to identify and complete five high-impact infrastructure projects within strict timelines to maintain the momentum of national development and align with 'Viksit Bharat 2047'.\n• Urban Development & MoHUA Milestones: Over 1 crore houses completed under national schemes; 125 Km of new metro network added to the Mass Rapid Transit System (MRTS) to reduce congestion and carbon footprints; Rs 57,000 crore approved for new urban projects, with a continued focus on sustainable planning and smart city integration.\n• Mining Sector Performance & Mineral Security Initiatives: The Indian mining sector witnessed a significant booster shot in 2026, driven by aggressive policy reforms. The Ministry of Mines reported the successful auction of 204 mineral blocks throughout the year to boost domestic production, reduce import dependency, enhance transparency in resource allocation, and leverage the Mines and Minerals (Development and Regulation) Act amendments.\n• Critical Mineral & Industrial Policy: Union Cabinet approved a Rs 2,814 Crore Capex Support Scheme for critical mineral processing (specifically Lithium, Nickel, Cobalt, and rare earth elements) to support EV/battery ecosystems and the energy transition. DCPC initiatives include setting up three chemical parks under the 'BHAVYA Rasayan Scheme' and integrating advanced chemicals into the RDI scheme. The push for 2026 also involves a multi-dimensional strategy for advanced manufacturing and lowering import dependence to bolster 'Atmanirbhar Bharat'.\n• Digital Infrastructure, Employment & Skill Development: Media and entertainment sector projected to generate 29.5 lakh direct jobs in FY 2027. Digital media grew from ₹439 billion (2021) to ₹1,110 billion (2025). IndiaAI Mission established 244 Data and AI Labs across 23 States/UTs, with 27 operational at NIELIT Centres. CIPET (Central Institute of Petrochemicals Engineering and Technology) trained 71,973 individuals in 2026 with a 91% placement rate, contributing to the industrial workforce.\n• Energy, Agriculture & Financial Inclusion: Coal stocks at thermal plants reached 25.87 million tonnes (MT) with a supply rate of 512 rakes per day. The government highlighted a decadal high in the agricultural growth rate as a key 2026 success. Financial inclusion efforts continue through the 'Banking Every Citizen' mission to empower every household via formal financial channels.\n• Institutional & Statutory Updates: Coordinated efforts by MoHUA, DPIIT, MeitY, Ministry of Mines, and DCPC. Government extended the Amnesty Scheme, 2026 for Provident Fund Trusts by six months.\n• Strategic Alignment: Initiatives complement the National Critical Mineral Mission, National Green Hydrogen Mission, and PLI schemes for advanced chemistry cells, ensuring industrial growth is backed by a robust supply of raw materials toward the 'Viksit Bharat' vision.\n• Exam Perspective: Essential for UPSC GS Paper II (Governance, E-Governance) and GS Paper III (Economy, Infrastructure, Industrial Growth, Energy Security, Science & Technology, Mineral Resources, Agriculture, and MMDR Act reforms).\n• Official Website: https://www.mohua.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 27–28 Dec 2026 — 22 से 28 दिसंबर 2026 के बीच घोषित प्रशासनिक, शहरी, औद्योगिक, तकनीकी, कृषि और खनन मील के पत्थरों को कवर करने वाली व्यापक वर्ष-अंत समीक्षा 2026, जिसमें प्रधानमंत्री मोदी के बुनियादी ढांचा निर्देश शामिल हैं।\n• प्रधानमंत्री का बुनियादी ढांचा निर्देश: प्रधानमंत्री मोदी ने राष्ट्रीय विकास की गति को बनाए रखने और 'विकसित भारत 2047' के साथ तालमेल बिठाने के लिए सख्त समयसीमा के भीतर पांच उच्च-प्रभाव वाली बुनियादी ढांचा परियोजनाओं की पहचान करने और उन्हें पूरा करने का औपचारिक निर्देश जारी किया है।\n• शहरी विकास और MoHUA मील के पत्थर: राष्ट्रीय योजनाओं के तहत 1 करोड़ से अधिक घर पूरे किए गए; शहरी भीड़भाड़ और कार्बन फुटप्रिंट को कम करने के लिए मास रैपिड ट्रांजिट सिस्टम (MRTS) में 125 किमी का नया मेट्रो नेटवर्क जोड़ा गया; नई शहरी परियोजनाओं के लिए 57,000 करोड़ रुपये मंजूर किए गए, जिसमें सतत नियोजन और स्मार्ट सिटी एकीकरण पर ध्यान केंद्रित रखा गया है।\n• खनन क्षेत्र प्रदर्शन और खनिज सुरक्षा पहल: आक्रामक नीतिगत सुधारों से प्रेरित होकर भारतीय खनन क्षेत्र ने 2026 में महत्वपूर्ण उछाल देखा। खान मंत्रालय ने घरेलू उत्पादन को बढ़ावा देने, आयात निर्भरता को कम करने, संसाधन आवंटन में पारदर्शिता बढ़ाने और MMDR अधिनियम संशोधनों का लाभ उठाने के लिए वर्ष के दौरान 204 खनिज ब्लॉकों की सफलतापूर्वक नीलामी की सूचना दी।\n• महत्वपूर्ण खनिज और औद्योगिक नीति: केंद्रीय मंत्रिमंडल ने ईवी/बैटरी पारिस्थितिकी तंत्र और ऊर्जा संक्रमण का समर्थन करने के लिए लिथियम, निकल, कोबाल्ट और दुर्लभ पृथ्वी तत्वों के प्रसंस्करण हेतु 2,814 करोड़ रुपये की पूंजीगत सहायता योजना को मंजूरी दी। DCPC की पहलों में 'भव्य रसायन योजना' के तहत तीन केमिकल पार्क स्थापित करना और उन्नत रसायनों को RDI योजना में शामिल करना शामिल है। 2026 के लिए सरकार की रणनीति में नए केमिकल पार्कों का विकास, उन्नत विनिर्माण और 'आत्मनिर्भर भारत' को मजबूत करने के लिए आयात निर्भरता को कम करना शामिल है।\n• डिजिटल बुनियादी ढांचा, रोजगार और कौशल विकास: मीडिया और मनोरंजन क्षेत्र में वित्त वर्ष 2027 में 29.5 लाख प्रत्यक्ष रोजगार सृजन का अनुमान है। डिजिटल मीडिया 2021 के ₹439 अरब से बढ़कर 2025 में ₹1,110 अरब हो गया। इंडिया एआई मिशन ने 23 राज्यों/केंद्र शासित प्रदेशों में 244 डेटा और एआई लैब स्थापित किए हैं, जिनमें से 27 NIELIT केंद्रों पर संचालित हैं। CIPET (सेंट्रल इंस्टीट्यूट ऑफ पेट्रोकेमिकल्स इंजीनियरिंग एंड टेक्नोलॉजी) ने 2026 में 71,973 लोगों को प्रशिक्षित किया, जिसमें 91% प्लेसमेंट दर रही।\n• ऊर्जा, कृषि और वित्तीय समावेशन: थर्मल पावर प्लांटों में कोयला भंडार 25.87 मिलियन टन (MT) तक पहुंच गया है, जिसकी आपूर्ति 512 रैक प्रतिदिन है। सरकार ने 2026 की प्रमुख सफलता के रूप में कृषि विकास दर में दशक के उच्चतम स्तर को रेखांकित किया है। सरकार 'बैंकिंग एवरी सिटीजन' मिशन के माध्यम से वित्तीय समावेशन पर जोर दे रही है।\n• संस्थागत और वैधानिक अपडेट: MoHUA, DPIIT, MeitY, खान मंत्रालय और DCPC द्वारा समन्वित प्रयास। सरकार ने भविष्य निधि न्यासों के लिए एम्नेस्टी योजना, 2026 को छह महीने के लिए बढ़ा दिया है।\n• रणनीतिक संरेखण: ये पहल राष्ट्रीय महत्वपूर्ण खनिज मिशन, राष्ट्रीय हरित हाइड्रोजन मिशन और उन्नत रसायन सेल के लिए पीएलआई योजनाओं की पूरक हैं, जो 'विकसित भारत' दृष्टिकोण के तहत कच्चे माल की मजबूत आपूर्ति सुनिश्चित करती हैं।\n• परीक्षा दृष्टिकोण: यूपीएससी सामान्य अध्ययन प्रश्नपत्र II (शासन, ई-शासन) और प्रश्नपत्र थर्ड (अर्थव्यवस्था, बुनियादी ढांचा, औद्योगिक विकास, ऊर्जा सुरक्षा, विज्ञान और प्रौद्योगिकी, खनिज संसाधन, कृषि, और MMDR अधिनियम सुधार) के लिए अत्यंत महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://www.mohua.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/",
-      "lang_hi": "राष्ट्रीय प्रशासनिक, औद्योगिक विकास, खनन क्षेत्र समीक्षा और बुनियादी ढांचा निर्देश 2026",
-      "official_source_url": "https://www.mohua.gov.in/",
-      "official_source_domain": "mohua.gov.in",
-      "official_source_urls": [
-        "https://www.mohua.gov.in/",
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-        "https://indiacode.gov.in/"
-      ],
-      "official_source_domains": [
-        "mohua.gov.in",
-        "pib.gov.in",
-        "indiacode.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "mohua.gov.in",
-          "label": "www.mohua.gov.in",
-          "url": "https://www.mohua.gov.in/"
-        },
-        {
-          "domain": "pib.gov.in",
-          "label": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.mohua.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohua.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false,
-      "is_pib": false,
-      "no_word_cap": true,
-      "additional_facts": [
-        "The integration of smart city technologies and MRTS expansion serves as a benchmark for futuristic urban planning.",
-        "Scaling of the IndiaAI Mission across 23 States/UTs signifies decentralized technological advancement.",
-        "The combination of critical mineral capex support, auctioning of 204 blocks, and DCPC initiatives highlights a multi-departmental strategy for high-tech manufacturing and mineral security."
-      ],
-      "additional_facts_hi": [
-        "स्मार्ट सिटी प्रौद्योगिकियों और MRTS विस्तार का एकीकरण भविष्य के शहरी नियोजन के लिए एक बेंचमार्क के रूप में कार्य करता है।",
-        "23 राज्यों/केंद्र शासित प्रदेशों में इंडिया एआई मिशन का विस्तार विकेंद्रीकृत तकनीकी प्रगति का प्रतीक है।",
-        "महत्वपूर्ण खनिज पूंजीगत सहायता, 204 ब्लॉकों की नीलामी और DCPC की पहलों का संयोजन उच्च तकनीक विनिर्माण और खनिज सुरक्षा के लिए एक बहु-विभागीय रणनीति को उजागर करता है।"
-      ],
-      "merged_updated": true,
-      "event_date": "25 Dec 2026"
     },
     {
       "date": "28 Dec 2026",
@@ -14410,11 +14522,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "verified_sources": [
-        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -14808,10 +14919,11 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -15023,8 +15135,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.isro.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.isro.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -15137,60 +15251,6 @@
       "event_date": "25 Dec 2026"
     },
     {
-      "date": "25 Dec 2026",
-      "region": "India",
-      "category": "Economy & Banking",
-      "source_badge": "CA",
-      "is_long_form": true,
-      "title": "RBI December 2026 Bulletin Highlights Growth Momentum and Rising Inflation Risks",
-      "title_hi": "RBI दिसंबर 2026 बुलेटिन ने विकास गति और बढ़ती मुद्रास्फीति के जोखिमों को रेखांकित किया",
-      "details": "• Key Event Date & Timeline: Published on 25 Dec 2026.\n• Bulletin Insights: The Reserve Bank of India (RBI) released its December 2026 Bulletin, indicating that India's economic growth momentum remains resilient despite growing macroeconomic headwinds and rising inflation risks.\n• Foreign Exchange Dynamics: RBI net sold $23.8 billion in October 2026, while the Indian Rupee was assessed as less undervalued in November 2026.\n• Liquidity and Financial Inclusion: The bulletin also reflects on India's liquidity conditions, the narrow gender gap in financial inclusion driven by the digital push, and resilient retail sector growth targets.\n• Institutional Implications: Serves as a vital barometer for monetary policy formulation, systemic liquidity management, banking sector stability, and external sector assessments by the central bank.\n• Exam Perspective: Essential for banking examinations, RBI Grade B, and UPSC GS Paper III (Indian Economy and Issues relating to Planning, Resources, Growth, and Development).\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: 25 दिसंबर 2026 को प्रकाशित।\n• बुलेटिन निष्कर्ष: भारतीय रिजर्व बैंक (RBI) ने अपना दिसंबर 2026 बुलेटिन जारी किया, जिसमें संकेत दिया गया है कि बढ़ती व्यापक आर्थिक चुनौतियों और मुद्रास्फीति के बढ़ते जोखिमों के बावजूद भारत की आर्थिक विकास गति लचीली बनी हुई है।\n• विदेशी मुद्रा गतिशीलता: आरबीआई ने अक्टूबर 2026 में शुद्ध रूप से 23.8 अरब डॉलर की बिक्री की, जबकि नवंबर 2026 में भारतीय रुपया कम मूल्यांकित आंका गया।\n• तरलता और वित्तीय समावेशन: बुलेटिन भारत की तरलता स्थितियों, डिजिटल प्रोत्साहन से संचालित वित्तीय समावेशन में कम होते लिंग अंतराल और लचीले खुदरा क्षेत्र के विकास लक्ष्यों को भी दर्शाता है।\n• संस्थागत निहितार्थ: केंद्रीय बैंक द्वारा मौद्रिक नीति निर्माण, प्रणालीगत तरलता प्रबंधन, बैंकिंग क्षेत्र की स्थिरता और बाहरी क्षेत्र के आकलन के लिए एक महत्वपूर्ण बैरोमीटर के रूप में कार्य करता है।\n• परीक्षा दृष्टिकोण: बैंकिंग परीक्षाओं, आरबीआई ग्रेड बी और यूपीएससी जीएस पेपर III (भारतीय अर्थव्यवस्था और योजना, संसाधनों, वृद्धि और विकास से संबंधित मुद्दे) के लिए अनिवार्य।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "lang_hi": "RBI दिसंबर 2026 बुलेटिन ने विकास गति और बढ़ती मुद्रास्फीति के जोखिमों को रेखांकित किया",
-      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "official_source_domain": "pib.gov.in",
-      "official_source_urls": [
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-        "https://www.rbi.org.in/",
-        "https://indiacode.gov.in"
-      ],
-      "official_source_domains": [
-        "pib.gov.in",
-        "rbi.org.in",
-        "indiacode.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "pib.gov.in",
-          "label": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        },
-        {
-          "domain": "rbi.org.in",
-          "label": "www.rbi.org.in",
-          "url": "https://www.rbi.org.in/"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "LiveMint",
-        "The Hindu"
-      ],
-      "source_verification_count": 2,
-      "cross_verified": true,
-      "is_pib": false,
-      "no_word_cap": true,
-      "event_date": "25 Dec 2026"
-    },
-    {
       "date": "23 Dec 2026",
       "region": "Haryana",
       "category": "Budget & Governance",
@@ -15235,10 +15295,11 @@
       "official_source_label": "Official Website: https://prms.prharyana.gov.in/, https://www.haryana.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://prms.prharyana.gov.in/, https://www.haryana.gov.in/, https://moef.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -15296,10 +15357,11 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -15356,10 +15418,12 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 3,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "event_date": "23 Dec 2026"
@@ -15402,10 +15466,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.rbi.org.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "event_date": "23 Dec 2026"
@@ -15455,11 +15520,10 @@
       "official_source_label": "Official Website: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
-        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -15584,10 +15648,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "additional_facts": [
         "The Target Olympic Podium Scheme (TOPS) was launched in September 2014 under the National Sports Development Fund (NSDF).",
         "The Sports Authority of India (SAI) serves as the primary implementing agency for MOC decisions."
@@ -15808,11 +15873,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, http://yas.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
       "event_date": "22 Dec 2026"
@@ -16033,11 +16097,125 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
       "verified_sources": [
+        "The Hindu",
+        "Economic Times"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true,
+      "merged_updated": true
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "India",
+      "category": "Governance & Transport Safety",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "MoRTH Cautions Citizens Against Fake e-Challan SMS and Fraudulent Payment Links",
+      "title_hi": "सड़क परिवहन एवं राजमार्ग मंत्रालय ने नागरिकों को फर्जी ई-चालान एसएमएस और धोखाधड़ी वाले भुगतान लिंक के प्रति सचेत किया",
+      "details": "• Event Date & Context: 30 Dec 2026 — The Ministry of Road Transport and Highways (MoRTH) has issued a formal advisory warning citizens against fraudulent e-Challan SMS messages and malicious phishing payment links.\n• Major Highlights & Figures: Cybercriminals are sending deceptive messages mimicking official traffic fine notifications, directing users to unauthorized portals to steal financial credentials.\n• Significance / Impact: The caution aims to safeguard motorists from rampant digital fraud and reinforce cyber hygiene regarding official traffic penalty verifications.\n• Exam Point: Official e-challan payments must strictly be verified through authorized government transport portals rather than arbitrary SMS links.\n• Additional Facts:\n➤ The advisory was issued by the Ministry of Road Transport and Highways (MoRTH) to target fraudulent e-Challan SMS and phishing payment links.\n➤ Cybercriminals use deceptive messages mimicking official traffic fine notifications to steal financial credentials.\n➤ Official e-challan payments must strictly be verified through authorized government transport portals.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 30 Dec 2026 — सड़क परिवहन एवं राजमार्ग मंत्रालय (MoRTH) ने नागरिकों को धोखाधड़ी वाले ई-चालान संदेशों और दुर्भावनापूर्ण फ़िशिंग भुगतान लिंक के खिलाफ चेतावनी जारी की है।\n• प्रमुख तथ्य व आँकड़े: साइबर अपराधी आधिकारिक ट्रैफिक जुर्माना अधिसूचनाओं की नकल करने वाले भ्रामक संदेश भेज रहे हैं, जो उपयोगकर्ताओं को वित्तीय साक्ष्य चुराने के लिए अनधिकृत पोर्टलों पर पुनर्निर्देशित करते हैं।\n• महत्व व प्रभाव: इस चेतावनी का उद्देश्य मोटर चालकों को डिजिटल धोखाधड़ी से बचाना और आधिकारिक यातायात जुर्माना सत्यापन के प्रति साइबर सुरक्षा को मजबूत करना है।\n• परीक्षा बिंदु: आधिकारिक ई-चालान का भुगतान किसी भी अनधिकृत एसएमएस लिंक के बजाय केवल अधिकृत सरकारी परिवहन पोर्टलों के माध्यम से ही किया जाना चाहिए।\n• अतिरिक्त तथ्य:\n➤ यह चेतावनी सड़क परिवहन एवं राजमार्ग मंत्रालय (MoRTH) द्वारा फर्जी ई-चालान एसएमएस और फ़िशिंग भुगतान लिंक के खिलाफ जारी की गई है।\n➤ साइबर अपराधी वित्तीय साक्ष्य चुराने के लिए आधिकारिक ट्रैफिक जुर्माना अधिसूचनाओं की नकल करने वाले भ्रामक संदेश भेज रहे हैं।\n➤ आधिकारिक ई-चालान का भुगतान किसी भी अनधिकृत एसएमएस लिंक के बजाय केवल अधिकृत सरकारी परिवहन पोर्टलों के माध्यम से किया जाना चाहिए।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "lang_hi": "सड़क परिवहन एवं राजमार्ग मंत्रालय ने नागरिकों को फर्जी ई-चालान एसएमएस और धोखाधड़ी वाले भुगतान लिंक के प्रति सचेत किया",
+      "additional_facts": [
+        "The advisory was issued by the Ministry of Road Transport and Highways (MoRTH) to target fraudulent e-Challan SMS and phishing payment links.",
+        "Cybercriminals use deceptive messages mimicking official traffic fine notifications to steal financial credentials.",
+        "Official e-challan payments must strictly be verified through authorized government transport portals."
+      ],
+      "additional_facts_hi": [
+        "यह चेतावनी सड़क परिवहन एवं राजमार्ग मंत्रालय (MoRTH) द्वारा फर्जी ई-चालान एसएमएस और फ़िशिंग भुगतान लिंक के खिलाफ जारी की गई है।",
+        "साइबर अपराधी वित्तीय साक्ष्य चुराने के लिए आधिकारिक ट्रैफिक जुर्माना अधिसूचनाओं की नकल करने वाले भ्रामक संदेश भेज रहे हैं।",
+        "आधिकारिक ई-चालान का भुगतान किसी भी अनधिकृत एसएमएस लिंक के बजाय केवल अधिकृत सरकारी परिवहन पोर्टलों के माध्यम से किया जाना चाहिए।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.mod.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "mod.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
+      "verified_sources": [
         "The Hindu"
       ],
       "source_verification_count": 1,
-      "cross_verified": false,
-      "merged_updated": true
+      "cross_verified": false
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "India",
+      "category": "Cooperation & Rural Development",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Establishment of New Multipurpose Cooperative Societies in Madhya Pradesh",
+      "title_hi": "मध्य प्रदेश में नई बहुउद्देशीय सहकारी समितियों की स्थापना",
+      "details": "• Event Date & Context: 30 Dec 2026 — The Ministry of Cooperation has initiated steps for the establishment of new multipurpose cooperative societies across Madhya Pradesh to strengthen grassroots rural economy.\n• Major Highlights & Figures: The expansion targets broad-basing cooperative services at the primary agricultural credit society (PACS) level, providing diversified rural financial services.\n• Significance / Impact: This systemic push empowers rural producers, broadens credit availability, and integrates agricultural supply chains under the 'Sahakar Se Samriddhi' framework.\n• Exam Point: The Ministry of Cooperation drives nationwide PACS computerization and multi-dimensional cooperative enlargement to bolster rural infrastructure.\n• Additional Facts:\n➤ The initiative involves the establishment of new multipurpose cooperative societies across Madhya Pradesh under the Ministry of Cooperation.\n➤ The expansion targets the primary agricultural credit society (PACS) level to provide diversified rural financial services.\n➤ The framework operates under the broader national vision of 'Sahakar Se Samriddhi'.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 30 Dec 2026 — सहकारिता मंत्रालय ने जमीनी स्तर की ग्रामीण अर्थव्यवस्था को मजबूत करने के लिए मध्य प्रदेश भर में नई बहुउद्देशीय सहकारी समितियों की स्थापना हेतु कदम उठाए हैं।\n• प्रमुख तथ्य व आँकड़े: इस विस्तार का लक्ष्य प्राथमिक कृषि साख समिति (PACS) स्तर पर सहकारी सेवाओं को व्यापक बनाना और विविध ग्रामीण वित्तीय सेवाएं प्रदान करना है।\n• महत्व व प्रभाव: यह व्यवस्थित प्रयास ग्रामीण उत्पादकों को सशक्त बनाता है, ऋण उपलब्धता का विस्तार करता है और 'सहकार से समृद्धि' ढांचे के तहत कृषि आपूर्ति श्रृंखलाओं को एकीकृत करता है।\n• परीक्षा बिंदु: सहकारिता मंत्रालय ग्रामीण बुनियादी ढांचे को बढ़ावा देने के लिए देशव्यापी PACS कंप्यूटरीकरण और बहु-आयामी सहकारी विस्तार को संचालित करता है।\n• अतिरिक्त तथ्य:\n➤ यह पहल सहकारिता मंत्रालय के तहत मध्य प्रदेश भर में नई बहुउद्देशीय सहकारी समितियों की स्थापना से संबंधित है।\n➤ इस विस्तार का मुख्य लक्ष्य प्राथमिक कृषि साख समिति (PACS) स्तर पर विविध ग्रामीण वित्तीय सेवाएं प्रदान करना है।\n➤ यह ढांचा 'सहकार से समृद्धि' के व्यापक राष्ट्रीय दृष्टिकोण के अंतर्गत संचालित होता है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "मध्य प्रदेश में नई बहुउद्देशीय सहकारी समितियों की स्थापना",
+      "additional_facts": [
+        "The initiative involves the establishment of new multipurpose cooperative societies across Madhya Pradesh under the Ministry of Cooperation.",
+        "The expansion targets the primary agricultural credit society (PACS) level to provide diversified rural financial services.",
+        "The framework operates under the broader national vision of 'Sahakar Se Samriddhi'."
+      ],
+      "additional_facts_hi": [
+        "यह पहल सहकारिता मंत्रालय के तहत मध्य प्रदेश भर में नई बहुउद्देशीय सहकारी समितियों की स्थापना से संबंधित है।",
+        "इस विस्तार का मुख्य लक्ष्य प्राथमिक कृषि साख समिति (PACS) स्तर पर विविध ग्रामीण वित्तीय सेवाएं प्रदान करना है।",
+        "यह ढांचा 'सहकार से समृद्धि' के व्यापक राष्ट्रीय दृष्टिकोण के अंतर्गत संचालित होता है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.greentribunal.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "greentribunal.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "greentribunal.gov.in",
+          "label": "www.greentribunal.gov.in",
+          "url": "https://www.greentribunal.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "30 Dec 2026",
@@ -16397,10 +16575,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true
     },
     {
@@ -16519,10 +16698,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "28 Dec 2026",
@@ -16758,8 +16938,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -16810,11 +16992,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "28 Dec 2026",
@@ -17707,8 +17888,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -17883,9 +18066,12 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
-      "cross_verified": false,
+      "verified_sources": [
+        "The Hindu",
+        "Economic Times"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "24 Dec 2026"
     },
     {
@@ -18003,8 +18189,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
