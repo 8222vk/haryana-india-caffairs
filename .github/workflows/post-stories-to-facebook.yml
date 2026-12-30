@@ -72,7 +72,8 @@ jobs:
           STORY_TIME_WINDOWS: "morning:6-13,evening:16-23"
           ENFORCE_TIME_WINDOWS: ${{ inputs.enforce_time_windows || 'true' }}
           FORCE_RUN: ${{ inputs.force_run || 'false' }}
-          SIMILARITY_THRESHOLD: "0.72"
+          POST_LANG: "hi"
+          SIMILARITY_THRESHOLD: "0.40"
         run: python .github/scripts/post_stories_to_facebook.py
 
       - name: Save stories state

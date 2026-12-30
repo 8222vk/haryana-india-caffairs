@@ -29,7 +29,8 @@ MAX_AGE_HOURS = float(
         str(float(os.environ.get("MAX_AGE_DAYS", "1.5")) * 24),
     )
 )
-SIMILARITY_THRESHOLD = float(os.environ.get("SIMILARITY_THRESHOLD", "0.72"))
+SIMILARITY_THRESHOLD = float(os.environ.get("SIMILARITY_THRESHOLD", "0.40"))
+POST_LANG = os.environ.get("POST_LANG", "hi").strip().lower()  # "hi", "en", or "both"
 
 IST = timezone(timedelta(hours=5, minutes=30))
 THROTTLE_CODES = {4, 17, 32, 341, 368, 613, 80001}
@@ -49,8 +50,35 @@ STOPWORDS = {
     "the", "a", "an", "and", "or", "of", "in", "on", "to", "for", "with",
     "by", "from", "at", "is", "are", "was", "were", "has", "have", "had",
     "under", "over", "into", "as", "its", "india", "indian", "state",
-    "government", "ministry", "scheme", "programme", "program", "new",
-    "update", "highlights", "key", "launched", "approved", "announced",
+    "government", "govt", "ministry", "union", "cabinet", "scheme", "programme",
+    "program", "new", "update", "highlights", "key", "launched", "approved",
+    "announced", "what", "which", "who", "where", "when", "how", "much", "many",
+    "did", "does", "recently", "dec", "december", "nov", "november", "jan",
+    "january", "year", "years", "crore", "lakh", "percent", "pct", "report",
+    "data", "according", "said", "says", "will", "also", "first", "second",
+    "third", "after", "before", "between", "against", "during", "amid", "about",
+    "national", "international", "world", "global", "major", "central", "chief",
+    "officer", "department", "official", "officially", "high", "court",
+    "district", "rs", "inr", "haryana",
+}
+
+HI_STOPWORDS = {
+    "का", "के", "की", "को", "में", "से", "ने", "पर", "है", "हैं", "था", "थे", "थी",
+    "और", "या", "एक", "यह", "वह", "इस", "उस", "कि", "जो", "लिए", "किया", "गया",
+    "गई", "गए", "हुआ", "हुई", "हुए", "द्वारा", "साथ", "भी", "तो", "ही", "नहीं",
+    "कर", "करने", "होता", "होती", "होने", "जाता", "जाती", "जाते", "दिया", "दी",
+    "दिए", "रहा", "रही", "रहे", "सकता", "सकती", "सकते", "केंद्रीय", "सरकार",
+    "भारत", "भारतीय", "राज्य", "मंत्रालय", "योजना", "कार्यक्रम", "नई", "नए", "नया",
+    "किस", "क्या", "कहाँ", "कब", "कौन", "कितने", "कितना", "कितनी", "प्रश्न",
+    "उत्तर", "हाल", "दिसंबर", "नवंबर", "जनवरी", "मार्च", "वर्ष", "साल", "केंद्र",
+    "प्रदेश", "जारी", "किए", "करोड़", "रुपये", "लाख", "प्रतिशत", "रिपोर्ट",
+    "आंकड़ों", "अनुसार", "तहत", "लेकर", "रूप", "बना", "बने", "होगा", "होगी",
+    "होंगे", "घोषित", "शुरू", "लॉन्च", "मंजूरी", "मंजूर", "प्रमुख", "अधिकारी",
+    "विभाग", "मामले", "केस", "अदालत", "कोर्ट", "उच्च", "न्यायालय", "चर्चा", "देश",
+    "विश्व", "राष्ट्रीय", "अंतरराष्ट्रीय", "दौरान", "बढ़ी", "बढ़े", "कमी", "अधिक",
+    "पहला", "पहली", "पहले", "तीसरा", "तीसरे", "दूसरा", "दूसरे", "लिया", "करना",
+    "करता", "करती", "कहा", "बोले", "मिला", "मिली", "मिले", "आया", "आई", "आए",
+    "समेत", "सही", "तैयार", "बयान", "आयोजन", "हरियाणा",
 }
 
 _STOP_REQUESTED = False
@@ -131,15 +159,37 @@ def normalize_for_hash(text: str) -> str:
     return re.sub(r"\s+", " ", re.sub(r"[^\w\s\u0900-\u097F]", " ", text.lower())).strip()
 
 
+def normalize_hi_tokens(text: str) -> set[str]:
+    t = (text or "").lower()
+    t = t.replace("हाई कोर्ट", "उच्च न्यायालय").replace("उच्च कोर्ट", "उच्च न्यायालय")
+    t = t.replace("पीएम ", "प्रधानमंत्री ").replace("प्रधान मंत्री", "प्रधानमंत्री")
+    t = t.replace("सीएम ", "मुख्यमंत्री ").replace("मुख्य मंत्री", "मुख्यमंत्री")
+    t = t.replace("सरसा", "सिरसा")
+    cleaned = re.sub(r"[^\w\s\u0900-\u097F]", " ", t)
+    return {w for w in cleaned.split() if len(w) > 1 and not w.isdigit() and w not in HI_STOPWORDS}
+
+
+def normalize_en_tokens(text: str) -> set[str]:
+    cleaned = re.sub(r"[^\w\s]", " ", (text or "").lower())
+    return {w for w in cleaned.split() if len(w) > 2 and not w.isdigit() and w not in STOPWORDS}
+
+
 def normalize_tokens(text: str) -> set[str]:
-    cleaned = re.sub(r"[^\w\s\u0900-\u097F]", " ", text.lower())
-    return {t for t in cleaned.split() if len(t) > 2 and t not in STOPWORDS}
+    if re.search(r"[\u0900-\u097F]", text or ""):
+        return normalize_hi_tokens(text)
+    return normalize_en_tokens(text)
 
 
 def jaccard_similarity(a: set[str], b: set[str]) -> float:
     if not a or not b:
         return 0.0
     return len(a & b) / len(a | b)
+
+
+def containment_similarity(a: set[str], b: set[str]) -> float:
+    if not a or not b:
+        return 0.0
+    return len(a & b) / min(len(a), len(b))
 
 
 def make_entry_id(source_filename: str, kind: str, date_str: str, en_key: str, hi_key: str) -> str:
@@ -161,6 +211,12 @@ def build_header(region_label: str, category: str, kind_label: str) -> str:
     return "📌 " + " | ".join(parts)
 
 
+def _include_lang(lang: str) -> bool:
+    if POST_LANG in {"both", "all"}:
+        return True
+    return POST_LANG == lang
+
+
 def build_qa_posts(source_filename: str, default_label: str, item: dict) -> list[dict]:
     date_str = clean_text(item.get("date"))
     if not is_within_window(date_str, MAX_AGE_HOURS):
@@ -170,7 +226,9 @@ def build_qa_posts(source_filename: str, default_label: str, item: dict) -> list
     q_hi = clean_text(item.get("question_hi"))
     a_en = clean_text(item.get("answer"))
     a_hi = clean_text(item.get("answer_hi"))
-    if not (q_en and q_hi and a_en and a_hi):
+    if _include_lang("hi") and not (q_hi and a_hi):
+        return []
+    if _include_lang("en") and not (q_en and a_en):
         return []
 
     facts_en = clean_list(item.get("additional_facts"))
@@ -181,32 +239,21 @@ def build_qa_posts(source_filename: str, default_label: str, item: dict) -> list
     meta_line = f"🗓 {date_str}" if date_str else ""
     base_id = make_entry_id(source_filename, "qa", date_str, q_en, q_hi)
 
-    facts_en_text = "Additional Facts:\n" + "\n".join(f"➤ {f}" for f in facts_en[:2]) if facts_en else ""
-    facts_hi_text = "अतिरिक्त तथ्य:\n" + "\n".join(f"➤ {f}" for f in facts_hi[:2]) if facts_hi else ""
+    tokens_en = sorted(normalize_en_tokens(f"{q_en} {a_en}"))
+    tokens_hi = sorted(normalize_hi_tokens(f"{q_hi} {a_hi}"))
 
-    header_en = build_header(region_label, category, "Q&A • EN")
-    message_en = trim_to_limit(
-        "\n\n".join(
-            [p for p in [f"{header_en}\n🇬🇧 Q: {q_en}\nAns: {a_en}", facts_en_text, meta_line, DISCLAIMER] if p]
-        ),
-        MAX_FB_CHARS,
-    )
-    caption_en = trim_to_limit(f"{header_en}\n\n🇬🇧 {q_en}\n\n{DISCLAIMER}", MAX_FB_CHARS)
-
-    header_hi = build_header(region_label, category, "Q&A • HI")
-    message_hi = trim_to_limit(
-        "\n\n".join(
-            [p for p in [f"{header_hi}\n🇮🇳 प्रश्न: {q_hi}\nउत्तर: {a_hi}", facts_hi_text, meta_line, DISCLAIMER] if p]
-        ),
-        MAX_FB_CHARS,
-    )
-    caption_hi = trim_to_limit(f"{header_hi}\n\n🇮🇳 {q_hi}\n\n{DISCLAIMER}", MAX_FB_CHARS)
-
-    tokens_en = sorted(normalize_tokens(f"{q_en} {a_en}"))
-    tokens_hi = sorted(normalize_tokens(f"{q_hi} {a_hi}"))
-
-    return [
-        {
+    posts: list[dict] = []
+    if _include_lang("en"):
+        facts_en_text = "Additional Facts:\n" + "\n".join(f"➤ {f}" for f in facts_en[:2]) if facts_en else ""
+        header_en = build_header(region_label, category, "Q&A • EN")
+        message_en = trim_to_limit(
+            "\n\n".join(
+                [p for p in [f"{header_en}\n🇬🇧 Q: {q_en}\nAns: {a_en}", facts_en_text, meta_line, DISCLAIMER] if p]
+            ),
+            MAX_FB_CHARS,
+        )
+        caption_en = trim_to_limit(f"{header_en}\n\n🇬🇧 {q_en}\n\n{DISCLAIMER}", MAX_FB_CHARS)
+        posts.append({
             "id": f"{base_id}:en",
             "content_hash": make_content_hash("qa_en", f"{q_en} {a_en}", ""),
             "kind": "qa_single",
@@ -225,10 +272,23 @@ def build_qa_posts(source_filename: str, default_label: str, item: dict) -> list
             "message": message_en,
             "caption": caption_en,
             "tokens": tokens_en,
+            "tokens_hi": tokens_hi,
+            "tokens_en": tokens_en,
             "similarity_group": f"{source_filename}:qa:en",
             "date": date_str,
-        },
-        {
+        })
+
+    if _include_lang("hi"):
+        facts_hi_text = "अतिरिक्त तथ्य:\n" + "\n".join(f"➤ {f}" for f in facts_hi[:2]) if facts_hi else ""
+        header_hi = build_header(region_label, category, "Q&A • HI")
+        message_hi = trim_to_limit(
+            "\n\n".join(
+                [p for p in [f"{header_hi}\n🇮🇳 प्रश्न: {q_hi}\nउत्तर: {a_hi}", facts_hi_text, meta_line, DISCLAIMER] if p]
+            ),
+            MAX_FB_CHARS,
+        )
+        caption_hi = trim_to_limit(f"{header_hi}\n\n🇮🇳 {q_hi}\n\n{DISCLAIMER}", MAX_FB_CHARS)
+        posts.append({
             "id": f"{base_id}:hi",
             "content_hash": make_content_hash("qa_hi", "", f"{q_hi} {a_hi}"),
             "kind": "qa_single",
@@ -247,10 +307,13 @@ def build_qa_posts(source_filename: str, default_label: str, item: dict) -> list
             "message": message_hi,
             "caption": caption_hi,
             "tokens": tokens_hi,
+            "tokens_hi": tokens_hi,
+            "tokens_en": tokens_en,
             "similarity_group": f"{source_filename}:qa:hi",
             "date": date_str,
-        },
-    ]
+        })
+
+    return posts
 
 
 def build_detailed_posts(source_filename: str, default_label: str, item: dict) -> list[dict]:
@@ -262,7 +325,9 @@ def build_detailed_posts(source_filename: str, default_label: str, item: dict) -
     title_hi = clean_text(item.get("title_hi"))
     details_en = strip_pib_urls(clean_text(item.get("details")))
     details_hi = strip_pib_urls(clean_text(item.get("details_hi")))
-    if not (title_en and title_hi and details_en and details_hi):
+    if _include_lang("hi") and not (title_hi and details_hi):
+        return []
+    if _include_lang("en") and not (title_en and details_en):
         return []
 
     region_label = map_region_label(clean_text(item.get("region")), source_filename, default_label)
@@ -270,25 +335,19 @@ def build_detailed_posts(source_filename: str, default_label: str, item: dict) -
     meta_line = f"🗓 {date_str}" if date_str else ""
     base_id = make_entry_id(source_filename, "detailed", date_str, title_en, title_hi)
 
-    tokens_en = sorted(normalize_tokens(f"{title_en} {details_en}"))
-    tokens_hi = sorted(normalize_tokens(f"{title_hi} {details_hi}"))
+    # Use core headlines only so boilerplate section labels in details don't dilute dedupe matching.
+    tokens_en = sorted(normalize_en_tokens(title_en))
+    tokens_hi = sorted(normalize_hi_tokens(title_hi))
 
-    header_en = build_header(region_label, category, "Detailed • EN")
-    caption_en = trim_to_limit(f"{header_en}\n\n🇬🇧 {title_en}\n\n{DISCLAIMER}", MAX_FB_CHARS)
-    message_en = trim_to_limit(
-        "\n\n".join([p for p in [f"{header_en}\n🇬🇧 {title_en}\n{details_en}", meta_line, DISCLAIMER] if p]),
-        MAX_FB_CHARS,
-    )
-
-    header_hi = build_header(region_label, category, "Detailed • HI")
-    caption_hi = trim_to_limit(f"{header_hi}\n\n🇮🇳 {title_hi}\n\n{DISCLAIMER}", MAX_FB_CHARS)
-    message_hi = trim_to_limit(
-        "\n\n".join([p for p in [f"{header_hi}\n🇮🇳 {title_hi}\n{details_hi}", meta_line, DISCLAIMER] if p]),
-        MAX_FB_CHARS,
-    )
-
-    return [
-        {
+    posts: list[dict] = []
+    if _include_lang("en"):
+        header_en = build_header(region_label, category, "Detailed • EN")
+        caption_en = trim_to_limit(f"{header_en}\n\n🇬🇧 {title_en}\n\n{DISCLAIMER}", MAX_FB_CHARS)
+        message_en = trim_to_limit(
+            "\n\n".join([p for p in [f"{header_en}\n🇬🇧 {title_en}\n{details_en}", meta_line, DISCLAIMER] if p]),
+            MAX_FB_CHARS,
+        )
+        posts.append({
             "id": f"{base_id}:en",
             "content_hash": make_content_hash("detailed_en", f"{title_en} {details_en}", ""),
             "kind": "detailed_single",
@@ -307,10 +366,20 @@ def build_detailed_posts(source_filename: str, default_label: str, item: dict) -
             "message": message_en,
             "caption": caption_en,
             "tokens": tokens_en,
+            "tokens_hi": tokens_hi,
+            "tokens_en": tokens_en,
             "similarity_group": f"{source_filename}:detailed:en",
             "date": date_str,
-        },
-        {
+        })
+
+    if _include_lang("hi"):
+        header_hi = build_header(region_label, category, "Detailed • HI")
+        caption_hi = trim_to_limit(f"{header_hi}\n\n🇮🇳 {title_hi}\n\n{DISCLAIMER}", MAX_FB_CHARS)
+        message_hi = trim_to_limit(
+            "\n\n".join([p for p in [f"{header_hi}\n🇮🇳 {title_hi}\n{details_hi}", meta_line, DISCLAIMER] if p]),
+            MAX_FB_CHARS,
+        )
+        posts.append({
             "id": f"{base_id}:hi",
             "content_hash": make_content_hash("detailed_hi", "", f"{title_hi} {details_hi}"),
             "kind": "detailed_single",
@@ -329,10 +398,13 @@ def build_detailed_posts(source_filename: str, default_label: str, item: dict) -
             "message": message_hi,
             "caption": caption_hi,
             "tokens": tokens_hi,
+            "tokens_hi": tokens_hi,
+            "tokens_en": tokens_en,
             "similarity_group": f"{source_filename}:detailed:hi",
             "date": date_str,
-        },
-    ]
+        })
+
+    return posts
 
 
 def load_posts_from_source(source_filename: str, default_label: str) -> list[dict]:
@@ -376,9 +448,46 @@ def save_state(path: Path, posted_ids: set[str], content_hashes: set[str], poste
     saved_state = {
         "posted_ids": sorted(posted_ids),
         "content_hashes": sorted(content_hashes)[-4000:],
-        "fingerprints": posted_fps[-1500:],
+        "fingerprints": posted_fps[-2500:],
     }
     path.write_text(json.dumps(saved_state, indent=2) + "\n", encoding="utf-8")
+
+
+def make_fingerprint(post: dict) -> dict:
+    tokens_hi = post.get("tokens_hi")
+    tokens_en = post.get("tokens_en")
+    if tokens_hi is None:
+        tokens_hi = post["tokens"] if post.get("lang") == "hi" else []
+    if tokens_en is None:
+        tokens_en = post["tokens"] if post.get("lang") == "en" else []
+    return {
+        "date": post["date"],
+        "group": post["similarity_group"],
+        "tokens": sorted(set(post["tokens"])),
+        "tokens_hi": sorted(set(tokens_hi)),
+        "tokens_en": sorted(set(tokens_en)),
+    }
+
+
+def _tokens_match(cand: set[str], prev: set[str], threshold: float, is_legacy_huge: bool = False) -> bool:
+    if not cand or not prev:
+        return False
+    inter = len(cand & prev)
+    if inter < 3:
+        return False
+    if is_legacy_huge:
+        # Older Detailed fingerprints included 60-100+ body tokens; require stricter overlap
+        # to avoid false matches against unrelated news items sharing generic terms.
+        return containment_similarity(cand, prev) >= 0.70 and inter >= 5
+    jaccard = jaccard_similarity(cand, prev)
+    containment = containment_similarity(cand, prev)
+    if jaccard >= threshold and inter >= 3:
+        return True
+    if containment >= 0.55 and inter >= 4:
+        return True
+    if containment >= 0.80 and inter >= 3:
+        return True
+    return False
 
 
 def is_similar_to_posted(
@@ -386,16 +495,41 @@ def is_similar_to_posted(
     similarity_group: str,
     posted_fps: list[dict],
     threshold: float,
+    tokens_hi: set[str] | None = None,
+    tokens_en: set[str] | None = None,
 ) -> bool:
-    if not tokens or threshold >= 1.0:
+    if threshold >= 1.0:
         return False
-    for entry in posted_fps[-500:]:
-        entry_group = entry.get("group")
-        if not entry_group or entry_group != similarity_group:
+    if tokens_hi is None:
+        tokens_hi = tokens if similarity_group.endswith(":hi") else set()
+    if tokens_en is None:
+        tokens_en = tokens if similarity_group.endswith(":en") else set()
+    if not (tokens_hi or tokens_en):
+        return False
+
+    for entry in posted_fps:
+        entry_group = str(entry.get("group") or "")
+        raw_prev = entry.get("tokens") or []
+        is_legacy_huge = len(raw_prev) >= 40
+
+        if "tokens_hi" in entry or "tokens_en" in entry:
+            prev_hi = {w for w in entry.get("tokens_hi", []) if w not in HI_STOPWORDS and len(w) > 1 and not w.isdigit()}
+            prev_en = {w for w in entry.get("tokens_en", []) if w not in STOPWORDS and len(w) > 2 and not w.isdigit()}
+            if _tokens_match(tokens_hi, prev_hi, threshold, is_legacy_huge=False):
+                return True
+            if _tokens_match(tokens_en, prev_en, threshold, is_legacy_huge=False):
+                return True
             continue
-        prev_tokens = set(entry.get("tokens", []))
-        if jaccard_similarity(tokens, prev_tokens) >= threshold:
-            return True
+
+        # Legacy fingerprint format: only has "tokens" (HI if group ends with :hi, EN if :en).
+        if entry_group.endswith(":en"):
+            prev_en = {w for w in raw_prev if w not in STOPWORDS and len(w) > 2 and not w.isdigit()}
+            if _tokens_match(tokens_en, prev_en, threshold, is_legacy_huge=is_legacy_huge):
+                return True
+        else:
+            prev_hi = {w for w in raw_prev if w not in HI_STOPWORDS and len(w) > 1 and not w.isdigit()}
+            if _tokens_match(tokens_hi, prev_hi, threshold, is_legacy_huge=is_legacy_huge):
+                return True
     return False
 
 
@@ -528,11 +662,21 @@ def main() -> None:
                         continue
 
                     token_set = set(post["tokens"])
-                    if is_similar_to_posted(token_set, post["similarity_group"], posted_fps, SIMILARITY_THRESHOLD):
+                    tokens_hi = set(post.get("tokens_hi", []))
+                    tokens_en = set(post.get("tokens_en", []))
+                    if is_similar_to_posted(
+                        token_set,
+                        post["similarity_group"],
+                        posted_fps,
+                        SIMILARITY_THRESHOLD,
+                        tokens_hi=tokens_hi,
+                        tokens_en=tokens_en,
+                    ):
                         skipped_sim += 1
                         posted_ids.add(post_id)
                         content_hashes.add(content_hash)
                         state_dirty = True
+                        print(f"Skipped similar/duplicate {post_id}")
                         continue
 
                     if USE_IMAGE_TILES:
@@ -546,11 +690,7 @@ def main() -> None:
 
                     posted_ids.add(post_id)
                     content_hashes.add(content_hash)
-                    posted_fps.append({
-                        "date": post["date"],
-                        "group": post["similarity_group"],
-                        "tokens": post["tokens"],
-                    })
+                    posted_fps.append(make_fingerprint(post))
                     published_count += 1
                     state_dirty = True
                     print(f"Published {post_id} [{post['label']}/{post['lang']}] tiles={USE_IMAGE_TILES}")

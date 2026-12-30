@@ -18,7 +18,7 @@ MAX_STORIES_PER_DAY = int(os.environ.get("MAX_STORIES_PER_DAY", "4"))
 STORY_DELAY_SECONDS = float(os.environ.get("STORY_DELAY_SECONDS", "15"))
 STORY_MIN_GAP_HOURS = float(os.environ.get("STORY_MIN_GAP_HOURS", "6"))
 STORY_MAX_AGE_HOURS = float(os.environ.get("STORY_MAX_AGE_HOURS", "48"))
-SIMILARITY_THRESHOLD = float(os.environ.get("SIMILARITY_THRESHOLD", "0.72"))
+SIMILARITY_THRESHOLD = float(os.environ.get("SIMILARITY_THRESHOLD", "0.40"))
 STORY_TIME_WINDOWS_RAW = os.environ.get("STORY_TIME_WINDOWS", "morning:6-13,evening:16-23")
 ENFORCE_TIME_WINDOWS = os.environ.get("ENFORCE_TIME_WINDOWS", "true").strip().lower() in {
     "1",
@@ -200,7 +200,7 @@ def load_story_candidates() -> list[dict]:
             ts = dt.timestamp() if dt is not None else 0.0
             indexed.append((kind_priority, -ts, idx, post))
             idx += 1
-    # Prefer Q&A items (EN+HI pair kept consecutive via idx) and newest dates first.
+    # Prefer Hindi Q&A items and newest dates first.
     indexed.sort(key=lambda row: (row[0], row[1], row[2]))
     return [row[3] for row in indexed]
 
@@ -283,11 +283,21 @@ def main() -> None:
                     continue
 
                 token_set = set(post["tokens"])
-                if fb.is_similar_to_posted(token_set, post["similarity_group"], posted_fps, SIMILARITY_THRESHOLD):
+                tokens_hi = set(post.get("tokens_hi", []))
+                tokens_en = set(post.get("tokens_en", []))
+                if fb.is_similar_to_posted(
+                    token_set,
+                    post["similarity_group"],
+                    posted_fps,
+                    SIMILARITY_THRESHOLD,
+                    tokens_hi=tokens_hi,
+                    tokens_en=tokens_en,
+                ):
                     skipped_sim += 1
                     posted_ids.add(post_id)
                     content_hashes.add(content_hash)
                     state_dirty = True
+                    print(f"Skipped similar/duplicate Story {post_id}")
                     continue
 
                 tiles = render_story_tile(post, stories_dir)
@@ -298,11 +308,7 @@ def main() -> None:
 
                 posted_ids.add(post_id)
                 content_hashes.add(content_hash)
-                posted_fps.append({
-                    "date": post["date"],
-                    "group": post["similarity_group"],
-                    "tokens": post["tokens"],
-                })
+                posted_fps.append(fb.make_fingerprint(post))
                 published_count += 1
                 count_today += 1
                 slot_counts[slot_name] = slot_counts.get(slot_name, 0) + 1
