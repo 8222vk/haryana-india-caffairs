@@ -1,7 +1,7 @@
 {
-  "last_successful_run_ist": "2026-12-30T06:01:29.922166+05:30",
-  "last_updated_ist": "30 Dec 2026, 06:01 AM IST",
-  "incremental_lookback_hours": 12,
+  "last_successful_run_ist": "2026-12-30T12:00:47.943227+05:30",
+  "last_updated_ist": "30 Dec 2026, 12:00 PM IST",
+  "incremental_lookback_hours": 6,
   "window": "23 Dec 2026 to 30 Dec 2026",
   "short_notes_window": "23 Dec 2026 to 30 Dec 2026",
   "long_form_window": "30 Nov 2026 to 30 Dec 2026",
@@ -11,10 +11,10 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (23 Dec 2026 to 30 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 187,
-  "total_count": 146,
-  "long_form_count": 43,
-  "pib_count": 37,
+  "short_notes_count": 193,
+  "total_count": 150,
+  "long_form_count": 44,
+  "pib_count": 38,
   "short_notes_official_links": [
     {
       "domain": "csharyana.gov.in",
@@ -27,6 +27,21 @@
       "url": "https://haryanaassembly.gov.in/"
     },
     {
+      "domain": "mod.gov.in",
+      "label": "www.mod.gov.in",
+      "url": "https://www.mod.gov.in/"
+    },
+    {
+      "domain": "education.gov.in",
+      "label": "www.education.gov.in",
+      "url": "https://www.education.gov.in/"
+    },
+    {
+      "domain": "indiabudget.gov.in",
+      "label": "www.indiabudget.gov.in",
+      "url": "https://www.indiabudget.gov.in/"
+    },
+    {
       "domain": "yas.gov.in",
       "label": "www.yas.gov.in",
       "url": "http://yas.gov.in/"
@@ -35,6 +50,16 @@
       "domain": "kheloindia.gov.in",
       "label": "www.kheloindia.gov.in",
       "url": "https://www.kheloindia.gov.in/"
+    },
+    {
+      "domain": "haryana.gov.in",
+      "label": "www.haryana.gov.in",
+      "url": "https://www.haryana.gov.in"
+    },
+    {
+      "domain": "moef.gov.in",
+      "label": "www.moef.gov.in",
+      "url": "https://moef.gov.in/"
     },
     {
       "domain": "pib.gov.in",
@@ -47,29 +72,9 @@
       "url": "https://www.india.gov.in/"
     },
     {
-      "domain": "haryana.gov.in",
-      "label": "www.haryana.gov.in",
-      "url": "https://www.haryana.gov.in"
-    },
-    {
-      "domain": "indiabudget.gov.in",
-      "label": "www.indiabudget.gov.in",
-      "url": "https://www.indiabudget.gov.in/"
-    },
-    {
-      "domain": "mod.gov.in",
-      "label": "www.mod.gov.in",
-      "url": "https://www.mod.gov.in/"
-    },
-    {
       "domain": "rbi.org.in",
       "label": "www.rbi.org.in",
       "url": "https://www.rbi.org.in/"
-    },
-    {
-      "domain": "education.gov.in",
-      "label": "www.education.gov.in",
-      "url": "https://www.education.gov.in/"
     },
     {
       "domain": "commerce.gov.in",
@@ -112,11 +117,6 @@
       "url": "https://icar.org.in/"
     },
     {
-      "domain": "moef.gov.in",
-      "label": "www.moef.gov.in",
-      "url": "https://moef.gov.in/"
-    },
-    {
       "domain": "sci.gov.in",
       "label": "www.sci.gov.in",
       "url": "https://www.sci.gov.in/"
@@ -135,15 +135,16 @@
   "short_notes_official_urls": [
     "https://csharyana.gov.in/",
     "https://haryanaassembly.gov.in/",
+    "https://www.mod.gov.in/",
+    "https://www.education.gov.in/",
+    "https://www.indiabudget.gov.in/",
     "http://yas.gov.in/",
     "https://www.kheloindia.gov.in/",
+    "https://www.haryana.gov.in",
+    "https://moef.gov.in/",
     "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
     "https://www.india.gov.in/",
-    "https://www.haryana.gov.in",
-    "https://www.indiabudget.gov.in/",
-    "https://www.mod.gov.in/",
     "https://www.rbi.org.in/",
-    "https://www.education.gov.in/",
     "https://www.commerce.gov.in/",
     "https://indiacode.gov.in",
     "https://www.meity.gov.in/",
@@ -152,7 +153,6 @@
     "https://www.icmr.gov.in/",
     "https://agriwelfare.gov.in/",
     "https://icar.org.in/",
-    "https://moef.gov.in/",
     "https://www.sci.gov.in/",
     "https://www.mospi.gov.in/",
     "https://www.greentribunal.gov.in/"
@@ -164,19 +164,226 @@
       "date": "30 Dec 2026",
       "region": "Haryana",
       "category": "Governance & Administration",
-      "question": "Senior IAS officer Anurag Rastogi was granted his third extension for which key administrative post by the Haryana government in December 2026?",
-      "question_hi": "दिसंबर 2026 में हरियाणा सरकार द्वारा वरिष्ठ आईएएस अधिकारी अनुराग रस्तोगी को किस प्रमुख प्रशासनिक पद के लिए तीसरा विस्तार दिया गया?",
-      "answer": "Chief Secretary of Haryana",
-      "answer_hi": "हरियाणा के मुख्य सचिव",
-      "text": "Senior IAS officer Anurag Rastogi was granted his third extension for which key administrative post by the Haryana government in December 2026?",
-      "text_hi": "दिसंबर 2026 में हरियाणा सरकार द्वारा वरिष्ठ आईएएस अधिकारी अनुराग रस्तोगी को किस प्रमुख प्रशासनिक पद के लिए तीसरा विस्तार दिया गया?",
+      "question": "Which IAS officer has been granted a third extension as the Chief Secretary of Haryana, with service extended till March 2027?",
+      "question_hi": "किस आईएएस अधिकारी को हरियाणा के मुख्य सचिव के रूप में तीसरा सेवा विस्तार दिया गया है, जिसके तहत उनका कार्यकाल मार्च 2027 तक बढ़ा दिया गया है?",
+      "answer": "Anurag Rastogi",
+      "answer_hi": "अनुराग रस्तोगी",
+      "text": "Which IAS officer has been granted a third extension as the Chief Secretary of Haryana, with service extended till March 2027?",
+      "text_hi": "किस आईएएस अधिकारी को हरियाणा के मुख्य सचिव के रूप में तीसरा सेवा विस्तार दिया गया है, जिसके तहत उनका कार्यकाल मार्च 2027 तक बढ़ा दिया गया है?",
       "additional_facts": [
-        "Anurag Rastogi received his third extension, prompting expectations of a major bureaucratic reshuffle in the state.",
-        "The decision was overseen by Chief Minister Nayab Singh Saini."
+        "The extension ensures his continuation in the top bureaucratic post until March 2027.",
+        "Anurag Rastogi is a senior IAS officer handling key administrative responsibilities in the state."
       ],
       "additional_facts_hi": [
-        "अनुराग रस्तोगी को उनका तीसरा विस्तार मिला, जिससे राज्य में एक बड़े प्रशासनिक फेरबदल की संभावना बढ़ गई है।",
-        "इस निर्णय की देखरेख मुख्यमंत्री नायब सिंह सैनी ने की।"
+        "यह विस्तार उन्हें मार्च 2027 तक राज्य के शीर्ष नौकरशाही पद पर बनाए रखेगा।",
+        "अनुराग रस्तोगी एक वरिष्ठ आईएएस अधिकारी हैं जो राज्य में प्रमुख प्रशासनिक जिम्मेदारियों को संभाल रहे हैं।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "India",
+      "category": "Science & Defence",
+      "question": "Which advanced rocket system was successfully test-fired by the DRDO from Chandipur test range in December 2026?",
+      "question_hi": "दिसंबर 2026 में चांदीपुर परीक्षण रेंज से डीआरडीओ द्वारा किस उन्नत रॉकेट प्रणाली का सफलतापूर्वक परीक्षण किया गया?",
+      "answer": "Pinaka Long Range Guided Rocket",
+      "answer_hi": "पिनाक लॉन्ग रेंज गाइडेड रॉकेट",
+      "text": "Which advanced rocket system was successfully test-fired by the DRDO from Chandipur test range in December 2026?",
+      "text_hi": "दिसंबर 2026 में चांदीपुर परीक्षण रेंज से डीआरडीओ द्वारा किस उन्नत रॉकेट प्रणाली का सफलतापूर्वक परीक्षण किया गया?",
+      "additional_facts": [
+        "The successful test-firing at Chandipur was congratulated by Defence Minister Rajnath Singh.",
+        "It significantly enhances the artillery strike capabilities of the Indian Armed Forces."
+      ],
+      "additional_facts_hi": [
+        "चांदीपुर में सफल परीक्षण के लिए रक्षा मंत्री राजनाथ सिंह ने टीमों को बधाई दी।",
+        "यह भारतीय सशस्त्र बलों की तोपखाने की मारक क्षमता को काफी हद तक बढ़ाता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "India",
+      "category": "Economy & Tax",
+      "question": "According to the RBI report released in December 2026, the volume of digital payment frauds in India jumped by what percentage, reaching Rs 5,022 crore?",
+      "question_hi": "दिसंबर 2026 में जारी आरबीआई की रिपोर्ट के अनुसार, भारत में डिजिटल भुगतान धोखाधड़ी की मात्रा कितने प्रतिशत उछलकर 5,022 करोड़ रुपये तक पहुंच गई?",
+      "answer": "Nearly 30% jump in value (with transaction volume jumping 40.6% to 35.2 lakh)",
+      "answer_hi": "मूल्य में लगभग 30% की वृद्धि (लेनदेन की मात्रा 40.6% बढ़कर 35.2 लाख हो गई)",
+      "text": "According to the RBI report released in December 2026, the volume of digital payment frauds in India jumped by what percentage, reaching Rs 5,022 crore?",
+      "text_hi": "दिसंबर 2026 में जारी आरबीआई की रिपोर्ट के अनुसार, भारत में डिजिटल भुगतान धोखाधड़ी की मात्रा कितने प्रतिशत उछलकर 5,022 करोड़ रुपये तक पहुंच गई?",
+      "additional_facts": [
+        "The total value of reported payment frauds touched Rs 5,022 crore in 2026.",
+        "The number of fraudulent transactions reported rose from 25.03 lakh in 2025 to 35.2 lakh in 2026."
+      ],
+      "additional_facts_hi": [
+        "2026 में रिपोर्ट की गई भुगतान धोखाधड़ी का कुल मूल्य 5,022 करोड़ रुपये तक पहुंच गया।",
+        "रिपोर्ट की गई धोखाधड़ी वाले लेनदेन की संख्या 2025 में 25.03 लाख से बढ़कर 2026 में 35.2 लाख हो गई।"
+      ],
+      "verified_sources": [
+        "LiveMint",
+        "The Hindu",
+        "Economic Times"
+      ],
+      "cross_verified": true
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "question": "At which international event did host India complete a clean sweep by securing a century (100) of gold medals in 2026?",
+      "question_hi": "किस अंतरराष्ट्रीय आयोजन में मेजबान भारत ने 2026 में स्वर्ण पदकों का शतक (100) हासिल करके क्लीन स्वीप पूरा किया?",
+      "answer": "World Yogasana Championships 2026",
+      "answer_hi": "विश्व योगासन चैंपियनशिप 2026",
+      "text": "At which international event did host India complete a clean sweep by securing a century (100) of gold medals in 2026?",
+      "text_hi": "किस अंतरराष्ट्रीय आयोजन में मेजबान भारत ने 2026 में स्वर्ण पदकों का शतक (100) हासिल करके क्लीन स्वीप पूरा किया?",
+      "additional_facts": [
+        "India finished the championship with a historic tally of 100 gold medals.",
+        "The performance showcased India's absolute dominance in traditional yogasana sports on the global stage."
+      ],
+      "additional_facts_hi": [
+        "भारत ने 100 स्वर्ण पदकों के ऐतिहासिक आंकड़े के साथ चैंपियनशिप समाप्त की।",
+        "इस प्रदर्शन ने वैश्विक मंच पर पारंपरिक योगासन खेलों में भारत के पूर्ण वर्चस्व को प्रदर्शित किया।"
+      ],
+      "verified_sources": [],
+      "cross_verified": false
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "Haryana",
+      "category": "Recruitment & Exams",
+      "question": "How many candidates qualified in the Haryana Police Constable Physical Measurement Test (PMT) for Male GD and GRP, results of which were announced on December 30, 2026?",
+      "question_hi": "पुरुष जीडी और जीआरपी के लिए हरियाणा पुलिस कांस्टेबल फिजिकल मेजरमेंट टेस्ट (PMT) में कुल कितने उम्मीदवार उत्तीर्ण हुए हैं, जिनके परिणाम 30 दिसंबर 2026 को घोषित किए गए?",
+      "answer": "23,785 candidates",
+      "answer_hi": "23,785 उम्मीदवार",
+      "text": "How many candidates qualified in the Haryana Police Constable Physical Measurement Test (PMT) for Male GD and GRP, results of which were announced on December 30, 2026?",
+      "text_hi": "पुरुष जीडी और जीआरपी के लिए हरियाणा पुलिस कांस्टेबल फिजिकल मेजरमेंट टेस्ट (PMT) में कुल कितने उम्मीदवार उत्तीर्ण हुए हैं, जिनके परिणाम 30 दिसंबर 2026 को घोषित किए गए?",
+      "additional_facts": [
+        "The Physical Screening Test (PST) schedule is set to commence from January 1, 2027.",
+        "The recruitment drive covers Male Constable (GD) and Male Constable (Government Railway Police) categories."
+      ],
+      "additional_facts_hi": [
+        "फिजिकल स्क्रीनिंग टेस्ट (PST) की अनुसूची 1 जनवरी 2027 से शुरू होने के लिए निर्धारित है।",
+        "इस भर्ती अभियान में पुरुष कांस्टेबल (जीडी) और पुरुष कांस्टेबल (सरकारी रेलवे पुलिस) श्रेणियां शामिल हैं।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "Haryana",
+      "category": "Legal & Environment",
+      "question": "The Haryana government decided to issue a charge-sheet against which IFoS officer over the illegal felling of 2,585 trees?",
+      "question_hi": "हरियाणा सरकार ने 2,585 पेड़ों की अवैध कटाई को लेकर किस आईएफओएस अधिकारी के खिलाफ चार्जशीट जारी करने का निर्णय लिया है?",
+      "answer": "Uyake (IFoS Officer)",
+      "answer_hi": "उयाके (आईएफओएस अधिकारी)",
+      "text": "The Haryana government decided to issue a charge-sheet against which IFoS officer over the illegal felling of 2,585 trees?",
+      "text_hi": "हरियाणा सरकार ने 2,585 पेड़ों की अवैध कटाई को लेकर किस आईएफओएस अधिकारी के खिलाफ चार्जशीट जारी करने का निर्णय लिया है?",
+      "additional_facts": [
+        "The disciplinary action follows a detailed investigation into environmental violations and illegal tree felling.",
+        "Penalty proceedings have been initiated as part of the strict administrative action."
+      ],
+      "additional_facts_hi": [
+        "यह अनुशासनात्मक कार्रवाई पर्यावरणीय उल्लंघनों और अवैध पेड़ों की कटाई की विस्तृत जांच के बाद की गई है।",
+        "सख्त प्रशासनिक कार्रवाई के हिस्से के रूप में दंडात्मक कार्यवाही शुरू की गई है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "India",
+      "category": "Energy & Infrastructure",
+      "question": "What is India's total renewable and non-fossil energy capacity milestone crossed during the year 2026?",
+      "question_hi": "वर्ष 2026 के दौरान पार की गई भारत की कुल नवीकरणीय और गैर-जीवाश्म ऊर्जा क्षमता का मील का पत्थर कितना है?",
+      "answer": "309.70 GW (surpassing the 300 GW non-fossil milestone)",
+      "answer_hi": "309.70 गीगावाट (300 गीगावाट गैर-जीवाश्म मील के पत्थर को पार करते हुए)",
+      "text": "What is India's total renewable and non-fossil energy capacity milestone crossed during the year 2026?",
+      "text_hi": "वर्ष 2026 के दौरान पार की गई भारत की कुल नवीकरणीय और गैर-जीवाश्म ऊर्जा क्षमता का मील का पत्थर कितना है?",
+      "additional_facts": [
+        "India officially crossed the landmark 300 GW non-fossil energy capacity threshold in 2026.",
+        "This marks a massive structural shift towards sustainable and green energy sources in the national power grid."
+      ],
+      "additional_facts_hi": [
+        "भारत ने आधिकारिक तौर पर 2026 में 300 गीगावाट गैर-जीवाश्म ऊर्जा क्षमता की सीमा को पार कर लिया है।",
+        "यह राष्ट्रीय पावर ग्रिड में टिकाऊ और हरित ऊर्जा स्रोतों की ओर एक बड़े संरचनात्मक बदलाव को चिह्नित करता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "India",
+      "category": "Social Security",
+      "question": "Which national social security and pension scheme recently surpassed the milestone of 10 crore enrolments?",
+      "question_hi": "किस राष्ट्रीय सामाजिक सुरक्षा और पेंशन योजना ने हाल ही में 10 करोड़ नामांकन का मील का पत्थर पार किया है?",
+      "answer": "Atal Pension Yojana (APY)",
+      "answer_hi": "अटल पेंशन योजना (APY)",
+      "text": "Which national social security and pension scheme recently surpassed the milestone of 10 crore enrolments?",
+      "text_hi": "किस राष्ट्रीय सामाजिक सुरक्षा और पेंशन योजना ने हाल ही में 10 करोड़ नामांकन का मील का पत्थर पार किया है?",
+      "additional_facts": [
+        "The scheme has witnessed record subscriber growth, significantly powering India's pension push.",
+        "It specifically strengthens the financial safety net for workers in the unorganized sector."
+      ],
+      "additional_facts_hi": [
+        "इस योजना ने रिकॉर्ड ग्राहक वृद्धि देखी है, जो भारत के पेंशन अभियान को काफी बढ़ावा दे रही है।",
+        "यह विशेष रूप से असंगठित क्षेत्र के श्रमिकों के लिए वित्तीय सुरक्षा जाल को मजबूत करता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "India",
+      "category": "Awards & Honors",
+      "question": "Which traditional artisan from Assam was honored by President Droupadi Murmu at Rashtrapati Bhavan for preserving traditional manuscript painting?",
+      "question_hi": "पारंपरिक पांडुलिपि चित्रकला के संरक्षण के लिए राष्ट्रपति द्रौपदी मुर्मू द्वारा राष्ट्रपति भवन में असम के किस पारंपरिक कलाकार को सम्मानित किया गया?",
+      "answer": "Sujit Das",
+      "answer_hi": "सुजीत दास",
+      "text": "Which traditional artisan from Assam was honored by President Droupadi Murmu at Rashtrapati Bhavan for preserving traditional manuscript painting?",
+      "text_hi": "पारंपरिक पांडुलिपि चित्रकला के संरक्षण के लिए राष्ट्रपति द्रौपदी मुर्मू द्वारा राष्ट्रपति भवन में असम के किस पारंपरिक कलाकार को सम्मानित किया गया?",
+      "additional_facts": [
+        "The award recognizes his dedicated efforts in preserving India's rich manuscript painting heritage.",
+        "The felicitation ceremony took place at Rashtrapati Bhavan in New Delhi."
+      ],
+      "additional_facts_hi": [
+        "यह पुरस्कार भारत की समृद्ध पांडुलिपि चित्रकला विरासत को संरक्षित करने में उनके समर्पित प्रयासों को मान्यता देता है।",
+        "सम्मान समारोह नई दिल्ली स्थित राष्ट्रपति भवन में आयोजित किया गया।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "question": "Which Indian double Asian Games medallist announced in December 2026 that she has been selected for WWE tryouts to enter professional wrestling?",
+      "question_hi": "दिसंबर 2026 में किस भारतीय डबल एशियाई खेलों की पदक विजेता ने घोषणा की कि उन्हें पेशेवर कुश्ती में प्रवेश के लिए डब्ल्यूडब्ल्यूई (WWE) ट्राईआउट के लिए चुना गया है?",
+      "answer": "Harmilan Bains",
+      "answer_hi": "हरमिलन बैंस",
+      "text": "Which Indian double Asian Games medallist announced in December 2026 that she has been selected for WWE tryouts to enter professional wrestling?",
+      "text_hi": "दिसंबर 2026 में किस भारतीय डबल एशियाई खेलों की पदक विजेता ने घोषणा की कि उन्हें पेशेवर कुश्ती में प्रवेश के लिए डब्ल्यूडब्ल्यूई (WWE) ट्राईआउट के लिए चुना गया है?",
+      "additional_facts": [
+        "Harmilan Bains is a prominent track and field star who won medals at the Asian Games.",
+        "She announced her selection for WWE tryouts through social media."
+      ],
+      "additional_facts_hi": [
+        "हरमिलन बैंस एक प्रमुख ट्रैक और फील्ड स्टार हैं जिन्होंने एशियाई खेलों में पदक जीते हैं।",
+        "उन्होंने सोशल मीडिया के माध्यम से डब्ल्यूडब्ल्यूई ट्राईआउट के लिए अपने चयन की घोषणा की।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -278,29 +485,6 @@
     {
       "date": "29 Dec 2026",
       "region": "India",
-      "category": "Science & Defence",
-      "question": "What was the maximum successful extended range achieved by the DRDO during the flight test of the advanced Pinaka guided rocket at Chandipur?",
-      "question_hi": "चांदीपुर में उन्नत पिनाका गाइडेड रॉकेट के उड़ान परीक्षण के दौरान डीआरडीओ (DRDO) द्वारा प्राप्त की गई अधिकतम सफल विस्तारित मारक क्षमता कितनी थी?",
-      "answer": "120 km",
-      "answer_hi": "120 किमी",
-      "text": "What was the maximum successful extended range achieved by the DRDO during the flight test of the advanced Pinaka guided rocket at Chandipur?",
-      "text_hi": "चांदीपुर में उन्नत पिनाका गाइडेड रॉकेट के उड़ान परीक्षण के दौरान डीआरडीओ (DRDO) द्वारा प्राप्त की गई अधिकतम सफल विस्तारित मारक क्षमता कितनी थी?",
-      "additional_facts": [
-        "The flight test was conducted at the Chandipur test range in Odisha.",
-        "Defence Minister Rajnath Singh congratulated the DRDO, Indian Army, and industry partners for this milestone toward Aatmanirbharta."
-      ],
-      "additional_facts_hi": [
-        "यह उड़ान परीक्षण ओडिशा के चांदीपुर परीक्षण रेंज में किया गया।",
-        "रक्षा मंत्री राजनाथ सिंह ने आत्मनिर्भरता की दिशा में इस मील के पत्थर के लिए DRDO, भारतीय सेना और उद्योग साझेदारों को बधाई दी।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
-    },
-    {
-      "date": "29 Dec 2026",
-      "region": "India",
       "category": "Economy & Banking",
       "question": "Until what date has the central government extended the stockholding limits on sugar for bulk consumers to stabilize domestic availability and prices?",
       "question_hi": "घरेलू उपलब्धता और कीमतों को स्थिर करने के लिए केंद्र सरकार ने थोक उपभोक्ताओं के लिए चीनी पर स्टॉकहोल्डिंग सीमा किस तारीख तक बढ़ा दी है?",
@@ -319,31 +503,6 @@
       "verified_sources": [
         "Economic Times",
         "The Hindu"
-      ],
-      "cross_verified": true
-    },
-    {
-      "date": "29 Dec 2026",
-      "region": "India",
-      "category": "Economy & Tax",
-      "question": "What was the total Long-Term Capital Gains (LTCG) tax collection recorded in FY26 according to the official government data released in December 2026?",
-      "question_hi": "दिसंबर 2026 में जारी आधिकारिक सरकारी आंकड़ों के अनुसार, वित्त वर्ष 2026 में कुल लॉन्ग-टर्म कैपिटल गेन (LTCG) कर संग्रह कितना दर्ज किया गया?",
-      "answer": "₹1.81 trillion (nearly 10-fold jump)",
-      "answer_hi": "₹1.81 लाख करोड़ (लगभग 10 गुना उछाल)",
-      "text": "What was the total Long-Term Capital Gains (LTCG) tax collection recorded in FY26 according to the official government data released in December 2026?",
-      "text_hi": "दिसंबर 2026 में जारी आधिकारिक सरकारी आंकड़ों के अनुसार, वित्त वर्ष 2026 में कुल लॉन्ग-टर्म कैपिटल गेन (LTCG) कर संग्रह कितना दर्ज किया गया?",
-      "additional_facts": [
-        "The massive surge reflects rising retail investor participation and strong equity market performance.",
-        "In contrast, Short-Term Capital Gains (STCG) collections declined by nearly 32% in FY26."
-      ],
-      "additional_facts_hi": [
-        "इस भारी उछाल का मुख्य कारण खुदरा निवेशकों की बढ़ती भागीदारी और मजबूत शेयर बाजार प्रदर्शन रहा।",
-        "इसके विपरीत, वित्त वर्ष 2026 में शॉर्ट-टर्म कैपिटल गेन (STCG) संग्रह में लगभग 32% की गिरावट आई।"
-      ],
-      "verified_sources": [
-        "LiveMint",
-        "The Hindu",
-        "Economic Times"
       ],
       "cross_verified": true
     },
@@ -1773,27 +1932,6 @@
       "verified_sources": [
         "The Hindu"
       ],
-      "cross_verified": false
-    },
-    {
-      "date": "28 Dec 2026",
-      "region": "India",
-      "category": "Sports",
-      "question": "Against which country did the Indian men's cricket team complete a comprehensive T20I series clean sweep to conclude their 2026 international calendar?",
-      "question_hi": "भारतीय पुरुष क्रिकेट टीम ने अपने 2026 के अंतरराष्ट्रीय कैलेंडर का समापन किस देश के खिलाफ टी20I श्रृंखला में क्लीन स्वीप के साथ किया?",
-      "answer": "Sri Lanka",
-      "answer_hi": "श्रीलंका",
-      "text": "Against which country did the Indian men's cricket team complete a comprehensive T20I series clean sweep to conclude their 2026 international calendar?",
-      "text_hi": "भारतीय पुरुष क्रिकेट टीम ने अपने 2026 के अंतरराष्ट्रीय कैलेंडर का समापन किस देश के खिलाफ टी20I श्रृंखला में क्लीन स्वीप के साथ किया?",
-      "additional_facts": [
-        "India posted a mammoth total of 259 for six in the third T20I powered by swashbuckling half-centuries from young and senior batters.",
-        "Bowlers like Siraj, Dube, Varun, and Axar claimed two wickets each in the final fixture."
-      ],
-      "additional_facts_hi": [
-        "युवा और वरिष्ठ बल्लेबाजों के शानदार अर्धशतकों के दम पर भारत ने तीसरे टी20 मैच में 6 विकेट पर 259 रनों का विशाल स्कोर बनाया।",
-        "अंतिम मुकाबले में सिराज, दुबे, वरुण और अक्षर ने दो-दो विकेट चटकाए।"
-      ],
-      "verified_sources": [],
       "cross_verified": false
     },
     {
@@ -4510,11 +4648,10 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "merged_updated": true
     },
     {
@@ -4527,18 +4664,18 @@
       "is_haryana_roster": false,
       "title": "Centre and Haryana Government Approve Third Service Extension for Chief Secretary Anurag Rastogi",
       "title_hi": "केंद्र और हरियाणा सरकार ने मुख्य सचिव अनुराग रस्तोगी के तीसरे सेवा विस्तार को दी मंजूरी",
-      "details": "• Event Date & Context: 29 Dec 2026 — The Central and State Governments officially approved a third three-month service extension for senior IAS officer Anurag Rastogi as Haryana Chief Secretary, following proposals moved by CM Nayab Singh Saini's administration.\n• Major Highlights & Figures: The extension ensures administrative continuity at the helm of Haryana's bureaucracy, delaying immediate departmental reshuffles to supervise critical budgetary cycles, legislative sessions, and large-scale infrastructure projects without transition disruptions.\n• Significance / Impact: Retaining the seniormost bureaucrat under special administrative provisions enables seamless execution of key policy mandates and ongoing governance initiatives across state departments.\n• Exam Point: The post of Chief Secretary is the seniormost civil service position in the state, acting as the chief advisor to the Chief Minister and head of the state civil service.\n• Official Website: https://csharyana.gov.in/, https://www.haryana.gov.in/, http://yas.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 29 Dec 2026 — केंद्र और राज्य सरकार ने मुख्यमंत्री नायब सिंह सैनी के प्रशासन द्वारा भेजे गए प्रस्तावों के बाद वरिष्ठ आईएएस अधिकारी अनुराग रस्तोगी के हरियाणा के मुख्य सचिव के रूप में तीसरे तीन महीने के सेवा विस्तार को आधिकारिक रूप से मंजूरी दे दी है।\n• प्रमुख तथ्य व आँकड़े: इस विस्तार से हरियाणा की नौकरशाही के शीर्ष पर प्रशासनिक निरंतरता बनी रहती है, जिससे महत्वपूर्ण बजटीय चक्रों, विधायी सत्रों और बड़े पैमाने पर बुनियादी ढांचा परियोजनाओं की देखरेख के लिए तत्काल विभागीय फेरबदल टल जाता है।\n• महत्व व प्रभाव: विशेष प्रशासनिक प्रावधानों के तहत शीर्ष नौकरशाह को बनाए रखने से राज्य के विभागों में प्रमुख नीतिगत आदेशों और चल रही शासन पहलों का निर्बाध निष्पादन सुनिश्चित होता है।\n• परीक्षा बिंदु: मुख्य सचिव का पद राज्य में सबसे वरिष्ठ सिविल सेवा पद है, जो मुख्यमंत्री के मुख्य सलाहकार और राज्य सिविल सेवा के प्रमुख के रूप में कार्य करता है।\n• आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://www.haryana.gov.in/, http://yas.gov.in/",
+      "details": "• Event Date & Context: 29-30 Dec 2026 — The Central and State Governments officially approved a third three-month service extension for senior IAS officer Anurag Rastogi as Haryana Chief Secretary, following proposals moved by CM Nayab Singh Saini's administration.\n• Major Highlights & Figures: The extension ensures administrative continuity at the helm of Haryana's bureaucracy until March 2027, delaying immediate departmental reshuffles to supervise critical budgetary cycles, legislative sessions, and large-scale infrastructure projects without transition disruptions.\n• Significance / Impact: Retaining the seniormost bureaucrat under special administrative provisions enables seamless execution of key policy mandates, ongoing governance initiatives, and policy implementation across state departments during a critical period.\n• Exam Point: The post of Chief Secretary is the seniormost civil service position, administrative head of the state, and principal advisor to the Chief Minister and head of the state civil service.\n• Official Website: https://csharyana.gov.in/, https://www.haryana.gov.in/, http://yas.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 29-30 Dec 2026 — केंद्र और राज्य सरकार ने मुख्यमंत्री नायब सिंह सैनी के प्रशासन द्वारा भेजे गए प्रस्तावों के बाद वरिष्ठ आईएएस अधिकारी अनुराग रस्तोगी के हरियाणा के मुख्य सचिव के रूप में तीसरे तीन महीने के सेवा विस्तार को आधिकारिक रूप से मंजूरी दे दी है।\n• प्रमुख तथ्य व आँकड़े: इस विस्तार से मार्च 2027 तक हरियाणा की नौकरशाही के शीर्ष पर प्रशासनिक निरंतरता बनी रहती है, जिससे महत्वपूर्ण बजटीय चक्रों, विधायी सत्रों और बड़े पैमाने पर बुनियादी ढांचा परियोजनाओं की देखरेख के लिए तत्काल विभागीय फेरबदल टल जाता है।\n• महत्व व प्रभाव: विशेष प्रशासनिक प्रावधानों के तहत शीर्ष नौकरशाह को बनाए रखने से नीति कार्यान्वयन के महत्वपूर्ण दौर में राज्य के विभागों में प्रमुख नीतिगत आदेशों और चल रही शासन पहलों का निर्बाध निष्पादन सुनिश्चित होता है।\n• परीक्षा बिंदु: मुख्य सचिव का पद राज्य में सबसे वरिष्ठ सिविल सेवा पद, प्रशासनिक प्रमुख और मुख्यमंत्री का प्रधान सलाहकार तथा राज्य सिविल सेवा का प्रमुख होता है।\n• आधिकारिक वेबसाइट: https://csharyana.gov.in/, https://www.haryana.gov.in/, http://yas.gov.in/",
       "lang_hi": "केंद्र और हरियाणा सरकार ने मुख्य सचिव अनुराग रस्तोगी के तीसरे सेवा विस्तार को दी मंजूरी",
       "additional_facts": [
-        "Senior IAS officer Anurag Rastogi was granted his third service extension as Haryana Chief Secretary in December 2026.",
+        "Senior IAS officer Anurag Rastogi was granted his third service extension as Haryana Chief Secretary until March 2027.",
         "The extension proposal was initiated by the state administration under Chief Minister Nayab Singh Saini and approved by the Central Government.",
-        "The Chief Secretary serves as the seniormost civil service position, acting as the chief advisor to the Chief Minister."
+        "The Chief Secretary serves as the seniormost civil service position, administrative head of the state, and principal advisor to the Chief Minister."
       ],
       "additional_facts_hi": [
-        "वरिष्ठ आईएएस अधिकारी अनुराग रस्तोगी को दिसंबर 2026 में हरियाणा के मुख्य सचिव के रूप में तीसरा सेवा विस्तार दिया गया।",
+        "वरिष्ठ आईएएस अधिकारी अनुराग रस्तोगी को मार्च 2027 तक हरियाणा के मुख्य सचिव के रूप में तीसरा सेवा विस्तार दिया गया।",
         "विस्तार प्रस्ताव मुख्यमंत्री नायब सिंह सैनी के नेतृत्व वाले राज्य प्रशासन द्वारा शुरू किया गया और केंद्र सरकार द्वारा अनुमोदित किया गया।",
-        "मुख्य सचिव सबसे वरिष्ठ सिविल सेवा पद पर कार्य करता है, जो मुख्यमंत्री के मुख्य सलाहकार के रूप में कार्य करता है।"
+        "मुख्य सचिव राज्य का सबसे वरिष्ठ सिविल सेवा पद, प्रशासनिक प्रमुख और मुख्यमंत्री का प्रधान सलाहकार होता है।"
       ],
       "official_source_url": "https://csharyana.gov.in/",
       "official_source_domain": "csharyana.gov.in",
@@ -4579,6 +4716,248 @@
       "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "Haryana",
+      "category": "Recruitment & Exams",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Haryana Police Constable PMT Result and PST Schedule",
+      "title_hi": "हरियाणा पुलिस कांस्टेबल पीएमटी परिणाम और पीएसटी अनुसूची",
+      "details": "• Event Date & Context: 30 Dec 2026 — The Haryana Police Constable Physical Measurement Test (PMT) results for Male GD and GRP have been declared.\n• Major Highlights & Figures: A total of 23,785 candidates have qualified for the next stage. The Physical Screening Test (PST) is scheduled to commence on 1 January 2027.\n• Significance / Impact: This marks a major milestone in the ongoing recruitment drive for the Haryana Police force.\n• Exam Point: Candidates can download their admit cards for the PST from the official portal.\n• Additional Facts:\n➤ A total of 23,785 candidates qualified in the Haryana Police Constable Physical Measurement Test (PMT) for Male GD and GRP.\n➤ The Physical Screening Test (PST) is scheduled to commence on 1 January 2027.\n➤ Candidates can download their admit cards for the PST from the official Haryana Police recruitment portal.\n• Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 30 Dec 2026 — हरियाणा पुलिस कांस्टेबल फिजिकल मेजरमेंट टेस्ट (PMT) का परिणाम पुरुष जीडी और जीआरपी के लिए घोषित कर दिया गया है।\n• प्रमुख तथ्य व आँकड़े: कुल 23,785 उम्मीदवार अगले चरण के लिए उत्तीर्ण हुए हैं। फिजिकल स्क्रीनिंग टेस्ट (PST) 1 जनवरी 2027 से शुरू होगा।\n• महत्व व प्रभाव: यह हरियाणा पुलिस बल के लिए चल रही भर्ती प्रक्रिया में एक महत्वपूर्ण चरण है।\n• परीक्षा बिंदु: उम्मीदवार पीएसटी के लिए अपने एडमिट कार्ड आधिकारिक पोर्टल से डाउनलोड कर सकते हैं।\n• अतिरिक्त तथ्य:\n➤ पुरुष जीडी और जीआरपी के लिए हरियाणा पुलिस कांस्टेबल फिजिकल मेजरमेंट टेस्ट (PMT) में कुल 23,785 उम्मीदवार उत्तीर्ण हुए हैं।\n➤ फिजिकल स्क्रीनिंग टेस्ट (PST) 1 जनवरी 2027 से शुरू होने निर्धारित है।\n➤ उम्मीदवार आधिकारिक पोर्टल से पीएसटी के लिए अपने एडमिट कार्ड डाउनलोड कर सकते हैं।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "lang_hi": "हरियाणा पुलिस कांस्टेबल पीएमटी परिणाम और पीएसटी अनुसूची",
+      "additional_facts": [
+        "A total of 23,785 candidates qualified in the Haryana Police Constable Physical Measurement Test (PMT) for Male GD and GRP.",
+        "The Physical Screening Test (PST) is scheduled to commence on 1 January 2027.",
+        "Candidates can download their admit cards for the PST from the official Haryana Police recruitment portal."
+      ],
+      "additional_facts_hi": [
+        "पुरुष जीडी और जीआरपी के लिए हरियाणा पुलिस कांस्टेबल फिजिकल मेजरमेंट टेस्ट (PMT) में कुल 23,785 उम्मीदवार उत्तीर्ण हुए हैं।",
+        "फिजिकल स्क्रीनिंग टेस्ट (PST) 1 जनवरी 2027 से शुरू होने निर्धारित है।",
+        "उम्मीदवार आधिकारिक पोर्टल से पीएसटी के लिए अपने एडमिट कार्ड डाउनलोड कर सकते हैं।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "Haryana",
+      "category": "Legal & Environment",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Disciplinary Action Against IFoS Officer for Illegal Tree Felling",
+      "title_hi": "अवैध वृक्ष कटाई के लिए आईएफओएस अधिकारी के खिलाफ अनुशासनात्मक कार्रवाई",
+      "details": "• Event Date & Context: 30 Dec 2026 — The Haryana government has decided to issue a charge-sheet against an IFoS officer named Uyake.\n• Major Highlights & Figures: The action follows an investigation into the illegal felling of 2,585 trees, leading to penalty proceedings.\n• Significance / Impact: This reflects the state's commitment to environmental accountability and strict adherence to forest conservation laws.\n• Exam Point: IFoS (Indian Forest Service) officers are governed by the All India Services (Discipline and Appeal) Rules.\n• Additional Facts:\n➤ The Haryana government decided to issue a charge-sheet against IFoS officer Uyake.\n➤ The disciplinary action follows an investigation into the illegal felling of 2,585 trees.\n➤ IFoS (Indian Forest Service) officers are governed by the All India Services (Discipline and Appeal) Rules.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 30 Dec 2026 — हरियाणा सरकार ने आईएफओएस अधिकारी उयाके के खिलाफ चार्जशीट जारी करने का निर्णय लिया है।\n• प्रमुख तथ्य व आँकड़े: यह कार्रवाई 2,585 पेड़ों की अवैध कटाई की जांच के बाद की गई है, जिसके कारण दंडात्मक कार्यवाही शुरू की गई है।\n• महत्व व प्रभाव: यह पर्यावरणीय जवाबदेही और वन संरक्षण कानूनों के सख्त पालन के प्रति राज्य की प्रतिबद्धता को दर्शाता है।\n• परीक्षा बिंदु: आईएफओएस (भारतीय वन सेवा) अधिकारी अखिल भारतीय सेवा (अनुशासन और अपील) नियमों द्वारा शासित होते हैं।\n• अतिरिक्त तथ्य:\n➤ हरियाणा सरकार ने आईएफओएस अधिकारी उयाके के खिलाफ चार्जशीट जारी करने का निर्णय लिया है।\n➤ यह अनुशासनात्मक कार्रवाई 2,585 पेड़ों की अवैध कटाई की जांच के बाद की गई है।\n➤ आईएफओएस (भारतीय वन सेवा) अधिकारी अखिल भारतीय सेवा (अनुशासन और अपील) नियमों द्वारा शासित होते हैं।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
+      "lang_hi": "अवैध वृक्ष कटाई के लिए आईएफओएस अधिकारी के खिलाफ अनुशासनात्मक कार्रवाई",
+      "additional_facts": [
+        "The Haryana government decided to issue a charge-sheet against IFoS officer Uyake.",
+        "The disciplinary action follows an investigation into the illegal felling of 2,585 trees.",
+        "IFoS (Indian Forest Service) officers are governed by the All India Services (Discipline and Appeal) Rules."
+      ],
+      "additional_facts_hi": [
+        "हरियाणा सरकार ने आईएफओएस अधिकारी उयाके के खिलाफ चार्जशीट जारी करने का निर्णय लिया है।",
+        "यह अनुशासनात्मक कार्रवाई 2,585 पेड़ों की अवैध कटाई की जांच के बाद की गई है।",
+        "आईएफओएस (भारतीय वन सेवा) अधिकारी अखिल भारतीय सेवा (अनुशासन और अपील) नियमों द्वारा शासित होते हैं।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://moef.gov.in/"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "moef.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "India",
+      "category": "Energy & Infrastructure",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "India's Non-Fossil Energy Capacity Milestone",
+      "title_hi": "भारत की गैर-जीवाश्म ऊर्जा क्षमता उपलब्धि",
+      "details": "• Event Date & Context: 30 Dec 2026 — India has officially crossed the 300 GW milestone in non-fossil energy capacity during 2026.\n• Major Highlights & Figures: The total renewable power capacity has reached 309.70 GW, marking a significant shift in the national energy mix.\n• Significance / Impact: This achievement aligns with India's international climate commitments (Panchamrit) and reduces dependence on coal-based power.\n• Exam Point: The target is part of India's transition toward Net Zero emissions by 2070.\n• Additional Facts:\n➤ India officially crossed the 300 GW milestone in non-fossil energy capacity during 2026.\n➤ Total renewable power capacity reached 309.70 GW.\n➤ The achievement aligns with India's international climate commitments and the target of Net Zero emissions by 2070.\n• Official Website: https://moef.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 30 Dec 2026 — भारत ने 2026 के दौरान गैर-जीवाश्म ऊर्जा क्षमता में 300 गीगावाट का मील का पत्थर पार कर लिया है।\n• प्रमुख तथ्य व आँकड़े: कुल नवीकरणीय ऊर्जा क्षमता 309.70 गीगावाट तक पहुंच गई है, जो राष्ट्रीय ऊर्जा मिश्रण में एक बड़ा बदलाव है।\n• महत्व व प्रभाव: यह उपलब्धि भारत की अंतरराष्ट्रीय जलवायु प्रतिबद्धताओं (पंचामृत) के अनुरूप है और कोयला आधारित बिजली पर निर्भरता को कम करती है।\n• परीक्षा बिंदु: यह लक्ष्य 2070 तक नेट जीरो उत्सर्जन की ओर भारत के संक्रमण का हिस्सा है।\n• अतिरिक्त तथ्य:\n➤ भारत ने 2026 के दौरान गैर-जीवाश्म ऊर्जा क्षमता में 300 गीगावाट का मील का पत्थर पार कर लिया है।\n➤ कुल नवीकरणीय ऊर्जा क्षमता 309.70 गीगावाट तक पहुंच गई है।\n➤ यह उपलब्धि भारत की अंतरराष्ट्रीय जलवायु प्रतिबद्धताओं और 2070 तक नेट जीरो उत्सर्जन के लक्ष्य के अनुरूप है।\n• आधिकारिक वेबसाइट: https://moef.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "भारत की गैर-जीवाश्म ऊर्जा क्षमता उपलब्धि",
+      "additional_facts": [
+        "India officially crossed the 300 GW milestone in non-fossil energy capacity during 2026.",
+        "Total renewable power capacity reached 309.70 GW.",
+        "The achievement aligns with India's international climate commitments and the target of Net Zero emissions by 2070."
+      ],
+      "additional_facts_hi": [
+        "भारत ने 2026 के दौरान गैर-जीवाश्म ऊर्जा क्षमता में 300 गीगावाट का मील का पत्थर पार कर लिया है।",
+        "कुल नवीकरणीय ऊर्जा क्षमता 309.70 गीगावाट तक पहुंच गई है।",
+        "यह उपलब्धि भारत की अंतरराष्ट्रीय जलवायु प्रतिबद्धताओं और 2070 तक नेट जीरो उत्सर्जन के लक्ष्य के अनुरूप है।"
+      ],
+      "official_source_url": "https://moef.gov.in/",
+      "official_source_domain": "moef.gov.in",
+      "official_source_urls": [
+        "https://moef.gov.in/",
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "moef.gov.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "moef.gov.in",
+          "label": "www.moef.gov.in",
+          "url": "https://moef.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://moef.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "India",
+      "category": "Social Security",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Atal Pension Yojana Milestone",
+      "title_hi": "अटल पेंशन योजना की उपलब्धि",
+      "details": "• Event Date & Context: 30 Dec 2026 — The Atal Pension Yojana (APY) has surpassed the 10 crore enrolment mark.\n• Major Highlights & Figures: The scheme has witnessed record subscriber growth, strengthening India's social security net for the unorganized sector.\n• Significance / Impact: APY provides a guaranteed minimum pension to subscribers, ensuring financial inclusion and old-age security for low-income groups.\n• Exam Point: APY is administered by the Pension Fund Regulatory and Development Authority (PFRDA).\n• Additional Facts:\n➤ The Atal Pension Yojana (APY) surpassed the 10 crore enrolment mark.\n➤ The scheme provides a guaranteed minimum pension to subscribers in the unorganized sector.\n➤ APY is administered by the Pension Fund Regulatory and Development Authority (PFRDA).\n• Official Website: https://www.greentribunal.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 30 Dec 2026 — अटल पेंशन योजना (APY) ने 10 करोड़ नामांकन का आंकड़ा पार कर लिया है।\n• प्रमुख तथ्य व आँकड़े: इस योजना ने रिकॉर्ड ग्राहक वृद्धि देखी है, जो असंगठित क्षेत्र के लिए भारत के सामाजिक सुरक्षा जाल को मजबूत करती है।\n• महत्व व प्रभाव: एपीवाई ग्राहकों को गारंटीकृत न्यूनतम पेंशन प्रदान करती है, जिससे कम आय वाले समूहों के लिए वित्तीय समावेशन और वृद्धावस्था सुरक्षा सुनिश्चित होती है।\n• परीक्षा बिंदु: एपीवाई का प्रबंधन पेंशन फंड नियामक और विकास प्राधिकरण (PFRDA) द्वारा किया जाता है।\n• अतिरिक्त तथ्य:\n➤ अटल पेंशन योजना (APY) ने 10 करोड़ नामांकन का आंकड़ा पार कर लिया है।\n➤ यह योजना असंगठित क्षेत्र के ग्राहकों को गारंटीकृत न्यूनतम पेंशन प्रदान करती है।\n➤ एपीवाई का प्रबंधन पेंशन फंड नियामक और विकास प्राधिकरण (PFRDA) द्वारा किया जाता है।\n• आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "अटल पेंशन योजना की उपलब्धि",
+      "additional_facts": [
+        "The Atal Pension Yojana (APY) surpassed the 10 crore enrolment mark.",
+        "The scheme provides a guaranteed minimum pension to subscribers in the unorganized sector.",
+        "APY is administered by the Pension Fund Regulatory and Development Authority (PFRDA)."
+      ],
+      "additional_facts_hi": [
+        "अटल पेंशन योजना (APY) ने 10 करोड़ नामांकन का आंकड़ा पार कर लिया है।",
+        "यह योजना असंगठित क्षेत्र के ग्राहकों को गारंटीकृत न्यूनतम पेंशन प्रदान करती है।",
+        "एपीवाई का प्रबंधन पेंशन फंड नियामक और विकास प्राधिकरण (PFRDA) द्वारा किया जाता है।"
+      ],
+      "official_source_url": "https://www.greentribunal.gov.in/",
+      "official_source_domain": "greentribunal.gov.in",
+      "official_source_urls": [
+        "https://www.greentribunal.gov.in/",
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "greentribunal.gov.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "greentribunal.gov.in",
+          "label": "www.greentribunal.gov.in",
+          "url": "https://www.greentribunal.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "verified_sources": [
+        "LiveMint",
+        "The Hindu"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "28-29 Dec 2026",
@@ -4762,11 +5141,10 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.rbi.org.in/",
       "verified_sources": [
-        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "merged_updated": true
     },
     {
@@ -5090,23 +5468,23 @@
       "is_haryana_roster": false,
       "title": "Parliament Passes National Anti-Doping Amendment Bill with Imprisonment up to 10 Years",
       "title_hi": "संसद ने राष्ट्रीय डोपिंग रोधी संशोधन विधेयक पारित किया, जिसमें 10 साल तक की सजा का प्रावधान है",
-      "details": "• Event Date & Context: 29 Dec 2026 — Parliament passed the National Anti-Doping (Amendment) Bill, 2026, targeting the illegal supply chain and trafficking of prohibited performance-enhancing substances.\n• Major Highlights & Figures: Introduced by Youth Affairs and Sports Minister Mansukh Mandaviya, the amended law penalizes suppliers, traffickers, and non-athlete entities with 5 to 10 years of imprisonment and heavy fines ranging from ₹2 lakh to ₹5 lakh.\n• Significance / Impact: The law shifts the legislative focus toward criminalizing organized doping cartels and drug suppliers rather than unfairly penalizing raw athletes alone.\n• Exam Point: What is the maximum imprisonment term for drug suppliers under the National Anti-Doping Amendment Bill 2026? – Up to 10 years.\n• Additional Facts:\n➤ The National Anti-Doping (Amendment) Bill, 2026 was introduced and piloted by Youth Affairs and Sports Minister Mansukh Mandaviya.\n➤ The amended legislation penalizes drug suppliers, traffickers, and non-athlete entities with 5 to 10 years of imprisonment and fines ranging from ₹2 lakh to ₹5 lakh.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 29 Dec 2026 — संसद ने राष्ट्रीय डोपिंग रोधी (संशोधन) विधेयक, 2026 पारित किया, जो प्रतिबंधित प्रदर्शन-बढ़ाने वाले पदार्थों की अवैध आपूर्ति श्रृंखला और तस्करी को लक्षित करता है।\n• प्रमुख तथ्य व आँकड़े: युवा मामलों और खेल मंत्री मनसुख मंडाविया द्वारा पेश किए गए इस संशोधित कानून में आपूर्तिकर्ताओं, तस्करों और गैर-एथलीट संस्थाओं को 5 से 10 साल की कैद और ₹2 लाख से ₹5 लाख तक के भारी जुर्माने का दंड दिया गया है।\n• महत्व व प्रभाव: यह कानून विधायी ध्यान को केवल अकेले एथलीटों को दंडित करने के बजाय संगठित डोपिंग सिंडिकेट और ड्रग आपूर्तिकर्ताओं को आपराधिक बनाने की ओर केंद्रित करता है।\n• परीक्षा बिंदु: राष्ट्रीय डोपिंग रोधी संशोधन विधेयक 2026 के तहत ड्रग आपूर्तिकर्ताओं के लिए अधिकतम कारावास की अवधि क्या है? – 10 साल तक।\n• अतिरिक्त तथ्य:\n➤ राष्ट्रीय डोपिंग रोधी (संशोधन) विधेयक, 2026 युवा मामलों और खेल मंत्री मनसुख मंडाविया द्वारा प्रस्तुत और संचालित किया गया था।\n➤ संशोधित कानून ड्रग आपूर्तिकर्ताओं, तस्करों और गैर-एथलीट संस्थाओं को 5 से 10 साल की कैद और ₹2 लाख से ₹5 लाख तक के जुर्माने से दंडित करता है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "details": "• Event Date & Context: 29 Dec 2026 — Parliament passed the National Anti-Doping (Amendment) Bill, 2026 to curb the illegal supply chain of prohibited performance-enhancing substances.\n• Major Highlights & Figures: Introduced by Sports Minister Mansukh Mandaviya, the law penalizes traffickers and non-athlete entities with 5 to 10 years imprisonment and fines from ₹2 lakh to ₹5 lakh.\n• Significance / Impact: It shifts legislative focus toward criminalizing organized doping cartels and drug suppliers rather than penalizing raw athletes alone.\n• Exam Point: What is the maximum imprisonment term for drug suppliers under the National Anti-Doping Amendment Bill 2026? – Up to 10 years.\n• Additional Facts:\n➤ The National Anti-Doping (Amendment) Bill, 2026 was introduced by Youth Affairs and Sports Minister Mansukh Mandaviya.\n➤ The legislation penalizes drug traffickers and non-athlete entities with 5 to 10 years of imprisonment and fines ranging from ₹2 lakh to ₹5 lakh.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 29 Dec 2026 — संसद ने प्रतिबंधित पदार्थों की अवैध आपूर्ति पर रोक लगाने के लिए राष्ट्रीय डोपिंग रोधी (संशोधन) विधेयक, 2026 पारित किया।\n• प्रमुख तथ्य व आँकड़े: खेल मंत्री मनसुख मंडाविया द्वारा पेश इस कानून में तस्करों को 5 से 10 साल की कैद और ₹2 लाख से ₹5 लाख तक के जुर्माने का प्रावधान है।\n• महत्व व प्रभाव: यह कानून एथलीटों के बजाय संगठित डोपिंग सिंडिकेट और ड्रग आपूर्तिकर्ताओं को आपराधिक बनाने पर ध्यान केंद्रित करता है।\n• परीक्षा बिंदु: राष्ट्रीय डोपिंग रोधी संशोधन विधेयक 2026 के तहत ड्रग आपूर्तिकर्ताओं के लिए अधिकतम कारावास की अवधि क्या है? – 10 साल तक।\n• अतिरिक्त तथ्य:\n➤ राष्ट्रीय डोपिंग रोधी (संशोधन) विधेयक, 2026 युवा मामलों और खेल मंत्री मनसुख मंडाविया द्वारा प्रस्तुत किया गया था।\n➤ यह कानून ड्रग तस्करों और गैर-एथलीट संस्थाओं को 5 से 10 साल की कैद और ₹2 लाख से ₹5 लाख तक के जुर्माने से दंडित करता है।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
       "lang_hi": "संसद ने राष्ट्रीय डोपिंग रोधी संशोधन विधेयक पारित किया, जिसमें 10 साल तक की सजा का प्रावधान है",
       "additional_facts": [
-        "The National Anti-Doping (Amendment) Bill, 2026 was introduced and piloted by Youth Affairs and Sports Minister Mansukh Mandaviya.",
-        "The amended legislation penalizes drug suppliers, traffickers, and non-athlete entities with 5 to 10 years of imprisonment and fines ranging from ₹2 lakh to ₹5 lakh."
+        "The National Anti-Doping (Amendment) Bill, 2026 was introduced by Youth Affairs and Sports Minister Mansukh Mandaviya.",
+        "The legislation penalizes drug traffickers and non-athlete entities with 5 to 10 years of imprisonment and fines ranging from ₹2 lakh to ₹5 lakh."
       ],
       "additional_facts_hi": [
-        "राष्ट्रीय डोपिंग रोधी (संशोधन) विधेयक, 2026 युवा मामलों और खेल मंत्री मनसुख मंडाविया द्वारा प्रस्तुत और संचालित किया गया था।",
-        "संशोधित कानून ड्रग आपूर्तिकर्ताओं, तस्करों और गैर-एथलीट संस्थाओं को 5 से 10 साल की कैद और ₹2 लाख से ₹5 लाख तक के जुर्माने से दंडित करता है।"
+        "राष्ट्रीय डोपिंग रोधी (संशोधन) विधेयक, 2026 युवा मामलों और खेल मंत्री मनसुख मंडाविया द्वारा प्रस्तुत किया गया था।",
+        "यह कानून ड्रग तस्करों और गैर-एथलीट संस्थाओं को 5 से 10 साल की कैद और ₹2 लाख से ₹5 लाख तक के जुर्माने से दंडित करता है।"
       ],
       "official_source_url": "http://yas.gov.in/",
       "official_source_domain": "yas.gov.in",
       "official_source_urls": [
         "http://yas.gov.in/",
         "https://www.kheloindia.gov.in/",
-        "https://indiacode.gov.in"
+        "https://indiacode.gov.in/"
       ],
       "official_source_domains": [
         "yas.gov.in",
@@ -5127,13 +5505,13 @@
         {
           "domain": "indiacode.gov.in",
           "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
+          "url": "https://indiacode.gov.in/"
         }
       ],
       "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
       "verified_sources": [
         "The Hindu"
       ],
@@ -5248,11 +5626,10 @@
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "29 Dec 2026",
@@ -5302,12 +5679,10 @@
       "official_source_label": "Official Website: https://www.indiabudget.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.indiabudget.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "LiveMint",
-        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 3,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "29 Dec 2026",
@@ -5479,11 +5854,10 @@
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.commerce.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "29 Dec 2026",
@@ -5666,7 +6040,7 @@
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "LiveMint"
       ],
       "source_verification_count": 1,
       "cross_verified": false
@@ -5728,7 +6102,7 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
       "verified_sources": [
-        "The Hindu"
+        "LiveMint"
       ],
       "source_verification_count": 1,
       "cross_verified": false
@@ -6222,11 +6596,10 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.indiabudget.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "29 Dec 2026",
@@ -6345,10 +6718,11 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
       "verified_sources": [
+        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "29 Dec 2026",
@@ -6407,8 +6781,8 @@
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "LiveMint",
+        "The Hindu"
       ],
       "source_verification_count": 2,
       "cross_verified": true
@@ -6588,10 +6962,11 @@
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
+        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true
     },
     {
@@ -6650,10 +7025,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.isro.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.isro.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "25 Dec 2026"
@@ -6714,10 +7087,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "23 Dec 2026",
       "merged_updated": true
@@ -6769,12 +7140,9 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu",
-        "LiveMint"
-      ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false
     },
     {
       "date": "28 Dec 2026",
@@ -6833,8 +7201,8 @@
       "official_source_label": "Official Website: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://agriwelfare.gov.in/, https://icar.org.in/, https://www.commerce.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "LiveMint",
+        "The Hindu"
       ],
       "source_verification_count": 2,
       "cross_verified": true
@@ -7013,8 +7381,8 @@
       "official_source_label": "Official Website: https://www.indiabudget.gov.in/, https://www.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.indiabudget.gov.in/, https://www.mospi.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "LiveMint",
+        "The Hindu"
       ],
       "source_verification_count": 2,
       "cross_verified": true
@@ -7069,11 +7437,10 @@
       "official_source_label": "Official Website: https://www.indiabudget.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.indiabudget.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "28 Dec 2026",
@@ -7186,10 +7553,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -7400,11 +7765,10 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.commerce.gov.in/",
       "verified_sources": [
-        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "28 Dec 2026",
@@ -7641,12 +8005,9 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "LiveMint",
-        "The Hindu"
-      ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false
     },
     {
       "date": "28 Dec 2026",
@@ -7760,11 +8121,10 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "28 Dec 2026",
@@ -7990,10 +8350,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -8238,12 +8596,9 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "LiveMint",
-        "The Hindu"
-      ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false
     },
     {
       "date": "27 Dec 2026",
@@ -8412,10 +8767,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "27 Dec 2026",
@@ -9022,10 +9378,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "26 Dec 2026",
@@ -9084,8 +9441,8 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "LiveMint",
+        "The Hindu"
       ],
       "source_verification_count": 2,
       "cross_verified": true
@@ -9202,11 +9559,10 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "26 Dec 2026",
@@ -9383,7 +9739,7 @@
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu"
+        "LiveMint"
       ],
       "source_verification_count": 1,
       "cross_verified": false
@@ -9747,10 +10103,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -10388,11 +10742,10 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.meity.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "merged_updated": true,
       "event_date": "25 Dec 2026"
     },
@@ -10449,10 +10802,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -10567,10 +10918,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -10804,10 +11153,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -10916,10 +11263,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -10973,10 +11318,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "25 Dec 2026"
     },
     {
@@ -11036,10 +11382,11 @@
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
+        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "25 Dec 2026"
     },
     {
@@ -11470,10 +11817,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -11819,11 +12164,10 @@
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://moef.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
     {
@@ -12245,10 +12589,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://prms.prharyana.gov.in/, https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://prms.prharyana.gov.in/, https://www.haryana.gov.in, https://www.mohfw.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -12778,11 +13120,10 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
     {
@@ -12890,10 +13231,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
@@ -13264,6 +13603,183 @@
       "merged_updated": true
     },
     {
+      "date": "30 Dec 2026",
+      "region": "India",
+      "category": "Infrastructure & Transport",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "National Transport Infrastructure & Safety Legislation: Railways and Motor Vehicles Reforms",
+      "title_hi": "राष्ट्रीय परिवहन बुनियादी ढांचा और सुरक्षा विधान: रेलवे और मोटर वाहन सुधार",
+      "details": "• Event Date & Context: 28 Dec 2026 to 29 Dec 2026 — • Legislative Action: The Rajya Sabha has passed the Railways (Amendment) Bill, aimed at tightening railway safety norms across the national network. Additionally, the Motor Vehicles Amendment Bill 2026 introduces a comprehensive framework to modernize road safety and integrate electric mobility into the national transport ecosystem.\n• Key Provisions (Railways): The bill focuses on modernizing safety protocols, addressing infrastructure vulnerabilities, and facilitating major projects like the 508 km Bullet Train corridor. The legislation provides a framework for stricter compliance in railway maintenance and safety inspections, aiming to reduce accidents and improve passenger security.\n• Key Provisions (Motor Vehicles): 1. Electric Mobility: Individuals aged 16 and older are permitted to operate electric vehicles with a power output of up to 1,500 watts and a maximum speed of 40 kmph. 2. Driver Licensing: The bill mandates stricter driver checks. Repeat traffic offenders face the risk of permanent license cancellation. 3. Age-Based Testing: Drivers aged 75 and above, as well as those with a history of multiple traffic challans, may be subjected to mandatory re-testing of driving skills.\n• Policy Stance & Objectives: Railway Minister Ashwini Vaishnaw explicitly rejected allegations of privatization, emphasizing that the railway amendments are strictly for enhancing operational safety and efficiency. Meanwhile, the motor vehicle legislation aims to balance the rapid adoption of electric vehicles with enhanced road safety protocols, addressing the rise in traffic violations through stricter enforcement and technological integration.\n• Exam Perspective: These bills represent landmark developments in national transport infrastructure and safety policy, balancing the need for modernization, technological integration, and public sector control.\n• Official Website: https://sansad.in/rs, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 से 29 Dec 2026 — • विधायी कार्रवाई: राज्यसभा ने राष्ट्रीय नेटवर्क पर रेलवे सुरक्षा मानकों को सख्त करने के उद्देश्य से रेलवे (संशोधन) विधेयक पारित कर दिया है। इसके अतिरिक्त, मोटर वाहन संशोधन विधेयक 2026 सड़क सुरक्षा को आधुनिक बनाने और इलेक्ट्रिक मोबिलिटी को राष्ट्रीय परिवहन पारिस्थितिकी तंत्र में एकीकृत करने के लिए एक व्यापक ढांचा पेश करता है।\n• प्रमुख प्रावधान (रेलवे): यह विधेयक सुरक्षा प्रोटोकॉल के आधुनिकीकरण, बुनियादी ढांचे की कमजोरियों को दूर करने और 508 किमी बुलेट ट्रेन कॉरिडोर जैसी प्रमुख परियोजनाओं को सुविधाजनक बनाने पर केंद्रित है। यह कानून रेलवे रखरखाव और सुरक्षा निरीक्षणों में सख्त अनुपालन के लिए एक ढांचा प्रदान करता है, जिसका उद्देश्य दुर्घटनाओं को कम करना और यात्री सुरक्षा में सुधार करना है।\n• प्रमुख प्रावधान (मोटर वाहन): 1. इलेक्ट्रिक मोबिलिटी: 16 वर्ष और उससे अधिक आयु के व्यक्तियों को 1,500 वाट तक की शक्ति और 40 किमी प्रति घंटे की अधिकतम गति वाले इलेक्ट्रिक वाहन चलाने की अनुमति दी गई है। 2. ड्राइविंग लाइसेंस: विधेयक में चालकों की सख्त जांच का प्रावधान है। बार-बार यातायात नियमों का उल्लंघन करने वालों को स्थायी रूप से लाइसेंस रद्द होने का सामना करना पड़ सकता है। 3. आयु-आधारित परीक्षण: 75 वर्ष और उससे अधिक आयु के चालकों, साथ ही कई चालान के इतिहास वाले लोगों को अनिवार्य रूप से ड्राइविंग कौशल का पुन: परीक्षण देना पड़ सकता है।\n• नीतिगत रुख एवं उद्देश्य: रेल मंत्री अश्विनी वैष्णव ने निजीकरण के आरोपों को स्पष्ट रूप से खारिज करते हुए जोर दिया कि रेलवे संशोधन केवल परिचालन सुरक्षा और दक्षता बढ़ाने के लिए हैं। इस बीच, मोटर वाहन कानून का उद्देश्य सख्त प्रवर्तन और तकनीकी एकीकरण के माध्यम से सड़क सुरक्षा प्रोटोकॉल को मजबूत करते हुए इलेक्ट्रिक वाहनों को तेजी से अपनाना है।\n• परीक्षा दृष्टिकोण: ये विधेयक आधुनिकीकरण, तकनीकी एकीकरण और सार्वजनिक क्षेत्र के नियंत्रण के बीच संतुलन बनाते हुए राष्ट्रीय परिवहन बुनियादी ढांचा और सुरक्षा नीति में महत्वपूर्ण विकास का प्रतिनिधित्व करते हैं।\n• आधिकारिक वेबसाइट: https://sansad.in/rs, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "राष्ट्रीय परिवहन बुनियादी ढांचा और सुरक्षा विधान: रेलवे और मोटर वाहन सुधार",
+      "official_source_url": "https://sansad.in/rs",
+      "official_source_domain": "sansad.in",
+      "official_source_urls": [
+        "https://sansad.in/rs",
+        "https://indiacode.gov.in/",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "sansad.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "sansad.in",
+          "label": "www.sansad.in",
+          "url": "https://sansad.in/rs"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in/"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://sansad.in/rs, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://sansad.in/rs, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true,
+      "additional_facts": [
+        "The Railways (Amendment) Bill specifically addresses the framework required to accelerate the 508 km Bullet Train corridor project.",
+        "The Motor Vehicles Amendment Bill 2026 introduces specific power (1,500 watts) and speed (40 kmph) caps for 16-year-old EV operators."
+      ],
+      "additional_facts_hi": [
+        "रेलवे (संशोधन) विधेयक विशेष रूप से 508 किमी बुलेट ट्रेन कॉरिडोर परियोजना को गति देने के लिए आवश्यक ढांचे को संबोधित करता है।",
+        "मोटर वाहन संशोधन विधेयक 2026 16 वर्ष के ईवी चालकों के लिए विशिष्ट शक्ति (1,500 वाट) और गति (40 किमी प्रति घंटा) सीमा निर्धारित करता है।"
+      ],
+      "merged_updated": true
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "Haryana",
+      "category": "Governance & Administration",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Extension of Haryana Chief Secretary Anurag Rastogi and Administrative Accountability Measures",
+      "title_hi": "हरियाणा के मुख्य सचिव अनुराग रस्तोगी का कार्यकाल विस्तार और प्रशासनिक जवाबदेही के उपाय",
+      "details": "• Event Date & Context: 30 Dec 2026 — • Administrative Appointment: Anurag Rastogi IAS has been granted a third extension as the Chief Secretary, Government of Haryana, extending his tenure until March 2027.\n• Administrative Action: The Government of Haryana has initiated formal penalty proceedings against an Indian Forest Service (IFoS) officer for the illegal felling of 2,585 trees.\n• Governance Context: Chief Minister Nayab Singh Saini engaged with Union Defence Minister Rajnath Singh regarding the Gurugram ammunition depot issue.\n• Infrastructure & Legal: A heritage review provided a conditional path for the expansion of the Punjab and Haryana High Court.\n• Official Website: https://www.haryana.gov.in, https://csharyana.gov.in/, http://yas.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 30 Dec 2026 — • प्रशासनिक नियुक्ति: अनुराग रस्तोगी आईएएस को हरियाणा सरकार के मुख्य सचिव के रूप में तीसरा कार्यकाल विस्तार दिया गया है, जिससे उनका कार्यकाल मार्च 2027 तक बढ़ गया है।\n• प्रशासनिक कार्रवाई: हरियाणा सरकार ने 2,585 पेड़ों की अवैध कटाई के मामले में एक भारतीय वन सेवा (IFoS) अधिकारी के खिलाफ औपचारिक दंड कार्यवाही शुरू की है।\n• शासन संदर्भ: मुख्यमंत्री नायब सिंह सैनी ने गुरुग्राम गोला-बारूद डिपो के मुद्दे पर केंद्रीय रक्षा मंत्री राजनाथ सिंह के साथ बैठक की।\n• बुनियादी ढांचा और कानूनी: एक हेरिटेज समीक्षा ने पंजाब और हरियाणा उच्च न्यायालय के विस्तार के लिए एक सशर्त मार्ग प्रदान किया।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://csharyana.gov.in/, http://yas.gov.in/",
+      "lang_hi": "हरियाणा के मुख्य सचिव अनुराग रस्तोगी का कार्यकाल विस्तार और प्रशासनिक जवाबदेही के उपाय",
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://csharyana.gov.in/",
+        "http://yas.gov.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "csharyana.gov.in",
+        "yas.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "csharyana.gov.in",
+          "label": "www.csharyana.gov.in",
+          "url": "https://csharyana.gov.in/"
+        },
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://csharyana.gov.in/, http://yas.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://csharyana.gov.in/, http://yas.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "question": "What administrative extensions and accountability measures were enacted concerning Haryana Chief Secretary Anurag Rastogi IAS and forest department officials?",
+      "question_hi": "हरियाणा के मुख्य सचिव अनुराग रस्तोगी आईएएस और वन विभाग के अधिकारियों के संबंध में क्या प्रशासनिक विस्तार और जवाबदेही उपाय लागू किए गए थे?",
+      "answer": "Anurag Rastogi IAS was granted a third extension as Chief Secretary of Haryana until March 2027, and formal penalty proceedings were initiated against an IFoS officer for illegal tree felling.",
+      "answer_hi": "अनुराग रस्तोगी आईएएस को मार्च 2027 तक हरियाणा के मुख्य सचिव के रूप में तीसरा कार्यकाल विस्तार दिया गया, और अवैध पेड़ों की कटाई के लिए एक आईएफओएस अधिकारी के खिलाफ औपचारिक दंड कार्यवाही शुरू की गई।",
+      "additional_facts": [
+        "The Chief Secretary is the top-ranking civil servant and administrative head of the state government in Haryana.",
+        "The Punjab and Haryana High Court exercises jurisdiction over the states of Punjab and Haryana and the Union Territory of Chandigarh."
+      ],
+      "additional_facts_hi": [
+        "मुख्य सचिव हरियाणा में राज्य सरकार के शीर्ष सिविल सेवक और प्रशासनिक प्रमुख होते हैं।",
+        "पंजाब और हरियाणा उच्च न्यायालय पंजाब और हरियाणा राज्यों और केंद्र शासित प्रदेश चंडीगढ़ पर अधिकार क्षेत्र का प्रयोग करता है।"
+      ],
+      "is_pib": false,
+      "no_word_cap": true
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "India",
+      "category": "Economy & Policy",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "2026 Year-End Economic Review: Infrastructure, Energy, and Financial Inclusion Milestones",
+      "title_hi": "2026 वर्ष-अंत आर्थिक समीक्षा: बुनियादी ढांचा, ऊर्जा और वित्तीय समावेशन के मील के पत्थर",
+      "details": "• Event Date & Context: 30 Dec 2026 — • Renewable Energy Milestone: Bharat has crossed the 300 GW non-fossil energy capacity milestone in 2026, with total renewable power capacity reaching 309.70 GW.\n• Pension & Financial Inclusion: The Atal Pension Yojana has surpassed 10 crore enrolments, marking a significant achievement in India's pension push. Financial inclusion efforts continue to focus on banking every citizen.\n• Mineral Security: India successfully auctioned 204 mineral blocks in 2026, a strategic move to bolster domestic mineral security.\n• PLI Scheme Status: The Rs 18,100 crore Battery PLI scheme faces implementation challenges, with Ola remaining the sole beneficiary to commence commercial production, leading to a delay in incentive disbursements.\n• Banking & Inflation: RBI data indicates a 30% jump in payment frauds to ₹5,022 crore in 2026. Economists warn that 2027 will test India's growth resilience due to persistent food inflation, climate risks affecting rabi crops, and funding pressures on banks as credit demand outpaces deposit mobilization.\n• Disinvestment: The government is preparing for a new round of strategic disinvestment in 2027, with the IDBI Bank sale and potential stake sales in PSUs like RVNL, Mazagon Dock, GRSE, and RailTel being key focus areas.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://mnre.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 30 Dec 2026 — • नवीकरणीय ऊर्जा मील का पत्थर: भारत ने 2026 में 300 गीगावाट गैर-जीवाश्म ऊर्जा क्षमता का मील का पत्थर पार कर लिया है, जिसमें कुल नवीकरणीय ऊर्जा क्षमता 309.70 गीगावाट तक पहुंच गई है।\n• पेंशन और वित्तीय समावेशन: अटल पेंशन योजना ने 10 करोड़ नामांकन का आंकड़ा पार कर लिया है, जो भारत के पेंशन अभियान में एक महत्वपूर्ण उपलब्धि है। वित्तीय समावेशन के प्रयास प्रत्येक नागरिक को बैंकिंग से जोड़ने पर केंद्रित हैं।\n• खनिज सुरक्षा: भारत ने 2026 में 204 खनिज ब्लॉकों की सफलतापूर्वक नीलामी की, जो घरेलू खनिज सुरक्षा को मजबूत करने के लिए एक रणनीतिक कदम है।\n• पीएलआई योजना की स्थिति: 18,100 करोड़ रुपये की बैटरी पीएलआई योजना कार्यान्वयन चुनौतियों का सामना कर रही है, जिसमें ओला एकमात्र लाभार्थी है जिसने वाणिज्यिक उत्पादन शुरू किया है, जिससे प्रोत्साहन वितरण में देरी हुई है।\n• बैंकिंग और मुद्रास्फीति: आरबीआई के आंकड़ों से पता चलता है कि 2026 में भुगतान धोखाधड़ी 30% बढ़कर 5,022 करोड़ रुपये हो गई है। अर्थशास्त्रियों ने चेतावनी दी है कि 2027 भारत की विकास लचीलेपन का परीक्षण करेगा, जिसका कारण निरंतर खाद्य मुद्रास्फीति, रबी फसलों को प्रभावित करने वाले जलवायु जोखिम और बैंकों पर फंडिंग का दबाव है क्योंकि क्रेडिट मांग जमा जुटाने से अधिक है।\n• विनिवेश: सरकार 2027 में रणनीतिक विनिवेश के एक नए दौर की तैयारी कर रही है, जिसमें आईडीबीआई बैंक की बिक्री और आरवीएनएल, मझगांव डॉक, जीआरएसई और रेलटेल जैसे सार्वजनिक उपक्रमों में संभावित हिस्सेदारी बिक्री प्रमुख फोकस क्षेत्र हैं।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://mnre.gov.in/",
+      "lang_hi": "2026 वर्ष-अंत आर्थिक समीक्षा: बुनियादी ढांचा, ऊर्जा और वित्तीय समावेशन के मील के पत्थर",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.rbi.org.in/",
+        "https://mnre.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "rbi.org.in",
+        "mnre.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "rbi.org.in",
+          "label": "www.rbi.org.in",
+          "url": "https://www.rbi.org.in/"
+        },
+        {
+          "domain": "mnre.gov.in",
+          "label": "www.mnre.gov.in",
+          "url": "https://mnre.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://mnre.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://mnre.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true
+    },
+    {
       "date": "29 Dec 2026",
       "region": "India",
       "category": "Economy & Banking",
@@ -13592,58 +14108,6 @@
       "no_word_cap": true
     },
     {
-      "date": "29 Dec 2026",
-      "region": "India",
-      "category": "Infrastructure & Transport",
-      "source_badge": "CA",
-      "is_long_form": true,
-      "title": "Railways (Amendment) Bill and Safety Norms Enhancement",
-      "title_hi": "रेलवे (संशोधन) विधेयक और सुरक्षा मानकों में वृद्धि",
-      "details": "• Event Date & Context: 29 Dec 2026 — • Legislative Action: The Rajya Sabha has passed the Railways (Amendment) Bill, aimed at tightening railway safety norms across the national network.\n• Key Provisions: The bill focuses on modernizing safety protocols, addressing infrastructure vulnerabilities, and facilitating major projects like the 508 km Bullet Train corridor. \n• Policy Stance: Railway Minister Ashwini Vaishnaw explicitly rejected allegations of privatization, emphasizing that the amendments are strictly for enhancing operational safety and efficiency. \n• Operational Impact: The legislation provides a framework for stricter compliance in railway maintenance and safety inspections, aiming to reduce accidents and improve passenger security. \n• Exam Perspective: This bill is a landmark development in transport infrastructure policy, balancing the need for modernization with public sector control.\n• Official Website: https://sansad.in/rs, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "details_hi": "• घटना तिथि व संदर्भ: 29 Dec 2026 — • विधायी कार्रवाई: राज्यसभा ने रेलवे (संशोधन) विधेयक पारित कर दिया है, जिसका उद्देश्य राष्ट्रीय नेटवर्क पर रेलवे सुरक्षा मानकों को सख्त करना है।\n• प्रमुख प्रावधान: यह विधेयक सुरक्षा प्रोटोकॉल के आधुनिकीकरण, बुनियादी ढांचे की कमजोरियों को दूर करने और 508 किमी बुलेट ट्रेन कॉरिडोर जैसी प्रमुख परियोजनाओं को सुविधाजनक बनाने पर केंद्रित है। \n• नीतिगत रुख: रेल मंत्री अश्विनी वैष्णव ने निजीकरण के आरोपों को स्पष्ट रूप से खारिज करते हुए जोर दिया कि ये संशोधन केवल परिचालन सुरक्षा और दक्षता बढ़ाने के लिए हैं। \n• परिचालन प्रभाव: यह कानून रेलवे रखरखाव और सुरक्षा निरीक्षणों में सख्त अनुपालन के लिए एक ढांचा प्रदान करता है, जिसका उद्देश्य दुर्घटनाओं को कम करना और यात्री सुरक्षा में सुधार करना है। \n• परीक्षा दृष्टिकोण: यह विधेयक परिवहन बुनियादी ढांचा नीति में एक महत्वपूर्ण विकास है, जो आधुनिकीकरण की आवश्यकता और सार्वजनिक क्षेत्र के नियंत्रण के बीच संतुलन बनाता है।\n• आधिकारिक वेबसाइट: https://sansad.in/rs, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "lang_hi": "रेलवे (संशोधन) विधेयक और सुरक्षा मानकों में वृद्धि",
-      "official_source_url": "https://sansad.in/rs",
-      "official_source_domain": "sansad.in",
-      "official_source_urls": [
-        "https://sansad.in/rs",
-        "https://indiacode.gov.in",
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-      ],
-      "official_source_domains": [
-        "sansad.in",
-        "indiacode.gov.in",
-        "pib.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "sansad.in",
-          "label": "www.sansad.in",
-          "url": "https://sansad.in/rs"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
-        },
-        {
-          "domain": "pib.gov.in",
-          "label": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://sansad.in/rs, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://sansad.in/rs, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false,
-      "is_pib": false,
-      "no_word_cap": true
-    },
-    {
       "date": "28 Dec 2026",
       "region": "India",
       "category": "Governance & Infrastructure",
@@ -13706,58 +14170,6 @@
       ],
       "merged_updated": true,
       "event_date": "25 Dec 2026"
-    },
-    {
-      "date": "28 Dec 2026",
-      "region": "India",
-      "category": "Economy & Trade",
-      "source_badge": "CA",
-      "is_long_form": true,
-      "title": "Motor Vehicles Amendment Bill 2026: Regulatory Overhaul for Drivers and Electric Mobility",
-      "title_hi": "मोटर वाहन संशोधन विधेयक 2026: चालकों और इलेक्ट्रिक मोबिलिटी के लिए विनियामक बदलाव",
-      "details": "• Event Date & Context: 28 Dec 2026 — • Overview: The Motor Vehicles Amendment Bill 2026 introduces a comprehensive framework to modernize road safety and integrate electric mobility into the national transport ecosystem.\n• Key Provisions: \n1. Electric Mobility: Individuals aged 16 and older are permitted to operate electric vehicles with a power output of up to 1,500 watts and a maximum speed of 40 kmph.\n2. Driver Licensing: The bill mandates stricter driver checks. Repeat traffic offenders face the risk of permanent license cancellation.\n3. Age-Based Testing: Drivers aged 75 and above, as well as those with a history of multiple traffic challans, may be subjected to mandatory re-testing of driving skills.\n• Policy Objective: The legislation aims to balance the rapid adoption of electric vehicles with enhanced road safety protocols, addressing the rise in traffic violations through stricter enforcement and technological integration.\n• Official Website: http://morth.gov.in/, https://sansad.in/ls, http://yas.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 28 Dec 2026 — • अवलोकन: मोटर वाहन संशोधन विधेयक 2026 सड़क सुरक्षा को आधुनिक बनाने और इलेक्ट्रिक मोबिलिटी को राष्ट्रीय परिवहन पारिस्थितिकी तंत्र में एकीकृत करने के लिए एक व्यापक ढांचा पेश करता है।\n• प्रमुख प्रावधान:\n1. इलेक्ट्रिक मोबिलिटी: 16 वर्ष और उससे अधिक आयु के व्यक्तियों को 1,500 वाट तक की शक्ति और 40 किमी प्रति घंटे की अधिकतम गति वाले इलेक्ट्रिक वाहन चलाने की अनुमति दी गई है।\n2. ड्राइविंग लाइसेंस: विधेयक में चालकों की सख्त जांच का प्रावधान है। बार-बार यातायात नियमों का उल्लंघन करने वालों को स्थायी रूप से लाइसेंस रद्द होने का सामना करना पड़ सकता है।\n3. आयु-आधारित परीक्षण: 75 वर्ष और उससे अधिक आयु के चालकों, साथ ही कई चालान के इतिहास वाले लोगों को अनिवार्य रूप से ड्राइविंग कौशल का पुन: परीक्षण देना पड़ सकता है।\n• नीतिगत उद्देश्य: इस कानून का उद्देश्य सड़क सुरक्षा प्रोटोकॉल को मजबूत करते हुए इलेक्ट्रिक वाहनों को तेजी से अपनाना है, ताकि सख्त प्रवर्तन और तकनीकी एकीकरण के माध्यम से यातायात उल्लंघनों में कमी लाई जा सके।\n• आधिकारिक वेबसाइट: http://morth.gov.in/, https://sansad.in/ls, http://yas.gov.in/",
-      "lang_hi": "मोटर वाहन संशोधन विधेयक 2026: चालकों और इलेक्ट्रिक मोबिलिटी के लिए विनियामक बदलाव",
-      "official_source_url": "http://morth.gov.in/",
-      "official_source_domain": "morth.gov.in",
-      "official_source_urls": [
-        "http://morth.gov.in/",
-        "https://sansad.in/ls",
-        "http://yas.gov.in/"
-      ],
-      "official_source_domains": [
-        "morth.gov.in",
-        "sansad.in",
-        "yas.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "morth.gov.in",
-          "label": "www.morth.gov.in",
-          "url": "http://morth.gov.in/"
-        },
-        {
-          "domain": "sansad.in",
-          "label": "www.sansad.in",
-          "url": "https://sansad.in/ls"
-        },
-        {
-          "domain": "yas.gov.in",
-          "label": "www.yas.gov.in",
-          "url": "http://yas.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: http://morth.gov.in/, https://sansad.in/ls, http://yas.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: http://morth.gov.in/, https://sansad.in/ls, http://yas.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false,
-      "is_pib": false,
-      "no_word_cap": true
     },
     {
       "date": "28 Dec 2026",
@@ -13998,10 +14410,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "verified_sources": [
+        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -14162,11 +14575,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, http://yas.gov.in/",
       "verified_sources": [
-        "LiveMint",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "additional_facts": [
         "The Billiards and Snooker Federation of India (BSFI) is the national apex body affiliated with the International Billiards and Snooker Federation (IBSF).",
         "Sourav Kothari is a former World Billiards Champion and a recipient of the Arjuna Award."
@@ -14611,10 +15023,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.isro.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.isro.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -14771,11 +15181,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times",
-        "LiveMint"
+        "LiveMint",
+        "The Hindu"
       ],
-      "source_verification_count": 3,
+      "source_verification_count": 2,
       "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
@@ -14887,11 +15296,10 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -14948,11 +15356,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
       "event_date": "23 Dec 2026"
@@ -15048,8 +15455,8 @@
       "official_source_label": "Official Website: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "LiveMint",
+        "The Hindu"
       ],
       "source_verification_count": 2,
       "cross_verified": true,
@@ -15242,11 +15649,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
       "event_date": "22 Dec 2026"
@@ -15349,11 +15755,10 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
       "event_date": "22 Dec 2026"
@@ -15403,10 +15808,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, http://yas.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "event_date": "22 Dec 2026"
@@ -15636,6 +16042,66 @@
     {
       "date": "30 Dec 2026",
       "region": "India",
+      "category": "Governance & Rural Development",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "Union Minister Defends Farmer-Friendly Policies in Lok Sabha",
+      "title_hi": "केंद्रीय मंत्री ने लोकसभा में किसान-हितैषी नीतियों का बचाव किया",
+      "details": "• Event Date & Context: 30 Dec 2026 — During the Question Hour in the Lok Sabha, Union Minister Shri Shivraj Singh Chouhan addressed queries regarding the agricultural roadmap and government support for the farming community.\n• Major Highlights & Figures: The Minister emphasized the success of the PM-KISAN scheme and the expansion of Minimum Support Price (MSP) coverage, highlighting record procurement levels for major food grains.\n• Significance / Impact: The session aimed to clarify the government's commitment to doubling farmers' income and mitigating risks through crop diversification and technological integration in agriculture.\n• Exam Point: The Ministry of Agriculture and Farmers Welfare oversees the implementation of the PM-KISAN scheme, a central sector scheme providing direct income support to landholding farmer families.\n• Additional Facts:\n➤ Union Minister Shri Shivraj Singh Chouhan addressed queries regarding agricultural policies during the Question Hour in the Lok Sabha.\n➤ The Ministry of Agriculture and Farmers Welfare oversees the implementation of the PM-KISAN scheme.\n➤ The PM-KISAN scheme is a central sector scheme providing direct income support to landholding farmer families.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 30 Dec 2026 — लोकसभा में प्रश्नकाल के दौरान, केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने कृषि रोडमैप और किसान समुदाय के लिए सरकारी समर्थन से संबंधित प्रश्नों का उत्तर दिया।\n• प्रमुख तथ्य व आँकड़े: मंत्री ने पीएम-किसान योजना की सफलता और न्यूनतम समर्थन मूल्य (MSP) के दायरे के विस्तार पर जोर दिया, जिसमें प्रमुख खाद्यान्नों की रिकॉर्ड खरीद को रेखांकित किया गया।\n• महत्व व प्रभाव: इस सत्र का उद्देश्य किसानों की आय दोगुनी करने और फसल विविधीकरण व कृषि में तकनीकी एकीकरण के माध्यम से जोखिमों को कम करने के लिए सरकार की प्रतिबद्धता को स्पष्ट करना था।\n• परीक्षा बिंदु: कृषि और किसान कल्याण मंत्रालय पीएम-किसान योजना के कार्यान्वयन की देखरेख करता है, जो भूमिधारक किसान परिवारों को प्रत्यक्ष आय सहायता प्रदान करने वाली एक केंद्रीय क्षेत्र की योजना है।\n• अतिरिक्त तथ्य:\n➤ केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने लोकसभा में प्रश्नकाल के दौरान कृषि नीतियों से संबंधित प्रश्नों के उत्तर दिए।\n➤ कृषि और किसान कल्याण मंत्रालय पीएम-किसान योजना के कार्यान्वयन की देखरेख करता है।\n➤ पीएम-किसान योजना भूमिधारक किसान परिवारों को प्रत्यक्ष आय सहायता प्रदान करने वाली एक केंद्रीय क्षेत्र की योजना है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "lang_hi": "केंद्रीय मंत्री ने लोकसभा में किसान-हितैषी नीतियों का बचाव किया",
+      "additional_facts": [
+        "Union Minister Shri Shivraj Singh Chouhan addressed queries regarding agricultural policies during the Question Hour in the Lok Sabha.",
+        "The Ministry of Agriculture and Farmers Welfare oversees the implementation of the PM-KISAN scheme.",
+        "The PM-KISAN scheme is a central sector scheme providing direct income support to landholding farmer families."
+      ],
+      "additional_facts_hi": [
+        "केंद्रीय मंत्री श्री शिवराज सिंह चौहान ने लोकसभा में प्रश्नकाल के दौरान कृषि नीतियों से संबंधित प्रश्नों के उत्तर दिए।",
+        "कृषि और किसान कल्याण मंत्रालय पीएम-किसान योजना के कार्यान्वयन की देखरेख करता है।",
+        "पीएम-किसान योजना भूमिधारक किसान परिवारों को प्रत्यक्ष आय सहायता प्रदान करने वाली एक केंद्रीय क्षेत्र की योजना है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://agriwelfare.gov.in/",
+        "https://icar.org.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "agriwelfare.gov.in",
+        "icar.org.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "agriwelfare.gov.in",
+          "label": "www.agriwelfare.gov.in",
+          "url": "https://agriwelfare.gov.in/"
+        },
+        {
+          "domain": "icar.org.in",
+          "label": "www.icar.org.in",
+          "url": "https://icar.org.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "30 Dec 2026",
+      "region": "India",
       "category": "Defense & Maritime Security",
       "source_badge": "CA",
       "is_pib": false,
@@ -15695,18 +16161,16 @@
       "is_pib": false,
       "title": "Golden Jubilee Celebrations of Shri Swaminarayan Gurukul",
       "title_hi": "श्री स्वामीनारायण गुरुकुल का स्वर्ण जयंती समारोह",
-      "details": "• Event Date & Context: 30 Dec 2026 — • Event: Union Home Minister and Minister of Cooperation, Shri Amit Shah, addressed the Golden Jubilee celebrations of Shri Swaminarayan Gurukul, Memnagar, Gujarat.\n• Highlights: The address was conducted via video conferencing, highlighting the institution's contribution to value-based education over the last 50 years.\n• Significance: The event emphasized the role of traditional Gurukul systems in modernizing education while preserving cultural heritage.\n• Exam Point: Shri Swaminarayan Gurukul is a prominent educational organization known for integrating spiritual values with academic excellence.\n• Additional Facts:\n➤ Union Home Minister and Minister of Cooperation Shri Amit Shah addressed the Golden Jubilee celebrations of Shri Swaminarayan Gurukul.\n➤ The event took place in Memnagar, Gujarat, and was conducted via video conferencing.\n➤ The institution is recognized for promoting value-based education and integrating spiritual values with academic excellence.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 30 Dec 2026 — • घटना: केंद्रीय गृह और सहकारिता मंत्री श्री अमित शाह ने मेमनगर, गुजरात में श्री स्वामीनारायण गुरुकुल के स्वर्ण जयंती समारोह को संबोधित किया।\n• मुख्य विशेषताएं: यह संबोधन वीडियो कॉन्फ्रेंसिंग के माध्यम से किया गया, जिसमें पिछले 50 वर्षों में मूल्य-आधारित शिक्षा में संस्थान के योगदान पर प्रकाश डाला गया।\n• महत्व: इस कार्यक्रम ने सांस्कृतिक विरासत को संरक्षित करते हुए शिक्षा के आधुनिकीकरण में पारंपरिक गुरुकुल प्रणालियों की भूमिका पर जोर दिया।\n• परीक्षा बिंदु: श्री स्वामीनारायण गुरुकुल एक प्रमुख शैक्षिक संगठन है जो शैक्षणिक उत्कृष्टता के साथ आध्यात्मिक मूल्यों को एकीकृत करने के लिए जाना जाता है।\n• अतिरिक्त तथ्य:\n➤ केंद्रीय गृह और सहकारिता मंत्री श्री अमित शाह ने श्री स्वामीनारायण गुरुकुल के स्वर्ण जयंती समारोह को संबोधित किया।\n➤ यह कार्यक्रम मेमनगर, गुजरात में आयोजित किया गया और इसे वीडियो कॉन्फ्रेंसिंग के माध्यम से संबोधित किया गया।\n➤ यह संस्थान मूल्य-आधारित शिक्षा को बढ़ावा देने और शैक्षणिक उत्कृष्टता के साथ आध्यात्मिक मूल्यों को एकीकृत करने के लिए जाना जाता है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "details": "• Event Date & Context: 30 Dec 2026 — Union Home Minister and Minister of Cooperation, Shri Amit Shah, addressed the Golden Jubilee celebrations of Shri Swaminarayan Gurukul, Memnagar, Gujarat.\n• Highlights: The address was conducted via video conferencing, highlighting the institution's contribution to value-based education over the last 50 years.\n• Significance: The event emphasized the role of traditional Gurukul systems in modernizing education while preserving cultural heritage.\n• Exam Point: Shri Swaminarayan Gurukul is a prominent educational organization known for integrating spiritual values with academic excellence.\n• Additional Facts:\n➤ Union Home Minister and Minister of Cooperation Shri Amit Shah addressed the Golden Jubilee celebrations of Shri Swaminarayan Gurukul.\n➤ The event took place in Memnagar, Gujarat, and was conducted via video conferencing.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 30 Dec 2026 — केंद्रीय गृह और सहकारिता मंत्री श्री अमित शाह ने मेमनगर, गुजरात में श्री स्वामीनारायण गुरुकुल के स्वर्ण जयंती समारोह को संबोधित किया।\n• मुख्य विशेषताएं: यह संबोधन वीडियो कॉन्फ्रेंसिंग के माध्यम से किया गया, जिसमें पिछले 50 वर्षों में मूल्य-आधारित शिक्षा में संस्थान के योगदान पर प्रकाश डाला गया।\n• महत्व: इस कार्यक्रम ने सांस्कृतिक विरासत को संरक्षित करते हुए शिक्षा के आधुनिकीकरण में पारंपरिक गुरुकुल प्रणालियों की भूमिका पर जोर दिया।\n• परीक्षा बिंदु: श्री स्वामीनारायण गुरुकुल एक प्रमुख शैक्षिक संगठन है जो शैक्षणिक उत्कृष्टता के साथ आध्यात्मिक मूल्यों को एकीकृत करने के लिए जाना जाता है।\n• अतिरिक्त तथ्य:\n➤ केंद्रीय गृह और सहकारिता मंत्री श्री अमित शाह ने श्री स्वामीनारायण गुरुकुल के स्वर्ण जयंती समारोह को संबोधित किया।\n➤ यह कार्यक्रम मेमनगर, गुजरात में आयोजित किया गया और इसे वीडियो कॉन्फ्रेंसिंग के माध्यम से संबोधित किया गया।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "lang_hi": "श्री स्वामीनारायण गुरुकुल का स्वर्ण जयंती समारोह",
       "additional_facts": [
         "Union Home Minister and Minister of Cooperation Shri Amit Shah addressed the Golden Jubilee celebrations of Shri Swaminarayan Gurukul.",
-        "The event took place in Memnagar, Gujarat, and was conducted via video conferencing.",
-        "The institution is recognized for promoting value-based education and integrating spiritual values with academic excellence."
+        "The event took place in Memnagar, Gujarat, and was conducted via video conferencing."
       ],
       "additional_facts_hi": [
         "केंद्रीय गृह और सहकारिता मंत्री श्री अमित शाह ने श्री स्वामीनारायण गुरुकुल के स्वर्ण जयंती समारोह को संबोधित किया।",
-        "यह कार्यक्रम मेमनगर, गुजरात में आयोजित किया गया और इसे वीडियो कॉन्फ्रेंसिंग के माध्यम से संबोधित किया गया।",
-        "यह संस्थान मूल्य-आधारित शिक्षा को बढ़ावा देने और शैक्षणिक उत्कृष्टता के साथ आध्यात्मिक मूल्यों को एकीकृत करने के लिए जाना जाता है।"
+        "यह कार्यक्रम मेमनगर, गुजरात में आयोजित किया गया और इसे वीडियो कॉन्फ्रेंसिंग के माध्यम से संबोधित किया गया।"
       ],
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_domain": "pib.gov.in",
@@ -15746,7 +16210,11 @@
       ],
       "source_verification_count": 1,
       "cross_verified": false,
-      "no_word_cap": true
+      "no_word_cap": true,
+      "question": "Who addressed the Golden Jubilee celebrations of Shri Swaminarayan Gurukul, Memnagar, Gujarat via video conferencing on 30 Dec 2026?",
+      "question_hi": "30 दिसंबर 2026 को वीडियो कॉन्फ्रेंसिंग के माध्यम से मेमनगर, गुजरात में श्री स्वामीनारायण गुरुकुल के स्वर्ण जयंती समारोह को किसने संबोधित किया?",
+      "answer": "Union Home Minister and Minister of Cooperation Shri Amit Shah addressed the Golden Jubilee celebrations of Shri Swaminarayan Gurukul, Memnagar, Gujarat via video conferencing on 30 Dec 2026.",
+      "answer_hi": "केंद्रीय गृह और सहकारिता मंत्री श्री अमित शाह ने 30 दिसंबर 2026 को वीडियो कॉन्फ्रेंसिंग के माध्यम से मेमनगर, गुजरात में श्री स्वामीनारायण गुरुकुल के स्वर्ण जयंती समारोह को संबोधित किया।"
     },
     {
       "date": "29 Dec 2026",
@@ -15802,8 +16270,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026",
       "merged_updated": true
@@ -15816,17 +16286,15 @@
       "is_pib": false,
       "title": "National Observances and Employment Schemes led by Ministry Ministries",
       "title_hi": "राष्ट्रीय आयोजन और मंत्रालयों के नेतृत्व वाली रोजगार योजनाएं",
-      "details": "• Event Date & Context: 25–26 Dec 2026 — Prime Minister Narendra Modi disbursed ₹2,400 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana, while the Ministry of Women and Child Development observed 'Veer Baal Diwas' to honor the Sahibzades.\n• Major Highlights & Figures: The scheme incentivizes formal job creation across organized sectors, alongside nationwide events commemorating the valor of Sahibzada Zorawar Singh and Sahibzada Fateh Singh.\n• Significance / Impact: Catalyzes enterprise hiring and economic growth while inspiring younger generations with patriotic values and moral integrity against injustice.\n• Exam Point: Spearheaded by the Ministry of Labour and Employment, the scheme provides social security, and Veer Baal Diwas is marked annually on December 26.\n• Additional Facts:\n➤ Prime Minister Narendra Modi disbursed ₹2,400 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana.\n➤ The Pradhan Mantri Rashtriya Bal Puraskar carries a cash prize of Rs. 1,00,000, a medal, and a certificate.\n➤ Baba Zorawar Singh Ji and Baba Fateh Singh Ji attained martyrdom at Sirhind, Punjab, under Mughal governor Wazir Khan.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 25–26 Dec 2026 — पीएम नरेंद्र मोदी ने प्रधानमंत्री विकसित भारत रोजगार योजना के तहत ₹2,400 करोड़ वितरित किए, जबकि महिला एवं बाल विकास मंत्रालय ने साहिबजादों के सम्मान में 'वीर बाल दिवस' मनाया।\n• प्रमुख तथ्य व आँकड़े: यह योजना संगठित क्षेत्रों में औपचारिक रोजगार सृजन को प्रोत्साहित करती है, साथ ही साहिबजादा जोरावर सिंह और साहिबजादा फतेह सिंह के बलिदान को याद करती है।\n• महत्व व प्रभाव: उद्यमों की भर्ती को बढ़ावा देकर आर्थिक विकास को गति देती है और युवाओं को देशभक्ति के लिए प्रेरित करती है।\n• परीक्षा बिंदु: श्रम और रोजगार मंत्रालय के नेतृत्व में यह योजना सामाजिक सुरक्षा देती है, और 26 दिसंबर को वीर बाल दिवस मनाया जाता है।\n• अतिरिक्त तथ्य:\n➤ प्रधानमंत्री नरेंद्र मोदी ने प्रधानमंत्री विकसित भारत रोजगार योजना के तहत ₹2,400 करोड़ वितरित किए।\n➤ प्रधानमंत्री राष्ट्रीय बाल पुरस्कार में 1,00,000 रुपये का नकद पुरस्कार, एक पदक और एक प्रमाण पत्र दिया जाता है।\n➤ बाबा जोरावर सिंह जी और बाबा फतेह सिंह जी ने मुगल गवर्नर वजीर खान के अधीन सरहिंद, पंजाब में शहादत प्राप्त की।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
+      "details": "• Event Date & Context: 25–26 Dec 2026 — Prime Minister Narendra Modi disbursed ₹2,400 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana, while the Ministry of Women and Child Development observed 'Veer Baal Diwas' to honor the Sahibzades.\n• Major Highlights & Figures: The scheme incentivizes formal job creation across organized sectors, alongside nationwide events commemorating the valor of Sahibzada Zorawar Singh and Sahibzada Fateh Singh.\n• Significance / Impact: Catalyzes enterprise hiring and economic growth while inspiring younger generations with patriotic values and moral integrity against injustice.\n• Exam Point: Spearheaded by the Ministry of Labour and Employment, the scheme provides social security, and Veer Baal Diwas is marked annually on December 26.\n• Additional Facts:\n➤ Prime Minister Narendra Modi disbursed ₹2,400 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana.\n➤ Baba Zorawar Singh Ji and Baba Fateh Singh Ji attained martyrdom at Sirhind, Punjab, under Mughal governor Wazir Khan.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 25–26 Dec 2026 — पीएम नरेंद्र मोदी ने प्रधानमंत्री विकसित भारत रोजगार योजना के तहत ₹2,400 करोड़ वितरित किए, जबकि महिला एवं बाल विकास मंत्रालय ने साहिबजादों के सम्मान में 'वीर बाल दिवस' मनाया।\n• प्रमुख तथ्य व आँकड़े: यह योजना संगठित क्षेत्रों में औपचारिक रोजगार सृजन को प्रोत्साहित करती है, साथ ही साहिबजादा जोरावर सिंह और साहिबजादा फतेह सिंह के बलिदान को याद करती है।\n• महत्व व प्रभाव: उद्यमों की भर्ती को बढ़ावा देकर आर्थिक विकास को गति देती है और युवाओं को देशभक्ति के लिए प्रेरित करती है।\n• परीक्षा बिंदु: श्रम और रोजगार मंत्रालय के नेतृत्व में यह योजना सामाजिक सुरक्षा देती है, और 26 दिसंबर को वीर बाल दिवस मनाया जाता है।\n• अतिरिक्त तथ्य:\n➤ प्रधानमंत्री नरेंद्र मोदी ने प्रधानमंत्री विकसित भारत रोजगार योजना के तहत ₹2,400 करोड़ वितरित किए।\n➤ बाबा जोरावर सिंह जी और बाबा फतेह सिंह जी ने मुगल गवर्नर वजीर खान के अधीन सरहिंद, पंजाब में शहादत प्राप्त की।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
       "lang_hi": "राष्ट्रीय आयोजन और मंत्रालयों के नेतृत्व वाली रोजगार योजनाएं",
       "additional_facts": [
         "Prime Minister Narendra Modi disbursed ₹2,400 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana.",
-        "The Pradhan Mantri Rashtriya Bal Puraskar carries a cash prize of Rs. 1,00,000, a medal, and a certificate.",
         "Baba Zorawar Singh Ji and Baba Fateh Singh Ji attained martyrdom at Sirhind, Punjab, under Mughal governor Wazir Khan."
       ],
       "additional_facts_hi": [
         "प्रधानमंत्री नरेंद्र मोदी ने प्रधानमंत्री विकसित भारत रोजगार योजना के तहत ₹2,400 करोड़ वितरित किए।",
-        "प्रधानमंत्री राष्ट्रीय बाल पुरस्कार में 1,00,000 रुपये का नकद पुरस्कार, एक पदक और एक प्रमाण पत्र दिया जाता है।",
         "बाबा जोरावर सिंह जी और बाबा फतेह सिंह जी ने मुगल गवर्नर वजीर खान के अधीन सरहिंद, पंजाब में शहादत प्राप्त की।"
       ],
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
@@ -15868,7 +16336,11 @@
       "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
-      "no_word_cap": true
+      "no_word_cap": true,
+      "question": "How much amount was disbursed by Prime Minister Narendra Modi under the Pradhan Mantri Viksit Bharat Rozgar Yojana, and which ministry observed 'Veer Baal Diwas'?",
+      "question_hi": "प्रधानमंत्री नरेंद्र मोदी द्वारा प्रधानमंत्री विकसित भारत रोजगार योजना के तहत कितनी राशि वितरित की गई, और किस मंत्रालय ने 'वीर बाल दिवस' मनाया?",
+      "answer": "Prime Minister Narendra Modi disbursed ₹2,400 crore under the Pradhan Mantri Viksit Bharat Rozgar Yojana, while the Ministry of Women and Child Development observed 'Veer Baal Diwas' during 25–26 Dec 2026.",
+      "answer_hi": "प्रधानमंत्री नरेंद्र मोदी ने 25-26 दिसंबर 2026 के दौरान प्रधानमंत्री विकसित भारत रोजगार योजना के तहत ₹2,400 करोड़ वितरित किए, जबकि महिला एवं बाल विकास मंत्रालय ने 'वीर बाल दिवस' मनाया।"
     },
     {
       "date": "29 Dec 2026",
@@ -16339,7 +16811,7 @@
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
       "verified_sources": [
         "The Hindu",
-        "Economic Times"
+        "LiveMint"
       ],
       "source_verification_count": 2,
       "cross_verified": true
@@ -16825,11 +17297,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "27 Dec 2026",
@@ -17059,12 +17530,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.commerce.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 3,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "25 Dec 2026",
@@ -17238,10 +17707,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -17351,11 +17818,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "no_word_cap": true,
       "event_date": "24 Dec 2026",
       "question": "What is the financial limit, statutory backing, and implementing framework of the Cashless Treatment for Road Accident Victims Scheme launched by the Ministry of Road Transport and Highways (MoRTH)?",
@@ -17417,10 +17883,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -17539,10 +18003,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "23 Dec 2026"
     },
