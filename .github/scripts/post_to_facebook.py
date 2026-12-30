@@ -18,7 +18,7 @@ MAX_FB_CHARS = 6000
 MAX_POSTS_PER_RUN = int(os.environ.get("MAX_POSTS_PER_RUN", "3"))  # 0 = publish all new posts in window
 POST_DELAY_SECONDS = float(os.environ.get("POST_DELAY_SECONDS", "20"))
 USE_IMAGE_TILES = os.environ.get("USE_IMAGE_TILES", "true").strip().lower() in {"1", "true", "yes"}
-USE_FEED_ATTACHED_MEDIA = os.environ.get("USE_FEED_ATTACHED_MEDIA", "false").strip().lower() in {
+USE_FEED_ATTACHED_MEDIA = os.environ.get("USE_FEED_ATTACHED_MEDIA", "true").strip().lower() in {
     "1",
     "true",
     "yes",
@@ -449,12 +449,14 @@ def upload_photo(page_id: str, token: str, image_path: Path, caption: str | None
     if caption is None:
         data["published"] = "false"
     else:
-        data["message"] = caption
+        data["published"] = "true"
+        data["caption"] = caption
+    mime_type = "image/jpeg" if image_path.suffix.lower() in {".jpg", ".jpeg"} else "image/png"
     with image_path.open("rb") as fh:
         resp = requests.post(
             url,
             data=data,
-            files={"source": (image_path.name, fh, "image/png")},
+            files={"source": (image_path.name, fh, mime_type)},
             timeout=60,
         )
     resp_data = _check_graph_response(resp)
@@ -471,16 +473,21 @@ def publish_single_photo_post(page_id: str, token: str, image_path: Path, captio
             url = f"https://graph.facebook.com/{GRAPH_VERSION}/{page_id}/feed"
             payload = {
                 "message": caption,
+                "published": "true",
                 "attached_media[0]": json.dumps({"media_fbid": media_id}),
                 "access_token": token,
             }
             resp = requests.post(url, data=payload, timeout=30)
-            _check_graph_response(resp)
+            resp_data = _check_graph_response(resp)
+            print(f"Published to /feed post_id={resp_data.get('id')} media_id={media_id}")
             return
         except RuntimeError as exc:
+            if "throttled" in str(exc).lower():
+                raise
             print(f"WARN: /feed attached_media failed ({exc}); falling back to /photos publish.")
 
-    upload_photo(page_id, token, image_path, caption=caption)
+    photo_id = upload_photo(page_id, token, image_path, caption=caption)
+    print(f"Published to /photos photo_id={photo_id}")
 
 
 def main() -> None:

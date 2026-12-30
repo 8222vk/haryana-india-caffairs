@@ -1,0 +1,93 @@
+name: Post Current Affairs Stories to Facebook
+
+on:
+  schedule:
+    # Twice daily: 02:30 UTC (08:00 IST) and 12:30 UTC (18:00 IST)
+    - cron: "30 2,12 * * *"
+  workflow_dispatch:
+    inputs:
+      stories_per_run:
+        description: "Stories to publish per batch (default 2)"
+        required: false
+        default: "2"
+        type: string
+      max_stories_per_day:
+        description: "Hard daily cap in IST (default 4)"
+        required: false
+        default: "4"
+        type: string
+      story_delay_seconds:
+        description: "Seconds between stories in a batch (default 15)"
+        required: false
+        default: "15"
+        type: string
+      enforce_time_windows:
+        description: "true = only post inside morning/evening IST windows"
+        required: false
+        default: "true"
+        type: string
+      force_run:
+        description: "true = bypass window/slot/gap checks (manual test only)"
+        required: false
+        default: "false"
+        type: string
+
+concurrency:
+  group: fb-stories-${{ github.ref }}
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  publish-stories:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies and fonts
+        run: |
+          pip install requests playwright
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends fonts-noto-core fonts-noto-extra
+          python -m playwright install --with-deps chromium
+
+      - name: Publish Facebook Stories batch
+        env:
+          FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
+          FACEBOOK_ACCESS_TOKEN: ${{ secrets.FACEBOOK_ACCESS_TOKEN }}
+          STORIES_PER_RUN: ${{ inputs.stories_per_run || '2' }}
+          MAX_STORIES_PER_DAY: ${{ inputs.max_stories_per_day || '4' }}
+          STORY_DELAY_SECONDS: ${{ inputs.story_delay_seconds || '15' }}
+          STORY_MIN_GAP_HOURS: "6"
+          STORY_MAX_AGE_HOURS: "48"
+          STORY_TIME_WINDOWS: "morning:6-13,evening:16-23"
+          ENFORCE_TIME_WINDOWS: ${{ inputs.enforce_time_windows || 'true' }}
+          FORCE_RUN: ${{ inputs.force_run || 'false' }}
+          SIMILARITY_THRESHOLD: "0.72"
+        run: python .github/scripts/post_stories_to_facebook.py
+
+      - name: Save stories state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .github/fb_stories_state.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: record Facebook stories state"
+            for attempt in 1 2 3; do
+              if git pull --rebase --autostash origin main && git push; then
+                exit 0
+              fi
+              echo "Push attempt ${attempt} failed; retrying..."
+              sleep 5
+            done
+            exit 1
+          fi
