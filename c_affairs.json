@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-31T06:00:47.544517+05:30",
-  "last_updated_ist": "31 Dec 2026, 06:00 AM IST",
+  "last_successful_run_ist": "2026-12-31T12:00:48.522564+05:30",
+  "last_updated_ist": "31 Dec 2026, 12:00 PM IST",
   "incremental_lookback_hours": 6,
   "window": "24 Dec 2026 to 31 Dec 2026",
   "short_notes_window": "24 Dec 2026 to 31 Dec 2026",
@@ -11,8 +11,8 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (24 Dec 2026 to 31 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 184,
-  "total_count": 139,
+  "short_notes_count": 189,
+  "total_count": 143,
   "long_form_count": 45,
   "pib_count": 35,
   "short_notes_official_links": [
@@ -25,11 +25,6 @@
       "domain": "pib.gov.in",
       "label": "www.pib.gov.in",
       "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-    },
-    {
-      "domain": "india.gov.in",
-      "label": "www.india.gov.in",
-      "url": "https://www.india.gov.in/"
     },
     {
       "domain": "education.gov.in",
@@ -47,11 +42,6 @@
       "url": "https://www.haryana.gov.in"
     },
     {
-      "domain": "mod.gov.in",
-      "label": "www.mod.gov.in",
-      "url": "https://www.mod.gov.in/"
-    },
-    {
       "domain": "yas.gov.in",
       "label": "www.yas.gov.in",
       "url": "http://yas.gov.in/"
@@ -60,6 +50,21 @@
       "domain": "kheloindia.gov.in",
       "label": "www.kheloindia.gov.in",
       "url": "https://www.kheloindia.gov.in/"
+    },
+    {
+      "domain": "isro.gov.in",
+      "label": "www.isro.gov.in",
+      "url": "https://www.isro.gov.in/"
+    },
+    {
+      "domain": "india.gov.in",
+      "label": "www.india.gov.in",
+      "url": "https://www.india.gov.in/"
+    },
+    {
+      "domain": "mod.gov.in",
+      "label": "www.mod.gov.in",
+      "url": "https://www.mod.gov.in/"
     },
     {
       "domain": "commerce.gov.in",
@@ -135,13 +140,14 @@
   "short_notes_official_urls": [
     "https://www.sci.gov.in/",
     "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-    "https://www.india.gov.in/",
     "https://www.education.gov.in/",
     "https://www.rbi.org.in/",
     "https://www.haryana.gov.in",
-    "https://www.mod.gov.in/",
     "http://yas.gov.in/",
     "https://www.kheloindia.gov.in/",
+    "https://www.isro.gov.in/",
+    "https://www.india.gov.in/",
+    "https://www.mod.gov.in/",
     "https://www.commerce.gov.in/",
     "https://www.greentribunal.gov.in/",
     "https://www.mospi.gov.in/",
@@ -164,25 +170,165 @@
       "date": "31 Dec 2026",
       "region": "India",
       "category": "Appointments",
-      "question": "Who has been appointed as the chairperson of the newly constituted Delimitation Commission to redraw Lok Sabha and Assembly constituencies?",
-      "question_hi": "लोकसभा और विधानसभा निर्वाचन क्षेत्रों को पुनर्गठित करने के लिए नवगठित परिसीमन आयोग के अध्यक्ष के रूप में किसे नियुक्त किया गया है?",
-      "answer": "Justice Satish Chandra Sharma (Former Supreme Court Judge)",
-      "answer_hi": "न्यायमूर्ति सतीश चंद्र शर्मा (सुप्रीम कोर्ट के पूर्व न्यायाधीश)",
-      "text": "Who has been appointed as the chairperson of the newly constituted Delimitation Commission to redraw Lok Sabha and Assembly constituencies?",
-      "text_hi": "लोकसभा और विधानसभा निर्वाचन क्षेत्रों को पुनर्गठित करने के लिए नवगठित परिसीमन आयोग के अध्यक्ष के रूप में किसे नियुक्त किया गया है?",
+      "question": "Who has been appointed as the chairperson of the newly constituted Fifth Delimitation Commission set up by the Centre?",
+      "question_hi": "केंद्र सरकार द्वारा गठित नवगठित पांचवें परिसीमन आयोग का अध्यक्ष किसे नियुक्त किया गया है?",
+      "answer": "Justice Satish Chandra Sharma (Former Supreme Court Judge).",
+      "answer_hi": "न्यायमूर्ति सतीश चंद्र शर्मा (पूर्व सुप्रीम कोर्ट के न्यायाधीश)।",
+      "text": "Who has been appointed as the chairperson of the newly constituted Fifth Delimitation Commission set up by the Centre?",
+      "text_hi": "केंद्र सरकार द्वारा गठित नवगठित पांचवें परिसीमन आयोग का अध्यक्ष किसे नियुक्त किया गया है?",
       "additional_facts": [
-        "Chief Election Commissioner (CEC) Gyanesh Kumar serves as an ex officio member of the panel.",
-        "The commission is mandated to redraw the electoral map of India over a two-year timeframe."
+        "The Fifth Delimitation Commission has been granted a two-year term to redraw parliamentary and assembly constituencies.",
+        "Chief Election Commissioner (CEC) Gyanesh Kumar serves as an ex-officio member on the commission panel."
       ],
       "additional_facts_hi": [
-        "मुख्य चुनाव आयुक्त (CEC) ज्ञानेश कुमार पैनल के पदेन सदस्य के रूप में कार्य करते हैं।",
-        "आयोग को दो वर्ष की समयावधि के भीतर भारत के चुनावी मानचित्र को पुनर्गठित करने का जिम्मा सौंपा गया है।"
+        "संसदीय और विधानसभा क्षेत्रों का पुनर्गठन करने के लिए पांचवें परिसीमन आयोग को दो साल का कार्यकाल दिया गया है।",
+        "मुख्य चुनाव आयुक्त (CEC) ज्ञानेश कुमार इस आयोग पैनल में पदेन सदस्य के रूप में कार्य करते हैं।"
       ],
       "verified_sources": [
         "The Hindu",
         "Indian Express"
       ],
       "cross_verified": true
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "question": "According to the Reserve Bank of India's (RBI) Financial Stability Report released in December 2026, India's household debt has climbed to what percentage of GDP?",
+      "question_hi": "दिसंबर 2026 में जारी भारतीय रिजर्व बैंक (RBI) की वित्तीय स्थिरता रिपोर्ट के अनुसार, भारत का घरेलू ऋण जीडीपी के कितने प्रतिशत तक पहुंच गया है?",
+      "answer": "45.9% of GDP.",
+      "answer_hi": "जीडीपी का 45.9%।",
+      "text": "According to the Reserve Bank of India's (RBI) Financial Stability Report released in December 2026, India's household debt has climbed to what percentage of GDP?",
+      "text_hi": "दिसंबर 2026 में जारी भारतीय रिजर्व बैंक (RBI) की वित्तीय स्थिरता रिपोर्ट के अनुसार, भारत का घरेलू ऋण जीडीपी के कितने प्रतिशत तक पहुंच गया है?",
+      "additional_facts": [
+        "The RBI report highlighted rising stress in gold loans, multiple loan borrowings, and persistent cyber risks.",
+        "Despite global uncertainties, the RBI noted that the broader Indian economy continues to remain resilient."
+      ],
+      "additional_facts_hi": [
+        "आरबीआई रिपोर्ट में स्वर्ण ऋण में बढ़ते तनाव, कई ऋण उधार लेने और लगातार साइबर जोखिमों पर प्रकाश डाला गया।",
+        "वैश्विक अनिश्चितताओं के बावजूद, आरबीआई ने नोट किया कि व्यापक भारतीय अर्थव्यवस्था लचीली बनी हुई है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "Haryana",
+      "category": "Schemes & Welfare",
+      "question": "Which districts in Haryana have been announced by Chief Minister Nayab Singh Saini to receive permanent flats for slum dwellers to improve their living standards?",
+      "question_hi": "हरियाणा के मुख्यमंत्री नायब सिंह सैनी द्वारा जीवन स्तर में सुधार के लिए किन जिलों में झुग्गीवासियों को पक्के फ्लैट प्रदान करने की घोषणा की गई है?",
+      "answer": "Panchkula and Faridabad districts.",
+      "answer_hi": "पंचकूला और फरीदाबाद जिले।",
+      "text": "Which districts in Haryana have been announced by Chief Minister Nayab Singh Saini to receive permanent flats for slum dwellers to improve their living standards?",
+      "text_hi": "हरियाणा के मुख्यमंत्री नायब सिंह सैनी द्वारा जीवन स्तर में सुधार के लिए किन जिलों में झुग्गीवासियों को पक्के फ्लैट प्रदान करने की घोषणा की गई है?",
+      "additional_facts": [
+        "The initiative aims to provide urban housing security and upgrade living conditions for underprivileged slum residents.",
+        "Chief Minister Nayab Singh Saini announced this housing welfare initiative on December 31, 2026."
+      ],
+      "additional_facts_hi": [
+        "इस पहल का उद्देश्य शहरी आवास सुरक्षा प्रदान करना और वंचित झुग्गीवासियों के रहने की स्थिति को उन्नत करना है।",
+        "मुख्यमंत्री नायब सिंह सैनी ने 31 दिसंबर 2026 को इस आवास कल्याण पहल की घोषणा की।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "Haryana",
+      "category": "Judiciary & Legal",
+      "question": "The Punjab and Haryana High Court recently ruled that which local body has no statutory or legal power to dissolve a marriage, declaring such decrees non-est in law?",
+      "question_hi": "पंजाब और हरियाणा उच्च न्यायालय ने हाल ही में फैसला सुनाया कि किस स्थानीय निकाय के पास विवाह को विघटित करने की कोई वैधानिक शक्ति नहीं है और ऐसे आदेश कानून की नजर में शून्य हैं?",
+      "answer": "Gram Panchayat.",
+      "answer_hi": "ग्राम पंचायत।",
+      "text": "The Punjab and Haryana High Court recently ruled that which local body has no statutory or legal power to dissolve a marriage, declaring such decrees non-est in law?",
+      "text_hi": "पंजाब और हरियाणा उच्च न्यायालय ने हाल ही में फैसला सुनाया कि किस स्थानीय निकाय के पास विवाह को विघटित करने की कोई वैधानिक शक्ति नहीं है और ऐसे आदेश कानून की नजर में शून्य हैं?",
+      "additional_facts": [
+        "The High Court cracked down heavily on illegal 'panchayat divorces', ordering an official probe into such practices.",
+        "The ruling reiterates that traditional bodies hold zero legal jurisdiction over statutory marital dissolutions under Indian law."
+      ],
+      "additional_facts_hi": [
+        "उच्च न्यायालय ने अवैध 'पंचायती तलाक' पर कड़ी कार्रवाई करते हुए ऐसी प्रथाओं की आधिकारिक जांच के आदेश दिए हैं।",
+        "यह फैसला दोहराता है कि भारतीय कानून के तहत वैधानिक विवाह विघटन पर पारंपरिक निकायों की कोई कानूनी अधिकार क्षेत्र नहीं है।"
+      ],
+      "verified_sources": [
+        "The Hindu",
+        "Economic Times"
+      ],
+      "cross_verified": true
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "Haryana",
+      "category": "Sports",
+      "question": "Which state clinched the top position at the National Martial Arts Championship held in Panchkula?",
+      "question_hi": "पंचकूला में आयोजित राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप में किस राज्य ने शीर्ष स्थान प्राप्त किया?",
+      "answer": "Haryana.",
+      "answer_hi": "हरियाणा।",
+      "text": "Which state clinched the top position at the National Martial Arts Championship held in Panchkula?",
+      "text_hi": "पंचकूला में आयोजित राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप में किस राज्य ने शीर्ष स्थान प्राप्त किया?",
+      "additional_facts": [
+        "Haryana dominated multiple combat sports weight categories to secure the championship title.",
+        "The tournament was hosted in Panchkula, highlighting the state's growing prowess in combat and martial sports."
+      ],
+      "additional_facts_hi": [
+        "हरियाणा ने चैंपियनशिप का खिताब सुरक्षित करने के लिए कई लड़ाकू खेल भार वर्गों में अपना वर्चस्व स्थापित किया।",
+        "यह टूर्नामेंट पंचकूला में आयोजित किया गया था, जो कॉम्बैट और मार्शल स्पोर्ट्स में राज्य के बढ़ते कौशल को उजागर करता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "India",
+      "category": "Science & Technology",
+      "question": "How many space launches has the Indian Space Research Organisation (ISRO) scheduled for the operational roadmap of the year 2027?",
+      "question_hi": "भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) ने वर्ष 2027 के परिचालन रोडमैप के लिए कितने अंतरिक्ष अभियानों को निर्धारित किया है?",
+      "answer": "14 space launches.",
+      "answer_hi": "14 अंतरिक्ष अभियान।",
+      "text": "How many space launches has the Indian Space Research Organisation (ISRO) scheduled for the operational roadmap of the year 2027?",
+      "text_hi": "भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) ने वर्ष 2027 के परिचालन रोडमैप के लिए कितने अंतरिक्ष अभियानों को निर्धारित किया है?",
+      "additional_facts": [
+        "The ambitious 2027 launch schedule is aimed at boosting scientific space missions and commercial satellite deployments.",
+        "ISRO continues to expand its launch capabilities through indigenous launch vehicles like LVM3, PSLV, and SSLV."
+      ],
+      "additional_facts_hi": [
+        "2027 की महत्वाकांक्षी प्रक्षेपण अनुसूची का उद्देश्य वैज्ञानिक अंतरिक्ष मिशनों और वाणिज्यिक उपग्रह तैनाती को बढ़ावा देना है।",
+        "इसरो LVM3, PSLV और SSLV जैसे स्वदेशी प्रक्षेपण वाहनों के माध्यम से अपनी प्रक्षेपण क्षमताओं का विस्तार करना जारी रखता है।"
+      ],
+      "verified_sources": [
+        "The Hindu",
+        "Economic Times"
+      ],
+      "cross_verified": true
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "question": "Which legendary New Zealand cricketer was officially knighted in December 2026 for distinguished services to cricket?",
+      "question_hi": "क्रिकेट में विशिष्ट सेवाओं के लिए दिसंबर 2026 में किस महान न्यूजीलैंड के क्रिकेटर को आधिकारिक तौर पर नाइटहुड से सम्मानित किया गया?",
+      "answer": "Kane Williamson.",
+      "answer_hi": "केन विलियमसन।",
+      "text": "Which legendary New Zealand cricketer was officially knighted in December 2026 for distinguished services to cricket?",
+      "text_hi": "क्रिकेट में विशिष्ट सेवाओं के लिए दिसंबर 2026 में किस महान न्यूजीलैंड के क्रिकेटर को आधिकारिक तौर पर नाइटहुड से सम्मानित किया गया?",
+      "additional_facts": [
+        "Kane Williamson holds the record as New Zealand's leading Test run-scorer with 9,515 runs.",
+        "His milestone includes 33 Test centuries and 38 half-centuries in international cricket."
+      ],
+      "additional_facts_hi": [
+        "केन विलियमसन के नाम 9,515 रनों के साथ न्यूजीलैंड के अग्रणी टेस्ट रन-स्कورर होने का रिकॉर्ड है।",
+        "उनकी इस उपलब्धि में अंतर्राष्ट्रीय क्रिकेट में 33 टेस्ट शतक और 38 अर्धशतक शामिल हैं।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
     },
     {
       "date": "31 Dec 2026",
@@ -201,29 +347,6 @@
       "additional_facts_hi": [
         "उन्होंने निवर्तमान विदेश सचिव के उत्तराधिकारी के रूप में विदेश मंत्रालय में शीर्ष नौकरशाही पद संभाला है।",
         "यह नियुक्ति 2026 के अंत में प्रमुख प्रशासनिक और कूटनीतिक बदलावों का हिस्सा है।"
-      ],
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "cross_verified": false
-    },
-    {
-      "date": "31 Dec 2026",
-      "region": "India",
-      "category": "Economy & Banking",
-      "question": "According to the recent RBI report released by Governor Sanjay Malhotra, India's household debt has risen to what percentage of the GDP?",
-      "question_hi": "गवर्नर संजय मल्होत्रा द्वारा जारी हालिया आरबीआई रिपोर्ट के अनुसार, भारत का घरेलू ऋण जीडीपी के कितने प्रतिशत तक बढ़ गया है?",
-      "answer": "46% of GDP",
-      "answer_hi": "जीडीपी का 46%",
-      "text": "According to the recent RBI report released by Governor Sanjay Malhotra, India's household debt has risen to what percentage of the GDP?",
-      "text_hi": "गवर्नर संजय मल्होत्रा द्वारा जारी हालिया आरबीआई रिपोर्ट के अनुसार, भारत का घरेलू ऋण जीडीपी के कितने प्रतिशत तक बढ़ गया है?",
-      "additional_facts": [
-        "The Reserve Bank of India highlighted the sharp rise in consumption loans as a key risk requiring tighter vigilance.",
-        "The report emphasizes that while overall banks can weather economic shocks, household liabilities need close monitoring."
-      ],
-      "additional_facts_hi": [
-        "भारतीय रिजर्व बैंक ने कड़ी निगरानी की आवश्यकता वाले प्रमुख जोखिम के रूप में उपभोग ऋणों में तेज वृद्धि को उजागर किया है।",
-        "रिपोर्ट इस बात पर जोर देती है कि कुल मिलाकर बैंक आर्थिक झटकों को झेल सकते हैं, लेकिन घरेलू देनदारियों पर बारीकी से नजर रखने की जरूरत है।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -4433,10 +4556,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -4514,18 +4635,18 @@
       "is_haryana_roster": false,
       "title": "RBI Financial Stability Report Highlights Household Deposits at 58.3% and Rising Debt Risks",
       "title_hi": "RBI वित्तीय स्थिरता रिपोर्ट: घरेलू जमा 58.3% और बढ़ते ऋण जोखिम उजागर",
-      "details": "• Event Date & Context: 29–31 Dec 2026 — RBI Governor Sanjay Malhotra released the Reserve Bank of India's Financial Stability Report, addressing escalating macro-financial risks and structural liquidity gaps amidst global uncertainties.\n• Major Highlights & Figures: Households account for 58.3% of total bank deposits, while household debt reached 45.9% to 46% of GDP. RBI flagged unsecured consumption loans as needing tighter vigilance, alongside 70% of institutions detecting AI-enabled cyberattacks.\n• Significance / Impact: Emphasizes resilience in banking alongside vulnerabilities from rapid unsecured lending and cybersecurity challenges, urging robust risk management and regulatory oversight to ensure macroeconomic stability.\n• Exam Point: RBI biannual Financial Stability Report (FSR), credit-deposit ratios, household savings, unsecured consumption loans, and bank-NBFC cyber risks.\n• Official Website: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 29–31 Dec 2026 — आरबीआई गवर्नर संजय मल्होत्रा ने भारतीय रिजर्व बैंक की वित्तीय स्थिरता रिपोर्ट जारी की, जिसमें वैश्विक अनिश्चितताओं के बीच बढ़ते वृहद-वित्तीय जोखिमों और तरलता अंतरालों को संबोधित किया गया।\n• प्रमुख तथ्य व आँकड़े: परिवार कुल बैंक जमा का 58.3% हिस्सा रखते हैं, जबकि घरेलू ऋण जीडीपी का 45.9% से 46% हो गया। आरबीआई ने असुरक्षित उपभोग ऋणों पर कड़ी निगरानी की आवश्यकता बताई, साथ ही 70% संस्थाओं ने AI-सक्षम साइबर हमलों का पता लगाया।\n• महत्व व प्रभाव: बैंकिंग लचीलेपन के साथ असुरक्षित ऋण और साइबर चुनौतियों से उपजी कमजोरियों पर जोर देता है, स्थिरता हेतु कड़े विनियामक निरीक्षण की मांग करता है।\n• परीक्षा बिंदु: RBI अर्ध-वार्षिक वित्तीय स्थिरता रिपोर्ट (FSR), ऋण-जमा अनुपात, घरेलू बचत, असुरक्षित उपभोग ऋण और बैंक-NBFC साइबर जोखिम।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
+      "details": "• Event Date & Context: 29–31 Dec 2026 — RBI Governor Sanjay Malhotra released the Reserve Bank of India's Financial Stability Report, addressing escalating macro-financial risks, structural liquidity gaps, and digital banking vulnerabilities amidst global uncertainties.\n• Major Highlights & Figures: Households account for 58.3% of total bank deposits, while household debt reached 45.9% to 46% of GDP. RBI flagged unsecured consumption loans and gold loan stress, while bank Gross Non-Performing Assets (NPAs) fell to a multi-decade low and 70% of institutions detected AI-enabled cyberattacks.\n• Significance / Impact: Emphasizes resilience in banking alongside vulnerabilities from rapid unsecured retail lending and cybersecurity challenges, urging robust risk management and regulatory oversight to ensure macroeconomic stability.\n• Exam Point: RBI biannual Financial Stability Report (FSR), credit-deposit ratios, household savings, unsecured consumption loans, bank NPAs, and bank-NBFC cyber risks.\n• Official Website: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 29–31 Dec 2026 — आरबीआई गवर्नर संजय मल्होत्रा ने भारतीय रिजर्व बैंक की वित्तीय स्थिरता रिपोर्ट जारी की, जिसमें वैश्विक अनिश्चितताओं के बीच बढ़ते वृहद-वित्तीय जोखिमों, तरलता अंतरालों और डिजिटल बैंकिंग कमजोरियों को संबोधित किया गया।\n• प्रमुख तथ्य व आँकड़े: परिवार कुल बैंक जमा का 58.3% हिस्सा रखते हैं, जबकि घरेलू ऋण जीडीपी का 45.9% से 46% हो गया। आरबीआई ने असुरक्षित उपभोग ऋणों और स्वर्ण ऋण तनाव पर चिंता जताई, जबकि बैंकों की सकल एनपीए कई दशकों के निचले स्तर पर आए और 70% संस्थाओं ने AI-सक्षम साइबर हमलों का पता लगाया।\n• महत्व व प्रभाव: बैंकिंग लचीलेपन के साथ खुदरा ऋण और साइबर चुनौतियों से उपजी कमजोरियों पर जोर देता है, स्थिरता हेतु कड़े विनियामक निरीक्षण की मांग करता है।\n• परीक्षा बिंदु: RBI अर्ध-वार्षिक वित्तीय स्थिरता रिपोर्ट (FSR), ऋण-जमा अनुपात, घरेलू बचत, असुरक्षित उपभोग ऋण, बैंक एनपीए और बैंक-NBFC साइबर जोखिम।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
       "lang_hi": "RBI वित्तीय स्थिरता रिपोर्ट: घरेलू जमा 58.3% और बढ़ते ऋण जोखिम उजागर",
       "additional_facts": [
-        "RBI Governor Sanjay Malhotra released the Financial Stability Report showing households hold 58.3% of total bank deposits",
-        "Household debt reached 45.9% to 46% of GDP with a flagged surge in unsecured consumption loans",
-        "Around 70% of surveyed financial institutions reported detecting AI-enabled cyberattacks"
+        "RBI Governor Sanjay Malhotra released the FSR showing households hold 58.3% of total bank deposits",
+        "Household debt reached 45.9% to 46% of GDP with flagged surges in unsecured loans and gold loan stress",
+        "Bank Gross Non-Performing Assets (NPAs) fell to a multi-decade low while 70% of institutions detected AI-cyberattacks"
       ],
       "additional_facts_hi": [
-        "आरबीआई गवर्नर संजय मल्होत्रा ने वित्तीय स्थिरता रिपोर्ट जारी की जिसके अनुसार परिवार कुल बैंक जमा का 58.3% रखते हैं",
-        "घरेलू ऋण जीडीपी का 45.9% से 46% पहुंचा और असुरक्षित उपभोग ऋणों में वृद्धि को चिह्नित किया गया",
-        "लगभग 70% सर्वेक्षणित वित्तीय संस्थानों ने AI-सक्षम साइबर हमलों का पता लगाने की सूचना दी"
+        "आरबीआई गवर्नर संजय मल्होत्रा ने FSR जारी की जिसके अनुसार परिवार कुल बैंक जमा का 58.3% रखते हैं",
+        "घरेलू ऋण जीडीपी का 45.9% से 46% पहुंचा और असुरक्षित ऋणों तथा स्वर्ण ऋण तनाव में वृद्धि को चिह्नित किया गया",
+        "बैंकों की सकल गैर-निष्पादित परिसंपत्तियां (NPAs) कई दशकों के निचले स्तर पर आईं और 70% संस्थाओं ने AI-साइबर हमलों का पता लगाया"
       ],
       "official_source_url": "https://www.education.gov.in/",
       "official_source_domain": "education.gov.in",
@@ -4560,10 +4681,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -4638,26 +4757,26 @@
       "is_pib": false,
       "no_word_cap": true,
       "is_haryana_roster": false,
-      "title": "Constitution of Delimitation Commission",
-      "title_hi": "परिसीमन आयोग का गठन",
-      "details": "• Event Date & Context: 31 Dec 2026 — The Centre has officially constituted a new Delimitation Commission to redraw the electoral map of India, including Lok Sabha and Assembly constituencies.\n• Major Highlights & Figures: The commission is headed by former Supreme Court judge Justice Satish Chandra Sharma. Chief Election Commissioner (CEC) Gyanesh Kumar will serve as an ex-officio member. The process is expected to take approximately two years to complete.\n• Significance / Impact: This exercise is a critical part of the government's electoral overhaul, aiming to adjust constituency boundaries to reflect current population demographics.\n• Exam Point: The Delimitation Commission is a statutory body established under the Delimitation Commission Act. Associate members include five Lok Sabha MPs and five MLAs from each state, though they lack voting rights.\n• Additional Facts:\n➤ The Delimitation Commission is headed by former Supreme Court judge Justice Satish Chandra Sharma.\n➤ Chief Election Commissioner (CEC) Gyanesh Kumar serves as an ex-officio member of the commission.\n➤ It is a statutory body established under the Delimitation Commission Act, consisting of associate members including five Lok Sabha MPs and five MLAs per state without voting rights.\n• Official Website: https://www.sci.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "details_hi": "• घटना तिथि व संदर्भ: 31 Dec 2026 — केंद्र सरकार ने भारत के चुनावी मानचित्र, जिसमें लोकसभा और विधानसभा निर्वाचन क्षेत्र शामिल हैं, को फिर से तैयार करने के लिए एक नए परिसीमन आयोग का गठन किया है।\n• प्रमुख तथ्य व आँकड़े: आयोग की अध्यक्षता सुप्रीम कोर्ट के पूर्व न्यायाधीश न्यायमूर्ति सतीश चंद्र शर्मा करेंगे। मुख्य चुनाव आयुक्त (CEC) ज्ञानेश कुमार पदेन सदस्य होंगे। इस प्रक्रिया में लगभग दो वर्ष का समय लगने का अनुमान है।\n• महत्व व प्रभाव: यह कवायद सरकार के चुनावी सुधारों का एक महत्वपूर्ण हिस्सा है, जिसका उद्देश्य वर्तमान जनसंख्या जनसांख्यिकी को प्रतिबिंबित करने के लिए निर्वाचन क्षेत्रों की सीमाओं को समायोजित करना है।\n• परीक्षा बिंदु: परिसीमन आयोग परिसीमन आयोग अधिनियम के तहत स्थापित एक वैधानिक निकाय है। सहयोगी सदस्यों में प्रत्येक राज्य से पांच लोकसभा सांसद और पांच विधायक शामिल होते हैं, हालांकि उनके पास मतदान का अधिकार नहीं होता है।\n• अतिरिक्त तथ्य:\n➤ परिसीमन आयोग की अध्यक्षता सुप्रीम कोर्ट के पूर्व न्यायाधीश न्यायमूर्ति सतीश चंद्र शर्मा कर रहे हैं।\n➤ मुख्य चुनाव आयुक्त (CEC) ज्ञानेश कुमार इस आयोग के पदेन सदस्य के रूप में कार्य करते हैं।\n➤ यह परिसीमन आयोग अधिनियम के तहत स्थापित एक वैधानिक निकाय है, जिसमें प्रत्येक राज्य से पांच लोकसभा सांसद और पांच विधायक बिना मतदान अधिकार के सहयोगी सदस्य होते हैं।\n• आधिकारिक वेबसाइट: https://www.sci.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "lang_hi": "परिसीमन आयोग का गठन",
+      "title": "Constitution of Fifth Delimitation Commission Under Justice Satish Chandra Sharma",
+      "title_hi": "न्यायमूर्ति सतीश चंद्र शर्मा के नेतृत्व में पांचवें परिसीमन आयोग का गठन",
+      "details": "• Event Date & Context: 31 Dec 2026 — The Centre formally constituted the Fifth Delimitation Commission with a two-year term to redraw parliamentary and assembly constituencies ahead of implementing the 33% women's reservation quota.\n• Major Highlights & Figures: Former Supreme Court judge Justice Satish Chandra Sharma heads the commission as Chairperson. CEC Gyanesh Kumar and state SECs serve as ex-officio members.\n• Significance / Impact: This electoral overhaul recalibrates constituency boundaries to reflect demographic shifts and operationalizes the women's reservation act by 2029, drawing intense political debate.\n• Exam Point: Established under the Delimitation Commission Act, associate members include five Lok Sabha MPs and five MLAs per state without voting rights.\n• Official Website: https://www.sci.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 31 Dec 2026 — केंद्र सरकार ने 33% महिला आरक्षण कोटा लागू करने से पहले संसदीय और विधानसभा क्षेत्रों का पुनर्गठन करने हेतु दो वर्ष के कार्यकाल के साथ पांचवें परिसीमन आयोग का गठन किया।\n• प्रमुख तथ्य व आँकड़े: सुप्रीम कोर्ट के पूर्व न्यायाधीश न्यायमूर्ति सतीश चंद्र शर्मा आयोग के अध्यक्ष हैं। CEC ज्ञानेश कुमार और राज्य SEC पदेन सदस्य के रूप में शामिल हैं।\n• महत्व व प्रभाव: यह कवायद जनसांख्यिकीय बदलावों के अनुरूप चुनावी क्षेत्रों का पुनर्गठन कर 2029 तक महिला आरक्षण अधिनियम को क्रियान्वित करेगी, जिस पर राजनीतिक बहस जारी है।\n• परीक्षा बिंदु: परिसीमन आयोग अधिनियम के तहत स्थापित इस निकाय में प्रत्येक राज्य से पाँच लोकसभा सांसद और पाँच विधायक बिना मतदान अधिकार के सहयोगी सदस्य होते हैं।\n• आधिकारिक वेबसाइट: https://www.sci.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "न्यायमूर्ति सतीश चंद्र शर्मा के नेतृत्व में पांचवें परिसीमन आयोग का गठन",
       "additional_facts": [
-        "The Delimitation Commission is headed by former Supreme Court judge Justice Satish Chandra Sharma.",
-        "Chief Election Commissioner (CEC) Gyanesh Kumar serves as an ex-officio member of the commission.",
-        "It is a statutory body established under the Delimitation Commission Act, consisting of associate members including five Lok Sabha MPs and five MLAs per state without voting rights."
+        "Justice Satish Chandra Sharma is the Chairperson of the Fifth Delimitation Commission.",
+        "Chief Election Commissioner Gyanesh Kumar serves as an ex-officio member with a two-year term.",
+        "The statutory body functions under the Delimitation Commission Act to operationalize the women's reservation quota."
       ],
       "additional_facts_hi": [
-        "परिसीमन आयोग की अध्यक्षता सुप्रीम कोर्ट के पूर्व न्यायाधीश न्यायमूर्ति सतीश चंद्र शर्मा कर रहे हैं।",
-        "मुख्य चुनाव आयुक्त (CEC) ज्ञानेश कुमार इस आयोग के पदेन सदस्य के रूप में कार्य करते हैं।",
-        "यह परिसीमन आयोग अधिनियम के तहत स्थापित एक वैधानिक निकाय है, जिसमें प्रत्येक राज्य से पांच लोकसभा सांसद और पांच विधायक बिना मतदान अधिकार के सहयोगी सदस्य होते हैं।"
+        "न्यायमूर्ति सतीश चंद्र शर्मा पांचवें परिसीमन आयोग के अध्यक्ष हैं।",
+        "मुख्य चुनाव आयुक्त ज्ञानेश कुमार दो साल के कार्यकाल के साथ आयोग के पदेन सदस्य हैं।",
+        "यह वैधानिक निकाय महिला आरक्षण कोटा को लागू करने हेतु परिसीमन आयोग अधिनियम के तहत कार्य करता है।"
       ],
       "official_source_url": "https://www.sci.gov.in/",
       "official_source_domain": "sci.gov.in",
       "official_source_urls": [
         "https://www.sci.gov.in/",
-        "https://indiacode.gov.in",
+        "https://indiacode.gov.in/",
         "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
       ],
       "official_source_domains": [
@@ -4674,6 +4793,289 @@
         {
           "domain": "indiacode.gov.in",
           "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in/"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.sci.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.sci.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "India",
+      "category": "Legal & Legislative",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Parliament Winter Session Concludes; High Court Sets Aside Order Allowing Jailed MP Amritpal Singh to Attend",
+      "title_hi": "संसद का शीतकालीन सत्र संपन्न; उच्च न्यायालय ने जेल में बंद सांसद अमृतपाल सिंह के संसद सत्र में शामिल होने का आदेश रद्द किया",
+      "details": "• Event Date & Context: Dec 2026 — The Winter Session concluded on Dec 30, 2026, after the Railways Amendment Bill passed. Separately, the Punjab and Haryana High Court set aside an order allowing jailed MP Amritpal Singh to attend Parliament.\n• Major Highlights & Figures: Lok Sabha and Rajya Sabha achieved 141% and 119% productivity. Piloted by Minister Ashwini Vaishnaw, the bill imposes ₹3,000 for stone-throwing and ₹2,000 for linen theft. 'Waris Punjab De' chief Amritpal Singh has been detained under NSA.\n• Significance / Impact: It enhances passenger safety, modernizes bullet train corridors, and reinforces stringent prison protocols, preventing unsanctioned legislative participation for national security detainees.\n• Exam Point: Governed by Railways Act 1989 under Union List Entry 22; 'adjournment sine die' terminates a Parliamentary sitting for an unspecified period. Amritpal Singh is held under NSA following the Ajnala incident.\n• Additional Facts:\n➤ Lok Sabha and Rajya Sabha recorded 141% and 119% productivity, passing 7 and 8 bills.\n➤ Punjab and Haryana High Court set aside the order allowing jailed MP Amritpal Singh to attend Parliament.\n➤ Amritpal Singh, 'Waris Punjab De' chief, has been detained under NSA at Dibrugarh jail since April 2023.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: Dec 2026 — रेलवे संशोधन विधेयक पारित होने के साथ 30 दिसंबर 2026 को सत्र संपन्न हुआ। पंजाब एवं हरियाणा उच्च न्यायालय ने जेल में बंद सांसद अमृतपाल सिंह को संसद सत्र में शामिल होने की अनुमति का आदेश रद्द.\n• प्रमुख तथ्य व आँकड़े: लोकसभा और राज्यसभा ने 141% व 119% उत्पादकता दर्ज की। रेल मंत्री अश्विनी वैष्णव द्वारा संचालित विधेयक में पत्थरबाजी पर ₹3,000 और लिनेन चोरी पर ₹2,000 जुर्माना। 'वारिस पंजाब दे' प्रमुख अमृतपाल सिंह अप्रैल 2023 से डिब्रूगढ़ जेल में एनएसए.\n• महत्व व प्रभाव: यह यात्री सुरक्षा बढ़ाता है, बुलेट ट्रेन गलियारों को आधुनिक बनाता है, तथा राष्ट्रीय सुरक्षा कैदियों के लिए कड़े जेल प्रोटोकॉल को मजबूत करता है।\n• परीक्षा बिंदु: रेलवे अधिनियम 1989 की संघ सूची प्रविष्टि 22 के तहत शासित; 'अनिश्चितकाल के लिए स्थगन' बैठक समाप्त करता है। अमृतपाल सिंह को अजनाला घटना के बाद एनएसए में रखा गया है।\n• अतिरिक्त तथ्य:\n➤ लोकसभा और राज्यसभा ने क्रमशः 141% और 119% उत्पादकता दर्ज की, और 7 व 8 विधेयक पारित किए।\n➤ पंजाब एवं हरियाणा उच्च न्यायालय ने जेल में बंद सांसद अमृतपाल सिंह को संसद में शामिल होने की अनुमति का आदेश रद्द किया।\n➤ 'वारिस पंजाब दे' के प्रमुख अमृतपाल सिंह अप्रैल 2023 से डिब्रूगढ़ जेल में एनएसए के तहत बंद हैं।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "संसद का शीतकालीन सत्र संपन्न; उच्च न्यायालय ने जेल में बंद सांसद अमृतपाल सिंह के संसद सत्र में शामिल होने का आदेश रद्द किया",
+      "additional_facts": [
+        "Lok Sabha and Rajya Sabha recorded 141% and 119% productivity, passing 7 and 8 bills.",
+        "Punjab and Haryana High Court set aside the order allowing jailed MP Amritpal Singh to attend Parliament.",
+        "Amritpal Singh, 'Waris Punjab De' chief, has been detained under NSA at Dibrugarh jail since April 2023."
+      ],
+      "additional_facts_hi": [
+        "लोकसभा और राज्यसभा ने क्रमशः 141% और 119% उत्पादकता दर्ज की, और 7 व 8 विधेयक पारित किए।",
+        "पंजाब एवं हरियाणा उच्च न्यायालय ने जेल में बंद सांसद अमृतपाल सिंह को संसद में शामिल होने की अनुमति का आदेश रद्द किया।",
+        "'वारिस पंजाब दे' के प्रमुख अमृतपाल सिंह अप्रैल 2023 से डिब्रूगढ़ जेल में एनएसए के तहत बंद हैं।"
+      ],
+      "official_source_url": "https://www.education.gov.in/",
+      "official_source_domain": "education.gov.in",
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in/",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "education.gov.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in/"
+        },
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "Haryana",
+      "category": "Schemes & Welfare",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Haryana Government to Provide Flats to Slum Dwellers in Panchkula and Faridabad",
+      "title_hi": "हरियाणा सरकार पंचकूला और फरीदाबाद में झुग्गीवासियों को फ्लैट प्रदान करेगी",
+      "details": "• Event Date & Context: 31 Dec 2026 — Chief Minister Nayab Singh Saini announced that the Haryana government is set to provide permanent flats to slum dwellers in Panchkula and Faridabad districts to improve their living standards.\n• Major Highlights & Figures: The housing welfare initiative targets urban slum clusters, ensuring affordable and dignified housing equipped with basic civic amenities for economically weaker sections.\n• Significance / Impact: This move aligns with the state's broader urban housing and slum rehabilitation goals, aiming to make major industrial and commercial hubs slum-free.\n• Exam Point: Who announced the flat allocation scheme for slum dwellers in Panchkula and Faridabad? CM Nayab Singh Saini.\n• Additional Facts:\n➤ CM Nayab Singh Saini announced permanent flats for slum dwellers in Panchkula and Faridabad on 31 Dec 2026.\n➤ The housing welfare initiative targets urban slum clusters to provide affordable housing equipped with basic civic amenities for economically weaker sections.\n• Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 31 Dec 2026 — मुख्यमंत्री नायब सिंह सानी ने घोषणा की कि हरियाणा सरकार शहरी क्षेत्रों के जीवन स्तर में सुधार के लिए पंचकूला और फरीदाबाद जिलों में झुग्गीवासियों को पक्के फ्लैट प्रदान करेगी।\n• प्रमुख तथ्य व आँकड़े: इस आवास कल्याण पहल का लक्ष्य शहरी झुग्गी समूहों को लक्षित करना है, जो आर्थिक रूप से कमज़ोर वर्गों के लिए बुनियादी नागरिक सुविधाओं से लैस किफायती और सम्मानजनक आवास सुनिश्चित करता है।\n• महत्व व प्रभाव: यह कदम राज्य के व्यापक शहरी आवास और झुग्गी पुनर्वास लक्ष्यों के अनुरूप है, जिसका उद्देश्य प्रमुख औद्योगिक और वाणिज्यिक केंद्रों को झुग्गी-मुक्त बनाना है।\n• परीक्षा बिंदु: पंचकूला और फरीदाबाद में झुग्गीवासियों के लिए फ्लैट आवंटन योजना की घोषणा किसने की? मुख्यमंत्री नायब सिंह सैनी।\n• अतिरिक्त तथ्य:\n➤ मुख्यमंत्री नायब सिंह सैनी ने 31 दिसंबर 2026 को पंचकूला और फरीदाबाद में झुग्गीवासियों के लिए पक्के फ्लैटों की घोषणा की।\n➤ इस आवास कल्याण पहल का लक्ष्य आर्थिक रूप से कमजोर वर्गों के लिए बुनियादी नागरिक सुविधाओं से लैस किफायती आवास प्रदान करना है।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "lang_hi": "हरियाणा सरकार पंचकूला और फरीदाबाद में झुग्गीवासियों को फ्लैट प्रदान करेगी",
+      "additional_facts": [
+        "CM Nayab Singh Saini announced permanent flats for slum dwellers in Panchkula and Faridabad on 31 Dec 2026.",
+        "The housing welfare initiative targets urban slum clusters to provide affordable housing equipped with basic civic amenities for economically weaker sections."
+      ],
+      "additional_facts_hi": [
+        "मुख्यमंत्री नायब सिंह सैनी ने 31 दिसंबर 2026 को पंचकूला और फरीदाबाद में झुग्गीवासियों के लिए पक्के फ्लैटों की घोषणा की।",
+        "इस आवास कल्याण पहल का लक्ष्य आर्थिक रूप से कमजोर वर्गों के लिए बुनियादी नागरिक सुविधाओं से लैस किफायती आवास प्रदान करना है।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "Haryana",
+      "category": "Judiciary & Legal Updates",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Punjab and Haryana High Court Cracks Down on Panchayat Divorces",
+      "title_hi": "पंजाब और हरियाणा उच्च न्यायालय ने पंचायत द्वारा दिए जाने वाले तलाक पर रोक लगाई",
+      "details": "• Event Date & Context: 31 Dec 2026 — The Punjab and Haryana High Court cracked down on illegal 'panchayat divorces', ruling that a Gram Panchayat has no statutory or legal power to dissolve a marriage and declaring such decrees non-est in law.\n• Major Highlights & Figures: The High Court bench ordered an official probe into instances of extra-judicial caste or village panchayat decisions dissolving matrimonial ties, emphasizing that only courts established under law possess jurisdiction over marital status.\n• Significance / Impact: This landmark judicial intervention protects vulnerable spouses, particularly women, from coercive extra-judicial decrees that lack legal backing under the Hindu Marriage Act or personal laws.\n• Exam Point: Which court ruled that Gram Panchayats have no power to dissolve marriages? Punjab and Haryana High Court.\n• Additional Facts:\n➤ The Punjab and Haryana High Court ruled that Gram Panchayats have no statutory or legal power to dissolve marriages.\n➤ The High Court declared extra-judicial panchayat divorces non-est in law and ordered an official probe into such instances.\n• Official Website: https://www.haryana.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 31 Dec 2026 — पंजाब और हरियाणा उच्च न्यायालय ने अवैध 'पंचायती तलाक' पर कड़ी कार्रवाई करते हुए फैसला सुनाया कि किसी ग्राम पंचायत के पास विवाह को विघटित करने की कोई वैधानिक या कानूनी शक्ति नहीं है और ऐसे आदेश कानून की नजर में शून्य हैं।\n• प्रमुख तथ्य व आँकड़े: उच्च न्यायालय की पीठ ने वैवाहिक संबंधों को तोड़ने वाले अतिरिक्त-न्यायिक जाति या ग्राम पंचायत के फैसलों के मामलों की आधिकारिक जांच के आदेश दिए, इस बात पर जोर दिया कि केवल कानून के तहत स्थापित अदालतों के पास ही वैवाहिक स्थिति पर अधिकार क्षेत्र है।\n• महत्व व प्रभाव: यह ऐतिहासिक न्यायिक हस्तक्षेप हिंदू विवाह अधिनियम या व्यक्तिगत कानूनों के तहत कानूनी समर्थन से रहित दमनकारी अतिरिक्त-न्यायिक आदेशों से कमजोर जीवनसाथी, विशेष रूप से महिलाओं की रक्षा करता है।\n• परीक्षा बिंदु: किस अदालत ने फैसला सुनाया कि ग्राम पंचायतों को विवाह विघटित करने का कोई अधिकार नहीं है? पंजाब और हरियाणा उच्च न्यायालय।\n• अतिरिक्त तथ्य:\n➤ पंजाब और हरियाणा उच्च न्यायालय ने फैसला सुनाया कि ग्राम पंचायतों के पास विवाह विघटित करने की कोई वैधानिक या कानूनी शक्ति नहीं है।\n➤ उच्च न्यायालय ने पंचायती तलाक को कानून की नजर में शून्य घोषित किया और ऐसे मामलों की आधिकारिक जांच के आदेश दिए।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in",
+      "lang_hi": "पंजाब और हरियाणा उच्च न्यायालय ने पंचायत द्वारा दिए जाने वाले तलाक पर रोक लगाई",
+      "additional_facts": [
+        "The Punjab and Haryana High Court ruled that Gram Panchayats have no statutory or legal power to dissolve marriages.",
+        "The High Court declared extra-judicial panchayat divorces non-est in law and ordered an official probe into such instances."
+      ],
+      "additional_facts_hi": [
+        "पंजाब और हरियाणा उच्च न्यायालय ने फैसला सुनाया कि ग्राम पंचायतों के पास विवाह विघटित करने की कोई वैधानिक या कानूनी शक्ति नहीं है।",
+        "उच्च न्यायालय ने पंचायती तलाक को कानून की नजर में शून्य घोषित किया और ऐसे मामलों की आधिकारिक जांच के आदेश दिए।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "Haryana",
+      "category": "Sports",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Haryana Tops National Martial Arts Championship in Panchkula",
+      "title_hi": "हरियाणा ने पंचकूला में राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप में शीर्ष स्थान प्राप्त किया",
+      "details": "• Event Date & Context: 31 Dec 2026 — Haryana clinched the top position at the National Martial Arts Championship held in Panchkula, showcasing exceptional combat sports prowess and dominance across multiple weight categories.\n• Major Highlights & Figures: State pugilists and martial artists secured numerous gold and silver medals, outperforming competitors from across various states and Union Territories.\n• Significance / Impact: The victory underscores Haryana's robust grassroots sports infrastructure and its emergence as a premier breeding ground for national-level combat athletes.\n• Exam Program / Venue: Panchkula, Haryana hosted the National Martial Arts Championship where the host state emerged overall champion.\n• Exam Point: Which state topped the National Martial Arts Championship held in Panchkula? Haryana.\n• Additional Facts:\n➤ Haryana clinched the top position at the National Martial Arts Championship held in Panchkula.\n➤ State pugilists and martial artists secured numerous gold and silver medals across multiple weight categories.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 31 Dec 2026 — हरियाणा ने पंचकूला में आयोजित राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप में शीर्ष स्थान हासिल किया, जिसमें कई भार वर्गों में असाधारण लड़ाकू खेल कौशल और वर्चस्व का प्रदर्शन किया गया।\n• प्रमुख तथ्य व आँकड़े: राज्य के खिलाड़ियों और मार्शल कलाकारों ने विभिन्न राज्यों और केंद्र शासित प्रदेशों के प्रतियोगियों को पछाड़ते हुए कई स्वर्ण और रजत पदक सुरक्षित किए।\n• महत्व व प्रभाव: यह जीत हरियाणा के मजबूत जमीनी स्तर के खेल बुनियादी ढांचा और राष्ट्रीय स्तर के लड़ाकू एथलीटों के लिए एक प्रमुख उद्गम स्थल के रूप में इसके उद्भव को रेखांकित करती है।\n• परीक्षा कार्यक्रम / स्थल: पंचकूला, हरियाणा ने राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप की मेजबानी की जहाँ मेजबान राज्य समग्र चैंपियन उभरा।\n• परीक्षा बिंदु: पंचकूला में आयोजित राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप में किस राज्य ने शीर्ष स्थान प्राप्त किया? हरियाणा।\n• अतिरिक्त तथ्य:\n➤ हरियाणा ने पंचकूला में आयोजित राष्ट्रीय राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप में शीर्ष स्थान हासिल किया।\n➤ राज्य के खिलाड़ियों ने कई भार वर्गों में कई स्वर्ण और रजत पदक सुरक्षित किए।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "lang_hi": "हरियाणा ने पंचकूला में राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप में शीर्ष स्थान प्राप्त किया",
+      "additional_facts": [
+        "Haryana clinched the top position at the National Martial Arts Championship held in Panchkula.",
+        "State pugilists and martial artists secured numerous gold and silver medals across multiple weight categories."
+      ],
+      "additional_facts_hi": [
+        "हरियाणा ने पंचकूला में आयोजित राष्ट्रीय राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप में शीर्ष स्थान हासिल किया।",
+        "राज्य के खिलाड़ियों ने कई भार वर्गों में कई स्वर्ण और रजत पदक सुरक्षित किए।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.haryana.gov.in"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "India",
+      "category": "Science & Technology",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "ISRO Announces Ambitious Plan for 14 Space Launches in 2027",
+      "title_hi": "इसरो ने वर्ष 2027 के लिए 14 अंतरिक्ष अभियानों की महत्वाकांक्षी योजना की घोषणा की",
+      "details": "• Event Date & Context: 31 Dec 2026 — The Indian Space Research Organisation (ISRO) unveiled its operational roadmap for the upcoming year, scheduling a total of 14 space launches through 2027 to boost scientific missions and commercial satellite deployment.\n• Major Highlights & Figures: The lineup includes critical earth observation satellites, navigation payloads, and preparatory missions for India's ongoing human spaceflight and interplanetary programs.\n• Significance / Impact: The aggressive launch cadence highlights India's growing stature in the global commercial space launch market and indigenous technological self-reliance.\n• Exam Point: How many space launches has ISRO planned for the year 2027? 14 launches.\n• Additional Facts:\n➤ The Indian Space Research Organisation (ISRO) scheduled a total of 14 space launches through 2027.\n➤ The launch lineup includes earth observation satellites, navigation payloads, and preparatory missions for human spaceflight.\n• Official Website: https://www.isro.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 31 Dec 2026 — भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) ने वैज्ञानिक मिशनों और वाणिज्यिक उपग्रह तैनाती को बढ़ावा देने के लिए 2027 में कुल 14 अंतरिक्ष अभियानों को निर्धारित करते हुए आगामी वर्ष के लिए अपना परिचालन रोडमैप का अनावरण किया।\n• प्रमुख तथ्य व आँकड़े: इस लाइनअप में महत्वपूर्ण पृथ्वी अवलोकन उपग्रह, नेविगेशन पेलोड और भारत के चल रहे मानव अंतरिक्ष उड़ान और अंतरग्रहीय कार्यक्रमों के लिए प्रारंभिक मिशन शामिल हैं।\n• महत्व व प्रभाव: आक्रामक प्रक्षेपण ताल वैश्विक वाणिज्यिक अंतरिक्ष प्रक्षेपण बाजार और स्वदेशी तकनीकी आत्मनिर्भरता में भारत के बढ़ते कद को उजागर करती है।\n• परीक्षा बिंदु: इसरो ने वर्ष 2027 के लिए कितने अंतरिक्ष अभियानों की योजना बनाई है? 14 अभियान।\n• अतिरिक्त तथ्य:\n➤ भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) ने 2027 के दौरान कुल 14 अंतरिक्ष अभियानों को निर्धारित किया है।\n➤ इस प्रक्षेपण लाइनअप में पृथ्वी अवलोकन उपग्रह, नेविगेशन पेलोड और मानव अंतरिक्ष उड़ान के लिए प्रारंभिक मिशन शामिल हैं।\n• आधिकारिक वेबसाइट: https://www.isro.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "lang_hi": "इसरो ने वर्ष 2027 के लिए 14 अंतरिक्ष अभियानों की महत्वाकांक्षी योजना की घोषणा की",
+      "additional_facts": [
+        "The Indian Space Research Organisation (ISRO) scheduled a total of 14 space launches through 2027.",
+        "The launch lineup includes earth observation satellites, navigation payloads, and preparatory missions for human spaceflight."
+      ],
+      "additional_facts_hi": [
+        "भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) ने 2027 के दौरान कुल 14 अंतरिक्ष अभियानों को निर्धारित किया है।",
+        "इस प्रक्षेपण लाइनअप में पृथ्वी अवलोकन उपग्रह, नेविगेशन पेलोड और मानव अंतरिक्ष उड़ान के लिए प्रारंभिक मिशन शामिल हैं।"
+      ],
+      "official_source_url": "https://www.isro.gov.in/",
+      "official_source_domain": "isro.gov.in",
+      "official_source_urls": [
+        "https://www.isro.gov.in/",
+        "https://indiacode.gov.in",
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+      ],
+      "official_source_domains": [
+        "isro.gov.in",
+        "indiacode.gov.in",
+        "pib.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "isro.gov.in",
+          "label": "www.isro.gov.in",
+          "url": "https://www.isro.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
           "url": "https://indiacode.gov.in"
         },
         {
@@ -4684,12 +5086,71 @@
       ],
       "official_source_verified": true,
       "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.sci.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.sci.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label": "Official Website: https://www.isro.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.isro.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
+      "source_verification_count": 2,
+      "cross_verified": true
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "India",
+      "category": "Sports",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "New Zealand Cricketer Kane Williamson Knighted for Services to Cricket",
+      "title_hi": "न्यूजीलैंड के क्रिकेटर केन विलियमसन को क्रिकेट में सेवाओं के लिए नाइटहुड से सम्मानित किया गया",
+      "details": "• Event Date & Context: 31 Dec 2026 — Legendary New Zealand cricketer Kane Williamson was officially knighted in recognition of his distinguished career and monumental contributions to the sport.\n• Major Highlights & Figures: Williamson achieved the milestone of becoming New Zealand's leading test run-scorer, accumulating 9,515 runs in Test matches, which include 33 centuries and 38 half-centuries.\n• Significance / Impact: The honor places him among the elite sporting figures of New Zealand, celebrating his exceptional sportsmanship, leadership, and batting excellence on the international stage.\n• Exam Point: Which New Zealand cricketer was knighted for services to cricket after becoming the nation's leading test run-scorer? Kane Williamson.\n• Additional Facts:\n➤ New Zealand cricketer Kane Williamson was knighted for services to cricket.\n➤ Williamson is New Zealand's leading test run-scorer with 9,515 runs in Test matches, including 33 centuries.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 31 Dec 2026 — न्यूजीलैंड के महान क्रिकेटर केन विलियमसन को उनके विशिष्ट करियर और खेल में महत्वपूर्ण योगदान के सम्मान में आधिकारिक तौर पर नाइटहुड से सम्मानित किया गया।\n• प्रमुख तथ्य व आँकड़े: विलियमसन ने न्यूजीलैंड के प्रमुख टेस्ट रन-स्कورर बनने की उपलब्धि हासिल की, टेस्ट मैचों में 9,515 रन बनाए, जिसमें 33 शतक और 38 अर्धशतक शामिल हैं।\n• महत्व व प्रभाव: यह सम्मान उन्हें न्यूजीलैंड की विशिष्ट खेल हस्तियों की श्रेणी में रखता है, जो अंतरराष्ट्रीय मंच पर उनके असाधारण खेल कौशल, नेतृत्व और बल्लेबाजी उत्कृष्टता का जश्न मनाता है।\n• परीक्षा बिंदु: देश के अग्रणी टेस्ट रन-स्कورर बनने के बाद किस न्यूजीलैंड के क्रिकेटर को क्रिकेट में सेवाओं के लिए नाइटहुड से सम्मानित किया गया? केन विलियमसन।\n• अतिरिक्त तथ्य:\n➤ न्यूजीलैंड के क्रिकेटर केन विलियमसन को क्रिकेट में सेवाओं के लिए नाइटहुड से सम्मानित किया गया।\n➤ विलियमसन टेस्ट मैचों में 33 शतकों के साथ 9,515 रन बनाकर न्यूजीलैंड के अग्रणी टेस्ट रन-स्कورर हैं।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
+      "lang_hi": "न्यूजीलैंड के क्रिकेटर केन विलियमसन को क्रिकेट में सेवाओं के लिए नाइटहुड से सम्मानित किया गया",
+      "additional_facts": [
+        "New Zealand cricketer Kane Williamson was knighted for services to cricket.",
+        "Williamson is New Zealand's leading test run-scorer with 9,515 runs in Test matches, including 33 centuries."
+      ],
+      "additional_facts_hi": [
+        "न्यूजीलैंड के क्रिकेटर केन विलियमसन को क्रिकेट में सेवाओं के लिए नाइटहुड से सम्मानित किया गया।",
+        "विलियमसन टेस्ट मैचों में 33 शतकों के साथ 9,515 रन बनाकर न्यूजीलैंड के अग्रणी टेस्ट रन-स्कورर हैं।"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.mod.gov.in/"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "mod.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -4742,10 +5203,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "verified_sources": [
+        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "28-29 Dec 2026",
@@ -4808,69 +5270,6 @@
       ],
       "source_verification_count": 1,
       "cross_verified": false
-    },
-    {
-      "date": "30 Dec 2026",
-      "region": "India",
-      "category": "Legal & Legislative",
-      "source_badge": "CA",
-      "is_pib": false,
-      "no_word_cap": false,
-      "is_haryana_roster": false,
-      "title": "Parliament Winter Session Concludes; Railways Amendment Bill Passed for High-Speed Transit",
-      "title_hi": "संसद का शीतकालीन सत्र संपन्न; हाई-स्पीड पारगमन के लिए रेलवे संशोधन विधेयक पारित",
-      "details": "• Event Date & Context: Dec 2026 — The Winter Session concluded on Dec 30, 2026, with the passage of the Railways (Amendment) Bill following Rajya Sabha clearance amid an opposition walkout.\n• Major Highlights & Figures: Lok Sabha and Rajya Sabha recorded 141% and 119% productivity, passing 7 and 8 bills respectively. Piloted by Railway Minister Ashwini Vaishnaw (rejecting privatization), it imposes ₹3,000 for stone-throwing/seat damage and ₹2,000 for linen theft.\n• Significance / Impact: It enhances passenger safety, modernizes national infrastructure and bullet train corridors, and curbs sabotage while enacting crucial regulatory and civil penalty reforms.\n• Exam Point: Governed by Railways Act 1989 under Entry 22 of Union List; 'adjournment sine die' terminates a Parliamentary sitting for an unspecified period by the presiding officer.\n• Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "details_hi": "• घटना तिथि व संदर्भ: Dec 2026 — विपक्ष के वॉकआउट के बीच राज्यसभा की मंजूरी के बाद रेलवे संशोधन विधेयक पारित होने के साथ 30 दिसंबर 2026 को शीतकालीन सत्र संपन्न हुआ।\n• प्रमुख तथ्य व आँकड़े: लोकसभा और राज्यसभा ने क्रमशः 141% और 119% उत्पादकता दर्ज की, और 7 व 8 विधेयक पारित किए। रेल मंत्री अश्विनी वैष्णव द्वारा संचालित (निजीकरण अस्वीकृत), पत्थर फेंकने/सीट नुकसान पर ₹3,000 और लिनेन चोरी पर ₹2,000 जुर्माना।\n• महत्व व प्रभाव: यह यात्री सुरक्षा बढ़ाता है, राष्ट्रीय बुनियादी ढांचे और बुलेट ट्रेन गलियारों को आधुनिक बनाता है, तथा तोड़फोड़ रोकता है और नागरिक दंड सुधार लागू करता है।\n• परीक्षा बिंदु: संघ सूची की प्रविष्टि 22 के तहत रेलवे अधिनियम 1989 द्वारा शासित; 'अनिश्चितकाल के लिए स्थगन' पीठासीन अधिकारी द्वारा संसद की बैठक समाप्त करने की प्रक्रिया है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "lang_hi": "संसद का शीतकालीन सत्र संपन्न; हाई-स्पीड पारगमन के लिए रेलवे संशोधन विधेयक पारित",
-      "additional_facts": [
-        "Lok Sabha and Rajya Sabha recorded 141% and 119% productivity, passing 7 and 8 bills.",
-        "Mandates ₹3,000 fine for stone-throwing/seat damage and ₹2,000 for linen theft.",
-        "Adjournment sine die terminates a Parliamentary sitting for an unspecified period by the presiding officer."
-      ],
-      "additional_facts_hi": [
-        "लोकसभा और राज्यसभा ने क्रमशः 141% और 119% उत्पादकता दर्ज की, और 7 व 8 विधेयक पारित किए।",
-        "पत्थर फेंकने/सीट नुकसान पर ₹3,000 और लिनेन चोरी पर ₹2,000 जुर्माना अनिवार्य।",
-        "अनिश्चितकाल के लिए स्थगन पीठासीन अधिकारी द्वारा संसद की बैठक को बिना निश्चित अवधि के समाप्त करना है।"
-      ],
-      "official_source_url": "https://www.education.gov.in/",
-      "official_source_domain": "education.gov.in",
-      "official_source_urls": [
-        "https://www.education.gov.in/",
-        "https://indiacode.gov.in/",
-        "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-      ],
-      "official_source_domains": [
-        "education.gov.in",
-        "indiacode.gov.in",
-        "pib.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "education.gov.in",
-          "label": "www.education.gov.in",
-          "url": "https://www.education.gov.in/"
-        },
-        {
-          "domain": "indiacode.gov.in",
-          "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in/"
-        },
-        {
-          "domain": "pib.gov.in",
-          "label": "www.pib.gov.in",
-          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false,
-      "merged_updated": true
     },
     {
       "date": "30 Dec 2026",
@@ -5211,8 +5610,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5269,10 +5670,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5813,12 +6212,13 @@
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.rbi.org.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
-      "question": "What milestone was reported by the Reserve Bank of India (RBI HQ: Mumbai; Governor: Shaktikanta Das) in December 2026 regarding Indian banks' gross non-performing assets (NPAs) and gold loan market share?",
-      "question_hi": "दिसंबर 2026 में भारतीय रिजर्व बैंक (RBI मुख्यालय: मुंबई; गवर्नर: शक्तिकांत दास) द्वारा भारतीय बैंकों के सकल गैर-निष्पादित संपत्तियों (एनपीए) और स्वर्ण ऋण बाजार हिस्सेदारी के संबंध में क्या मील का पत्थर बताया गया था?",
+      "source_verification_count": 2,
+      "cross_verified": true,
+      "question": "What milestone was reported by the Reserve Bank of India (RBI HQ: Mumbai; Governor: Sanjay Malhotra) in December 2026 regarding Indian banks' gross non-performing assets (NPAs) and gold loan market share?",
+      "question_hi": "दिसंबर 2026 में भारतीय रिजर्व बैंक (RBI मुख्यालय: मुंबई; गवर्नर: संजय मल्होत्रा) द्वारा भारतीय बैंकों के सकल गैर-निष्पादित संपत्तियों (एनपीए) और स्वर्ण ऋण बाजार हिस्सेदारी के संबंध में क्या मील का पत्थर बताया गया था?",
       "answer": "The Reserve Bank of India reported in December 2026 that Indian banks' gross non-performing assets (NPAs) dropped to a multi-decadal low of 1.5% as of September 2026, while banks' gold loan market share rose to 55.6% outpacing NBFCs.",
       "answer_hi": "भारतीय रिजर्व बैंक ने दिसंबर 2026 में रिपोर्ट दी कि सितंबर 2026 तक भारतीय बैंकों की सकल गैर-निष्पादित संपत्तियां (NPA) गिरकर बहु-दशक के निचले स्तर 1.5% पर आ गईं, जबकि एनबीएफसी को पछाड़कर बैंकों की गोल्ड लोन बाजार हिस्सेदारी 55.6% हो गई।",
       "merged_updated": true
@@ -6060,8 +6460,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.indiabudget.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.indiabudget.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -6831,10 +7233,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -7076,10 +7476,11 @@
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "question": "Which Indian Grandmaster won the World Rapid Chess Championship in December 2026 by defeating Magnus Carlsen?",
       "question_hi": "दिसंबर 2026 में किस भारतीय ग्रैंडमास्टर ने मैग्नस कार्लसन को हराकर विश्व रैपिड शतरंज चैंपियनशिप जीती?",
       "answer": "Twenty-year-old Indian Grandmaster Pranav Venkatesh won the World Rapid Chess Championship in December 2026 by defeating Magnus Carlsen, securing the Gold medal.",
@@ -7262,10 +7663,11 @@
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "29 Dec 2026",
@@ -7441,8 +7843,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.isro.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://www.education.gov.in/, https://www.isro.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "25 Dec 2026"
@@ -7503,8 +7907,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "23 Dec 2026",
       "merged_updated": true
@@ -8025,10 +8431,11 @@
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "28 Dec 2026",
@@ -8127,8 +8534,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -8242,8 +8651,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -8417,10 +8828,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -8534,54 +8943,6 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://moef.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
-    },
-    {
-      "date": "28 Dec 2026",
-      "region": "India",
-      "category": "Judiciary & Legal",
-      "source_badge": "CA",
-      "is_pib": false,
-      "no_word_cap": false,
-      "is_haryana_roster": false,
-      "title": "Punjab and Haryana High Court Sets Aside Order Allowing Jailed MP Amritpal Singh to Attend Parliament",
-      "title_hi": "पंजाब एवं हरियाणा उच्च कोर्ट ने जेल में बंद सांसद अमृतपाल सिंह के संसद सत्र में शामिल होने के आदेश को रद्द किया",
-      "details": "• Event Date & Context: 27-28 Dec 2026 — The Punjab and Haryana High Court set aside a lower court order permitting jailed MP Amritpal Singh to attend Parliament.\n• Major Highlights & Figures: Amritpal Singh, 'Waris Punjab De' chief, has been detained under the NSA at Dibrugarh jail since April 2023.\n• Significance / Impact: The ruling reinforces stringent prison protocols, preventing unsanctioned legislative participation from custody for national security detainees.\n• Exam Point: Amritpal Singh has been held under the NSA in Assam's Dibrugarh jail following the Ajnala incident.\n• Additional Facts:\n➤ Punjab and Haryana High Court set aside the Amritsar court order allowing MP Amritpal Singh to attend Parliament.\n➤ Amritpal Singh, 'Waris Punjab De' chief, is detained under the NSA at Dibrugarh jail in Assam since April 2023.\n➤ He was detained following the February 2023 Ajnala police station incident.\n• Official Website: https://www.haryana.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 27-28 Dec 2026 — पंजाब एवं हरियाणा उच्च न्यायालय ने जेल में बंद सांसद अमृतपाल सिंह को संसद सत्र में शामिल होने की अनुमति देने वाला निचली अदालत का आदेश रद्द किया।\n• प्रमुख तथ्य व आँकड़े: 'वारिस पंजाब दे' के प्रमुख अमृतपाल सिंह अप्रैल 2023 से डिब्रूगढ़ जेल में एनएसए के तहत बंद हैं।\n• महत्व व प्रभाव: यह फैसला राष्ट्रीय सुरक्षा कैदियों के लिए कड़े जेल नियमों और हिरासत प्रोटोकॉल की सर्वोच्चता को मजबूत करता है।\n• परीक्षा बिंदु: अजनाला घटना के बाद अमृतपाल सिंह को असम की डिब्रूगढ़ जेल में एनएसए के तहत रखा गया है।\n• अतिरिक्त तथ्य:\n➤ पंजाब एवं हरियाणा उच्च न्यायालय ने सांसद अमृतपाल सिंह को संसद में शामिल होने की अनुमति देने वाला अमृतसर अदालत का आदेश रद्द किया।\n➤ 'वारिस पंजाब दे' के प्रमुख अमृतपाल सिंह अप्रैल 2023 से असम की डिब्रूगढ़ जेल में राष्ट्रीय सुरक्षा कानून (NSA) के तहत बंद हैं।\n➤ उन्हें फरवरी 2023 की अजनाला पुलिस स्टेशन की घटना के बाद हिरासत में लिया गया था।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in/",
-      "lang_hi": "पंजाब एवं हरियाणा उच्च कोर्ट ने जेल में बंद सांसद अमृतपाल सिंह के संसद सत्र में शामिल होने के आदेश को रद्द किया",
-      "additional_facts": [
-        "Punjab and Haryana High Court set aside the Amritsar court order allowing MP Amritpal Singh to attend Parliament.",
-        "Amritpal Singh, 'Waris Punjab De' chief, is detained under the NSA at Dibrugarh jail in Assam since April 2023.",
-        "He was detained following the February 2023 Ajnala police station incident."
-      ],
-      "additional_facts_hi": [
-        "पंजाब एवं हरियाणा उच्च न्यायालय ने सांसद अमृतपाल सिंह को संसद में शामिल होने की अनुमति देने वाला अमृतसर अदालत का आदेश रद्द किया।",
-        "'वारिस पंजाब दे' के प्रमुख अमृतपाल सिंह अप्रैल 2023 से असम की डिब्रूगढ़ जेल में राष्ट्रीय सुरक्षा कानून (NSA) के तहत बंद हैं।",
-        "उन्हें फरवरी 2023 की अजनाला पुलिस स्टेशन की घटना के बाद हिरासत में लिया गया था।"
-      ],
-      "official_source_url": "https://www.haryana.gov.in/",
-      "official_source_domain": "haryana.gov.in",
-      "official_source_urls": [
-        "https://www.haryana.gov.in/"
-      ],
-      "official_source_domains": [
-        "haryana.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "haryana.gov.in",
-          "label": "www.haryana.gov.in",
-          "url": "https://www.haryana.gov.in/"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_direct",
-      "official_source_label": "Official Website: https://www.haryana.gov.in/",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/",
       "verified_sources": [
         "The Hindu"
       ],
@@ -9011,10 +9372,11 @@
       "official_source_label": "Official Website: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://moef.gov.in/, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "27 Dec 2026",
@@ -9731,10 +10093,11 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "26 Dec 2026",
@@ -9967,8 +10330,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -10025,10 +10390,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -10087,10 +10450,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -10558,10 +10919,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -10916,8 +11275,8 @@
       "is_haryana_roster": false,
       "title": "RBI Mandates Compensation for Delayed Reversals and Addresses Loan Closure Gaps",
       "title_hi": "RBI ने विलंबित उलटफेर के लिए मुआवजा अनिवार्य किया और ऋण समापन अंतराल का समाधान किया",
-      "details": "• Event Date & Context: Dec 2026 — The Reserve Bank of India (HQ: Mumbai; Governor: Shaktikanta Das) mandated Rs 100 daily financial compensation for delayed failed digital payment reversals, directed gold loan collections following a 16.8% bullion correction, and highlighted recurring service gaps in loan closures.\n• Major Highlights & Figures: Entities failing to credit funds face penalties. Bank loan write-offs dropped to a five-year low of ₹1.36 lakh crore in FY 2025-26. Additional gaps include delayed collateral return and outdated credit bureau records.\n• Significance / Impact: These measures enforce institutional accountability, protect retail borrowers from sudden wealth erosion, and underscore the necessity for automated reconciliation processes and stricter consumer protection adherence.\n• Exam Point: RBI (HQ: Mumbai; Est. April 1, 1935 under RBI Act, 1934) regulates NPA provisioning via Banking Regulation Act, 1949, enforces daily penalties, and monitors grievance redressal under the Reserve Bank - Integrated Ombudsman Scheme, 2021.\n• Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: Dec 2026 — भारतीय रिजर्व बैंक (मुख्यालय: मुंबई; गवर्नर: शक्तिकांत दास) ने विफल डिजिटल भुगतान उलटफेर में देरी के लिए 100 रुपये प्रतिदिन का मुआवजा अनिवार्य किया, 16.8% सर्राफा सुधार के बाद स्वर्ण ऋण वसूली का निर्देश दिया, और ऋण समापन में सेवा अंतराल उजागर किए।\n• प्रमुख तथ्य व आँकड़े: समय पर धन जमा न करने पर जुर्माना लगेगा। वित्त वर्ष 2025-26 में ऋण बट्टे खाते में डालने की राशि ₹1.36 लाख करोड़ पर आई। अन्य कमियों में संपार्श्विक दस्तावेजों की विलंबित वापसी और क्रेडिट ब्यूरो रिकॉर्ड अपडेट न होना शामिल है।\n• महत्व व प्रभाव: ये उपाय वित्तीय संस्थानों की जवाबदेही तय करते हैं, उधारकर्ताओं को बचाते हैं, और परिचालन पारदर्शिता के लिए स्वचालित समाधान प्रणालियों तथा उपभोक्ता संरक्षण दिशानिर्देशों के कड़े पालन की आवश्यकता पर जोर देते हैं।\n• परीक्षा बिंदु: आरबीआई (मुख्यालय: मुंबई; स्थापना: 1 अप्रैल 1935, RBI अधिनियम 1934) बैंकिंग विनियमन अधिनियम, 1949 के तहत एनपीए विनियमित करता है, जुर्माना लगाता है, और रिजर्व बैंक - एकीकृत लोकपाल योजना, 2021 के तहत निगरानी करता है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "details": "• Event Date & Context: Dec 2026 — The Reserve Bank of India (HQ: Mumbai; Governor: Sanjay Malhotra) mandated Rs 100 daily financial compensation for delayed failed digital payment reversals, directed gold loan collections following a 16.8% bullion correction, and highlighted recurring service gaps in loan closures.\n• Major Highlights & Figures: Entities failing to credit funds face penalties. Bank loan write-offs dropped to a five-year low of ₹1.36 lakh crore in FY 2025-26. Additional gaps include delayed collateral return and outdated credit bureau records.\n• Significance / Impact: These measures enforce institutional accountability, protect retail borrowers from sudden wealth erosion, and underscore the necessity for automated reconciliation processes and stricter consumer protection adherence.\n• Exam Point: RBI (HQ: Mumbai; Est. April 1, 1935 under RBI Act, 1934) regulates NPA provisioning via Banking Regulation Act, 1949, enforces daily penalties, and monitors grievance redressal under the Reserve Bank - Integrated Ombudsman Scheme, 2021.\n• Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: Dec 2026 — भारतीय रिजर्व बैंक (मुख्यालय: मुंबई; गवर्नर: संजय मल्होत्रा) ने विफल डिजिटल भुगतान उलटफेर में देरी के लिए 100 रुपये प्रतिदिन का मुआवजा अनिवार्य किया, 16.8% सर्राफा सुधार के बाद स्वर्ण ऋण वसूली का निर्देश दिया, और ऋण समापन में सेवा अंतराल उजागर किए।\n• प्रमुख तथ्य व आँकड़े: समय पर धन जमा न करने पर जुर्माना लगेगा। वित्त वर्ष 2025-26 में ऋण बट्टे खाते में डालने की राशि ₹1.36 लाख करोड़ पर आई। अन्य कमियों में संपार्श्विक दस्तावेजों की विलंबित वापसी और क्रेडिट ब्यूरो रिकॉर्ड अपडेट न होना शामिल है।\n• महत्व व प्रभाव: ये उपाय वित्तीय संस्थानों की जवाबदेही तय करते हैं, उधारकर्ताओं को बचाते हैं, और परिचालन पारदर्शिता के लिए स्वचालित समाधान प्रणालियों तथा उपभोक्ता संरक्षण दिशानिर्देशों के कड़े पालन की आवश्यकता पर जोर देते हैं।\n• परीक्षा बिंदु: आरबीआई (मुख्यालय: मुंबई; स्थापना: 1 अप्रैल 1935, RBI अधिनियम 1934) बैंकिंग विनियमन अधिनियम, 1949 के तहत एनपीए विनियमित करता है, जुर्माना लगाता है, और रिजर्व बैंक - एकीकृत लोकपाल योजना, 2021 के तहत निगरानी करता है।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "lang_hi": "RBI ने विलंबित उलटफेर के लिए मुआवजा अनिवार्य किया और ऋण समापन अंतराल का समाधान किया",
       "additional_facts": [
         "The Reserve Bank of India was established on April 1, 1935, following the recommendations of the Hilton Young Commission under the RBI Act, 1934.",
@@ -10961,16 +11320,17 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true,
       "event_date": "25 Dec 2026",
-      "question": "What is the penalty mandated by the Reserve Bank of India (RBI HQ: Mumbai; Governor: Shaktikanta Das) in December 2026 for delayed failed digital payment reversals, and what was the five-year low figure for bank loan write-offs in FY 2025-26?",
-      "question_hi": "दिसंबर 2026 में विफल डिजिटल भुगतान उलटफेर में देरी के लिए भारतीय रिजर्व बैंक (RBI मुख्यालय: मुंबई; गवर्नर: शक्तिकांत दास) द्वारा क्या जुर्माना अनिवार्य किया गया था, और वित्त वर्ष 2025-26 में बैंक ऋण बट्टे खाते में डालने का पांच साल का निचला आंकड़ा क्या था?",
-      "answer": "The Reserve Bank of India (HQ: Mumbai; Governor: Shaktikanta Das) mandated Rs 100 daily financial compensation for delayed failed digital payment reversals in December 2026, and bank loan write-offs dropped to a five-year low of ₹1.36 lakh crore in FY 2025-26.",
-      "answer_hi": "भारतीय रिजर्व बैंक (मुख्यालय: मुंबई; गवर्नर: शक्तिकांत दास) ने दिसंबर 2026 में विफल डिजिटल भुगतान उलटफेर में देरी के लिए 100 रुपये प्रतिदिन का वित्तीय मुआवजा अनिवार्य किया, और वित्त वर्ष 2025-26 में बैंक ऋण बट्टे खाते में डालने की राशि घटकर पांच साल के निचले स्तर ₹1.36 लाख करोड़ पर आ गई।"
+      "question": "What is the penalty mandated by the Reserve Bank of India (RBI HQ: Mumbai; Governor: Sanjay Malhotra) in December 2026 for delayed failed digital payment reversals, and what was the five-year low figure for bank loan write-offs in FY 2025-26?",
+      "question_hi": "दिसंबर 2026 में विफल डिजिटल भुगतान उलटफेर में देरी के लिए भारतीय रिजर्व बैंक (RBI मुख्यालय: मुंबई; गवर्नर: संजय मल्होत्रा) द्वारा क्या जुर्माना अनिवार्य किया गया था, और वित्त वर्ष 2025-26 में बैंक ऋण बट्टे खाते में डालने का पांच साल का निचला आंकड़ा क्या था?",
+      "answer": "The Reserve Bank of India (HQ: Mumbai; Governor: Sanjay Malhotra) mandated Rs 100 daily financial compensation for delayed failed digital payment reversals in December 2026, and bank loan write-offs dropped to a five-year low of ₹1.36 lakh crore in FY 2025-26.",
+      "answer_hi": "भारतीय रिजर्व बैंक (मुख्यालय: मुंबई; गवर्नर: संजय मल्होत्रा) ने दिसंबर 2026 में विफल डिजिटल भुगतान उलटफेर में देरी के लिए 100 रुपये प्रतिदिन का वित्तीय मुआवजा अनिवार्य किया, और वित्त वर्ष 2025-26 में बैंक ऋण बट्टे खाते में डालने की राशि घटकर पांच साल के निचले स्तर ₹1.36 लाख करोड़ पर आ गई।"
     },
     {
       "date": "25 Dec 2026",
@@ -11149,10 +11509,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -11318,8 +11676,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -11440,10 +11800,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -11606,10 +11964,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -11916,11 +12272,10 @@
       "official_source_label": "Official Website: https://prms.prharyana.gov.in/, https://moef.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://prms.prharyana.gov.in/, https://moef.gov.in/, https://www.haryana.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "merged_updated": true,
       "event_date": "24 Dec 2026",
       "question": "What are the key financial outlays announced by Haryana Chief Minister Nayab Singh Saini during the pre-budget consultations and infrastructure announcements in December 2026?",
@@ -12103,8 +12458,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -12639,11 +12996,11 @@
       "category": "Polity & Governance",
       "source_badge": "CA",
       "is_long_form": true,
-      "title": "Constitution of the Delimitation Commission to Redraw Electoral Constituencies",
-      "title_hi": "संसदीय और विधानसभा निर्वाचन क्षेत्रों के पुनर्निर्धारण के लिए परिसीमन आयोग का गठन",
-      "details": "• Key Event Date(s) & Timeline: The Central Government formally constituted the Delimitation Commission on 30-31 December 2026 to redraw the electoral map of India, targeting completion over a two-year timeframe.\n• Background & Context: The establishment of the commission is a major step in the electoral overhaul under Prime Minister Narendra Modi's administration, aiming to readjust Lok Sabha and Assembly constituencies based on updated demographic data.\n• Key Provisions, Figures & Category Breakdown: The high-profile commission is headed by former Supreme Court judge Justice Satish Chandra Sharma as chairperson. Chief Election Commissioner (CEC) Gyanesh Kumar serves as an ex officio member. Additionally, five Lok Sabha members and five MLAs from each respective State will be nominated as associate members to assist the Commission, though they will not hold voting rights or the authority to sign its formal decisions.\n• Institutional, Policy & Legal Linkages: The panel operates under constitutional and statutory provisions governing delimitation exercises in India, intersecting with the Election Commission of India's administrative framework.\n• Regional & Sectoral Impact: The redrawing of constituencies will fundamentally alter political representation, seat boundaries, and electoral dynamics across Indian States and Union Territories over the next two years.\n• Additional Points: The commission's formation follows widespread debates on electoral representation, with significant focus on judicial oversight and administrative transparency.\n• Exam Perspective: Important for UPSC/State PCS (Polity: Delimitation Commission, composition, role of CEC, constitutional provisions under Article 82 and 170).\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.eci.gov.in/, https://www.sci.gov.in/",
-      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: केंद्र सरकार ने भारत के चुनावी मानचित्र को पुनर्निर्धारित करने के लिए 30-31 दिसंबर 2026 को परिसीमन आयोग का औपचारिक गठन किया, जिसका लक्ष्य दो साल की समयावधि में प्रक्रिया पूरी करना है।\n• पृष्ठभूमि एवं संदर्भ: इस आयोग की स्थापना प्रधानमंत्री नरेंद्र मोदी के प्रशासन के तहत चुनावी सुधारों का एक बड़ा कदम है, जिसका उद्देश्य अद्यतन जनसांख्यिकी डेटा के आधार पर लोकसभा और विधानसभा निर्वाचन क्षेत्रों को समायोजित करना है।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: इस उच्च-स्तरीय आयोग की अध्यक्षता सुप्रीम कोर्ट के पूर्व न्यायाधीश न्यायमूर्ति सतीश चंद्र शर्मा कर रहे हैं। मुख्य चुनाव आयुक्त (CEC) ज्ञानेश कुमार इसके पदेन (ex officio) सदस्य हैं। इसके अतिरिक्त, आयोग की सहायता के लिए प्रत्येक राज्य से पांच लोकसभा सांसद और पांच विधायक सहयोगी सदस्यों के रूप में नामित किए जाएंगे, हालांकि उनके पास मतदान का अधिकार या इसके औपचारिक निर्णयों पर हस्ताक्षर करने का अधिकार नहीं होगा।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: यह पैनल भारत में परिसीमन अभ्यास को नियंत्रित करने वाले संवैधानिक और विधिक प्रावधानों के तहत कार्य करता है, जो भारत निर्वाचन आयोग के प्रशासनिक ढांचे से जुड़ा हुआ है।\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: निर्वाचन क्षेत्रों का पुनर्निर्धारण अगले दो वर्षों में भारतीय राज्यों और केंद्र शासित प्रदेशों में राजनीतिक प्रतिनिधित्व, सीट सीमाओं और चुनावी गतिशीलता को मौलिक रूप से बदल देगा।\n• परीक्षा दृष्टिकोण: यूपीएससी/राज्य पीसीएस (राजव्यवस्था: परिसीमन आयोग, संरचना, सीईसी की भूमिका, अनुच्छेद 82 और 170 के तहत संवैधानिक प्रावधान) के लिए अत्यंत महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.eci.gov.in/, https://www.sci.gov.in/",
-      "lang_hi": "संसदीय और विधानसभा निर्वाचन क्षेत्रों के पुनर्निर्धारण के लिए परिसीमन आयोग का गठन",
+      "title": "Constitution of the Fifth Delimitation Commission Under Justice Satish Chandra Sharma to Redraw Electoral Map for 2029 Women's Reservation",
+      "title_hi": "वर्ष 2029 के महिला आरक्षण हेतु चुनावी मानचित्र के पुनर्गठन के लिए न्यायमूर्ति सतीश चंद्र शर्मा के नेतृत्व में पाँचवें परिसीमन आयोग का गठन",
+      "details": "• Key Event Date(s) & Timeline: The Central Government formally constituted the Fifth Delimitation Commission on 30-31 December 2026 with a two-year operational term to redraw the electoral map of India and adjust Lok Sabha and Legislative Assembly constituencies ahead of the implementation of the 33% women's reservation quota by 2029.\n• Background & Context: The establishment of the commission is a major step in the electoral overhaul under Prime Minister Narendra Modi's administration following the historic parliamentary approval of legislation to implement a one-third reservation for women in legislative bodies. The process aims to readjust constituencies based on updated demographic data and shifts while ensuring fair representation across Indian States and Union Territories.\n• Chairperson & Structural Composition: The high-profile commission is headed by retired Supreme Court Judge Justice Satish Chandra Sharma as its chairperson. Chief Election Commissioner (CEC) Gyanesh Kumar serves as an ex officio member, alongside State Election Commissioners (SECs) as regional members. Additionally, five Lok Sabha members and five MLAs from each respective State will be nominated as associate members to assist the Commission, though they will not hold voting rights or the authority to sign its formal decisions.\n• Institutional, Policy & Legal Linkages: The panel operates under constitutional and statutory provisions governing delimitation exercises in India, intersecting with the Election Commission of India's administrative framework.\n• Political Controversy & Criticisms: The formation of the commission has sparked intense political debate, with opposition parties led by the Congress (including remarks by Mallikarjun Kharge and Jairam Ramesh) questioning its impartiality, labeling the exercise as 'pre-cooked', and raising potential conflicts of interest concerning the dual roles of key members and prior judicial rulings on poll body appointments, alongside widespread debates on judicial oversight and administrative transparency.\n• Regional & Sectoral Impact: The redrawing of constituencies will fundamentally alter political representation, seat boundaries, and electoral dynamics across Indian States and Union Territories over the next two years.\n• Exam Perspective: Important for UPSC/State PCS (Polity and Governance: Delimitation Commission mandate, composition, role of CEC, political implications, and constitutional provisions under Article 82 and 170).\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.eci.gov.in/, https://www.sci.gov.in/",
+      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: केंद्र सरकार द्वारा भारत के चुनावी मानचित्र को पुनर्निर्धारित करने के लिए 30-31 दिसंबर 2026 को पाँचवें परिसीमन आयोग का औपचारिक गठन किया गया, जिसे 2029 तक 33% महिला आरक्षण कोटा लागू करने के उद्देश्य से लोकसभा और विधानसभा निर्वाचन क्षेत्रों के पुनर्निर्धारण हेतु दो साल की समयावधि दी गई है।\n• पृष्ठभूमि एवं संदर्भ: इस आयोग की स्थापना प्रधानमंत्री नरेंद्र मोदी के प्रशासन के तहत चुनावी सुधारों का एक बड़ा कदम है, जो विधायी निकायों में महिलाओं के लिए एक-तिहाई आरक्षण लागू करने से संबंधित ऐतिहासिक विधायी अधिनियम के पारित होने के बाद किया गया है। इसका उद्देश्य अद्यतन जनसांख्यिकी डेटा और बदलावों के आधार पर लोकसभा और विधानसभा निर्वाचन क्षेत्रों को समायोजित करना तथा राज्यों एवं केंद्र शासित प्रदेशों में निष्पक्ष प्रतिनिधित्व सुनिश्चित करना है।\n• अध्यक्ष एवं संरचनात्मक गठन: इस उच्च-स्तरीय पैनल की अध्यक्षता सर्वोच्च न्यायालय के सेवानिवृत्त न्यायाधीश न्यायमूर्ति सतीश चंद्र शर्मा कर रहे हैं। मुख्य चुनाव आयुक्त (CEC) ज्ञानेश कुमार इसके पदेन (ex officio) सदस्य हैं, तथा इसके साथ ही राज्य चुनाव आयुक्त (SECs) इसके क्षेत्रीय सदस्य हैं। इसके अतिरिक्त, आयोग की सहायता के लिए प्रत्येक राज्य से पांच लोकसभा सांसद और पांच विधायक सहयोगी सदस्यों के रूप में नामित किए जाएंगे, हालांकि उनके पास मतदान का अधिकार या इसके औपचारिक निर्णयों पर हस्ताक्षर करने का अधिकार नहीं होगा।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: यह पैनल भारत में परिसीमन अभ्यास को नियंत्रित करने वाले संवैधानिक और विधिक प्रावधानों के तहत कार्य करता है, जो भारत निर्वाचन आयोग के प्रशासनिक ढांचे से जुड़ा हुआ है।\n• राजनीतिक विवाद एवं आलोचनाएँ: आयोग के गठन ने तीखी राजनीतिक बहस छेड़ दी है। कांग्रेस पार्टी (मल्लिकार्जुन खर्गे और जयराम रमेश के बयानों सहित) ने इसकी निष्पक्षता पर सवाल उठाया है, इस प्रक्रिया को 'पूर्व-निर्धारित' (pre-cooked) करार दिया है और प्रमुख सदस्यों की भूमिकाओं तथा चुनाव आयोग की नियुक्तियों से संबंधित पूर्व न्यायिक फैसलों को लेकर हितों के टकराव (conflict of interest) के मुद्दों को उठाया है, साथ ही न्यायिक oversight और प्रशासनिक पारदर्शिता पर भी ध्यान केंद्रित किया गया है।\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: निर्वाचन क्षेत्रों का पुनर्निर्धारण अगले दो वर्षों में भारतीय राज्यों और केंद्र शासित प्रदेशों में राजनीतिक प्रतिनिधित्व, सीट सीमाओं और चुनावी गतिशीलता को मौलिक रूप से बदल देगा।\n• परीक्षा दृष्टिकोण: यूपीएससी/राज्य पीसीएस (राजव्यवस्था और शासन: परिसीमन आयोग का अधिदेश, संरचना, सीईसी की भूमिका, राजनीतिक प्रभाव और अनुच्छेद 82 तथा 170 के तहत संवैधानिक प्रावधान) के लिए अत्यंत महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.eci.gov.in/, https://www.sci.gov.in/",
+      "lang_hi": "वर्ष 2029 के महिला आरक्षण हेतु चुनावी मानचित्र के पुनर्गठन के लिए न्यायमूर्ति सतीश चंद्र शर्मा के नेतृत्व में पाँचवें परिसीमन आयोग का गठन",
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_domain": "pib.gov.in",
       "official_source_urls": [
@@ -12683,7 +13040,10 @@
       "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
-      "no_word_cap": true
+      "no_word_cap": true,
+      "additional_facts": [],
+      "additional_facts_hi": [],
+      "merged_updated": true
     },
     {
       "date": "30 Dec 2026",
@@ -12909,10 +13269,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://agriwelfare.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -13077,10 +13435,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "question": "What were the key highlights of the Reserve Bank of India (RBI) report on banking sector performance and digital lending as of September 2026?",
       "question_hi": "सितंबर 2026 तक बैंकिंग क्षेत्र के प्रदर्शन और डिजिटल ऋण पर भारतीय रिजर्व बैंक (RBI) की रिपोर्ट की मुख्य विशेषताएं क्या थीं?",
@@ -13255,10 +13611,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2089551&reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2089551&reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -13404,10 +13758,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.civilaviation.gov.in/, https://www.mod.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.civilaviation.gov.in/, https://www.mod.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -13596,10 +13948,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -13701,10 +14051,11 @@
       "official_source_label": "Official Website: https://presidentofindia.nic.in/, https://awards.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://presidentofindia.nic.in/, https://awards.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "additional_facts": [
         "The National Bravery Awards are presented annually to children who display remarkable acts of bravery and selfless sacrifice.",
         "The awards are managed by the Indian Council for Child Welfare (ICCW)."
@@ -13940,10 +14291,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://morth.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://morth.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -14587,10 +14936,11 @@
       "official_source_label": "Official Website: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -14649,10 +14999,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "additional_facts": [
         "The Khelo India scheme was launched in 2017-18 by merging the Rajiv Gandhi Khel Abhiyan, Urban Sports Infrastructure Scheme, and National Sports Talent Search Scheme.",
         "The inaugural edition of the Khelo India Youth Games (then Khelo India School Games) was held in 2018 in New Delhi."
@@ -14938,10 +15289,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, http://yas.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -15284,8 +15633,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -15507,8 +15858,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "no_word_cap": true,
       "question": "Who addressed the Golden Jubilee celebrations of Shri Swaminarayan Gurukul, Memnagar, Gujarat via video conferencing on 30 Dec 2026?",
@@ -15937,8 +16290,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -15995,10 +16350,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -16108,10 +16461,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -16228,10 +16579,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.mohfw.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -16288,8 +16637,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -16409,10 +16760,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -16467,8 +16816,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "question": "Who felicitated the Indian Men's Volleyball contingent in Gandhinagar for winning the bronze medal at the AVC Men's Volleyball Cup governed by the Asian Volleyball Confederation?",
       "question_hi": "एशियाई वॉलीबॉल परिसंघ द्वारा शासित एवीसी पुरुष वॉलीबॉल कप में कांस्य पदक जीतने के लिए गांधीनगर में भारतीय पुरुष वॉलीबॉल दल को किसने सम्मानित किया?",
@@ -16590,10 +16941,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -16763,10 +17112,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.commerce.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
