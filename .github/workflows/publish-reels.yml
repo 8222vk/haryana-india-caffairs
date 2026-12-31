@@ -36,9 +36,6 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
-        with:
-          ref: ${{ github.ref_name }}
-          fetch-depth: 0
 
       - name: Setup Python
         uses: actions/setup-python@v5
@@ -85,73 +82,13 @@ jobs:
         run: python scripts/publish_facebook_reel.py
 
       - name: Archive reel publish state
-        env:
-          TARGET_BRANCH: ${{ github.ref_name }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           [ -f data/reel_publish_state.json ] && git add -A data/reel_publish_state.json || true
           [ -d out/reels ] && git add -A out/reels || true
-          if git diff --staged --quiet; then
-            echo "No reel state changes to archive."
-            exit 0
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: archive published Current Affairs reel"
+            git pull --rebase --autostash origin "${{ github.ref_name }}"
+            git push
           fi
-          git commit -m "chore: archive published Current Affairs reel"
-          for attempt in 1 2 3; do
-            git fetch origin "$TARGET_BRANCH"
-            if ! git rebase "origin/$TARGET_BRANCH"; then
-              CONFLICTS=$(git diff --name-only --diff-filter=U)
-              if [ -z "$CONFLICTS" ]; then
-                git rebase --abort || true
-                echo "Rebase failed without file conflicts on attempt ${attempt}; retrying..."
-                sleep 5
-                continue
-              fi
-              echo "Rebase conflict in: $CONFLICTS"
-              RESOLVED_ALL=true
-              while IFS= read -r file; do
-                [ -z "$file" ] && continue
-                if [ "$file" = "data/reel_publish_state.json" ]; then
-                  python3 - <<'PY'
-          import json, subprocess
-
-          def load_stage(stage):
-              res = subprocess.run(
-                  ["git", "show", f":{stage}:data/reel_publish_state.json"],
-                  capture_output=True,
-                  text=True,
-              )
-              if res.returncode != 0 or not res.stdout.strip():
-                  return {}
-              return json.loads(res.stdout)
-
-          merged = {**load_stage(2), **load_stage(3)}
-          with open("data/reel_publish_state.json", "w", encoding="utf-8") as f:
-              json.dump(merged, f, indent=2, ensure_ascii=False)
-          PY
-                  git add data/reel_publish_state.json
-                elif [[ "$file" == out/reels/* ]]; then
-                  git checkout --theirs -- "$file"
-                  git add "$file"
-                else
-                  RESOLVED_ALL=false
-                fi
-              done <<< "$CONFLICTS"
-              if [ "$RESOLVED_ALL" != "true" ]; then
-                git rebase --abort || true
-                exit 1
-              fi
-              if ! GIT_EDITOR=true git rebase --continue; then
-                git rebase --abort || true
-                echo "Rebase continue failed on attempt ${attempt}; retrying..."
-                sleep 5
-                continue
-              fi
-            fi
-            if git push origin "HEAD:$TARGET_BRANCH"; then
-              exit 0
-            fi
-            echo "Push attempt ${attempt} failed; retrying..."
-            sleep 5
-          done
-          exit 1
