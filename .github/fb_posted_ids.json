@@ -231,6 +231,7 @@
     "c_affairs.json:detailed:851fe8283322edbb:hi",
     "c_affairs.json:detailed:872dea84d8a3f04e:en",
     "c_affairs.json:detailed:872dea84d8a3f04e:hi",
+    "c_affairs.json:detailed:8a9102a4653b9317:hi",
     "c_affairs.json:detailed:8b0b07ca869b1508:en",
     "c_affairs.json:detailed:8b0b07ca869b1508:hi",
     "c_affairs.json:detailed:8b72e79dbb8cdfc2:hi",
@@ -323,8 +324,10 @@
     "c_affairs.json:detailed:cb8d2074701ea12a:hi",
     "c_affairs.json:detailed:ccf8364692746d89:en",
     "c_affairs.json:detailed:ccf8364692746d89:hi",
+    "c_affairs.json:detailed:cd962e0479059ec8:hi",
     "c_affairs.json:detailed:d387b54a1fc4b71f:en",
     "c_affairs.json:detailed:d387b54a1fc4b71f:hi",
+    "c_affairs.json:detailed:d3b3c1a21c428f69:hi",
     "c_affairs.json:detailed:d483a0569e416378:en",
     "c_affairs.json:detailed:d483a0569e416378:hi",
     "c_affairs.json:detailed:d51bf3b42060720c:en",
@@ -1097,6 +1100,7 @@
     "159bb348ff2c2467",
     "15b12551547ee933",
     "15befd6392d1fee8",
+    "15fd6d7c73a7df3e",
     "1608205d7a4c6b88",
     "1620472c563ec703",
     "1640ccd323186ffb",
@@ -1219,6 +1223,7 @@
     "32ff9bfdcdfb8d47",
     "3316b3c82179b44c",
     "33589e5ba046d248",
+    "33a03b6755d30dee",
     "33b2216cdecac0a8",
     "33bd3ea126337d0c",
     "33dc36d80a7bcfd4",
@@ -1612,6 +1617,7 @@
     "95ec9fe51e351345",
     "95f4d36430c0daae",
     "96013b85d8c1c521",
+    "961a52f94ceed844",
     "96306a4e8dbc0279",
     "967dd4bdf4f4ccb3",
     "967e89e14d6e9544",
@@ -48157,6 +48163,25 @@
         "rising",
         "risks",
         "stability"
+      ]
+    },
+    {
+      "date": "31 Dec 2026",
+      "group": "c_affairs.json:detailed:hi",
+      "tokens": [
+        "\u0906\u092f\u094b\u0917",
+        "\u0917\u0920\u0928",
+        "\u092a\u0930\u093f\u0938\u0940\u092e\u0928"
+      ],
+      "tokens_hi": [
+        "\u0906\u092f\u094b\u0917",
+        "\u0917\u0920\u0928",
+        "\u092a\u0930\u093f\u0938\u0940\u092e\u0928"
+      ],
+      "tokens_en": [
+        "commission",
+        "constitution",
+        "delimitation"
       ]
     }
   ]
