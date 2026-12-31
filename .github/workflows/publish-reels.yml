@@ -22,6 +22,11 @@ on:
         required: false
         default: "false"
         type: string
+      scheduled_publish_time:
+        description: "Optional Unix timestamp (seconds) to schedule Reel on Facebook"
+        required: false
+        default: ""
+        type: string
 
 concurrency:
   group: ca-reel-publish-${{ github.ref }}
@@ -79,6 +84,7 @@ jobs:
           REEL_CAPTION: ${{ inputs.caption }}
           IS_AI_GENERATED: ${{ inputs.is_ai_generated }}
           POST_VIDEO_STORY: ${{ inputs.post_video_story }}
+          SCHEDULED_PUBLISH_TIME: ${{ inputs.scheduled_publish_time }}
         run: python scripts/publish_facebook_reel.py
 
       - name: Archive reel publish state
