@@ -77,7 +77,7 @@ def upload_binary(upload_url, file_path, timeout=180):
         sys.exit(1)
 
 
-def poll_video_status(video_id, attempts=12, delay=6):
+def poll_video_status(video_id, attempts=5, delay=6):
     url = (
         f"https://graph.facebook.com/{GRAPH_VERSION}/{video_id}"
         f"?fields=status&access_token={urllib.parse.quote(ACCESS_TOKEN)}"
@@ -158,16 +158,16 @@ def main():
         description = f"{description}\n\nAI-assisted visual reel.".strip()
 
     print(f"Publishing Reel video_id={video_id} to Facebook Page {PAGE_ID}...")
-    finish_resp = http_post_form(
-        start_url,
-        {
-            "upload_phase": "finish",
-            "video_id": video_id,
-            "video_state": "PUBLISHED",
-            "description": description,
-            "access_token": ACCESS_TOKEN,
-        },
-    )
+    finish_data = {
+        "upload_phase": "finish",
+        "video_id": video_id,
+        "video_state": "PUBLISHED",
+        "description": description,
+        "access_token": ACCESS_TOKEN,
+    }
+    if IS_AI_GENERATED:
+        finish_data["is_ai_generated"] = "true"
+    finish_resp = http_post_form(start_url, finish_data)
     print(f"Reel finish response: {finish_resp}")
     if finish_resp.get("success") is False:
         print(f"ERROR: Meta Reels publish failed: {finish_resp}", file=sys.stderr)
