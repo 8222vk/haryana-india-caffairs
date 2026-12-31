@@ -77,7 +77,7 @@ def upload_binary(upload_url, file_path, timeout=180):
         sys.exit(1)
 
 
-def poll_video_status(video_id, attempts=5, delay=6):
+def poll_video_status(video_id, attempts=12, delay=6):
     url = (
         f"https://graph.facebook.com/{GRAPH_VERSION}/{video_id}"
         f"?fields=status&access_token={urllib.parse.quote(ACCESS_TOKEN)}"
