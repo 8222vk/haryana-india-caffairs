@@ -17,6 +17,7 @@ REEL_PATH = os.environ.get("REEL_PATH", "").strip()
 CAPTION = os.environ.get("REEL_CAPTION", "").strip()
 IS_AI_GENERATED = os.environ.get("IS_AI_GENERATED", "false").strip().lower() == "true"
 POST_VIDEO_STORY = os.environ.get("POST_VIDEO_STORY", "false").strip().lower() == "true"
+SCHEDULED_PUBLISH_TIME = os.environ.get("SCHEDULED_PUBLISH_TIME", "").strip()
 
 STATE_PATH = "data/reel_publish_state.json"
 
@@ -157,14 +158,37 @@ def main():
     if IS_AI_GENERATED and "ai" not in description.lower():
         description = f"{description}\n\nAI-assisted visual reel.".strip()
 
-    print(f"Publishing Reel video_id={video_id} to Facebook Page {PAGE_ID}...")
+    scheduled_ts = None
+    if SCHEDULED_PUBLISH_TIME:
+        try:
+            raw_ts = int(float(SCHEDULED_PUBLISH_TIME))
+        except ValueError:
+            print(f"ERROR: Invalid SCHEDULED_PUBLISH_TIME='{SCHEDULED_PUBLISH_TIME}'.", file=sys.stderr)
+            sys.exit(1)
+        now_ts = int(time.time())
+        if raw_ts > now_ts + 29 * 86400:
+            print("ERROR: scheduled_publish_time exceeds Facebook's 29-day maximum.", file=sys.stderr)
+            sys.exit(1)
+        if raw_ts >= now_ts + 120:
+            if raw_ts < now_ts + 630:
+                print(f"Adjusting scheduled_publish_time from {raw_ts} to {now_ts + 660} to meet Meta 10-min minimum.")
+                scheduled_ts = now_ts + 660
+            else:
+                scheduled_ts = raw_ts
+        else:
+            print(f"WARN: scheduled_publish_time {raw_ts} is too close to now ({now_ts}); publishing immediately.")
+
+    video_state = "SCHEDULED" if scheduled_ts else "PUBLISHED"
+    print(f"Sending Reel video_id={video_id} ({video_state}) to Facebook Page {PAGE_ID}...")
     finish_data = {
         "upload_phase": "finish",
         "video_id": video_id,
-        "video_state": "PUBLISHED",
+        "video_state": video_state,
         "description": description,
         "access_token": ACCESS_TOKEN,
     }
+    if scheduled_ts:
+        finish_data["scheduled_publish_time"] = str(scheduled_ts)
     if IS_AI_GENERATED:
         finish_data["is_ai_generated"] = "true"
     finish_resp = http_post_form(start_url, finish_data)
@@ -176,7 +200,7 @@ def main():
     final_status = poll_video_status(video_id)
 
     story_resp = None
-    if POST_VIDEO_STORY:
+    if POST_VIDEO_STORY and not scheduled_ts:
         try:
             story_resp = publish_video_story(REEL_PATH)
             print(f"Video Story published: {story_resp}")
@@ -189,6 +213,8 @@ def main():
     state[key] = {
         "reel_video_id": video_id,
         "reel_path": REEL_PATH,
+        "video_state": video_state,
+        "scheduled_publish_time": scheduled_ts,
         "reel_status": final_status,
         "story_response": story_resp,
         "published_at": now_iso,
