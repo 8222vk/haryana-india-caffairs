@@ -169,14 +169,14 @@ def main():
         if raw_ts > now_ts + 29 * 86400:
             print("ERROR: scheduled_publish_time exceeds Facebook's 29-day maximum.", file=sys.stderr)
             sys.exit(1)
-        if raw_ts >= now_ts + 120:
-            if raw_ts < now_ts + 630:
-                print(f"Adjusting scheduled_publish_time from {raw_ts} to {now_ts + 660} to meet Meta 10-min minimum.")
-                scheduled_ts = now_ts + 660
-            else:
-                scheduled_ts = raw_ts
+        wait_sec = raw_ts - now_ts
+        if wait_sec >= 630:
+            scheduled_ts = raw_ts
+        elif wait_sec > 0:
+            print(f"Slot is {wait_sec}s away (today) — waiting to publish at exact time...")
+            time.sleep(wait_sec)
         else:
-            print(f"WARN: scheduled_publish_time {raw_ts} is too close to now ({now_ts}); publishing immediately.")
+            print(f"Slot {raw_ts} is due now (now={now_ts}) — publishing immediately.")
 
     video_state = "SCHEDULED" if scheduled_ts else "PUBLISHED"
     print(f"Sending Reel video_id={video_id} ({video_state}) to Facebook Page {PAGE_ID}...")
