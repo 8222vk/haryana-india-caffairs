@@ -1,6 +1,6 @@
 {
-  "last_successful_run_ist": "2026-12-31T12:00:48.522564+05:30",
-  "last_updated_ist": "31 Dec 2026, 12:00 PM IST",
+  "last_successful_run_ist": "2026-12-31T18:00:51.868209+05:30",
+  "last_updated_ist": "31 Dec 2026, 06:00 PM IST",
   "incremental_lookback_hours": 6,
   "window": "24 Dec 2026 to 31 Dec 2026",
   "short_notes_window": "24 Dec 2026 to 31 Dec 2026",
@@ -11,10 +11,10 @@
   "short_notes_description_hi": "1-सप्ताह परीक्षा प्रश्न-उत्तर (24 Dec 2026 to 31 Dec 2026): उत्तर और अतिरिक्त तथ्य देखने या छिपाने के लिए भाषा टॉगल के पास 'A' बटन दबाएँ।",
   "minimum_count": 55,
   "minimum_short_notes_count": 65,
-  "short_notes_count": 189,
-  "total_count": 143,
-  "long_form_count": 45,
-  "pib_count": 35,
+  "short_notes_count": 196,
+  "total_count": 149,
+  "long_form_count": 46,
+  "pib_count": 36,
   "short_notes_official_links": [
     {
       "domain": "sci.gov.in",
@@ -42,6 +42,26 @@
       "url": "https://www.haryana.gov.in"
     },
     {
+      "domain": "indiabudget.gov.in",
+      "label": "www.indiabudget.gov.in",
+      "url": "https://www.indiabudget.gov.in/"
+    },
+    {
+      "domain": "mohfw.gov.in",
+      "label": "www.mohfw.gov.in",
+      "url": "https://www.mohfw.gov.in/"
+    },
+    {
+      "domain": "icmr.gov.in",
+      "label": "www.icmr.gov.in",
+      "url": "https://www.icmr.gov.in/"
+    },
+    {
+      "domain": "india.gov.in",
+      "label": "www.india.gov.in",
+      "url": "https://www.india.gov.in/"
+    },
+    {
       "domain": "yas.gov.in",
       "label": "www.yas.gov.in",
       "url": "http://yas.gov.in/"
@@ -55,11 +75,6 @@
       "domain": "isro.gov.in",
       "label": "www.isro.gov.in",
       "url": "https://www.isro.gov.in/"
-    },
-    {
-      "domain": "india.gov.in",
-      "label": "www.india.gov.in",
-      "url": "https://www.india.gov.in/"
     },
     {
       "domain": "mod.gov.in",
@@ -117,24 +132,14 @@
       "url": "https://moef.gov.in/"
     },
     {
-      "domain": "indiabudget.gov.in",
-      "label": "www.indiabudget.gov.in",
-      "url": "https://www.indiabudget.gov.in/"
-    },
-    {
-      "domain": "mohfw.gov.in",
-      "label": "www.mohfw.gov.in",
-      "url": "https://www.mohfw.gov.in/"
-    },
-    {
-      "domain": "icmr.gov.in",
-      "label": "www.icmr.gov.in",
-      "url": "https://www.icmr.gov.in/"
-    },
-    {
       "domain": "agriwelfare.gov.in",
       "label": "www.agriwelfare.gov.in",
       "url": "https://agriwelfare.gov.in/"
+    },
+    {
+      "domain": "icar.org.in",
+      "label": "www.icar.org.in",
+      "url": "https://icar.org.in/"
     }
   ],
   "short_notes_official_urls": [
@@ -143,10 +148,13 @@
     "https://www.education.gov.in/",
     "https://www.rbi.org.in/",
     "https://www.haryana.gov.in",
+    "https://www.indiabudget.gov.in/",
+    "https://www.mohfw.gov.in/",
+    "https://www.icmr.gov.in/",
+    "https://www.india.gov.in/",
     "http://yas.gov.in/",
     "https://www.kheloindia.gov.in/",
     "https://www.isro.gov.in/",
-    "https://www.india.gov.in/",
     "https://www.mod.gov.in/",
     "https://www.commerce.gov.in/",
     "https://www.greentribunal.gov.in/",
@@ -158,10 +166,8 @@
     "https://haryanaassembly.gov.in/",
     "https://indiacode.gov.in",
     "https://moef.gov.in/",
-    "https://www.indiabudget.gov.in/",
-    "https://www.mohfw.gov.in/",
-    "https://www.icmr.gov.in/",
-    "https://agriwelfare.gov.in/"
+    "https://agriwelfare.gov.in/",
+    "https://icar.org.in/"
   ],
   "short_notes_disclaimer": "Disclaimer: This is not a government app and does not represent any government body, ministry, or official authority. It is made only for educational purposes. Always verify government schemes, policies, dates, and information through official government websites. We provide some links so you can verify information, and you can also verify information from other official government websites on your own.",
   "short_notes_disclaimer_hi": "अस्वीकरण: यह कोई सरकारी ऐप नहीं है और किसी भी सरकारी संस्था, मंत्रालय या आधिकारिक प्राधिकरण का प्रतिनिधित्व नहीं करता है। यह केवल शैक्षणिक उद्देश्य के लिए बनाया गया है। सरकारी योजनाओं, नीतियों, तिथियों और जानकारियों की हमेशा आधिकारिक सरकारी वेबसाइट के माध्यम से पुष्टि करें। सुविधा के लिए हम कुछ लिंक देते हैं, और आप अन्य आधिकारिक सरकारी वेबसाइटों से भी स्वयं जानकारी सत्यापित कर सकते हैं।",
@@ -170,19 +176,19 @@
       "date": "31 Dec 2026",
       "region": "India",
       "category": "Appointments",
-      "question": "Who has been appointed as the chairperson of the newly constituted Fifth Delimitation Commission set up by the Centre?",
-      "question_hi": "केंद्र सरकार द्वारा गठित नवगठित पांचवें परिसीमन आयोग का अध्यक्ष किसे नियुक्त किया गया है?",
-      "answer": "Justice Satish Chandra Sharma (Former Supreme Court Judge).",
-      "answer_hi": "न्यायमूर्ति सतीश चंद्र शर्मा (पूर्व सुप्रीम कोर्ट के न्यायाधीश)।",
-      "text": "Who has been appointed as the chairperson of the newly constituted Fifth Delimitation Commission set up by the Centre?",
-      "text_hi": "केंद्र सरकार द्वारा गठित नवगठित पांचवें परिसीमन आयोग का अध्यक्ष किसे नियुक्त किया गया है?",
+      "question": "Who assumed charge as the Chairperson of the newly constituted Delimitation Commission on December 31, 2026?",
+      "question_hi": "31 दिसंबर 2026 को नवगठित परिसीमन आयोग के अध्यक्ष के रूप में किसने कार्यभार संभाला?",
+      "answer": "Justice Satish Chandra Sharma (Retired Supreme Court Judge)",
+      "answer_hi": "न्यायमूर्ति सतीश चंद्र शर्मा (उच्चतम न्यायालय के सेवानिवृत्त न्यायाधीश)",
+      "text": "Who assumed charge as the Chairperson of the newly constituted Delimitation Commission on December 31, 2026?",
+      "text_hi": "31 दिसंबर 2026 को नवगठित परिसीमन आयोग के अध्यक्ष के रूप में किसने कार्यभार संभाला?",
       "additional_facts": [
-        "The Fifth Delimitation Commission has been granted a two-year term to redraw parliamentary and assembly constituencies.",
-        "Chief Election Commissioner (CEC) Gyanesh Kumar serves as an ex-officio member on the commission panel."
+        "Chief Election Commissioner Gyanesh Kumar is named as a member of the commission.",
+        "The commission has been set up to redraw constituencies for implementing the women's reservation quota in 2029."
       ],
       "additional_facts_hi": [
-        "संसदीय और विधानसभा क्षेत्रों का पुनर्गठन करने के लिए पांचवें परिसीमन आयोग को दो साल का कार्यकाल दिया गया है।",
-        "मुख्य चुनाव आयुक्त (CEC) ज्ञानेश कुमार इस आयोग पैनल में पदेन सदस्य के रूप में कार्य करते हैं।"
+        "मुख्य चुनाव आयुक्त ज्ञानेश कुमार को आयोग का सदस्य नामित किया गया है।",
+        "यह आयोग 2029 में महिला आरक्षण कोटा लागू करने के लिए निर्वाचन क्षेत्रों का पुनर्गठन करने हेतु गठित किया गया है।"
       ],
       "verified_sources": [
         "The Hindu",
@@ -194,19 +200,208 @@
       "date": "31 Dec 2026",
       "region": "India",
       "category": "Economy & Banking",
-      "question": "According to the Reserve Bank of India's (RBI) Financial Stability Report released in December 2026, India's household debt has climbed to what percentage of GDP?",
-      "question_hi": "दिसंबर 2026 में जारी भारतीय रिजर्व बैंक (RBI) की वित्तीय स्थिरता रिपोर्ट के अनुसार, भारत का घरेलू ऋण जीडीपी के कितने प्रतिशत तक पहुंच गया है?",
-      "answer": "45.9% of GDP.",
-      "answer_hi": "जीडीपी का 45.9%।",
-      "text": "According to the Reserve Bank of India's (RBI) Financial Stability Report released in December 2026, India's household debt has climbed to what percentage of GDP?",
-      "text_hi": "दिसंबर 2026 में जारी भारतीय रिजर्व बैंक (RBI) की वित्तीय स्थिरता रिपोर्ट के अनुसार, भारत का घरेलू ऋण जीडीपी के कितने प्रतिशत तक पहुंच गया है?",
+      "question": "According to the RBI Financial Stability Report released in December 2026, India's household debt has risen to what percentage of GDP?",
+      "question_hi": "दिसंबर 2026 में जारी आरबीआई की वित्तीय स्थिरता रिपोर्ट के अनुसार, भारत का घरेलू कर्ज जीडीपी के कितने प्रतिशत तक पहुंच गया है?",
+      "answer": "45.9% of GDP",
+      "answer_hi": "जीडीपी का 45.9%",
+      "text": "According to the RBI Financial Stability Report released in December 2026, India's household debt has risen to what percentage of GDP?",
+      "text_hi": "दिसंबर 2026 में जारी आरबीआई की वित्तीय स्थिरता रिपोर्ट के अनुसार, भारत का घरेलू कर्ज जीडीपी के कितने प्रतिशत तक पहुंच गया है?",
       "additional_facts": [
-        "The RBI report highlighted rising stress in gold loans, multiple loan borrowings, and persistent cyber risks.",
-        "Despite global uncertainties, the RBI noted that the broader Indian economy continues to remain resilient."
+        "The RBI cautioned against rising consumption loans and potential financial risks.",
+        "Nearly 70% of financial entities face AI cyberattacks according to the report."
       ],
       "additional_facts_hi": [
-        "आरबीआई रिपोर्ट में स्वर्ण ऋण में बढ़ते तनाव, कई ऋण उधार लेने और लगातार साइबर जोखिमों पर प्रकाश डाला गया।",
-        "वैश्विक अनिश्चितताओं के बावजूद, आरबीआई ने नोट किया कि व्यापक भारतीय अर्थव्यवस्था लचीली बनी हुई है।"
+        "आरबीआई ने बढ़ते उपभोग ऋणों और संभावित वित्तीय जोखिमों के प्रति आगाह किया है।",
+        "रिपोर्ट के अनुसार लगभग 70% वित्तीय संस्थाएं एआई साइबर हमलों का सामना कर रही हैं।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "Haryana",
+      "category": "Judiciary & Legal",
+      "question": "What was the ruling of the Punjab and Haryana High Court regarding the authority of local gram panchayats under Hindu law?",
+      "question_hi": "पंजाब एवं हरियाणा उच्च न्यायालय ने हिंदू कानून के तहत स्थानीय ग्राम पंचायतों के अधिकार क्षेत्र को लेकर क्या फैसला सुनाया है?",
+      "answer": "Gram panchayats have no legal authority or jurisdiction to grant customary or formal divorces under Hindu personal law.",
+      "answer_hi": "ग्राम पंचायतों को हिंदू व्यक्तिगत कानून के तहत पारंपरिक या औपचारिक तलाक देने का कोई कानूनी अधिकार या अधिकार क्षेत्र नहीं है।",
+      "text": "What was the ruling of the Punjab and Haryana High Court regarding the authority of local gram panchayats under Hindu law?",
+      "text_hi": "पंजाब एवं हरियाणा उच्च न्यायालय ने हिंदू कानून के तहत स्थानीय ग्राम पंचायतों के अधिकार क्षेत्र को लेकर क्या फैसला सुनाया है?",
+      "additional_facts": [
+        "The landmark ruling addresses illegal extra-judicial divorce decrees by local bodies.",
+        "It reinforces statutory provisions governed strictly by the Hindu Marriage Act."
+      ],
+      "additional_facts_hi": [
+        "यह ऐतिहासिक फैसला स्थानीय निकायों द्वारा दिए जाने वाले अवैध न्यायिक-बाध्यता से परे तलाक के आदेशों पर रोक लगाता है।",
+        "यह हिंदू विवाह अधिनियम द्वारा कड़ाई से शासित वैधानिक प्रावधानों को मजबूत करता है।"
+      ],
+      "verified_sources": [
+        "The Hindu",
+        "Economic Times"
+      ],
+      "cross_verified": true
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "Haryana",
+      "category": "Schemes & Welfare",
+      "question": "How many flood control projects were officially approved by the Haryana government under Chief Minister Nayab Singh Saini ahead of the monsoon season?",
+      "question_hi": "मुख्यमंत्री नायब सिंह सैनी के नेतृत्व में हरियाणा सरकार ने मानसून सीजन से पहले कुल कितनी बाढ़ नियंत्रण परियोजनाओं को औपचारिक रूप से मंजूरी दी है?",
+      "answer": "477 flood control projects",
+      "answer_hi": "477 बाढ़ नियंत्रण परियोजनाएं",
+      "text": "How many flood control projects were officially approved by the Haryana government under Chief Minister Nayab Singh Saini ahead of the monsoon season?",
+      "text_hi": "मुख्यमंत्री नायब सिंह सैनी के नेतृत्व में हरियाणा सरकार ने मानसून सीजन से पहले कुल कितनी बाढ़ नियंत्रण परियोजनाओं को औपचारिक रूप से मंजूरी दी है?",
+      "additional_facts": [
+        "The initiative aims to strengthen the state's drainage and flood mitigation infrastructure ahead of monsoon.",
+        "The announcement was made on December 31, 2026."
+      ],
+      "additional_facts_hi": [
+        "इस पहल का उद्देश्य मानसून से पहले राज्य के जल निकासी और बाढ़ सुरक्षा बुनियादी ढांचे को मजबूत करना है।",
+        "इस घोषणा को 31 दिसंबर 2026 को अंतिम रूप दिया गया।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "Haryana",
+      "category": "Governance & Administration",
+      "question": "Which department in Haryana made three-stage photographic and video documentation mandatory for every developmental work?",
+      "question_hi": "हरियाणा के किस विभाग ने प्रत्येक विकास कार्य के लिए तीन-चरणीय फोटोग्राफिक और वीडियोग्राफिक दस्तावेजीकरण को अनिवार्य कर दिया है?",
+      "answer": "Public Health Engineering Department (PHED)",
+      "answer_hi": "जन स्वास्थ्य अभियांत्रिक विभाग (PHED)",
+      "text": "Which department in Haryana made three-stage photographic and video documentation mandatory for every developmental work?",
+      "text_hi": "हरियाणा के किस विभाग ने प्रत्येक विकास कार्य के लिए तीन-चरणीय फोटोग्राफिक और वीडियोग्राफिक दस्तावेजीकरण को अनिवार्य कर दिया है?",
+      "additional_facts": [
+        "This administrative reform aims to bring transparency and accountability to public works.",
+        "It mandates digital records across three different phases of project execution."
+      ],
+      "additional_facts_hi": [
+        "इस प्रशासनिक सुधार का उद्देश्य सार्वजनिक कार्यों में पारदर्शिता और जवाबदेही लाना है।",
+        "यह परियोजना निष्पादन के तीन अलग-अलग चरणों में डिजिटल रिकॉर्ड अनिवार्य करता है।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "Haryana",
+      "category": "Appointments & Polity",
+      "question": "Who has been assigned the additional charge as the Governor of Haryana following the cessation of office by Ashim Kumar Ghosh?",
+      "question_hi": "असीम कुमार घोष के पद छोड़ने के बाद किसे हरियाणा के राज्यपाल का अतिरिक्त प्रभार सौंपा गया है?",
+      "answer": "Gulab Chand Kataria (Punjab Governor)",
+      "answer_hi": "गुलाब चंद कटारिया (पंजाब के राज्यपाल)",
+      "text": "Who has been assigned the additional charge as the Governor of Haryana following the cessation of office by Ashim Kumar Ghosh?",
+      "text_hi": "असीम कुमार घोष के पद छोड़ने के बाद किसे हरियाणा के राज्यपाल का अतिरिक्त प्रभार सौंपा गया है?",
+      "additional_facts": [
+        "The directive was issued by Rashtrapati Bhavan under instructions from President Droupadi Murmu.",
+        "Ashim Kumar Ghosh ceased to hold office on December 31, 2026."
+      ],
+      "additional_facts_hi": [
+        "यह निर्देश राष्ट्रपति द्रौपदी मुर्मू के निर्देशों के तहत राष्ट्रपति भवन द्वारा जारी किया गया था।",
+        "असीम कुमार घोष ने 31 दिसंबर 2026 को पद छोड़ दिया।"
+      ],
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "cross_verified": false
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "Haryana",
+      "category": "Judiciary & Legal",
+      "question": "What did the Punjab and Haryana High Court rule regarding emergency certificates for cancer treatment admissions?",
+      "question_hi": "पंजाब एवं हरियाणा उच्च न्यायालय ने कैंसर के इलाज में दाखिले के लिए आपातकालीन प्रमाण पत्र के संबंध में क्या निर्देश दिया है?",
+      "answer": "Cancer treatment constitutes one continuous medical course, and separate emergency certificates cannot be demanded for every subsequent admission.",
+      "answer_hi": "कैंसर का इलाज एक सतत चिकित्सा प्रक्रिया है, और प्रत्येक बाद के अस्पताल में प्रवेश के लिए अलग आपातकालीन प्रमाण पत्र नहीं मांगा जा सकता।",
+      "text": "What did the Punjab and Haryana High Court rule regarding emergency certificates for cancer treatment admissions?",
+      "text_hi": "पंजाब एवं हरियाणा उच्च न्यायालय ने कैंसर के इलाज में दाखिले के लिए आपातकालीन प्रमाण पत्र के संबंध में क्या निर्देश दिया है?",
+      "additional_facts": [
+        "The ruling provides major relief to cancer patients undergoing prolonged and recurring treatments.",
+        "It prevents administrative hurdles in critical medical care admissions."
+      ],
+      "additional_facts_hi": [
+        "यह फैसला लंबे और आवर्ती उपचार से गुजर रहे कैंसर रोगियों को बड़ी राहत प्रदान करता है।",
+        "यह महत्वपूर्ण चिकित्सा देखभाल प्रवेश में प्रशासनिक बाधाओं को रोकता है।"
+      ],
+      "verified_sources": [
+        "The Hindu",
+        "Economic Times"
+      ],
+      "cross_verified": true
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "question": "India's fiscal deficit during the first eight months (April-November) of FY 2026-27 touched what percentage of the full-year target?",
+      "question_hi": "वित्त वर्ष 2026-27 के पहले आठ महीनों (अप्रैल-नवंबर) के दौरान भारत का राजकोषीय घाटा पूर्ण वर्ष के लक्ष्य का कितना प्रतिशत पहुंच गया?",
+      "answer": "63.2 per cent",
+      "answer_hi": "63.2 प्रतिशत",
+      "text": "India's fiscal deficit during the first eight months (April-November) of FY 2026-27 touched what percentage of the full-year target?",
+      "text_hi": "वित्त वर्ष 2026-27 के पहले आठ महीनों (अप्रैल-नवंबर) के दौरान भारत का राजकोषीय घाटा पूर्ण वर्ष के लक्ष्य का कितना प्रतिशत पहुंच गया?",
+      "additional_facts": [
+        "Data was released by the Controller General of Accounts (CGA).",
+        "The high proportion reflects pressure on government finances due to rising subsidy spending."
+      ],
+      "additional_facts_hi": [
+        "यह आंकड़े लेखा महानियंत्रक (CGA) द्वारा जारी किए गए थे।",
+        "यह ऊंचा अनुपात बढ़ती सब्सिडी के कारण सरकारी वित्त पर दबाव को दर्शाता है।"
+      ],
+      "verified_sources": [
+        "LiveMint",
+        "The Hindu",
+        "Economic Times"
+      ],
+      "cross_verified": true
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "India",
+      "category": "Awards & Milestones",
+      "question": "Which government healthcare institution became India's first to receive the prestigious JCI (Joint Commission International) accreditation?",
+      "question_hi": "प्रतिष्ठित जेसीआई (ज्वाइंट कमीशन इंटरनेशनल) मान्यता प्राप्त करने वाला भारत का पहला सरकारी स्वास्थ्य संस्थान कौन सा बन गया है?",
+      "answer": "UNMICRC (U.N. Mehta Institute of Cardiology and Research Centre)",
+      "answer_hi": "यूएनएमआईसीआरसी (यू.एन. मेहता इंस्टीट्यूट ऑफ कार्डियोलॉजी एंड रिसर्च सेंटर)",
+      "text": "Which government healthcare institution became India's first to receive the prestigious JCI (Joint Commission International) accreditation?",
+      "text_hi": "प्रतिष्ठित जेसीआई (ज्वाइंट कमीशन इंटरनेशनल) मान्यता प्राप्त करने वाला भारत का पहला सरकारी स्वास्थ्य संस्थान कौन सा बन गया है?",
+      "additional_facts": [
+        "JCI accreditation is recognized as a global gold standard for patient safety and healthcare quality.",
+        "It marks a historic milestone for public sector healthcare delivery in India."
+      ],
+      "additional_facts_hi": [
+        "जेसीआई मान्यता को रोगी सुरक्षा और स्वास्थ्य सेवा की गुणवत्ता के लिए वैश्विक स्वर्ण मानक माना जाता है।",
+        "यह भारत में सार्वजनिक क्षेत्र की स्वास्थ्य सेवा वितरण के लिए एक ऐतिहासिक मील का पत्थर है।"
+      ],
+      "verified_sources": [
+        "The Hindu",
+        "LiveMint"
+      ],
+      "cross_verified": true
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "India",
+      "category": "Schemes & Welfare",
+      "question": "Union Minister Virendra Kumar inaugurated 'MITTI Cafe' and 'Samanvaya' at which airport's Terminal 1 to advance inclusive livelihoods for persons with disabilities?",
+      "question_hi": "दिव्यांगजनों के लिए समावेशी आजीविका को बढ़ावा देने के लिए केंद्रीय मंत्री वीरेंद्र कुमार ने किस हवाई अड्डे के टर्मिनल 1 पर 'मिट्टी कैफे' और 'समन्वय' का उद्घाटन किया?",
+      "answer": "Delhi Airport’s Terminal 1",
+      "answer_hi": "दिल्ली हवाई अड्डे का टर्मिनल 1",
+      "text": "Union Minister Virendra Kumar inaugurated 'MITTI Cafe' and 'Samanvaya' at which airport's Terminal 1 to advance inclusive livelihoods for persons with disabilities?",
+      "text_hi": "दिव्यांगजनों के लिए समावेशी आजीविका को बढ़ावा देने के लिए केंद्रीय मंत्री वीरेंद्र कुमार ने किस हवाई अड्डे के टर्मिनल 1 पर 'मिट्टी कैफे' और 'समन्वय' का उद्घाटन किया?",
+      "additional_facts": [
+        "The initiative focuses on empowering persons with disabilities through employment and economic integration.",
+        "It provides dedicated physical spaces for inclusive social enterprise models."
+      ],
+      "additional_facts_hi": [
+        "यह पहल रोजगार और आर्थिक एकीकरण के माध्यम से दिव्यांगजनों को सशक्त बनाने पर केंद्रित है।",
+        "यह समावेशी सामाजिक उद्यम मॉडल के लिए समर्पित भौतिक स्थान प्रदान करता है।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -239,44 +434,20 @@
     {
       "date": "31 Dec 2026",
       "region": "Haryana",
-      "category": "Judiciary & Legal",
-      "question": "The Punjab and Haryana High Court recently ruled that which local body has no statutory or legal power to dissolve a marriage, declaring such decrees non-est in law?",
-      "question_hi": "पंजाब और हरियाणा उच्च न्यायालय ने हाल ही में फैसला सुनाया कि किस स्थानीय निकाय के पास विवाह को विघटित करने की कोई वैधानिक शक्ति नहीं है और ऐसे आदेश कानून की नजर में शून्य हैं?",
-      "answer": "Gram Panchayat.",
-      "answer_hi": "ग्राम पंचायत।",
-      "text": "The Punjab and Haryana High Court recently ruled that which local body has no statutory or legal power to dissolve a marriage, declaring such decrees non-est in law?",
-      "text_hi": "पंजाब और हरियाणा उच्च न्यायालय ने हाल ही में फैसला सुनाया कि किस स्थानीय निकाय के पास विवाह को विघटित करने की कोई वैधानिक शक्ति नहीं है और ऐसे आदेश कानून की नजर में शून्य हैं?",
-      "additional_facts": [
-        "The High Court cracked down heavily on illegal 'panchayat divorces', ordering an official probe into such practices.",
-        "The ruling reiterates that traditional bodies hold zero legal jurisdiction over statutory marital dissolutions under Indian law."
-      ],
-      "additional_facts_hi": [
-        "उच्च न्यायालय ने अवैध 'पंचायती तलाक' पर कड़ी कार्रवाई करते हुए ऐसी प्रथाओं की आधिकारिक जांच के आदेश दिए हैं।",
-        "यह फैसला दोहराता है कि भारतीय कानून के तहत वैधानिक विवाह विघटन पर पारंपरिक निकायों की कोई कानूनी अधिकार क्षेत्र नहीं है।"
-      ],
-      "verified_sources": [
-        "The Hindu",
-        "Economic Times"
-      ],
-      "cross_verified": true
-    },
-    {
-      "date": "31 Dec 2026",
-      "region": "Haryana",
       "category": "Sports",
-      "question": "Which state clinched the top position at the National Martial Arts Championship held in Panchkula?",
-      "question_hi": "पंचकूला में आयोजित राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप में किस राज्य ने शीर्ष स्थान प्राप्त किया?",
-      "answer": "Haryana.",
-      "answer_hi": "हरियाणा।",
-      "text": "Which state clinched the top position at the National Martial Arts Championship held in Panchkula?",
-      "text_hi": "पंचकूला में आयोजित राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप में किस राज्य ने शीर्ष स्थान प्राप्त किया?",
+      "question": "Which state clinched the top position at the National Martial Arts Championship held in Panchkula, Haryana?",
+      "question_hi": "पंचकूला, हरियाणा में आयोजित राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप में किस राज्य ने शीर्ष स्थान प्राप्त किया?",
+      "answer": "Haryana = Top position (Gold medals dominated) at the National Martial Arts Championship held in Panchkula, Haryana",
+      "answer_hi": "हरियाणा = पंचकूला, हरियाणा में आयोजित राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप में शीर्ष स्थान (स्वर्ण पदक)",
+      "text": "Which state clinched the top position at the National Martial Arts Championship held in Panchkula, Haryana?",
+      "text_hi": "पंचकूला, हरियाणा में आयोजित राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप में किस राज्य ने शीर्ष स्थान प्राप्त किया?",
       "additional_facts": [
-        "Haryana dominated multiple combat sports weight categories to secure the championship title.",
-        "The tournament was hosted in Panchkula, highlighting the state's growing prowess in combat and martial sports."
+        "Haryana dominated multiple combat sports weight categories to secure the championship title at Panchkula.",
+        "The tournament was hosted in Panchkula, Haryana, highlighting the state's growing prowess in combat and martial sports."
       ],
       "additional_facts_hi": [
-        "हरियाणा ने चैंपियनशिप का खिताब सुरक्षित करने के लिए कई लड़ाकू खेल भार वर्गों में अपना वर्चस्व स्थापित किया।",
-        "यह टूर्नामेंट पंचकूला में आयोजित किया गया था, जो कॉम्बैट और मार्शल स्पोर्ट्स में राज्य के बढ़ते कौशल को उजागर करता है।"
+        "हरियाणा ने पंचकूला में चैंपियनशिप का खिताब सुरक्षित करने के लिए कई लड़ाकू खेल भार वर्गों में अपना वर्चस्व स्थापित किया।",
+        "यह टूर्नामेंट पंचकूला, हरियाणा में आयोजित किया गया था, जो कॉम्बैट और मार्शल स्पोर्ट्स में राज्य के बढ़ते कौशल को उजागर करता है।"
       ],
       "verified_sources": [
         "The Hindu"
@@ -858,8 +1029,8 @@
       "category": "Sports",
       "question": "At which international event did host India complete a clean sweep by securing a century (100) of gold medals in the World Yogasana Championships 2026?",
       "question_hi": "विश्व योगासन चैंपियनशिप 2026 में मेजबान भारत ने किस अंतरराष्ट्रीय आयोजन में 100 स्वर्ण पदकों का शतक हासिल करके क्लीन स्वीप पूरा किया?",
-      "answer": "World Yogasana Championships 2026 = 100 Gold Medals by Host India",
-      "answer_hi": "विश्व योगासन चैंपियनशिप 2026 = मेजबान भारत द्वारा 100 स्वर्ण पदक",
+      "answer": "World Yogasana Championships 2026 = 100 Gold Medals secured by Host India",
+      "answer_hi": "विश्व योगासन चैंपियनशिप 2026 = मेजबान भारत द्वारा 100 स्वर्ण पदक प्राप्त किए गए",
       "text": "At which international event did host India complete a clean sweep by securing a century (100) of gold medals in the World Yogasana Championships 2026?",
       "text_hi": "विश्व योगासन चैंपियनशिप 2026 में मेजबान भारत ने किस अंतरराष्ट्रीय आयोजन में 100 स्वर्ण पदकों का शतक हासिल करके क्लीन स्वीप पूरा किया?",
       "additional_facts": [
@@ -4556,8 +4727,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true
     },
@@ -4617,10 +4790,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "24 Dec 2026",
       "merged_updated": true
@@ -4633,20 +4804,20 @@
       "is_pib": false,
       "no_word_cap": true,
       "is_haryana_roster": false,
-      "title": "RBI Financial Stability Report Highlights Household Deposits at 58.3% and Rising Debt Risks",
-      "title_hi": "RBI वित्तीय स्थिरता रिपोर्ट: घरेलू जमा 58.3% और बढ़ते ऋण जोखिम उजागर",
-      "details": "• Event Date & Context: 29–31 Dec 2026 — RBI Governor Sanjay Malhotra released the Reserve Bank of India's Financial Stability Report, addressing escalating macro-financial risks, structural liquidity gaps, and digital banking vulnerabilities amidst global uncertainties.\n• Major Highlights & Figures: Households account for 58.3% of total bank deposits, while household debt reached 45.9% to 46% of GDP. RBI flagged unsecured consumption loans and gold loan stress, while bank Gross Non-Performing Assets (NPAs) fell to a multi-decade low and 70% of institutions detected AI-enabled cyberattacks.\n• Significance / Impact: Emphasizes resilience in banking alongside vulnerabilities from rapid unsecured retail lending and cybersecurity challenges, urging robust risk management and regulatory oversight to ensure macroeconomic stability.\n• Exam Point: RBI biannual Financial Stability Report (FSR), credit-deposit ratios, household savings, unsecured consumption loans, bank NPAs, and bank-NBFC cyber risks.\n• Official Website: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
-      "details_hi": "• घटना तिथि व संदर्भ: 29–31 Dec 2026 — आरबीआई गवर्नर संजय मल्होत्रा ने भारतीय रिजर्व बैंक की वित्तीय स्थिरता रिपोर्ट जारी की, जिसमें वैश्विक अनिश्चितताओं के बीच बढ़ते वृहद-वित्तीय जोखिमों, तरलता अंतरालों और डिजिटल बैंकिंग कमजोरियों को संबोधित किया गया।\n• प्रमुख तथ्य व आँकड़े: परिवार कुल बैंक जमा का 58.3% हिस्सा रखते हैं, जबकि घरेलू ऋण जीडीपी का 45.9% से 46% हो गया। आरबीआई ने असुरक्षित उपभोग ऋणों और स्वर्ण ऋण तनाव पर चिंता जताई, जबकि बैंकों की सकल एनपीए कई दशकों के निचले स्तर पर आए और 70% संस्थाओं ने AI-सक्षम साइबर हमलों का पता लगाया।\n• महत्व व प्रभाव: बैंकिंग लचीलेपन के साथ खुदरा ऋण और साइबर चुनौतियों से उपजी कमजोरियों पर जोर देता है, स्थिरता हेतु कड़े विनियामक निरीक्षण की मांग करता है।\n• परीक्षा बिंदु: RBI अर्ध-वार्षिक वित्तीय स्थिरता रिपोर्ट (FSR), ऋण-जमा अनुपात, घरेलू बचत, असुरक्षित उपभोग ऋण, बैंक एनपीए और बैंक-NBFC साइबर जोखिम।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
-      "lang_hi": "RBI वित्तीय स्थिरता रिपोर्ट: घरेलू जमा 58.3% और बढ़ते ऋण जोखिम उजागर",
+      "title": "RBI Financial Stability Report: Household Deposits at 58.3%, Debt Risks, and AI Cyber Threats",
+      "title_hi": "RBI वित्तीय स्थिरता रिपोर्ट: घरेलू जमा 58.3%, ऋण जोखिम और AI साइबर खतरे उजागर",
+      "details": "• Event Date & Context: 29–31 Dec 2026 — RBI Governor Sanjay Malhotra released the Reserve Bank of India's bi-annual Financial Stability Report (FSR), addressing macro-financial risks, structural liquidity gaps, and digital vulnerabilities amidst global uncertainties.\n• Major Highlights & Figures: Households hold 58.3% of total bank deposits, while household debt reached 45.9% to 46% of GDP driven by unsecured consumption and gold loan stress. Gross NPAs fell to a multi-decade low, and 70% of financial institutions detected AI-enabled cyberattacks.\n• Significance / Impact: Highlights banking resilience alongside rapid retail lending and cybersecurity vulnerabilities, urging robust macroprudential regulations, tightened retail lending standards, and advanced cyber-defences for stability.\n• Exam Point: Reserve Bank of India Act, 1934, RBI bi-annual FSR, credit-deposit ratios, household savings, unsecured loans, bank NPAs, and NBFC cyber risks.\n• Official Website: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 29–31 Dec 2026 — आरबीआई गवर्नर संजय मल्होत्रा ने भारतीय रिजर्व बैंक की द्विवार्षिक वित्तीय स्थिरता रिपोर्ट (FSR) जारी की, जिसमें वैश्विक अनिश्चितताओं के बीच वृहद-वित्तीय जोखिमों और डिजिटल कमजोरियों को संबोधित किया गया।\n• प्रमुख तथ्य व आँकड़े: परिवार कुल बैंक जमा का 58.3% रखते हैं, जबकि घरेलू ऋण जीडीपी का 45.9% से 46% हो गया। असुरक्षित उपभोग और स्वर्ण ऋण तनाव बढ़े, सकल एनपीए कई दशकों के निचले स्तर पर आए, और 70% संस्थाओं ने AI-साइबर हमलों का पता लगाया।\n• महत्व व प्रभाव: बैंकिंग लचीलेपन के साथ खुदरा ऋण और साइबर चुनौतियों से उपजी कमजोरियों पर जोर देता है, स्थिरता हेतु कड़े विनियामक नियमों और उन्नत साइबर सुरक्षा की मांग करता है।\n• परीक्षा बिंदु: भारतीय रिजर्व बैंक अधिनियम, 1934, RBI अर्ध-वार्षिक FSR, ऋण-जमा अनुपात, घरेलू बचत, असुरक्षित ऋण, बैंक एनपीए और NBFC साइबर जोखिम।\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.rbi.org.in/",
+      "lang_hi": "RBI वित्तीय स्थिरता रिपोर्ट: घरेलू जमा 58.3%, ऋण जोखिम और AI साइबर खतरे उजागर",
       "additional_facts": [
-        "RBI Governor Sanjay Malhotra released the FSR showing households hold 58.3% of total bank deposits",
-        "Household debt reached 45.9% to 46% of GDP with flagged surges in unsecured loans and gold loan stress",
-        "Bank Gross Non-Performing Assets (NPAs) fell to a multi-decade low while 70% of institutions detected AI-cyberattacks"
+        "RBI Governor Sanjay Malhotra released the bi-annual FSR showing households hold 58.3% of total bank deposits",
+        "India's household debt reached 45.9% to 46% of GDP with flagged surges in unsecured and gold loan stress",
+        "70% of financial entities reported facing AI-driven cyberattacks while Reserve Bank is governed by the RBI Act, 1934"
       ],
       "additional_facts_hi": [
-        "आरबीआई गवर्नर संजय मल्होत्रा ने FSR जारी की जिसके अनुसार परिवार कुल बैंक जमा का 58.3% रखते हैं",
-        "घरेलू ऋण जीडीपी का 45.9% से 46% पहुंचा और असुरक्षित ऋणों तथा स्वर्ण ऋण तनाव में वृद्धि को चिह्नित किया गया",
-        "बैंकों की सकल गैर-निष्पादित परिसंपत्तियां (NPAs) कई दशकों के निचले स्तर पर आईं और 70% संस्थाओं ने AI-साइबर हमलों का पता लगाया"
+        "आरबीआई गवर्नर संजय मल्होत्रा ने द्विवार्षिक FSR जारी की जिसके अनुसार परिवार कुल बैंक जमा का 58.3% रखते हैं",
+        "भारत का घरेलू ऋण जीडीपी का 45.9% से 46% पहुंचा और असुरक्षित तथा स्वर्ण ऋण तनाव में वृद्धि दर्ज की गई",
+        "70% वित्तीय संस्थाओं ने AI-संचालित साइबर हमलों का सामना किया और आरबीआई, RBI अधिनियम, 1934 द्वारा शासित है"
       ],
       "official_source_url": "https://www.education.gov.in/",
       "official_source_domain": "education.gov.in",
@@ -4878,6 +5049,392 @@
     {
       "date": "31 Dec 2026",
       "region": "Haryana",
+      "category": "Judiciary & Legal Updates",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Punjab and Haryana High Court Rules Gram Panchayat Has No Authority to Grant Divorce",
+      "title_hi": "पंजाब और हरियाणा उच्च न्यायालय ने पंचायत द्वारा दिए जाने वाले तलाक पर रोक लगाई",
+      "details": "• Event Date & Context: 31 Dec 2026 — The Punjab and Haryana High Court ruled that Gram Panchayats lack statutory power to dissolve marriages, declaring extra-judicial decrees non-est in law under Hindu personal law.\n• Major Highlights & Figures: The division bench ordered an official probe into caste and village panchayat decisions dissolving matrimonial ties, emphasizing that statutory dissolution requires a competent court under the Hindu Marriage Act, 1955.\n• Significance / Impact: This landmark ruling safeguards vulnerable spouses, especially women, from coercive extra-judicial decrees, reinforcing the supremacy of statutory law over parallel community bodies.\n• Exam Point: Which court declared extra-judicial panchayat divorces invalid? Punjab and Haryana High Court. Matrimonial disputes fall under family courts established via the Family Courts Act, 1984.\n• Additional Facts:\n➤ Punjab and Haryana High Court ruled Gram Panchayats have no statutory or legal power to dissolve marriages.\n➤ Statutory dissolution of marriage is governed exclusively under the Hindu Marriage Act, 1955.\n➤ Matrimonial disputes fall under family courts established via the Family Courts Act, 1984.\n• Official Website: https://www.haryana.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 31 दिसंबर 2026 — पंजाब और हरियाणा उच्च न्यायालय ने फैसला सुनाया कि ग्राम पंचायतों के पास विवाह विघटित करने की वैधानिक शक्ति नहीं है, और हिंदू व्यक्तिगत कानून के तहत ऐसे आदेशों को शून्य घोषित किया।\n• प्रमुख तथ्य व आँकड़े: खंडपीठ ने वैवाहिक संबंध तोड़ने वाले पंचायत फैसलों की जांच के आदेश दिए, इस बात पर जोर दिया कि विवाह का विघटन हिंदू विवाह अधिनियम, 1955 के तहत सक्षम अदालत द्वारा ही संभव है।\n• महत्व व प्रभाव: यह फैसला व्यक्तिगत कानूनों के तहत दमनकारी आदेशों से कमजोर जीवनसाथी और महिलाओं की रक्षा करता है, तथा समानांतर सामुदायिक निकायों पर सांविधिक कानून की सर्वोच्चता सुदृढ़ करता है।\n• परीक्षा बिंदु: किस अदालत ने पंचायती तलाक को अवैध घोषित किया? पंजाब और हरियाणा उच्च न्यायालय। वैवाहिक विवाद पारिवारिक न्यायालय अधिनियम, 1984 के तहत स्थापित पारिवारिक अदालतों के अधिकार क्षेत्र में आते हैं।\n• अतिरिक्त तथ्य:\n➤ पंजाब और हरियाणा उच्च न्यायालय ने फैसला सुनाया कि ग्राम पंचायतों के पास विवाह विघटित करने की कोई वैधानिक शक्ति नहीं है।\n➤ विवाह का वैधानिक विघटन केवल हिंदू विवाह अधिनियम, 1955 के तहत शासित होता है।\n➤ वैवाहिक विवाद पारिवारिक न्यायालय अधिनियम, 1984 के तहत स्थापित पारिवारिक अदालतों के अधिकार क्षेत्र में आते हैं।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in/",
+      "lang_hi": "पंजाब और हरियाणा उच्च न्यायालय ने पंचायत द्वारा दिए जाने वाले तलाक पर रोक लगाई",
+      "additional_facts": [
+        "Punjab and Haryana High Court ruled Gram Panchayats have no statutory or legal power to dissolve marriages.",
+        "Statutory dissolution of marriage is governed exclusively under the Hindu Marriage Act, 1955.",
+        "Matrimonial disputes fall under family courts established via the Family Courts Act, 1984."
+      ],
+      "additional_facts_hi": [
+        "पंजाब और हरियाणा उच्च न्यायालय ने फैसला सुनाया कि ग्राम पंचायतों के पास विवाह विघटित करने की कोई वैधानिक शक्ति नहीं है।",
+        "विवाह का वैधानिक विघटन केवल हिंदू विवाह अधिनियम, 1955 के तहत शासित होता है।",
+        "वैवाहिक विवाद पारिवारिक न्यायालय अधिनियम, 1984 के तहत स्थापित पारिवारिक अदालतों के अधिकार क्षेत्र में आते हैं।"
+      ],
+      "official_source_url": "https://www.haryana.gov.in/",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.haryana.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "merged_updated": true
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "Haryana",
+      "category": "Schemes & Welfare",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Haryana Approves 477 Flood Control Projects Ahead of Monsoon",
+      "title_hi": "हरियाणा में मानसून से पहले 477 बाढ़ नियंत्रण परियोजनाओं को मंजूरी",
+      "details": "• Event Date & Context: 31 Dec 2026 — Chief Minister Nayab Singh Saini-led Haryana government officially approved 477 flood control projects to strengthen the state's drainage and flood mitigation infrastructure ahead of the upcoming monsoon season.\n• Major Highlights & Figures: The extensive package includes construction of new drains, strengthening of embankment bundhs, desilting of critical water channels, and installation of high-capacity pumping stations across vulnerable districts.\n• Significance / Impact: Timely execution of these projects aims to prevent agrarian losses, protect residential habitations from waterlogging, and ensure proactive disaster management across flood-prone river basins.\n• Exam Point: State disaster mitigation initiatives in Haryana are coordinated through the Department of Irrigation and Water Resources.\n• Additional Facts:\n➤ 477 flood control projects approved by the Haryana government on 31 Dec 2026\n➤ Led by Chief Minister Nayab Singh Saini\n➤ Coordinated through the Department of Irrigation and Water Resources\n• Official Website: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 31 दिसंबर 2026 — मुख्यमंत्री नायब सिंह सैनी के नेतृत्व वाली हरियाणा सरकार ने आगामी मानसून सीजन से पहले राज्य के जल निकासी और बाढ़ सुरक्षा बुनियादी ढांचे को मजबूत करने के लिए 477 बाढ़ नियंत्रण परियोजनाओं को औपचारिक रूप से मंजूरी दी।\n• प्रमुख तथ्य व आँकड़े: इस व्यापक पैकेज में नई ड्रेनों का निर्माण, तटबंधों को मजबूत करना, संवेदनशील जल चैनलों की डी-सिल्टिंग और संवेदनशील जिलों में उच्च क्षमता वाले पंपिंग स्टेशनों की स्थापना शामिल है।\n• महत्व व प्रभाव: इन परियोजनाओं के समय पर क्रियान्वयन का उद्देश्य कृषि को होने वाले नुकसान को रोकना, रिहायशी इलाकों को जलभराव से बचाना और बाढ़ संभावित नदी बेसिन क्षेत्रों में सक्रिय आपदा प्रबंधन सुनिश्चित करना है।\n• परीक्षा बिंदु: हरियाणा में राज्य आपदा न्यूनीकरण पहल सिंचाई एवं जल संसाधन विभाग के माध्यम से समन्वित की जाती हैं।\n• अतिरिक्त तथ्य:\n➤ हरियाणा सरकार द्वारा 31 दिसंबर 2026 को 477 बाढ़ नियंत्रण परियोजनाओं को मंजूरी दी गई\n➤ मुख्यमंत्री नायब सिंह सैनी के नेतृत्व में\n➤ सिंचाई एवं जल संसाधन विभाग के माध्यम से समन्वित\n• आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
+      "lang_hi": "हरियाणा में मानसून से पहले 477 बाढ़ नियंत्रण परियोजनाओं को मंजूरी",
+      "additional_facts": [
+        "477 flood control projects approved by the Haryana government on 31 Dec 2026",
+        "Led by Chief Minister Nayab Singh Saini",
+        "Coordinated through the Department of Irrigation and Water Resources"
+      ],
+      "additional_facts_hi": [
+        "हरियाणा सरकार द्वारा 31 दिसंबर 2026 को 477 बाढ़ नियंत्रण परियोजनाओं को मंजूरी दी गई",
+        "मुख्यमंत्री नायब सिंह सैनी के नेतृत्व में",
+        "सिंचाई एवं जल संसाधन विभाग के माध्यम से समन्वित"
+      ],
+      "official_source_url": "https://www.greentribunal.gov.in/",
+      "official_source_domain": "greentribunal.gov.in",
+      "official_source_urls": [
+        "https://www.greentribunal.gov.in/",
+        "https://www.haryana.gov.in"
+      ],
+      "official_source_domains": [
+        "greentribunal.gov.in",
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "greentribunal.gov.in",
+          "label": "www.greentribunal.gov.in",
+          "url": "https://www.greentribunal.gov.in/"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "Haryana",
+      "category": "Governance & Administration",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Public Health Engineering Department Mandates Three-Stage Digital Documentation",
+      "title_hi": "जन स्वास्थ्य अभियांत्रिक विभाग द्वारा सभी विकास कार्यों का तीन-चरणीय फोटो व वीडियो दस्तावेजीकरण अनिवार्य",
+      "details": "• Event Date & Context: 31 Dec 2026 — In a major transparency and administrative reform, the Public Health Engineering Department (PHED), Haryana, made three-stage photographic and video documentation mandatory for every developmental work.\n• Major Highlights & Figures: Contractors and field engineers must now mandatorily capture high-resolution digital evidence before the commencement of work, during intermediate execution phases, and upon final completion.\n• Significance / Impact: This stringent directive aims to eliminate corruption, ensure strict adherence to quality parameters, prevent financial leakages, and enhance accountability in public infrastructure projects.\n• Exam Point: The Public Health Engineering Department in Haryana is responsible for providing safe drinking water supply and sanitation infrastructure across rural and urban settlements.\n• Additional Facts:\n➤ Public Health Engineering Department (PHED), Haryana mandated three-stage digital documentation\n➤ Includes photographic and video evidence before work, during execution, and at completion\n➤ Department responsible for safe drinking water supply and sanitation infrastructure\n• Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 31 दिसंबर 2026 — एक बड़े प्रशासनिक सुधार के तहत हरियाणा के जन स्वास्थ्य अभियांत्रिक विभाग (PHED) ने प्रत्येक विकास कार्य के लिए तीन-चरणीय फोटोग्राफिक और वीडियोग्राफिक दस्तावेजीकरण को अनिवार्य कर दिया है।\n• प्रमुख तथ्य व आँकड़े: ठेकेदारों और मैदानी इंजीनियरों के लिए अब कार्य शुरू होने से पहले, मध्यवर्ती निष्पादन चरणों के दौरान और अंतिम पूर्णता पर उच्च-रिज़ॉल्यूशन के डिजिटल साक्ष्य कैप्चर करना अनिवार्य कर दिया गया है।\n• महत्व व प्रभाव: इस कड़े निर्देश का उद्देश्य भ्रष्टाचार को समाप्त करना, गुणवत्ता मानकों का कड़ाई से पालन सुनिश्चित करना, वित्तीय लीक को रोकना और सार्वजनिक बुनियादी ढांचा परियोजनाओं में जवाबदेही बढ़ाना है।\n• परीक्षा बिंदु: हरियाणा में जन स्वास्थ्य अभियांत्रिक विभाग ग्रामीण और शहरी बस्तियों में सुरक्षित पेयजल आपूर्ति और स्वच्छता बुनियादी ढांचा प्रदान करने के लिए उत्तरदायी है।\n• अतिरिक्त तथ्य:\n➤ हरियाणा के जन स्वास्थ्य अभियांत्रिक विभाग (PHED) ने तीन-चरणीय डिजिटल दस्तावेजीकरण अनिवार्य किया\n➤ कार्य शुरू होने, निष्पादन और पूर्णता के समय फोटो व वीडियो साक्ष्य शामिल\n➤ सुरक्षित पेयजल आपूर्ति और स्वच्छता बुनियादी ढांचा प्रदान करने के लिए उत्तरदायी विभाग\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "lang_hi": "जन स्वास्थ्य अभियांत्रिक विभाग द्वारा सभी विकास कार्यों का तीन-चरणीय फोटो व वीडियो दस्तावेजीकरण अनिवार्य",
+      "additional_facts": [
+        "Public Health Engineering Department (PHED), Haryana mandated three-stage digital documentation",
+        "Includes photographic and video evidence before work, during execution, and at completion",
+        "Department responsible for safe drinking water supply and sanitation infrastructure"
+      ],
+      "additional_facts_hi": [
+        "हरियाणा के जन स्वास्थ्य अभियांत्रिक विभाग (PHED) ने तीन-चरणीय डिजिटल दस्तावेजीकरण अनिवार्य किया",
+        "कार्य शुरू होने, निष्पादन और पूर्णता के समय फोटो व वीडियो साक्ष्य शामिल",
+        "सुरक्षित पेयजल आपूर्ति और स्वच्छता बुनियादी ढांचा प्रदान करने के लिए उत्तरदायी विभाग"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in",
+        "https://www.mohfw.gov.in/"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in",
+        "mohfw.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        },
+        {
+          "domain": "mohfw.gov.in",
+          "label": "www.mohfw.gov.in",
+          "url": "https://www.mohfw.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "Haryana",
+      "category": "Appointments & Polity",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Gulab Chand Kataria Assigned Additional Charge as Governor of Haryana",
+      "title_hi": "पंजाब के राज्यपाल गुलाब चंद कटारिया को हरियाणा के राज्यपाल का अतिरिक्त प्रभार सौंपा गया",
+      "details": "• Event Date & Context: 31 Dec 2026 — Rashtrapati Bhavan announced that Haryana Governor Ashim Kumar Ghosh has ceased to hold office under directions from President Droupadi Murmu, with Punjab Governor Gulab Chand Kataria taking over additional charge.\n• Major Highlights & Figures: The administrative transition took immediate effect as per orders issued by the Secretariat of the President of India, ensuring seamless continuity in the constitutional head's office at Raj Bhavan, Chandigarh.\n• Significance / Impact: The sudden cessation of tenure of the incumbent Governor and the appointment of the Punjab Governor on an additional charge marks a significant constitutional development in the state's governance framework.\n• Exam Point: Under Article 153 of the Constitution of India, there shall be a Governor for each State, and the same person may be appointed as Governor for two or more States.\n• Additional Facts:\n➤ Gulab Chand Kataria assigned additional charge as Governor of Haryana on 31 Dec 2026\n➤ Preceded by the cessation of office of Governor Ashim Kumar Ghosh\n➤ Article 153 of the Constitution provides for a Governor for each State and multiple states\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 31 दिसंबर 2026 — राष्ट्रपति भवन ने घोषणा की कि राष्ट्रपति द्रौपदी मुर्मू के निर्देशों के तहत हरियाणा के राज्यपाल असीम कुमार Ghosh ने पद छोड़ दिया है, और पंजाब के राज्यपाल गुलाब चंद कटारिया को अतिरिक्त प्रभार सौंपा गया है।\n• प्रमुख तथ्य व आँकड़े: भारत के राष्ट्रपति सचिवालय द्वारा जारी आदेशों के अनुसार यह प्रशासनिक परिवर्तन तुरंत प्रभावी हो गया, जिससे चंडीगढ़ स्थित राजभवन में संवैधानिक प्रमुख के कार्यालय में सुचारू निरंतरता सुनिश्चित हुई।\n• महत्व व प्रभाव: वर्तमान राज्यपाल के कार्यकाल की अचानक समाप्ति और पंजाब के राज्यपाल को अतिरिक्त प्रभार पर नियुक्त किया जाना राज्य के शासन तंत्र में एक महत्वपूर्ण संवैधानिक विकास है।\n• परीक्षा बिंदु: भारतीय संविधान के अनुच्छेद 153 के तहत प्रत्येक राज्य के लिए एक राज्यपाल होगा, और एक ही व्यक्ति को दो या दो से अधिक राज्यों के राज्यपाल के रूप में नियुक्त किया जा सकता है।\n• अतिरिक्त तथ्य:\n➤ गुलाब चंद कटारिया को 31 दिसंबर 2026 को हरियाणा के राज्यपाल का अतिरिक्त प्रभार सौंपा गया\n➤ राज्यपाल असीम कुमार Ghosh के पद छोड़ने के बाद यह बदलाव हुआ\n➤ संविधान के अनुच्छेद 153 के तहत एक या अधिक राज्यों के लिए राज्यपाल की नियुक्ति का प्रावधान\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
+      "lang_hi": "पंजाब के राज्यपाल गुलाब चंद कटारिया को हरियाणा के राज्यपाल का अतिरिक्त प्रभार सौंपा गया",
+      "additional_facts": [
+        "Gulab Chand Kataria assigned additional charge as Governor of Haryana on 31 Dec 2026",
+        "Preceded by the cessation of office of Governor Ashim Kumar Ghosh",
+        "Article 153 of the Constitution provides for a Governor for each State and multiple states"
+      ],
+      "additional_facts_hi": [
+        "गुलाब चंद कटारिया को 31 दिसंबर 2026 को हरियाणा के राज्यपाल का अतिरिक्त प्रभार सौंपा गया",
+        "राज्यपाल असीम कुमार Ghosh के पद छोड़ने के बाद यह बदलाव हुआ",
+        "संविधान के अनुच्छेद 153 के तहत एक या अधिक राज्यों के लिए राज्यपाल की नियुक्ति का प्रावधान"
+      ],
+      "official_source_url": "http://yas.gov.in/",
+      "official_source_domain": "yas.gov.in",
+      "official_source_urls": [
+        "http://yas.gov.in/",
+        "https://www.kheloindia.gov.in/",
+        "https://www.mod.gov.in/"
+      ],
+      "official_source_domains": [
+        "yas.gov.in",
+        "kheloindia.gov.in",
+        "mod.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "yas.gov.in",
+          "label": "www.yas.gov.in",
+          "url": "http://yas.gov.in/"
+        },
+        {
+          "domain": "kheloindia.gov.in",
+          "label": "www.kheloindia.gov.in",
+          "url": "https://www.kheloindia.gov.in/"
+        },
+        {
+          "domain": "mod.gov.in",
+          "label": "www.mod.gov.in",
+          "url": "https://www.mod.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
+      "verified_sources": [
+        "Economic Times",
+        "The Hindu"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "Haryana",
+      "category": "Judiciary & Legal",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": false,
+      "is_haryana_roster": false,
+      "title": "Punjab and Haryana High Court Sets Aside Separate Emergency Certificate Demands for Cancer Treatment",
+      "title_hi": "पंजाब एवं हरियाणा उच्च न्यायालय: कैंसर का इलाज एक सतत प्रक्रिया है, हर बार दाखिले के लिए अलग आपातकालीन प्रमाण पत्र नहीं मांगा जा सकता",
+      "details": "• Event Date & Context: 31 Dec 2026 — The Punjab and Haryana High Court ruled that cancer treatment constitutes one continuous medical course, prohibiting authorities from demanding separate emergency certificates for every subsequent hospital admission.\n• Major Highlights & Figures: The bench noted that imposing bureaucratic hurdles on critical oncology patients creates unwarranted financial distress and mental agony during ongoing life-saving therapies.\n• Significance / Impact: This judgment provides immense relief to cancer patients and their families seeking medical reimbursement or insurance claims, streamlining procedural protocols across empanelled healthcare institutions.\n• Exam Point: Healthcare and public health administration in India are primarily state subjects under List II of the Seventh Schedule, with concurrent oversight on medical standards.\n• Additional Facts:\n➤ Punjab and Haryana High Court ruled cancer treatment is a continuous medical course\n➤ Prohibited separate emergency certificate demands for every hospital admission\n➤ Healthcare administration is a state subject under List II of the Seventh Schedule\n• Official Website: https://www.haryana.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 31 दिसंबर 2026 — पंजाब एवं हरियाणा उच्च न्यायालय ने फैसला सुनाया कि कैंसर का इलाज एक सतत चिकित्सा पाठ्यक्रम है, और अधिकारियों को प्रत्येक बाद के अस्पताल में प्रवेश के लिए अलग आपातकालीन प्रमाण पत्र मांगने से रोक दिया।\n• प्रमुख तथ्य व आँकड़े: पीठ ने नोट किया कि गंभीर ऑन्कोलॉजी रोगियों पर नौकरशाही बाधाएं थोपने से जीवन रक्षक उपचारों के दौरान अनुचित वित्तीय संकट और मानसिक पीड़ा पैदा होती है।\n• महत्व व प्रभाव: यह निर्णय चिकित्सा प्रतिपूर्ति या बीमा दावों की तलाश कर रहे कैंसर रोगियों और उनके परिवारों को अत्यधिक राहत प्रदान करता है, और पैनलबद्ध स्वास्थ्य संस्थानों में प्रक्रियात्मक प्रोटोकॉल को सुव्यवस्थित करता है।\n• परीक्षा बिंदु: भारत में स्वास्थ्य सेवा और सार्वजनिक स्वास्थ्य प्रशासन सातवीं अनुसूची की सूची II के तहत मुख्य रूप से राज्य के विषय हैं, जिसमें चिकित्सा मानकों पर समवर्ती निगरानी है।\n• अतिरिक्त तथ्य:\n➤ पंजाब एवं हरियाणा उच्च न्यायालय ने फैसला सुनाया कि कैंसर का इलाज एक सतत चिकित्सा पाठ्यक्रम है\n➤ प्रत्येक अस्पताल में प्रवेश के लिए अलग आपातकालीन प्रमाण पत्र मांगने पर रोक\n➤ सातवीं अनुसूची की सूची II के तहत स्वास्थ्य सेवा राज्य का विषय है\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in",
+      "lang_hi": "पंजाब एवं हरियाणा उच्च न्यायालय: कैंसर का इलाज एक सतत प्रक्रिया है, हर बार दाखिले के लिए अलग आपातकालीन प्रमाण पत्र नहीं मांगा जा सकता",
+      "additional_facts": [
+        "Punjab and Haryana High Court ruled cancer treatment is a continuous medical course",
+        "Prohibited separate emergency certificate demands for every hospital admission",
+        "Healthcare administration is a state subject under List II of the Seventh Schedule"
+      ],
+      "additional_facts_hi": [
+        "पंजाब एवं हरियाणा उच्च न्यायालय ने फैसला सुनाया कि कैंसर का इलाज एक सतत चिकित्सा पाठ्यक्रम है",
+        "प्रत्येक अस्पताल में प्रवेश के लिए अलग आपातकालीन प्रमाण पत्र मांगने पर रोक",
+        "सातवीं अनुसूची की सूची II के तहत स्वास्थ्य सेवा राज्य का विषय है"
+      ],
+      "official_source_url": "https://www.haryana.gov.in",
+      "official_source_domain": "haryana.gov.in",
+      "official_source_urls": [
+        "https://www.haryana.gov.in"
+      ],
+      "official_source_domains": [
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.haryana.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in",
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "India",
+      "category": "Governance & Administration",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "Former Supreme Court Judge Justice Satish Chandra Sharma Takes Charge as Delimitation Commission Chairperson",
+      "title_hi": "पूर्व उच्चतम न्यायालय न्यायाधीश न्यायमूर्ति सतीश चंद्र शर्मा ने परिसीमन आयोग के अध्यक्ष के रूप में कार्यभार संभाला",
+      "details": "• Event Date & Context: 31 Dec 2026 — Former Supreme Court judge Justice Satish Chandra Sharma officially took charge as the Chairperson of the newly constituted Delimitation Commission in New Delhi, alongside Chief Election Commissioner Gyanesh Kumar as a member.\n• Major Highlights & Figures: The Central Government constituted the Delimitation Commission with a two-year tenure to redraw parliamentary and assembly constituencies ahead of the implementation of the women's reservation quota in 2029.\n• Significance / Impact: The commission's primary mandate is to readjust electoral constituencies based on population census data to facilitate the 33% reservation for women in legislative bodies, though the move has drawn intense political scrutiny and opposition debate regarding its parameters and timing.\n• Exam Point: Delimitation in India is carried out under the provisions of the Delimitation Commission Act, and Article 82 of the Constitution provides for the readjustment of constituencies after every census.\n• Additional Facts:\n➤ Justice Satish Chandra Sharma took charge as Delimitation Commission Chairperson on 31 Dec 2026\n➤ Chief Election Commissioner Gyanesh Kumar serves as a member\n➤ Article 82 provides for readjustment of constituencies after every census under the Delimitation Commission Act\n• Official Website: https://www.sci.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 31 दिसंबर 2026 — उच्चतम न्यायालय के पूर्व न्यायाधीश न्यायमूर्ति सतीश चंद्र शर्मा ने मुख्य चुनाव आयुक्त ज्ञानेश कुमार के साथ नई दिल्ली में नवगठित परिसीमन आयोग के अध्यक्ष के रूप में आधिकारिक तौर पर कार्यभार संभाला।\n• प्रमुख तथ्य व आँकड़े: केंद्र सरकार ने 2029 में महिला आरक्षण कोटा के कार्यान्वयन से पहले संसदीय और विधानसभा क्षेत्रों के पुनर्गठन के लिए दो साल के कार्यकाल के साथ परिसीमन आयोग का गठन किया है।\n• महत्व व प्रभाव: आयोग का मुख्य जनादेश विधायी निकायों में महिलाओं के लिए 33% आरक्षण को सुगम बनाने हेतु जनसंख्या जनगणना डेटा के आधार पर चुनावी क्षेत्रों का पुनर्समायोजन करना है, हालांकि इसके मानदंडों और समय को लेकर राजनीतिक जांच और विरोध शुरू हो गया है।\n• परीक्षा बिंदु: भारत में परिसीमन, परिसीमन आयोग अधिनियम के प्रावधानों के तहत किया जाता है, और संविधान का अनुच्छेद 82 प्रत्येक जनगणना के बाद निर्वाचन क्षेत्रों के पुनर्समायोजन का प्रावधान करता है।\n• अतिरिक्त तथ्य:\n➤ न्यायमूर्ति सतीश चंद्र शर्मा ने 31 दिसंबर 2026 को परिसीमन आयोग के अध्यक्ष के रूप में कार्यभार संभाला\n➤ मुख्य चुनाव आयुक्त ज्ञानेश कुमार आयोग के सदस्य हैं\n➤ परिसीमन आयोग अधिनियम के तहत संविधान के अनुच्छेद 82 में निर्वाचन क्षेत्रों के पुनर्समायोजन का प्रावधान\n• आधिकारिक वेबसाइट: https://www.sci.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
+      "lang_hi": "पूर्व उच्चतम न्यायालय न्यायाधीश न्यायमूर्ति सतीश चंद्र शर्मा ने परिसीमन आयोग के अध्यक्ष के रूप में कार्यभार संभाला",
+      "additional_facts": [
+        "Justice Satish Chandra Sharma took charge as Delimitation Commission Chairperson on 31 Dec 2026",
+        "Chief Election Commissioner Gyanesh Kumar serves as a member",
+        "Article 82 provides for readjustment of constituencies after every census under the Delimitation Commission Act"
+      ],
+      "additional_facts_hi": [
+        "न्यायमूर्ति सतीश चंद्र शर्मा ने 31 दिसंबर 2026 को परिसीमन आयोग के अध्यक्ष के रूप में कार्यभार संभाला",
+        "मुख्य चुनाव आयुक्त ज्ञानेश कुमार आयोग के सदस्य हैं",
+        "परिसीमन आयोग अधिनियम के तहत संविधान के अनुच्छेद 82 में निर्वाचन क्षेत्रों के पुनर्समायोजन का प्रावधान"
+      ],
+      "official_source_url": "https://www.sci.gov.in/",
+      "official_source_domain": "sci.gov.in",
+      "official_source_urls": [
+        "https://www.sci.gov.in/",
+        "https://www.education.gov.in/",
+        "https://indiacode.gov.in"
+      ],
+      "official_source_domains": [
+        "sci.gov.in",
+        "education.gov.in",
+        "indiacode.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "sci.gov.in",
+          "label": "www.sci.gov.in",
+          "url": "https://www.sci.gov.in/"
+        },
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiacode.gov.in",
+          "label": "www.indiacode.gov.in",
+          "url": "https://indiacode.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.sci.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.sci.gov.in/, https://www.education.gov.in/, https://indiacode.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "India",
+      "category": "Economy & Banking",
+      "source_badge": "CA",
+      "is_pib": false,
+      "no_word_cap": true,
+      "is_haryana_roster": false,
+      "title": "India's Fiscal Deficit Touches 63.2 Percent of Full-Year Target in First Eight Months",
+      "title_hi": "चालू वित्त वर्ष के पहले आठ महीनों में भारत का राजकोषीय घाटा पूर्ण वर्ष के लक्ष्य का 63.2 प्रतिशत पहुंचा",
+      "details": "• Event Date & Context: 31 Dec 2026 — Data released by the Controller General of Accounts (CGA) indicated that India's fiscal deficit during the April-November period of FY 2026-27 touched 63.2 per cent of the full-year budget target.\n• Major Highlights & Figures: The widening fiscal deficit reflects mounting pressure on government finances, driven primarily by higher subsidy spending and expenditure utilization outpacing revenue collection growth during the period.\n• Significance / Impact: Economists note that maintaining fiscal consolidation targets will require strict expenditure rationalization and robust tax buoyancy in the final quarter of the fiscal year.\n• Exam Point: Fiscal deficit represents the difference between the government's total expenditure and total receipts excluding borrowings, serving as a core indicator of government borrowing requirements.\n• Additional Facts:\n➤ Fiscal deficit touched 63.2 percent of full-year target in April-November FY 2026-27\n➤ Data released by the Controller General of Accounts (CGA)\n➤ Fiscal deficit measures total expenditure exceeding total receipts excluding borrowings\n• Official Website: https://www.education.gov.in/, https://www.indiabudget.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 31 दिसंबर 2026 — लेखा महानियंत्रक (CGA) द्वारा जारी आंकड़ों से संकेत मिला कि वित्त वर्ष 2026-27 की अप्रैल-नवंबर अवधि के दौरान भारत का राजकोषीय घाटा पूर्ण वर्ष के बजट लक्ष्य का 63.2 प्रतिशत पहुंच गया।\n• प्रमुख तथ्य व आँकड़े: बढ़ता राजकोषीय घाटा सरकारी वित्त पर बढ़ते दबाव को दर्शाता है, जो मुख्य रूप से उच्च सब्सिडी खर्च और राजस्व संग्रह वृद्धि से आगे निकल रहे व्यय उपयोग के कारण है।\n• महत्व व प्रभाव: अर्थशास्त्रियों का कहना है कि राजकोषीय समेकन लक्ष्यों को बनाए रखने के लिए वित्तीय वर्ष की अंतिम तिमाही में सख्त व्यय युक्तिकरण और मजबूत कर उछाल की आवश्यकता होगी।\n• परीक्षा बिंदु: राजकोषीय घाटा सरकार के कुल व्यय और उधार को छोड़कर कुल प्राप्तियों के बीच के अंतर को दर्शाता है, जो सरकार की उधार आवश्यकताओं का एक मुख्य संकेतक है।\n• अतिरिक्त तथ्य:\n➤ वित्त वर्ष 2026-27 की अप्रैल-नवंबर अवधि में राजकोषीय घाटा पूर्ण वर्ष के लक्ष्य का 63.2 प्रतिशत पहुंचा\n➤ आंकड़े लेखा महानियंत्रक (CGA) द्वारा जारी किए गए\n➤ राजकोषीय घाटा सरकार के कुल व्यय और उधार को छोड़कर कुल प्राप्तियों के बीच के अंतर को मापता है\n• आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.indiabudget.gov.in/",
+      "lang_hi": "चालू वित्त वर्ष के पहले आठ महीनों में भारत का राजकोषीय घाटा पूर्ण वर्ष के लक्ष्य का 63.2 प्रतिशत पहुंचा",
+      "additional_facts": [
+        "Fiscal deficit touched 63.2 percent of full-year target in April-November FY 2026-27",
+        "Data released by the Controller General of Accounts (CGA)",
+        "Fiscal deficit measures total expenditure exceeding total receipts excluding borrowings"
+      ],
+      "additional_facts_hi": [
+        "वित्त वर्ष 2026-27 की अप्रैल-नवंबर अवधि में राजकोषीय घाटा पूर्ण वर्ष के लक्ष्य का 63.2 प्रतिशत पहुंचा",
+        "आंकड़े लेखा महानियंत्रक (CGA) द्वारा जारी किए गए",
+        "राजकोषीय घाटा सरकार के कुल व्यय और उधार को छोड़कर कुल प्राप्तियों के बीच के अंतर को मापता है"
+      ],
+      "official_source_url": "https://www.education.gov.in/",
+      "official_source_domain": "education.gov.in",
+      "official_source_urls": [
+        "https://www.education.gov.in/",
+        "https://www.indiabudget.gov.in/"
+      ],
+      "official_source_domains": [
+        "education.gov.in",
+        "indiabudget.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "education.gov.in",
+          "label": "www.education.gov.in",
+          "url": "https://www.education.gov.in/"
+        },
+        {
+          "domain": "indiabudget.gov.in",
+          "label": "www.indiabudget.gov.in",
+          "url": "https://www.indiabudget.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_portal_set",
+      "official_source_label": "Official Website: https://www.education.gov.in/, https://www.indiabudget.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.indiabudget.gov.in/",
+      "verified_sources": [
+        "LiveMint",
+        "The Hindu"
+      ],
+      "source_verification_count": 2,
+      "cross_verified": true
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "Haryana",
       "category": "Schemes & Welfare",
       "source_badge": "CA",
       "is_pib": false,
@@ -4931,52 +5488,6 @@
     {
       "date": "31 Dec 2026",
       "region": "Haryana",
-      "category": "Judiciary & Legal Updates",
-      "source_badge": "CA",
-      "is_pib": false,
-      "no_word_cap": false,
-      "is_haryana_roster": false,
-      "title": "Punjab and Haryana High Court Cracks Down on Panchayat Divorces",
-      "title_hi": "पंजाब और हरियाणा उच्च न्यायालय ने पंचायत द्वारा दिए जाने वाले तलाक पर रोक लगाई",
-      "details": "• Event Date & Context: 31 Dec 2026 — The Punjab and Haryana High Court cracked down on illegal 'panchayat divorces', ruling that a Gram Panchayat has no statutory or legal power to dissolve a marriage and declaring such decrees non-est in law.\n• Major Highlights & Figures: The High Court bench ordered an official probe into instances of extra-judicial caste or village panchayat decisions dissolving matrimonial ties, emphasizing that only courts established under law possess jurisdiction over marital status.\n• Significance / Impact: This landmark judicial intervention protects vulnerable spouses, particularly women, from coercive extra-judicial decrees that lack legal backing under the Hindu Marriage Act or personal laws.\n• Exam Point: Which court ruled that Gram Panchayats have no power to dissolve marriages? Punjab and Haryana High Court.\n• Additional Facts:\n➤ The Punjab and Haryana High Court ruled that Gram Panchayats have no statutory or legal power to dissolve marriages.\n➤ The High Court declared extra-judicial panchayat divorces non-est in law and ordered an official probe into such instances.\n• Official Website: https://www.haryana.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 31 Dec 2026 — पंजाब और हरियाणा उच्च न्यायालय ने अवैध 'पंचायती तलाक' पर कड़ी कार्रवाई करते हुए फैसला सुनाया कि किसी ग्राम पंचायत के पास विवाह को विघटित करने की कोई वैधानिक या कानूनी शक्ति नहीं है और ऐसे आदेश कानून की नजर में शून्य हैं।\n• प्रमुख तथ्य व आँकड़े: उच्च न्यायालय की पीठ ने वैवाहिक संबंधों को तोड़ने वाले अतिरिक्त-न्यायिक जाति या ग्राम पंचायत के फैसलों के मामलों की आधिकारिक जांच के आदेश दिए, इस बात पर जोर दिया कि केवल कानून के तहत स्थापित अदालतों के पास ही वैवाहिक स्थिति पर अधिकार क्षेत्र है।\n• महत्व व प्रभाव: यह ऐतिहासिक न्यायिक हस्तक्षेप हिंदू विवाह अधिनियम या व्यक्तिगत कानूनों के तहत कानूनी समर्थन से रहित दमनकारी अतिरिक्त-न्यायिक आदेशों से कमजोर जीवनसाथी, विशेष रूप से महिलाओं की रक्षा करता है।\n• परीक्षा बिंदु: किस अदालत ने फैसला सुनाया कि ग्राम पंचायतों को विवाह विघटित करने का कोई अधिकार नहीं है? पंजाब और हरियाणा उच्च न्यायालय।\n• अतिरिक्त तथ्य:\n➤ पंजाब और हरियाणा उच्च न्यायालय ने फैसला सुनाया कि ग्राम पंचायतों के पास विवाह विघटित करने की कोई वैधानिक या कानूनी शक्ति नहीं है।\n➤ उच्च न्यायालय ने पंचायती तलाक को कानून की नजर में शून्य घोषित किया और ऐसे मामलों की आधिकारिक जांच के आदेश दिए।\n• आधिकारिक वेबसाइट: https://www.haryana.gov.in",
-      "lang_hi": "पंजाब और हरियाणा उच्च न्यायालय ने पंचायत द्वारा दिए जाने वाले तलाक पर रोक लगाई",
-      "additional_facts": [
-        "The Punjab and Haryana High Court ruled that Gram Panchayats have no statutory or legal power to dissolve marriages.",
-        "The High Court declared extra-judicial panchayat divorces non-est in law and ordered an official probe into such instances."
-      ],
-      "additional_facts_hi": [
-        "पंजाब और हरियाणा उच्च न्यायालय ने फैसला सुनाया कि ग्राम पंचायतों के पास विवाह विघटित करने की कोई वैधानिक या कानूनी शक्ति नहीं है।",
-        "उच्च न्यायालय ने पंचायती तलाक को कानून की नजर में शून्य घोषित किया और ऐसे मामलों की आधिकारिक जांच के आदेश दिए।"
-      ],
-      "official_source_url": "https://www.haryana.gov.in",
-      "official_source_domain": "haryana.gov.in",
-      "official_source_urls": [
-        "https://www.haryana.gov.in"
-      ],
-      "official_source_domains": [
-        "haryana.gov.in"
-      ],
-      "official_source_links": [
-        {
-          "domain": "haryana.gov.in",
-          "label": "www.haryana.gov.in",
-          "url": "https://www.haryana.gov.in"
-        }
-      ],
-      "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.haryana.gov.in",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
-      "cross_verified": false
-    },
-    {
-      "date": "31 Dec 2026",
-      "region": "Haryana",
       "category": "Sports",
       "source_badge": "CA",
       "is_pib": false,
@@ -4984,16 +5495,16 @@
       "is_haryana_roster": false,
       "title": "Haryana Tops National Martial Arts Championship in Panchkula",
       "title_hi": "हरियाणा ने पंचकूला में राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप में शीर्ष स्थान प्राप्त किया",
-      "details": "• Event Date & Context: 31 Dec 2026 — Haryana clinched the top position at the National Martial Arts Championship held in Panchkula, showcasing exceptional combat sports prowess and dominance across multiple weight categories.\n• Major Highlights & Figures: State pugilists and martial artists secured numerous gold and silver medals, outperforming competitors from across various states and Union Territories.\n• Significance / Impact: The victory underscores Haryana's robust grassroots sports infrastructure and its emergence as a premier breeding ground for national-level combat athletes.\n• Exam Program / Venue: Panchkula, Haryana hosted the National Martial Arts Championship where the host state emerged overall champion.\n• Exam Point: Which state topped the National Martial Arts Championship held in Panchkula? Haryana.\n• Additional Facts:\n➤ Haryana clinched the top position at the National Martial Arts Championship held in Panchkula.\n➤ State pugilists and martial artists secured numerous gold and silver medals across multiple weight categories.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
-      "details_hi": "• घटना तिथि व संदर्भ: 31 Dec 2026 — हरियाणा ने पंचकूला में आयोजित राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप में शीर्ष स्थान हासिल किया, जिसमें कई भार वर्गों में असाधारण लड़ाकू खेल कौशल और वर्चस्व का प्रदर्शन किया गया।\n• प्रमुख तथ्य व आँकड़े: राज्य के खिलाड़ियों और मार्शल कलाकारों ने विभिन्न राज्यों और केंद्र शासित प्रदेशों के प्रतियोगियों को पछाड़ते हुए कई स्वर्ण और रजत पदक सुरक्षित किए।\n• महत्व व प्रभाव: यह जीत हरियाणा के मजबूत जमीनी स्तर के खेल बुनियादी ढांचा और राष्ट्रीय स्तर के लड़ाकू एथलीटों के लिए एक प्रमुख उद्गम स्थल के रूप में इसके उद्भव को रेखांकित करती है।\n• परीक्षा कार्यक्रम / स्थल: पंचकूला, हरियाणा ने राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप की मेजबानी की जहाँ मेजबान राज्य समग्र चैंपियन उभरा।\n• परीक्षा बिंदु: पंचकूला में आयोजित राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप में किस राज्य ने शीर्ष स्थान प्राप्त किया? हरियाणा।\n• अतिरिक्त तथ्य:\n➤ हरियाणा ने पंचकूला में आयोजित राष्ट्रीय राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप में शीर्ष स्थान हासिल किया।\n➤ राज्य के खिलाड़ियों ने कई भार वर्गों में कई स्वर्ण और रजत पदक सुरक्षित किए।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "details": "• Event Date & Context: 31 Dec 2026 — Haryana clinched the top position at the National Martial Arts Championship held in Panchkula, Haryana, showcasing exceptional combat sports prowess and dominance across multiple weight categories.\n• Major Highlights & Figures: State pugilists and martial artists from Haryana secured numerous gold and silver medals, outperforming competitors from across various states and Union Territories.\n• Significance / Impact: The victory underscores Haryana's robust grassroots sports infrastructure and its emergence as a premier breeding ground for national-level combat athletes.\n• Exam Program / Venue: Panchkula, Haryana hosted the National Martial Arts Championship where the host state Haryana emerged overall champion.\n• Exam Point: Which state topped the National Martial Arts Championship held in Panchkula? Haryana.\n• Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
+      "details_hi": "• घटना तिथि व संदर्भ: 31 Dec 2026 — हरियाणा ने पंचकूला, हरियाणा में आयोजित राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप में शीर्ष स्थान हासिल किया, जिसमें कई भार वर्गों में असाधारण लड़ाकू खेल कौशल और वर्चस्व का प्रदर्शन किया गया।\n• प्रमुख तथ्य व आँकड़े: हरियाणा राज्य के खिलाड़ियों और मार्शल कलाकारों ने विभिन्न राज्यों और केंद्र शासित प्रदेशों के प्रतियोगियों को पछाड़ते हुए कई स्वर्ण और रजत पदक सुरक्षित किए।\n• महत्व व प्रभाव: यह जीत हरियाणा के मजबूत जमीनी स्तर के खेल बुनियादी ढांचा और राष्ट्रीय स्तर के लड़ाकू एथलीटों के लिए एक प्रमुख उद्गम स्थल के रूप में इसके उद्भव को रेखांकित करती है।\n• परीक्षा कार्यक्रम / स्थल: पंचकूला, हरियाणा ने राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप की मेजबानी की जहाँ मेजबान राज्य हरियाणा समग्र चैंपियन उभरा।\n• परीक्षा बिंदु: पंचकूला में आयोजित राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप में किस राज्य ने शीर्ष स्थान प्राप्त किया? हरियाणा।\n• आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.haryana.gov.in",
       "lang_hi": "हरियाणा ने पंचकूला में राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप में शीर्ष स्थान प्राप्त किया",
       "additional_facts": [
-        "Haryana clinched the top position at the National Martial Arts Championship held in Panchkula.",
-        "State pugilists and martial artists secured numerous gold and silver medals across multiple weight categories."
+        "Haryana clinched the top position at the National Martial Arts Championship held in Panchkula, Haryana.",
+        "State pugilists and martial artists from Haryana secured numerous gold and silver medals across multiple weight categories."
       ],
       "additional_facts_hi": [
-        "हरियाणा ने पंचकूला में आयोजित राष्ट्रीय राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप में शीर्ष स्थान हासिल किया।",
-        "राज्य के खिलाड़ियों ने कई भार वर्गों में कई स्वर्ण और रजत पदक सुरक्षित किए।"
+        "हरियाणा ने पंचकूला, हरियाणा में आयोजित राष्ट्रीय मार्शल आर्ट्स चैंपियनशिप में शीर्ष स्थान हासिल किया।",
+        "हरियाणा राज्य के खिलाड़ियों ने कई भार वर्गों में कई स्वर्ण और रजत पदक सुरक्षित किए।"
       ],
       "official_source_url": "http://yas.gov.in/",
       "official_source_domain": "yas.gov.in",
@@ -5044,22 +5555,22 @@
       "is_haryana_roster": false,
       "title": "ISRO Announces Ambitious Plan for 14 Space Launches in 2027",
       "title_hi": "इसरो ने वर्ष 2027 के लिए 14 अंतरिक्ष अभियानों की महत्वाकांक्षी योजना की घोषणा की",
-      "details": "• Event Date & Context: 31 Dec 2026 — The Indian Space Research Organisation (ISRO) unveiled its operational roadmap for the upcoming year, scheduling a total of 14 space launches through 2027 to boost scientific missions and commercial satellite deployment.\n• Major Highlights & Figures: The lineup includes critical earth observation satellites, navigation payloads, and preparatory missions for India's ongoing human spaceflight and interplanetary programs.\n• Significance / Impact: The aggressive launch cadence highlights India's growing stature in the global commercial space launch market and indigenous technological self-reliance.\n• Exam Point: How many space launches has ISRO planned for the year 2027? 14 launches.\n• Additional Facts:\n➤ The Indian Space Research Organisation (ISRO) scheduled a total of 14 space launches through 2027.\n➤ The launch lineup includes earth observation satellites, navigation payloads, and preparatory missions for human spaceflight.\n• Official Website: https://www.isro.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "details_hi": "• घटना तिथि व संदर्भ: 31 Dec 2026 — भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) ने वैज्ञानिक मिशनों और वाणिज्यिक उपग्रह तैनाती को बढ़ावा देने के लिए 2027 में कुल 14 अंतरिक्ष अभियानों को निर्धारित करते हुए आगामी वर्ष के लिए अपना परिचालन रोडमैप का अनावरण किया।\n• प्रमुख तथ्य व आँकड़े: इस लाइनअप में महत्वपूर्ण पृथ्वी अवलोकन उपग्रह, नेविगेशन पेलोड और भारत के चल रहे मानव अंतरिक्ष उड़ान और अंतरग्रहीय कार्यक्रमों के लिए प्रारंभिक मिशन शामिल हैं।\n• महत्व व प्रभाव: आक्रामक प्रक्षेपण ताल वैश्विक वाणिज्यिक अंतरिक्ष प्रक्षेपण बाजार और स्वदेशी तकनीकी आत्मनिर्भरता में भारत के बढ़ते कद को उजागर करती है।\n• परीक्षा बिंदु: इसरो ने वर्ष 2027 के लिए कितने अंतरिक्ष अभियानों की योजना बनाई है? 14 अभियान।\n• अतिरिक्त तथ्य:\n➤ भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) ने 2027 के दौरान कुल 14 अंतरिक्ष अभियानों को निर्धारित किया है।\n➤ इस प्रक्षेपण लाइनअप में पृथ्वी अवलोकन उपग्रह, नेविगेशन पेलोड और मानव अंतरिक्ष उड़ान के लिए प्रारंभिक मिशन शामिल हैं।\n• आधिकारिक वेबसाइट: https://www.isro.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details": "• Event Date & Context: 31 Dec 2026 — ISRO unveiled its operational roadmap, scheduling 14 space launches through 2027 to boost scientific missions and commercial satellite deployment.\n• Major Highlights & Figures: The lineup features critical earth observation satellites, navigation payloads, and preparatory missions for human spaceflight and interplanetary programs.\n• Significance / Impact: This aggressive launch cadence highlights India's growing stature in the global commercial space market and indigenous technological self-reliance.\n• Exam Point: How many space launches has ISRO planned for 2027? 14 launches.\n• Additional Facts:\n➤ ISRO scheduled a total of 14 space launches through 2027.\n➤ The lineup includes earth observation satellites, navigation payloads, and human spaceflight missions.\n• Official Website: https://www.isro.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "details_hi": "• घटना तिथि व संदर्भ: 31 Dec 2026 — इसरो ने वैज्ञानिक मिशनों और वाणिज्यिक उपग्रह तैनाती को बढ़ावा देने हेतु 2027 में 14 अंतरिक्ष अभियानों की योजना का अनावरण किया।\n• प्रमुख तथ्य व आँकड़े: इसमें पृथ्वी अवलोकन उपग्रह, नेविगेशन पेलोड, तथा मानव अंतरिक्ष उड़ान और अंतरग्रहीय कार्यक्रमों के लिए प्रारंभिक मिशन शामिल हैं।\n• महत्व व प्रभाव: यह आक्रामक प्रक्षेपण ताल वैश्विक वाणिज्यिक अंतरिक्ष बाजार और स्वदेशी तकनीकी आत्मनिर्भरता में भारत के बढ़ते कद को दर्शाती है।\n• परीक्षा बिंदु: इसरो ने 2027 के लिए कितने अंतरिक्ष अभियानों की योजना बनाई है? 14 अभियान।\n• अतिरिक्त तथ्य:\n➤ इसरो ने 2027 के दौरान कुल 14 अंतरिक्ष अभियानों को निर्धारित किया है।\n➤ इस लाइनअप में पृथ्वी अवलोकन उपग्रह, नेविगेशन पेलोड और मानव अंतरिक्ष उड़ान मिशन शामिल हैं।\n• आधिकारिक वेबसाइट: https://www.isro.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "lang_hi": "इसरो ने वर्ष 2027 के लिए 14 अंतरिक्ष अभियानों की महत्वाकांक्षी योजना की घोषणा की",
       "additional_facts": [
-        "The Indian Space Research Organisation (ISRO) scheduled a total of 14 space launches through 2027.",
-        "The launch lineup includes earth observation satellites, navigation payloads, and preparatory missions for human spaceflight."
+        "ISRO scheduled a total of 14 space launches through 2027.",
+        "The lineup includes earth observation satellites, navigation payloads, and human spaceflight missions."
       ],
       "additional_facts_hi": [
-        "भारतीय अंतरिक्ष अनुसंधान संगठन (ISRO) ने 2027 के दौरान कुल 14 अंतरिक्ष अभियानों को निर्धारित किया है।",
-        "इस प्रक्षेपण लाइनअप में पृथ्वी अवलोकन उपग्रह, नेविगेशन पेलोड और मानव अंतरिक्ष उड़ान के लिए प्रारंभिक मिशन शामिल हैं।"
+        "इसरो ने 2027 के दौरान कुल 14 अंतरिक्ष अभियानों को निर्धारित किया है।",
+        "इस लाइनअप में पृथ्वी अवलोकन उपग्रह, नेविगेशन पेलोड और मानव अंतरिक्ष उड़ान मिशन शामिल हैं।"
       ],
       "official_source_url": "https://www.isro.gov.in/",
       "official_source_domain": "isro.gov.in",
       "official_source_urls": [
         "https://www.isro.gov.in/",
-        "https://indiacode.gov.in",
+        "https://indiacode.gov.in/",
         "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
       ],
       "official_source_domains": [
@@ -5076,7 +5587,7 @@
         {
           "domain": "indiacode.gov.in",
           "label": "www.indiacode.gov.in",
-          "url": "https://indiacode.gov.in"
+          "url": "https://indiacode.gov.in/"
         },
         {
           "domain": "pib.gov.in",
@@ -5085,15 +5596,14 @@
         }
       ],
       "official_source_verified": true,
-      "official_source_mode": "verified_portal_set",
-      "official_source_label": "Official Website: https://www.isro.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.isro.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.isro.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.isro.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "31 Dec 2026",
@@ -5149,8 +5659,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -5203,11 +5715,10 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.mohfw.gov.in/",
       "verified_sources": [
-        "Economic Times",
         "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "28-29 Dec 2026",
@@ -5265,10 +5776,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -5610,10 +6119,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.mospi.gov.in/, https://esankhyiki.mospi.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6088,10 +6595,11 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true,
       "no_word_cap": true,
       "event_date": "25 Dec 2026"
@@ -6212,11 +6720,10 @@
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.rbi.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://www.rbi.org.in/",
       "verified_sources": [
-        "The Hindu",
-        "LiveMint"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "question": "What milestone was reported by the Reserve Bank of India (RBI HQ: Mumbai; Governor: Sanjay Malhotra) in December 2026 regarding Indian banks' gross non-performing assets (NPAs) and gold loan market share?",
       "question_hi": "दिसंबर 2026 में भारतीय रिजर्व बैंक (RBI मुख्यालय: मुंबई; गवर्नर: संजय मल्होत्रा) द्वारा भारतीय बैंकों के सकल गैर-निष्पादित संपत्तियों (एनपीए) और स्वर्ण ऋण बाजार हिस्सेदारी के संबंध में क्या मील का पत्थर बताया गया था?",
       "answer": "The Reserve Bank of India reported in December 2026 that Indian banks' gross non-performing assets (NPAs) dropped to a multi-decadal low of 1.5% as of September 2026, while banks' gold loan market share rose to 55.6% outpacing NBFCs.",
@@ -6520,10 +7027,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6575,10 +7080,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6635,10 +7138,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -6864,10 +7365,11 @@
       "official_source_label": "Official Website: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.meity.gov.in/, https://www.dst.gov.in/, https://www.commerce.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "29 Dec 2026",
@@ -7172,10 +7674,11 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "29 Dec 2026",
@@ -7233,8 +7736,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -7293,10 +7798,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.niti.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.niti.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -7416,10 +7919,11 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "29 Dec 2026",
@@ -7477,7 +7981,7 @@
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "verified_sources": [
         "The Hindu",
-        "Economic Times"
+        "LiveMint"
       ],
       "source_verification_count": 2,
       "cross_verified": true,
@@ -7541,10 +8045,11 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.indiabudget.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.commerce.gov.in/, https://www.indiabudget.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "29 Dec 2026",
@@ -7663,11 +8168,10 @@
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "29 Dec 2026",
@@ -7907,10 +8411,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "23 Dec 2026",
       "merged_updated": true
@@ -8087,10 +8589,11 @@
       "official_source_label": "Official Website: https://www.rbi.org.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.rbi.org.in/, https://indiacode.gov.in/, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "28 Dec 2026",
@@ -8148,10 +8651,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -8203,10 +8704,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.indiabudget.gov.in/, https://www.mospi.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.indiabudget.gov.in/, https://www.mospi.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -8313,10 +8812,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://moef.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -8431,11 +8928,10 @@
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "source_verification_count": 1,
+      "cross_verified": false
     },
     {
       "date": "28 Dec 2026",
@@ -8534,10 +9030,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -8828,8 +9322,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -9061,10 +9557,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -9186,10 +9680,11 @@
       "official_source_label": "Official Website: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "27 Dec 2026",
@@ -9309,10 +9804,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mohfw.gov.in/, https://www.icmr.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -9849,10 +10342,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.greentribunal.gov.in/, https://www.haryana.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -9975,8 +10466,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.commerce.gov.in/, https://indiacode.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026",
       "merged_updated": true
@@ -10092,12 +10585,9 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
-      "verified_sources": [
-        "The Hindu",
-        "LiveMint"
-      ],
-      "source_verification_count": 2,
-      "cross_verified": true
+      "verified_sources": [],
+      "source_verification_count": 0,
+      "cross_verified": false
     },
     {
       "date": "26 Dec 2026",
@@ -10153,10 +10643,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "question": "Which Indian cueist scripted history by defeating Min Sithu Tun to win the Asian Billiards title in Bangkok in December 2026 to complete a rare Grand Slam?",
       "question_hi": "दिसंबर 2026 में बैंकॉक में मिन सिथु तुन को हराकर एशियाई बिलियर्ड्स का खिताब जीतकर दुर्लभ ग्रैंड स्लैम पूरा करने वाले भारतीय क्यू खिलाड़ी कौन हैं?",
@@ -10330,10 +10818,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -10450,8 +10936,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -10869,10 +11357,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.commerce.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false
+      "source_verification_count": 2,
+      "cross_verified": true
     },
     {
       "date": "26 Dec 2026",
@@ -10969,10 +11458,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -11195,8 +11682,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.education.gov.in/, https://www.indiabudget.gov.in/, https://www.niti.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.indiabudget.gov.in/, https://www.niti.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026",
       "merged_updated": true
@@ -11321,7 +11810,7 @@
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.education.gov.in/, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "verified_sources": [
         "The Hindu",
-        "LiveMint"
+        "Economic Times"
       ],
       "source_verification_count": 2,
       "cross_verified": true,
@@ -11388,10 +11877,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.meity.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.meity.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "25 Dec 2026"
@@ -11449,10 +11936,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -11509,8 +11994,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://indiacode.gov.in, https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -11565,8 +12052,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -11910,8 +12399,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -11964,8 +12455,10 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://agriwelfare.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -12209,8 +12702,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in/, https://indiacode.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "merged_updated": true,
       "event_date": "24 Dec 2026"
@@ -12272,10 +12767,11 @@
       "official_source_label": "Official Website: https://prms.prharyana.gov.in/, https://moef.gov.in/, https://www.haryana.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://prms.prharyana.gov.in/, https://moef.gov.in/, https://www.haryana.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "merged_updated": true,
       "event_date": "24 Dec 2026",
       "question": "What are the key financial outlays announced by Haryana Chief Minister Nayab Singh Saini during the pre-budget consultations and infrastructure announcements in December 2026?",
@@ -12807,10 +13303,11 @@
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://moef.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "event_date": "24 Dec 2026"
     },
     {
@@ -12998,8 +13495,8 @@
       "is_long_form": true,
       "title": "Constitution of the Fifth Delimitation Commission Under Justice Satish Chandra Sharma to Redraw Electoral Map for 2029 Women's Reservation",
       "title_hi": "वर्ष 2029 के महिला आरक्षण हेतु चुनावी मानचित्र के पुनर्गठन के लिए न्यायमूर्ति सतीश चंद्र शर्मा के नेतृत्व में पाँचवें परिसीमन आयोग का गठन",
-      "details": "• Key Event Date(s) & Timeline: The Central Government formally constituted the Fifth Delimitation Commission on 30-31 December 2026 with a two-year operational term to redraw the electoral map of India and adjust Lok Sabha and Legislative Assembly constituencies ahead of the implementation of the 33% women's reservation quota by 2029.\n• Background & Context: The establishment of the commission is a major step in the electoral overhaul under Prime Minister Narendra Modi's administration following the historic parliamentary approval of legislation to implement a one-third reservation for women in legislative bodies. The process aims to readjust constituencies based on updated demographic data and shifts while ensuring fair representation across Indian States and Union Territories.\n• Chairperson & Structural Composition: The high-profile commission is headed by retired Supreme Court Judge Justice Satish Chandra Sharma as its chairperson. Chief Election Commissioner (CEC) Gyanesh Kumar serves as an ex officio member, alongside State Election Commissioners (SECs) as regional members. Additionally, five Lok Sabha members and five MLAs from each respective State will be nominated as associate members to assist the Commission, though they will not hold voting rights or the authority to sign its formal decisions.\n• Institutional, Policy & Legal Linkages: The panel operates under constitutional and statutory provisions governing delimitation exercises in India, intersecting with the Election Commission of India's administrative framework.\n• Political Controversy & Criticisms: The formation of the commission has sparked intense political debate, with opposition parties led by the Congress (including remarks by Mallikarjun Kharge and Jairam Ramesh) questioning its impartiality, labeling the exercise as 'pre-cooked', and raising potential conflicts of interest concerning the dual roles of key members and prior judicial rulings on poll body appointments, alongside widespread debates on judicial oversight and administrative transparency.\n• Regional & Sectoral Impact: The redrawing of constituencies will fundamentally alter political representation, seat boundaries, and electoral dynamics across Indian States and Union Territories over the next two years.\n• Exam Perspective: Important for UPSC/State PCS (Polity and Governance: Delimitation Commission mandate, composition, role of CEC, political implications, and constitutional provisions under Article 82 and 170).\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.eci.gov.in/, https://www.sci.gov.in/",
-      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: केंद्र सरकार द्वारा भारत के चुनावी मानचित्र को पुनर्निर्धारित करने के लिए 30-31 दिसंबर 2026 को पाँचवें परिसीमन आयोग का औपचारिक गठन किया गया, जिसे 2029 तक 33% महिला आरक्षण कोटा लागू करने के उद्देश्य से लोकसभा और विधानसभा निर्वाचन क्षेत्रों के पुनर्निर्धारण हेतु दो साल की समयावधि दी गई है।\n• पृष्ठभूमि एवं संदर्भ: इस आयोग की स्थापना प्रधानमंत्री नरेंद्र मोदी के प्रशासन के तहत चुनावी सुधारों का एक बड़ा कदम है, जो विधायी निकायों में महिलाओं के लिए एक-तिहाई आरक्षण लागू करने से संबंधित ऐतिहासिक विधायी अधिनियम के पारित होने के बाद किया गया है। इसका उद्देश्य अद्यतन जनसांख्यिकी डेटा और बदलावों के आधार पर लोकसभा और विधानसभा निर्वाचन क्षेत्रों को समायोजित करना तथा राज्यों एवं केंद्र शासित प्रदेशों में निष्पक्ष प्रतिनिधित्व सुनिश्चित करना है।\n• अध्यक्ष एवं संरचनात्मक गठन: इस उच्च-स्तरीय पैनल की अध्यक्षता सर्वोच्च न्यायालय के सेवानिवृत्त न्यायाधीश न्यायमूर्ति सतीश चंद्र शर्मा कर रहे हैं। मुख्य चुनाव आयुक्त (CEC) ज्ञानेश कुमार इसके पदेन (ex officio) सदस्य हैं, तथा इसके साथ ही राज्य चुनाव आयुक्त (SECs) इसके क्षेत्रीय सदस्य हैं। इसके अतिरिक्त, आयोग की सहायता के लिए प्रत्येक राज्य से पांच लोकसभा सांसद और पांच विधायक सहयोगी सदस्यों के रूप में नामित किए जाएंगे, हालांकि उनके पास मतदान का अधिकार या इसके औपचारिक निर्णयों पर हस्ताक्षर करने का अधिकार नहीं होगा।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: यह पैनल भारत में परिसीमन अभ्यास को नियंत्रित करने वाले संवैधानिक और विधिक प्रावधानों के तहत कार्य करता है, जो भारत निर्वाचन आयोग के प्रशासनिक ढांचे से जुड़ा हुआ है।\n• राजनीतिक विवाद एवं आलोचनाएँ: आयोग के गठन ने तीखी राजनीतिक बहस छेड़ दी है। कांग्रेस पार्टी (मल्लिकार्जुन खर्गे और जयराम रमेश के बयानों सहित) ने इसकी निष्पक्षता पर सवाल उठाया है, इस प्रक्रिया को 'पूर्व-निर्धारित' (pre-cooked) करार दिया है और प्रमुख सदस्यों की भूमिकाओं तथा चुनाव आयोग की नियुक्तियों से संबंधित पूर्व न्यायिक फैसलों को लेकर हितों के टकराव (conflict of interest) के मुद्दों को उठाया है, साथ ही न्यायिक oversight और प्रशासनिक पारदर्शिता पर भी ध्यान केंद्रित किया गया है।\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: निर्वाचन क्षेत्रों का पुनर्निर्धारण अगले दो वर्षों में भारतीय राज्यों और केंद्र शासित प्रदेशों में राजनीतिक प्रतिनिधित्व, सीट सीमाओं और चुनावी गतिशीलता को मौलिक रूप से बदल देगा।\n• परीक्षा दृष्टिकोण: यूपीएससी/राज्य पीसीएस (राजव्यवस्था और शासन: परिसीमन आयोग का अधिदेश, संरचना, सीईसी की भूमिका, राजनीतिक प्रभाव और अनुच्छेद 82 तथा 170 के तहत संवैधानिक प्रावधान) के लिए अत्यंत महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.eci.gov.in/, https://www.sci.gov.in/",
+      "details": "• Key Event Date(s) & Timeline: The Central Government formally constituted the Fifth Delimitation Commission on 30-31 December 2026 with a two-year operational term to redraw the electoral map of India and adjust Lok Sabha and Legislative Assembly constituencies. On 31 December 2026, former Supreme Court judge Justice Satish Chandra Sharma officially took charge as the Chairperson at the panel's headquarters in New Delhi ahead of the implementation of the 33% women's reservation quota by 2029.\n• Background & Context: The establishment of the commission is a major step in the electoral overhaul under Prime Minister Narendra Modi's administration following the historic parliamentary approval of legislation to implement a one-third reservation for women in legislative bodies, specifically facilitating the upcoming implementation of the Nari Shakti Vandan Adhiniyam (Women's Reservation Act). The process aims to readjust constituencies based on updated demographic data, census reviews, population shifts, and geographical constraints while ensuring fair representation across Indian States and Union Territories.\n• Chairperson & Structural Composition: The high-profile commission is headed by retired Supreme Court Judge Justice Satish Chandra Sharma as its chairperson. Chief Election Commissioner (CEC) Gyanesh Kumar serves as an ex officio/official member, alongside State Election Commissioners (SECs) as regional members. Additionally, five Lok Sabha members and five MLAs from each respective State will be nominated as associate members to assist the Commission, though they will not hold voting rights or the authority to sign its formal decisions.\n• Institutional, Policy & Legal Linkages: The panel operates under constitutional and statutory provisions governing delimitation exercises in India, specifically intersecting with Article 82 and Article 170 of the Constitution of India, and ties closely with the Election Commission of India's administrative framework and constitutional amendments for women's political empowerment.\n• Political Controversy & Criticisms: The formation of the commission has sparked intense political debate and sharp scrutiny, with opposition parties led by Congress leaders (including remarks by Mallikarjun Kharge, Jairam Ramesh, and Rahul Gandhi) questioning its impartiality, the timing and intent behind the exercise, labeling the process as 'pre-cooked', and raising potential conflicts of interest concerning the dual roles of key members and prior judicial rulings on poll body appointments, alongside widespread debates on judicial oversight and administrative transparency.\n• Regional & Sectoral Impact: The redrawing of constituencies and boundaries will fundamentally alter political representation, seat boundaries, electoral dynamics, voter demographics, and campaign strategies across Indian States and Union Territories over the next two years.\n• Exam Perspective: Important for UPSC/State PCS (Polity and Governance: Delimitation Commission mandate, composition, role of CEC, political implications, constitutional provisions under Article 82 and 170, electoral reforms, constitutional bodies, federal structure, and women's reservation frameworks).\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.eci.gov.in/, https://www.sci.gov.in/",
+      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: केंद्र सरकार द्वारा भारत के चुनावी मानचित्र को पुनर्निर्धारित करने के लिए 30-31 दिसंबर 2026 को पाँचवें परिसीमन आयोग का औपचारिक गठन किया गया, जिसे 2029 तक 33% महिला आरक्षण कोटा लागू करने के उद्देश्य से लोकसभा और विधानसभा निर्वाचन क्षेत्रों के पुनर्निर्धारण हेतु दो साल की समयावधि दी गई है। 31 दिसंबर 2026 को, सुप्रीम कोर्ट के पूर्व न्यायाधीश न्यायमूर्ति सतीश चंद्र शर्मा ने नई दिल्ली स्थित पैनल के मुख्यालय में नवनिर्मित परिसीमन आयोग के अध्यक्ष के रूप में आधिकारिक तौर पर पदभार संभाला।\n• पृष्ठभूमि एवं संदर्भ: इस आयोग की स्थापना प्रधानमंत्री नरेंद्र मोदी के प्रशासन के तहत चुनावी सुधारों का एक बड़ा कदम है, जो विधायी निकायों में महिलाओं के लिए एक-तिहाई आरक्षण लागू करने से संबंधित ऐतिहासिक विधायी अधिनियम के पारित होने के बाद किया गया है, जिसका मुख्य उद्देश्य आगामी 2029 से लोकसभा और राज्य विधानसभाओं में महिलाओं के लिए एक तिहाई सीटें आरक्षित करने वाले नारी शक्ति वंदन अधिनियम (महिला आरक्षण अधिनियम) को लागू करना है। इसका उद्देश्य अद्यतन जनसांख्यिकी डेटा, जनगणना के आंकड़ों, जनसंख्या बदलावों और भौगोलिक बाधाओं के आधार पर लोकसभा और विधानसभा निर्वाचन क्षेत्रों को समायोजित करना तथा राज्यों एवं केंद्र शासित प्रदेशों में निष्पक्ष प्रतिनिधित्व सुनिश्चित करना है।\n• अध्यक्ष एवं संरचनात्मक गठन: इस उच्च-स्तरीय पैनल की अध्यक्षता सर्वोच्च न्यायालय के सेवानिवृत्त न्यायाधीश न्यायमूर्ति सतीश चंद्र शर्मा कर रहे हैं। मुख्य चुनाव आयुक्त (CEC) ज्ञानेश कुमार इसके पदेन (ex officio) सदस्य हैं, तथा इसके साथ ही राज्य चुनाव आयुक्त (SECs) इसके क्षेत्रीय सदस्य हैं। इसके अतिरिक्त, आयोग की सहायता के लिए प्रत्येक राज्य से पांच लोकसभा सांसद और पांच विधायक सहयोगी सदस्यों के रूप में नामित किए जाएंगे, हालांकि उनके पास मतदान का अधिकार या इसके औपचारिक निर्णयों पर हस्ताक्षर करने का अधिकार नहीं होगा।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: यह पैनल भारत में परिसीमन अभ्यास को नियंत्रित करने वाले संवैधानिक और विधिक प्रावधानों के तहत कार्य करता है, जो भारत के संविधान के अनुच्छेद 82 और अनुच्छेद 170 के तहत संचालित होता है और भारत निर्वाचन आयोग के प्रशासनिक ढांचे तथा महिलाओं के राजनीतिक सशक्तिकरण के लिए संवैधानिक संशोधनों से गहराई से जुड़ा हुआ है।\n• राजनीतिक विवाद एवं आलोचनाएँ: आयोग के गठन ने तीखी राजनीतिक बहस और जांच छेड़ दी है। कांग्रेस पार्टी (मल्लिकार्जुन खर्गे, जयराम रमेश और राहुल गांधी के बयानों सहित) ने इसकी निष्पक्षता, इसके पीछे के समय और मंशा पर सवाल उठाया है, इस प्रक्रिया को 'पूर्व-निर्धारित' (pre-cooked) करार दिया है और प्रमुख सदस्यों की भूमिकाओं तथा चुनाव आयोग की नियुक्तियों से संबंधित पूर्व न्यायिक फैसलों को लेकर हितों के टकराव (conflict of interest) के मुद्दों को उठाया है, साथ ही न्यायिक oversight और प्रशासनिक पारदर्शिता पर भी ध्यान केंद्रित किया गया है।\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: निर्वाचन क्षेत्रों और सीमाओं का पुनर्निर्धारण अगले दो वर्षों में भारतीय राज्यों और केंद्र शासित प्रदेशों में राजनीतिक प्रतिनिधित्व, सीट सीमाओं, चुनावी गतिशीलता, मतदाता जनसांख्यिकी और चुनाव प्रचार रणनीतियों को मौलिक रूप से बदल देगा।\n• परीक्षा दृष्टिकोण: यूपीएससी/राज्य पीसीएस (राजव्यवस्था और शासन: परिसीमन आयोग का अधिदेश, संरचना, सीईसी की भूमिका, राजनीतिक प्रभाव, अनुच्छेद 82 तथा 170 के तहत संवैधानिक प्रावधान, चुनावी सुधार, संवैधानिक निकाय, संघीय ढांचा और महिला आरक्षण रूपरेखा) के लिए अत्यंत महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.eci.gov.in/, https://www.sci.gov.in/",
       "lang_hi": "वर्ष 2029 के महिला आरक्षण हेतु चुनावी मानचित्र के पुनर्गठन के लिए न्यायमूर्ति सतीश चंद्र शर्मा के नेतृत्व में पाँचवें परिसीमन आयोग का गठन",
       "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
       "official_source_domain": "pib.gov.in",
@@ -13041,9 +13538,65 @@
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
-      "additional_facts": [],
-      "additional_facts_hi": [],
+      "additional_facts": [
+        "The formal assumption of charge by Justice Satish Chandra Sharma at the panel's headquarters in New Delhi marked a pivotal step in India's electoral administrative roadmap for the late 2020s."
+      ],
+      "additional_facts_hi": [
+        "नई दिल्ली में पैनल के मुख्यालय में न्यायमूर्ति सतीश चंद्र शर्मा द्वारा पदभार ग्रहण करना 2020 के दशक के उत्तरार्ध के लिए भारत के चुनावी प्रशासनिक रोडमैप में एक महत्वपूर्ण कदम था।"
+      ],
       "merged_updated": true
+    },
+    {
+      "date": "31 Dec 2026",
+      "region": "Haryana",
+      "category": "Administration & Governance",
+      "source_badge": "CA",
+      "is_long_form": true,
+      "title": "Haryana Governor Ashim Kumar Ghosh Ceases to Hold Office with Punjab Governor Gulab Chand Kataria Assigned Additional Charge",
+      "title_hi": "हरियाणा के राज्यपाल असीम कुमार घोष ने पद छोड़ा, पंजाब के राज्यपाल गुलाब चंद Kataria को अतिरिक्त प्रभार सौंपा गया",
+      "details": "• Key Event Date(s) & Timeline: On 31 December 2026, Rashtrapati Bhavan issued a communique stating that Haryana Governor Ashim Kumar Ghosh has ceased to hold office under the direction of the President of India.\n• Background & Context: Following the cessation of Governor Ghosh's tenure, Punjab Governor Gulab Chand Kataria was officially appointed by President Droupadi Murmu to discharge the functions of the Governor of Haryana in addition to his existing responsibilities.\n• Key Provisions, Figures & Category Breakdown: The high-level gubernatorial change was executed via an official presidential notification, ensuring uninterrupted constitutional administration in the state of Haryana.\n• Institutional, Policy & Legal Linkages: This transition falls under the constitutional provisions of Article 153, 155, and 156 of the Constitution of India regarding the appointment, tenure, and vacancy of gubernatorial offices, including provisions for holding concurrent charges under Article 153 (proviso).\n• Regional & Sectoral Impact: The administrative oversight of the Haryana state government, legislative assents, and Raj Bhavan operations will temporarily be managed under Governor Gulab Chand Kataria's dual charge.\n• Additional Points: The development triggered local administrative realignments and media focus regarding institutional transitions in northern states.\n• Exam Perspective: Important for state civil services and UPSC prelims covering constitutional provisions related to Governors and dual charge frameworks.\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://lokbhavan.haryana.gov.in, https://www.haryana.gov.in",
+      "details_hi": "• प्रमुख घटना तिथि व समयरेखा: 31 दिसंबर 2026 को राष्ट्रपति भवन ने एक विज्ञप्ति जारी कर बताया कि हरियाणा के राज्यपाल असीम कुमार घोष ने भारत के राष्ट्रपति के निर्देश पर अपना पद छोड़ दिया है।\n• पृष्ठभूमि एवं संदर्भ: राज्यपाल घोष का कार्यकाल समाप्त होने के बाद, राष्ट्रपति द्रौपदी मुर्मू द्वारा पंजाब के राज्यपाल गुलाब चंद कटारिया को उनकी मौजूदा जिम्मेदारियों के अलावा हरियाणा के राज्यपाल के कार्यों का निर्वहन करने के लिए आधिकारिक तौर पर नियुक्त किया गया।\n• प्रमुख प्रावधान, आँकड़े एवं श्रेणीवार विवरण: उच्च स्तर के इस राज्यपाल परिवर्तन को एक आधिकारिक राष्ट्रपति अधिसूचना के माध्यम से निष्पादित किया गया, जिससे हरियाणा राज्य में संवैधानिक प्रशासन की निरंतरता सुनिश्चित हुई।\n• संस्थागत, नीतिगत एवं कानूनी आयाम: यह बदलाव भारत के संविधान के अनुच्छेद 153, 155 और 156 के संवैधानिक प्रावधानों के अंतर्गत आता है जो राज्यपाल कार्यालयों की नियुक्ति, कार्यकाल और रिक्ति से संबंधित हैं, जिसमें अनुच्छेद 153 (परंतु) के तहत समवर्ती प्रभार संभालने के प्रावधान शामिल हैं।\n• क्षेत्रीय एवं क्षेत्रवार प्रभाव: हरियाणा राज्य सरकार की प्रशासनिक देखरेख, विधायी स्वीकृतियों और राजभवन के संचालन का प्रबंधन अस्थायी रूप से राज्यपाल गुलाब चंद कटारिया के दोहरे प्रभार के तहत किया जाएगा।\n• अतिरिक्त बिंदु: इस घटनाक्रम ने उत्तरी राज्यों में संस्थागत बदलावों के संबंध में स्थानीय प्रशासनिक पुनर्संरेखण और मीडिया का ध्यान आकर्षित किया।\n• परीक्षा दृष्टिकोण: राज्यपालों से संबंधित संवैधानिक प्रावधानों और दोहरे प्रभार के ढांचे को कवर करने वाली राज्य सिविल सेवाओं और यूपीएससी प्रारंभिक परीक्षा के लिए महत्वपूर्ण।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://lokbhavan.haryana.gov.in, https://www.haryana.gov.in",
+      "lang_hi": "हरियाणा के राज्यपाल असीम कुमार घोष ने पद छोड़ा, पंजाब के राज्यपाल गुलाब चंद Kataria को अतिरिक्त प्रभार सौंपा गया",
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://lokbhavan.haryana.gov.in",
+        "https://www.haryana.gov.in"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "lokbhavan.haryana.gov.in",
+        "haryana.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "lokbhavan.haryana.gov.in",
+          "label": "www.lokbhavan.haryana.gov.in",
+          "url": "https://lokbhavan.haryana.gov.in"
+        },
+        {
+          "domain": "haryana.gov.in",
+          "label": "www.haryana.gov.in",
+          "url": "https://www.haryana.gov.in"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://lokbhavan.haryana.gov.in, https://www.haryana.gov.in",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://lokbhavan.haryana.gov.in, https://www.haryana.gov.in",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false,
+      "is_pib": false,
+      "no_word_cap": true
     },
     {
       "date": "30 Dec 2026",
@@ -13213,10 +13766,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.rbi.org.in/, https://indiacode.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -13372,10 +13923,11 @@
       "official_source_label": "Official Website: https://www.haryana.gov.in, https://csharyana.gov.in/, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.haryana.gov.in, https://csharyana.gov.in/, http://yas.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "question": "What administrative extensions and accountability measures were enacted concerning Haryana Chief Secretary Anurag Rastogi IAS and forest department officials?",
       "question_hi": "हरियाणा के मुख्य सचिव अनुराग रस्तोगी आईएएस और वन विभाग के अधिकारियों के संबंध में क्या प्रशासनिक विस्तार और जवाबदेही उपाय लागू किए गए थे?",
       "answer": "Anurag Rastogi IAS was granted a third extension as Chief Secretary of Haryana until March 2027, and formal penalty proceedings were initiated against an IFoS officer for illegal tree felling.",
@@ -13611,8 +14163,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2089551&reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/PressReleasePage.aspx?PRID=2089551&reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -13707,10 +14261,11 @@
       "official_source_label": "Official Website: https://www.mod.gov.in/, https://www.sci.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.mod.gov.in/, https://www.sci.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true
     },
@@ -14342,10 +14897,8 @@
       "official_source_mode": "verified_portal_set",
       "official_source_label": "Official Website: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: http://yas.gov.in/, https://www.kheloindia.gov.in/, https://www.mod.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true
@@ -14662,10 +15215,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -14716,10 +15267,11 @@
       "official_source_label": "Official Website: https://prms.prharyana.gov.in/, https://www.haryana.gov.in/, https://moef.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://prms.prharyana.gov.in/, https://www.haryana.gov.in/, https://moef.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -14777,10 +15329,12 @@
       "official_source_label": "Official Website: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.commerce.gov.in/, https://www.rbi.org.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint",
+        "Economic Times"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 3,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "additional_facts": [
@@ -14837,10 +15391,11 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.greentribunal.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
-        "The Hindu"
+        "The Hindu",
+        "LiveMint"
       ],
-      "source_verification_count": 1,
-      "cross_verified": false,
+      "source_verification_count": 2,
+      "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
       "event_date": "23 Dec 2026"
@@ -14937,9 +15492,10 @@
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.msme.gov.in/, https://dipam.gov.in/, https://www.greentribunal.gov.in/",
       "verified_sources": [
         "The Hindu",
-        "Economic Times"
+        "Economic Times",
+        "LiveMint"
       ],
-      "source_verification_count": 2,
+      "source_verification_count": 3,
       "cross_verified": true,
       "is_pib": false,
       "no_word_cap": true,
@@ -14999,11 +15555,10 @@
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.kheloindia.gov.in/, http://yas.gov.in/",
       "verified_sources": [
-        "The Hindu",
-        "Economic Times"
+        "The Hindu"
       ],
-      "source_verification_count": 2,
-      "cross_verified": true,
+      "source_verification_count": 1,
+      "cross_verified": false,
       "additional_facts": [
         "The Khelo India scheme was launched in 2017-18 by merging the Rajiv Gandhi Khel Abhiyan, Urban Sports Infrastructure Scheme, and National Sports Talent Search Scheme.",
         "The inaugural edition of the Khelo India Youth Games (then Khelo India School Games) was held in 2018 in New Delhi."
@@ -15289,8 +15844,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, http://yas.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.commerce.gov.in/, http://yas.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -15340,10 +15897,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.india.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "is_pib": false,
       "no_word_cap": true,
@@ -15519,6 +16074,66 @@
       "merged_updated": true
     },
     {
+      "date": "31 Dec 2026",
+      "region": "India",
+      "category": "Governance & Technology",
+      "source_badge": "CA",
+      "is_pib": false,
+      "title": "UIDAI Extends Fee Waiver for Aadhaar Email Updates",
+      "title_hi": "यूआईडीएआई ने आधार ईमेल अपडेट के लिए शुल्क माफी बढ़ाई",
+      "details": "• Event Date & Context: 31 Dec 2026 — • Policy Update: The Unique Identification Authority of India (UIDAI) has extended the waiver of charges for updating email addresses linked to Aadhaar.\n• Operational Mechanism: This service is available through the official Aadhaar mobile application for all registered users.\n• Timeline: The fee waiver has been extended until December 31, 2027, to encourage digital record maintenance.\n• Exam Point: UIDAI operates under the Ministry of Electronics and Information Technology (MeitY) to ensure accurate demographic data for citizen-centric services.\n• Additional Facts:\n➤ The Unique Identification Authority of India (UIDAI) extended the fee waiver for Aadhaar email updates until December 31, 2027.\n➤ The update service is accessible to registered users through the official Aadhaar mobile application.\n➤ UIDAI functions under the administrative control of the Ministry of Electronics and Information Technology (MeitY).\n• Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
+      "details_hi": "• घटना तिथि व संदर्भ: 31 Dec 2026 — • नीति अपडेट: भारतीय विशिष्ट पहचान प्राधिकरण (UIDAI) ने आधार से जुड़े ईमेल पते को अपडेट करने के लिए शुल्क माफी को बढ़ा दिया है।\n• परिचालन तंत्र: यह सेवा सभी पंजीकृत उपयोगकर्ताओं के लिए आधिकारिक आधार मोबाइल एप्लिकेशन के माध्यम से उपलब्ध है।\n• समय सीमा: डिजिटल रिकॉर्ड रखरखाव को प्रोत्साहित करने के लिए शुल्क माफी को 31 दिसंबर 2027 तक बढ़ा दिया गया है।\n• परीक्षा बिंदु: UIDAI नागरिक-केंद्रित सेवाओं के लिए सटीक जनसांख्यिकीय डेटा सुनिश्चित करने हेतु इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) के तहत कार्य करता है।\n• अतिरिक्त तथ्य:\n➤ भारतीय विशिष्ट पहचान प्राधिकरण (UIDAI) ने आधार ईमेल अपडेट के लिए शुल्क माफी को 31 दिसंबर 2027 तक बढ़ा दिया है।\n➤ यह अपडेट सेवा आधिकारिक आधार मोबाइल एप्लिकेशन के माध्यम से पंजीकृत उपयोगकर्ताओं के लिए उपलब्ध है।\n➤ UIDAI इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) के प्रशासनिक नियंत्रण के तहत कार्य करता है।\n• आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
+      "lang_hi": "यूआईडीएआई ने आधार ईमेल अपडेट के लिए शुल्क माफी बढ़ाई",
+      "additional_facts": [
+        "The Unique Identification Authority of India (UIDAI) extended the fee waiver for Aadhaar email updates until December 31, 2027.",
+        "The update service is accessible to registered users through the official Aadhaar mobile application.",
+        "UIDAI functions under the administrative control of the Ministry of Electronics and Information Technology (MeitY)."
+      ],
+      "additional_facts_hi": [
+        "भारतीय विशिष्ट पहचान प्राधिकरण (UIDAI) ने आधार ईमेल अपडेट के लिए शुल्क माफी को 31 दिसंबर 2027 तक बढ़ा दिया है।",
+        "यह अपडेट सेवा आधिकारिक आधार मोबाइल एप्लिकेशन के माध्यम से पंजीकृत उपयोगकर्ताओं के लिए उपलब्ध है।",
+        "UIDAI इलेक्ट्रॉनिक्स और सूचना प्रौद्योगिकी मंत्रालय (MeitY) के प्रशासनिक नियंत्रण के तहत कार्य करता है।"
+      ],
+      "official_source_url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+      "official_source_domain": "pib.gov.in",
+      "official_source_urls": [
+        "https://www.pib.gov.in/index.aspx?reg=48&lang=2",
+        "https://www.meity.gov.in/",
+        "https://www.dst.gov.in/"
+      ],
+      "official_source_domains": [
+        "pib.gov.in",
+        "meity.gov.in",
+        "dst.gov.in"
+      ],
+      "official_source_links": [
+        {
+          "domain": "pib.gov.in",
+          "label": "www.pib.gov.in",
+          "url": "https://www.pib.gov.in/index.aspx?reg=48&lang=2"
+        },
+        {
+          "domain": "meity.gov.in",
+          "label": "www.meity.gov.in",
+          "url": "https://www.meity.gov.in/"
+        },
+        {
+          "domain": "dst.gov.in",
+          "label": "www.dst.gov.in",
+          "url": "https://www.dst.gov.in/"
+        }
+      ],
+      "official_source_verified": true,
+      "official_source_mode": "verified_direct",
+      "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
+      "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.meity.gov.in/, https://www.dst.gov.in/",
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
+      "cross_verified": false
+    },
+    {
       "date": "30 Dec 2026",
       "region": "India",
       "category": "Social Empowerment",
@@ -15633,10 +16248,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -15746,10 +16359,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -16110,10 +16721,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -16350,8 +16959,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://www.education.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -16579,8 +17190,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.mohfw.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.mohfw.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -16760,8 +17373,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -16816,10 +17431,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, http://yas.gov.in/, https://www.kheloindia.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "question": "Who felicitated the Indian Men's Volleyball contingent in Gandhinagar for winning the bronze medal at the AVC Men's Volleyball Cup governed by the Asian Volleyball Confederation?",
       "question_hi": "एशियाई वॉलीबॉल परिसंघ द्वारा शासित एवीसी पुरुष वॉलीबॉल कप में कांस्य पदक जीतने के लिए गांधीनगर में भारतीय पुरुष वॉलीबॉल दल को किसने सम्मानित किया?",
@@ -16941,8 +17554,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://indiacode.gov.in/, https://www.india.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -17057,10 +17672,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://moef.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false
     },
     {
@@ -17112,8 +17725,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.commerce.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.greentribunal.gov.in/, https://www.commerce.gov.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false
     },
     {
@@ -17286,8 +17901,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://agriwelfare.gov.in/, https://icar.org.in/",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "25 Dec 2026"
     },
@@ -17462,10 +18079,8 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.mohfw.gov.in/, https://www.icmr.gov.in/",
-      "verified_sources": [
-        "The Hindu"
-      ],
-      "source_verification_count": 1,
+      "verified_sources": [],
+      "source_verification_count": 0,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     },
@@ -17523,8 +18138,10 @@
       "official_source_mode": "verified_direct",
       "official_source_label": "Official Website: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
       "official_source_label_hi": "आधिकारिक वेबसाइट: https://www.pib.gov.in/index.aspx?reg=48&lang=2, https://www.education.gov.in/, https://indiacode.gov.in",
-      "verified_sources": [],
-      "source_verification_count": 0,
+      "verified_sources": [
+        "The Hindu"
+      ],
+      "source_verification_count": 1,
       "cross_verified": false,
       "event_date": "24 Dec 2026"
     }
