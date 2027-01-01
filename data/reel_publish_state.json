@@ -152,5 +152,32 @@
     "reel_status": null,
     "story_response": null,
     "published_at": "2027-01-01T07:44:57.310940+00:00"
+  },
+  "union_sports_minister_felicitates_indian_conting_hi": {
+    "reel_video_id": "1702423628024424",
+    "reel_path": "out/reels/union_sports_minister_felicitates_indian_conting_hi.mp4",
+    "video_state": "SCHEDULED",
+    "scheduled_publish_time": 1798860600,
+    "reel_status": {
+      "video_status": "ready",
+      "uploading_phase": {
+        "status": "complete",
+        "bytes_transferred": 4063976
+      },
+      "processing_phase": {
+        "status": "complete"
+      },
+      "publishing_phase": {
+        "status": "complete",
+        "publish_status": "scheduled",
+        "publish_time": "2027-01-02T03:30:00+0000"
+      },
+      "copyright_check_status": {
+        "status": "complete",
+        "matches_found": false
+      }
+    },
+    "story_response": null,
+    "published_at": "2027-01-01T07:58:33.718180+00:00"
   }
 }
