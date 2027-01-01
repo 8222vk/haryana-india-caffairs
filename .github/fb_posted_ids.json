@@ -1060,6 +1060,7 @@
     "pib.json:detailed:34438eaba35372ad:en",
     "pib.json:detailed:34438eaba35372ad:hi",
     "pib.json:detailed:470307f8dbefab00:hi",
+    "pib.json:detailed:47845083625565d1:hi",
     "pib.json:detailed:498d9e366f023d8c:hi",
     "pib.json:detailed:4de7fc20cf5b8135:en",
     "pib.json:detailed:4de7fc20cf5b8135:hi",
@@ -1367,6 +1368,7 @@
     "377a8ab6bf2e7f8e",
     "37e82a182b7d0b1f",
     "380bfbc13b817220",
+    "384decce4de2d487",
     "38b0bc44efeda368",
     "38dd08a9b3ba75a6",
     "38e8609bfdb1e657",
@@ -50913,6 +50915,37 @@
         "gross",
         "gst",
         "rise"
+      ]
+    },
+    {
+      "date": "01 Jan 2027",
+      "group": "pib.json:detailed:hi",
+      "tokens": [
+        "\u090b\u0923",
+        "\u090f\u0921\u0940\u092c\u0940",
+        "\u0915\u0928\u0947\u0915\u094d\u091f\u093f\u0935\u093f\u091f\u0940",
+        "\u0915\u094b\u092f\u0932\u093e",
+        "\u092a\u094d\u0930\u0926\u0930\u094d\u0936\u0928",
+        "\u092a\u094d\u0930\u0947\u0937\u0923",
+        "\u092c\u093f\u0939\u093e\u0930"
+      ],
+      "tokens_hi": [
+        "\u090b\u0923",
+        "\u090f\u0921\u0940\u092c\u0940",
+        "\u0915\u0928\u0947\u0915\u094d\u091f\u093f\u0935\u093f\u091f\u0940",
+        "\u0915\u094b\u092f\u0932\u093e",
+        "\u092a\u094d\u0930\u0926\u0930\u094d\u0936\u0928",
+        "\u092a\u094d\u0930\u0947\u0937\u0923",
+        "\u092c\u093f\u0939\u093e\u0930"
+      ],
+      "tokens_en": [
+        "adb",
+        "bihar",
+        "coal",
+        "connectivity",
+        "dispatch",
+        "loan",
+        "performance"
       ]
     }
   ]
