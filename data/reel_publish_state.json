@@ -107,5 +107,32 @@
     "reel_status": null,
     "story_response": null,
     "published_at": "2027-01-01T01:03:31.744364+00:00"
+  },
+  "status_and_progress_framework_of_project_cheetah_hi": {
+    "reel_video_id": "2439433653527602",
+    "reel_path": "out/reels/status_and_progress_framework_of_project_cheetah_hi.mp4",
+    "video_state": "SCHEDULED",
+    "scheduled_publish_time": 1798774200,
+    "reel_status": {
+      "video_status": "ready",
+      "uploading_phase": {
+        "status": "complete",
+        "bytes_transferred": 4085286
+      },
+      "processing_phase": {
+        "status": "complete"
+      },
+      "publishing_phase": {
+        "status": "complete",
+        "publish_status": "scheduled",
+        "publish_time": "2027-01-01T03:30:00+0000"
+      },
+      "copyright_check_status": {
+        "status": "complete",
+        "matches_found": false
+      }
+    },
+    "story_response": null,
+    "published_at": "2027-01-01T02:39:29.704135+00:00"
   }
 }
