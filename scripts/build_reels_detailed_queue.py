@@ -7,8 +7,6 @@ CA_PATH = "c_affairs.json"
 OUT_PATH = "data/reel_detailed_queue.json"
 
 DETAILED_CA_KEYS = (
-    "long_form",
-    "long_form_items",
     "detailed_items",
     "detailed_notes",
     "notes",
