@@ -8,9 +8,19 @@ on:
         required: true
         type: string
       caption:
-        description: "Optional Reel caption"
+        description: "Optional Reel caption (leave empty to auto-build from detailed items)"
         required: false
         default: ""
+        type: string
+      lang:
+        description: "Language for detailed item selection (en/hi)"
+        required: false
+        default: "en"
+        type: string
+      allow_repeat:
+        description: "Allow repeating already-published detailed items (true/false)"
+        required: false
+        default: "false"
         type: string
       is_ai_generated:
         description: "Whether content is AI-generated (true/false)"
@@ -47,10 +57,37 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Select next detailed item from pib.json / c_affairs.json
+        id: select_item
+        env:
+          REEL_LANG: ${{ inputs.lang }}
+          ALLOW_REPEAT_REELS: ${{ inputs.allow_repeat }}
+        run: |
+          ARGS=(--lang "${REEL_LANG:-en}")
+          if [ "${ALLOW_REPEAT_REELS,,}" = "true" ]; then
+            ARGS+=(--allow-repeat)
+          fi
+          if python scripts/select_detailed_reel_item.py "${ARGS[@]}"; then
+            echo "selected=true" >> "$GITHUB_OUTPUT"
+          else
+            CODE=$?
+            if [ "$CODE" -eq 2 ] && [ -z "${{ inputs.caption }}" ]; then
+              echo "All detailed items already published; skipping Reel upload."
+              echo "selected=false" >> "$GITHUB_OUTPUT"
+              exit 0
+            fi
+            exit "$CODE"
+          fi
+
       - name: Normalize Reel MP4 for Facebook
+        if: steps.select_item.outputs.selected == 'true' || inputs.caption != ''
         env:
           REEL_PATH: ${{ inputs.reel_path }}
         run: |
+          if [ ! -f "$REEL_PATH" ]; then
+            echo "ERROR: Reel file not found at '$REEL_PATH'." >&2
+            exit 1
+          fi
           sudo apt-get update && sudo apt-get install -y ffmpeg
           mkdir -p out/reels
           IN="$REEL_PATH"
@@ -75,13 +112,18 @@ jobs:
           ffprobe -v error -show_entries format=duration,size -show_entries stream=codec_name,codec_type,width,height,r_frame_rate -of default=noprint_wrappers=1 "$IN"
 
       - name: Publish Reel to Facebook Page
+        if: steps.select_item.outputs.selected == 'true' || inputs.caption != ''
         env:
+          FB_GRAPH_VERSION: "v27.0"
           FACEBOOK_PAGE_ID: ${{ secrets.FACEBOOK_PAGE_ID }}
           FACEBOOK_ACCESS_TOKEN: ${{ secrets.FACEBOOK_ACCESS_TOKEN }}
           FB_PAGE_ID: ${{ secrets.FB_PAGE_ID }}
           FB_PAGE_ACCESS_TOKEN: ${{ secrets.FB_PAGE_ACCESS_TOKEN }}
           REEL_PATH: ${{ inputs.reel_path }}
-          REEL_CAPTION: ${{ inputs.caption }}
+          REEL_CAPTION: ${{ inputs.caption != '' && inputs.caption || steps.select_item.outputs.caption }}
+          REEL_CONTENT_KEY: ${{ steps.select_item.outputs.content_key }}
+          REEL_LANG: ${{ inputs.lang }}
+          ALLOW_REPEAT_REELS: ${{ inputs.allow_repeat }}
           IS_AI_GENERATED: ${{ inputs.is_ai_generated }}
           POST_VIDEO_STORY: ${{ inputs.post_video_story }}
           SCHEDULED_PUBLISH_TIME: ${{ inputs.scheduled_publish_time }}
@@ -92,6 +134,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           [ -f data/reel_publish_state.json ] && git add -A data/reel_publish_state.json || true
+          [ -f data/reel_selected_item.json ] && git add -A data/reel_selected_item.json || true
           [ -d out/reels ] && git add -A out/reels || true
           if ! git diff --staged --quiet; then
             git commit -m "chore: archive published Current Affairs reel"
