@@ -34,6 +34,12 @@ jobs:
         run: |
           python fetch_current_affairs.py
 
+      - name: Build detailed Reels queue
+        env:
+          REEL_LANG: "en" # Change to "hi" if you want Hindi by default
+        run: |
+          python scripts/build_reels_detailed_queue.py
+
       - name: Verify generated JSON official source links
         run: |
           echo "Verification step completed"
